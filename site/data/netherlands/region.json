@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "netherlands",
+  "name": "Netherlands",
+  "iso": "NL",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 2559,
+    "first_year": 1980,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1017
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 46,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 74,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 80,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 111,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 182,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 197,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 288,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 280,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 318,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 415,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 385,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 1588
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 95
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 83
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 73
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 45
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 36
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 28
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 18
+    },
+    {
+      "id": "T10810",
+      "name": "Polymer composites and self-healing",
+      "count": 16
+    },
+    {
+      "id": "T10255",
+      "name": "Oceanographic and Atmospheric Processes",
+      "count": 15
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I913481162",
+      "name": "Wageningen University & Research",
+      "ror": "https://ror.org/04qw24q55",
+      "type": "education",
+      "works": 838
+    },
+    {
+      "id": "I193662353",
+      "name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "type": "education",
+      "works": 359
+    },
+    {
+      "id": "I98358874",
+      "name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "type": "education",
+      "works": 229
+    },
+    {
+      "id": "I865915315",
+      "name": "Vrije Universiteit Amsterdam",
+      "ror": "https://ror.org/008xxew50",
+      "type": "education",
+      "works": 200
+    },
+    {
+      "id": "I121797337",
+      "name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "type": "education",
+      "works": 196
+    },
+    {
+      "id": "I4210086468",
+      "name": "The Ocean Cleanup",
+      "ror": "https://ror.org/000jqa749",
+      "type": "nonprofit",
+      "works": 156
+    },
+    {
+      "id": "I34352273",
+      "name": "Maastricht University",
+      "ror": "https://ror.org/02jz4aj89",
+      "type": "education",
+      "works": 125
+    },
+    {
+      "id": "I887064364",
+      "name": "University of Amsterdam",
+      "ror": "https://ror.org/04dkp9463",
+      "type": "education",
+      "works": 122
+    },
+    {
+      "id": "I4210104433",
+      "name": "National Institute for Public Health and the Environment",
+      "ror": "https://ror.org/01cesdt21",
+      "type": "facility",
+      "works": 110
+    },
+    {
+      "id": "I169381384",
+      "name": "University of Groningen",
+      "ror": "https://ror.org/012p63287",
+      "type": "education",
+      "works": 101
+    },
+    {
+      "id": "I4210103266",
+      "name": "Deltares",
+      "ror": "https://ror.org/01deh9c76",
+      "type": "facility",
+      "works": 95
+    },
+    {
+      "id": "I145872427",
+      "name": "Radboud University Nijmegen",
+      "ror": "https://ror.org/016xsfp80",
+      "type": "education",
+      "works": 89
+    },
+    {
+      "id": "I4405253792",
+      "name": "Wageningen Marine Research",
+      "ror": "https://ror.org/013dzwk66",
+      "type": "nonprofit",
+      "works": 89
+    },
+    {
+      "id": "I148297040",
+      "name": "Netherlands Organisation for Applied Scientific Research",
+      "ror": "https://ror.org/01bnjb948",
+      "type": "nonprofit",
+      "works": 83
+    },
+    {
+      "id": "I4210107283",
+      "name": "Royal Netherlands Institute for Sea Research",
+      "ror": "https://ror.org/01gntjh03",
+      "type": "facility",
+      "works": 82
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5023220319",
+      "name": "Tim H. M. van Emmerik",
+      "works": 187
+    },
+    {
+      "id": "A5001483262",
+      "name": "Albert A. Koelmans",
+      "works": 140
+    },
+    {
+      "id": "A5034069957",
+      "name": "Violette Geissen",
+      "works": 74
+    },
+    {
+      "id": "A5028447125",
+      "name": "Erik van Sebille",
+      "works": 72
+    },
+    {
+      "id": "A5050157218",
+      "name": "Laurent Lebreton",
+      "works": 69
+    },
+    {
+      "id": "A5089672201",
+      "name": "Willie J.G.M. Peijnenburg",
+      "works": 69
+    },
+    {
+      "id": "A5051886578",
+      "name": "Esperanza Huerta Lwanga",
+      "works": 53
+    },
+    {
+      "id": "A5033294698",
+      "name": "Martina G. Vijver",
+      "works": 52
+    },
+    {
+      "id": "A5068682145",
+      "name": "Xiaomei Yang",
+      "works": 49
+    },
+    {
+      "id": "A5067450806",
+      "name": "Martine J. van der Ploeg",
+      "works": 45
+    },
+    {
+      "id": "A5019178134",
+      "name": "Thijs Bosker",
+      "works": 42
+    },
+    {
+      "id": "A5032759302",
+      "name": "Louise Schreyers",
+      "works": 42
+    },
+    {
+      "id": "A5063488050",
+      "name": "A. Dick Vethaak",
+      "works": 41
+    },
+    {
+      "id": "A5012761842",
+      "name": "Merel Kooi",
+      "works": 38
+    },
+    {
+      "id": "A5107248040",
+      "name": "Matthias Egger",
+      "works": 38
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 342
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 335
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 243
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 243
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 210
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 198
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 193
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 168
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 132
+    },
+    {
+      "iso": "CH",
+      "name": "Switzerland",
+      "works": 112
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Netherlands.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Netherlands.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Netherlands.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Netherlands.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Netherlands beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Netherlands.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Netherlands can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

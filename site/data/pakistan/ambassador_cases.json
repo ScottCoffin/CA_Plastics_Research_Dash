@@ -1,0 +1,4352 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:43:20Z",
+  "region": "pakistan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 179,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 179,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ccc6f40a0832",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 63,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8378ba7155c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 53,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China",
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China;",
+          "CAS Key Laboratory of Green Process and Engineering, State Key Laboratory of Biochemical Engineering, Institute of Process Engineering, Chinese Academy of Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-423720019fc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 38,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Molecular Biology and Biotechnology, The University of Lahore, Lahore 54000, Pakistan",
+          "Laboratory of Biodiversity Formation Mechanism and Comprehensive Utilization of the Qinghai-Tibet Plateau in Qinghai Province, Qinghai Normal University, Xining",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems, College of Ecology, Lanzhou University, Lanzhou 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50b5798e8a29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Animal Sciences and Fisheries, University of Swat, Khyber Pakhtunkhwa, Swat, Pakistan",
+          "College of Food and Nutrition, Anhui Agricultural University, Hefei 230036, China",
+          "Department of Entomology, Faculty of Physical and Applied Sciences, The University of Haripur, Haripur, Khyber Pakhtunkhwa, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d8cbddb0bf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4391768087",
+        "institution_name": "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Molecular Biology and Biotechnology, The University of Lahore, Lahore 54000, Pakistan",
+          "Laboratory of Biodiversity Formation Mechanism and Comprehensive Utilization of the Qinghai-Tibet Plateau in Qinghai Province, Qinghai Normal University, Xining",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems, College of Ecology, Lanzhou University, Lanzhou 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6be004770aff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I20942203",
+        "institution_name": "Hainan University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Agronomy, Northwest A&F University, Yangling, Shaanxi, China",
+          "College of Ecology and Environment, Laboratory of Agro-Forestry Environmental Processes and Ecological Regulation of Hainan Province, Center for Eco-Environment",
+          "College of Tropical Crops, Hainan University, Haikou, Hainan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-306257d5284c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Green Process and Engineering, State Key Laboratory of Biochemical Engineering, Institute of Process Engineering, Chinese Academy of Scien",
+          "College of Chemical Engineering, University of Chinese Academy of Sciences, Beijing, China",
+          "College of Resources and Environment, University of Chinese Academy of Sciences, Beijing 101408, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cc99dfd1fbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "BDepartment of Environmental Sciences, Government College University Faisalabad, Faisalabad, Punjab 38000, Pakistan",
+          "CDepartment of Biological Sciences and Technology, China Medical University, Taichung 40402, Taiwan",
+          "China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e7a64a2b2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, University of Peshawar, Peshawar, 25120 Pakistan",
+          "State Key Joint Laboratory of Environment Simulation and Pollution Control, School of Environment, Beijing Normal University, Beijing 100875, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c5208fb2d7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I12649496",
+        "institution_name": "INTI International University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Faculty of Natural Sciences, Government College Women University, Sialkot, Punjab, Pakistan",
+          "Department of Botany, Government College Women University Sialkot, Sialkot, Pakistan",
+          "Department of Botany, Government College Women University, Sialkot, 51310, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b09aedb40f20",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, Tianjin University, Tianjin 300072, PR China",
+          "Department of Chemistry, School of Science, University of Management and Technology, Lahore 54770, Pakistan",
+          "Department of Chemistry, School of Science, University of Management and Technology, Lahore 54770, Pakistan; Department of Chemistry, School of Science, Tianjin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecf50544d72c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dedd6c0b26d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I78978612",
+        "institution_name": "Yangzhou University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Applied Molecular Biology and Biomedicine Lab, Department of Zoology, University of Narowal, Narowal, Pakistan",
+          "College of Animal Science and Technology Yangzhou University Yangzhou Jiangsu People's Republic of China",
+          "Department of Entomology The University of Haripur Haripur Khyber Pakhtunkhwa Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c34d779a5ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I126520041",
+        "institution_name": "University of Science and Technology of China",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS-Key Laboratory of Crust-Mantle Materials and the Environments, School of Earth and Space Sciences, University of Science and Technology of China, Hefei 2300",
+          "CAS-Key Laboratory of Crust-Mantle Materials and the Environments, School of Earth and Space Sciences, University of Science and Technology of China, Hefei, 230",
+          "Department of Soil and Environmental Sciences, Muhammad Nawaz Shareef University of Agriculture, Multan 60000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aed531f4b4c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Hydrogen Technologies and Carbon Management King Fahd University of Petroleum & Minerals Dhahran Saudi Arabia",
+          "Department of Chemistry and Chemical Engineering Syed Babar Ali School of Science and Engineering Lahore University of Management Sciences Lahore Pakistan",
+          "Department of Materials Science and Engineering King Fahd University of Petroleum & Minerals Dhahran Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e2bdee32430",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Engineering and Technology Peshawar, 25120 Pakistan",
+          "Department of Civil Engineering, University of Engineering and Technology, Peshawar 25120, Pakistan",
+          "Pakistan Council for Scientific and Industrial Research, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be29bd5f4e59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus 22060, Pakistan",
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus, 22060, Pakistan",
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus, Abbottabad, 22060, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31879a36e7d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department Environmental & Energy Engineering, Yonsei University, Wonju, 26493, South Korea",
+          "Department of Environmental Science and Engineering, Government College University, Faisalabad, Pakistan",
+          "Department of Environmental Science, Government College University Faisalabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b21ee925cc92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, College of Sciences, University of Sharjah, Sharjah 27272, United Arab Emirates",
+          "Department of Biotechnology, Lahore College for Women University, Lahore, Pakistan",
+          "Dr. Muhammad Ajmal Khan Institute of Sustainable Halophyte Utilization, University of Karachi, Karachi, 75270, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b1fbbc3e692",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a3b7e6a2eb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Energy and Environment Engineering, Dawood University of Engineering and Technology, Karachi 74800, Pakistan",
+          "Key Laboratory of Pollution Process and Environmental Criteria, Ministry of Education, College of Environmental Science and Engineering, Nankai University, Tian"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-327b24e0d9b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department, University of Alberta, Edmonton, Canada",
+          "Department of Agricultural, Food and Nutritional Science, 4-10 Agriculture /Forestry Centre, University of Alberta, Edmonton, Alberta T6G 2P5, Canada",
+          "Department of Agricultural, Food and Nutritional Science, 4-10 Agriculture /Forestry Centre, University of Alberta, Edmonton, Alberta, T6G 2P5, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4b9e575b519",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Faculty of Biological Sciences, Quaid-I-Azam University, Islamabad, 45320, Pakistan",
+          "Department of Environmental Sciences, Shaheed Benazir Bhutto University Sheringal, Sheringal, Pakistan",
+          "School of Biological Sciences, The University of Western Australia, Perth, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f3c8d4fec90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Indian River Research and Education Center, Horticultural Sciences Department, Institute of Food and Agricultural Sciences, University of Florida, Fort Pierce,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9df425b71587",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Energy Science, Department of Mechanical Engineering, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Chemistry, Faculty of Science, Balochistan University of Information Technology, Engineering and Management Sciences, Quetta, Pakistan",
+          "Department of Chemistry, Faculty of Science, Universiti Malaya, 50603 Kuala Lumpur, Malaysia; Department of Chemistry, Faculty of Science, Balochistan Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71c8348639ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210128533",
+        "institution_name": "State Key Joint Laboratory of Environment Simulation and Pollution Control",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, Pakistan",
+          "Department of Environmental Sciences, University of Peshawar, Peshawar, 25120 Pakistan",
+          "State Key Joint Laboratory of Environment Simulation and Pollution Control, School of Environment, Beijing Normal University, Beijing 100875, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9580b483a9dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210153869",
+        "institution_name": "Huai'an University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Sciences, University of Peshawar, 25120, Pakistan",
+          "Key Laboratory for Palygorskite Science and Applied Technology of Jiangsu Province, National & Local Joint Engineering Research Center for Mineral Salt Deep Uti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37fed1f30907",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I119454577",
+        "institution_name": "Nanjing Agricultural University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Reproduction, Sindh Agriculture University, Tandojam, 70050, Pakistan",
+          "MOE Joint International Research, College of Veterinary Medicine, Nanjing Agricultural University, Kunming, 210095, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f5321593d3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Department of Food Science, Faculty of Food Science and Technology, University Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Faculty of Health Sciences, Shinawatra University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5efeaab6c10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China",
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China;",
+          "CIFOR-ICRAF China Country Program, World Agroforestry Centre, Kunming 650201, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e3f4443b545",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "African Centre of Competencies in Enhanced Nanosciences & Nanotechnologies for SDGs (ACCENTS), University of South Africa, 1 Preller Street, P.O. Box 392, Muckl",
+          "Department of Biosciences, COMSATS University Islamabad, Islamabad, 45550, Pakistan",
+          "Department of Biosciences, COMSATS University Islamabad, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44639d8dee4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Quaid-i-Azam University, Islamabad, Pakistan",
+          "Department of civil and environmental engineering, Duke University, Durham, NC, USA",
+          "Duke Marine Laboratory, Nicholas School of the Environment, Duke University, Beaufort, NC 28516, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c1396f3bce3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b66df481b847",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, Information Technology University (ITU) of the Punjab, Lahore, Pakistan",
+          "Division of Information and Computing Technology, College of Science and Engineering, Hamad Bin Khalifa University, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad62fe08a258",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I63525965",
+        "institution_name": "Western Sydney University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Plant Sciences, Quaid-i-Azam University, Islamabad, 45320, Pakistan",
+          "School of Science, Western Sydney University, Penrith, 2751, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a3bd15715bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry COMSATS University Islamabad Islamabad Pakistan",
+          "Department of Chemistry University of Poonch Rawalakot Rawalakot Azad Jammu and Kashmir Pakistan",
+          "Department of Chemistry, COMSATS University Islamabad, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9af0e7a68a4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Agronomy, Northwest A&F University, Yangling, Shaanxi, China",
+          "College of Natural Resources and Environment, Northwest Agriculture and Forestry University, Yangling 712100, PR China",
+          "College of Tropical Crops, Hainan University, Haikou, Hainan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6327c696087",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I96916377",
+        "institution_name": "Walailak University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Government College University, Faisalabad, Punjab, Pakistan",
+          "School of Agricultural Technology and Food Industry, Walailak University, Nakhon Si Thammarat, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18626eba9fa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile and Apparel Science, School of Design and Textiles University of Management and technology, C-II, Johar town, Lahore 54000, Pakistan",
+          "Food Sciences Research Institute, National Agricultural Research Centre, Islamabad 44000, Pakistan",
+          "Key Laboratory of Eco-Textiles, Ministry of Education, College of Textile and Clothing, Jiangnan University, Wuxi 214122, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-087001f39e1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, National Textile University, Faisalabad, 37610, Pakistan",
+          "Department of Textile Engineering, National Textile University, Pakistan",
+          "School of Design, University of Leeds, Leeds, LS2 9JT, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ddad0a1204a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Innovative Construction Materials, Department of Civil Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Th",
+          "Department of Civil Engineering, COMSATS University Islamabad, Wah Campus, 47040, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccc2506594e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fde59ebfd18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I204823248",
+        "institution_name": "Huazhong Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Plant Science & Technology, Huazhong Agricultural University, Wuhan, 430070, China",
+          "Department of Agronomy, University of Agriculture, Faisalabad, 38000, Pakistan",
+          "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops, College of Horticulture and Forestry Sciences, Huazhong Agricultural Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4268cab88b9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Sustainable Development Study Center, Government College University, Katchery Rd, Lahore, 54000, Pakistan",
+          "University College London, London, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04e4e7cf7726",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I55021457",
+        "institution_name": "World Agroforestry Centre",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China",
+          "CAS Key Laboratory for Plant Diversity and Biogeography of East Asia, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, Yunnan, China;",
+          "CIFOR-ICRAF China Country Program, World Agroforestry Centre, Kunming 650201, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f46ee6af4ca7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan",
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan; Sustainable Process Integration Laborato",
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, Lahore, Punjab, 54000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bef5bf77aea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute and School of Environment and Science, Griffith University, Nathan, QLD, 4111, Australia; Department of Botany, Government College W",
+          "Australian Rivers Institute and School of Environment and Science, Griﬃth University, Nathan, QLD 4111, Australian; Department of Botany, Government College Wom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23e90c9a0eb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering & Technology, Faculty of Engineering & Technology, University of Lahore, Pakistan",
+          "Department of Environmental Engineering, Faculty of Engineering, University Diponegoro, Indonesia",
+          "Department of Environmental Engineering, Universitas Diponegoro, Semarang, 50275, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55c1cdb40e80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I146399215",
+        "institution_name": "University of Tsukuba",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Bioindustrial Sciences, Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba, Ibaraki, 305-8572, Japan",
+          "Bioindustrial Sciences, Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba, Ibaraki, 305-8572, Japan; Department of Microbiology",
+          "Department of Microbiology, Faculty of Biological Sciences, Quaid-I-Azam University, Islamabad, 45320, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9560956dc3c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I168635309",
+        "institution_name": "University of Calgary",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "ECO Science Foundation, Islamabad, Pakistan",
+          "University of Calgary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87e889c29b99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Ecological Dynamics in a Novel Biosphere (ECONOVO), Department of Biology, Aarhus University, Ny Munkegade 114, DK-8000, Aarhus C, Denmark",
+          "Department of Plant Sciences, Quaid-i-Azam University, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b1496fadf32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I20616075",
+        "institution_name": "Qinghai Normal University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Molecular Biology and Biotechnology, The University of Lahore, Lahore 54000, Pakistan",
+          "Laboratory of Biodiversity Formation Mechanism and Comprehensive Utilization of the Qinghai-Tibet Plateau in Qinghai Province, Qinghai Normal University, Xining",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems, College of Ecology, Lanzhou University, Lanzhou 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e278f5567f94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Basic Science Department, Preparatory Year, University of Ha'il, 1560, Hail, KSA",
+          "Department of Physics, Hazara University, Mansehra Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-562f9ff580e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210089584",
+        "institution_name": "Institute of Hydrobiology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Conservation Sciences, University of Swat, Khyber Pakhtunkhwa, 19120, Pakistan",
+          "State Key Laboratory of Lake and Watershed Science for Water Security, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan 430072, China; Department o",
+          "State Key Laboratory of Lake and Watershed Science for Water Security, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan, 430072, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f08af329fb39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210119653",
+        "institution_name": "Institute of Urban Environment",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Institute of Urban Environment, Chinese Academy of Sciences, 1799 Jimei Road, Xiamen 361021, China",
+          "Department of Chemical Engineering, Faculty of Mechanical, Chemical and Industrial Engineering, University of Engineering and Technology, Peshawar 25120, Pakist",
+          "Institute of Soil and Environmental Science Pir Mehr Ali Shah Arid Agriculture University Rawalpindi 46300 Punjab Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b6961ed9343",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405258769",
+        "institution_name": "Yonsei University Mirae Campus",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department Environmental & Energy Engineering, Yonsei University, Wonju, 26493, South Korea",
+          "Department of Environmental Science and Engineering, Government College University, Faisalabad, Pakistan",
+          "Department of Environmental Science, Government College University, Faisalabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fc9587b9d40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Bioproducts, Sciences and Engineering Laboratory, Washington State University Tricities. Biological Systems Engineering, Washington State University, United Sta",
+          "Department of Civil Engineering, University of Engineering and Technology, Taxila 47050, Pakistan",
+          "Department of Civil and Environmental Engineering, Washington State University, Pullman, WA 99163, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-592a1acf0ac2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I848706",
+        "institution_name": "Sungkyunkwan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Energy & Environment Engineering, Dawood University of Engineering & Technology, Karachi, Sindh, Pakistan",
+          "Department of Global Smart City, Sungkyunkwan University, Suwon-Si, Republic of Korea",
+          "Department of Global Smart City, Sungkyunkwan University, Suwon-si, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36c9cb29ce4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I137996928",
+        "institution_name": "Selçuk University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science and Plant Nutrition, University of Selcuk. Kampus, Konya, Turkey",
+          "Faculty of Biological Sciences, Department of Plant Sciences, Quaid-I-Azam University, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f907713fdc07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I141596103",
+        "institution_name": "University of Lisbon",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "3 Department of Environmental Sciences, Forman Christian College (A Chartered University), Ferozepur Road, Lahore, 54600 Pakistan",
+          "4 School of Social Sciences and Humanities, NOVA University of Lisbon, Av. de Berna, 26 C, Lisbon, 1069-061 Portugal",
+          "Department of Environmental Sciences, Forman Christian College (A Chartered University), Lahore, 54600, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0954396e8019",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, 20 Cornwall Street, Woolloongabba, QLD, 4102, Australia; College of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d97e077bd241",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Karadeniz Technical University, Trabzon 61080, Turkey",
+          "Department of Microbiology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan",
+          "Department of Zoology, The University of Azad Jammu and Kashmir, Muzaffarabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6917af243f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Sciences and Engineering (IESE), School of Civil and Environmental Engineering (SCEE), National University of Sciences and Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fee2116267f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I29894533",
+        "institution_name": "Charles Darwin University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "a Centre of Excellence in Water Resources Engineering, University of Engineering and Technology, Lahore 54890, Pakistan",
+          "b College of Engineering and Science, Victoria University, Melbourne, VIC 8001, Australia",
+          "c College of Engineering, IT and Environment, Charles Darwin University, Darwin, NT 0810, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90be6396084a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I3124059619",
+        "institution_name": "China University of Geosciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "China University of Geosciences, Wuhan, PR China",
+          "University of Agriculture Faisalabad, Faisalabad, Pakistan",
+          "University of Sargodha, Sargodha, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a748b6242431",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Conservation Sciences , University of Swat , Swat , Pakistan",
+          "State Key Laboratory of Urban and Regional Ecology, Research Center for Eco-Environmental Sciences , Chinese Academy of Sciences , Beijing , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e192a4439080",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405265380",
+        "institution_name": "Institute of Food and Agricultural Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Indian River Research and Education Center, Horticultural Sciences Department, Institute of Food and Agricultural Sciences, University of Florida, Fort Pierce,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-362b1c23e7e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405288260",
+        "institution_name": "Australian Rivers Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute and School of Environment and Science, Griffith University, Nathan, QLD, 4111, Australia; Department of Botany, Government College W",
+          "Australian Rivers Institute and School of Environment and Science, Griﬃth University, Nathan, QLD 4111, Australian; Department of Botany, Government College Wom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5a528bb9a49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I1328775524",
+        "institution_name": "Zhejiang Sci-Tech University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Life Sciences and Medicine, Zhejiang Sci-Tech University, Hangzhou, 310018, China",
+          "Department of Plant Sciences, Faculty of Biological Sciences, Quaid-I-Azam University, Islamabad, 45320, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf1acd5d4a3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I140221134",
+        "institution_name": "Anhui Agricultural University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Food and Nutrition, Anhui Agricultural University, Hefei 230036, China",
+          "Human Nutrition and Dietetics, School of Food and Agricultural Sciences, University of Management and Technology, Lahore, Pakistan",
+          "School of Food and Biological Engineering, Jiangsu University, Zhenjiang, Jiangsu 212013, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7a3ddc28648",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Crop and Soil Sciences, University of Georgia, Griffin, GA, 30223, USA",
+          "Department of Plant Sciences, Quaid-i-Azam University, Islamabad, 45320, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0dfd7a72219",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I169333911",
+        "institution_name": "Gdańsk University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Gdansk University of Technology, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3425357cfb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I177156846",
+        "institution_name": "South Dakota State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Biosystems Engineering, South Dakota State University, Brookings, SD 57007, USA",
+          "Department of Agricultural and Biosystems Engineering, South Dakota State University, Brookings, SD 57007, USA; Institute of Environmental Sciences and Engineer",
+          "Institute of Environmental Sciences and Engineering National University of Sciences and Technology, Islamabad 44000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3613ad62dbac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I177477856",
+        "institution_name": "Politecnico di Torino",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Polytechnic University of Turin (Politecnico di Torino), Italy",
+          "Tunneling Institute of Pakistan, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aaadd7b3d2ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I200606013",
+        "institution_name": "Daffodil International University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Daffodil International University (DIU), Daffodil Smart City, Birulia 1216, Dhaka, Bangladesh",
+          "Department of Textile Engineering, Daffodil International University (DIU), Daffodil Smart City, Birulia, Dhaka 1216, Bangladesh",
+          "Department of Textile and Apparel Science, University of Management and Technology, Lahore 54770, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9e6a8422484",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology , Topi , Pakistan",
+          "Department of Civil Engineering, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology, Topi, Pakistan",
+          "HDepartment of Agronomy, Faculty of Agriculture and Environment, The Islamia University of Bahawalpur, Bahawalpur, Punjab 63100, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f54e52b35372",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "School of Environment, Resources and Development, Asian Institute of Technology, Pathumthani 12120, Thailand",
+          "Sri Lanka , Pakistan , and Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba656164a82b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210126119",
+        "institution_name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental science, Quaid-i-Azam University, Islamabad, Pakistan",
+          "LEESU - Laboratoire Eau Environnement et Systèmes Urbains (6-8 avenue Blaise Pascal, Cité Descartes, Champs sur Marne77 455 Marne-La-Vallée Cedex 2 - France)",
+          "Laboratoire Eau Environnement et Systèmes Urbains"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-290c4ce63700",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210152154",
+        "institution_name": "State Key Laboratory of Food Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Food Sciences Research Institute, National Agricultural Research Centre, Islamabad 44000, Pakistan",
+          "National Agricultural Research Centre, 44000, Islamabad, Pakistan",
+          "The Key Laboratory of Food Science and Technology, School of Food Science and Technology, Jiangnan University, Wuxi 214122, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6823a26cc29c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210160793",
+        "institution_name": "Institute of Geographic Sciences and Natural Resources Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cea1f4b58675",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405270833",
+        "institution_name": "State Key Laboratory of Marine Resource Utilization in South China Sea",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Ecology and Environment, Laboratory of Agro-Forestry Environmental Processes and Ecological Regulation of Hainan Province, Center for Eco-Environment",
+          "Department of Environmental Sciences, University of Peshawar, Khyber Pakhtunkhwa, Peshawar 25120, Pakistan",
+          "Department of Environmental Sciences, University of Peshawar, Khyber Pakhtunkhwa, Peshawar, 25120, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2664e36e1be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I44675526",
+        "institution_name": "Shanghai Ocean University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Fisheries & Aquaculture Lab, Department of Zoology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan",
+          "Fisheries & Aquaculture Lab, Department of Zoology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan; International Research C",
+          "International Research Center for Marine Biosciences, Ministry of Science and Technology, Shanghai Ocean University, Shanghai, 201306, China; Marine Biomedical"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-109ff54e9bc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I49595703",
+        "institution_name": "Ethiopian Institute of Agricultural Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f735a73ac477",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Abdul Wali Khan University Mardan, Mardan 23200, Pakistan",
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan",
+          "Department of Mathematics and Statistics, Riphah International University, I-14, Islamabad, 44000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82960ca3c82c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I57328836",
+        "institution_name": "North Dakota State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Civil, Construction and Environmental Engineering, North Dakota State University, Fargo, ND, 58102, USA",
+          "Department of Chemistry, School of Science, University of Management and Technology, Lahore 54770, Pakistan",
+          "Department of Chemistry, School of Science, University of Management and Technology, Lahore, 54770, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a949e75be981",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I9842412",
+        "institution_name": "Nanjing University of Aeronautics and Astronautics",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Economics and Management, Nanjing University of Aeronautics and Astronautics, Nanjing, 211106, Jiangsu, People’s Republic of China",
+          "Department of Economics, Government Postgraduate College Kot Sultan, Kot Sultan, Layyah, 31650, Pakistan",
+          "School of Economics, Bahauddin Zakariya University Multan, Multan, 60800, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdbff314fa14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I113940042",
+        "institution_name": "Shanghai University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Government College Women University Sialkot, Sialkot, Pakistan",
+          "Departmental of Environmental Science and Engineering, College of Environmental and Chemical Engineering, Shanghai University, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fb8488f3bb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I125839683",
+        "institution_name": "Beijing Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, Mohi-ud-Din Islamic University, Nerian Sharif, Azad, Jammu and Kashmir, 12010, Pakistan",
+          "School of Mathematics and Statistics, Beijing Institute of Technology, Beijing, 100081, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4aaa9e0b1114",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I132735039",
+        "institution_name": "University of Debrecen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, Pakistan",
+          "Department of Botany, University of Debrecen, Egyetem tér 1, 4032, Debrecen, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd95fea4b24a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I136806742",
+        "institution_name": "Azerbaijan State Oil and Industry University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture and Environment, The Islamia University of Bahawalpur, Bahawalpur, Pakistan",
+          "National Research Center of Intercropping The Islamia University of Bahawalpur Bahawalpur Pakistan",
+          "Sustainable Development Research Center Azerbaijan State Oil and Industry University Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47c04717a70c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I137902535",
+        "institution_name": "North Carolina State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "School of Engineering and Technology National Textile University Faisalabad Pakistan",
+          "Wilson College of Textiles North Carolina State University Raleigh North Carolina USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b9f04b9945e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I152031979",
+        "institution_name": "Nanjing Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Jiangsu Key Laboratory for Biodiversity and Biotechnology, College of Life Sciences, Nanjing Normal University, Nanjing, China",
+          "Punjab Wildlife and Parks Department, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efb9523a1195",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I161371597",
+        "institution_name": "Universiti of Malaysia Sabah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "HEJ Research Institute of Chemistry, International Center for Chemical and Biological Sciences, University of Karachi, Karachi, Pakistan",
+          "Industrial Chemistry Programme, Faculty of Science and Technology, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia",
+          "Sonophotochemistry Research Group, Faculty of Science and Technology, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-506b74f3b0cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I162720556",
+        "institution_name": "Karadeniz Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Karadeniz Technical University, Trabzon 61080, Turkey",
+          "Department of Microbiology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan",
+          "Division of Biotechnology, Department of Chemistry, Faculty of Engineering (LTH), Lund University, P.O. Box 124, SE-22100 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a20fdaa89576",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I177969490",
+        "institution_name": "University of Southern Denmark",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fc79c66cf2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Mehran University of Engineering and Technology, Jamshoro, Sindh, Pakistan",
+          "Key Laboratory of Textile Industry for Biomedical Textile Materials and Technology, Donghua University, Shanghai 201620, China",
+          "Key Laboratory of Textile Science & Technology, Ministry of Education, College of Textiles, Donghua University, Shanghai 201620, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-260eecb27ce2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I181635417",
+        "institution_name": "Shinawatra University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Faculty of Health Sciences, Shinawatra University, Pathum Thani, Thailand",
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2825aa2d826",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I200332995",
+        "institution_name": "TU Dortmund University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical, Polymer, and Composite Materials Engineering, University of Engineering and Technology (UET), Lahore 39161, Pakistan",
+          "Laboratory of Industrial Chemistry, Department of Biochemical and Chemical Engineering, TU Dortmund University, Emil-Figge-Straße 66, 44227 Dortmund, Germany",
+          "Laboratory of Industrial Chemistry, Department of Biochemical and Chemical Engineering, TU Dortmund University, Emil-Figge-Straße 66, Dortmund 44227, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcce4fc1e3bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I22046295",
+        "institution_name": "Inner Mongolia Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, University of Agriculture-38040, Faisalabad, Pakistan",
+          "School of Chemistry and Chemical Engineering, Inner Mongolia Normal University, Hohhot 010018, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a53e89c344f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I31762744",
+        "institution_name": "University of Gastronomic Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, COMSATS University Islamabad, Abbottabad Campus, 22060, Pakistan",
+          "Department of Environmental Sciences, COMSATS University Islamabad, Abbottabad Campus, 22060, Pakistan; University of Gastronomic Sciences, Piazza Vittorio Eman",
+          "University of Gastronomic Sciences, Piazza Vittorio Emanuele II, 9, 12042 Pollenzo, CN, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc26279dcf57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I37574244",
+        "institution_name": "Sichuan Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Animal Science and Technology, Sichuan Agricultural University, Chengdu, Sichuan 611130, China",
+          "College of Animal Science and Technology, Sichuan Agricultural University, Chengdu, Sichuan 611130, China; Department of Zoology, The Islamia University of Baha",
+          "Department of Zoology, The Islamia University of Bahawalpur Pakistan, Punjab 63100, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd209dc76018",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I41461413",
+        "institution_name": "Universiti Malaysia Sarawak",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Basic & Applied Chemistry, Faculty of Science and Technology, University of Central Punjab, Lahore, 54000, Pakistan",
+          "Faculty of Resource Science and Technology, Universiti Malaysia Sarawak, Kota Samarahan, Sarawak, 94300, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f9cbccfcee7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I41725924",
+        "institution_name": "Muroran Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Course of Chemical and Biological Engineering, Muroran Institute of Technology, Hokkaido 050-8585, Japan",
+          "Department of Zoology Government College University Faisalabad , Faisalabad , Punjab 38000 , Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d970e9343d82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210133325",
+        "institution_name": "Institute of Process Engineering",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Green Process and Engineering, State Key Laboratory of Biochemical Engineering, Institute of Process Engineering, Chinese Academy of Scien",
+          "College of Chemical Engineering, University of Chinese Academy of Sciences, Beijing, China",
+          "Department of Chemical Engineering, Wah Engineering College, University of Wah, Wah Cantt, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47983ff6acb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210149494",
+        "institution_name": "Institute of Animal Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa1a54670ec6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institutue of Soil and Environmental Science, University of Agriculture, Faisalabad, Pakistan",
+          "O'Neill School of Public and Environmental Affairs, Indiana University, Bloomington, IN, United States",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, National Engineering Laboratory of Lake Pollution Control and Ecological Restoration, State"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25e3ee6ac3b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4391767711",
+        "institution_name": "State Key Laboratory of Animal Nutrition",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b26919839521",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405286352",
+        "institution_name": "Arid Land Research Center, Tottori University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Arid Land Research Center Tottori University, Hamasaka cho, Tottori, 680-0001, Japan",
+          "Arid Land Research Center, Tottori University, Tottori city Japan 680-0001",
+          "COMSATS Institute of Information Technology, Abbottabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f10830a8ef25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4588055",
+        "institution_name": "Tottori University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Arid Land Research Center Tottori University, Hamasaka cho, Tottori, 680-0001, Japan",
+          "Arid Land Research Center, Tottori University, Tottori city Japan 680-0001",
+          "COMSATS Institute of Information Technology, Abbottabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbc6763c321e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I51622183",
+        "institution_name": "Shaanxi University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Soil and Environmental Sciences, University of Poonch, Rawalakot, 12350, Pakistan",
+          "School of Environmental Science and Engineering, Shaanxi University of Science and Technology, Xi’an, 710021, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46ce7cacf5ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I60559429",
+        "institution_name": "Nazarbayev University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus, Abbottabad 22060, Pakistan",
+          "Department of Civil and Environmental Engineering, School of Engineering and Digital Sciences, Nazarbayev University, Nur-Sultan 010000, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef2a022672da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, NED University of Engineering and Technology, Main Campus, Karachi 75270, Sindh, Pakistan",
+          "Thin-Film Lab, Advanced Materials and Sustainable Environment (AMSE) Group, NED University of Engineering and Technology, Main Campus, Karachi 75270, Sindh, Pak",
+          "Wood Materials Science Group, Holzforschungs Munchen (HFM), Technical University of Munich (TUM), Winzererstrasse 45, DE-80797 Munich, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18988b28e899",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I71270174",
+        "institution_name": "Victoria University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "a Centre of Excellence in Water Resources Engineering, University of Engineering and Technology, Lahore 54890, Pakistan",
+          "b College of Engineering and Science, Victoria University, Melbourne, VIC 8001, Australia",
+          "c College of Engineering, IT and Environment, Charles Darwin University, Darwin, NT 0810, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4b9f4555281",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I80606768",
+        "institution_name": "Universidad de Extremadura",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Riphah International University, Lahore, Pakistan",
+          "University of Extremadura, Badajoz, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ce09da7d4aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I83558840",
+        "institution_name": "Universidade Nova de Lisboa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "3 Department of Environmental Sciences, Forman Christian College (A Chartered University), Ferozepur Road, Lahore, 54600 Pakistan",
+          "4 School of Social Sciences and Humanities, NOVA University of Lisbon, Av. de Berna, 26 C, Lisbon, 1069-061 Portugal",
+          "Department of Environmental Sciences, Forman Christian College (A Chartered University), Lahore, 54600, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-290270fef7a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Plant Sciences, University of California Davis, Davis, CA, USA",
+          "Institute of Soil and Environmental Sciences, University of Agriculture, Faisalabad, 38040, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc433fb9759e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I87673952",
+        "institution_name": "Erciyes University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Government College University Faisalabad, Pakistan; Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Erciyes Univer",
+          "Department of Botany, Government College University, Faisalabad, Pakistan",
+          "Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Erciyes University, Kayseri, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2867d74902d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I87780372",
+        "institution_name": "Chongqing Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Lahore College for Women University, Lahore, Pakistan",
+          "School of Public Health, Chongqing Medical University, Chongqing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ef523df64e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "AAU Energy, Aalborg University, Aalborg 9220, Denmark; Department of Chemical and Polymer Engineering, University of Engineering and Technology, Faisalabad Camp",
+          "Department of Chemical and Polymer Engineering, University of Engineering and Technology, Faisalabad Campus, Lahore, Pakistan",
+          "Department of Energy, Aalborg University, Pontoppidanstræde 111, 9220, Aalborg Øst, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93c56710fe66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd37078d62f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I114972647",
+        "institution_name": "University of Jordan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "School of Agriculture, The University of Jordan, Amman, Jordan",
+          "University of Lahore, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ada658c2044",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I118574687",
+        "institution_name": "University of Miyazaki",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Aquaculture, University of Veterinary and Animal Sciences, Lahore, Pakistan",
+          "Faculty of Agriculture, University of Miyazaki, Miyazaki, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee3bf8ae01c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I119664326",
+        "institution_name": "University of Wolverhampton",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Virtual University of Pakistan, Lahore 54000, Pakistan",
+          "School of Sciences, Faculty of Science and Engineering, University of Wolverhampton, Wolverhampton WV1 1LY, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c20af8bc03c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Comparative Biomedical Sciences, School of Veterinary Medicine, Louisiana State University, Skip Bertman Drive, Baton Rouge, LA 70803, USA",
+          "Department of Pharmacology and Toxicology, Faculty of Bio-Sciences, Cholistan University of Veterinary and Animal Sciences, Bahawalpur 63100, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87daa9282acd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "NUST Institute of Civil Engineering (NICE), School of Civil and Environmental Engineering (SCEE), National University of Sciences and Technology (NUST), Islamab",
+          "School of Chemical and Biomaterial Engineering, University of Sydney, Camperdown, Australia",
+          "School of Chemical and Biomaterial Engineering, University of Sydney, Camperdown, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba23e840cb2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I130438778",
+        "institution_name": "Memorial University of Newfoundland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "National Microbial Culture Collection of Pakistan (NCCP), Land Resources Research Institute (LRRI), National Agriculture Research Center (NARC), Islamabad, 4550",
+          "School of Science and the Environment, Memorial University of Newfoundland and Labrador, Corner Brook, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65f7b31f1d23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I1312222531",
+        "institution_name": "Agricultural Research Service",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Crop Production Sciences, The University of Agriculture Peshawar, Pakistan",
+          "Department of Agronomy, Faculty of Crop Production Sciences, The University of Agriculture Peshawar, Pakistan; Plant Science Research Unit, USDA-ARS, Raleigh, N",
+          "Plant Science Research Unit, USDA-ARS, Raleigh, NC, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1024203157a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I1340728805",
+        "institution_name": "Ifo Institute for Economic Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Lahore School of Economics, Punjab, Pakistan",
+          "ifo Institute – Leibniz Institute for Economic Research at the University of Munich, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe0c1f2be47d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Fisheries, Southwest University, Chongqing, 400715, China.Department of Zoology, Islamia University of Bahawalpur, Bahawalpur, Punjab, 63100, Pakista"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d50acf1d4a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I161346416",
+        "institution_name": "Jimei University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China",
+          "Department of Food Science and Technology, Faculty of Agriculture and Environment, The Islamia University of Bahawalpur, 63100, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c01f92916be5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I162290304",
+        "institution_name": "Scuola Superiore Sant'Anna",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Management, Sant’Anna School of Advanced Studies, Piazza Martiri della Libertà, 33, 56127, Pisa, Italy",
+          "Institute of Management, Sant’Anna School of Advanced Studies, Pisa, Italy",
+          "School of Mechanical and Manufacturing Engineering, National University of Sciences and Technology, Islamabad, 44000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69d4d3538776",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I177725633",
+        "institution_name": "Chinese University of Hong Kong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Plant Science and Biodiversity, University of Swat, Charbagh, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Genetics and Development, Columbia University Irving Medical Center, New York, NY, United States",
+          "School of Life Sciences & Center of Novel Biomaterials, The Chinese University of Hong Kong, Shatin, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dddab209fede",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I204824540",
+        "institution_name": "University of Wollongong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, NFC Institute of Engineering & Fertilizer Research (IE&FR), Faisalabad, 38090, Pakistan",
+          "School of Civil, Mining, Environmental and Architectural Engineering, University of Wollongong, Wollongong, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d24e535862f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Harbin Institute of Technology Shenzhen, China",
+          "University of Gujrat, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03380253ae06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I245364917",
+        "institution_name": "University of Białystok",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, 54000, Pakistan",
+          "Department of Water Ecology, Faculty of Biology, University of Bialystok, Ciołkowskiego 1J, 15-245, Białystok, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96c01d8bd0c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I24881138",
+        "institution_name": "Cracow University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad, 22060, Pakistan",
+          "Faculty of Civil Engineering, Cracow University of Technology, 24 Warszawska Str., 31-155, Cracow, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1077c2933416",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I2799503643",
+        "institution_name": "Columbia University Irving Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Center for Plant Science and Biodiversity, University of Swat, Charbagh, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Genetics and Development, Columbia University Irving Medical Center, New York, NY, United States",
+          "School of Life Sciences & Center of Novel Biomaterials, The Chinese University of Hong Kong, Shatin, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18244596c5a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I300940544",
+        "institution_name": "University of Technology Bahrain",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Technology Bahrain, Salmabad, Bahrain",
+          "Department of Chemical Engineering, Faculty of Mechanical, Chemical and Industrial Engineering, University of Engineering and Technology, Peshawar, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37136bb7831d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I3129293551",
+        "institution_name": "Tarim University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Life Science and Technology, Tarim University, Alar, 843300, Xinjiang, China",
+          "Postharvest Research and Training Centre, Institute of Horticultural Sciences, University of Agriculture, Faisalabad, 38040, Punjab, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76edf00b126c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I32399674",
+        "institution_name": "Shenyang Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, University of Agriculture, 38040, Faisalabad, Pakistan",
+          "Institute of Catalysis for Energy and Environment, College of Chemistry and Chemical Engineering, Shenyang Normal University, Shenyang, 110034, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07b6bc87b9e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I337868014",
+        "institution_name": "Klaipėda University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Karachi, Main University Road, Karachi, Sindh, 75270, Pakistan",
+          "Department of Engineering, Faculty of Marine Technologies and Natural Sciences, Klaipeda University, Bijūnų str. 17, Klaipėda, Klaipėdos m. sav, 91225, Lithuani"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af7f9e0b9b4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany",
+          "National University of Sciences and Technology, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc557c1789eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I40542001",
+        "institution_name": "University of Ulsan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Ulsan, Ulsan 680817, South Korea",
+          "Institute of Environmental Sciences and Engineering, School of Civil and Environmental Engineering, National University of Sciences and Technology, Islamabad 44"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51cc9da17d94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I40689657",
+        "institution_name": "National Formosa University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Computer-Aided Engineering, National Formosa University 3 , Yunlin, Taiwan",
+          "School of Mechanical and Manufacturing Engineering, National University of Sciences and Technology 1 , H-12 Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bd04310265f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-245e7a295339",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210092888",
+        "institution_name": "Changchun Institute of Applied Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Science (ICS), Bahauddin Zakaria University, Multan 60800, Pakistan",
+          "State Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun 130022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5861756ccbcc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210100923",
+        "institution_name": "Munster Technological University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Munster Technological University, Bishopstown, Cork, Ireland",
+          "NUST Institute of Civil Engineering, School of Civil and Environmental Engineering, National University of Sciences and Technology (NUST), Sector H-12, Islamaba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea028c173421",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210114929",
+        "institution_name": "Aga Khan Development Network",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Aga Khan Development Network, Geneva, Switzerland",
+          "Department of Community Health Sciences, The Aga Khan University, Karachi, Sindh, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a90beb8eba1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210117337",
+        "institution_name": "Neijiang Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Biofuel lab, Department of Plant sciences, Quaid-i-Azam University, Islamabad, Pakistan",
+          "College of life science, Neijiang Normal University, Neijiang 641000, Sichuan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfa15c006b4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210119109",
+        "institution_name": "Indiana University Bloomington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institutue of Soil and Environmental Science, University of Agriculture, Faisalabad, Pakistan",
+          "O'Neill School of Public and Environmental Affairs, Indiana University, Bloomington, IN, United States",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, National Engineering Laboratory of Lake Pollution Control and Ecological Restoration, State"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4786bc27f70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210124140",
+        "institution_name": "CAS Key Laboratory of Urban Pollutant Conversion",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Institute of Urban Environment, Chinese Academy of Sciences, 1799 Jimei Road, Xiamen 361021, China",
+          "Department of Chemical Engineering, Faculty of Mechanical, Chemical and Industrial Engineering, University of Engineering and Technology, Peshawar 25120, Pakist"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60777d010038",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210126939",
+        "institution_name": "ZheJiang Academy of Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, School of Food and Agricultural Sciences University of Management and Technology Lahore Punjab Province Pakistan",
+          "Food Science Institute Zhejiang Academy of Agricultural Sciences Hangzhou China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63ba74a39884",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210131125",
+        "institution_name": "Huanghuai University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, COMSATS University Islamabad, Abbottabad campus, Islamabad, 22060, Pakistan",
+          "School of Biotechnology and Food Engineering, Huanghuai University, Zhumadian, 463000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4e83594f7fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4210156258",
+        "institution_name": "Tata Consulting Engineers (Qatar)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering Aror University of Art, Architecture, Design and Heritage, Sukkur 65170, Sindh, Pakistan",
+          "G3 Engineering Consultants Pvt. Ltd. Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e44c045d71c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4387153223",
+        "institution_name": "State Key Laboratory of Urban and Regional Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Conservation Sciences , University of Swat , Swat , Pakistan",
+          "State Key Laboratory of Urban and Regional Ecology, Research Center for Eco-Environmental Sciences , Chinese Academy of Sciences , Beijing , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5540968513d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4391767790",
+        "institution_name": "State Key Laboratory of Ocean Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Engineering and Technology, Peshawar 25120, Pakistan",
+          "State Key Laboratory of Ocean Engineering, Shanghai Key Laboratory for Digital Maintenance of Buildings and Infrastructure, School of Naval Architecture, Ocean"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed46c7ea1081",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4391768190",
+        "institution_name": "State Key Laboratory of Electroanalytical Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Science (ICS), Bahauddin Zakaria University, Multan 60800, Pakistan",
+          "State Key Laboratory of Electroanalytical Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun 130022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea4eecf93970",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4394709116",
+        "institution_name": "UNSW Canberra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, NFC Institute of Engineering & Fertilizer Research (IE&FR), Faisalabad, 38090, Pakistan",
+          "School of Engineering and Technology, University of New South Wales, Canberra, 2600, ACT, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-529f095acf62",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405274820",
+        "institution_name": "Dia Nippon Engineering Consultants Co., Ltd. (Japan)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering Aror University of Art, Architecture, Design and Heritage, Sukkur 65170, Sindh, Pakistan",
+          "G3 Engineering Consultants Pvt. Ltd. Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95978ff98061",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405279369",
+        "institution_name": "Monarch Business School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Monarch Business School, Flurstrasse 1, PO Box 30, CH-6332, Hagendorn-Zug, Switzerland",
+          "Monarch Business School, Hagendorn-Zug, Switzerland",
+          "Shifa Tameer-E-Millat University, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cb7bd61aeea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4405292316",
+        "institution_name": "Queensland Alliance for Environmental Health Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, 20 Cornwall Street, Woolloongabba, QLD, 4102, Australia; College of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c8b96ca56ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I4577782",
+        "institution_name": "Technische Universität Berlin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Faculty III Process Sciences, Institute of Materials Science and Technology, Fachgebiet Keramische Werkstoffe, Technische Universität Berlin / Chair of Advanced",
+          "Interdisciplinary Research Centre in Biomedical Materials (IRCBM), COMSATS University Islamabad, Lahore Campus, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2869c8beed1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I51158804",
+        "institution_name": "Massey University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, COMSATS University Park Road Islamabad Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-611277d7f2d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "College of Food, Agricultural, and Environmental Sciences, The Ohio State University, 2120 Fyffe Rd, Columbus, OH, 43210, USA",
+          "Department of Agriculture, University of Swabi, Swabi, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37f2f05de633",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I592451",
+        "institution_name": "Indiana University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institutue of Soil and Environmental Science, University of Agriculture, Faisalabad, Pakistan",
+          "O'Neill School of Public and Environmental Affairs, Indiana University, Bloomington, IN, United States",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, National Engineering Laboratory of Lake Pollution Control and Ecological Restoration, State"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0db13e5bd16c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I62885914",
+        "institution_name": "Universidade Federal do Amazonas",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Faculty of Materials and Chemical Engineering, GIK Institute of Engineering Sciences and Technology, Topi, Swabi 23640, Pakistan",
+          "Programa de Pós-Graduação em Química (PPGQ), Universidade Federal Do Amazonas (UFAM), Manaus, AM, CEP: 69080-900, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de7b89dd6698",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I71422933",
+        "institution_name": "Sheffield Hallam University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Institute of Soil and Environmental Science, University of Agriculture, Faisalabad, 38040, Pakistan",
+          "Materials and Engineering Research Institute, Sheffield Hallam University, City Campus, Sheffield, South Yorkshire, S1 1WB, UK",
+          "University of Agriculture"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-285e08f124fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I75900474",
+        "institution_name": "Hubei University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Faculty of Biological Sciences, Quaid-I-Azam University, Islamabad, 45320, Pakistan",
+          "School of Life Sciences, Hubei University, Wuhan, 430026, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb0d6b6df089",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I82495205",
+        "institution_name": "University of Alabama in Huntsville",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Alabama in Huntsville, Huntsville, AL, United States",
+          "HEJ Research Institute of Chemistry, International Center for Chemical and Biological Sciences, University of Karachi, Karachi, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cedb2dc1c134",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Azad Jammu and Kashmir, Muzaffarabad 13100, AJK, Pakistan",
+          "School of Packaging, Michigan State University, 448 Wilson Road, East Lansing, Michigan 48824-1223, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b36cc85cc66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I8991828",
+        "institution_name": "Pukyong National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Pukyong National University, Busan 48513, Republic of Korea",
+          "Department of Chemical Engineering, Pukyong National University, Busan 48513, Republic of Korea; Gomal Centre of Pharmaceutical Sciences, Faculty of Pharmacy, G",
+          "Gomal Centre of Pharmaceutical Sciences, Faculty of Pharmacy, Gomal University, Dera Ismail Khan 29050, Khyber Pakhtunkhwa, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ca03d05f2cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I95634034",
+        "institution_name": "Gazi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Pakistan\"",
+          "author country PK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, National University of Science and Technology (NUST), Balochistan Campus, Pakistan",
+          "Faculty of Pharmacy, Analytical Chemistry Department, Gazi University, Ankara, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d287bdc941a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I930072361",
+        "institution_name": "Tun Hussein Onn University of Malaysia",
+        "works": 3,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6d74330491d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I312958679",
+        "institution_name": "National University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b0c494caf5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I222726646",
+        "institution_name": "Gazipur Agricultural University",
+        "works": 1,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d0ae7cace25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 1,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b14b20c4ce35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I32547653",
+        "institution_name": "University of South Asia",
+        "works": 1,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7fcf375e101",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I51452335",
+        "institution_name": "Panjab University",
+        "works": 1,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5a73cd6ab0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Pakistan?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 1,
+        "signals": [
+          "author country PK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

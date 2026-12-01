@@ -1,0 +1,438 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T13:55:49Z",
+  "region": "peru",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I271457894",
+      "name": "Universidad San Ignacio de Loyola",
+      "type": "education",
+      "works": 132,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03vgk3f90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I65285256",
+      "name": "Pontificia Universidad Católica del Perú",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00013q465",
+      "acronyms": [
+        "PUCP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I263512288",
+      "name": "Universidad Científica del Sur",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xr5we72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210148428",
+      "name": "Universidad Tecnológica del Perú",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0406pmf58",
+      "acronyms": [
+        "UTP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192513696",
+      "name": "National University of San Marcos",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006vs7897",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802656227",
+      "name": "Universidad César Vallejo",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0297axj39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I115253235",
+      "name": "Federico Villarreal National University",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015wdp703",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130590570",
+      "name": "Universidad Nacional de San Agustin de Arequipa",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01e9gfg41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165210",
+      "name": "Universidad Continental",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rcf8d17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1311157440",
+      "name": "Peruvian University of Applied Sciences",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047xrr705",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I197097402",
+      "name": "Universidad Peruana Cayetano Heredia",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03yczjf25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105401",
+      "name": "Instituto del Mar del Peru",
+      "type": "government",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gbk3827",
+      "acronyms": [
+        "IMARPE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I62520931",
+      "name": "National University of Engineering",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006v63s16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091554",
+      "name": "National University of Trujillo",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/001b4cb05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192703252",
+      "name": "Universidad de Lima",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01751w114",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I42923333",
+      "name": "Private University of the North",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05t6q2334",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79080234",
+      "name": "Universidad Nacional Agraria La Molina",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00vr49948",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132058",
+      "name": "Universidad Nacional de Piura",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/031vfrf75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210116357",
+      "name": "Catholic University of Santa María",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027ryxs60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3133295647",
+      "name": "National University Toribio Rodríguez de Mendoza",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0323wfn23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154828",
+      "name": "Universidad Autónoma del Perú",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dxn4584",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165745",
+      "name": "Universidad Nacional de Moquegua",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05v2asf50",
+      "acronyms": [
+        "UNAM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129917895",
+      "name": "Universidad Nacional del Callao",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01d03q474",
+      "acronyms": [
+        "UNAC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210120426",
+      "name": "Universidad Ricardo Palma",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mb17771",
+      "acronyms": [
+        "URP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104876",
+      "name": "Universidad de Ciencias y Humanidades",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dm2pd27",
+      "acronyms": [
+        "UCH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114822",
+      "name": "Universidad de Huánuco",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01fgscm92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153775",
+      "name": "Universidad Nacional de Cañete",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053drm788",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134868",
+      "name": "Universidad Nacional de Ucayali",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rp4gd98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132264",
+      "name": "Universidad Nacional del Santa",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03zmnt269",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210113942",
+      "name": "Universidad Nacional San Luis Gonzaga",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/028gydn91",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130994585",
+      "name": "Antenor Orrego Private University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03eek8g24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127410",
+      "name": "Universidad Nacional de San Martín",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02h7fsz12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210140760",
+      "name": "Universidad Peruana Unión",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/042gckq23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210166723",
+      "name": "Universidad Señor de Sipán",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p4rzq96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

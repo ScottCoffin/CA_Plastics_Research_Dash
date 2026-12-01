@@ -1,0 +1,23 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:56:17Z",
+  "region": "suriname",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 0,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 0,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": []
+}

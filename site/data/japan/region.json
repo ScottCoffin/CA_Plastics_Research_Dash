@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "japan",
+  "name": "Japan",
+  "iso": "JP",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 3653,
+    "first_year": 1962,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1103
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 54,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 31,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 52,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 47,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 33,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 56,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 41,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 59,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 60,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 48,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 51,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 43,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 59,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 53,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 76,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 75,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 158,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 222,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 285,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 360,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 449,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 532,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 536,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 1481
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 513
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 123
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 94
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 77
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 50
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 49
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 48
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 45
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 30
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I74801974",
+      "name": "The University of Tokyo",
+      "ror": "https://ror.org/057zh3y96",
+      "type": "education",
+      "works": 336
+    },
+    {
+      "id": "I135598925",
+      "name": "Kyushu University",
+      "ror": "https://ror.org/00p4k0j84",
+      "type": "education",
+      "works": 224
+    },
+    {
+      "id": "I73613424",
+      "name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "type": "government",
+      "works": 168
+    },
+    {
+      "id": "I22299242",
+      "name": "Kyoto University",
+      "ror": "https://ror.org/02kpeqv85",
+      "type": "education",
+      "works": 159
+    },
+    {
+      "id": "I201537933",
+      "name": "Tohoku University",
+      "ror": "https://ror.org/01dq60k83",
+      "type": "education",
+      "works": 146
+    },
+    {
+      "id": "I205349734",
+      "name": "Hokkaido University",
+      "ror": "https://ror.org/02e16g702",
+      "type": "education",
+      "works": 135
+    },
+    {
+      "id": "I114531698",
+      "name": "Tokyo Institute of Technology",
+      "ror": "https://ror.org/0112mx960",
+      "type": "education",
+      "works": 126
+    },
+    {
+      "id": "I48840829",
+      "name": "Tokyo University of Marine Science and Technology",
+      "ror": "https://ror.org/048nxq511",
+      "type": "education",
+      "works": 115
+    },
+    {
+      "id": "I1315852903",
+      "name": "Japan Agency for Marine-Earth Science and Technology",
+      "ror": "https://ror.org/059qg2m13",
+      "type": "facility",
+      "works": 106
+    },
+    {
+      "id": "I200202764",
+      "name": "National Institute for Environmental Studies",
+      "ror": "https://ror.org/02hw5fp67",
+      "type": "education",
+      "works": 98
+    },
+    {
+      "id": "I92614990",
+      "name": "Tokyo University of Agriculture and Technology",
+      "ror": "https://ror.org/00qg0kr10",
+      "type": "education",
+      "works": 97
+    },
+    {
+      "id": "I98285908",
+      "name": "The University of Osaka",
+      "ror": "https://ror.org/035t8zc32",
+      "type": "education",
+      "works": 92
+    },
+    {
+      "id": "I65837984",
+      "name": "Kobe University",
+      "ror": "https://ror.org/03tgsfw79",
+      "type": "education",
+      "works": 84
+    },
+    {
+      "id": "I60134161",
+      "name": "Nagoya University",
+      "ror": "https://ror.org/04chrp450",
+      "type": "education",
+      "works": 78
+    },
+    {
+      "id": "I43545212",
+      "name": "Ehime University",
+      "ror": "https://ror.org/017hkng22",
+      "type": "education",
+      "works": 77
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5046195053",
+      "name": "Atsuhiko Isobe",
+      "works": 67
+    },
+    {
+      "id": "A5060604040",
+      "name": "Hideshige Takada",
+      "works": 56
+    },
+    {
+      "id": "A5025144070",
+      "name": "Masahiko Yoshino",
+      "works": 45
+    },
+    {
+      "id": "A5023258138",
+      "name": "Hisayuki Arakawa",
+      "works": 43
+    },
+    {
+      "id": "A5031949591",
+      "name": "Tomoya Kataoka",
+      "works": 42
+    },
+    {
+      "id": "A5078317802",
+      "name": "Christian Ebere Enyoh",
+      "works": 42
+    },
+    {
+      "id": "A5057122491",
+      "name": "Qingyue Wang",
+      "works": 37
+    },
+    {
+      "id": "A5052549442",
+      "name": "Toshiaki Yoshioka",
+      "works": 35
+    },
+    {
+      "id": "A5103758275",
+      "name": "Yojiro ISHINO",
+      "works": 33
+    },
+    {
+      "id": "A5006348714",
+      "name": "Haruka Nakano",
+      "works": 32
+    },
+    {
+      "id": "A5088683981",
+      "name": "Norio OHIWA",
+      "works": 32
+    },
+    {
+      "id": "A5068711283",
+      "name": "Shuhei Tanaka",
+      "works": 31
+    },
+    {
+      "id": "A5017765303",
+      "name": "Hiroshi Uyama",
+      "works": 29
+    },
+    {
+      "id": "A5085766959",
+      "name": "Hiroko Kuze Kitamoto",
+      "works": 28
+    },
+    {
+      "id": "A5061351715",
+      "name": "Ryuji Yamakita",
+      "works": 27
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 290
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 214
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 147
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 114
+    },
+    {
+      "iso": "TH",
+      "name": "Thailand",
+      "works": 108
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 97
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 78
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 74
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 72
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 64
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Japan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Japan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Japan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Japan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Japan beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Japan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Japan can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

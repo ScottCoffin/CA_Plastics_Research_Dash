@@ -1,0 +1,78 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "sao-tome-and-principe",
+  "name": "São Tomé and Principe",
+  "iso": "ST",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 0,
+    "first_year": null,
+    "last_complete_year": 2025,
+    "works_with_pmid": 0
+  },
+  "works_by_year": [],
+  "top_topics": [],
+  "top_institutions": [],
+  "top_researchers": [],
+  "partner_countries": [],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in São Tomé and Principe.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in São Tomé and Principe.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in São Tomé and Principe.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in São Tomé and Principe.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from São Tomé and Principe beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in São Tomé and Principe.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows São Tomé and Principe can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -1,0 +1,5284 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:00:42Z",
+  "region": "sweden",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 241,
+    "institution_type": 2,
+    "local_language_relevance": 19,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 2,
+    "local_language_relevance": 19,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-161c0d6cc547",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 50,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Norwegian University of Science and Technology (NTNU), 7491, Trondheim, Norway",
+          "Department of Energy and Process Engineering, Norwegian University of Science and Technology (NTNU) 4 , Trondheim, Norway",
+          "Department of Engineering Mechanics, Royal Institute of Technology, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e95b08315872",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 41,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden",
+          "Bordeaux University, EPOC, UMR CNRS 5805, 33405 Talence, France; Örebro University, Man-Technology Environment Research Center, Örebro, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ca867b9de1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Resaerch, Gaustadalléen 21, NO-0349 Oslo, Norway",
+          "Norwegian Institute for Water Research (NIVA), Gaustadalléen 21, Oslo, 0349, Norway",
+          "Norwegian Institute for Water Research, NIVA, Department of Environmental Chemistry, Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45a9a0741dc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "KTH Royal Institute of technology, Department of Fibre Polymer Technology, Teknikringen 58 100 44 Stockholm, Sweden",
+          "Novo Nordisk A/S, Final Product Development & Manufacturing, Brennum Park 20M, 3400 Hillerød, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3c211946769",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I107707843",
+        "institution_name": "Roskilde University",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Science and Environment, Roskilde University, Roskilde, Denmark",
+          "Department of Wildlife, Fish and Environmental Studies, Swedish University of Agricultural Sciences, Umeå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e152ce8c1de3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Macroecology, Evolution and Climate, Globe Institute, University of Copenhagen, P.O. Box 2100, Copenhagen, Denmark",
+          "Department of Pharmacy, University of Copenhagen, DK-2100Copenhagen, Denmark",
+          "Department of Physical Chemistry 1, University of Lund, SE-22100Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-914a69a7c55c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Sustainable Development, Environmental Science and Engineering (SEED), Division of Environmental Strategies Research (fms), KTH Royal Institute of",
+          "Environmental Strategies Research (fms) division, KTH Royal Institute of Technology, Drottning Kristinas väg 30, 100 44, Stockholm, Sweden",
+          "Environmental Strategies Research (fms) division, KTH Royal Institute of Technology, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb41ad941705",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Aarhus University",
+          "Aarhus University This study was funded by WWF the Netherlands , WWF Sweden ,",
+          "Department of Ecology, Swedish University of Agricultural Sciences, Uppsala 75007, Sweden; Institute of Ecology and Earth Sciences, University of Tartu, 40 Lai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fc92b7fb1ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven, Germany",
+          "GU - Göteborgs Universitet = University of Gothenburg (Box 100, SE-405 30 Göteborg - Sweden)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07b028dbd320",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          ". Department of Biological and Environmental Sciences, University of Gothenburg, Sweden",
+          ". Department of Exposure Science, Helmholtz-Centre for Environmental Research -UFZ, Permoserstraße 15, 04138 Leipzig, Germany",
+          "Department of Biological and Environmental Sciences, University of Gothenburg, 405 30 Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-664dfc333992",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "European Centre for Environment and Human Health, University of Exeter Medical School, Knowledge Spa, Royal Cornwall Hospital, Truro, Cornwall, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10e2722e7062",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Aalborg University, Aalborg, Denmark",
+          "CIRCLE - Centre for Innovation Research, Lund University, Lund, Sweden",
+          "Department of Business and Management, Aalborg University, Aalborg, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d8d08d841a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Analytical Chemistry (ACES), Stockholm University, Svante Arrhenius väg 8, SE 114 18 Stockholm, Sweden",
+          "Institute for Chemical and Bioengineering, ETH Zurich, Vladimir-Prelog-Weg 1, CH-8093 Zurich, Switzerland",
+          "Physics of Soils and Terrestrial Ecosystems ETH Zurich Zurich Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2cb81f4f6a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden; UR RiverLy, Centre Lyon‑Grenoble Auvergne‑Rhône‑Alp",
+          "EPOC - Environnements et Paléoenvironnements OCéaniques (Avenue des Facultés - 33405 TALENCE CEDEX - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f327650ff00e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Chalmers University of Technology, Chalmersplatsen 4, 41296 Göteborg, Sweden",
+          "Department of Forest Biomaterials and Technology (SLU), Swedish University of Agricultural Sciences, 907 36 Umeå, Sweden",
+          "Institute for Organic Synthesis and Photoreactivity (ISOF), National Research Council of Italy (CNR), Via P. Gobetti 101, I-40129 Bologna, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60df4ec40812",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Environment and Health, Vrije Universiteit, De Boelelaan 1087, 1081 HV Amsterdam, The Netherlands",
+          "University of Gothenburg, Department of Marine Sciences Sven Loven Research Centre, Kristineberg 566, 45178 Fiskebäckskil, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bd5d6fd42e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "EPOC - Environnements et Paléoenvironnements OCéaniques (Avenue des Facultés - 33405 TALENCE CEDEX - France)",
+          "Environnements et Paléoenvironnements OCéaniques",
+          "INRAE - Institut National de Recherche pour l’Agriculture, l’Alimentation et l’Environnement (France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3665645413d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "INRAE - Institut National de Recherche pour l’Agriculture, l’Alimentation et l’Environnement (France)",
+          "Man-Technology-Environment Research Centre, School of Science and Technology, Örebro University, Fakultetsgatan 1, 701 82, Örebro, Sweden; MARBEC, Univ. Montpel",
+          "UMR MARBEC PALAVAS - MARine Biodiversity Exploitation and Conservation - Station Ifremer Palavas (Centre de Palavas Station Ifremer Chemin de Maguelone 34250 Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a548e07432d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Geological Sciences, Stockholm University, Stockholm, Sweden",
+          "Department of Marine Sciences, University of Gothenburg, Fiskebäckskil, Sweden",
+          "Department of Physical Geography, Utrecht University, Utrecht, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdce80d94ef6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210099840",
+        "institution_name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Bordeaux University, EPOC, UMR CNRS 5805, 33405 Talence, France; Örebro University, Man-Technology Environment Research Center, Örebro, Sweden",
+          "EPOC - Environnements et Paléoenvironnements OCéaniques (Avenue des Facultés - 33405 TALENCE CEDEX - France)",
+          "Environnements et Paléoenvironnements OCéaniques"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96a7bae16478",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210108042",
+        "institution_name": "IVL Swedish Environmental Research Institute",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Business Development and International Business, IVL Swedish Environmental Research Institute, Stockholm, Sweden",
+          "Department of Sustainable Development, Environmental Science and Engineering (SEED), KTH Royal Institute of Technology, Stockholm, Sweden",
+          "IVL Swedish Environmental Research Institute , Aschebergsgatan 44, Göteborg, Sweden, 411 33"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-748bc8a81817",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          ". Centre for Future chemical Risk Assessment and Management (FRAM), University of Gothenburg, Sweden",
+          ". Department of Biological and Environmental Sciences, University of Gothenburg, Sweden",
+          ". Institute for Environmental Research, RWTH University Aachen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3ec818a1935",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "School of Chemical Engineering, University of Queensland, Brisbane, Australia",
+          "Veolia Water Technologies AB (AnoxKaldnes), Klosterängsvägen 11A, 226 47 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bda601e08ad4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2800614204",
+        "institution_name": "Leibniz Institute for Baltic Sea Research Warnemünde",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Oceanography and Instrumentation, Leibniz Institute for Baltic Sea Research Warnemünde, 18119 Rostock, Germany",
+          "Research and Development Department, Swedish Meteorological and Hydrological Institute, 601 76 Norrköping, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c9ae3fbe036",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I71503853",
+        "institution_name": "University of Algarve",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "FSCN, Surface and Colloid Engineering, Mid Sweden University, SE-851 70 Sundsvall, Sweden",
+          "Fibre Science and Communication Network (FSCN), Mid Sweden University, 851 70, Sundsvall, Sweden",
+          "Fibre Science and Communication Network (FSCN), Mid Sweden University, SE-851 70 Sundsvall, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d2990e87744",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Baltic Sea Centre, Stockholm University, Stockholm, Sweden",
+          "Tvärminne Zoological Station, University of Helsinki, Hanko, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53c397758764",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I76134821",
+        "institution_name": "Medical University of Vienna",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH – Centre for Biomarker Research in Medicine, Graz, Styria, 8010, Austria",
+          "CBmed GmbH–Center for Biomarker Research in Medicine, Graz, Austria",
+          "CBmed GmbH─Center for Biomarker Research in Medicine, Graz, Styria, Austria, 8010"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bb72101b92d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CERES, Department of Chemical Engineering, University of Coimbra, 3030 790, Coimbra, Portugal",
+          "CERES, Department of Chemical Engineering, University of Coimbra, Pólo II, R. Sílvio Lima, 3030-790 Coimbra, Portugal",
+          "Coimbra Chemistry Center (CQC), Department of Chemistry, University of Coimbra, Rua Larga, 3004-535 Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dc9d19d7a2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry “G. Ciamician”, University of Bologna, Via Selmi 2, 40126 Bologna, Italy",
+          "Department of Chemistry “Giacomo Ciamician” University of Bologna Bologna Italy",
+          "Department of Fibre and Polymer Technology KTH Royal Institute of Technology Stockholm Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27a0c5fab787",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4387152675",
+        "institution_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "a iES Landau, Institute for Environmental Sciences, University of Kaiserslautern-Landau (RPTU), Landau, Germany",
+          "d Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-405e3489fbd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research, Stockholm University, 10691 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden",
+          "Institute of Oceanology, Polish Academy of Sciences, 81-712 Sopot, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-964eb0ae9b8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I150540706",
+        "institution_name": "University of Veterinary Medicine Vienna",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH – Centre for Biomarker Research in Medicine, Graz, Styria, 8010, Austria",
+          "CBmed GmbH–Center for Biomarker Research in Medicine, Graz, Austria",
+          "CBmed GmbH─Center for Biomarker Research in Medicine, Graz, Styria, Austria, 8010"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-605b8dcb2081",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I183935753",
+        "institution_name": "King's College London",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "Department of Life Sciences, Chalmers University of Technology, Kemivägen 10, SE-412 96, Gothenburg, Sweden",
+          "Institute of Biotechnology, Life Sciences Centre, Vilnius University, Sauletekio al. 7, LT10257 Vilnius, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19975bdc19e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210128031",
+        "institution_name": "Center For Biomarker Research In Medicine",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH – Centre for Biomarker Research in Medicine, Graz, Styria, 8010, Austria",
+          "CBmed GmbH–Center for Biomarker Research in Medicine, Graz, Austria",
+          "CBmed GmbH─Center for Biomarker Research in Medicine, Graz, Styria, Austria, 8010"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3634d2c5205d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I67061984",
+        "institution_name": "NILU",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Water and Environmental Studies, Linköping University, Linköping, Sweden",
+          "Norwegian Institute for Air Research, Fram Centre, NO-9296-Tromsø, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d169a4ad633",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I67357951",
+        "institution_name": "KIIT University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Condensed Matter Theory Group, Materials Theory Division, Department of Physics and Astronomy, Uppsala University, Sweden",
+          "School of Biotechnology, KIIT University, Bhubaneswar, Odisha, 751024, India; Department of Physics and Astronomy, Uppsala University, Box 516, SE-751 20, Uppsa",
+          "School of Biotechnology, KIIT deemed to be University, Campus XI, Bhubaneswar, 751024, Odisha, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89993b17457f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "FSCN Research Centre, Mid Sweden University, 85170 Sundsvall, Sweden",
+          "FSCN Research Centre, Mid Sweden University, SE-85170 Sundsvall, Sweden",
+          "School of Forest Sciences, University of Eastern Finland, PO Box 111, 80101 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2b285d7cf17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I184942183",
+        "institution_name": "University of Oslo",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Philosophy, Classics, History of Art and Ideas, Oslo University, Oslo, Norway",
+          "Department of Physics University of Oslo, Blindern Oslo N‐0316 Norway",
+          "Department of Social Anthropology, Stockholm University, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2bd85bac46e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Primary Health Care Research, Lund University/Region Skåne, Skåne University Hospital, 205 02, Malmö, Sweden",
+          "Centro de Estudios Avanzados en Nutrición (CEAN), 11007, Cádiz, Spain",
+          "Faculty of Biomedical and Health Sciences, Universidad Europea de Madrid, 28670, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9db086e7c98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Departamento de Bioloxía Vexetal e Ciencias do Solo, Área de Edafoloxía e Química Agrícola, Facultade de Ciencias de Ourense, Universidade de Vigo, As Lagoas s/",
+          "Department of Biology, Microbial Ecology, Lund University, Ecology Building, Lund, SE-223 62 (Sweden)",
+          "Instituto de Agroecoloxía e Alimentación (IAA), Universidade de Vigo-Campus Auga, Ourense 32004 (Spain)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-178ed02d54fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Geography, University of Zurich, Zurich, Switzerland",
+          "Swedish University of Agricultural Sciences, Department of Aquatic Sciences and Assessment, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9e081bb073c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "College of Polymer Science and Engineering, State Key Laboratory of Polymer Materials Engineering, Sichuan University, Chengdu 610065, China",
+          "Department of Fibre and Polymer Technology, KTH Royal Institute of Technology, Stockholm 100 44, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a3d371c7dba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210092129",
+        "institution_name": "Comprehensive Cancer Center Vienna",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH–Center for Biomarker Research in Medicine, Graz, Austria",
+          "CBmed GmbH─Center for Biomarker Research in Medicine, Graz, Styria, Austria, 8010",
+          "Center for Biomarker Research in Medicine (CBmed), Graz, Styria, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a02e0fde55a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "INRAE - Institut National de Recherche pour l’Agriculture, l’Alimentation et l’Environnement (France)",
+          "Man-Technology-Environment Research Centre, School of Science and Technology, Örebro University, Fakultetsgatan 1, 701 82, Örebro, Sweden; MARBEC, Univ. Montpel",
+          "UMR MARBEC PALAVAS - MARine Biodiversity Exploitation and Conservation - Station Ifremer Palavas (Centre de Palavas Station Ifremer Chemin de Maguelone 34250 Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76d748d8f5c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Geology, Tallinn University of Technology, Ehitajate tee 5, 19086 Tallinn, Estonia",
+          "Department of Physical Geography and Ecosystem Science, Lund University, Sölvegatan 12, 223 62 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9862823f3e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "INRAE - Institut National de Recherche pour l’Agriculture, l’Alimentation et l’Environnement (France)",
+          "Man-Technology-Environment Research Centre, School of Science and Technology, Örebro University, Fakultetsgatan 1, 701 82, Örebro, Sweden; MARBEC, Univ. Montpel",
+          "UMR MARBEC PALAVAS - MARine Biodiversity Exploitation and Conservation - Station Ifremer Palavas (Centre de Palavas Station Ifremer Chemin de Maguelone 34250 Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61c6100e9741",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I277688954",
+        "institution_name": "Université Paris-Saclay",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden",
+          "Heinz Maier-Leibnitz Zentrum (MLZ), Lichtenbergstrasse 1 85747, Garching, Germany ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffe6bf1ccac5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid 28029, Spain",
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid, 28029, Spain; Polyphenol Research Group, Department of Nutrition, Food Sc",
+          "CIBER de Epidemiología y Salud Pública (CIBERESP), Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11535f2be08a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, Kristineberg, University of Gothenburg, Fiskebäckskil, 45178, Sweden; Department of Biology, University of",
+          "Man-Technology-Environment Research Centre (MTM), Örebro University, Örebro, Sweden",
+          "Marine Ecophysiology Group (EOMAR, IU-ECOAQUA), University of Las Palmas de Gran Canaria, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af6349be9b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research, Stockholm University, Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, Stockholm, Sweden",
+          "Now at: Centre for Isotope Research, Faculty of Science and Engineering, University of Groningen, Groningen, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6220371981bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I185492890",
+        "institution_name": "University of Canterbury",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Meteorology, Stockholm University, Stockholm, Sweden",
+          "School of Physical and Chemical Sciences, University of Canterbury, Christchurch, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cfe2a9eaa38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I223822909",
+        "institution_name": "Heidelberg University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Global Health, Umeå University, Umea, Sweden",
+          "Heidelberg Institute of Global Health and Interdisciplinary Centre for Scientific Computing, Heidelberg University, Heidelberg, Germany; Department of Epidemiol",
+          "Heidelberg Institute of Global Health and Interdisciplinary Centre for Scientific Computing, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58926874e5b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210111834",
+        "institution_name": "Leibniz Institute of Polymer Research",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Sciences, University of Gothenburg, Fiskebäckskil, Sweden",
+          "Department of Marine Sciences, University of Gothenburg, Gothenburg, Sweden",
+          "Leibniz Institute of Polymer Research Dresden (IPF), 01069 Dresden, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2fd536690bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "INRAE - Institut National de Recherche pour l’Agriculture, l’Alimentation et l’Environnement (France)",
+          "Man-Technology-Environment Research Centre, School of Science and Technology, Örebro University, Fakultetsgatan 1, 701 82, Örebro, Sweden; MARBEC, Univ. Montpel",
+          "UMR MARBEC PALAVAS - MARine Biodiversity Exploitation and Conservation - Station Ifremer Palavas (Centre de Palavas Station Ifremer Chemin de Maguelone 34250 Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7360275f7748",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I56085075",
+        "institution_name": "University of Tartu",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry Lund University Box 124 221 00 Lund Sweden",
+          "Department of Chemistry, Lund University, Box 124, Lund 221 00, Sweden",
+          "Department of Chemistry, Lund University, P.O. Box 124, Lund 221 00, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30fb6f68a107",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I60053951",
+        "institution_name": "Universitat Politècnica de València",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Fibre and Polymer Technology, School of Chemical Science and Engineering, KTH – Royal Institute of Technology, Teknikringen 56-58, SE-10044 Stockh",
+          "Department of Fibre and Polymer Technology, School of Chemical Science and Engineering, KTH, Royal Institute of Technology, Teknikringen 56-58, SE-10044 Stockho",
+          "Instituto de Tecnología de Materiales (ITM), Escuela Técnica Superior de Ingeniería del Diseño (ETSID), Universidad Politécnica de Valencia, Camino de Vera s/n,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce51bed4743a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Centre for Optical and Electromagnetic Research, College of Optical Science and Engineering, Zhejiang University, Hangzhou 310058, China",
+          "Department of Electromagnetic Engineering, School of Electrical Engineering, KTH Royal Institute of Technology, Stockholm, SE‐100 44, Sweden",
+          "Department of Electromagnetic Engineering, School of Electrical Engineering, Royal Institute of Technology, Electrum 229, 16440 Kista, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fe6d3137c83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, University of Gothenburg, 405 30 Gothenburg, Sweden",
+          "Department of Marine Science, University of Gothenburg, Sweden",
+          "Department of Marine Sciences, University of Gothenburg, Kristineberg Marine Research Station, 451 78, Fiskebäckskil, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d64c7bc8a742",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I177477856",
+        "institution_name": "Politecnico di Torino",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Chalmers University of Technology, Department of Industrial and Materials Science, SE-41296, Gothenburg, Sweden",
+          "FLOW, Department of Engineering Mechanics, KTH, Stockholm, Sweden; Department of Energy and Process Engineering, Norwegian University of Science and Technology",
+          "Politecnico di Torino, Department of Applied Science and Technology, 15121, Alessandria, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1683c49974d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I200284239",
+        "institution_name": "Universidade de Santiago de Compostela",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research, Stockholm University, Stockholm, Sweden",
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "CRETUS, EcoPast research group (GI-1553), Departamento de Edafoloxía e Química Agrícola, Faculty of Biology, Universidade de Santiago de Compostela, Campus Vida"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-505fa7ab01c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I204824540",
+        "institution_name": "University of Wollongong",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences University of Gothenburg Gothenburg Box 463 SE 405 30 Sweden",
+          "School of Biological Sciences University of Wollongong Wollongong New South Wales 2522 Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f25927c82f24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "School of Economics and Business Administration, Beijing Normal University, 100875 Beijing, China. Tel: +86 10 5880 7847. Fax: +86 10 5880 1867. Email:",
+          "State Key Laboratory of Water and Sediment Sciences of Ministry of Education, State Key Laboratory of Wetland Conservation and Restoration, School of Environmen",
+          "University of Gothenburg, Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbdd593c340d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Technology Management and Economics, Chalmers University of Technology, Gothenburg 412 96, Sweden",
+          "School of Civil and Environmental Engineering, University of New South Wales, Sydney, New South Wales 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b26dd86a3c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210142198",
+        "institution_name": "Instytut Oceanologii Polskiej Akademii Nauk",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research (Stockholm, Sweden)",
+          "Bolin Centre for Climate Research, Stockholm University, 10691 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41cd2581860b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Chair of Urban Water Systems Engineering, Technical University of Munich (TUM), Garching, Germany",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56500d603694",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I102335020",
+        "institution_name": "Karlsruhe Institute of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden; Institute of Geography and Geoecology, Karlsruhe In",
+          "Institute of Geography and Geoecology, Karlsruhe Institute of Technology, Reinhard-Baumeister-Platz 1, 76131 Karlsruhe, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f18ac899d937",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I149461666",
+        "institution_name": "Ca' Foscari University of Venice",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Molecular Sciences and Nanosystems Ca' Foscari University of Venice Via Torino 155 Venice 30172 Italy",
+          "Department of Molecular Sciences and Nanosystems Ca’ Foscari University of Venice Venice Italy",
+          "Department of Molecular Sciences and Nanosystems, Ca’ Foscari University of Venice, Via Torino 155, 30172, Venice, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b367d7496406",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I165368041",
+        "institution_name": "University of Iceland",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Building Materials KTH Royal Institute of Technology SE-10044, Stockholm Sweden",
+          "Faculty of Civil and Environmental Engineering University of Iceland IS-107, Reykjavik Iceland",
+          "Swedish National Road and Transport Research Institute (VTI) Olaus Magnus vaeg, 35 Linkoeping, SE-58195"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0884ac5fd56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I170486558",
+        "institution_name": "Universitat Pompeu Fabra",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid 28029, Spain",
+          "CIBER de Epidemiología y Salud Pública (CIBERESP), Madrid, Spain",
+          "Cardiovascular and Nutritional Epidemiology, Institute of Environmental Medicine, Karolinska Institute, Stockholm 171 77, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa5f6ec9838d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I189268942",
+        "institution_name": "Universidad de Alcalá",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial and Materials Science, Chalmers University of Technology, Rännvägen 2A, 41258 Gothenburg, Sweden",
+          "Department of Organic and Inorganic Chemistry, Institute of Chemical Research “Andrés M. del Río” (IQAR), Universidad de Alcalá, Campus Universitario, 28871 Alc",
+          "Department of Organic and Inorganic Chemistry, Institute of Chemical Research “Andrés M. del Río” (IQAR), Universidad de Alcalá, Campus Universitario, Alcalá de"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18be0be687a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I200777214",
+        "institution_name": "National and Kapodistrian University of Athens",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Geology and Geoenvironment, University of Athens, Athens, Greece",
+          "Department of Marine Science, University of Gothenburg, Kristineberg, Sweden",
+          "Department of Marine Sciences, Kristineberg Marine Research Station, University of Gothenburg, Fiskebäckskil, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf15616bc31b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I202276237",
+        "institution_name": "Medical University of Graz",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Clinical Institute of Pathology, Department of Experimental and Laboratory Animal Pathology, Medical University of Vienna, Vienna, Austria",
+          "Comprehensive Cancer Center, Medical University Vienna, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45f29bc2c926",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210118689",
+        "institution_name": "Joint Research Centre",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Machinedesign, KTH, Royal Institute of Technlogy, 11428 Stockholm, Sweden",
+          "Joint Research Centre (JRC), European Commission, 21027 Ispra, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fc86ddd0097",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210148332",
+        "institution_name": "Barcelona Institute for Global Health",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid 28029, Spain",
+          "CIBER de Epidemiología y Salud Pública (CIBERESP), Madrid, Spain",
+          "Cardiovascular and Nutritional Epidemiology, Institute of Environmental Medicine, Karolinska Institute, Stockholm 171 77, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43936d9e37ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210154894",
+        "institution_name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid 28029, Spain",
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid, 28029, Spain; Polyphenol Research Group, Department of Nutrition, Food Sc",
+          "CIBER de Epidemiología y Salud Pública (CIBERESP), Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc7d29e5cad2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4405263693",
+        "institution_name": "Fonctionnement des hydrosystèmes",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden; UR RiverLy, Centre Lyon‑Grenoble Auvergne‑Rhône‑Alp",
+          "UR RiverLy, Centre Lyon-Grenoble Auvergne-Rhône-Alpes, French National Institute for Agriculture, Food, and Environment (INRAE), Lyon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2f921ca0b97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4577782",
+        "institution_name": "Technische Universität Berlin",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "Center for Ocean and Society , Kiel University , Kiel , Germany",
+          "Center for Ocean and Society, Kiel University, Kiel, Germany CRETUS,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e6395e2b64a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain",
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain; Department of Zoology, Stockholm University, Stockholm, Sweden: an",
+          "Department of Zoology, Stockholm University, Stockholm, Sweden: and Mammal Research Institute, Department of Zoology and Entomology, University of Pretoria, Pre"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3db916f1c1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, University of Gothenburg, Gothenburg 405 30, Sweden",
+          "Department of Veterinary Medicine and Animal Production, University of Naples Federico II, Naples 80137, Italy",
+          "Department of Veterinary Medicine and Animal Production, University of Naples Federico II, Naples 80137, Italy; Department of Biological and Environmental Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bce06f759a7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I8679417",
+        "institution_name": "Hong Kong Metropolitan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Stockholm University, SE-106 91 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, SE-106 91, Stockholm, Sweden",
+          "Department of Science, School of Science and Technology, Hong Kong Metropolitan University, Ho Man Tin 999077, Hong Kong Special Administrative Region, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bbb69a50bdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I900890020",
+        "institution_name": "University of Palermo",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Biochemical Process Engineering, Dept. of Civil, Environmental and Natural Resources Engineering, Luleå, Sweden",
+          "Department of Earth and Environmental Sciences, University of Milano-Bicocca, Piazza della Scienza 1, 20126 Milan, Italy",
+          "Luleå University of Technology, Luleå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3a693f4f076",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "College of Marine Sciences, Guangzhou, China",
+          "College of Marine Sciences, South China Agricultural University, Guangzhou, 510641, China; Department of Chemistry, Stockholm University, Stockholm, 10691, Swed",
+          "Department of Chemistry, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32bc4a748017",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Business Development and International Business, IVL Swedish Environmental Research Institute, Stockholm, Sweden",
+          "IVL Swedish Environmental Research Institute , Stockholm , Sweden",
+          "Queen's University of Belfast , Belfast , Northern Ireland of UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20e37cc31497",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Universiti Putra Malaysia, 43400 Serdang, Selangor, Malaysia",
+          "Medical Microspectroscopy Research Group, Department of Experimental Medical Science, Lund University, 22180 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26c2879abc70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I130442723",
+        "institution_name": "Universidade Federal do Rio Grande do Sul",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Environmental and Climate Science, Lund University, SE-221 00, Lund, Sweden",
+          "Centre for Environmental and Climate Science (CEC), University of Lund, Sweden",
+          "Instituto de Química, Universidade Federal do Rio Grande do Sul (UFRGS), Porto Alegre - RS, 91501-970, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26836b7e0eb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Environment, University of Gävle, Gävle, Sweden",
+          "School of Earth and Environment, University of Leeds, Leeds, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ec95f9e8710",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I145872427",
+        "institution_name": "Radboud University Nijmegen",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Analytical Chemistry, Stockholm University, SE-069, Stockholm, Sweden",
+          "Department of Environmental Science and Analytical Chemistry, Stockholm University, SE-10691, Stockholm, Sweden",
+          "Radboud University Nijmegen, Comeniuslaan 4, 6525 HP Nijmegen, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54de7c4917eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "EPOC - Environnements et Paléoenvironnements OCéaniques (Avenue des Facultés - 33405 TALENCE CEDEX - France)",
+          "Environnements et Paléoenvironnements OCéaniques",
+          "University of Bordeaux, CNRS, EPOC, EPHE, UMR 5805, Pessac 33600, France; Man-Technology-Environment Research Centre, School of Science and Technology, Örebro U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64d4c3edeeb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I205051169",
+        "institution_name": "Kingston University London",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\""
+        ],
+        "affiliation_examples": [
+          "Kingston University London, Department of Mechanical Engineering, Faculty of Engineering, Computing and the Environment, London, UK",
+          "MG Sustainable Engineering AB, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c660de25c2a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2799759729",
+        "institution_name": "Royal Cornwall Hospital",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "European Centre for Environment and Human Health, University of Exeter Medical School, Knowledge Spa, Royal Cornwall Hospital, Truro, Cornwall, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3df688c45c2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2800387288",
+        "institution_name": "European Commission",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Machinedesign, KTH, Royal Institute of Technlogy, 11428 Stockholm, Sweden",
+          "Joint Research Centre (JRC), European Commission, 21027 Ispra, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f68d84760e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Wildlife, Fish, and Environmental Studies, Swedish University of Agricultural Sciences, Umeå, Sweden",
+          "Monash University, Melbourne, Australia",
+          "Stockholm University, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7bef5f6f5e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I66752286",
+        "institution_name": "University of Milano-Bicocca",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Biochemical Process Engineering, Dept. of Civil, Environmental and Natural Resources Engineering, Luleå, Sweden",
+          "Bolin Centre for Climate Research (Stockholm, Sweden)",
+          "Department of Earth and Environmental Sciences, University of Milano-Bicocca, Piazza della Scienza 1, 20126 Milan, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-017ce0bf5808",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Astronomy, Clemson University, Clemson, SC, USA",
+          "Department of Physics, Lund University, Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f1b9a9c75f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I110166357",
+        "institution_name": "University of Delhi",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Hansraj College, University of Delhi, Delhi, 110007, India",
+          "Department of Botany, Hansraj College, University of Delhi, Delhi, India",
+          "Umeå Plant Science Centre (UPSC), Department of Plant Physiology, Umeå University, 901 87, Umeå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb1d239453c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Stockholm, Sweden",
+          "Griffith University, Brisbane, Australia",
+          "School of Engineering and Built Environment, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3540f4bce162",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Karadeniz Technical University, Trabzon 61080, Turkey",
+          "Department of Microbiology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan",
+          "Division of Biotechnology, Department of Chemistry, Faculty of Engineering (LTH), Lund University, P.O. Box 124, SE-22100 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05985aefffdc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I126596746",
+        "institution_name": "Jagiellonian University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Jagiellonian University, Institute of Environmental Sciences, Gronostajowa 7, 30-387 Kraków, Poland",
+          "Jagiellonian University, Institute of Environmental Sciences, Gronostajowa 7, 30-387 Kraków, Poland; Linnaeus University, School of Business and Economics, Kalm",
+          "Linnaeus University, School of Business and Economics, Kalmar, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd608d034d49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I130217899",
+        "institution_name": "Åbo Akademi University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Industrial Chemistry and Reaction Engineering, Department of Chemical Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Åbo-",
+          "KTH The Royal Institute of Technology",
+          "Laboratory of Wood and Paper Chemistry, Process Chemistry Centre, Åbo Akademi University, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aec11f5e194f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I142617266",
+        "institution_name": "University of Crete",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Crete, N. Plastira 100, GR-70013 Heraklion, Greece",
+          "Department of Plant Biology, Uppsala BioCenter, Linnean Center for Plant Biology, Swedish University of Agricultural Sciences, P.O. Box 7080, S-75007 Uppsala, S",
+          "Institute of Molecular Biology and Biotechnology, Foundation for Research and Technology–Hellas, N. Plastira 100, GR-70013 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69975ad443aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I146655781",
+        "institution_name": "University of Liverpool",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Geography and Planning, School of Environmental Sciences, University of Liverpool, Liverpool, UK",
+          "Department of Geography and Planning, School of Environmental Sciences, University of Liverpool, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ed9927578ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I160993911",
+        "institution_name": "Queensland University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\""
+        ],
+        "affiliation_examples": [
+          "Jönköping International Business School, Jönköping, Sweden and Queensland University of Technology, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8233b2f44c54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I170658231",
+        "institution_name": "Osnabrück University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "Center for Ocean and Society , Kiel University , Kiel , Germany",
+          "Center for Ocean and Society, Kiel University, Kiel, Germany CRETUS,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1850970442d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I173212132",
+        "institution_name": "Vilnius University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "Department of Life Sciences, Chalmers University of Technology, Kemivägen 10, SE-412 96, Gothenburg, Sweden",
+          "Institute of Biotechnology, Life Sciences Centre, Vilnius University, Sauletekio al. 7, LT10257 Vilnius, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-491cbc2fcbc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I27765905",
+        "institution_name": "North-West University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Thematic Studies – Environmental Change, Linköping University, Linköping, Sweden",
+          "Department of Thematic Studies—Environmental Change, Linköping University, Linköping, Sweden",
+          "Department of Thematic Studies—Environmental Change, Linköping University, Linköping, Sweden; Research Unit: Environmental Sciences and Management, North-West U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fae4315b6d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2801357902",
+        "institution_name": "Instituto de Salud Carlos III",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid 28029, Spain",
+          "CIBER Epidemiologia y Salud Pública (CIBERESP), Instituto de Salud Carlos III, Madrid, 28029, Spain; Polyphenol Research Group, Department of Nutrition, Food Sc",
+          "Cardiovascular and Nutritional Epidemiology, Institute of Environmental Medicine, Karolinska Institute, Stockholm 171 77, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dee23bfcccc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2802076133",
+        "institution_name": "University of Koblenz and Landau",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Functional Aquatic Ecotoxicology, Institute for Environmental Sciences, University of Koblenz-Landau, Landau, Germany",
+          "iES landau, Institute for Environmental Sciences, University of Koblenz-Landau, Landau, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f610625be553",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I32021983",
+        "institution_name": "Christian-Albrechts-Universität zu Kiel",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "Center for Ocean and Society , Kiel University , Kiel , Germany",
+          "Center for Ocean and Society, Kiel University, Kiel, Germany CRETUS,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4401506e3c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I39586589",
+        "institution_name": "Swansea University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Chalmers University of Technology, Division of Energy Technology, Hörsalsvägen 7B, 412 58 Göteborg, Sweden",
+          "Energy Safety Research Institute, Swansea University, Bay Campus, Swansea SA1 8EN, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3953fee5fa6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Division of Immunology and Respiratory Medicine, Department of Medicine Solna, Karolinska Institutet and Karolinska University Hospital, Solna, Sweden; Center f"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90e423927b8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, University of Gothenburg, 405 30 Gothenburg, Sweden",
+          "Environmental Laboratories, International Atomic Energy Agency, 4 Quai Antoine Ier, 98000 Monaco, Monaco",
+          "Marine Environment Laboratories, International Atomic Energy Agency, 4a, Quai Antoine Ier, Principality of Monaco, 98000, Monaco; Department of Marine Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-627ee7cbfae8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210112527",
+        "institution_name": "Luxembourg Institute of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Sustainable Development, Environmental Science and Engineering, KTH Royal Institute of Technology; Stockholm, Sweden",
+          "Environmental Sustainability Assessment and Circularity, Luxembourg Institute of Science and Technology, Esch-sur Alzette, Luxembourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55d19ac98526",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210128956",
+        "institution_name": "Central Institute of Technology Kokrajhar",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering & Technology, Central Institute of Technology, Kokrajhar, 783370, Assam, India",
+          "Functional Materials, Department of Applied Physics, SCI School, KTH Royal Institute of Technology, SE-164 40 Kista, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fe364c5adc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4387153937",
+        "institution_name": "Universität Koblenz",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Functional Aquatic Ecotoxicology, Institute for Environmental Sciences, University of Koblenz-Landau, Landau, Germany",
+          "iES landau, Institute for Environmental Sciences, University of Koblenz-Landau, Landau, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a98ec5f67d7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4405263306",
+        "institution_name": "Heidelberg Institute of Global Health",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Global Health, Umeå University, Umea, Sweden",
+          "Heidelberg Institute of Global Health and Interdisciplinary Centre for Scientific Computing, Heidelberg University, Heidelberg, Germany; Department of Epidemiol",
+          "Heidelberg Institute of Global Health and Interdisciplinary Centre for Scientific Computing, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fedb8bc09ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I52179390",
+        "institution_name": "University of Waikato",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden; Te Aka Mātuatua ‑ School of Science, University of",
+          "Te Aka Mātuatua - School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6df70f56253d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I59553526",
+        "institution_name": "Stony Brook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , SUNY Stony Brook , 100 Nicolls Road, 104 Chemistry , Stony Brook , USA",
+          "Division of Fibre Technology, Department of Fibre and Polymer Technology , KTH Royal Institute of Technology , Teknikringen 58 , Stockholm , Sweden",
+          "Division of Fibre Technology, Department of Fibre and Polymer Technology, KTH Royal Institute of Technology, Teknikringen 58, SE-100 44Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-890eaf0cdc3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I63601056",
+        "institution_name": "Menoufia University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Kom 32512, Egypt",
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Koom 32512, Egypt",
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Koom 32512, Egypt; Pharmacognosy Group, Department of Pharmaceutical Biosciences, Bi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f9b5ceef901",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Agricultural and Life Sciences, The University of Tokyo, Tokyo, Japan",
+          "Stockholm Resilience Centre, Stockholm University, Kräftriket 2B, 114 18 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6be48a3885c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c954dd61612",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I93860229",
+        "institution_name": "Politecnico di Milano",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Materials and Chemical Engineering “Giulio Natta”, Politecnico di Milano, Piazza Leonardo da Vinci 32, 20133, Milan, Italy",
+          "Environmental and Energy Systems Studies, Department of Technology and Society, Lund University, Box 118, SE-221 00, Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c051642b4c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Centre for Analysis and Synthesis, Department of Chemistry, Lund University, P.O. Box 124, SE-22100 Lund, Sweden",
+          "Department of Chemistry, Stanford University, CA 94305-5080, Stanford, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fca14285cfc0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Public Health and Caring Sciences, Uppsala University, Uppsala, Sweden",
+          "Faculty of Public Health, Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10fb1703065d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I108290504",
+        "institution_name": "University of Pisa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Industrial Engineering University of Pisa Pisa Italy",
+          "Department of Industrial and Materials Science Chalmers University of Technology Gothenburg Sweden",
+          "Wallenberg Wood Science Center Chalmers University of Technology Gothenburg Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2792ddcf86d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I110079840",
+        "institution_name": "University of Hohenheim",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department Biobased Resources in the Bioeconomy, Institute of Crop Science, University of Hohenheim, Stuttgart, Germany",
+          "Department of Energy and Technology, Swedish University of Agricultural Sciences, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9d6dfa9776b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1286959531",
+        "institution_name": "United Nations",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "European Space Agency , AI Sweden ,",
+          "UN United Nations"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89cc3268f935",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I130701444",
+        "institution_name": "Georgia Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Lund University , Lund 221 00, Sweden",
+          "School of Chemical and Biomolecular Engineering, Georgia Institute of Technology , Atlanta, GA 30332, United States",
+          "School of Chemistry and Biochemistry, Georgia Institute of Technology , Atlanta, GA 30332, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4605f6b634b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1326018075",
+        "institution_name": "Netherlands Environmental Assessment Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Sustainable Development, Environmental Science and Engineering (SEED), Division of Environmental Strategies Research (fms), KTH Royal Institute of",
+          "Environmental Strategies Research (fms) division, KTH Royal Institute of Technology, Drottning Kristinas väg 30, 100 44, Stockholm, Sweden",
+          "Environmental Strategies Research (fms) division, KTH Royal Institute of Technology, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2c8d8076b58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1327163397",
+        "institution_name": "State University of New York",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , SUNY Stony Brook , 100 Nicolls Road, 104 Chemistry , Stony Brook , USA",
+          "Division of Fibre Technology, Department of Fibre and Polymer Technology , KTH Royal Institute of Technology , Teknikringen 58 , Stockholm , Sweden",
+          "Division of Fibre Technology, Department of Fibre and Polymer Technology, KTH Royal Institute of Technology, Teknikringen 58, SE-100 44Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f0fb7e7c7e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I133879957",
+        "institution_name": "St. George's University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Ecology and Conservation, St. George’s University, St. George, Grenada",
+          "World Maritime University-Sasakawa Global Ocean Institute, Malmö, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3828dde541d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I146840658",
+        "institution_name": "University of Azad Jammu and Kashmir",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, The University of Azad Jammu and Kashmir, Muzaffarabad, Pakistan",
+          "Division of Biotechnology, Department of Chemistry, Faculty of Engineering (LTH), Lund University, P.O. Box 124, SE-22100 Lund, Sweden",
+          "Division of Biotechnology, Department of Chemistry, Faculty of Engineering (LTH), Lund University, P.O. Box 24, SE-2200 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ecee05079d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I162720556",
+        "institution_name": "Karadeniz Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Karadeniz Technical University, Trabzon 61080, Turkey",
+          "Department of Microbiology, Faculty of Biological Sciences, Quaid-i-Azam University, Islamabad 45320, Pakistan",
+          "Division of Biotechnology, Department of Chemistry, Faculty of Engineering (LTH), Lund University, P.O. Box 124, SE-22100 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-355a765c6f77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I17877952",
+        "institution_name": "Sechenov University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Neuroscience, Functional Pharmacology, Uppsala University, Uppsala, Sweden",
+          "Institute of Translational Medicine and Biotechnology, I. M. Sechenov First Moscow State Medical University, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0997c8cb1191",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, Faculty of Pharmacy, Al-Azhar University, Assiut 71524, Egypt",
+          "Division of Biotechnology, Department of Chemistry, Center for Chemistry and Chemical Engineering, Lund University, SE-221 00 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-075cba0f8aec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I189090001",
+        "institution_name": "Novo Nordisk (Denmark)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "KTH Royal Institute of technology, Department of Fibre Polymer Technology, Teknikringen 58 100 44 Stockholm, Sweden",
+          "Novo Nordisk A/S, Final Product Development & Manufacturing, Brennum Park 20M, 3400 Hillerød, Denmark",
+          "Technical University of Denmark, Danish Polymer Centre, Anker Engelunds Vej 1, 2800 Kongens Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4104008b408f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0b56ef232bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I205747304",
+        "institution_name": "Institut National Polytechnique de Toulouse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, University of Gothenburg, Göteborg, Sweden",
+          "Toulouse INP-ENSAT, École Nationale Supérieure Agronomique de Toulouse, Auzeville-Tolosane, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-511e2f899c7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2799477489",
+        "institution_name": "Royal Cornwall Hospital Trust",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "European Centre for Environment and Human Health, University of Exeter Medical School, Knowledge Spa, Royal Cornwall Hospital, Truro, Cornwall, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1e0a2297c21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2799613118",
+        "institution_name": "Baltic Marine Environment Protection Commission",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Baltic Marine Environment Protection Commission HELCOM, Helsinki FI-00160, Finland",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden; Baltic Marine Environment Protection Commission HELCOM, Helsinki FI-00160, F"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea0777b19281",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2799857465",
+        "institution_name": "Laboratoire de physique des Solides",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden",
+          "Heinz Maier-Leibnitz Zentrum (MLZ), Lichtenbergstrasse 1 85747, Garching, Germany ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a98f70332ad9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "Center for Ocean and Society , Kiel University , Kiel , Germany",
+          "Center for Ocean and Society, Kiel University, Kiel, Germany CRETUS,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95722b6d2706",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2801134892",
+        "institution_name": "Novo Nordisk Foundation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "Systems and Synthetic Biology Division, Department of Life Sciences, Chalmers University of Technology, Gothenburg, Sweden",
+          "The Novo Nordisk Foundation, Biotechnology Research Institute for the Green Transition, Technical University of Denmark, Kongens, Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1be856e721c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I3124161356",
+        "institution_name": "University of South Bohemia in České Budějovice",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Biology, Örebro Life Science Center, School of Science and Technology, Örebro University, SE-701 82, Örebro, Sweden",
+          "Biology, Örebro Life Science Center, School of Science and Technology, Örebro University, SE-701 82, Örebro, Sweden; University of South Bohemia in Ceske Budejo",
+          "University of South Bohemia in Ceske Budejovice, Faculty of Fisheries and Protection of Waters, South Bohemian Research Center of Aquaculture and Biodiversity o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a16ce41a18c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I322491407",
+        "institution_name": "Acıbadem University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Obstetrics and Gynecology, Norrland University Hospital, Umeå University, Umeå, Sweden",
+          "Department of Obstetrics and Gynecology, School of Medicine, Acıbadem Mehmet Ali Aydınlar University, İstanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63988a1ebc05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I33585257",
+        "institution_name": "Anna University, Chennai",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Luleå 97754, Sweden",
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Sweden",
+          "Institute for Ocean Management, Anna University, Chennai 600025, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9ca2220b02d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I39387349",
+        "institution_name": "University of Chieti-Pescara",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Cardiology, SS. Annunziata Hospital , Chieti , Italy",
+          "Department of Clinical Sciences, Lund University , Malmö , Sweden",
+          "Department of Neuroscience, Imaging and Clinical Sciences, ‘G. D’Annunzio’ University of Chieti-Pescara , Chieti , Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72db4ca9a42c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210109781",
+        "institution_name": "Norwegian Institute for Sustainability Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Karlstad University, Karlstad, Sweden",
+          "Norwegian Institute of Sustainability Research (NORSUS), Fredrikstad, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27579659cd1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210141319",
+        "institution_name": "International Iberian Nanotechnology Laboratory",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "International Iberian Nanotechnology Laboratory, Nanosafety Group, Braga, Portugal",
+          "Orebro University, Man-Technology-Environment Research Center, Biology, Orebro, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f7052396ddf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4387153502",
+        "institution_name": "Arnika",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\""
+        ],
+        "affiliation_examples": [
+          "Arnika – Toxics and Waste Programme, Prague 3, Czech Republic",
+          "Arnika – Toxics and Waste Programme, Seifertova 85, Prague 3, Czech Republic",
+          "International Pollutants Elimination Network (IPEN), Göteborg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d41de9959990",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4405255216",
+        "institution_name": "State Key Laboratory of Polymer Materials Engineering",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "College of Polymer Science and Engineering, State Key Laboratory of Polymer Materials Engineering, Sichuan University, Chengdu 610065, China",
+          "Department of Fibre and Polymer Technology, KTH Royal Institute of Technology, Stockholm 100 44, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3124b65a69e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4405257618",
+        "institution_name": "Institute for Chemical and Bioengineering",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Analytical Chemistry (ACES), Stockholm University, Svante Arrhenius väg 8, SE 114 18 Stockholm, Sweden",
+          "Institute for Chemical and Bioengineering, ETH Zurich, Vladimir-Prelog-Weg 1, CH-8093 Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ab767bd5a3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I52590639",
+        "institution_name": "Nottingham Trent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Division of Industrial Ecology, Department of Sustainable Development, Environmental Science and Engineering, KTH Royal Institute of Technology, Teknikringen 34",
+          "School of Architecture, Design and the Built Environment, Nottingham Trent University, Burton Street, Nottingham, NG1 4BU, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-972e1a543def",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department for Environmental Science, Stockholm University, 114 19 Stockholm, Sweden",
+          "Department of Chemistry and Biology, Ryerson University, 350 Victoria Street, Toronto, ON M5B 2K3, Canada",
+          "Department of Chemistry and Biology, Ryerson University, Toronto, Ontario M5B 2K3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe925dff5483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I59805279",
+        "institution_name": "Islamic University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering (CEE), Islamic University of Technology (IUT), Gazipur, Bangladesh",
+          "Department of Civil and Environmental Engineering (CEE), Islamic University of Technology, Gazipur 1704, Dhaka, Bangladesh",
+          "Department of Sustainable Development, Environmental Science and Engineering (SEED), School of Architecture and Built Environment, KTH Royal Institute of Techno"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84c29f09b777",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Central European Institute of Technology, Brno University of Technology, CZ-601 77 Brno, Czech Republic",
+          "Linköping University, Campus Norrköping, Laboratory of Organic Electronics, SE-602 21 Norrköping, Sweden",
+          "Linköping University, Campus Norrköping, Laboratory of Organic Electronics, SE-602 21 Norrköping, Sweden; Central European Institute of Technology, Brno Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4eb956a7fb82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I63135867",
+        "institution_name": "University of Cincinnati",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Rieveschl Hall, University of Cincinnati, Cincinnati, OH, USA",
+          "Department of Ecology and Genetics, Section of Animal Ecology, Evolutionary Biology Centre, Uppsala University, Norbyvägen 18D, 75236, Uppsala, Sweden",
+          "Department of Ecology and Genetics, Section of Animal Ecology, Evolutionary Biology Centre, Uppsala University, Norbyvägen 18D, 75236, Uppsala, Sweden; Departme"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88fc0695e1ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I72227227",
+        "institution_name": "Makerere University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Fiber and Polymer Technology, KTH Royal Institute of Technology, Stockholm, Sweden",
+          "Department of Mechanical Engineering, Makerere University, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffa9f3860b5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I75390827",
+        "institution_name": "Beijing University of Chemical Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Beijing Advanced Innovation Center for Soft Matter Science and Engineering, Beijing University of Chemical Technology, Beijing, 100029 P. R. China",
+          "Department of Medical Biochemistry and Microbiology, Uppsala University, Uppsala, 75123 Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-596483dbacb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I859038795",
+        "institution_name": "Virginia Tech",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biological Engineering, Wallenberg Wood Science Center, Biopolymer Technology, Chalmers University of Technology, SE-412 53, Göteborg",
+          "Department of Materials Science and Engineering, Virginia Polytechnique Institute and State University, Blacksburg, VA, 24061, USA",
+          "School of Biomedical Engineering and Sciences, Virginia Polytechnique Institute and State University, Blacksburg, VA, 24061, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-839ad69e36f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I904013037",
+        "institution_name": "Universidad Europea de Madrid",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Primary Health Care Research, Lund University/Region Skåne, Skåne University Hospital, 205 02, Malmö, Sweden",
+          "Centro de Estudios Avanzados en Nutrición (CEAN), 11007, Cádiz, Spain",
+          "Faculty of Biomedical and Health Sciences, Universidad Europea de Madrid, 28670, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-545ce77ce485",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I101202996",
+        "institution_name": "Semmelweis University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2a6c2444a17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I106887733",
+        "institution_name": "Novozymes (Denmark)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Division of Applied Microbiology, Department of Chemistry, Lund University, PO Box 124, 221 00, Lund, Sweden",
+          "Novozymes A/S, Krogshoejvej 36, 2880, Bagsvaerd, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fde3088a6e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I107639228",
+        "institution_name": "University of Notre Dame",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Stockholm School of Economics, Stockholm, Sweden",
+          "University of Notre Dame, Notre Dame, IN, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e7f8c77b8a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1118541",
+        "institution_name": "University of East Anglia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "SIK, The Swedish Institute for Food and Biotechnology, PO Box 5401, SE 402 29 Gothenburg, Sweden, School of Chemical Sciences and Pharmacy, University East Angl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95656f7a40da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Kom 32512, Egypt",
+          "International Research Center for Food Nutrition and Safety, Jiangsu University, Zhenjiang 212013, China",
+          "Pharmacognosy Group, Department of Pharmaceutical Biosciences, Biomedical Centre, Uppsala University, 751 23 Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2acbf279c39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I116067653",
+        "institution_name": "University of Rome Tor Vergata",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Dipartimento Pediatrico Universitario-Ospedaliero, Tor Vergata University, Rome, Italy",
+          "Dipartimento Pediatrico Universitario-Ospedaliero, Tor Vergata University, and",
+          "Molecular Endocrinology Unit, 'Bambino Gesù' Children's Hospital, Rome, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64cdcc029afd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I11662577",
+        "institution_name": "Monash University Malaysia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor, Malaysia",
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0a1560c8574",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I118574674",
+        "institution_name": "Jiangsu Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry-Ångström Laboratory, Uppsala University, SE-751 20, Uppsala, Sweden",
+          "The Key Laboratory of Biotechnology for Medicinal Plants of Jiangsu Province, School of Life Sciences, Jiangsu Normal University, 221116, Xuzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df5eae35210d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I11923345",
+        "institution_name": "Wrocław University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Astronomy Uppsala University Box 516 Uppsala SE‐751 20 Sweden",
+          "Faculty of Chemistry Wroclaw University of Science and Technology Wyb. Wyspianskiego 27 Wroclaw PL‐50370 Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd1ae63eb918",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I11932220",
+        "institution_name": "Institució Catalana de Recerca i Estudis Avançats",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Catalan Institution for Research & Advanced Studies, ICREA, Barcelona, Spain",
+          "Department of Chemical Engineering, Universitat Politècnica de Catalunya, EEBE, Barcelona, Spain",
+          "Department of Chemistry and Chemical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97cd3909c7f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I124386471",
+        "institution_name": "Khulna University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Societal Risk Research (CSR), Karlstad University, Sweden",
+          "Environmental Science Discipline, Khulna University, Khulna-9208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14c05fc4a559",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I124601658",
+        "institution_name": "University of Parma",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "BiOrbic Research Ireland Centre for Bioeconomy, Dublin, Ireland",
+          "Consorzio Italbiotec, 20126, Milan, Italy",
+          "Department of Environmental and Energy Sciences, Division of Environmental Systems Analysis, Chalmers University of Technology, 412 96, Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e12ad2574281",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1310815967",
+        "institution_name": "Central European Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Central European Institute of Technology, Brno University of Technology, CZ-601 77 Brno, Czech Republic",
+          "Linköping University, Campus Norrköping, Laboratory of Organic Electronics, SE-602 21 Norrköping, Sweden",
+          "Linköping University, Campus Norrköping, Laboratory of Organic Electronics, SE-602 21 Norrköping, Sweden; Central European Institute of Technology, Brno Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fe13a5a36e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1316901054",
+        "institution_name": "Conservation International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Conservation International, Monrovia, 1500, Liberia",
+          "Linnaeus University Faculty of Health and Life Sciences: Linneuniversitet Fakulteten for halsö- och livsvetenskap, Kalmar, 391 82, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c57201aea508",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1320288732",
+        "institution_name": "Plant & Food Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Molecular Ecology and Evolution Group, Lund University, 223 62 Lund, Sweden",
+          "Plant and Food Research Limited, Nelson 7010, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da7b05ae7c2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1332522234",
+        "institution_name": "International Maritime Organization",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Marine Technology and GBS at International Maritime Organization, London, UK",
+          "World Maritime University (WMU), Malmö, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94ecf369ae21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I1334950195",
+        "institution_name": "Australian Nuclear Science and Technology Organisation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden",
+          "Laboratoire de Physique des Solides, UMR 8502, CNRS, Université Paris Saclay, 91400 Orsay, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8da8529d363",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I139264467",
+        "institution_name": "Seoul National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Research Institute of Agriculture and Life Sciences, Seoul National University, Seoul, Republic of Korea; Department of Biology, Lund University, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c55a16f860e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I140494188",
+        "institution_name": "Université de Technologie de Troyes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Centre for Interdisciplinary Studies in Sustainable Development, Institute Charles Delaunay, UMR n°6279 STMR (Science and Technology for Risk Management) CNRS T",
+          "Division of Industrial Ecology, School of Industrial Engineering and Management, Royal Institute of Technology (KTH), SE-100 44 Stockholm, Sweden",
+          "Veolia Environnement Recherche et Innovation, 10 rue Jacques Daguerre, 92 500 Rueil-Malmaison, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9601afd2a027",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I15477984",
+        "institution_name": "James Hutton Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Soil and Environment, Swedish University of Agricultural Sciences (SLU), SE-75007 Uppsala, Sweden",
+          "The James Hutton Institute, Craigiebuckler Aberdeen AB15 8QH, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e50d201b2949",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I170013655",
+        "institution_name": "Isfahan University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Isfahan University of Technology, Isfahan 84156-83111, Iran",
+          "Swedish Centre for Resource Recovery , Department of Resource Recovery and Building Technology ,",
+          "Swedish Centre for Resource Recovery, Department of Resource Recovery and Building Technology, Faculty of Textiles, Engineering and Business, University of Borå"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da7cc2c3bfca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I170201317",
+        "institution_name": "University of Pittsburgh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, University of Pittsburgh, Pittsburgh, PA, 15260, USA",
+          "Department of Ecology and Genetics, Section of Animal Ecology, Evolutionary Biology Centre, Uppsala University, Norbyvägen 18D, 75236, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7863d4482b1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I171256487",
+        "institution_name": "University of Technology - Iraq",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Dept. of Building and Construction Engineering, Univ. of Technology, 19006, Baghdad, Iraq",
+          "Dept. of Civil, Environmental, and Natural Resources Engineering, Luleå Univ. of Technology, 97187, Luleå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28ca60218cbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I174025329",
+        "institution_name": "University of the Sunshine Coast",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Environmental Sustainability Research Centre, Brock University, Canada",
+          "SWEDESD, Department of Women's and Children's Health, Uppsala University, Sweden",
+          "Sustainability Research Centre, School of Law and Society, University of the Sunshine Coast, Maroochydore, DC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c5d57365b4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I174306211",
+        "institution_name": "Technion – Israel Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil and Environmental Engineering, Technion– Israel Institute of Technology, Haifa, 3200003, Israel",
+          "IVL Swedish Environmental Research Institute, Valhallavägen 81, Stockholm, 11428, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e40e34547b2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I182212641",
+        "institution_name": "University of Salzburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Environment and Biodiversity, University of Salzburg, Salzburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cca083e89862",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I186803428",
+        "institution_name": "Brock University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Environmental Sustainability Research Centre, Brock University, Canada",
+          "SWEDESD, Department of Women's and Children's Health, Uppsala University, Sweden",
+          "Sustainability Research Centre, School of Law and Society, University of the Sunshine Coast, Maroochydore, DC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ee214e0c876",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I189158943",
+        "institution_name": "University of Milan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Lund University Centre for Sustainability Studies, Lund University, Lund, Sweden",
+          "University of Milan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7833210eeca6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I193619901",
+        "institution_name": "Constructor University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "CRETUS , Department of Applied Economics , University of Santiago de Compostela , Santiago de Compostela , Spain",
+          "Center for Ocean and Society , Kiel University , Kiel , Germany",
+          "Center for Ocean and Society, Kiel University, Kiel, Germany CRETUS,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-146455bd24ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I195740183",
+        "institution_name": "University of Moratuwa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Textile and Apparel Engineering, University of Moratuwa, Katubedda, Moratuwa, 10400, Sri Lanka",
+          "Swedish School of Textiles, University of Borås, 501 90, Borås, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffcc92290797",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I205889620",
+        "institution_name": "International Centre for Diarrhoeal Disease Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          ". Environmental Health and WASH, Health System and Population Studies Division, icddr,b, Dhaka 1212, Bangladesh",
+          "Environmental Health and WASH Health System and Population Studies Division icddr,",
+          "Global Health and Migration Unit, Department of Women's and Children's Health, Uppsala University, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc8500b04954",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2801994115",
+        "institution_name": "European Space Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "European Space Agency , AI Sweden ,",
+          "UN United Nations"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-487e736bba5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I2802891092",
+        "institution_name": "Machakos University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering Sciences and Mathematics, Lulea University of Technology, Sweden",
+          "Department of Mechanical and Manufacturing Engineering, Machakos University, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a56dbe78ad7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I3129864162",
+        "institution_name": "Lúrio University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Center for Macroecology, Evolution and Climate, Globe Institute, University of Copenhagen, P.O. Box 2100, Copenhagen, Denmark",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique; Center for Macroecology, Evolution and Climate, Globe Institute, University of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6919d2cd8256",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I37987034",
+        "institution_name": "Guangzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Linköping University - Guangzhou University Research Center on Urban Sustainable Development, School of Environmental Science and Engineering, Guangzhou Univers",
+          "Nuclear Chemistry and Industrial Material Recycling, Department of Chemistry and Chemical Engineering, Chalmers University of Technology, Gothenburg, 412 96, Sw"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbdaf83fd081",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "ENSAIT, GEMTEX, F-59100, Roubaix, France",
+          "Soochow Univ, College of Textile and Clothing Engineering, Suzhou, Jiangsu, 215006, China",
+          "Univ Lille Nord de France, F-59000, Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-722c3033b701",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I39268498",
+        "institution_name": "University of Isfahan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, University of Isfahan, Isfahan, Iran",
+          "Swedish Centre for Resource Recovery, University of Borås, Borås, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6147d4eb2cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210097247",
+        "institution_name": "Heinz Maier-Leibnitz Zentrum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Heinz Maier-Leibnitz Zentrum (MLZ), Lichtenbergstrasse 1 85747, Garching, Germany ,",
+          "Laboratoire de Physique des Solides, UMR 8502, CNRS, Université Paris Saclay, 91400 Orsay, France,",
+          "Lund Institute for Advanced Neutron and X-ray Science, 223 70 Lund, Sweden,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-727b74e87dff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210111246",
+        "institution_name": "Matériaux Ingénierie et Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial and Materials Science, Chalmers University of Technology, Rännvägen 2A, 41258 Gothenburg, Sweden",
+          "Laboratoire MATEIS, Institut National des Sciences Appliquées Lyon, Bât. B. Pascal, Avenue Jean Capelle, 69621 Villeurbanne, France",
+          "Wallenberg Wood Science Centre, Chalmers University of Technology, Kemigården 4, 41296 Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4e798fe15c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sweden?",
+      "evidence": {
+        "institution_id": "I4210113248",
+        "institution_name": "Indian Institute of Technology Palakkad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sweden\"",
+          "author country SE"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Indian Institute of Technology Palakkad, Palakkad 678 557, India",
+          "SeRC (Swedish e-Science Research Centre) and FLOW, Department of Engineering Mechanics, KTH, SE-10044 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c25679fc2cc0",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I2800664555",
+        "institution_name": "RISE Research Institutes of Sweden",
+        "works": 43
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3531ff27d78a",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I3025081897",
+        "institution_name": "Göteborgs Stads",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec416dbe2b59",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2724306746",
+        "title": "Kassarna sprids med vinden, informationen ligger i lä: en studie av informationsflödet vid den svenska implementeringen av EU:s direktiv om plastbärkassar",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93f6dd1d6658",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2736645286",
+        "title": "En undersökning om förekomsten av mikroplast i västsvenska blåmusslor (Mytilus edulis).",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1715a261f30f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2738932140",
+        "title": "Spridningen av gummigranulat från konstgräsplaner. - En undersökning av Aggarpsvallen i Svedala kommun",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3449ec4373e7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2748043538",
+        "title": "Gummigranulat på konstgräsplaner - en miljörisk till följd av spridning via dagvattensystemet.",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b597fd930efa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2776169431",
+        "title": "Jämförelse av alternativa fyllnadsmaterial till konstgräsplaner",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5bd38c39c89",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2788689544",
+        "title": "Lakvatten som spridningskälla för mikroplast",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4b2417bd0f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2887654051",
+        "title": "Antropocen : vad, när och hur?",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1371b242d43d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2953506175",
+        "title": "Ökad plaståtervinning vs giftfria materialflöden - En analys av ändringen av POPs-förordningen",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cf817448941",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2953525704",
+        "title": "Finns det mikroplaster i Lunds dagvatten och fungerar densitetseparation som analysmetod",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb8db8eaafdc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2953559000",
+        "title": "Rör(l)igt mål mot ökad återvinning av plast - En studie av den svenska dagligvaruhandelns mål om materialåtervinningsbara plastförpackningar",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6bc2b429519",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2955478081",
+        "title": "Hur påverkas nedskräpningsbeteende? Positiva och negativa budskap mot fimpnedskräpning",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4be6d88793f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3082786330",
+        "title": "Varför återvinns inte fler plastförpackningar? En kartläggning av hinder för en ökad materialåtervinning av plastförpackningar i Sverige",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd527e9b3a45",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3134749900",
+        "title": "Beach litter in West Greenland: a source analysis : Kalaallit Nunaata Kitaani sissani eqqakkat: eqqakkat suminngaanneernerinik misissuineq Strandaffald fra Vest Grønland: en kildeanalyse",
+        "language": "fi"
+      },
+      "current_value": "language fi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1462a2dc375d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W47756777",
+        "title": "Omvårdnadsrutiner för katt med astma",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-885f394e67fa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W646794952",
+        "title": "Just In Time : Effektivisering av materialflöden med hjälp av principer från Inventory Management och Production Management",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f7d92084f2d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7111449035",
+        "title": "Environmental impact of bioplastic from forest industrial wastewater : A comparative life cycle assessment of polypropylene (PP) and polyhydroxyalkanoates (PHA) from Gruvöns pulp- and paper mill",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5481630f571c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7111450036",
+        "title": "Packaging with improved environmental and sale aspects : A project in collaboration with Primus Sverige AB",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39101445292b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112683103",
+        "title": "Concept development of granular traps : A study to reduce the spread of microplastics from artificial turf",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5dee7b195be",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7119560554",
+        "title": "From Residual Waste to Resource – Climate Impact of Introducing a Material Recovery Facility for Household Residual Waste in Linköping",
+        "language": "sv"
+      },
+      "current_value": "language sv",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

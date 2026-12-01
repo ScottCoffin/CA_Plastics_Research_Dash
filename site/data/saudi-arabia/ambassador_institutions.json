@@ -1,0 +1,498 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:28:57Z",
+  "region": "saudi-arabia",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I28022161",
+      "name": "King Saud University",
+      "type": "education",
+      "works": 299,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f81g417",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82952536",
+      "name": "King Khalid University",
+      "type": "education",
+      "works": 149,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052kwzs30",
+      "acronyms": [
+        "KKU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134085113",
+      "name": "King Fahd University of Petroleum and Minerals",
+      "type": "education",
+      "works": 146,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03yez3163",
+      "acronyms": [
+        "KFUPM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I185163786",
+      "name": "King Abdulaziz University",
+      "type": "education",
+      "works": 104,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ma4wv74",
+      "acronyms": [
+        "KAU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71920554",
+      "name": "King Abdullah University of Science and Technology",
+      "type": "education",
+      "works": 104,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01q3tbs38",
+      "acronyms": [
+        "KAUST",
+        "KBD"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I106778892",
+      "name": "Princess Nourah bint Abdulrahman University",
+      "type": "education",
+      "works": 67,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b0cyh02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4626487",
+      "name": "King Faisal University",
+      "type": "education",
+      "works": 64,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00dn43547",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I240666556",
+      "name": "Imam Mohammad ibn Saud Islamic University",
+      "type": "education",
+      "works": 60,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05gxjyb39",
+      "acronyms": [
+        "IMISU",
+        "IMSIU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142608572",
+      "name": "Prince Sattam Bin Abdulaziz University",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04jt46d36",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I179331831",
+      "name": "Taif University",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014g1a453",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I72264486",
+      "name": "University of Tabuk",
+      "type": "education",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04yej8x59",
+      "acronyms": [
+        "PFSCBR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210088963",
+      "name": "University of Ha'il",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013w98a82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I91450128",
+      "name": "Jazan University",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02bjnq803",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I156216236",
+      "name": "Qassim University",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01wsfe280",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210099699",
+      "name": "University of Jeddah",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015ya8798",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I138564716",
+      "name": "Prince Mohammad bin Fahd University",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03d64na34",
+      "acronyms": [
+        "PMU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I199693650",
+      "name": "Umm al-Qura University",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xjqrm90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I76571253",
+      "name": "Imam Abdulrahman Bin Faisal University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038cy8j79",
+      "acronyms": [
+        "IAU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I47164929",
+      "name": "Najran University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05edw4a90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1284598098",
+      "name": "King Abdulaziz City for Science and Technology",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tdz6m39",
+      "acronyms": [
+        "KACST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118590987",
+      "name": "Northern Border University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j9tzj20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210151290",
+      "name": "Islamic University of Madinah",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rcp1y74",
+      "acronyms": [
+        "IUM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I199702508",
+      "name": "Jouf University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zsyt821",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I23075662",
+      "name": "Taibah University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xv1nn60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195631090",
+      "name": "Majmaah University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01mcrnj60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142024983",
+      "name": "Prince Sultan University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053mqrf26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165529",
+      "name": "University of Business and Technology",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tcr1n44",
+      "acronyms": [
+        "UBT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112337",
+      "name": "University of Hafr Al-Batin",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/021jt1927",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52207611",
+      "name": "Al Baha University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0403jak37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125946",
+      "name": "Saudi Water Authority",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02m5hv882",
+      "acronyms": [
+        "SWA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210136004",
+      "name": "University of Bisha",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040548g92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I206935292",
+      "name": "Shaqra University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hawb687",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127754",
+      "name": "Ministry of Health",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030atj633",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405258317",
+      "name": "National Center for Wildlife",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00f66ec31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134359838",
+      "name": "Alfaisal University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00cdrtq48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400600919",
+      "name": "Batterjee Medical College",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00dqry546",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82401606",
+      "name": "Jubail Industrial College",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01rw40d12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405272187",
+      "name": "Saudi Food and Drug Authority",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qdtqk38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

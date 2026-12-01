@@ -1,0 +1,193 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:21:04Z",
+  "region": "zambia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b3d49a534014",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I175548057",
+        "institution_name": "Vinayaka Missions University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Aarupadai Veedu Institute of Technology, Vinayaka Missions Research Foundation (VMRF - DU), Paiyanur, Chennai, Tamil Nadu, 603",
+          "Oliver R. Tambo Africa Research Chair Initiative (ORTARChI) Environment and Development, The Copperbelt University, Kitwe, 21692 Zambia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b353fab55db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan; School of Veterinary",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido, 060-0818, Japan; School of Veterinary Medicine, The University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88c38d5daa54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I195931504",
+        "institution_name": "Egerton University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Chair-Environment and Development, Oliver R. Tambo Africa Research Chairs Initiative (ORTARChI), Copperbelt University, Kitwe 10101, Zambia",
+          "Department of Biological Sciences, Egerton University, Egerton 20115, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e45fd7db5382",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, School of Mathematics and Natural Sciences, The Copperbelt University, Riverside, Jambo Drive, P O Box 21692, Kitwe, Zambia",
+          "School of Civil, Environmental and Architectural Engineering, College of Engineering, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul 02841, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a9376753e2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Department of Metallurgical Engineering, School of Mines, The University of Zambia, Lusaka 32379, Zambia",
+          "Department of Mining and Explosives Engineering, Missouri University of Science and Technology, Rolla, MO 65409, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a7fc30ffe10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Science, School of Agricultural Sciences, University of Zambia, P.O. Box 32379, Lusaka, Zambia",
+          "Department of Paraclinical Sciences, Faculty of Veterinary Medicine, Norwegian University of Life Sciences, 1433 Ås, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c7f49e3befb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zambia?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zambia\"",
+          "author country ZM"
+        ],
+        "affiliation_examples": [
+          "Chair-Environment and Development, Oliver R. Tambo Africa Research Chairs Initiative (ORTARChI), Copperbelt University, Kitwe 10101, Zambia",
+          "Forest Science Postgraduate Program, Department of Plant and Soil Sciences, Plant Sciences Complex, University of Pretoria, Private Bag x20, Hatfield, Pretoria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

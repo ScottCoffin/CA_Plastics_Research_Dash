@@ -1,0 +1,493 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "paraguay",
+  "name": "Paraguay",
+  "iso": "PY",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 7,
+    "first_year": 2021,
+    "last_complete_year": 2025,
+    "works_with_pmid": 3
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 2,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 4
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 1
+    },
+    {
+      "id": "T10783",
+      "name": "Additive Manufacturing and 3D Printing Technologies",
+      "count": 1
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I8379220",
+      "name": "Universidad Nacional de Asunción",
+      "ror": "https://ror.org/03f27y887",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4210105728",
+      "name": "Universidad del Cono Sur de las Américas",
+      "ror": "https://ror.org/01h8yp048",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210143062",
+      "name": "Para La Tierra",
+      "ror": "https://ror.org/05bk8br84",
+      "type": "nonprofit",
+      "works": 1
+    },
+    {
+      "id": "I4210157743",
+      "name": "Universidad Privada del Este",
+      "ror": "https://ror.org/05azpw996",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405265977",
+      "name": "Universidad La Paz",
+      "ror": "https://ror.org/034ebdq29",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5071144359",
+      "name": "Diana Diez-Pérez-Núñez",
+      "works": 3
+    },
+    {
+      "id": "A5004568293",
+      "name": "Erenia Maidana",
+      "works": 1
+    },
+    {
+      "id": "A5044413348",
+      "name": "Cullen Micheal Mackenzie",
+      "works": 1
+    },
+    {
+      "id": "A5047425707",
+      "name": "Inés Arenas",
+      "works": 1
+    },
+    {
+      "id": "A5071566986",
+      "name": "Derlysa Colmán",
+      "works": 1
+    },
+    {
+      "id": "A5093085370",
+      "name": "Gabriela Soledad Gómez Centurión",
+      "works": 1
+    },
+    {
+      "id": "A5104184801",
+      "name": "Fabio Guillermo Dávalos Giménez",
+      "works": 1
+    },
+    {
+      "id": "A5108871414",
+      "name": "Maria Leticia Gamarra",
+      "works": 1
+    },
+    {
+      "id": "A5114716251",
+      "name": "Francisco Moreno-Schribertschnik",
+      "works": 1
+    },
+    {
+      "id": "A5116446262",
+      "name": "Gerson Andrés Vera Alzate",
+      "works": 1
+    },
+    {
+      "id": "A5146062062",
+      "name": "Deyanira Peralta",
+      "works": 1
+    },
+    {
+      "id": "A5146066944",
+      "name": "Dahiana Serafini",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 3
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Paraguay.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Paraguay.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Paraguay.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Paraguay.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Paraguay beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Paraguay.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Paraguay can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

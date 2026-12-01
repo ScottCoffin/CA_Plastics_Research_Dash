@@ -1,0 +1,352 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:48:35Z",
+  "region": "panama",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 12,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 12,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-e0e60ca7061f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Analytical Chemistry Department, FCNET, Universidad de Panamá, Ciudad Universitaria, Estafeta Universitaria, 3366, Panamá 4, Panama City, Panama",
+          "Analytical Chemistry Department, FCNET, Universidad de Panamá, Ciudad Universitaria, Estafeta Universitaria, Panama City, Panama",
+          "Laser Chemistry Research Group, Department of Analytical Chemistry, Faculty of Chemistry, Complutense University of Madrid, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73561e1e066b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, University of Granada, Granada, Spain",
+          "Department of Organic Chemistry, University of Panama, Panama City, Panama",
+          "Departmet of Organic Chemistry, Universidad de Panamá, Panamá, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea143b277ab6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I103187081",
+        "institution_name": "Smithsonian Institution",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, 8 Quai Antoine 1er, MC-98000, Monaco",
+          "Smithsonian Tropical Research Institute, Smithsonian Institution, Ciudad de Panamá, 0843-03092, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6dc7f73998c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I196817621",
+        "institution_name": "Carnegie Institution for Science",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\""
+        ],
+        "affiliation_examples": [
+          "Carnegie Institution of Washington, Department of Plant Biology, 290 Panama Street, stanford, CA, 94305-1297",
+          "Carnegie Institution of Washington, Department of Plant Biology, stanford",
+          "Department of Plant Biology, Carnegie Institution of Washington, 290 Panama Street, 94305-1297, Stanford, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0ea0d27c24b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I201799495",
+        "institution_name": "Middle East Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Middle East Technical University, 06800 Ankara, Turkey",
+          "Sistema Nacional de Investigación, SENACYT, Edificio 205, Ciudad del Saber, Clayton, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a821693a1bda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I4210095419",
+        "institution_name": "Carnegie Department of Plant Biology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\""
+        ],
+        "affiliation_examples": [
+          "Carnegie Institution of Washington, Department of Plant Biology, 290 Panama Street, stanford, CA, 94305-1297",
+          "Carnegie Institution of Washington, Department of Plant Biology, stanford",
+          "Department of Plant Biology, Carnegie Institution of Washington, 290 Panama Street, 94305-1297, Stanford, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6b8fed35e6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I4210112678",
+        "institution_name": "Universidad de la Costa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Coiba Scientific Station (Coiba AIP), Panama City, Panama",
+          "GeMarc and GESSA Research Groups, Civil and Environmental Department, Universidad de la Costa, Barranquilla, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9facd8ab158",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Panama\""
+        ],
+        "affiliation_examples": [
+          "Stanford University, 367 Panama St, Stanford, CA 94305, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c61391b3bae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I4210144557",
+        "institution_name": "Scientific Centre of Monaco",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Panama\"",
+          "author country PA"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, 8 Quai Antoine 1er, MC-98000, Monaco",
+          "Smithsonian Tropical Research Institute, Smithsonian Institution, Ciudad de Panamá, 0843-03092, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f81afc07fbdf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I43522216",
+        "institution_name": "California State University, Sacramento",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Panama\""
+        ],
+        "affiliation_examples": [
+          "CDS Technologies, Inc., 3028 Panama Avenue, Carmichael, CA 95608",
+          "Department of Civil Engineering, California State University, Sacramento, CA 95819",
+          "Office of Water Programs"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dfafb81b6e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I86519309",
+        "institution_name": "The University of Texas at Austin",
+        "works": 2,
+        "signals": [
+          "author country PA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3f5878ccb79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Panama?",
+      "evidence": {
+        "institution_id": "I114395901",
+        "institution_name": "University of Nebraska–Lincoln",
+        "works": 1,
+        "signals": [
+          "author country PA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f8e7bcab5ae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3194493013",
+        "title": "Occurrence of microplastics in the digestive tract of fishes from Reserva Natural de Usos Múltiples Monterrico, Guatemala",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d49469967e31",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215379952",
+        "title": "ATRAYENTES NATURALES PARA LA CAPTURA DEL PICUDO DEL PIFÁ (Palmelampius heinrichi O’Brien)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6882b3735d13",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216252901",
+        "title": "Caracterización de residuos plásticos derivados de la crisis hídrica de 2025 en transectos humanos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

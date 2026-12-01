@@ -1,0 +1,312 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T13:27:55Z",
+  "region": "new-zealand",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I154130895",
+      "name": "University of Auckland",
+      "type": "education",
+      "works": 181,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03b94tp07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I185492890",
+      "name": "University of Canterbury",
+      "type": "education",
+      "works": 104,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03y7q9t39",
+      "acronyms": [
+        "UC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80281795",
+      "name": "University of Otago",
+      "type": "education",
+      "works": 69,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jmxt844",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51158804",
+      "name": "Massey University",
+      "type": "education",
+      "works": 49,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052czxv31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41156924",
+      "name": "Victoria University of Wellington",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0040r6f76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52179390",
+      "name": "University of Waikato",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013fsnh78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I154136665",
+      "name": "Scion",
+      "type": "facility",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048r72142",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I39854758",
+      "name": "Auckland University of Technology",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zvqw119",
+      "acronyms": [
+        "AUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132331",
+      "name": "New Zealand Institute for Public Health and Forensic Science",
+      "type": "facility",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0405trq15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I62912653",
+      "name": "Cawthron Institute",
+      "type": "nonprofit",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03sffqe64",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1320288732",
+      "name": "Plant & Food Research",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02bchch95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I11886867",
+      "name": "GNS Science",
+      "type": "facility",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03vaqfv64",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I184746854",
+      "name": "Lincoln University",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ps1r162",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I99121787",
+      "name": "MacDiarmid Institute for Advanced Materials and Nanotechnology",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gjfdj81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I45935490",
+      "name": "National Institute of Water and Atmospheric Research",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04hxcaz34",
+      "acronyms": [
+        "NIWA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41125697",
+      "name": "AgResearch",
+      "type": "government",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0124gwh94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405260297",
+      "name": "Bioeconomy Science Institute",
+      "type": "government",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j13xx78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I872614749",
+      "name": "Unitec Institute of Technology",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01px84952",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I86609021",
+      "name": "Manaaki Whenua – Landcare Research",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02p9cyn66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142216",
+      "name": "Department of Conservation",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03mh7j916",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405259964",
+      "name": "Earth Sciences New Zealand",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zww1c82",
+      "acronyms": [
+        "ESNZ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I65321883",
+      "name": "Motu Economic and Public Policy Research",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03zdy0d17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I132610948",
+      "name": "Waikato Institute of Technology",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02bjhj961",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I138377626",
+      "name": "Wellington Institute of Technology",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ycgmc41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

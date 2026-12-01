@@ -1,0 +1,641 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "puerto-rico",
+  "name": "Puerto Rico",
+  "iso": "PR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 36,
+    "first_year": 1970,
+    "last_complete_year": 2025,
+    "works_with_pmid": 11
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 8,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 15
+    },
+    {
+      "id": "T12165",
+      "name": "Environmental Education in Latin America",
+      "count": 6
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 2
+    },
+    {
+      "id": "T10005",
+      "name": "Ecology and Vegetation Dynamics Studies",
+      "count": 1
+    },
+    {
+      "id": "T10032",
+      "name": "Marine Plankton and Biogeochemistry",
+      "count": 1
+    },
+    {
+      "id": "T10170",
+      "name": "Retinal Diseases and Treatments",
+      "count": 1
+    },
+    {
+      "id": "T10190",
+      "name": "Air Quality and Health Impacts",
+      "count": 1
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 1
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 1
+    },
+    {
+      "id": "T11004",
+      "name": "Crustacean biology and ecology",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I60388903",
+      "name": "University of Puerto Rico-Mayaguez",
+      "ror": "https://ror.org/00wek6x04",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I200399037",
+      "name": "University of Puerto Rico System",
+      "ror": "https://ror.org/02yg0nm07",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4210150461",
+      "name": "University of Puerto Rico at Aguadilla",
+      "ror": "https://ror.org/04w7hre37",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I1662191",
+      "name": "University of Puerto Rico at Río Piedras",
+      "ror": "https://ror.org/0453v4r20",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I158818660",
+      "name": "University of Puerto Rico, Medical Sciences Campus",
+      "ror": "https://ror.org/00h25w961",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I23968078",
+      "name": "University of Puerto Rico at Humacao",
+      "ror": "https://ror.org/020wm8g88",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I2802847651",
+      "name": "University of Puerto Rico at Ponce",
+      "ror": "https://ror.org/04vs2n780",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210159918",
+      "name": "Ana G. Mendez University System",
+      "ror": "https://ror.org/05r9v2c42",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I15070125",
+      "name": "University of Puerto Rico at Cayey",
+      "ror": "https://ror.org/00yxqn620",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I185665358",
+      "name": "InterAmerican University of Puerto Rico",
+      "ror": "https://ror.org/00xcgnn15",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I197439959",
+      "name": "Universidad Del Este",
+      "ror": "https://ror.org/01agkhd16",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I2800529513",
+      "name": "Atlantic University College",
+      "ror": "https://ror.org/0525rz773",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210132491",
+      "name": "International Institute of Tropical Forestry",
+      "ror": "https://ror.org/042re3x97",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I4210158873",
+      "name": "University of Puerto Rico at Bayamón",
+      "ror": "https://ror.org/058hjkk82",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5017280862",
+      "name": "Elvin Rubén Hernandez",
+      "works": 6
+    },
+    {
+      "id": "A5054969854",
+      "name": "Brenda J. RamosSantana",
+      "works": 6
+    },
+    {
+      "id": "A5078679663",
+      "name": "Nadathur S. Govind",
+      "works": 2
+    },
+    {
+      "id": "A5083916797",
+      "name": "Nikolaos V. Schizas",
+      "works": 2
+    },
+    {
+      "id": "A5093777373",
+      "name": "Melissa I. Ortiz-Román",
+      "works": 2
+    },
+    {
+      "id": "A5102025815",
+      "name": "Félix R. Román",
+      "works": 2
+    },
+    {
+      "id": "A5000170340",
+      "name": "Mónica Rivera‐Díaz",
+      "works": 1
+    },
+    {
+      "id": "A5000657452",
+      "name": "Zulma Acevedo Figueroa",
+      "works": 1
+    },
+    {
+      "id": "A5001130400",
+      "name": "D. Méndez",
+      "works": 1
+    },
+    {
+      "id": "A5002771419",
+      "name": "Keisharie N. Pagán-Malavé",
+      "works": 1
+    },
+    {
+      "id": "A5002808822",
+      "name": "María Fernanda Barberena-Arias",
+      "works": 1
+    },
+    {
+      "id": "A5007118532",
+      "name": "Wandaliz Torres‐García",
+      "works": 1
+    },
+    {
+      "id": "A5008166332",
+      "name": "Jaaziel E. García-Hernández",
+      "works": 1
+    },
+    {
+      "id": "A5025199888",
+      "name": "Mauricio Cabrera‐Ríos",
+      "works": 1
+    },
+    {
+      "id": "A5025531683",
+      "name": "Paul Antony Sundaram",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 16
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 4
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 2
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 2
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 2
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 1
+    },
+    {
+      "iso": "BB",
+      "name": "Barbados",
+      "works": 1
+    },
+    {
+      "iso": "CH",
+      "name": "Switzerland",
+      "works": 1
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 1
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Puerto Rico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Puerto Rico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Puerto Rico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Puerto Rico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Puerto Rico beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Puerto Rico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Puerto Rico can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

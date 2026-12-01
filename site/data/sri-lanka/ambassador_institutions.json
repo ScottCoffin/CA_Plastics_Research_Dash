@@ -1,0 +1,264 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:52:37Z",
+  "region": "sri-lanka",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I172828483",
+      "name": "University of Sri Jayewardenepura",
+      "type": "education",
+      "works": 139,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rm76t37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I111199411",
+      "name": "University of Peradeniya",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/025h79t26",
+      "acronyms": [
+        "UOP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195740183",
+      "name": "University of Moratuwa",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0491f5305",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I908128300",
+      "name": "Sabaragamuwa University of Sri Lanka",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/045vwzt11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I128559575",
+      "name": "University of Ruhuna",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033jvzr14",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I90678064",
+      "name": "University of Colombo",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02phn5242",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I181714291",
+      "name": "Open University of Sri Lanka",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/011rrqf91",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52004705",
+      "name": "Uva Wellassa University",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05mqkk958",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142651801",
+      "name": "University of Kelaniya",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02r91my29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192365124",
+      "name": "Sri Lanka Institute of Information Technology",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00fhk4582",
+      "acronyms": [
+        "SLIIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210130240",
+      "name": "National Aquatic Resources Research and Development Agency",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rcm3a66",
+      "acronyms": [
+        "NARA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I198412587",
+      "name": "University of Jaffna",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02fwjgw17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I175606534",
+      "name": "Wayamba University of Sri Lanka",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043yykt67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210126053",
+      "name": "Industrial Technology Institute",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0302fn725",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210109681",
+      "name": "Eastern University, Sri Lanka",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jrs3715",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I197250369",
+      "name": "General Sir John Kotelawala Defence University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04n37he08",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129956861",
+      "name": "National Institute of Fundamental Studies",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03wvtrq14",
+      "acronyms": [
+        "NIFS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210155182",
+      "name": "Sri Lanka Institute of Nanotechnology",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bnbgj20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210089074",
+      "name": "Coconut Research Institute",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0098ak319",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I181412377",
+      "name": "South Eastern University of Sri Lanka",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007vzmy24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

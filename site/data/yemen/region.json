@@ -1,0 +1,613 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "yemen",
+  "name": "Yemen",
+  "iso": "YE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 31,
+    "first_year": 2011,
+    "last_complete_year": 2025,
+    "works_with_pmid": 8
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 7,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 8
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 3
+    },
+    {
+      "id": "T10687",
+      "name": "Innovative concrete reinforcement materials",
+      "count": 3
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 2
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 2
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 2
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 2
+    },
+    {
+      "id": "T10050",
+      "name": "Multi-Criteria Decision Making",
+      "count": 1
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 1
+    },
+    {
+      "id": "T10270",
+      "name": "Blockchain Technology Applications and Security",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I170535673",
+      "name": "Sana'a University",
+      "ror": "https://ror.org/04hcvaf32",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I288216842",
+      "name": "Thamar University",
+      "ror": "https://ror.org/04tsbkh63",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4210160302",
+      "name": "Amran University",
+      "ror": "https://ror.org/055y2t972",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I118692353",
+      "name": "University of Science and Technology",
+      "ror": "https://ror.org/05bj7sh33",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I36197038",
+      "name": "Taiz University",
+      "ror": "https://ror.org/03jwcxq96",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4388482659",
+      "name": "Albaydha University",
+      "ror": "https://ror.org/0505vtn61",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I31605765",
+      "name": "Hodeidah University",
+      "ror": "https://ror.org/05fkpm735",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405256232",
+      "name": "International University of Technology Twintech",
+      "ror": "https://ror.org/03xzttv08",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I70374766",
+      "name": "University of Aden",
+      "ror": "https://ror.org/02w043707",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I78137547",
+      "name": "Ibb University",
+      "ror": "https://ror.org/00fhcxc56",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5028266299",
+      "name": "Ahmed Al-Mansour",
+      "works": 3
+    },
+    {
+      "id": "A5029749829",
+      "name": "Yasser M. Alghrafy",
+      "works": 3
+    },
+    {
+      "id": "A5068879332",
+      "name": "Mugahed Amran",
+      "works": 3
+    },
+    {
+      "id": "A5000389308",
+      "name": "Sameer A. M. Abdulrahman",
+      "works": 1
+    },
+    {
+      "id": "A5002113173",
+      "name": "S. Jeba Prasanna Idas",
+      "works": 1
+    },
+    {
+      "id": "A5005861564",
+      "name": "Ahmed Hasan Alwathaf",
+      "works": 1
+    },
+    {
+      "id": "A5007347907",
+      "name": "Fotoon Sayegh",
+      "works": 1
+    },
+    {
+      "id": "A5012356067",
+      "name": "Abdulhakim Mohsen Ahmed",
+      "works": 1
+    },
+    {
+      "id": "A5012976687",
+      "name": "Taha Rajeh",
+      "works": 1
+    },
+    {
+      "id": "A5017186154",
+      "name": "Byung-Hun Go",
+      "works": 1
+    },
+    {
+      "id": "A5020931759",
+      "name": "A. M. Badiea",
+      "works": 1
+    },
+    {
+      "id": "A5029885415",
+      "name": "Adham Mohammed Alnadish",
+      "works": 1
+    },
+    {
+      "id": "A5030259421",
+      "name": "Tsogchuluun Davaadorj",
+      "works": 1
+    },
+    {
+      "id": "A5035660410",
+      "name": "Jeyoung Park",
+      "works": 1
+    },
+    {
+      "id": "A5036500364",
+      "name": "Nabil A. Al-Shwafi",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 8
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 7
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 5
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 5
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 4
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 3
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 3
+    },
+    {
+      "iso": "PL",
+      "name": "Poland",
+      "works": 3
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 2
+    },
+    {
+      "iso": "IQ",
+      "name": "Iraq",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Yemen.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Yemen.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Yemen.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Yemen.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Yemen beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Yemen.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Yemen can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

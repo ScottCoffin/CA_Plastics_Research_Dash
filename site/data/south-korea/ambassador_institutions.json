@@ -1,0 +1,1904 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:47:30Z",
+  "region": "south-korea",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I197347611",
+      "name": "Korea University",
+      "type": "education",
+      "works": 372,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047dqcg40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I88761825",
+      "name": "Korea University of Science and Technology",
+      "type": "education",
+      "works": 308,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000qzf213",
+      "acronyms": [
+        "KUST",
+        "UST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I133437993",
+      "name": "Korea Institute of Ocean Science and Technology",
+      "type": "facility",
+      "works": 200,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032m55064",
+      "acronyms": [
+        "KIOST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I848706",
+      "name": "Sungkyunkwan University",
+      "type": "education",
+      "works": 195,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04q78tk20",
+      "acronyms": [
+        "SKKU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193775966",
+      "name": "Yonsei University",
+      "type": "education",
+      "works": 190,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01wjejq96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I139264467",
+      "name": "Seoul National University",
+      "type": "education",
+      "works": 178,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04h9pn542",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I35928602",
+      "name": "Kyung Hee University",
+      "type": "education",
+      "works": 173,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zqcg218",
+      "acronyms": [
+        "KHU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24062138",
+      "name": "Konkuk University",
+      "type": "education",
+      "works": 171,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/025h1m602",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4575257",
+      "name": "Hanyang University",
+      "type": "education",
+      "works": 170,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/046865y68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I31419693",
+      "name": "Kyungpook National University",
+      "type": "education",
+      "works": 149,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040c17130",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I191879574",
+      "name": "Inha University",
+      "type": "education",
+      "works": 138,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01easw929",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I111277659",
+      "name": "Chonnam National University",
+      "type": "education",
+      "works": 134,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05kzjxq56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28777354",
+      "name": "Sejong University",
+      "type": "education",
+      "works": 129,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00aft1q37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I196345858",
+      "name": "Chungnam National University",
+      "type": "education",
+      "works": 126,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0227as991",
+      "acronyms": [
+        "CNU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4921948",
+      "name": "Pusan National University",
+      "type": "education",
+      "works": 125,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01an57a31",
+      "acronyms": [
+        "PNU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I58716616",
+      "name": "Korea Institute of Science and Technology",
+      "type": "facility",
+      "works": 120,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05kzfa883",
+      "acronyms": [
+        "KIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210151417",
+      "name": "Korea Research Institute of Chemical Technology",
+      "type": "facility",
+      "works": 117,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043k4kk20",
+      "acronyms": [
+        "KRICT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165507594",
+      "name": "Kangwon National University",
+      "type": "education",
+      "works": 109,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01mh5ph17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8991828",
+      "name": "Pukyong National University",
+      "type": "education",
+      "works": 92,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0433kqc49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157485424",
+      "name": "Korea Advanced Institute of Science and Technology",
+      "type": "education",
+      "works": 91,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05apxxy63",
+      "acronyms": [
+        "KAIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I124633538",
+      "name": "University of Seoul",
+      "type": "education",
+      "works": 91,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05en5nh73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146429904",
+      "name": "Incheon National University",
+      "type": "education",
+      "works": 90,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xf7p935",
+      "acronyms": [
+        "INU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80611190",
+      "name": "Jeonbuk National University",
+      "type": "education",
+      "works": 85,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05q92br09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I67900169",
+      "name": "Chung-Ang University",
+      "type": "education",
+      "works": 84,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01r024a98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118373667",
+      "name": "Seoul National University of Science and Technology",
+      "type": "education",
+      "works": 80,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00chfja07",
+      "acronyms": [
+        "SEOULTECH",
+        "SNUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I138925566",
+      "name": "Ewha Womans University",
+      "type": "education",
+      "works": 75,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053fp5c05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83202590",
+      "name": "Jeju National University",
+      "type": "education",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hnb4n85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100168",
+      "name": "Korea Institute of Toxicology",
+      "type": "facility",
+      "works": 67,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0159w2913",
+      "acronyms": [
+        "KIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I48566637",
+      "name": "Ulsan National Institute of Science and Technology",
+      "type": "education",
+      "works": 64,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017cjz748",
+      "acronyms": [
+        "UNIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55240360",
+      "name": "Yeungnam University",
+      "type": "education",
+      "works": 64,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05yc6p159",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I197867492",
+      "name": "Korea Maritime and Ocean University",
+      "type": "education",
+      "works": 61,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01v7y5b55",
+      "acronyms": [
+        "KMOU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I73616290",
+      "name": "Korea Research Institute of Bioscience and Biotechnology",
+      "type": "facility",
+      "works": 60,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ep23f07",
+      "acronyms": [
+        "KRIBB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57664883",
+      "name": "Ajou University",
+      "type": "education",
+      "works": 56,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03tzb2h73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189442560",
+      "name": "Gyeongsang National University",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00saywf64",
+      "acronyms": [
+        "GNU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I64946176",
+      "name": "National Institute of Environmental Research",
+      "type": "government",
+      "works": 52,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xhmzq41",
+      "acronyms": [
+        "NIER"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I148751991",
+      "name": "Sogang University",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056tn4839",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I205490536",
+      "name": "Dongguk University",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/057q6n778",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28615091",
+      "name": "Kyonggi University",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032xf8h46",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161024014",
+      "name": "Kwangwoon University",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e9zc863",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I123900574",
+      "name": "Pohang University of Science and Technology",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xysgw12",
+      "acronyms": [
+        "POSTECH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12832649",
+      "name": "Gachon University",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ryywt80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I39534123",
+      "name": "Gwangju Institute of Science and Technology",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024kbgz78",
+      "acronyms": [
+        "GIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3019177047",
+      "name": "Korea Institute of Civil Engineering and Building Technology",
+      "type": "government",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035enhp47",
+      "acronyms": [
+        "KICT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I163753206",
+      "name": "Chungbuk National University",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02wnxgj78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I87111246",
+      "name": "Catholic University of Korea",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01fpnj063",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118585",
+      "name": "National Institute of Fisheries Science",
+      "type": "government",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02chzeh21",
+      "acronyms": [
+        "NIFS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I11893660",
+      "name": "Mokpo National University",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00v81k483",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51226738",
+      "name": "Dong-A University",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qvtpc38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I174101054",
+      "name": "Changwon National University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ts4qa58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193352282",
+      "name": "Daegu Gyeongbuk Institute of Science and Technology",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03frjya69",
+      "acronyms": [
+        "DGIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145808223",
+      "name": "Hanbat National University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x514t95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94588446",
+      "name": "Hongik University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00egdv862",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I206597221",
+      "name": "Kongju National University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0373nm262",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157264075",
+      "name": "Sangmyung University",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01x4whx42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210139925",
+      "name": "Korea Basic Science Institute",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0417sdw47",
+      "acronyms": [
+        "KBSI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127102",
+      "name": "Korea Institute of Energy Research",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0298pes53",
+      "acronyms": [
+        "KIER"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210111434",
+      "name": "Korea Institute of Machinery & Materials",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qcq9d74",
+      "acronyms": [
+        "KIMM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I120158604",
+      "name": "Kunsan National University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02yj55q56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I89015989",
+      "name": "Dankook University",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/058pdbn81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52010207",
+      "name": "Keimyung University",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00tjv0s33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I152238500",
+      "name": "Chosun University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zt9a375",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I141371507",
+      "name": "Soongsil University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017xnm587",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I110273157",
+      "name": "Kookmin University",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0049erg63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I40542001",
+      "name": "University of Ulsan",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c2f8975",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I204974687",
+      "name": "Dong-Eui University",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/059g69b28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800443534",
+      "name": "Rural Development Administration",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xs9yg50",
+      "acronyms": [
+        "RDA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142421",
+      "name": "Korea Institute of Geoscience and Mineral Resources",
+      "type": "facility",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044k0pw44",
+      "acronyms": [
+        "KIGAM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210090949",
+      "name": "Korea Environment Institute",
+      "type": "government",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bxeqa64",
+      "acronyms": [
+        "KEI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I113409471",
+      "name": "Kumoh National Institute of Technology",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dkjfz60",
+      "acronyms": [
+        "KIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I199143407",
+      "name": "Sunchon National University",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043jqrs76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799279853",
+      "name": "Korea Maritime Institute",
+      "type": "facility",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04kn6vt85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16764540",
+      "name": "University of Suwon",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ysk5e42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405258769",
+      "name": "Yonsei University Mirae Campus",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0160gc229",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I9323808",
+      "name": "Daegu University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zqccq48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I104338594",
+      "name": "Inje University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xqwq985",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210088603",
+      "name": "Korea Institute of Radiological and Medical Sciences",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00a8tg325",
+      "acronyms": [
+        "KIRAMS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I39705031",
+      "name": "Daegu Catholic University",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04fxknd68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I133533813",
+      "name": "Gangneung–Wonju National University",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0461cvh40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I155671955",
+      "name": "Korea Atomic Energy Research Institute",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xb4fs50",
+      "acronyms": [
+        "KAERI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210093716",
+      "name": "Korea Polar Research Institute",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00n14a494",
+      "acronyms": [
+        "KOPRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405281595",
+      "name": "KOTITI Testing & Research Institute",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ks44j44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I89440247",
+      "name": "Myongji University",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00s9dpb54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4399657955",
+      "name": "Korea Research Institute of Ships and Ocean Engineering",
+      "type": "government",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0046ap498",
+      "acronyms": [
+        "KRISO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210128007",
+      "name": "National Institute of Animal Science",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ty3a980",
+      "acronyms": [
+        "NIAS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I119060216",
+      "name": "Hankyong National University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0031nsg68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104335",
+      "name": "Institute for Basic Science",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00y0zf565",
+      "acronyms": [
+        "IBS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132857",
+      "name": "Ghent University Global Campus",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041bygf77",
+      "acronyms": [
+        "GUGC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51926615",
+      "name": "Sun Moon University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/009e5cd49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146824383",
+      "name": "Hallym University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03sbhge02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210131650",
+      "name": "Korea Electronics Technology Institute",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039k6f508",
+      "acronyms": [
+        "KETI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118722661",
+      "name": "Kyungsung University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05h9pgm95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210110928",
+      "name": "Korea Institute of Ceramic Engineering and Technology",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024t5tt95",
+      "acronyms": [
+        "KICET"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I185573737",
+      "name": "Mokpo National Maritime University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023jsyh61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210099654",
+      "name": "National Institute of Biological Resources",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012a41834",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I31766871",
+      "name": "Sookmyung Women's University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00vvvt117",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165677929",
+      "name": "Sungshin Women's University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0500xzf72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132521",
+      "name": "Chosun College of Science & Technology",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ze37p54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83436808",
+      "name": "Hankuk University of Foreign Studies",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051q2m369",
+      "acronyms": [
+        "HUFS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I112728665",
+      "name": "Hannam University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cwbae71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269631",
+      "name": "Institute of Engineering Research",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04scsat82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I184908088",
+      "name": "Korea Military Academy",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024ctqw02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210089892",
+      "name": "National Institute of Ecology",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ap24592",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154978",
+      "name": "World Institute of Kimchi",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dcefd69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I93906172",
+      "name": "Anyang University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/018pdh902",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I104906788",
+      "name": "Catholic University of Pusan",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03tawch75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I65832422",
+      "name": "Duksung Women's University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01h6frr69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21028721",
+      "name": "Eulji University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005bty106",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269456",
+      "name": "Institute of Construction and Environmental Engineering",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047v5p666",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210095514",
+      "name": "Korea Automotive Technology Institute",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00sc3t321",
+      "acronyms": [
+        "KATECH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71007489",
+      "name": "Kyungnam University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/037pkxm09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210161173",
+      "name": "Korea Railroad Research Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gzcxt97",
+      "acronyms": [
+        "KRRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799611809",
+      "name": "Korea Research Institute of Standards and Science",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01az7b475",
+      "acronyms": [
+        "KRISS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210138898",
+      "name": "Korea Testing & Research Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xpstx66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143220",
+      "name": "Marine Biodiversity Institute of Korea",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03p3sm411",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210090814",
+      "name": "Ministry of Oceans and Fisheries",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00c5s4a53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210107562",
+      "name": "Semyung University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01d100w34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I98600543",
+      "name": "Seoul Women's University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04b2fhx54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I77079311",
+      "name": "Wonkwang University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006776986",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210120602",
+      "name": "Advanced Institute of Convergence Technology",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01w62yz22",
+      "acronyms": [
+        "AICT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I89079967",
+      "name": "Catholic Kwandong University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n486907",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142401562",
+      "name": "Electronics and Telecommunications Research Institute",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ysstz10",
+      "acronyms": [
+        "ETRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195373058",
+      "name": "Honam University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vj5r404",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122368",
+      "name": "Institute for Advanced Engineering",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02v8n3s74",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405273138",
+      "name": "Korea Environment Corporation",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bdxxq65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114577",
+      "name": "Korea Food Research Institute",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/028jp5z02",
+      "acronyms": [
+        "KFRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799698112",
+      "name": "Korea Institute of Maritime and Fisheries Technology",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01q61bm94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I35886859",
+      "name": "Korea University of Technology and Education",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053nycv62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405260994",
+      "name": "Nakdonggang National Institute of Biological Resources",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04k7gvs40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114174",
+      "name": "National Institute of Food and Drug Safety Evaluation",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027k9sa32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152869",
+      "name": "National Institute of Forestry Science",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hyb4h74",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405260606",
+      "name": "National Institute of Horticultural and Herbal Science",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040ybh559",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24541011",
+      "name": "Soonchunhyang University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qjsrb10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I119444241",
+      "name": "Ajou Motor College",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01j2rpy06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I110217816",
+      "name": "Dongduk Women's University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039p7ck60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154421",
+      "name": "Dongguk University WISE",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dsa5866",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I113018520",
+      "name": "Gyeongkuk National University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04wd10e19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I162706563",
+      "name": "Hoseo University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qyd4k24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I70591777",
+      "name": "Jeonju University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015v9d997",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210108341",
+      "name": "Korea Institute of Materials Science",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01rwkhb30",
+      "acronyms": [
+        "KIMS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210087584",
+      "name": "Korea Institute of Oriental Medicine",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005rpmt10",
+      "acronyms": [
+        "KIOM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I119575151",
+      "name": "Korea National University of Transportation",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qqbe534",
+      "acronyms": [
+        "KNUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261491",
+      "name": "Korean Agency for Technology and Standards",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05cfy3e91",
+      "acronyms": [
+        "KATS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118406505",
+      "name": "Ministry of Food and Drug Safety",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01f7dp456",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3133486578",
+      "name": "Mokwon University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01whq8m38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55188197",
+      "name": "Seokyeong University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04x0k0m51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801402630",
+      "name": "Seoul Metropolitan Government",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002wfgr58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405258820",
+      "name": "The Incheon Institute",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/018h5ek25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210095123",
+      "name": "The Seoul Institute",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pnt8b91",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400600942",
+      "name": "Yonsei University College of Dentistry",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00tfaab58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ pager: false
 <div data-scope-shell="index"></div>
 <div class="rg" id="rg-main">
 <div class="rg-note-slot" data-region-note="index"></div>
+<div data-updates-entry="region" hidden></div>
 <div class="rg-root" id="rg-root"></div>
 </div>
 
@@ -22,6 +23,8 @@ import {mountRegion} from "../components/region_page.js";
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="index"]'));
 mountRegion(document.querySelector("#rg-root"), "china").catch((error) => console.error("region:", error));
+import {mountRegionUpdatesLink} from "../components/updates_entry.js";
+mountRegionUpdatesLink(document.querySelector('[data-updates-entry="region"]'), "china").catch((error) => console.error("updates:", error));
 import {mountScopeShell} from "../components/scope_shell.js";
 mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

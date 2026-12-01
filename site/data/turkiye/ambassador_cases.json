@@ -1,0 +1,3910 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:30:28Z",
+  "region": "turkiye",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 128,
+    "institution_type": 0,
+    "local_language_relevance": 70,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 128,
+    "institution_type": 0,
+    "local_language_relevance": 70,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-a9a882d2ad64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Biotechnology, Faculty of Agriculture, Kırşehir Ahi Evran University, 40100, Kırşehir, Türkiye",
+          "Department of Chemistry, Faculty of Science and Letters, Istanbul Technical University, Ayazağa Campus, 34469, Istanbul, Türkiye",
+          "Department of Molecular Food Chemistry and Food Development, Institute of Food and One Health, Gottfried Wilhelm Leibniz University Hannover, Am Kleinen Felde 3"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d51def9d1ae1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Mathematics, Faculty of Environment, Science and Economy, University of Exeter, TR10 9FE, United Kingdom",
+          "Department of Mathematics and Computer Sciences, Necmettin Erbakan University, 42090 Konya, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48d767036e91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Arctic Research Centre, Aarhus University, Aarhus, Denmark",
+          "Department of Biological Sciences, Middle East Technical University, Ankara, Türkiye",
+          "Department of Ecoscience, Aarhus University, Aarhus, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21facfc101ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Genetics, Faculty of Veterinary Medicine Bursa Uludag University Bursa Türkiye",
+          "Department of Genetics, Faculty of Veterinary Medicine, Bursa Uludag University, Bursa, Türkiye",
+          "Division of Food Processing, Milk and Dairy Products Technology Program, Karacabey Vocational School Bursa Uludag University Bursa Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7603e3555b0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I21250087",
+        "institution_name": "Charles University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology Faculty of Science, Charles University Prague Czech Republic",
+          "Department of Ecology, Faculty of Science, Charles University, Prague 2, Czech Republic",
+          "Faculty of Fisheries Recep Tayyip Erdogan University Rize Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06bbdcb270b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I9300472",
+        "institution_name": "Bournemouth University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Life and Environmental Sciences, Bournemouth University, Dorset, Poole, UK",
+          "Faculty of Fisheries, Marine and Inland Waters Sciences and Technology Department, Ege University, Izmir, Türkiye",
+          "Faculty of Health, Environment and Medical Sciences, Bournemouth University, Poole, Dorset, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e25a2d967d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I3130945570",
+        "institution_name": "Université Bordeaux Montaigne",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, University of Geneva, 1205 Geneva, Switzerland",
+          "Department of Geological Engineering, Mugla Sitki Kocman University, Mugla 48000, Türkiye",
+          "Department of Geological Engineering, University of Mugla Sitki Kocman, Mugla 48260, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af059df02da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210156544",
+        "institution_name": "Kyrgyz-Türkish Manas Üniversity",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Gastronomy and Culinary Arts, Tourism Faculty, Kyrgyz-Turkish Manas University, Bishkek, Kyrgyzstan",
+          "Department of Gastronomy and Culinary Arts, Tourism Faculty, İzmir Katip Çelebi University, İzmir, Türkiye",
+          "Department of Pathology, Faculty of Veterinary, Atatürk University, Erzurum, Türkiye; Department of Pathology, Faculty of Veterinary Medicine, Kyrgyz-Turkish Ma"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-462117698dd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Pharmacology, Faculty of Medicine, Atatürk University, Erzurum 25240, Türkiye",
+          "Department of Pharmacology, Faculty of Veterinary Medicine, Cairo University, Giza 12211, Egypt",
+          "Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Ankara University, Ankara, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a25000f70a43",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Government College University Faisalabad, Pakistan; Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Erciyes Univer",
+          "Department of Botany, Government College University, Faisalabad, Pakistan",
+          "Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Erciyes University, Kayseri, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4829f39ff51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Science , Faculty of Fisheries , Cukurova University , Adana , Türkiye",
+          "Department of Physics , University of Girona , Girona , Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0d3714b8d19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I34250744",
+        "institution_name": "University of Łódź",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Sciences Faculty of Fisheries, Muğla Sıtkı Koçman University Muğla Türkiye",
+          "University of Lodz Faculty of Biology and Environmental Protection, Department of Ecology and Vertebrate Zoology Lodz Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-584d50f2f3a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia",
+          "Faculty of Engineering, Dogus University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e37eb48762c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47610b12b3c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I189210763",
+        "institution_name": "Yunnan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Arctic Research Centre, Aarhus University, Aarhus, Denmark",
+          "Department of Biological Sciences, Middle East Technical University, Ankara, Türkiye",
+          "Department of Ecoscience, Aarhus University, Aarhus, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d10a0c513735",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210097304",
+        "institution_name": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Baku State University, Baku, Azerbaijan",
+          "Laboratory Chief, Laboratory, SOCAR, STAR Refinery, Izmir, Türkiye",
+          "Nanoscience and Nanotechnology Program, Institute of Natural Sciences, Izmir Katip Çelebi University, Izmir, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96de29b40003",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I75027704",
+        "institution_name": "University of Tennessee at Knoxville",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Cellular and Molecular Biology, University of Tennessee, Knoxville, TN 37996",
+          "Department of Physics, Marmara University, Istanbul 34722, Türkiye",
+          "University of Tennessee/Oak Ridge National Laboratory Center for Molecular Biophysics, Oak Ridge National Laboratory, Oak Ridge, TN 37831"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99be410c609f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I82497590",
+        "institution_name": "Auburn University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7df0d2f6a90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Gebze Technical University, Kocaeli, Türkiye",
+          "Netherlands Institute of Ecology (NIOO-KNAW), Royal Netherlands Academy of Arts and Sciences, Wageningen, the Netherlands",
+          "Wageningen Food Safety Research, Wageningen, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5da4af707cc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I93860229",
+        "institution_name": "Politecnico di Milano",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Materials Science and Engineering, Gebze Technical University, Gebze, Türkiye; Materials Engineering and Nanotechnology, Politecnico di Milano, Milan, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a0fa5a62a8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I114457229",
+        "institution_name": "University of Geneva",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, University of Geneva, 1205 Geneva, Switzerland",
+          "Department of Geological Engineering, Mugla Sitki Kocman University, Mugla 48000, Türkiye",
+          "Ecole Doctorale, Sciences et Technologies, Université de Bordeaux Montaigne, 33607 Pessac, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9926b31514b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I155173764",
+        "institution_name": "Rochester Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Marmara University, Istanbul, Türkiye, 34722",
+          "Rochester Institute of Technology, Rochester, New York, United States, 14623"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba2a5ffb96c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I155419210",
+        "institution_name": "Islamic Azad University, Science and Research Branch",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Quantum Technologies Research Center (QTRC), Science and Research Branch, Islamic Azad University, Tehran, Iran",
+          "Research Centre of Performance and Productivity Analysis, Istinye University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2aa2175af4a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Eskişehir Technical University, Faculty of Engineering, Department of Environmental Engineering, 26555, Eskişehir, Türkiye",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, Woolloongabba, Queensland 4102, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a1d3b5f7eed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210112993",
+        "institution_name": "Sino-Danish Centre for Education and Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Arctic Research Centre, Aarhus University, Aarhus, Denmark",
+          "Department of Biological Sciences, Middle East Technical University, Ankara, Türkiye",
+          "Department of Ecoscience, Aarhus University, Aarhus, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a620b3ba2685",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210141689",
+        "institution_name": "Yancheng Teachers University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Engineering, Erciyes University, Kayseri, Türkiye",
+          "Department of Management Information Systems, Faculty of Economics and Administrative Sciences, Cankaya University, Ankara, 06790, Türkiye",
+          "School of Artificial Intelligence, Yancheng Teachers University, Yancheng, Jiangsu, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b678695000ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Hamad bin Khalifa University, Doha, Qatar",
+          "Department of Industrial Engineering, Karadeniz Technical University, Trabzon, Türkiye",
+          "Department of Industrial Engineering, Yildiz Technical University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e4a9f244cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I71395657",
+        "institution_name": "Niigata University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Ankara University, Faculty of Agriculture, Department of Soil Science and Plant Nutrition, 06110 Ankara, Türkiye",
+          "Ankara University, Faculty of Agriculture, Department of Soil Science and Plant Nutrition, 06110 Ankara, Türkiye; Institute of Science and Technology, Niigata U",
+          "Institute of Science and Technology, Niigata University, 950-2181 Niigata, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dde82e42814e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I94509681",
+        "institution_name": "Technische Universität Braunschweig",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering, Faculty of Engineering, Middle East Technical University, 06800, Ankara, Türkiye",
+          "Institute for Surface Technology, Technische Universität Braunschweig, 38108, Braunschweig, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2202add6f513",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia",
+          "Faculty of Engineering, Dogus University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfa16f960c0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I110525433",
+        "institution_name": "Islamic Azad University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Quantum Technologies Research Center (QTRC), Science and Research Branch, Islamic Azad University, Tehran, Iran",
+          "Research Centre of Performance and Productivity Analysis, Istinye University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82755fb08ed9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I1289243028",
+        "institution_name": "Oak Ridge National Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Cellular and Molecular Biology, University of Tennessee, Knoxville, TN 37996",
+          "Department of Physics, Marmara University, Istanbul 34722, Türkiye",
+          "University of Tennessee/Oak Ridge National Laboratory Center for Molecular Biophysics, Oak Ridge National Laboratory, Oak Ridge, TN 37831"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bbb9f3086cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I1322597698",
+        "institution_name": "Royal Netherlands Academy of Arts and Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Gebze Technical University, Kocaeli, Türkiye",
+          "Netherlands Institute of Ecology (NIOO-KNAW), Royal Netherlands Academy of Arts and Sciences, Wageningen, the Netherlands",
+          "Wageningen Food Safety Research, Wageningen, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccb14bb1b7f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I194342707",
+        "institution_name": "Baku State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Baku State University, Baku, Azerbaijan",
+          "Laboratory Chief, Laboratory, SOCAR, STAR Refinery, Izmir, Türkiye",
+          "Nanoscience and Nanotechnology Program, Institute of Natural Sciences, Izmir Katip Çelebi University, Izmir, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d2bba3f5956",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Aerospace Engineering, Eskisehir Technical University, 26555 Eskisehir, Türkiye",
+          "National Graphene Institute, Henry Royce Institute and Department of Materials, The University of Manchester, Oxford Road, Manchester, M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a8d998f742d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I3130352432",
+        "institution_name": "Henry Royce Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Aerospace Engineering, Eskisehir Technical University, 26555 Eskisehir, Türkiye",
+          "National Graphene Institute, Henry Royce Institute and Department of Materials, The University of Manchester, Oxford Road, Manchester, M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6153fb2ecdb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering, Gaziantep University, Gaziantep 27310, Türkiye",
+          "Department of Technical Sciences, Western Caspian University, Baku 1001, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b77660c55f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210099621",
+        "institution_name": "University Hospital of Umeå",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Obstetrics and Gynecology, Norrland University Hospital, Umeå University, Umeå, Sweden",
+          "Department of Obstetrics and Gynecology, School of Medicine, Acıbadem Mehmet Ali Aydınlar University, İstanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efc27a9a999e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210102288",
+        "institution_name": "Algebra Bernays University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, Tamralipta Mahavidyalya, Tamluk, W.B., India",
+          "Department of Technical Sciences, Algebra University, Zagreb, Croatia",
+          "Research Centre of Performance and Productivity Analysis, Istinye University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7be747c727d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210107786",
+        "institution_name": "Netherlands Institute of Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Gebze Technical University, Kocaeli, Türkiye",
+          "Netherlands Institute of Ecology (NIOO-KNAW), Royal Netherlands Academy of Arts and Sciences, Wageningen, the Netherlands",
+          "Wageningen Food Safety Research, Wageningen, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fa7d6dafe3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210119432",
+        "institution_name": "Directorate of Coldwater Fisheries Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Aquatic Animal Health and Molecular Genetic Lab, Karadeniz Technical University, 61080 Trabzon, Türkiye",
+          "ICAR-Directorate of Coldwater Fisheries Research, Bhimtal 263136, Uttarakhand, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-668880b49d0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4405292316",
+        "institution_name": "Queensland Alliance for Environmental Health Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Eskişehir Technical University, Faculty of Engineering, Department of Environmental Engineering, 26555, Eskişehir, Türkiye",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, Woolloongabba, Queensland 4102, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68c4dd418918",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I56934997",
+        "institution_name": "Changsha University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Civil Engineering, Yildiz Technical University, Esenler, Istanbul 34220, Türkiye",
+          "Key Laboratory of Water-Sediment Sciences and Water Disaster Prevention of Hunan Province, School of Hydraulic and Environmental Engineering, Changsha Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbe820b65b8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I61198380",
+        "institution_name": "Nagaland University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Technology, School of Engineering and Technology, Nagaland University, Dimapur, Nagaland, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49a6221fb652",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I76777374",
+        "institution_name": "Central University of Rajasthan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Yildiz Technical University, Davutpasa, Esenler, Istanbul, 34220, Türkiye",
+          "Department of Environmental Science, School of Earth Sciences, Central University of Rajasthan, BandarSindri, Ajmer, Rajasthan, 305817, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42fba363ab00",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I878454856",
+        "institution_name": "Hasselt University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Advanced Functional Polymers (AFP) Laboratory, Institute for Materials Research (IUMAT), Hasselt University, Martelarenlaan 42, 3500 Hasselt, Belgium",
+          "Property Protection and Security Department, Yalova Vocational School, Yalova, Türkiye",
+          "Yalova University, Yalova, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b5952a13071",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I90267481",
+        "institution_name": "Umeå University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Türkiye\"",
+          "author country TR"
+        ],
+        "affiliation_examples": [
+          "Department of Obstetrics and Gynecology, Norrland University Hospital, Umeå University, Umeå, Sweden",
+          "Department of Obstetrics and Gynecology, School of Medicine, Acıbadem Mehmet Ali Aydınlar University, İstanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2c6b15b9642",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 16,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2f1096312e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 14,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4d7b10e38ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 10,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a5709b8e674",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 10,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f472b16abd8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I177477856",
+        "institution_name": "Politecnico di Torino",
+        "works": 7,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fe0c6ff1f37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 7,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03d6bc20f071",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 5,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1638159cfc68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 5,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55baa6700013",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I67031392",
+        "institution_name": "Carleton University",
+        "works": 5,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fdd772d7319",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 4,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc160402687",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 4,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99877375f9c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210086371",
+        "institution_name": "Azerbaijan State University of Economics",
+        "works": 4,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21ab927b0059",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 4,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b743cd72e857",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I102254642",
+        "institution_name": "University of Kirkuk",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11a990ea13ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd803aaeee4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I118118575",
+        "institution_name": "New Jersey Institute of Technology",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f1edd870717",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I11983389",
+        "institution_name": "Manchester Metropolitan University",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6aa87ff8dcff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c3c0205e487",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I39586589",
+        "institution_name": "Swansea University",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02eb7de6dfa8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210119317",
+        "institution_name": "CK-CARE",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9602e4775f99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210141319",
+        "institution_name": "International Iberian Nanotechnology Laboratory",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfead98c168e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4387153056",
+        "institution_name": "University of Garmian",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03f8dbe2e2e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I55732556",
+        "institution_name": "Arizona State University",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18ac87d76dc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I85564003",
+        "institution_name": "Bangladesh University of Textiles",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd1350b78eaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I861853513",
+        "institution_name": "Sapienza University of Rome",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5412f1a7a35c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52cff9a34f81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I900890020",
+        "institution_name": "University of Palermo",
+        "works": 3,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0ffd8b7975e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I100116408",
+        "institution_name": "University of Port Harcourt",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa3f20df1113",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I126520041",
+        "institution_name": "University of Science and Technology of China",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2762bc88777",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b13ad6310e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I139894009",
+        "institution_name": "University of Bradford",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e15a6c078da7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11a5033dba0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I199440890",
+        "institution_name": "American University of Sharjah",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e826d6bc5f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I202483615",
+        "institution_name": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b18bac3eaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45802cafc504",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I3124969661",
+        "institution_name": "Université des Sciences et de la Technologie d'Oran Mohamed Boudiaf",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e58c62af9018",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b42c190a1181",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210108695",
+        "institution_name": "Gheorghe Asachi Technical University of Iași",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa4467a37c77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I59725666",
+        "institution_name": "University of Reggio Calabria",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dae0f91ff493",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I63525965",
+        "institution_name": "Western Sydney University",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b52a423de92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01017e2d22b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I884043246",
+        "institution_name": "Hamburg University of Technology",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5df9ca8bf1e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2fe8bdacda3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 2,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d218596f15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I103320735",
+        "institution_name": "Università Cattolica del Sacro Cuore",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c82da4fe914a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I137616099",
+        "institution_name": "Tshwane University of Technology",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aabb8066664d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I142263535",
+        "institution_name": "University of Nottingham",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f88726db9ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I188884621",
+        "institution_name": "Lodz University of Technology",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-237a1169ff53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I202391551",
+        "institution_name": "Czech Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33a7a3cce131",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-396a0b833cb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I204465549",
+        "institution_name": "Washington University in St. Louis",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-045c8b783d92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I207527440",
+        "institution_name": "Al-Aqsa University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b4ac318f5dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I22128151",
+        "institution_name": "University of Derby",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56f00947518b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I2801014300",
+        "institution_name": "Florida Gulf Coast University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-938de35b61ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bfed3cf5515",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I35845393",
+        "institution_name": "University of Gafsa",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13971e7c1a4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I40034438",
+        "institution_name": "Universidade do Estado do Rio de Janeiro",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b8758308d0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I41832843",
+        "institution_name": "University of Tabriz",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3115fb11f829",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210087412",
+        "institution_name": "Center for Physical Sciences and Technology",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f597538631d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210087915",
+        "institution_name": "Massachusetts General Hospital",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a826a96635af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79c5dddbf921",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210130905",
+        "institution_name": "Unitelma Sapienza University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d661a8becf02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210132792",
+        "institution_name": "Czech Academy of Sciences, Institute of Botany",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da0caf9e0bd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210134317",
+        "institution_name": "Secretaría Nacional de Ciencia, Tecnología e Innovación",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf54af16eddc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210142005",
+        "institution_name": "University of Kerbala",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc420010e72c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210142834",
+        "institution_name": "Institute of Space Science - INFLPR Subsidiary",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ef6a1c36f3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210147716",
+        "institution_name": "Institute for Medical Research and Occupational Health",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-400dd930031a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4210159640",
+        "institution_name": "Islamic Azad University, Damghan Branch",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5100b66f9574",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4387152804",
+        "institution_name": "Technological University of the Shannon: Midlands Midwest",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e94ee289b4e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4405263726",
+        "institution_name": "Faryab University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd2a3c98ac41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4405280756",
+        "institution_name": "Beijing Normal University, Zhuhai",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71a6f197945e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I4537092",
+        "institution_name": "Addis Ababa University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9a5be345496",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I49451733",
+        "institution_name": "Université d'Angers",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b04bc6d31a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I53964585",
+        "institution_name": "Weizmann Institute of Science",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10ce79e8c72a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I67009956",
+        "institution_name": "Iran University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8ae44517933",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I71824836",
+        "institution_name": "Empa",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f92bf4b48c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78eaf4cbacbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c1c3553ac5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I86501945",
+        "institution_name": "University of Delaware",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3dab9c3b852",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I89864525",
+        "institution_name": "Universität Trier",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03f8f75819d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Türkiye?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "author country TR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba9461fa23ff",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2012876272",
+        "title": "PET Şişe Atıklarının Tekstil Endüstrisinde Değerlendirilmesi ve Sürdürülebilirliğe Katkısı",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87a22d1709b4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2299213899",
+        "title": "METAKAOLİN KATKILI LİFLİ KOMPOZİTLERİN ÇOKLU ÇATLAK DAVRANIŞINI GELİŞTİRMEYE YÖNELİK DENEYSEL ÇALIŞMALAR",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49e4800143b0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2747271345",
+        "title": "Utilization of Recycled PET Flours in Recycled Polyvinyl Chloride (PVC) Composites",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe703c580514",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2787919719",
+        "title": "Yenilebilir Film/Kaplamalar ve Su Ürünleri Perspektifi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97288b1948c6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2821048796",
+        "title": "BİR PLASTİK GERİ DÖNÜŞÜM TESİSİNDE ÖN TEHLİKE ANALİZİ (PHA) İLE RİSK DEĞERLENDİRMESİ",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdab6a9324ba",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2909353796",
+        "title": "Meslek Yüksekokulu Öğrencilerinin Plastik Atıklar ve Geri Dönüşüm Kavramına Yönelik Tutumları",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-580f89d42bb7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2982576533",
+        "title": "Mikroplastiklerin (MP) Sucul Organizmalar Üzerindeki Risk Profillerinin Değerlendirilmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-432e70e538d4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2998279553",
+        "title": "Nargile Kullanımında Riskler, Tehditler ve Önleyici Yaklaşımlar",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edf50a17b2ea",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3002674241",
+        "title": "Mikroplastikler, Çevre-İnsan Sağlığı Üzerine Etkileri Ve Analiz Yöntemleri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38ad7f21ac3d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3042334140",
+        "title": "Production and Applications of Anti-Noise Acoustic Foams",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e245b0564ea9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3095526992",
+        "title": "Evrimsel Mühendislik Yöntemi İle Elde Edilen Kobalta Dirençli Rhodobacter Sphaeroides Bakterisinin Fizyolojik Analizi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30dd688996bc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3097590690",
+        "title": "Mikroplastikler: Gıdalarda Bulunuşu ve Sağlık Üzerine Etkileri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e7306539284",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3116405213",
+        "title": "ATIKSU ARITMA TESİSLERİNDE MİKRO PLASTİKLER VE GİDERİM YÖNTEMLERİ",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e7f5ef8a3a7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3167941698",
+        "title": "Mikroplastikler ve Çevresel Etkileri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82db39a50af2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3195904937",
+        "title": "AVRUPA BİRLİĞİ'NİN COVID-19 YARDIM PAKETİNDE YER ALAN PLASTİK VERGİSİNİN EKONOMİ-POLİTİĞİ",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58c321102c08",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3196390682",
+        "title": "SU KAYNAKLARINDA MİKROPLASTİKLERİN VARLIĞI VE İNSAN SAĞLIĞI AÇISINDAN ÖNEMİ",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7735b627555c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3208120620",
+        "title": "Su Ortamından Mikroplastik Giderimine Genel Bakış",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3411759b2f55",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3209883863",
+        "title": "Nehirlerde Mikroplastik Kirliliği ve Hidrodinamik Modellenmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3f162c0132f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4200147072",
+        "title": "Işınlı İnci İstiridyesi Pinctada imbricata radiata’da Mikroplastik Varlığı",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4650f93afc6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4200500192",
+        "title": "Toprak Ekosistemi Üzerine Mikroplastiklerin Etkileri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a054df6e98db",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4200561173",
+        "title": "Mikroplastikler ve Gıda Güvenliği",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92851a085f84",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4206102768",
+        "title": "Dalyan-İztuzu (Doğu Akdeniz) Sahilinde Mikroplastik Kirliliğinin Araştırılması",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62640692aeaf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4224224828",
+        "title": "İleri atıksu arıtma metotlarının mikroplastik giderim veriminin incelenmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-703ac913f3f2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4224980392",
+        "title": "COVID-19 PANDEMİSİ DÖNEMİNDE PLASTİK ATIK TEMELLİ ÇEVRE KİRLİLİĞİNİ KONU ALAN KAMU SPOTLARI",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-441f49c1e892",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4229443856",
+        "title": "Farklı Ekosistemlerde Mikroplastik Kirlilik: Oluşum, Toksisite ve Riskler",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68da46bd1510",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4248712180",
+        "title": "Biyoplastiklerin Biyodegradasyonu",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05f455e23f72",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4283170792",
+        "title": "Mikroplastiklerin Canlılara Etkileri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a7d3ffd1bf5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4283733532",
+        "title": "Mikroplastiklerin Deniz Ortamı ve Sucul Canlılara Etkisi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d2d460f01f9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4293191977",
+        "title": "Mikroplastik ve Biyokatı Varlığında Toprakta Nikel Toksisitesinin Belirlenmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f767c9779874",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4296504371",
+        "title": "Yoğurt Üretim Sürecinde Mikroplastik Varlığının Değerlendirilmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be0dc314b8c1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4298095045",
+        "title": "MİKROPLASTİK KİRLİLİĞİNE SENTETİK ESASLI TEKSTİL ÜRÜNLERİNİN YIKAMA İŞLEMLERİNİN ETKİSİ",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bab129d536f5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4300054283",
+        "title": "JoVE Video Dataset",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08658f17e6ae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4313292266",
+        "title": "A New Adaptation Study Against Plastic Pollution: Agricultural Plant Production in Plastic Waste and Soil Mixture",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aff2539c05f6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4313292276",
+        "title": "Effects And Treatment Methods of Microplastics in Wastewater Treatment Plants",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a37cc2504575",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4321597160",
+        "title": "A Sustainable Approach to Plastics; Bioplastics",
+        "language": "ro"
+      },
+      "current_value": "language ro",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74b81da3dc30",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4322629614",
+        "title": "Deniz Çöpleri ve Deniz Temizliği Etkinlikleri: Çanakkale Örneği-2022",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce175fd1a2e1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4323361233",
+        "title": "Kıyı Lagün Sedimentlerinde Mikroplastiklerin Oluşumları ve Mekansal Dağılımları: Küçükçekmece Lagünü Örneği",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f1573b6da87",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4377081972",
+        "title": "РОЗДІЛ 1. КОМПОЗИЦІЙНІ МАТЕРІАЛИ НА ОСНОВІ ПОЛІМЕРІВ (МАТЕРІАЛИ, ТЕХНОЛОГІЇ, ОБЛАДНАННЯ, ВИРОБИ)",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3685950cc2a4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4390233946",
+        "title": "Enhancing Geotechnical Properties of Clayey Soil with Recycled Plastic and Glass Waste",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af5bcb6a2c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4391062511",
+        "title": "Çevresel Mikroplastik Analizlerindeki Geri Kazanımı Değerlendirmeye Yönelik Bir Ön Çalışma",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a01ffaea9047",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4391222015",
+        "title": "Katı Atık Depolama Sahası Sızıntı Sularında Mikroplastik Kirliliği",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d721163906c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392637024",
+        "title": "Mikroplastiklerin Yenidoğan Maruziyeti ve İmmün Sistem Üzerine Etkileri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f7c9df431df",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4400936050",
+        "title": "TARIM ALANLARINDAN GELEN MİKRO KİRLETİCİLER VE ENDOKRİN BOZUCULAR",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa9b6a1ac025",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402145236",
+        "title": "Food Safety Debates of Salt",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb6c95c700ed",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405955236",
+        "title": "Sıfır Atık ile Yeşil Dönüşüm: Türkiye'nin Geleceği İçin Çevre Dostu Kozmetik ve Temizlik Ürünleri",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0322a85ee71",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405968243",
+        "title": "The Role of Biodegradation In The Preventing Plastic Pollution",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f79aa1f3ce9b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412763201",
+        "title": "Yüzme Eğitimi ve Antrenörlüğü için Ekolojik Havuz Sistemleri: Genç Sporcular için Mikroplastik ve Kimyasal Risklere Sürdürülebilir Çözümler",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbd619706d1a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414381901",
+        "title": "DENİZ KAPLUMBAĞASI VE ATIK PLASTİĞİN ETKİSİ İLE CANLI TÜRLERİNİN KARŞILAŞTIĞI TEHDİTLER",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4eee99522c83",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416644397",
+        "title": "Spatial Distribution and Risk Assessment of Microplastics in Surface Sediment: A Case Study in the Gulf of Gemlik, Marmara Sea",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1b593eaaa0b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4417426528",
+        "title": "The analysis of Caputo-Fabrizio fractional plastic waste model with a new numerical method",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2ef71c189c9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7111172485",
+        "title": "Lichens and Microplastics",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb6d7a06e46d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112447448",
+        "title": "Investigation of plastic and microplastic waste from ships in the marine environment",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6467e6d328a2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117392591",
+        "title": "A model on building material life cycle assessment-inventory analysis",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a44605998a26",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117393930",
+        "title": "Chemical recycling of waste PET",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8580305d7cd3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117530336",
+        "title": "Çevresel Kılcal Plastiklerin (Mikro ve Nanoplastikler) Kardiyovasküler Sistem Üzerindeki Etkileri ve Toksikolojik Mekanizmalar",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a7c8a77db33",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117555990",
+        "title": "The Athlete's Invisible Opponent: Synthetic Turf Risks in Sustainable Stadiums and Green Chemistry Solutions",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3760adab3d20",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117584416",
+        "title": "Mikroplastik Toprak Kirletici Kaynaklarının İnsan ve Toprak Sağlığı Üzerine Etkisi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9214e7defced",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117670286",
+        "title": "Examining Corporate Sustainability Strategies for Reducing Plastic Consumption in Companies in the BIST Sustainability 25 Index from a Marketing Perspective",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67462413b25b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132283486",
+        "title": "Microplastic accumulation in Lake Van aquate ecosystems",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-712d91978ab9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7139252778",
+        "title": "Determination of biopolymer production potential of pickle industry's wastewater",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33d394a9e9d0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7150382125",
+        "title": "İzmir-karaburun Yarımadasındaki Atık Yönetim Sisteminin Sürdürebilirlik Perspektifinden Değerlendirilmesi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d54438825c1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7161287852",
+        "title": "From knowledge to action: How health literacy shapes microplastic pollution awareness in future health professionals?",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35e23d18a5a6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163753048",
+        "title": "Sustainable Management of Water Resources in the Context of Water Quality: Balıkesir City Center Case Study",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab3147e4dc77",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7166700011",
+        "title": "A Comprehensive Investigation of Microplastic Occurrence and Sources in the Gastrointestinal Tracts of Farmed Trout from Kastamonu, Türkiye.",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d09e892f262",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167211111",
+        "title": "Amphibians and Reptiles as Bioindicator Organisms: An Ecotoxicological and Ecological Review",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-befd52d66580",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7212384893",
+        "title": "Mechanical and Thermal Structure–Property Relationships of Recycled PP-Based Thermoplastics Under Environmental Aging",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-272365b7a6df",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7222747072",
+        "title": "Current Approaches to the Production of Biopolymer-Based Nanocomposites",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8117b7bb07fb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7222833291",
+        "title": "Plastik Atıkları Sıvı Yakıta Dönüştüren Piroliz Tesislerinde Risk Analizi",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a3f72a16f14",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225053253",
+        "title": "AI-ASSISTED DESIGN AND MATERIAL OPTIMIZATION IN PLASTIC PACKAGING",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35a079c9a7bb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225070262",
+        "title": "Microplastics in Animal-Derived Foods",
+        "language": "tr"
+      },
+      "current_value": "language tr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

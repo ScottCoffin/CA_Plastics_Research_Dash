@@ -1,0 +1,557 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:12:43Z",
+  "region": "venezuela",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 9,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 9,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-fd529bd33fcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I33501960",
+        "institution_name": "Universidade Federal de Santa Maria",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Fundación La Tortuga, Av. Américo Vespucio &, Av. R-16, Lechería 6016, Anzoátegui, Venezuela",
+          "Universidad Politécnica Territorial del Oeste de Sucre \"Clodosbaldo Russián\", Venezuela",
+          "Universidad Politécnica Territorial del Oeste del Estado Sucre Clodosbaldo Russián, Venezuela/Universidade Federal de Santa Maria, Frederico Westphalen, Rio Gra"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37a1e2b4d92f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I4210107052",
+        "institution_name": "Instituto Nacional de Tecnologia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering Pontifical Catholic University of Rio de Janeiro (PUC‐Rio) Rio de Janeiro Brazil",
+          "Instituto Nacional de Tecnologia Av. Venezuela, Saúde Rio de Janeiro Brazil",
+          "Instituto Nacional de Tecnologia, Av. Venezuela, 82/518, Saúde, 20081-312, Rio de Janeiro/RJ, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-205056ba6c1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72400721168d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f3bc23a77ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Department of Pure and Applied Chemistry, University of Strathclyde, 295 Cathedral Street, Glasgow G1 1XL, UK",
+          "PS , PU Chichiriviche de la Costa , Venezuela",
+          "PVC River Tame , Northwest England UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e3f130a6a13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a46b655f647",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios en Zoología Aplicada (CEZA), Laboratorio Museo de Zoología (MZUC), Departamento de Biología, Facultad Experimental de Ciencias y Tecnología ("
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5725a2f811c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I2699952",
+        "institution_name": "Pontifícia Universidade Católica do Rio de Janeiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering Pontifical Catholic University of Rio de Janeiro (PUC‐Rio) Rio de Janeiro Brazil",
+          "Instituto Nacional de Tecnologia Av. Venezuela, Saúde Rio de Janeiro Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-180ae5c8ad96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I40034438",
+        "institution_name": "Universidade do Estado do Rio de Janeiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Laboratório de Biotecnologia de Microalgas, Divisão de Energia, Instituto Nacional de Tecnologia, Av. Venezuela, 82, sala 716, Rio de Janeiro 20081-312, RJ, Bra",
+          "Universidade do Estado do Rio de Janeiro, Centro de Ciências e Tecnologia, Instituto de Química, Rua São Francisco Xavier, 524 PHLC sala 109 - Central Analítica"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96c1af3db5e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I4210150934",
+        "institution_name": "Universidad De Santander",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Agropecuarias, Programa de Medicina Veterinaria, Universidad de Santander. Lagos de Cacique, Bucaramanga (Colombia). / Departamento de Prod"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-317c719d699e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I4387154655",
+        "institution_name": "Instituto Estadual do Ambiente do Rio de Janeiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "State Environmental Institute (INEA), Av. Venezuela, 110 - Saúde, Rio de Janeiro-RJ, 20081-312, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c71f4b3d795",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I4405256985",
+        "institution_name": "Armada de Chile",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\""
+        ],
+        "affiliation_examples": [
+          "Department of Pure and Applied Chemistry, University of Strathclyde, 295 Cathedral Street, Glasgow G1 1XL, UK",
+          "PS , PU Chichiriviche de la Costa , Venezuela",
+          "PVC River Tame , Northwest England UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6900be1b0a73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I4405292214",
+        "institution_name": "Centre for Tropical Water and Aquatic Ecosystem Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ded280adff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I66862912",
+        "institution_name": "Chalmers University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Venezuela\"",
+          "author country VE"
+        ],
+        "affiliation_examples": [
+          "Coordinación de Aprovechamiento de Residuos y Subproductos Industriales, Instituto Zuliano de Investigaciones Tecnológicas (INZIT), Km 15, La Cañada de Urdaneta",
+          "Division of Energy and Materials, Department of Chemistry and Chemical Engineering, Chalmers University of Technology, SE-412 96 Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e722472dd5cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I162096671",
+        "institution_name": "Universidad de Los Andes",
+        "works": 2,
+        "signals": [
+          "author country VE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a2e18eb6fee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 1,
+        "signals": [
+          "author country VE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-780ddb304210",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Venezuela?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 1,
+        "signals": [
+          "author country VE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7d01308ac82",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2940825748",
+        "title": "Cambios del comportamiento plástico a no plástico de arcillas y su relación con la gravedad específica",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ce491b39ea5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3089086072",
+        "title": "EVALUACIÓN DE LA DEGRADACIÓN DE MEZCLAS POLIMÉRICAS SOMETIDAS A UN CULTIVO ORGÁNICO MEDIANTE ESPECTROSCOPÍA INFRARROJA Y CALORIMETRÍA DIFERENCIAL DE BARRIDO",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3a332e34630",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389656116",
+        "title": "Microplastics in the sardine Sardinella aurita (Teleostei: Clupeidae) in Sucre, Venezuela",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67906fd6adbc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405315232",
+        "title": "Fotodegradación de microplásticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2abc5b475c18",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7161845632",
+        "title": "MICROPLÁSTICO: UNA AMENAZA LATENTE",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4a53dd5b76a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171821646",
+        "title": "Microplásticos en Perna perna (Bivalvia: Mytilidae): Evaluación preliminar comparativa de un banco natural y un cultivo suspendido en el Golfo de Cariaco, Venezuela",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40f4eb2b2e30",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215310820",
+        "title": "VARIACIÓN ESPACIAL Y TEMPORAL DE MICROPLÁSTICOS EN UNA PLAYA TURÍSTICA AL SUR DEL MAR CARIBE, ESTADO SUCRE, VENEZUELA",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b966be1da9e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215525903",
+        "title": "MICROPLÁSTICOS EN LA ARENA DE UNA PLAYA URBANA DEL GOLFO DE CARIACO, VENEZUELA",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-485637d097ab",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217385611",
+        "title": "BEYOND TRADITIONAL STANDARD COSTING: TOWARDS A GREEN STANDARD COSTING MODEL IN THE TEXTILE INDUSTRY",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,7 @@ title: Overview
           <span class="overview-caps" aria-hidden="true">Or search the whole Atlas</span>
           <div class="overview-search__field"><input id="overview-q" type="search" name="q" placeholder="Authors, topics, places" autocomplete="off"><button type="submit">Search</button></div>
         </form>
+        <div data-updates-entry="region" hidden></div>
       </div>
       <figure class="overview-figure" id="overview-figure" aria-label="Linked map of California research topics: authors, monitoring, funding and evidence">
         <svg viewBox="-470 -575 1010 1090" role="group" aria-labelledby="overview-fig-title">
@@ -202,4 +203,9 @@ mountScopeShell(document.querySelector("[data-scope-shell]"));
   });
   host.innerHTML = `${svg}</svg>`;
 })();
+```
+
+```js
+import {mountRegionUpdatesLink} from "../components/updates_entry.js";
+mountRegionUpdatesLink(document.querySelector('[data-updates-entry="region"]'), "california").catch((error) => console.error("updates:", error));
 ```

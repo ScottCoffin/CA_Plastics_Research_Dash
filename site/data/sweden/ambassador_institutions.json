@@ -1,0 +1,515 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T15:00:42Z",
+  "region": "sweden",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I881427289",
+      "name": "University of Gothenburg",
+      "type": "education",
+      "works": 221,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tm6cn81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I86987016",
+      "name": "KTH Royal Institute of Technology",
+      "type": "education",
+      "works": 215,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/026vcq606",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I187531555",
+      "name": "Lund University",
+      "type": "education",
+      "works": 183,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012a77v79",
+      "acronyms": [
+        "LU",
+        "ULUND"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161593684",
+      "name": "Stockholm University",
+      "type": "education",
+      "works": 140,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05f0yaq80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I66862912",
+      "name": "Chalmers University of Technology",
+      "type": "education",
+      "works": 134,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040wg7k59",
+      "acronyms": [
+        "CUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I298625061",
+      "name": "Swedish University of Agricultural Sciences",
+      "type": "education",
+      "works": 103,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02yy8x990",
+      "acronyms": [
+        "SLU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114607",
+      "name": "IVL Swedish Environmental Research Institute",
+      "type": "nonprofit",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020r6p262",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I190632392",
+      "name": "Luleå University of Technology",
+      "type": "education",
+      "works": 65,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/016st3p78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I123387679",
+      "name": "Uppsala University",
+      "type": "education",
+      "works": 56,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048a87296",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I90267481",
+      "name": "Umeå University",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05kb8h459",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I26437253",
+      "name": "Örebro University",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05kytsw45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I139559945",
+      "name": "World Maritime University",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00v542r37",
+      "acronyms": [
+        "WMU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I102134673",
+      "name": "Linköping University",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ynxx418",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28166907",
+      "name": "Karolinska Institutet",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056d84691",
+      "acronyms": [
+        "KI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I992397",
+      "name": "University of Borås",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01fdxwh83",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210124641",
+      "name": "Wallenberg Wood Science Center",
+      "type": "facility",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039qvmf95",
+      "acronyms": [
+        "WWSC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I223464139",
+      "name": "Linnaeus University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00j9qag85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I138595864",
+      "name": "Stockholm Resilience Centre",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0145rpw38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210161337",
+      "name": "Swedish National Road and Transport Research Institute",
+      "type": "government",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zmmpw58",
+      "acronyms": [
+        "VTI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I43968019",
+      "name": "Karlstad University",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05s754026",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I56475706",
+      "name": "Mid Sweden University",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/019k1pd13",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269036",
+      "name": "NanoLund",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02x6a8337",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800139495",
+      "name": "Science for Life Laboratory",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ev03g22",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154472",
+      "name": "International Chemical Secretariat",
+      "type": "nonprofit",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047ngme68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1293302089",
+      "name": "Swedish Meteorological and Hydrological Institute",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00hgzve81",
+      "acronyms": [
+        "SMHI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405263100",
+      "name": "Swedish University of Agricultural Sciences, Alnarp",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02haktn42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210161097",
+      "name": "Bolin Centre for Climate Research",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/058zxsr17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94616838",
+      "name": "Jönköping University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03t54am93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154877",
+      "name": "Stockholm Environment Institute",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051xgzg37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I183111857",
+      "name": "Malmö University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05wp7an13",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210120671",
+      "name": "Umeå Plant Science Centre",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ehp0f77",
+      "acronyms": [
+        "UPSC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135511",
+      "name": "AlbaNova",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044kkfr75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135575",
+      "name": "MAX IV Laboratory",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q28x580",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82509713",
+      "name": "Mälardalen University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033vfbz75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802955047",
+      "name": "Stockholm Municipality",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02v91xy81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I180242103",
+      "name": "Stockholm School of Economics",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01s5jzh92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123751",
+      "name": "Swedish Geotechnical Institute",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j2xmd27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I129826125",
+      "name": "Södertörn University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00d973h41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I110263422",
+      "name": "University West",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0257kt353",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152992",
+      "name": "Östersjöcentrum",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ndzm185",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

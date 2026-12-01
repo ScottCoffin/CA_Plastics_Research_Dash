@@ -1,0 +1,373 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:23:06Z",
+  "region": "zimbabwe",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-0cbea15510e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\""
+        ],
+        "affiliation_examples": [
+          "Centre for Global Health and Smart Cities (GLOHE-SCI), 72 Greengroove Drive, Greendale, Harare, Zimbabwe",
+          "Department of Civil Engineering Science, Faculty of Engineering and the Built Environment, University of Johannesburg, PO Box 524, Auckland Park 2006, Johannesb",
+          "Vermex Water Systems (Pvt) Ltd, Harare, Zimbabwe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fa7f67bd141",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Marondera University of Agricultural Sciences and Technology, Marondera, Zimbabwe",
+          "University of Kwazulu-Natal, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-195ef02ac546",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, 90110, Songkhla, Thailand",
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, Songkhla, Thailand",
+          "Technical Services, GreenTEC Energy Zimbabwe, Marondera, Zimbabwe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02bc11ca991f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Department of Life and Consumer Sciences, School of Agriculture and Life Sciences, College of Agriculture and Environmental Sciences, University of South Africa",
+          "Department of Physics, Geography and Environmental Science, School of Natural Sciences, Great Zimbabwe University, Masvingo, Zimbabwe",
+          "Department of Physics, Geography and Environmental Science, School of Natural Sciences, Great Zimbabwe University, Masvingo, Zimbabwe; Department of Life and Co"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20ea702acbe0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Department of Geospatial Science, Faculty of Environmental Science, National University of Science & Technology, P.O. Box AC 939 Ascot, Bulawayo, Zimbabwe",
+          "Department of Mammalogy, Natural History Museum of Zimbabwe, P.O. Box 240, Bulawayo, Zimbabwe",
+          "NRF/SAEON, SAEON Ndlovu Node, Private Bag X1021, Phalaborwa 1390, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-322fd6004059",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I2800088668",
+        "institution_name": "Malawi University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering, Malawi University of Science and Technology, Limbe, Malawi",
+          "Department of Fibre and Polymer Materials Engineering, National University of Science and Technology, Bulawayo, Zimbabwe",
+          "Malawi University of Science and Technology, Engineering Department, Limbe, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72d0ec8146fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Alexander von Humboldt Fellow and Guest Professor, Grassland Science and Renewable Plant Resources, Faculty of Organic Agricultural Sciences, Universität Kassel",
+          "Alexander von Humboldt Fellow and Guest Professor, Leibniz Institute for Agricultural Engineering and Bioeconomy, Potsdam, Germany",
+          "Alexander von Humboldt Fellow and Guest Professor, Leibniz-Institut für Agrartechnik und Bioökonomie e.V. (ATB), Max-Eyth-Allee 100, D-14469 Potsdam, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-afbb83bce6a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I4210146027",
+        "institution_name": "Leibniz Institute for Agricultural Engineering and Bioeconomy",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Alexander von Humboldt Fellow and Guest Professor, Grassland Science and Renewable Plant Resources, Faculty of Organic Agricultural Sciences, Universität Kassel",
+          "Alexander von Humboldt Fellow and Guest Professor, Leibniz Institute for Agricultural Engineering and Bioeconomy, Potsdam, Germany",
+          "Alexander von Humboldt Fellow and Guest Professor, Leibniz-Institut für Agrartechnik und Bioökonomie e.V. (ATB), Max-Eyth-Allee 100, D-14469 Potsdam, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8874da9fa1a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I137616099",
+        "institution_name": "Tshwane University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering, Tshwane University of Technology, Staatsartillerie Rd., Pretoria, West Pretoria, 0183, South Africa",
+          "Solusi University, Plot 1, Solusi Road, Bulawayo, Zimbabwe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd854c0b0295",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I4210140899",
+        "institution_name": "South African Environmental Observation Network",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\""
+        ],
+        "affiliation_examples": [
+          "Department of Mammalogy, Natural History Museum of Zimbabwe, P.O. Box 240, Bulawayo, Zimbabwe",
+          "NRF/SAEON, SAEON Ndlovu Node, Private Bag X1021, Phalaborwa 1390, South Africa",
+          "School of Animal, Plant and Environmental Sciences, University of the Witwatersrand, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c17c6272e1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I53411278",
+        "institution_name": "Chengdu University of Traditional Chinese Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Zimbabwe\"",
+          "author country ZW"
+        ],
+        "affiliation_examples": [
+          "CDUTCM–Keele Joint Health and Medical Sciences Institute, Chengdu, China",
+          "Department of Public Health and Veterinary Sciences, Environmental and Life Sciences, Lupane State University, Lupane P.O. Box 170, Zimbabwe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0daac26ae0ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 2,
+        "signals": [
+          "author country ZW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e089ed19cf1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I12003341",
+        "institution_name": "National University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country ZW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a9c269cdc2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I192891849",
+        "institution_name": "University of Wah",
+        "works": 1,
+        "signals": [
+          "author country ZW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d00991e0263",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Zimbabwe?",
+      "evidence": {
+        "institution_id": "I36001604",
+        "institution_name": "University of Peshawar",
+        "works": 1,
+        "signals": [
+          "author country ZW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

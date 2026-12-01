@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "ukraine",
+  "name": "Ukraine",
+  "iso": "UA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 361,
+    "first_year": 1965,
+    "last_complete_year": 2025,
+    "works_with_pmid": 40
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 31,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 43,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 36,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 71,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 60,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 109
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 23
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 13
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 9
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 9
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 9
+    },
+    {
+      "id": "T10396",
+      "name": "Fatigue and fracture mechanics",
+      "count": 5
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 5
+    },
+    {
+      "id": "T11634",
+      "name": "Water Quality and Pollution Assessment",
+      "count": 4
+    },
+    {
+      "id": "T12247",
+      "name": "Microbial Applications in Construction Materials",
+      "count": 4
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I202483615",
+      "name": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+      "ror": "https://ror.org/00syn5v21",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I149851306",
+      "name": "National Academy of Sciences of Ukraine",
+      "ror": "https://ror.org/00je4t102",
+      "type": "government",
+      "works": 27
+    },
+    {
+      "id": "I67256668",
+      "name": "National Technical University \"Kharkiv Polytechnic Institute\"",
+      "ror": "https://ror.org/00yp5c433",
+      "type": "education",
+      "works": 18
+    },
+    {
+      "id": "I12754707",
+      "name": "National University of Food Technologies",
+      "ror": "https://ror.org/03sgk3c38",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I208086522",
+      "name": "National University of Life and Environmental Sciences of Ukraine",
+      "ror": "https://ror.org/0441cbj57",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I4210132551",
+      "name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
+      "ror": "https://ror.org/03qf4s180",
+      "type": "facility",
+      "works": 14
+    },
+    {
+      "id": "I98435010",
+      "name": "Lviv Polytechnic National University",
+      "ror": "https://ror.org/0542q3127",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I189238007",
+      "name": "Taras Shevchenko National University of Kyiv",
+      "ror": "https://ror.org/02aaqv166",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I4210108513",
+      "name": "Ternopil Volodymyr Hnatiuk National Pedagogical University",
+      "ror": "https://ror.org/02j98rq95",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I4210156742",
+      "name": "I.Horbachevsky Ternopil National Medical University",
+      "ror": "https://ror.org/04gcpjy47",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4405263269",
+      "name": "State Scientific Institution \"Center for Problems of Marine Geology, Geoecology and Sedimentary Ore Formation of the National Academy of Sciences of Ukraine\"",
+      "ror": "https://ror.org/04gvfac97",
+      "type": "facility",
+      "works": 9
+    },
+    {
+      "id": "I8765205",
+      "name": "V. N. Karazin Kharkiv National University",
+      "ror": "https://ror.org/03ftejk10",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I155165993",
+      "name": "Kyiv National University of Construction and Architecture",
+      "ror": "https://ror.org/02qp15436",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I181840440",
+      "name": "Odesa I. I. Mechnikov National University",
+      "ror": "https://ror.org/03b6cpn03",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I3133438087",
+      "name": "Kyiv National University of Technologies and Design",
+      "ror": "https://ror.org/050vh8780",
+      "type": "education",
+      "works": 7
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5066929601",
+      "name": "Viktor Stabnikov",
+      "works": 11
+    },
+    {
+      "id": "A5033342682",
+      "name": "Oksana B. Stoliar",
+      "works": 10
+    },
+    {
+      "id": "A5009830686",
+      "name": "Vladimir Mukhanov",
+      "works": 9
+    },
+    {
+      "id": "A5064022641",
+      "name": "Viktoria Martyniuk",
+      "works": 9
+    },
+    {
+      "id": "A5021724272",
+      "name": "Tetiana Matskiv",
+      "works": 8
+    },
+    {
+      "id": "A5050937291",
+      "name": "Kateryna Yunko",
+      "works": 7
+    },
+    {
+      "id": "A5082725994",
+      "name": "Lesya L. Gnatyshyna",
+      "works": 7
+    },
+    {
+      "id": "A5000606597",
+      "name": "N. Fedoronchuk",
+      "works": 6
+    },
+    {
+      "id": "A5028829563",
+      "name": "Vira Khoma",
+      "works": 6
+    },
+    {
+      "id": "A5029098606",
+      "name": "V.O. IEMELIANOV",
+      "works": 6
+    },
+    {
+      "id": "A5002709869",
+      "name": "Vita Strokal",
+      "works": 5
+    },
+    {
+      "id": "A5039676556",
+      "name": "T.S. KUKOVSKA",
+      "works": 5
+    },
+    {
+      "id": "A5078929977",
+      "name": "Tetiana A. Dontsova",
+      "works": 5
+    },
+    {
+      "id": "A5110844720",
+      "name": "Ye. I. Nasiedkin",
+      "works": 5
+    },
+    {
+      "id": "A5115702513",
+      "name": "Yevhenii Rybalchenko",
+      "works": 5
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "RU",
+      "name": "Russia",
+      "works": 28
+    },
+    {
+      "iso": "PL",
+      "name": "Poland",
+      "works": 19
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 14
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 13
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 13
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 11
+    },
+    {
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 11
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 10
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 10
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 10
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Ukraine.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Ukraine.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Ukraine.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Ukraine.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Ukraine beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Ukraine.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ukraine can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

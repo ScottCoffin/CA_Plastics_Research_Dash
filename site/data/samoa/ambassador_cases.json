@@ -1,0 +1,70 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:25:21Z",
+  "region": "samoa",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-4756feb07216",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Samoa?",
+      "evidence": {
+        "institution_id": "I65220239",
+        "institution_name": "Karpagam Academy of Higher Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Samoa\""
+        ],
+        "affiliation_examples": [
+          "Karpagam Academy of Higher Education, TN, American Samoa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0344f841aa73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Samoa?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Samoa\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

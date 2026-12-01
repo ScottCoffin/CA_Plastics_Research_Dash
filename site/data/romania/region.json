@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "romania",
+  "name": "Romania",
+  "iso": "RO",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 492,
+    "first_year": 2003,
+    "last_complete_year": 2025,
+    "works_with_pmid": 132
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 33,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 64,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 72,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 90,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 86,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 206
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 30
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 19
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 17
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 15
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 14
+    },
+    {
+      "id": "T10074",
+      "name": "Carbon Nanotubes in Composites",
+      "count": 8
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 8
+    },
+    {
+      "id": "T10783",
+      "name": "Additive Manufacturing and 3D Printing Technologies",
+      "count": 8
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 7
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I61641377",
+      "name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "type": "education",
+      "works": 64
+    },
+    {
+      "id": "I138164181",
+      "name": "Alexandru Ioan Cuza University",
+      "ror": "https://ror.org/022kvet57",
+      "type": "education",
+      "works": 42
+    },
+    {
+      "id": "I3125347698",
+      "name": "Babeș-Bolyai University",
+      "ror": "https://ror.org/02rmd1t30",
+      "type": "education",
+      "works": 42
+    },
+    {
+      "id": "I4210108695",
+      "name": "Gheorghe Asachi Technical University of Iași",
+      "ror": "https://ror.org/014zxnz40",
+      "type": "education",
+      "works": 41
+    },
+    {
+      "id": "I141595442",
+      "name": "University of Bucharest",
+      "ror": "https://ror.org/02x2v6p15",
+      "type": "education",
+      "works": 33
+    },
+    {
+      "id": "I158333966",
+      "name": "Technical University of Cluj-Napoca",
+      "ror": "https://ror.org/03r8nwp71",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I3122748864",
+      "name": "\"Dunarea de Jos\" University of Galati",
+      "ror": "https://ror.org/052sta926",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I33800924",
+      "name": "Academia Oamenilor de Știință din România",
+      "ror": "https://ror.org/04ybnj478",
+      "type": "facility",
+      "works": 22
+    },
+    {
+      "id": "I208626154",
+      "name": "University of Agricultural Sciences and Veterinary Medicine of Cluj-Napoca",
+      "ror": "https://ror.org/05hak1h47",
+      "type": "education",
+      "works": 18
+    },
+    {
+      "id": "I4210134874",
+      "name": "National Institute for Research and Development for Industrial Ecology",
+      "ror": "https://ror.org/02scqqt19",
+      "type": "education",
+      "works": 18
+    },
+    {
+      "id": "I4210117234",
+      "name": "GeoEcoMar",
+      "ror": "https://ror.org/02qs41y18",
+      "type": "facility",
+      "works": 17
+    },
+    {
+      "id": "I4210151857",
+      "name": "Institutul Naţional de Cercetare Dezvoltare Marină Grigore Antipa",
+      "ror": "https://ror.org/04bb70w76",
+      "type": "facility",
+      "works": 17
+    },
+    {
+      "id": "I4391767761",
+      "name": "Institutul de Chimie Macromoleculară Petru Poni",
+      "ror": "https://ror.org/0340mea86",
+      "type": "facility",
+      "works": 17
+    },
+    {
+      "id": "I58077936",
+      "name": "Romanian Academy",
+      "ror": "https://ror.org/0561n6946",
+      "type": "archive",
+      "works": 16
+    },
+    {
+      "id": "I124121301",
+      "name": "Lucian Blaga University of Sibiu",
+      "ror": "https://ror.org/026gdz537",
+      "type": "education",
+      "works": 15
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5026569284",
+      "name": "Florin‐Constantin Mihai",
+      "works": 16
+    },
+    {
+      "id": "A5002400468",
+      "name": "Mircea Nicoară",
+      "works": 12
+    },
+    {
+      "id": "A5041642920",
+      "name": "Iulian Pojar",
+      "works": 12
+    },
+    {
+      "id": "A5015623051",
+      "name": "Valeria Pop",
+      "works": 11
+    },
+    {
+      "id": "A5013167076",
+      "name": "Alexandra Săvucă",
+      "works": 10
+    },
+    {
+      "id": "A5064031719",
+      "name": "Cătălin Fetecău",
+      "works": 10
+    },
+    {
+      "id": "A5021997766",
+      "name": "Maria Râpă",
+      "works": 9
+    },
+    {
+      "id": "A5040992763",
+      "name": "Felicia Stan",
+      "works": 9
+    },
+    {
+      "id": "A5094141288",
+      "name": "Andreea-Mădălina Ciucă",
+      "works": 9
+    },
+    {
+      "id": "A5002380385",
+      "name": "Andreea Laura Banica",
+      "works": 8
+    },
+    {
+      "id": "A5011373833",
+      "name": "Cristiana Rădulescu",
+      "works": 8
+    },
+    {
+      "id": "A5014273058",
+      "name": "Raluca Maria Ştirbescu",
+      "works": 8
+    },
+    {
+      "id": "A5031366933",
+      "name": "Alin Stelian Ciobica",
+      "works": 8
+    },
+    {
+      "id": "A5046388398",
+      "name": "Florentina Laura Chiriac",
+      "works": 8
+    },
+    {
+      "id": "A5061383539",
+      "name": "Elena Stoica",
+      "works": 8
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 50
+    },
+    {
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 28
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 21
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 21
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 21
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 18
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 15
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 14
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
+      "works": 12
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 12
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Romania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Romania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Romania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Romania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Romania beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Romania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Romania can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

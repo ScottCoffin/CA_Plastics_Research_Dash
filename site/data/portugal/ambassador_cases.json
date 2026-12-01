@@ -1,0 +1,4547 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:05:34Z",
+  "region": "portugal",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 168,
+    "institution_type": 10,
+    "local_language_relevance": 15,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 168,
+    "institution_type": 10,
+    "local_language_relevance": 15,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-e2bbaa4c2493",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 61,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4c86eacc39e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 59,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bfafdbc822c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210091775",
+        "institution_name": "Instituto Español de Oceanografía",
+        "works": 47,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centro Oceanográfico de Vigo, Instituto Español de Oceanografía (IEO-CSIC), Vigo, Spain",
+          "Escánez MARE -Madeira /ARNET (ARDITI) , Portugal ; University of Vigo , Spain;",
+          "IEO-CSIC-Spanish Oceanographic Institute , Spain;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2406846f5dc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Animal Ecology Group (GEA), Universidade de Vigo, 36210 Vigo, Spain",
+          "Animal Ecology Group, Universidade de Vigo, Lab 97, Torre CACTI, Campus As Lagoas, Vigo, Spain",
+          "Biology Department & CESAM, University of Aveiro, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e035e915d431",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I200284239",
+        "institution_name": "Universidade de Santiago de Compostela",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CERIS, Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco Pais 1, 1049-001 Lisboa, Portugal",
+          "CERIS, Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco Pais 1, 1049-001 Lisboa, Portugal; REBUSC Rede de Estacións Biolóxicas da Universidade de",
+          "CRETUS, Cross-disciplinary Research in Environmental Technologies, Departamento de Edafoloxía e Química Agrícola, Facultade de Bioloxía, Universidade de Santiag"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c97ddd1ef88e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)",
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Department of Zoology and En"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45c8bd58083d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-840a36cda654",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Research Centre for Natural Resources, Environment and Society (CERNAS), Polytechnic Institute of Coimbra, Escola Superior Agrária de Coimbra, Bencanta, 3045-60",
+          "Soil Physics and Land Management Group (SLM), Wageningen University & Research, P.O. Box 47, 6700 AA, Wageningen, Netherlands",
+          "Soil Physics and Land Management Group (SLM), Wageningen University & Research, P.O. Box 47, 6700 AA, Wageningen, Netherlands; Research Centre for Natural Resou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-976b113c034a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Marine and Environmental Sciences & Marine Research Institute (INMAR), University of Cadiz (UCA), Puerto Real, Cadiz, Spain",
+          "Department of Biology, Faculty of Marine and Environmental Sciences & Marine Research Institute (INMAR), University of Cádiz (UCA), Cádiz, Spain",
+          "MARE – Marine and Environmental Sciences Centre/ARNET – Aquatic Research Network, Regional Agency for the Development of Research, Technology and Innovation (AR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c86b042f275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, Faculty of Environment, Science and Economy, University of Exeter, Penryn, Cornwall TR10 9FE, UK",
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Environment and Sustainability Institute, University of Exeter, Penryn Campus, Penryn, Cornwall, TR10 9FE, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e1a88e61e75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4388891805",
+        "institution_name": "Centro Oceanográfico de Vigo",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Centro Oceanográfico de Vigo, Instituto Español de Oceanografía (IEO-CSIC), Vigo, Spain",
+          "MARE – Marine and Environmental Sciences Centre/ARNET – Aquatic Research Network, Regional Agency for the Development of Research, Technology and Innovation (AR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c5b25f4c661",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I203238179",
+        "institution_name": "Rhodes University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "ACentro de Ciências do Mar (CCMAR), University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, 6140 Grahamstown, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0910650d7726",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Center for Marine and Environmental Sciences (MARE), Portugal",
+          "Centre of IMAR of the University of the Azores, Department of Oceanography and Fisheries, Azores, Portugal",
+          "Centre of IMAR of the University of the Azores, Department of Oceanography and Fisheries, Horta, Azores, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bc21e503831",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Aeronautical Engineering Department , Engineering School of S ã o Carlos , University of S ã o Paulo , Av. Jo ã o Dagnone , 1100 , 13563-120 , S ã o Carlos , SP",
+          "Department of Aerospace Sciences, University of Beira Interior, 6201-001 Covilhã, Portugal",
+          "Department of Mechanical Engineering, Engineering School of São Carlos, University of São Paulo, São Paulo 13566-590, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-208b5d426679",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d6e33ac24c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "1Centro de Ciências do Mar do Algarve, Universidade do Algarve, Faro, Portugal",
+          "2Present address: GRC Geociències Marines, Departament de Dinàmica de la Terra i de l’Oceà, Universitat de Barcelona, Barcelona, Catalunya, Spain",
+          "Center of the Institute of Marine Research (IMAR) and Department of Oceanography and Fisheries, University of the Azores, Horta, Portugal; Laboratory of Robotic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f0106cd3a2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Atlantic International Research Centre (AIR), Praia da Vitória, Azores, Portugal",
+          "Atlantic International Research Centre, Azores, Portugal",
+          "Environmental Technologies, Management and Biogeochemistry Research Group, University of Las Palmas de Gran Canaria, Canary Islands, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49d127370b6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR - Interdisciplinary Centre of Marine and Environmental Research, Terminal de Cruzeiros, Portugal",
+          "Department of Biology & CESAM, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Department of Cell Biology, Physiology and Immunology, Universitat Autònoma de Barcelona, 08193 Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3dab8f4a7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21cefb90a811",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "- UFPE -Universidade Federal de Pernambuco , Departamento de Oceanografia , Av. Arquitetura s/n , Cidade Universitária , Recife , PE , Brazil. CEP 50740550",
+          "-UFPE -Universidade Federal de Pernambuco, Departamento de Oceanografia, Av. Arquitetura s/n, Cidade Universitária, Recife, PE, Brazil",
+          "Associação Portuguesa dos Recursos Hídricos Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eba99e6b24f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2799562678",
+        "institution_name": "Catalan Institute for Water Research",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Atlantic International Research Centre (AIR Centre), 9700-702 Angra do Heroísmo, Azores, Portugal",
+          "Atlantic International Research Centre (AIR Centre), Terceira Island, Azores, Portugal",
+          "Catalan Institute for Water Research (ICRA-CERCA), 17003, Girona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a26b9e3ea5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CERIS—Civil Engineering Research and Innovation for Sustainability, Faculty of Sciences and Technology, University of Algarve, Faro, Portugal",
+          "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86bac0260dbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Atlantic International Research Centre (AIR Centre), 9700-702 Angra do Heroísmo, Azores, Portugal",
+          "Atlantic International Research Centre (AIR Centre), Terceira Island, Azores, Portugal",
+          "Catalan Institute for Water Research (ICRA-CERCA), 17003, Girona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c43444d9734",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97bc30d7ffe5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I99434035",
+        "institution_name": "University of Wales Trinity Saint David",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Built Environment, University of Wales, Trinity St David’s, Swansea, Wales, UK",
+          "CICA NOVA, Nova Universidade de Lisboa, 1099-085 Lisbon, Portugal",
+          "CICS Nova, Nova Universidade de Lisboa, Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1f3661cb415",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigação de Montanha (CIMO), Instituto Politécnico de Bragança, Campus Santa Apolónia, 5300-253 Bragança, Portugal",
+          "Preventive Medicine and Public Health, Food Science, Toxicology and Forensic Medicine Department, Faculty of Pharmacy, Universitat de València, Avda, Vicent And"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8da395a6b419",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "1Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile 2Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Coquimbo, Chile",
+          "3Universidad de Antofagasta, Facultad de Recursos del Mar, Av. Angamos 601, P.O. Box 170, Antofagasta, Chile",
+          "Associação Portuguesa dos Recursos Hídricos Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6775240a90d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Instituto Superior Técnico , Ramboll Norway AS , Trondheim / Lisbon , Norway / Portugal",
+          "Norwegian University of Science and Technology , Trondheim , Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c88c158e65af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I879563668",
+        "institution_name": "Universidade Estadual Paulista (Unesp)",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Campus do Litoral Paulista, Universidade Estadual Paulista (UNESP), 11330-900 São Vicente, SP, Brazil",
+          "Department of Biology, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Department of Biology, University of Aveiro, 3810-193 Aveiro, Portugal; Campus do Litoral Paulista, Universidade Estadual Paulista (UNESP), 11330-900 São Vicent"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d919e8bd5ddf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centro de Química Estrutural and Institute of Molecular Science and Departamento de Engenharia Química, Instituto Superior Técnico, Universidade de Lisboa, Aven",
+          "CleanTech − Clean Technology Laboratory, School of Chemistry, Federal University of Rio de Janeiro, Avenida Athos da Silveira Ramos, 21941-598 Rio de Janeiro, B",
+          "Energy Planning Program, Cenergia-COPPE, Universidade Federal do Rio de Janeiro (UFRJ), Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb911202333d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I243754102",
+        "institution_name": "Universidade Federal do Ceará",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Federal University of Ceara, Rua Papi Júnior 1225 - Rodolfo Teófilo, Fortaleza, 60431970, Portugal",
+          "Federal University of Ceara, Rua Papi Júnior 1225 - Rodolfo Teófilo, Fortaleza, Ceara 60431970, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95612001884c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "China-Portugal Belt and Road Joint Laboratory on Cultural Heritage Conservation Science, China",
+          "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+          "College of Natural Resources and Environment, Northwest A&F University, Yangling, 712100, Shaanxi, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46565b158ca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210089289",
+        "institution_name": "Estación Biológica de Doñana",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, 52111, Boa Vista, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03701def08ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210110009",
+        "institution_name": "Biologie des Organismes et Écosystèmes Aquatiques",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro, 8005-139, Portugal; Department of Zoology and E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e706b5a15e25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I153976015",
+        "institution_name": "University of Ljubljana",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Wood Sciences and Technology, Biotechnical Faculty, University of Ljubljana, 1000 Ljubljana, Slovenia",
+          "MARE—Marine and Environmental Sciences Centre, ARNET—Aquatic Research Network, NOVA School of Science and Technology, NOVA University of Lisbon, 2829-516 Capari"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-231fd1a2788f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I154338468",
+        "institution_name": "University of Fribourg",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland; Water Quality Group, International Iberian Nanotechnology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bde058320d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Marine Ecology, Düsternbrooker Weg 20, Kiel 24105, Germany",
+          "MARE – Marine and Environmental Sciences Centre, Estação de Biologia Marinha do Funchal, Cais do Carvão, 9000-107 Funchal, Madeira, Portugal",
+          "MARE—Marine and Environmental Sciences Centre, Estação de Biologia Marinha do Funchal, Cais do Carvão 9000-107 Funchal, Madeira, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eda937f27a21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210110454",
+        "institution_name": "Adolphe Merkle Institute",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland; Water Quality Group, International Iberian Nanotechnology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50ff23ca5fbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I63871047",
+        "institution_name": "Galway-Mayo Institute of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "IMAR – Instituto do Mar, Departamento de Oceanografia e Pescas, Universidade dos Açores, 9901-862 Horta, Portugal",
+          "MARE - Marine and Environmental Sciences Centre, Department of Science and Environmental Engineering, FCT, Universidade NOVA de Lisboa, Caparica, 2829-516 Capar",
+          "MARE - Marine and Environmental Sciences Centre, Faculdade de Ciências e Tecnologia, Universidade NOVA de Lisboa, Campus da Caparica, 2829-516 Caparica, Portuga"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1b30de2ebc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "China-Portugal Belt and Road Joint Laboratory on Cultural Heritage Conservation Science, China",
+          "College of Natural Resources and Environment, Northwest A&F University, Yangling 712100, China",
+          "College of Natural Resources and Environment, Northwest A&F University, Yangling, 712100, Shaanxi, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c79b0d2179c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I98702875",
+        "institution_name": "Université de Caen Normandie",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro, 8005-139, Portugal; Department of Zoology and E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfa462540f48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Diepenbeek Campus, University of Leuven, 3590 Diepenbeek, Belgium",
+          "REQUIMTE/LAQV, Instituto Superior de Engenharia do Porto, Instituto Politécnico do Porto, Rua Dr. António Bernardino de Almeida 431, 4249-015 Porto, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ee3471def47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I122534668",
+        "institution_name": "Marche Polytechnic University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIMA, Centre of Marine and Environmental Research\\ARNET - Infrastructure Network in Aquatic Research, University of Algarve, Campus de Gambelas, 8000-139 Faro,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-977833360f21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK",
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge CB3 0ET, UK",
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge, CB3 0ET, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2c2df082cd8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CE3C-Centre for Ecology, Evolution and Environmental Changes; Azorean Biodiversity Group and CHANGE-Global Change and Sustainability Institute, University of th",
+          "Faculty of Medicine, University of Porto, Porto, Portugal; The Heart and Lung Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland",
+          "IUCN SSC Atlantic Islands Invertebrate Specialist Group, Angra do Heroísmo, Azores, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d77053b43a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I197940685",
+        "institution_name": "National Oceanography Centre",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Center of the Institute of Marine Research (IMAR) and Department of Oceanography and Fisheries, University of the Azores, Horta, Portugal",
+          "Center of the Institute of Marine Research (IMAR) and Department of Oceanography and Fisheries, University of the Azores, Horta, Portugal; Laboratory of Robotic",
+          "Departamento de Biologia & CESAM, Universidade de Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c44154482ea0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I26437253",
+        "institution_name": "Örebro University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "International Iberian Nanotechnology Laboratory, Nanosafety Group, Braga, Portugal",
+          "Orebro University, Man-Technology-Environment Research Center, Biology, Orebro, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58e5c0d1239c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4104125",
+        "institution_name": "Universidade Federal de Santa Catarina",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "INL, International Iberian Nanotechnology Laboratory, Braga, Portugal",
+          "UFSC, Federal University of Santa Catarina, Florianópolis, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e575acdfa21d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210097716",
+        "institution_name": "Coordenação de Aperfeicoamento de Pessoal de Nível Superior",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CAPES Foundation, Ministry of Education of Brazil, 70040-020 Brasília, DF, Brazil",
+          "CAPES Foundation, Ministry of Education of Brazil, 70040-020, Brasília − DF, Brazil",
+          "CAPES Foundation, Ministry of Education of Brazil, Brasília, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-017d317f2724",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210101760",
+        "institution_name": "Instituto de Investigacións Mariñas",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CESAM - Centre for Environmental and Marine Studies, Department of Environment and Planning, University of Aveiro, Aveiro, Portugal",
+          "CESAM - Centre for Environmental and Marine Studies, Department of Environment and Planning, University of Aveiro, Aveiro, Portugal; MARSOCIAL, Institute of Mar",
+          "CESAM, Departamento de Biologia, Universidade de Aveiro, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-962a2ec5e30b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I56475706",
+        "institution_name": "Mid Sweden University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CERES, Department of Chemical Engineering, University of Coimbra, 3030 790, Coimbra, Portugal",
+          "CERES, Department of Chemical Engineering, University of Coimbra, Pólo II, R. Sílvio Lima, 3030-790 Coimbra, Portugal",
+          "FSCN, Surface and Colloid Engineering, Mid Sweden University, SE-851 70 Sundsvall, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34d9165af40b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1283613182",
+        "institution_name": "Universidade Tecnológica Federal do Paraná",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIMO, LA SusTEC, Instituto Politécnico de Bragança, Campus de Santa Apolónia, Bragança 5300-253, Portugal",
+          "Centro de Investigação de Montanha (CIMO), Instituto Politécnico de Bragança, Campus de Santa Apolónia, 5300-253 Bragança, Portugal",
+          "Cianorte Campus, Design and Fashion Department, Universidade Estadual de Maringá (UEM), 598 Dom Pedro II St. Zona 01, Cianorte, PR 87200-055, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8a26533cd0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1293487690",
+        "institution_name": "Ministry of Education",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CAPES Foundation, Ministry of Education of Brazil, 70040-020 Brasília, DF, Brazil",
+          "CAPES Foundation, Ministry of Education of Brazil, 70040-020, Brasília − DF, Brazil",
+          "CAPES Foundation, Ministry of Education of Brazil, Brasília, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4dd43a8711e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I141816643",
+        "institution_name": "Natural Environment Research Council",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK",
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge CB3 0ET, UK",
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge, CB3 0ET, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f0b134106c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Coimbra Chemistry Center (CQC), Department of Chemistry, University of Coimbra, Rua Larga, 3004-535 Coimbra, Portugal",
+          "Physical Chemistry, University of Lund, P.O. Box 124, SE-221 00 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-111a6f46f8e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CESAM & Departamento de Biologia, Universidade de Aveiro, 3810-193 Aveiro, Portugal",
+          "CESAM, Departamento de Biologia, Universidade de Aveiro, 3810-193 Aveiro, Portugal",
+          "Instituto de Investigaciones Marinas (IIM-CSIC), Eduardo Cabello, N° 6, Vigo, Pontevedra 36208, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58b7855991d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Astronomy, Faculty of Mathematics, University of Belgrade, Serbia",
+          "MARE – Marine and Environmental Sciences Centre / ARNET - Aquatic Research Network, Agência Regional para o Desenvolvimento da Investigação Tecnologia e Inovaçã",
+          "University of Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74950f1f309c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210105918",
+        "institution_name": "Normandie Université",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro, 8005-139, Portugal; Department of Zoology and E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ec66f23a975",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210120109",
+        "institution_name": "Museo Nacional de Ciencias Naturales",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Biogeografía y Cambio Global Museo Nacional de Ciencias Naturales CSIC Madrid Spain",
+          "MED—Mediterranean Institute for Agriculture, Environment and Development Rui Nabeiro Biodiversity Chair Universidade de Évora Évora Portugal",
+          "Museo Nacional de Ciencias Naturales, CSIC, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e317f0f0f4f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210133202",
+        "institution_name": "Microbiologie Environnement Digestif Santé",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Beyond Composite, 4410-309 Canelas, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f852c7d3b1d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210151560",
+        "institution_name": "Institut de Ciències del Mar",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR – Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Matosinhos, Portugal",
+          "Institut de Ciències Del Mar (ICM-CSIC), Passeig Marítim de La Barceloneta, 37-49, 08003, Barcelona, Catalonia, Spain",
+          "Institut de Ciències Del Mar (ICM-CSIC), Passeig Marítim de La Barceloneta, 37-49, 08003, Barcelona, Catalonia, Spain; CIIMAR - Interdisciplinary Centre of Mari"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0b286ee8df7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I146165071",
+        "institution_name": "Universidade Federal de Viçosa",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Tecnology, Federal University of Viçosa, Av. Peter Henry Rolfs, Viçosa 36570-900, Brazil",
+          "MEtRICs, Departamento de Química, NOVA School of Science and Technology|FCT NOVA, Universidade Nova de Lisboa, Campus de Caparica, 2829-516 Caparica, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-057242d866e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1e3161c80ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "H&TRC-Health & Technology Research Center, ESTeSL-Escola Superior de Tecnologia da Saúde, Instituto Politécnico de Lisboa, 1990-096 Lisbon, Portugal",
+          "Pharmacy and Pharmaceutical Technology Department, Social and Legal Pharmacy Section, University of Granada, 18071 Granada, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8345ac94a802",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I181391015",
+        "institution_name": "Universidade Estadual de Campinas (UNICAMP)",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c1204324bac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I191240316",
+        "institution_name": "University of Hull",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR, Interdisciplinary Centre of Marine and Environmental Research University of Porto, Portugal",
+          "CIIMAR, Interdisciplinary Centre of Marine and Environmental Research University of Porto, Portugal; Institute of Estuarine and Coastal Studies, University of H",
+          "Institute of Estuarine and Coastal Studies, University of Hull, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82b685e24725",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I43439940",
+        "institution_name": "University of Southampton",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biologia & CESAM, Universidade de Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal",
+          "Graduate School of the National Oceanography Centre Southampton, University of Southampton, Waterfront Campus, European Way, Southampton SO14 3ZH, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f647ae333483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I5124864",
+        "institution_name": "École Polytechnique Fédérale de Lausanne",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Institute for Bioengineering and Biosciences and Institute for Health and Bioeconomy (i4HB), Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portuga",
+          "École Polytechnique Fédérale de Lausanne, Écublens, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1efc3f4ea810",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I97429440",
+        "institution_name": "University of Wales",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Built Environment, University of Wales, Trinity St David’s, Swansea, Wales, UK",
+          "Interdisciplinary Centre of Social Sciences, (CICS. NOVA.FCSH/UNL), Avenida de Berna, 26 C, 1069-061 Lisboa, Portugal",
+          "Interdisciplinary Centre of Social Sciences, (CICS. NOVA.FCSH/UNL), Avenida de Berna, 26C, 1069-061 Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e21bf49e27d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I11019714",
+        "institution_name": "Universidade da Coruña",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e32756f3946",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I179097149",
+        "institution_name": "University of Carthage",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Composite Materials and Clay Minerals (LMCMA), CNRSM-Technopole, Borj Cédria, University of Carthage, Mateur 7030, Tunisia",
+          "Renewable Energies Chair, Polo da Mitra da Universidade de Évora, 7000-083 Nossa Senhora da Tourega, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61e4d238b8a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I189268942",
+        "institution_name": "Universidad de Alcalá",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIMA, Centre of Marine and Environmental Research/ARNET -Infrastructure Network in Aquatic Research, University of Algarve, Campus de Gambelas, Faro 8000-139, P",
+          "Department of Analytical Chemistry, Physical Chemistry and Chemical Engineering, University of Alcalá, Alcalá de Henares E-28871, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-157d9c16f2a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2802409065",
+        "institution_name": "Partnership for Observation of the Global Ocean",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Algarve Centre of Marine Sciences (CCMAR), University of Algarve, Portugal",
+          "Centre for Marine and Environmental Research (CIMA), University of Algarve, Faro, Portugal",
+          "Partnership for Observation of the Global Ocean (POGO), Plymouth, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d2cdf1fe729",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Fish Ecology Group, Instituto Mediterráneo de Estudios Avanzados (IMEDEA-CSIC/UIB), Mallorca, Spain",
+          "Fish Ecology Group, Instituto Mediterráneo de Estudios Avanzados (IMEDEA-CSIC/UIB), Mallorca, Spain; Fish Ethology and Welfare Group, Centro de Ciencias do Mar",
+          "Fish Ethology and Welfare Group, Centro de Ciencias do Mar (CCMAR), Faro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a17db6eb479b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigação de Montanha (CIMO), Instituto Politécnico de Bragança, Campus de Santa Apolónia, Bragança, Portugal",
+          "Departamento de Nutrición y Ciencia de los Alimentos, Facultad de Farmacia, Universidad Complutense de Madrid, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2dd86fbaff6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I39586589",
+        "institution_name": "Swansea University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Built & Natural Environment, Swansea Metropolitan University, Swansea, UK",
+          "e-GEO Centro de Estudos de Geografia e Planeamento Regional, Faculdade de Ciências Sociais e Humanas, Universidade Nova de Lisboa, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e5103131b6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I40034438",
+        "institution_name": "Universidade do Estado do Rio de Janeiro",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Faculdade de Geologia, Universidade Do Estado Do Rio de Janeiro, UERJ, Av. Sao Francisco Xavier, 24, Sala 2020A, Maracana, Rio de Janeiro, RJ 20550‑013, Brazil",
+          "GeoBioTec, Departamento de Geociencias, Campus de Santiago, Universidade de Aveiro, 3810‑193, Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fdf083748ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I41458283",
+        "institution_name": "Universidade Federal do Tocantins",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biologia Animal, Faculdade de Ciências, Universidade de Lisboa, Campo Grande 1749-016, Lisboa, Portugal; Centre for Ecology, Evolution and Envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b7219bd2ad5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210116941",
+        "institution_name": "Mediterranean Institute for Advanced Studies",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Functional Ecology – Science for People & the Planet (CFE), Associate Laboratory TERRA, Department of Life Sciences, University of Coimbra, 3000-456,",
+          "Fish Ecology Group, Instituto Mediterráneo de Estudios Avanzados (IMEDEA-CSIC/UIB), Mallorca, Spain",
+          "Fish Ecology Group, Instituto Mediterráneo de Estudios Avanzados (IMEDEA-CSIC/UIB), Mallorca, Spain; Fish Ethology and Welfare Group, Centro de Ciencias do Mar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a7ea0ac6888",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210126119",
+        "institution_name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "LEESU, Univ Paris Est Créteil, Ecole Des Ponts, Creteil, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494b005de65a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210149499",
+        "institution_name": "Istituto di Ricerche Chimiche e Biochimiche G. Ronzoni",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Istituto di Chimica e Biochimica G. Ronzoni, Milan, Italy",
+          "Laboratory of Separation and Reaction Engineering – Laboratory of Catalysis and Materials (LSRE-LCM), Faculdade de Engenharia, Universidade do Porto, Porto, Por"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9117110813e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4389425315",
+        "institution_name": "Institut de Recerca de la Biodiversitat de la Universitat de Barcelona",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "FEHM-Lab (Freshwater Ecology, Hydrology and Management), Departament de Biologia Evolutiva, Ecologia i Ciències Ambientals, Facultat de Biologia, Universitat de",
+          "Institut de Recerca de la Biodiversitat (IRBio), Universitat de Barcelona (UB), Barcelona, Spain",
+          "Rui Nabeiro Biodiversity Chair, Mediterranean Institute for Agriculture, Environment and Development (MED), Universidade de Évora, Évora, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4710f3ff8bbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I120379545",
+        "institution_name": "Inner Mongolia Agricultural University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia Key Laboratory of Soil Quality and Nutrient Resources, College of Resources and Environment, Inner Mongolia Agricultural University, Hohhot 01001",
+          "Inner Mongolia Key Laboratory of Soil Quality and Nutrient Resources, College of Resources and Environment, Inner Mongolia Agricultural University, Hohhot, 0100",
+          "Research Institute for Heritage Monitoring and Ecological Restoration, China-Portugal Belt and Road Joint Laboratory on Cultural Heritage Conservation Science,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc29b154aba1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "1Department of Evolutionary Anthropology, University of Vienna, 1030 Vienna, Austria",
+          "2CIAS, Department of Life Sciences, University of Coimbra, 3000-456 Coimbra, Portugal",
+          "3Human Evolution and Archaeological Sciences Forschungsverbund, University of Vienna, 1030 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68676ce00be6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1298249722",
+        "institution_name": "Oceanic Platform of the Canary Islands",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Atlantic International Research Centre (AIR), Praia da Vitória, Azores, Portugal",
+          "Atlantic International Research Centre, Azores, Portugal",
+          "Environmental Technologies, Management and Biogeochemistry Research Group, University of Las Palmas de Gran Canaria, Canary Islands, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-339fa920b025",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I130442723",
+        "institution_name": "Universidade Federal do Rio Grande do Sul",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "-UFRGS -Universidade Federal do Rio Grande do Sul, Centro de Estudos de Geologia Costeira e Oceânica, Instituto de Geociências. Av. Bento Gonçalves, 9500, Porto",
+          "Associação Portuguesa dos Recursos Hídricos Lisboa , Portugal",
+          "presença destes fragmentos"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db788b32f692",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CICECO Aveiro Institute of Materials, Physics department, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "CICECO, Physics Department, University of Aveiro, Aveiro 3810-193, Portugal",
+          "CICECO-Aveiro Institute of Materials, Department of Physics, University of Aveiro, Aveiro, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33aa3b3906fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I15196421",
+        "institution_name": "University of Applied Sciences and Arts of Southern Switzerland",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Applied Microbiology, University of Applied Sciences and Arts of Southern Switzerland, via Mirasole 22A, 6501, Bellinzona, Switzerland",
+          "MARE-Marine and Environmental Sciences Centre, University of Coimbra, PT-3004-517, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ffd185ce091",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I164790352",
+        "institution_name": "Universidade do Estado de Santa Catarina",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Functional Ecology – Science for People & the Planet (CFE), Associate Laboratory TERRA, University of Coimbra Campus at Figueira da Foz, Quinta das O",
+          "Centre for Marine and Environmental Research (CIMA), Universidade do Algarve, Campus de Gambelas, 8000-139, Faro, Portugal",
+          "Centre for Marine and Environmental Research (CIMA), Universidade do Algarve, Campus de Gambelas, 8000-139, Faro, Portugal; Fishery Engineering Department, Sant"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d82f9daa59f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I178450904",
+        "institution_name": "Universidad Nacional de Educación a Distancia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Biology and Toxicology Group, Department of Mathematics, Physics, and Fluids, National Distance Education University (UNED), Madrid, Spain",
+          "Department of Environment and Planning and CESAM, University of Aveiro, Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba16496d4cb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I184999862",
+        "institution_name": "Universidad de Salamanca",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Departamento de Microbiología y Genética, Universidad de Salamanca, Salamanca, Spain",
+          "ICAAM - Instituto de Ciências Agrárias e Ambientais Mediterrânicas, Universidade de Évora, Évora, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47030c7e9413",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I21370196",
+        "institution_name": "Aristotle University of Thessaloniki",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine and Environmental Research (CIMA), Aquatic Research Network (ARNET), University of Algarve, Campus of Gambelas, 8005-139 Faro, Portugal",
+          "Centre for Marine and Environmental Research (CIMA)/Aquatic Research Network (ARNET) , University of Algarve , Campus of Gambelas , Faro , Portugal",
+          "Laboratory of Maritime Engineering and Maritime Works , School of Civil Engineering , Aristotle University of Thessaloniki , Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dce237c870c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210119653",
+        "institution_name": "Institute of Urban Environment",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CERIS—Civil Engineering Research and Innovation for Sustainability, Faculty of Sciences and Technology, University of Algarve, Faro, Portugal",
+          "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8254e00293a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I62885914",
+        "institution_name": "Universidade Federal do Amazonas",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Federal University of Amazonas, Prefecture of University Campus, Manaus, Brazil",
+          "Prefecture of University Campus, Federal University of Amazonas, Manaus 69067-005, Brazil",
+          "University of Coimbra, ARISE, ISISE, Department of Civil Engineering, 3030-788 Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e33fabf4bf33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I62921916",
+        "institution_name": "Universidade Federal Rural de Pernambuco",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Departamento de Pesca e Aquicultura, Universidade Federal Rural de Pernambuco, Recife, Brazil",
+          "MARE–Marine and Environmental Sciences Centre, ARNET–Aquatic Research Network, Department of Life Sciences, University of Coimbra, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5e2554629a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "MOE Engineering Research Center of Membrane and Water Treatment Technology, and Key Lab of Adsorption and Separation Materials & Technologies of Zhejiang Provin",
+          "The “Belt and Road” Sino-Portugal Joint Lab on Advanced Materials, International Research Center for X Polymers, Zhejiang University, Hangzhou 310058, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f193e3aa19f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I79576946",
+        "institution_name": "University of Pennsylvania",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, 4200-465 Porto, Portugal",
+          "INEGI – Institute of Science and Innovation in Mechanical and Industrial Engineering, Rua Dr. Roberto Frias, Campus da FEUP, 400 4200-465, Porto, Portugal",
+          "LAETA-INEGI – Faculty of Engineering, University of Porto, Porto, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2f593257c58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I9927081",
+        "institution_name": "Aalto University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, Aalto University, PO BOX 16300, 00076, Espoo, Finland",
+          "Department of Chemical Engineering, University of Coimbra, CIEPQPF, Rua Sílvio Lima, Pólo II–Pinhal de Marrocos, 3030-790, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7867bb5cb75a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I100066346",
+        "institution_name": "University of Stuttgart",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "ITI - Institut für Technische Informatik (Prof. Hans-Joachim Wunderlich Universität Stuttgart - ITI Pfaffenwaldring 47 70569 Stuttgart - Germany)",
+          "ITI/LARSyS, Instituto Superior Técnico, Lisbon, Portugal",
+          "ITI/LARSyS, Universidade da Madeira, Tigerwhale, Funchal, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00a803c736f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I110594554",
+        "institution_name": "Ikerbasque",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "BCMaterials, Basque Center for Materials, Applications and Nanostructures, UPV/EHU Science Park, 48940 Leioa, Spain",
+          "IKERBASQUE, Basque Foundation for Science, 48009 Bilbao, Spain",
+          "Physics Centre of Minho and Porto Universities (CF-UM-UP) and Laboratory of Physics for Materials and Emergent Technologies, LapMET, University of Minho, 4710-0"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c77ba1c17c20",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I121760703",
+        "institution_name": "University of Applied Sciences Technikum Wien",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR/CIMAR - Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Terminal de Cruzeiros do Porto de Leixões, Avenida General No",
+          "University of Applied Sciences, FH Technikum Wien, Höchstädtplatz 6, 1200 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a6948e8218d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I122346577",
+        "institution_name": "University of Modena and Reggio Emilia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "University of Aveiro, 3810-193, Aveiro, Portugal",
+          "Università degli studi di Modena eReggio-Emilia, 41121, Modena, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5b4b31b6f53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I123443094",
+        "institution_name": "Universidade Estadual de Maringá",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Cianorte Campus, Design and Fashion Department, Universidade Estadual de Maringá (UEM), 598 Dom Pedro II St. Zona 01, Cianorte, PR 87200-055, Brazil",
+          "Ponta Grossa Campus, Post-Graduate Program in Industrial Engineering, Department of Industrial Engineering, Sustainable Production Systems Laboratory (LESP), Un",
+          "Science and Technology Center Textile, Azurém Campus, Engineering School, University of Minho (Uminho), 4800-058 Guimarães, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b917f88a5979",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I126477371",
+        "institution_name": "Mohammed V University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIMA, FCT-Gambelas Campus, University of Algarve, 8005-139 Faro, Portugal",
+          "Laboratory of Geoscience, Water and Environment, (LG2E-CERNE2D), Department of Earth Sciences, Faculty of Sciences, Mohammed V University of Rabat, Rabat 10000,",
+          "Murray Foundation, Brabners LLP, Horton House, Exchange Street, Liverpool L2 3YL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55efdccf5b73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I164576550",
+        "institution_name": "UN Environment Programme World Conservation Monitoring Centre",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "IMAR Instituto Do Mar, Departamento de Oceanografia e Pescas, Universidade dos Açores, Rua Prof. Dr. Frederico Machado, N.° 4, 9900-138 Horta, Portugal",
+          "Institute of Marine Sciences - Okeanos, University of the Azores, Rua Professor Doutor Frederico Machado 4, 9901-862 Horta, Portugal",
+          "UN Environment Programme World Conservation Monitoring Center (UNEP-WCMC), 219 Huntingdon Road, Cambridge CB3 0DL, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c4c1505a825",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I193619901",
+        "institution_name": "Constructor University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Center of the Institute of Marine Research (IMAR) and Department of Oceanography and Fisheries, University of the Azores, Horta, Portugal",
+          "Laboratory of Robotics and Systems in Engineering and Science (LARSyS), Lisbon, Portugal",
+          "OceanLab, Jacobs University Bremen, Bremen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7fc36b7a98c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I197185219",
+        "institution_name": "Istanbul Kültür University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Coimbra Chemistry Centre-Institute of Molecular Sciences (CQC-IMS), Department of Chemistry, University of Coimbra, 3004-535 Coimbra, Portugal",
+          "Department of Chemistry, CQC-IMS, University of Coimbra, 3004-535, Coimbra, Portugal",
+          "Faculty Sciences and Letters, Department of Physics, Istanbul Kultur University, 34158, Bakirkoy, Istanbul, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec6adc19fe67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I264385032",
+        "institution_name": "Forman Christian College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "3 Department of Environmental Sciences, Forman Christian College (A Chartered University), Ferozepur Road, Lahore, 54600 Pakistan",
+          "4 School of Social Sciences and Humanities, NOVA University of Lisbon, Av. de Berna, 26 C, Lisbon, 1069-061 Portugal",
+          "Department of Environmental Sciences, Forman Christian College (A Chartered University), Lahore, 54600, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ca1494405c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2800394112",
+        "institution_name": "Helsinki University Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Medicine, University of Porto, Porto, Portugal; The Heart and Lung Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-043c9ee1cb58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I3018965473",
+        "institution_name": "Instituto Federal Fluminense",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Fluminense Federal Institute, Vocational Doctoral Program in Modeling and Technology for the Environment Applied to Water Resources, Rio de Janeiro, Brazil",
+          "Universidade de Lisboa – Instituto Superior Técnico; Marine, Environment and Tecnology Center – MARETEC, Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4af2e7719a23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210098595",
+        "institution_name": "Misión Biológica de Galicia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Functional Ecology, Department of Life Sciences, University of Coimbra, 3000-456, Coimbra, Portugal",
+          "Misión Biológica de Galicia, Consejo Superior de Investigaciones Científicas, Pontevedra, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00510763d0bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210125463",
+        "institution_name": "Consorzio per il Centro Interuniversitario di Biologia Marina ed Ecologia Applicata G. Bacci",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Consorzio per il Centro Interuniversitario di Biologia Marina Ed Ecologia Applicata \"G. Bacci\" (CIBM), 57128, Livorno, Italy",
+          "Consorzio per il Centro Interuniversitario di Biologia Marina Ed Ecologia Applicata \"G. Bacci\" (CIBM), 57128, Livorno, Italy; Departamento de Biologia & CESAM,",
+          "Departamento de Biologia & CESAM, University of Aveiro, 3810-193, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36f9e201f434",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210131560",
+        "institution_name": "Université Mohammed VI Polytechnique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Associated Laboratory for Green Chemistry (LAQV)/Network of Chemistry and Technology (REQUIMTE), Departamento de Química e Bioquímica, Faculdade de Ciências Uni",
+          "Bioinformatics Laboratory, College of Computing, University Mohammed VI Polytechnic, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd66a53322d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210139717",
+        "institution_name": "Finnish Museum of Natural History",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CE3C-Centre for Ecology, Evolution and Environmental Changes; Azorean Biodiversity Group and CHANGE-Global Change and Sustainability Institute, University of th",
+          "IUCN SSC Atlantic Islands Invertebrate Specialist Group, Angra do Heroísmo, Azores, Portugal",
+          "LIBRe-Laboratory for Integrative Biodiversity Research, Finnish Museum of Natural History, University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f1e6a7fa4cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210145912",
+        "institution_name": "Instituto de Ciencias Marinas de Andalucía",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIMA, University of Algarve, Campus de Gambelas, 8000-139 Faro, Portugal",
+          "CIMA, University of Algarve, Campus de Gambelas, 8000-139 Faro, Portugal; Department of Ecology and Coastal Management, Institute of Marine Sciences of Andalusi",
+          "Department of Ecology and Coastal Management, Institute of Marine Sciences of Andalusia (CSIC), Campus Río San Pedro, 11510 Puerto Real, Cádiz, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c0f1b412ac4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210147577",
+        "institution_name": "Emil Racovita Institute of Speleology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcbf20df3f5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4396570660",
+        "institution_name": "Centre National de Recherches en Sciences des Materiaux",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Composite Materials and Clay Minerals Laboratory, National Center for Research in Materials Science, Technopole of Borj Cedria, Slimane 8027, Tunisia",
+          "Laboratory of Composite Materials and Clay Minerals (LMCMA), CNRSM-Technopole, Borj Cédria, University of Carthage, Mateur 7030, Tunisia",
+          "Renewable Energies Chair, Polo da Mitra da Universidade de Évora, 7000-083 Nossa Senhora da Tourega, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd829f2169fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4405253368",
+        "institution_name": "Consiglio Nazionale delle Ricerche - Istituto di Ricerca sugli Ecosistemi Terrestri",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b619d40c1b2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4405260337",
+        "institution_name": "Université de Nantes",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Mer Molécules Santé, Institut Universitaire Mer et Littoral, Université de Nantes, Nantes, France",
+          "Marine and Environmental Sciences Centre, Faculdade de Ciências da Universidade de Lisboa, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-406ec8dd21d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4405265794",
+        "institution_name": "Il Laboratorio",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Beyond Composite, 4410-309 Canelas, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba0dd036c4a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I79817857",
+        "institution_name": "University of Guelph",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-133873fdd9e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I8833935",
+        "institution_name": "Universidad de León",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Grupo Universitario de Investigación en Ingeniería y Agricultura Sostenible (GUIIAS), Instituto de Medio Ambiente Recursos Naturales y Biodiversidad (INMARENBIO"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2f6409e93a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I97188460",
+        "institution_name": "Nantes Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Mer Molécules Santé, Institut Universitaire Mer et Littoral, Université de Nantes, Nantes, France",
+          "Marine and Environmental Sciences Centre, Faculdade de Ciências da Universidade de Lisboa, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f193c42392d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I11385950",
+        "institution_name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR – Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Research Group of Ecotoxicology, Stress Ecology and Environmental H",
+          "CNPq – National Council for Scientific and Technological Development, Ministry of Science, Technology and Innovation of Brazil, Brasília, DF, Brazil",
+          "ICBAS – Institute of Biomedical Sciences of Abel Salazar, University of Porto, Department of Populations Study, Laboratory of Ecotoxicology, Rua de Jorge Viterb"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c84f9f750457",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1293226324",
+        "institution_name": "UNESCO",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIBIO, Centro de Investigação em Biodiversidade e Recursos Genéticos, InBIO Laboratório Associado, BIOPOLIS Program in Genomics, Biodiversity and Land Planning",
+          "CIBIO, Centro de Investigação em Biodiversidade e Recursos Genéticos, InBIO Laboratório Associado, BIOPOLIS Program in Genomics, Biodiversity and Land Planning;",
+          "Institute of Biochemistry and Biology, Potsdam University, Potsdam, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e93354829c95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I129739261",
+        "institution_name": "Universidad de Antofagasta",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "1Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile 2Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Coquimbo, Chile",
+          "3Universidad de Antofagasta, Facultad de Recursos del Mar, Av. Angamos 601, P.O. Box 170, Antofagasta, Chile",
+          "Associação Portuguesa dos Recursos Hídricos Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72f3b128a378",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I138549579",
+        "institution_name": "Scuola Internazionale Superiore di Studi Avanzati",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "/o Scuola Internazionale Superiore di Studi Avanzati (SISSA) , via Bonomea 265 , Trieste 34136 , Italy (",
+          "Universidade do Porto = University of Porto (Praça de Gomes Teixeira, 4099-002 Porto - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4730920e3db3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I139290333",
+        "institution_name": "British Geological Survey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "British Geological Survey, Murchison House, Edinburgh, United Kingdom",
+          "Portuguese Task Group for the Extension of the Continental Shelf (EMEPC), Paço de Arcos, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fde07670426",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I149313025",
+        "institution_name": "Vignan's Foundation for Science, Technology & Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental and Marine Studies (CESAM) Department of Chemistry, University of Aveiro, Portugal",
+          "Department of Biotechnology, Vignans Foundation for Science, Deemed to be University, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ed15a8075af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I152815399",
+        "institution_name": "Singapore University of Technology and Design",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Engineering Product Development Pillar, Singapore University of Technology and Design, 8 Somapah Road, Singapore, 487372, Singapore",
+          "IDMEC, Instituto Superior Técnico, University of Lisbon, Av. Rovisco Pais, 1049-001, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f13848f85fee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I168864056",
+        "institution_name": "Bilkent University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Bilkent University, Ankara, Turkey",
+          "Department of Mechanical Engineering, Ankara, Turkey",
+          "International Iberian Nanotechnology Laboratory (INL), Braga, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8c9f4568ac4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I176453806",
+        "institution_name": "University of Potsdam",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIBIO, Centro de Investigação em Biodiversidade e Recursos Genéticos, InBIO Laboratório Associado, BIOPOLIS Program in Genomics, Biodiversity and Land Planning",
+          "CIBIO, Centro de Investigação em Biodiversidade e Recursos Genéticos, InBIO Laboratório Associado, BIOPOLIS Program in Genomics, Biodiversity and Land Planning;",
+          "Institute of Biochemistry and Biology, Potsdam University, Potsdam, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d1dfc884afa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I183898223",
+        "institution_name": "International Hellenic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eeff84917aed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I187175081",
+        "institution_name": "Shaanxi University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5af395288f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I197681013",
+        "institution_name": "Université Paris-Est Créteil",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "LEESU, Univ Paris Est Créteil, Ecole Des Ponts, Creteil, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78b00fc14528",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centro de Química Estrutural, Institute of Moleculars Sciences, Instituto Superior Técnico, Universidade de Lisboa, Av. RoviscoPais, 1049-001 Lisboa, Portugal",
+          "School of Science, Harbin Institute of Technology (Shenzhen), Shenzhen 518055, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-876238844e67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2799391115",
+        "institution_name": "Deutsches Museum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Conservation Science Department, Deutsches Museum, Museumsinsel 1, 80538 Munich, Germany",
+          "LAQV-REQUIMTE, Department of Conservation and Restoration, Faculdade de Ciências e Tecnologia, Universidade NOVA de Lisboa, 2829-516 Caparica, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-164d1f60db82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I2801587439",
+        "institution_name": "Basque Center for Materials, Applications and Nanostructures",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "BCMaterials, Basque Center for Materials, Applications and Nanostructures, UPV/EHU Science Park, 48940 Leioa, Spain",
+          "IKERBASQUE, Basque Foundation for Science, 48009 Bilbao, Spain",
+          "Physics Centre of Minho and Porto Universities (CF-UM-UP) and Laboratory of Physics for Materials and Emergent Technologies, LapMET, University of Minho, 4710-0"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29605bbfc6ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I38685851",
+        "institution_name": "Universidad Católica de la Santísima Concepción",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CEAU – Centro de Estudos de Arquitetura e Urbanismo, Faculdade de Arquitetura, Universidade do Porto Porto Portugal",
+          "Departamento de Ecología, Universidad Católica de la Santísima Concepción Concepción Chile",
+          "Faculty of Sciences of University of Porto, Alameda Monte da Virgem Vila Nova de Gaia Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c72e52db616",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210093196",
+        "institution_name": "Sirius University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering of Materials and Ceramics/CICECO – Aveiro Institute of Materials, University of Aveiro, Aveiro 3810-193, Portugal",
+          "SIRIUS"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db422803416e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210098357",
+        "institution_name": "International Union for Conservation of Nature (United Kingdom)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CE3C-Centre for Ecology, Evolution and Environmental Changes; Azorean Biodiversity Group and CHANGE-Global Change and Sustainability Institute, University of th",
+          "IUCN SSC Atlantic Islands Invertebrate Specialist Group, Angra do Heroísmo, Azores, Portugal",
+          "LIBRe-Laboratory for Integrative Biodiversity Research, Finnish Museum of Natural History, University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4b3bb4fc1bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210112416",
+        "institution_name": "Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Federal Institute of Education, Science and Technology of Pará - IFPA, Conceição do Araguaia, Brazil",
+          "Univ Coimbra, ADAI, Department of Mechanical Engineering, Rua Luís Reis dos Santos, Polo II, 3030 - 788, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15d00eddb659",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210118429",
+        "institution_name": "Instituto de Ciencia de Materiales de Madrid",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, CICECO—Aveiro Institute of Materials, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Department of Materials and Ceramic Engineering, CICECO—Aveiro Institute of Materials, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Materials Science Institute of Madrid, CSIC, c/Sor Juana Inés de la Cruz 3, 28049 Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03298adc55a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210119417",
+        "institution_name": "Université d'Abomey-Calavi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Laboratoire de Botanique et Ecologie Végétale, Faculté des Sciences et Techniques, Universite d'Abomey-Calavi, Benin",
+          "University of Coimbra, Department of Life Sciences, Centre for Functional Ecology, 3000-456 Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8bc7657e25b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210124441",
+        "institution_name": "Ramboll (Norway)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Instituto Superior Técnico , Ramboll Norway AS , Trondheim / Lisbon , Norway / Portugal",
+          "Norwegian University of Science and Technology , Trondheim , Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bc86823831a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210129734",
+        "institution_name": "NEIKER, Basque Institute for Agricultural Research and Development",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Basque Institute for Agricultural Research and Development, NEIKER, 01080 Arkaute, Spain",
+          "iBB – Institute for Bioengineering and Biosciences, Instituto Superior Técnico, Av. Rovisco Pais, 1049-001 Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c7dab95e22d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210134957",
+        "institution_name": "The National Institute of Research – Development for Machines and Installations Designed for Agriculture and Food Industry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          ") INMA Bucharest / Romania;",
+          "LNEG – Laboratório Nacional de Energia e Geologia, Unidade de Bioenergia e Biorrefinarias, Lisboa / Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91ed7f2c9a56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210137931",
+        "institution_name": "Almac (United Kingdom)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Almac Sciences, Department of Biocatalysis and Isotope Chemistry, Almac House, 20 Seagoe Industrial Estate, Craigavon, BT63 5QD, Northern Ireland UK",
+          "CNC -Center for Neuroscience and Cell Biology, Institute for Interdisciplinary Research (IIIUC), University of Coimbra, 3004-504 Coimbra, Portugal",
+          "] CICECO -Aveiro Institute of Materials, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d3bf5193f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210144557",
+        "institution_name": "Scientific Centre of Monaco",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco , Coral Ecophysiology Team , Monaco , Monaco Department of Biology ,",
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, Monaco, Monaco",
+          "Department of Biology, Laboratory for Innovation and Sustainability of Marine Biological Resources (ECOMARE), Centre for Environmental and Marine Studies, Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6271a54fa505",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210151455",
+        "institution_name": "Ministry of Science, Technology and Innovation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR – Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Research Group of Ecotoxicology, Stress Ecology and Environmental H",
+          "CNPq – National Council for Scientific and Technological Development, Ministry of Science, Technology and Innovation of Brazil, Brasília, DF, Brazil",
+          "ICBAS – Institute of Biomedical Sciences of Abel Salazar, University of Porto, Department of Populations Study, Laboratory of Ecotoxicology, Rua de Jorge Viterb"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-301769f01738",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4391768212",
+        "institution_name": "Ontario Veterinary College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da8a4ec224da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4405261442",
+        "institution_name": "Institute of Agroecology and Environmental Management of the National Academy of Agrarian Sciences of Ukraine (NAAS)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Technology, Centre for Functional Ecology, Department of Life Sciences, University of Coimbra, Coimbra, Portugal",
+          "Institute of Agroecology and Environmental Management NAAN, Kyiv, Ukraine",
+          "Polytechnic University of Coimbra, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe70a5e716ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4405263356",
+        "institution_name": "FATEC São José dos Campos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Aeronautical Structures Laboratory, Technological College of São José dos Campos Prof. Jessen Vidal (FATEC), São José dos Campos 12247-014, SP, Brazil",
+          "CIDEM, ISEP, Polytechnic of Porto, Rua Dr. António Bernardino de Almeida, 4249-015 Porto, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6214186db0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I44666525",
+        "institution_name": "University of the South Pacific",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR - Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, Av. General Norton de Ma",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-823a1e87fbe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I44675526",
+        "institution_name": "Shanghai Ocean University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Centre of Marine Sciences (CCMAR/CIMAR), Campus de Gambelas, Universidade do Algarve, 8005-139 Faro, Portugal; International Institution of Marine Science, Shan",
+          "Centro de Ciências do Mar, Universidade do Algarve, Campus de Gambelas, 8005-139 Faro, Portugal",
+          "International Institution of Marine Science, Shanghai Ocean University, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2adcfd290523",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I51216347",
+        "institution_name": "Anglia Ruskin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "CCMAR - Centro de Ciências do Mar do Algarve, Universidade do Algarve, Campus de Gambelas 8005-139, Faro, Portugal",
+          "CCMAR - Centro de Ciências do Mar do Algarve, Universidade do Algarve, Campus de Gambelas 8005-139, Faro, Portugal; School of Life Sciences, Anglia Ruskin Unive",
+          "School of Life Sciences, Anglia Ruskin University, Cambridge, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6db24e65052f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I58077936",
+        "institution_name": "Romanian Academy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "Research Institute on Terrestrial Ecosystems of the National Research Council, Via Madonna del Piano 10, 50019, Sesto Fiorentino, Firenze, Italy",
+          "cE3c - Centre for Ecology, Evolution and Environmental Changes & CHANGE – Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce114e5d8f43",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I61198380",
+        "institution_name": "Nagaland University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Technology, School of Engineering and Technology, Nagaland University, Dimapur, Nagaland, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66b2a77d1d98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "3Drivers - Engenharia, Inovação e Ambiente, Lda, Lisbon, Portugal; MIT Portugal Program, Portugal",
+          "3Drivers – Engenharia, Inovação e Ambiente, Lda, Lisbon, Portugal",
+          "Department of Mechanical Engineering, Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-593d750e2a97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I81605866",
+        "institution_name": "Sidi Mohamed Ben Abdellah University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Sidi Mohamed Ben Abdellah University, Fez, Morocco",
+          "University of Algarve, FCT, Faro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec362463d2ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b34b0e289f82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I858936495",
+        "institution_name": "ZHAW Zurich University of Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "Department of Materials and Ceramic Engineering, CICECO—Aveiro Institute of Materials, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Institute of Food and Beverage Innovation, Zurich University of Applied Sciences, 8820 Wädenswil, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28b5f3b30801",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I909854389",
+        "institution_name": "London School of Economics and Political Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Portugal\"",
+          "author country PT"
+        ],
+        "affiliation_examples": [
+          "London School of Economics and Political Science, LSE Alumni Association, Houghton Street, London WC2 2AE, UK",
+          "University of Minho, Department of Economics and Centre for Research in Economics and Management (NIPE), Campus of Gualtar, 4710-057 Braga, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b15b922a9600",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I13134134",
+        "institution_name": "Universidad de Cantabria",
+        "works": 10,
+        "signals": [
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34b85e65c55e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 10,
+        "signals": [
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a32c9d358854",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I1299422453",
+        "institution_name": "National Institute of Statistics and Geography",
+        "works": 1,
+        "signals": [
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a11ba1a16e7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210139168",
+        "institution_name": "Institute for Integrated Management of Material Fluxes and of Resources",
+        "works": 1,
+        "signals": [
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce9a68e3f40a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Portugal?",
+      "evidence": {
+        "institution_id": "I4210148429",
+        "institution_name": "United Nations University",
+        "works": 1,
+        "signals": [
+          "author country PT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fdb5b43e612",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4387155335",
+        "institution_name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+        "works": 23
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e7f7acd57aa",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210142220",
+        "institution_name": "National Institute of Health Dr. Ricardo Jorge",
+        "works": 7
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b63f7984132f",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210111773",
+        "institution_name": "Centimfe",
+        "works": 6
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74fbeb08cf07",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405255694",
+        "institution_name": "Atlantic International Research Centre",
+        "works": 6
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-743b480017dc",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405256673",
+        "institution_name": "Observatório do Mar dos Açores",
+        "works": 5
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2e83b1c95b0",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210106413",
+        "institution_name": "Instituto da Conservação da Natureza e das Florestas",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3fae681f38e",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4403386724",
+        "institution_name": "CoLAB +ATLANTIC",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09813a302a2e",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405252464",
+        "institution_name": "Associação BLC3 Campus de Tecnologia e Inovação",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c4d48d9ef15",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405256470",
+        "institution_name": "CECOLAB",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5775c1e389aa",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405260822",
+        "institution_name": "RISE - Health Research Network",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a20ef0e8be2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W145137689",
+        "title": "Definição de layout de protótipo industrial para separação gravítica de embalagens Tetra Pak",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35d637ba807b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2021138268",
+        "title": "Local marine litter survey - A case study in Alcobaça municipality, Portugal",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dbcbd3deeee",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2026527749",
+        "title": "ARQUITETURA DE TERRA: UMA SOLUÇÃO ECOLÓGICA, ECONÔMICA E AUTO SUSTENTÁVEL EARTH ARCHITECTURE: AN ECOLOGICAL, ECONOMIC AND SELF-SUSTAINABLE SOLUTION",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5e51d8b9028",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2318188522",
+        "title": "Research in plastic marine debris in mainland Portugal",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bccbf6fdb64f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2320466978",
+        "title": "Marine debris on Rio Grande do Sul north coast, Brazil: spatial and temporal patterns",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fcd79b1421f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2322621607",
+        "title": "Anthropogenic litter in the SE Pacific: an overview of the problem and possible solutions",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-483f8890d4a9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4300054283",
+        "title": "JoVE Video Dataset",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b44d94c774d5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4390638186",
+        "title": "Effects of Nanoplastics and Mixtures of Emerging Contaminants In Mytilus Galloprovincialis Gender",
+        "language": "gl"
+      },
+      "current_value": "language gl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4064b2b5253f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4403925175",
+        "title": "Desenvolvimento da literacia química de alunos do ensino básico: Contributos de um projeto educacional de ciência cidadã",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc45a908b942",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4411370007",
+        "title": "Microplastics in rice: a systematic review",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ac890fea432",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113648020",
+        "title": "Distribuição e Abundância de Microplásticos nas Águas do Atlântico Nordeste",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f448b4cde265",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7130622526",
+        "title": "Identificação e quantificação de microplásticos em Aphanopus carbo Lowe, 1839 capturado na ZEE da Região Autónoma da Madeira",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1f68e6d230b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133533842",
+        "title": "Microplásticos como contaminantes emergentes na alimentação humana: desafios para a saúde pública",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-735f55b9f8bd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7155456219",
+        "title": "Plastic pollution in the rivers of Cávado river basin, a growing threat",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-645198378bcd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7224036610",
+        "title": "Internship Report and Monography entitled \"Exposure to Microplastics - Implications for Human Health: Child Risk and Pharmacist Intervention\"",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

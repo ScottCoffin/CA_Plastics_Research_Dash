@@ -1,0 +1,688 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:32:47Z",
+  "region": "serbia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 25,
+    "institution_type": 0,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 25,
+    "institution_type": 0,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-84436bcd6efa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I173911158",
+        "institution_name": "Iowa State University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "²Center for Limnology, University of Wisconsin-Madison, Madison, WI 53706, USA",
+          "³Department of Biology and Ecology, Faculty of Sciences and Mathematics, University of Niš, Serbia",
+          "¹Department of Ecology, Evolution and Organismal Biology, Iowa State University, Ames, IA 50011, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e73216324823",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon 21985, Republic of Korea",
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, Republic of Korea",
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-079580809cd1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I4210132857",
+        "institution_name": "Ghent University Global Campus",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon 21985, Republic of Korea",
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, Republic of Korea",
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7875ab7eabd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I172787465",
+        "institution_name": "Universidad de Concepción",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Unidad de Desarrollo Tecnológico, Universidad de Concepcion, Avda. Cordillera No. 2634, Parque Industrial Coronel, Coronel 4190000, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Avda. Cordillera 2634, Coronel, 4191996, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Coronel, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50a29aee4f42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I4780363",
+        "institution_name": "Pittsburg State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "National Institute for Material Advancement, Pittsburg State University, Pittsburg Kansas 66762, USA",
+          "National Institute for Materials Advancement, Pittsburg State University, Pittsburg, KS 66762, USA",
+          "National Institute for Materials Advancement, Pittsburg State University, Pittsburg, KS, 66762, USA; University of Belgrade, Vinča Institute of Nuclear Sciences"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb186b047611",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I58028834",
+        "institution_name": "Universidade da Madeira",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Department of Astronomy, Faculty of Mathematics, University of Belgrade, Serbia",
+          "MARE – Marine and Environmental Sciences Centre / ARNET - Aquatic Research Network, Agência Regional para o Desenvolvimento da Investigação Tecnologia e Inovaçã",
+          "University of Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e761ecf92bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ba722f285ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I1287163989",
+        "institution_name": "Massachusetts Eye and Ear Infirmary",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology – Head and Neck Surgery, Massachusetts Eye and Ear, Harvard Medical School, Boston, MA, USA",
+          "Eaton Peabody Laboratories, Massachusetts Eye and Ear, Boston, MA, USA",
+          "Human Genetics, Faculty of Medical Sciences, University of Kragujevac, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6701c8e90f97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "²Center for Limnology, University of Wisconsin-Madison, Madison, WI 53706, USA",
+          "³Department of Biology and Ecology, Faculty of Sciences and Mathematics, University of Niš, Serbia",
+          "¹Department of Ecology, Evolution and Organismal Biology, Iowa State University, Ames, IA 50011, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad1afbc61660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology – Head and Neck Surgery, Massachusetts Eye and Ear, Harvard Medical School, Boston, MA, USA",
+          "Eaton Peabody Laboratories, Massachusetts Eye and Ear, Boston, MA, USA",
+          "Human Genetics, Faculty of Medical Sciences, University of Kragujevac, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb6af832c82a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I28166907",
+        "institution_name": "Karolinska Institutet",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Division of Immunology and Respiratory Medicine, Department of Medicine Solna, Karolinska Institutet and Karolinska University Hospital, Solna, Sweden; Center f"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8043cf55e857",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I4387155335",
+        "institution_name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Department of Astronomy, Faculty of Mathematics, University of Belgrade, Serbia",
+          "MARE – Marine and Environmental Sciences Centre / ARNET - Aquatic Research Network, Agência Regional para o Desenvolvimento da Investigação Tecnologia e Inovaçã",
+          "University of Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3943bf278d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "1 Biosciences Institute, Newcastle University, Newcastle upon Tyne, UK",
+          "5 Faculty of Medical Sciences, Human Genetics, University of Kragujevac, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ddd1c36ca9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I129994210",
+        "institution_name": "Doğuş University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia",
+          "Faculty of Engineering, Dogus University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d47b6b8f983",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I1335113835",
+        "institution_name": "Karolinska University Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Division of Immunology and Respiratory Medicine, Department of Medicine Solna, Karolinska Institutet and Karolinska University Hospital, Solna, Sweden; Center f"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aaffa9f5c65c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I212220629",
+        "institution_name": "Peter the Great St. Petersburg Polytechnic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Institute of Biomedical Systems and Biotechnology, Peter the Great Saint-Petersburg Polytechnic University, Polytechnicheskaya Street 29, 195251 Saint-Petersbur",
+          "Institute of the General and Physical Chemistry, Studentski trg 12/V, P.O. Box 45, 11158 Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43e39a441bf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I3122011922",
+        "institution_name": "University of Žilina",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "University of Žilina, Research Center, Univerzitná 8215/1, 01026 Žilina, Slovakia and Faculty of Engineering, University of Kragujevac, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37c0a5ad6ff8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Mechanics and Mathematics, Western Caspian University, Baku, Azerbaijan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b08aa46c93bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Institute for Artificial Intelligence Research and Development of Serbia",
+          "UNSW Sydney"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4c2a9c06a4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I4405265876",
+        "institution_name": "Maharaja Manindra Chandra College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "BioSense Institute, University of Novi Sad, Dr. Zorana Đinđića 1, 21102 Novi Sad, Serbia",
+          "Maharaja Manindra Chandra College, 20 Ramkanto Bose Street, Kolkata 700003, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a53be925354c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54bed2da4724",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I87208437",
+        "institution_name": "University of Tulsa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e08a6830a37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I9927081",
+        "institution_name": "Aalto University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Serbia\"",
+          "author country RS"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076 Aalto, Finland",
+          "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11000 Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fccc77729842",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I130929987",
+        "institution_name": "University of Mons",
+        "works": 3,
+        "signals": [
+          "author country RS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-079b40b7a7a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Serbia?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 1,
+        "signals": [
+          "author country RS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c12ddf3f15ce",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3206252625",
+        "title": "MIKROPLASTIKA KAO ADSORBENS OPASNIH MATERIJA",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cc7ebf69cfe",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3206396239",
+        "title": "MIKROPLASTIKA U SLATKIM VODAMA: PREGLED NAČINA UZORKOVANJA I PRATEĆIH ANALIZA",
+        "language": "sh"
+      },
+      "current_value": "language sh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-267cbb85a975",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4399174043",
+        "title": "GREEN TECHNOLOGIES FOR HANDLING MICROPLASTICS. EUROPEAN PROJECT GREENLAND «GREEN COUNTRY»",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1071b159503",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7165955062",
+        "title": "Green paper ANMCO: Cardiologia e sostenibilità ambientale. Un impegno condiviso tra professionisti sanitari",
+        "language": "it"
+      },
+      "current_value": "language it",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:36:47Z",
+  "region": "singapore",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I165932596",
+      "name": "National University of Singapore",
+      "type": "education",
+      "works": 421,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tgyzw49",
+      "acronyms": [
+        "NUS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I172675005",
+      "name": "Nanyang Technological University",
+      "type": "education",
+      "works": 263,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e7b5302",
+      "acronyms": [
+        "NTU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I115228651",
+      "name": "Agency for Science, Technology and Research",
+      "type": "government",
+      "works": 101,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/036wvzt09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123095",
+      "name": "Institute of Materials Research and Engineering",
+      "type": "facility",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02sepg748",
+      "acronyms": [
+        "IMRE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405268600",
+      "name": "Tropical Marine Science Institute",
+      "type": "facility",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ghsb769",
+      "acronyms": [
+        "TMSI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405278299",
+      "name": "NUS Environmental Research Institute",
+      "type": "facility",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05myqjr33",
+      "acronyms": [
+        "NERI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210126319",
+      "name": "Duke-NUS Medical School",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j1m6098",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142708",
+      "name": "Singapore Centre for Environmental Life Sciences Engineering",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041qqrw82",
+      "acronyms": [
+        "SCELSE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091207",
+      "name": "Singapore Institute of Manufacturing Technology",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00f44np30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I152815399",
+      "name": "Singapore University of Technology and Design",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05j6fvn87",
+      "acronyms": [
+        "SUTD"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I168639165",
+      "name": "Singapore Institute of Technology",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01v2c2791",
+      "acronyms": [
+        "SIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210108017",
+      "name": "Earth Observatory of Singapore",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01167a838",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I75573869",
+      "name": "Institute of Molecular and Cell Biology",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xpsrn94",
+      "acronyms": [
+        "IMCB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269916",
+      "name": "Asia Research Institute",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05mga3761",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405276909",
+      "name": "Centre for International Law",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00s2qr322",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210110442",
+      "name": "James Cook University Singapore",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01y5z8p89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210116917",
+      "name": "Singapore Eye Research Institute",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02crz6e12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3004594783",
+      "name": "Institute of High Performance Computing",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02n0ejh50",
+      "acronyms": [
+        "IHPC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405277799",
+      "name": "Institute for Functional Intelligent Materials",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ya4vs02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105704",
+      "name": "Institute of Chemical and Engineering Sciences",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cbwn720",
+      "acronyms": [
+        "ICES"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195296446",
+      "name": "Temasek Polytechnic",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03k1z9s75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405278268",
+      "name": "CNRS-International-NTU-Thales Research Alliance",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hqw3605",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I864816262",
+      "name": "Land Transport Authority",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01t8drk63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405277086",
+      "name": "Mechanobiology Institute",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dh8a666",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210150261",
+      "name": "National University Health System",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tjjsh18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094553",
+      "name": "Newcastle University Singapore",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mbfhq81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4389425422",
+      "name": "NUS High School of Mathematics and Science",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/021gztm71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405277821",
+      "name": "Singapore Institute of Food and Biotechnology Innovation",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040p65634",
+      "acronyms": [
+        "SIFBI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210097286",
+      "name": "Hwa Chong Institution",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rrrfr24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I194744927",
+      "name": "National Institute of Education",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02fhgbp51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I58236372",
+      "name": "Ngee Ann Polytechnic",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01w953x65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I188716491",
+      "name": "Republic Polytechnic",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04qf03327",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79891267",
+      "name": "Singapore Management University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/050qmg959",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

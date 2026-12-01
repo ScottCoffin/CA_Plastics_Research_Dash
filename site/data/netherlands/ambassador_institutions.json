@@ -1,0 +1,579 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T13:22:41Z",
+  "region": "netherlands",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I913481162",
+      "name": "Wageningen University & Research",
+      "type": "education",
+      "works": 838,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04qw24q55",
+      "acronyms": [
+        "WUR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193662353",
+      "name": "Utrecht University",
+      "type": "education",
+      "works": 359,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04pp8hn57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I98358874",
+      "name": "Delft University of Technology",
+      "type": "education",
+      "works": 229,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e2c7k09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I865915315",
+      "name": "Vrije Universiteit Amsterdam",
+      "type": "education",
+      "works": 200,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008xxew50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I121797337",
+      "name": "Leiden University",
+      "type": "education",
+      "works": 196,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027bh9e22",
+      "acronyms": [
+        "CML"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086468",
+      "name": "The Ocean Cleanup",
+      "type": "nonprofit",
+      "works": 156,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000jqa749",
+      "acronyms": [
+        "NETHERLANDS",
+        "TOC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I34352273",
+      "name": "Maastricht University",
+      "type": "education",
+      "works": 125,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02jz4aj89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I887064364",
+      "name": "University of Amsterdam",
+      "type": "education",
+      "works": 122,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04dkp9463",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104433",
+      "name": "National Institute for Public Health and the Environment",
+      "type": "facility",
+      "works": 110,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cesdt21",
+      "acronyms": [
+        "RIVM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I169381384",
+      "name": "University of Groningen",
+      "type": "education",
+      "works": 101,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012p63287",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210103266",
+      "name": "Deltares",
+      "type": "facility",
+      "works": 95,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01deh9c76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145872427",
+      "name": "Radboud University Nijmegen",
+      "type": "education",
+      "works": 89,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/016xsfp80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405253792",
+      "name": "Wageningen Marine Research",
+      "type": "nonprofit",
+      "works": 89,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013dzwk66",
+      "acronyms": [
+        "WMR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I148297040",
+      "name": "Netherlands Organisation for Applied Scientific Research",
+      "type": "nonprofit",
+      "works": 83,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01bnjb948",
+      "acronyms": [
+        "TNO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210107283",
+      "name": "Royal Netherlands Institute for Sea Research",
+      "type": "facility",
+      "works": 82,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gntjh03",
+      "acronyms": [
+        "NIOZ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94624287",
+      "name": "University of Twente",
+      "type": "education",
+      "works": 70,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006hf6230",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83019370",
+      "name": "Eindhoven University of Technology",
+      "type": "education",
+      "works": 52,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c2kyt77",
+      "acronyms": [
+        "TUE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4388891840",
+      "name": "Rijkswaterstaat",
+      "type": "government",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0355ahf06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I331567899",
+      "name": "Ministry of Infrastructure and Water Management",
+      "type": "government",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056a6x975",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I7876267",
+      "name": "Open University of the Netherlands",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/018dfmf50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210162697",
+      "name": "Joint Research Centre",
+      "type": "government",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05wzskb47",
+      "acronyms": [
+        "JRC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799973717",
+      "name": "IHE Delft Institute for Water Education",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030deh410",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I44377176",
+      "name": "European Space Research and Technology Centre",
+      "type": "government",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03h3jqn23",
+      "acronyms": [
+        "ESTEC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210107786",
+      "name": "Netherlands Institute of Ecology",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01g25jp36",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193700539",
+      "name": "Tilburg University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04b8v1s79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261053",
+      "name": "Wetsus, European Centre of Excellence for Sustainable Water Technology",
+      "type": "nonprofit",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04pk9k962",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405280116",
+      "name": "Zernike Institute for Advanced Materials",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02fc7pq83",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I913958620",
+      "name": "Erasmus University Rotterdam",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/057w15z03",
+      "acronyms": [
+        "EUR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1326018075",
+      "name": "Netherlands Environmental Assessment Agency",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052x1hs80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154156",
+      "name": "NHL Stenden University of Applied Sciences",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xgxme97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104398",
+      "name": "Amsterdam Institute for Advanced Metropolitan Solutions",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01g0n8690",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I180755707",
+      "name": "Hanze University of Applied Sciences",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xqtxw43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210109520",
+      "name": "TiFN",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0183vre95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152645",
+      "name": "International Institute for Geo-Information Science and Earth Observation",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038v7xb98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I907135538",
+      "name": "Rotterdam University of Applied Sciences",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0481e1q24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I198488067",
+      "name": "Tinbergen Institute",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054xxtt73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152926",
+      "name": "Unilever Foods Innovation Centre",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04nq8gx07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800435062",
+      "name": "Van Hall Larenstein University of Applied Sciences",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mdbnd10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210113371",
+      "name": "Westerdijk Fungal Biodiversity Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030a5r161",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210124285",
+      "name": "Amsterdam Public Health",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0258apj61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123321",
+      "name": "Brightlands Materials Center",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0360ybs31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I36604259",
+      "name": "Maritime Research Institute Netherlands",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01fkbmk11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801398864",
+      "name": "Saxion",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005t9n460",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405281337",
+      "name": "Unilever Research and Development Vlaardingen",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047hzsk31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193397943",
+      "name": "Zuyd University of Applied Sciences",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02m6k0m40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:15:08Z",
+  "region": "togo",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-693aa3c83290",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I4210130841",
+        "institution_name": "Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Togo\""
+        ],
+        "affiliation_examples": [
+          "Experimental Zooprophylactic Institute of Umbria and Marche Togo Rosati, Perugia",
+          "Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche \"Togo Rosati\", Perugia, Italy",
+          "Istituto zooprofilattico Sperimentale dell'Umbria e delle Marche \"Togo Rosati\" sede di Ancona"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe6426489d3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I168685008",
+        "institution_name": "International Centre of Insect Physiology and Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Togo\"",
+          "author country TG"
+        ],
+        "affiliation_examples": [
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya",
+          "Laboratoire de Recherche en Science et Technologie (LARSI), Département de Génie Informatique (GI), École Polytechnique de Lomé (EPL) Université de Lomé Lomé To"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c48a6efda138",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I39481719",
+        "institution_name": "Institut National de la Recherche Scientifique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Togo\"",
+          "author country TG"
+        ],
+        "affiliation_examples": [
+          "INRS Water, Earth and Environment, Québec, Canada",
+          "Waste Management, Treatment and Valorization Laboratory (GTVD), Faculty of Sciences, University of Lomé, Lomé, Togo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10c8da3683f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Togo\"",
+          "author country TG"
+        ],
+        "affiliation_examples": [
+          "Sorbonne Université, France; Université de Lomé, Togo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-419b5df0e30f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I4210101590",
+        "institution_name": "Smile Train",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Togo\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd3d0c73fd70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Togo?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Togo\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cde02199701d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3087282678",
+        "title": "Usage des emballages plastiques dans la restauration de rue et assainissement des villes ouest-africaines : exemple de Lomé au Togo",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8aa386a693f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405736953",
+        "title": "Évaluation de la durabilité des exploitations d’ananas (Ananas comosus L.) au Sud-Togo par la méthode IDEAv3.",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

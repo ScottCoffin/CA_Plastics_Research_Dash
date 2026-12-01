@@ -1,0 +1,685 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:10:02Z",
+  "region": "qatar",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 28,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 28,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-229f1d187944",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Program, Texas A&M University, Doha 32874, Qatar",
+          "J. Mike Walker ’66 Department of Mechanical Engineering, Texas A&M University, College Station, TX, USA",
+          "J. Mike Walker ’66 Department of Mechanical Engineering, Texas A&M University, College Station, Texas, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa47d07147b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Qatar University, Doha, Qatar",
+          "Slovak Academy of Sciences, Bratislava, Slovak Republic",
+          "University of Sheffield, Sheffield, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b844116f4ef6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4210162466",
+        "institution_name": "Centre of Biotechnology of Sfax",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Program, Center for Sustainable Development, College of Arts and Sciences, Qatar University, Doha 2713, Qatar",
+          "Laboratory of Environmental Bioprocesses, Centre of Biotechnology of Sfax, P.O. Box 1177, Sfax 3018, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ed89641128c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I1323252656",
+        "institution_name": "Information Technology University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, Information Technology University (ITU) of the Punjab, Lahore, Pakistan",
+          "Division of Information and Computing Technology, College of Science and Engineering, Hamad Bin Khalifa University, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da4f8bbfa406",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biomolecular Engineering, Hong Kong University of Science and Technology, Kowloon, Hong Kong",
+          "Division of Sustainable Development, College of Science, Engineering and Technology, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8959939f746b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4387153466",
+        "institution_name": "Weill Cornell Medicine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "affiliation mentions \"qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Department of Physiology and Biophysics, Faculty of Medicine, Qatar Campus, Weill Cornell Medicine-Qatar, Education City, Qatar Foundation, Doha Metropolitan Ar",
+          "Institute for Population Health, Weill Cornell Medicine - Qatar, Doha, Qatar",
+          "Institute for Population Health, Weill Cornell Medicine, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25d989ed5e9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I185492890",
+        "institution_name": "University of Canterbury",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "College of Health and Life Sciences, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch 8140, New Zealand",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch, 8140, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6643a5b3b64b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I207624831",
+        "institution_name": "Slovak Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Qatar University, Doha, Qatar",
+          "Slovak Academy of Sciences, Bratislava, Slovak Republic",
+          "University of Sheffield, Sheffield, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4120b2d52f98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, College of Engineering, Qatar University, Doha, Qatar",
+          "Faculty of Electrical Engineering, Universiti Teknologi Malaysia, 81310, UTM Johor Bahru, Johor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c45bd6db5aa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Qatar\""
+        ],
+        "affiliation_examples": [
+          "School of Engineering & Construction, Oryx Universal College in Partnership with Liverpool John Moores, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-429cfa1ee794",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Alexandria University",
+          "Physics Department, Faculty of Science, Alexandria University, Alexandria, Egypt",
+          "Qatar University, Materials Technology Unit (MTU), P.BOX:2713, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8b38bfe634d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I100116408",
+        "institution_name": "University of Port Harcourt",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Qatar Airways Medical Division, Qatar Airways, Doha, Qatar",
+          "School of Public Health, University of Port Harcourt, Rivers State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74cb1e83e556",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Centre for Applied Marine Sciences, School of Ocean Sciences, Bangor University, Menai Bridge, Anglesey LL59 5EY, UK",
+          "Environmental Management Division, ExxonMobil Research Qatar, Qatar Science and Technology Park, Tech 2, P.O. Box 22500, Al Wosail Tower, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef51d5a729eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I162720556",
+        "institution_name": "Karadeniz Technical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Hamad bin Khalifa University, Doha, Qatar",
+          "Department of Industrial Engineering, Karadeniz Technical University, Trabzon, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ddecfdec948",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I184840846",
+        "institution_name": "Virginia Commonwealth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Virginia Commonwealth University at Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37d389420fab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I36197038",
+        "institution_name": "Taiz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Doha Institute for Graduate Studies, Doha, Qatar",
+          "Taiz University, Engineering & IT College, Industrial and Manufacturing Systems Engineering, Yemen",
+          "Taiz University, Industrial and Manufacturing Systems Engineering, Engineering & IT College, Yemen,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-658282a72c8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4101805",
+        "institution_name": "Yıldız Technical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Hamad bin Khalifa University, Doha, Qatar",
+          "Department of Industrial Engineering, Yildiz Technical University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3f8578b28a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4210115345",
+        "institution_name": "Sri Balaji Vidyapeeth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Biological Sciences Program, Carnegie Mellon University in Qatar, Doha, Qatar",
+          "Mahatma Gandhi Medical Advanced Research Institute (MGMARI), Sri Balaji Vidyapeeth (Deemed to be University), Puducherry, 607403, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f60151e2e82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I42934936",
+        "institution_name": "Dublin City University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Qatar Environment and Energy Research Institute, Hamad Bin Khalifa University, Doha, Qatar",
+          "School of Biotechnology and DCU Water Institute, Dublin City University, DCU Glasnevin Campus, Dublin 9, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9e588ce7bd1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I50219554",
+        "institution_name": "Amar Telidji University of Laghouat",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Structures Rehabilitation and Materials, Faculty of Civil Engineering and Architecture, University Amar Telidji, Laghouat, Algeria",
+          "University , Doha , Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e7c113fecec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I58236372",
+        "institution_name": "Ngee Ann Polytechnic",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-348bb1f887dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I74973139",
+        "institution_name": "Carnegie Mellon University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Biological Sciences Program, Carnegie Mellon University in Qatar, Doha, Qatar",
+          "Mahatma Gandhi Medical Advanced Research Institute (MGMARI), Sri Balaji Vidyapeeth (Deemed to be University), Puducherry, 607403, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b6b2b49e5ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I878213199",
+        "institution_name": "Savitribai Phule Pune University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\""
+        ],
+        "affiliation_examples": [
+          "MIE-SPPU Institute of Higher Education, Doha, Qatar",
+          "Stress Biology Research Laboratory, Department of Zoology, Savitribai Phule Pune University, Pune, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae505a9662f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I9300472",
+        "institution_name": "Bournemouth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Centre for Midwifery& Women's Health, Bournemouth University, Bournemouth, UK",
+          "Geriatric and long term care Department, Rumailah Hospital, Hamad Medical Corporation, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0384e6cce5b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Qatar\"",
+          "author country QA"
+        ],
+        "affiliation_examples": [
+          "Institute for Population Health, Weill Cornell Medicine, Doha, Qatar",
+          "Usher Institute, University of Edinburgh, Edinburgh, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-788183afe512",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 1,
+        "signals": [
+          "author country QA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c58c787210c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4210125886",
+        "institution_name": "Al-Azhar University",
+        "works": 1,
+        "signals": [
+          "author country QA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd18c32fd0ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Qatar?",
+      "evidence": {
+        "institution_id": "I4405274820",
+        "institution_name": "Dia Nippon Engineering Consultants Co., Ltd. (Japan)",
+        "works": 1,
+        "signals": [
+          "author country QA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

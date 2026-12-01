@@ -1,0 +1,2111 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:24:50Z",
+  "region": "tunisia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 85,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 85,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-218846e50f8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 51,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France",
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France; Université de Carthage, Faculté des Sciences de Bizerte, Bizerte, Tuni",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO UM 110, 13288, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-751ddac08c7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I197809005",
+        "institution_name": "University of Campania \"Luigi Vanvitelli\"",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Caserta, Italy; 2LR11ES41: Génétique, Biodiversité et Valorisation des Bioresources, Institut Supérieur de Biotechnologie, Université de Monastir, Monastir, Tun",
+          "Department of Experimental Medicine, University Degli Studi Della Campania Luigi Vanvitelli, Via Santa Maria di Costantinopoli, 16, Napoli 80138, Italy",
+          "Department of Experimental Medicine, University Degli Studi Della Campania Luigi Vanvitelli, ViaSanta Maria di Costantinopoli, 16, 80138 Napoli, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13ff426cdf9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210088687",
+        "institution_name": "Université Ibn Zohr",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Higher Institute of Biotechnology, University of Monastir, Tunisia",
+          "Laboratory of Agrobio diversity and Ecotoxicology LR20AGR02, ISA, University of Sousse, Tunisia",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy, University of Sousse, Tunisia; Higher Institute of Biotechnology, University of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c8d68f33c33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France",
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France; Université de Carthage, Faculté des Sciences de Bizerte, Bizerte, Tuni",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO UM 110, 13288, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfa210d8109d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences, University of Messina, Messina, Italy",
+          "Engineering Department, University of Messina, 98166 Messina, Italy",
+          "Higher Institute of Biotechnology, University of Monastir, Monastir, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d332302953e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I39063666",
+        "institution_name": "University of Catania",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy, University of Sousse, Sousse, Tunisia; Faculty of Sciences of Bizerte, Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf0125f2965c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I197681013",
+        "institution_name": "Université Paris-Est Créteil",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LEESU, Université Paris Est Créteil, Ecole des ponts, Créteil, France",
+          "LEESU, Université Paris Est Créteil, Ecole des ponts, Créteil, France; Laboratory of Ecotoxicology and Agrobiodiversity, Higher Institute of Agronomy Chott-Meri",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy of Chott-Meriem, University of Sousse, Sousse, Tunisia; LEESU, Université Paris E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4071c3c582f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210126368",
+        "institution_name": "Institut de Recherche Dupuy de Lôme",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 6027, Dupuy de Lôme Research Institute (IRDL), Univ. South Brittany, Lorient, France",
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "IRDL UMR CNRS 6027, Bretagne Sud University, Vannes, 56017, France; Ecology, Biology & Physiology of Aquatic Organisms Laboratory, University of Tunis El Manar,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e437d4fe2ba1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I103320735",
+        "institution_name": "Università Cattolica del Sacro Cuore",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department for Sustainable Food Process, Università Cattolica del Sacro Cuore, Piacenza, Italy; Laboratory of Ecotoxicology and Agrobiodiversity, Sousse Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19fb6ca06c4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Program, Center for Sustainable Development, College of Arts and Sciences, Qatar University, Doha 2713, Qatar",
+          "Laboratory of Environmental Bioprocesses, Centre of Biotechnology of Sfax, P.O. Box 1177, Sfax 3018, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55afdd47b849",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department de Química, Facultat de Ciències, Universitat de Girona, C/Mª Aurèlia Capmany, 69, 17003, Girona, Spain",
+          "Department of Chemistry, University of Girona, C/Maria Aurèlia Capmany, 69, 17003 Girona, Spain",
+          "Laboratory of Material Sciences and Environment, Faculty of Sciences, University of Sfax, Route de La Soukra Km 3.5, BP 1171, 3000, Sfax, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea90da1abca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I108754898",
+        "institution_name": "Badji Mokhtar-Annaba University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Sousse University, Sousse, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f88a161a0a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, 7021 Zarzouna Bizerte, University of Carthage, Tunisia",
+          "Research Group on Oceanography and Plankton Ecology, Tunisian National Agronomic Institute (INAT), IRESA - Carthage University, R.U 13ES36 - Marine Biology (Uni",
+          "UMR 9190 MARBEC IRD-Ifremer-CNRS-Université de Montpellier, Place Eugène Bataillon, Case 093, 34095 Montpellier Cedex, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e424fbf505f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France",
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France; Université de Carthage, Faculté des Sciences de Bizerte, Bizerte, Tuni",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO UM 110, 13288, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-780479942fac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I2802204017",
+        "institution_name": "Université de Bretagne Sud",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 6027, Dupuy de Lôme Research Institute (IRDL), Univ. South Brittany, Lorient, France",
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "LGME Lab, National Engineering School of Sfax, University of Sfax, Sfax, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a1c879d6e89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210131560",
+        "institution_name": "Université Mohammed VI Polytechnique",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41e173454566",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210155331",
+        "institution_name": "Institut Méditerranéen d’Océanologie",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France",
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France; Université de Carthage, Faculté des Sciences de Bizerte, Bizerte, Tuni",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO UM 110, 13288, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da416757f7e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1eebfefc6d69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I143002897",
+        "institution_name": "Université de Toulon",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France",
+          "Aix Marseille Univ, Université de Toulon, CNRS, IRD, MIO UM 110, 13288 Marseille, France; Université de Carthage, Faculté des Sciences de Bizerte, Bizerte, Tuni",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO UM 110, 13288, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2f940f3f068",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I190270569",
+        "institution_name": "Université du Québec en Abitibi-Témiscamingue",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Mechanical Engineering Laboratory, National Engineering School of Monastir, University of Monastir, Monastir 5000, Tunisia",
+          "National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Research Forest Institute, University of Québec in Abitibi-Témiscamingue (UQAT), Rouyn-Noranda, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4409df9f98c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I39706905",
+        "institution_name": "German University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "BVBGR-LR11ES31, Higher Institute of Biotechnology of Sidi Thabet (ISBST), University of Manouba, Ariana, Tunisia",
+          "Department of Engineering, German University of Technology in Oman, Muscat, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f8f74624e4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210119916",
+        "institution_name": "Ecologie et Dynamique des Systèmes Anthropisés",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "EDYSAN - Ecologie et Dynamique des Systèmes Anthropisés - UMR CNRS 7058 UPJV (Université Picardie Jules Verne - UFR de Pharmacie - 1, rue des Louvels - 80037 Am",
+          "Ecology and Dynamics of Anthropized Systems Unit (UMR CNRS-UPJV-7058 EDYSAN), University of Picardie Jules Verne, Amiens, France",
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e191fb4df2af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405253411",
+        "institution_name": "University of Ajdabiya",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, Zoology Department, University of Ajdabia , Ajdabiya, Libya",
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-083abecebe61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4647051",
+        "institution_name": "Université de Picardie Jules Verne",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "EDYSAN - Ecologie et Dynamique des Systèmes Anthropisés - UMR CNRS 7058 UPJV (Université Picardie Jules Verne - UFR de Pharmacie - 1, rue des Louvels - 80037 Am",
+          "Ecology and Dynamics of Anthropized Systems Unit (UMR CNRS-UPJV-7058 EDYSAN), University of Picardie Jules Verne, Amiens, France",
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0aa2db768542",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, College of Engineering, King Khalid University, 61411, Abha, Kingdom of Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "Research Laboratory of Processes, Energetics, Environment and Electrical Systems, National School of Engineers, Gabes University, 6072 Gabes, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-177bdae86083",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, 7021 Zarzouna Bizerte, University of Carthage, Tunisia",
+          "Research Group on Oceanography and Plankton Ecology, Tunisian National Agronomic Institute (INAT), IRESA - Carthage University, R.U 13ES36 - Marine Biology (Uni",
+          "UMR 9190 MARBEC IRD-Ifremer-CNRS-Université de Montpellier, Place Eugène Bataillon, Case 093, 34095 Montpellier Cedex, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56983080592a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, Ha'il, Saudi Arabia",
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia",
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia; Chemical Engineering Process Department,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d6c0f6dbbe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210126119",
+        "institution_name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LEESU, Université Paris Est Créteil, Ecole des ponts, Créteil, France",
+          "LEESU, Université Paris Est Créteil, Ecole des ponts, Créteil, France; Laboratory of Ecotoxicology and Agrobiodiversity, Higher Institute of Agronomy Chott-Meri",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy of Chott-Meriem, University of Sousse, Sousse, Tunisia; LEESU, Université Paris E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0267552d5f66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\""
+        ],
+        "affiliation_examples": [
+          "Specially Protected Areas Regional Activity Center of UNEP-MAP, Boulevard du Leader Yasser Arafat B.P. 337, Tunis Cedex 1080, Tunisia",
+          "UNEP/MAP-SPA/RAC Specially Protected Areas Regional Activity Centre, Boulevard du Leader Yasser Arafet - B.P. 337 - 1080 - Tunis Cedex - Tunisia-Via G. Byron, 2"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ddc69803806",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I21803372",
+        "institution_name": "University of Évora",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Composite Materials and Clay Minerals Laboratory, National Center for Research in Materials Science, Technopole of Borj Cedria, Slimane 8027, Tunisia",
+          "Laboratory of Composite Materials and Clay Minerals (LMCMA), CNRSM-Technopole, Borj Cédria, University of Carthage, Mateur 7030, Tunisia",
+          "Renewable Energies Chair, Polo da Mitra da Universidade de Évora, 7000-083 Nossa Senhora da Tourega, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f371c5b691fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I2800745255",
+        "institution_name": "Université de Haute-Alsace",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Patrick Dutournié ( Université de Haute-Alsace , Institut de Sciences des Matériaux de Mulhouse , France",
+          "Textile Engineering Laboratory -LGTex, University of Monastir, Monastir, Tunisia",
+          "Université de Haute-Alsace , Institut de Sciences des Matériaux de Mulhouse , France ) and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f449546ef1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210100912",
+        "institution_name": "Institut de Sciences des Matériaux de Mulhouse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Patrick Dutournié ( Université de Haute-Alsace , Institut de Sciences des Matériaux de Mulhouse , France",
+          "Textile Engineering Laboratory -LGTex, University of Monastir, Monastir, Tunisia",
+          "Université de Haute-Alsace , Institut de Sciences des Matériaux de Mulhouse , France ) and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef40a75d06b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210125535",
+        "institution_name": "Observatoire Midi-Pyrénées",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "GET - Géosciences Environnement Toulouse (Observatoire Midi-Pyrénées 14 Avenue Edouard Belin 31400 Toulouse - France)",
+          "SADEF - Société Auxiliaire pour le Développement et l’Etude de la Fertilité (30 rue de la station, 68700 ASPACH-LE-BAS - France)",
+          "University of Tunis El Manar, Faculty of Science of Tunis, Laboratory of Biodiversity, Parasitology and Aquatic Ecosystems (LR18ES05), University Campus, 2092 T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-519fd5af9b2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210155898",
+        "institution_name": "National Interuniversity Consortium of Materials Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "INSTM -Institut National des Sciences et Technologies de la Mer, 28 ،Rue du 2 mars 1934, -2035 Salammbô (Tunisia),",
+          "INSTM, Salammbô",
+          "INSTM, TN"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07aed22f2527",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210156868",
+        "institution_name": "UniLaSalle",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "National School of Advanced Science and Technology ENSTA, University of Carthage, Borj Cedria 1164, Tunisia",
+          "National School of Engineering of Monastir, University of Monastir, Monastir 5035, Tunisia",
+          "Research Laboratory of Environmental Sciences and Technology LR16ES09, High Institute of Environmental Science and Technology, University of Carthage, Borj Cedr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89e3202dfcbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210164289",
+        "institution_name": "Géosciences Environnement Toulouse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "GET - Géosciences Environnement Toulouse (Observatoire Midi-Pyrénées 14 Avenue Edouard Belin 31400 Toulouse - France)",
+          "SADEF - Société Auxiliaire pour le Développement et l’Etude de la Fertilité (30 rue de la station, 68700 ASPACH-LE-BAS - France)",
+          "University of Tunis El Manar, Faculty of Science of Tunis, Laboratory of Biodiversity, Parasitology and Aquatic Ecosystems (LR18ES05), University Campus, 2092 T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab30ac6742df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4387153176",
+        "institution_name": "Littoral, Environnement, Télédétection, Géomatique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LETG-Nantes, UMR 6554, Université de Nantes, BP 81227, Nantes, France",
+          "Laboratory of Mineral Resources and Environment, Faculty of Sciences of Tunis, University of Tunis El Manar, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94639a3a7539",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405264246",
+        "institution_name": "Synthèse et Physicochimie de Molécules d'Intérêt Biologique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\""
+        ],
+        "affiliation_examples": [
+          "Independent Researcher, Tunis 1068, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64f795d0c59f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I44563897",
+        "institution_name": "Université d'Artois",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LARODEC, Université de Tunis, Institut Supérieur de Gestion, Tunisia",
+          "Univ. Artois, EA 3926 Béthune, LGI2A, F-62400, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edcb5293d96d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "University of Tunis El Manar, Faculty of Sciences, Department of Biology, Laboratory of Diversity, Management and Conservation of Biological Systems, LR18ES06 T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60a4c0205211",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4577782",
+        "institution_name": "Technische Universität Berlin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Wastewaters and Environment, Centre for Water Research and Technologies CERTE, BP 273, 8020, Soliman, Tunisia",
+          "National Institute of Applied Sciences and Technology INSAT, University of Carthage, BP 676, 1080, Tunis, Tunisia",
+          "Technische Universität Berlin, Chair of Environmental Process Engineering, Faculty III, Sekr. KF 2, Strasse des 17.Juni 135, 10623, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dad26b3c99e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I51780484",
+        "institution_name": "Mersin Üniversitesi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Mersin University, Department of Environmental Engineering, 33343 Mersin, Turkey",
+          "University of Gafsa, Faculty of Sciences of Gafsa, Tunisia",
+          "University of Gafsa, Laboratory for the Application of Materials to the Environment, Water and Energy (LR21ES15), Faculty of Sciences of Gafsa, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-272cbb9a7d06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I97188460",
+        "institution_name": "Nantes Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LETG-Nantes, UMR 6554, Université de Nantes, BP 81227, Nantes, France",
+          "Laboratory of Mineral Resources and Environment, Faculty of Sciences of Tunis, University of Tunis El Manar, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e71a47126093",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I116970179",
+        "institution_name": "University of Jijel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Risks Related to Environmental Stresses: Fight and Prevention, Faculty of Sciences of Bizerte, University of Carthage, Tiruppur, 7021, Tunisia",
+          "Molecular and Cellular Biology Laboratory (MCBL), Department of Molecular and Cellular Biology, Faculty of Nature and Life Sciences, University of Jijel, Jijel,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8663d9437dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, The Pennsylvania State University, University Park, PA, 16802, USA",
+          "Laboratory of Functional Physiology and Valorization of Bio-resources (LR23ES08), Higher Institute of Biotechnology of Beja (ISBB), University of Jendouba, Beja"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1883482bdb2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I142608572",
+        "institution_name": "Prince Sattam Bin Abdulaziz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, College of Engineering, Prince Sattam bin Abdulaziz University, Alkharj 16273, Saudi Arabia",
+          "Laboratory of Systems and Applied Mechanics, Polytechnic School of Tunisia, University of Carthage, Tunis 1054, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c395df440912",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I149768937",
+        "institution_name": "University of Namur",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "University of Sousse, Laboratory of Ecotoxicology and Agrobiodiversity, Tunisia; University of Namur, Research Unit in Environmental and Evolutionary Biology (U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c77b861d514",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Histologie-Embryologie et Cytogénétique (LR 18 ES 40), Faculté de Médecine de Monastir, Université de Monastir, Tunisia",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France; Laboratoire d'Histologie-E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-411e1bc66879",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I203339264",
+        "institution_name": "Université de Lyon",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR5223, Ingénierie des Matériaux Polymères, F-42023 Saint-Etienne, France",
+          "Laboratoire Eau-Energie-Environnement (LR3E), Ecole Nationale d’Ingénieurs de Sfax, Université de Sfax, 3038 Sfax, Tunisia",
+          "Université Jean Monnet de Saint-Etienne, F-42023 Saint-Etienne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1220123ab849",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I204730241",
+        "institution_name": "Université Paris Cité",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Histologie-Embryologie et Cytogénétique (LR 18 ES 40), Faculté de Médecine de Monastir, Université de Monastir, Tunisia",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France; Laboratoire d'Histologie-E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90555656a71b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I21370196",
+        "institution_name": "Aristotle University of Thessaloniki",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratoire des Interfaces et Matériaux Avancés, Université de Monastir, 5000 Monastir, Tunisia",
+          "Laboratory of Polymer Chemistry and Technology, Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki GR-541 24, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85e49fe8f1f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I277688954",
+        "institution_name": "Université Paris-Saclay",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CEBB - Centre Européen de Biotechnologies et Bioéconomie (3 rue des Rouges Terres 51110 Pomacle - France)",
+          "CentraleSupélec (3, rue Joliot Curie, Plateau de Moulon, 91192 GIF-SUR-YVETTE Cedex - France)",
+          "LGPM - Laboratoire de Génie des Procédés et Matériaux (CentraleSupélec - Bâtiment Eiffel - 3 rue Joliot Curie 91190 GIF-SUR-YVETTE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eee52749089",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I2800447973",
+        "institution_name": "University of French Guiana",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "INSTM - Institut National des Sciences et Technologies de la Mer [Salammbô] (28 rue du 2 mars 1934 - 2025 Salammbô - Tunisia)",
+          "Laboratory of Blue Biotechnology & Aquatic Bioproducts, National Institute of Marine Sciences and Technologies, 5000 Monastir, Tunisia",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bf87eb90603",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210093415",
+        "institution_name": "Ecole Nationale d’Ingénieurs – Abderhamane Baba Touré",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "Research Unit Advanced Materials, Applied Mechanics, Innovative Processes and Environment (UR22ES04), Higher Institute of Applied Sciences and Technology of Gab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a62125b3b60d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210107720",
+        "institution_name": "CentraleSupélec",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CEBB - Centre Européen de Biotechnologies et Bioéconomie (3 rue des Rouges Terres 51110 Pomacle - France)",
+          "CentraleSupélec (3, rue Joliot Curie, Plateau de Moulon, 91192 GIF-SUR-YVETTE Cedex - France)",
+          "LGPM - Laboratoire de Génie des Procédés et Matériaux (CentraleSupélec - Bâtiment Eiffel - 3 rue Joliot Curie 91190 GIF-SUR-YVETTE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11c9f42ab388",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210115277",
+        "institution_name": "Ingenierie des Materiaux polymeres",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR5223, Ingénierie des Matériaux Polymères, F-42023 Saint-Etienne, France",
+          "Laboratoire Eau-Energie-Environnement (LR3E), Ecole Nationale d’Ingénieurs de Sfax, Université de Sfax, 3038 Sfax, Tunisia",
+          "Université Jean Monnet de Saint-Etienne, F-42023 Saint-Etienne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54d9846eb11f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210141964",
+        "institution_name": "Institut Cochin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Histologie-Embryologie et Cytogénétique (LR 18 ES 40), Faculté de Médecine de Monastir, Université de Monastir, Tunisia",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France",
+          "Team \"From Gametes To Birth\", Institut Cochin, Inserm U1016, CNRS UMR8104, Université de Paris, 22 rue Mechain, 75014, Paris, France; Laboratoire d'Histologie-E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ec742810139",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210145544",
+        "institution_name": "Laboratoire Interdisciplinaire des Environnements Continentaux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LIEC - Laboratoire Interdisciplinaire des Environnements Continentaux (Site Charmois : 15 Avenue du Charmois, F-54500 VANDOEUVRE-LES-NANCY ; Site Aiguillettes :",
+          "UCAR - Université de Carthage (Tunisie) (Avenue de la République, BP 77 - 1054 Amilcar - Tunisia)",
+          "Université de Lorraine, CNRS, LIEC, F-57000 Metz, France; Laboratoire de Bio-surveillance de l'Environnement (LBE), Université de Carthage, Faculté des Sciences"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbc27a869172",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, 7021 Zarzouna Bizerte, University of Carthage, Tunisia",
+          "Research Group on Oceanography and Plankton Ecology, Tunisian National Agronomic Institute (INAT), IRESA - Carthage University, R.U 13ES36 - Marine Biology (Uni",
+          "UMR 9190 MARBEC IRD-Ifremer-CNRS-Université de Montpellier, Place Eugène Bataillon, Case 093, 34095 Montpellier Cedex, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f0b05bb7018",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210159554",
+        "institution_name": "Thetis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\""
+        ],
+        "affiliation_examples": [
+          "Association Méditerranée Action Nature (1 Rue d'Istanbul, 7000 Bizerte - Tunisia)",
+          "Association Méditerranée Action Nature, 1 Rue d'Istanbul 7000 - Bizerte, Tunisia; Thetis-Conseil, 1 Rue d'Istanbul 7000- Bizerte, Tunisia",
+          "Thetis-Conseil (1 Rue d’Istanbul 7000 Bizerte - Tunisia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d3e5d134e1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210165330",
+        "institution_name": "Institut Lavoisier de Versailles",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Institut Lavoisier, UMR CNRS 8180, 45 Av. Des Etats-Unis, Cedex, Versailles, 78035, France",
+          "NANOMISENE Lab, LR16CRMN01, Centre for Research on Microelectronics and Nanotechnology of Sousse, Technopole of Sousse, Sahloul, 4034, Sousse, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e1c80c87c37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4387154878",
+        "institution_name": "UMR Espace-Dev",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "INSTM - Institut National des Sciences et Technologies de la Mer [Salammbô] (28 rue du 2 mars 1934 - 2025 Salammbô - Tunisia)",
+          "Laboratory of Blue Biotechnology & Aquatic Bioproducts, National Institute of Marine Sciences and Technologies, 5000 Monastir, Tunisia",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19f447d61069",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4391768017",
+        "institution_name": "Institute of Life, Earth and Environment",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "University of Sousse, Laboratory of Ecotoxicology and Agrobiodiversity, Tunisia; University of Namur, Research Unit in Environmental and Evolutionary Biology (U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba2aaad1345c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4392021159",
+        "institution_name": "Neuroendocrine, Endocrine and Germinal Differentiation Communication",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "NorDic - Neuroendocrine, Endocrine and Germinal Differentiation Communication (Place Emile Blondel - Faculté des Sciences et Techniques - 76821 Mont-Saint-Aigna",
+          "UTM - Tunis El Manar University [University of Tunis El Manar] [Tunisia] = Université de Tunis El Manar [Tunisie] = جامعة تونس المنار (ar) (Campus Universitaire"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fa33f068bb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405257023",
+        "institution_name": "Laboratoire de Génie des Procédés et Matériaux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CEBB - Centre Européen de Biotechnologies et Bioéconomie (3 rue des Rouges Terres 51110 Pomacle - France)",
+          "CentraleSupélec (3, rue Joliot Curie, Plateau de Moulon, 91192 GIF-SUR-YVETTE Cedex - France)",
+          "LGPM - Laboratoire de Génie des Procédés et Matériaux (CentraleSupélec - Bâtiment Eiffel - 3 rue Joliot Curie 91190 GIF-SUR-YVETTE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2b7f54e97cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405258317",
+        "institution_name": "National Center for Wildlife",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "National Centre of Wildlife, Rhiyadh (Saudi Arabia)",
+          "University of Tunis El Manar (Université de Tunis El Manar : Campus Universitaire Farhat Hached B.P. n° 94 - ROMMANA 1068 Tunis, Tunisie - Tunisia)",
+          "University of Tunis El Manar, Faculty of Science of Tunis, Laboratory of Biodiversity and Parasitology of Aquatic Ecosystems (LR18ES05), 2092 Tunis, Tunisia; Na"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcd76a6ab666",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405259976",
+        "institution_name": "Université Jean Monnet",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR5223, Ingénierie des Matériaux Polymères, F-42023 Saint-Etienne, France",
+          "Laboratoire Eau-Energie-Environnement (LR3E), Ecole Nationale d’Ingénieurs de Sfax, Université de Sfax, 3038 Sfax, Tunisia",
+          "Université Jean Monnet de Saint-Etienne, F-42023 Saint-Etienne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b63621064bda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405260337",
+        "institution_name": "Université de Nantes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LETG-Nantes, UMR 6554, Université de Nantes, BP 81227, Nantes, France",
+          "Laboratory of Mineral Resources and Environment, Faculty of Sciences of Tunis, University of Tunis El Manar, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71a52c3b5334",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I5681781",
+        "institution_name": "The University of Adelaide",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "School of Chemical Engineering, University of Adelaide, Adelaide, Australia",
+          "Unite de recherche “Synthese et Structure de Nanomateriaux” UR11ES30, Faculte des Sciences de Bizerte, Universite de Carthage, 7021 Jarzouna, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b9a5d3b73cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I80180929",
+        "institution_name": "Universidad de Murcia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Immunobiology for Aquaculture Group, Department of Cell Biology and Histology, Faculty of Biology, University of Murcia, Murcia, Spain",
+          "Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, Faculty of Sciences of Bizerte, University of Carthage, Zarzouna, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d245229a7e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I81605866",
+        "institution_name": "Sidi Mohamed Ben Abdellah University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "LGME Lab, National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Laboratoire de Génie des matériaux et de l’environnement (LGME) (Faculté des Sciences Dhar EL Mehraz USMBA B.P : 1796 Atlas – Fès - Morocco)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-807e0d4ec5a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5999d6c0447",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I86767153",
+        "institution_name": "Université Jean Monnet",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR5223, Ingénierie des Matériaux Polymères, F-42023 Saint-Etienne, France",
+          "Laboratoire Eau-Energie-Environnement (LR3E), Ecole Nationale d’Ingénieurs de Sfax, Université de Sfax, 3038 Sfax, Tunisia",
+          "Université Jean Monnet de Saint-Etienne, F-42023 Saint-Etienne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60519dccbdfb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I884043246",
+        "institution_name": "Hamburg University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Advanced Materials, Applied Mechanics, Innovative Processes, and Environment Research Unit, UR22ES04, Higher Institute of Applied Sciences and Technology of Gab",
+          "Institute of Environmental Technology and Energy Economics, Hamburg University of Technology (TUHH), 21073 Hamburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf55a1ae9acc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, College of Engineering, King Khalid University, 61411, Abha, Kingdom of Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "Research Laboratory of Processes, Energetics, Environment and Electrical Systems, National School of Engineers, Gabes University, 6072 Gabes, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-050c9b3c86fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tunisia\"",
+          "author country TN"
+        ],
+        "affiliation_examples": [
+          "LIEC - Laboratoire Interdisciplinaire des Environnements Continentaux (Site Charmois : 15 Avenue du Charmois, F-54500 VANDOEUVRE-LES-NANCY ; Site Aiguillettes :",
+          "UCAR - Université de Carthage (Tunisie) (Avenue de la République, BP 77 - 1054 Amilcar - Tunisia)",
+          "Université de Lorraine, CNRS, LIEC, F-57000 Metz, France; Laboratoire de Bio-surveillance de l'Environnement (LBE), Université de Carthage, Faculté des Sciences"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f26ae097a0d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I1306264927",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a07dd4a1048",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9ec8029432a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I32956416",
+        "institution_name": "Université catholique de l'ouest",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbeac6d781d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210091584",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-089e85304c25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-384c0fd5cd85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210108471",
+        "institution_name": "Le Mans Université",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d200bfc997e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210108561",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6534c41da335",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4210132387",
+        "institution_name": "Institut des Molécules et Matériaux du Mans",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96746dfda7f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tunisia?",
+      "evidence": {
+        "institution_id": "I4405263669",
+        "institution_name": "Biologie des Organismes, Stress, Santé, Environnement",
+        "works": 1,
+        "signals": [
+          "author country TN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcf8a8494467",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1968267798",
+        "title": "Asthme professionnel aux produits de pyrolyse des matières plastiques. À propos de 2 cas",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca371c4925ef",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4300054283",
+        "title": "JoVE Video Dataset",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bdae3d6d0df",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7138414450",
+        "title": "Incidence de la pollution marine dans un contexte de conservation de la tortue caouanne (Caretta caretta) en Tunisie",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

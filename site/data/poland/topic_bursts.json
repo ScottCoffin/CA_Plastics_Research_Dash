@@ -1,0 +1,404 @@
+{
+  "alpha": 0.05,
+  "as_of": "2026-11-26T01:15:33Z",
+  "bursts": {
+    "reason": "Kleinberg-style bursts are not implemented; the rising-share test is reported separately.",
+    "status": "not_computed"
+  },
+  "flagged": [
+    "occurrence_and_monitoring",
+    "analytical_methods"
+  ],
+  "generated_at": "2026-12-01T13:59:56+00:00",
+  "last_complete_year": 2025,
+  "min_window_works": 10,
+  "schema": "bq4-v1",
+  "scope": "poland",
+  "statistical_screen": "Cochran-Armitage screen with a 3-year volume threshold, rule-only tag sensitivity, and leave-one-institution-out checks. The corpus is unscreened OpenAlex query hits; owner/model label variants are not available. No correction is made for multiple testing across tags. Flags are prompts for review, not confirmed findings.",
+  "tags": [
+    {
+      "accuracy_state": "experimental",
+      "flag": true,
+      "label": "occurrence_and_monitoring",
+      "loio": {
+        "institutions_tested": 445,
+        "pass": true,
+        "worst_institution": "I170230895",
+        "worst_p": 0.000111
+      },
+      "reasons_failed": [],
+      "sensitivity": {
+        "all_sources": "pass",
+        "owner_model_only": "not_testable",
+        "rule_only": "pass"
+      },
+      "tag": "occurrence_and_monitoring",
+      "total_complete_years": 263,
+      "trend": {
+        "p": 3.8e-05,
+        "slope_sign": "positive",
+        "z": 4.1189
+      },
+      "window_count": 178,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": true,
+      "label": "analytical_methods",
+      "loio": {
+        "institutions_tested": 302,
+        "pass": true,
+        "worst_institution": "I119004910",
+        "worst_p": 0.041092
+      },
+      "reasons_failed": [],
+      "sensitivity": {
+        "all_sources": "pass",
+        "owner_model_only": "not_testable",
+        "rule_only": "pass"
+      },
+      "tag": "analytical_methods",
+      "total_complete_years": 174,
+      "trend": {
+        "p": 0.018932,
+        "slope_sign": "positive",
+        "z": 2.3469
+      },
+      "window_count": 112,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "fate_transport_and_sorption",
+      "loio": {
+        "institutions_tested": 238,
+        "pass": false,
+        "worst_institution": "I11923345",
+        "worst_p": 0.390192
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "fate_transport_and_sorption",
+      "total_complete_years": 287,
+      "trend": {
+        "p": 0.23003,
+        "slope_sign": "positive",
+        "z": 1.2003
+      },
+      "window_count": 178,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "wastewater_and_treatment",
+      "loio": {
+        "institutions_tested": 150,
+        "pass": false,
+        "worst_institution": "I11923345",
+        "worst_p": 0.4925
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "wastewater_and_treatment",
+      "total_complete_years": 174,
+      "trend": {
+        "p": 0.289667,
+        "slope_sign": "positive",
+        "z": 1.0589
+      },
+      "window_count": 108,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "ecotoxicology_and_trophic_transfer",
+      "loio": {
+        "institutions_tested": 121,
+        "pass": false,
+        "worst_institution": "I4210092219",
+        "worst_p": 0.074121
+      },
+      "reasons_failed": [
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "pass",
+        "owner_model_only": "not_testable",
+        "rule_only": "pass"
+      },
+      "tag": "ecotoxicology_and_trophic_transfer",
+      "total_complete_years": 83,
+      "trend": {
+        "p": 0.041062,
+        "slope_sign": "positive",
+        "z": 2.0429
+      },
+      "window_count": 51,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "soil_and_agriculture",
+      "loio": {
+        "institutions_tested": 371,
+        "pass": false,
+        "worst_institution": "I864159182",
+        "worst_p": 0.249917
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "soil_and_agriculture",
+      "total_complete_years": 288,
+      "trend": {
+        "p": 0.12784,
+        "slope_sign": "positive",
+        "z": 1.5227
+      },
+      "window_count": 187,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "human_exposure_and_health_risk",
+      "loio": {
+        "institutions_tested": 58,
+        "pass": false,
+        "worst_institution": "I3019092743",
+        "worst_p": 0.708924
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "human_exposure_and_health_risk",
+      "total_complete_years": 49,
+      "trend": {
+        "p": 0.53967,
+        "slope_sign": "positive",
+        "z": 0.6133
+      },
+      "window_count": 34,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "air",
+      "loio": {
+        "institutions_tested": 112,
+        "pass": false,
+        "worst_institution": "I4210124661",
+        "worst_p": 0.187191
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "air",
+      "total_complete_years": 87,
+      "trend": {
+        "p": 0.090691,
+        "slope_sign": "positive",
+        "z": 1.6918
+      },
+      "window_count": 62,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "risk_assessment",
+      "loio": {
+        "institutions_tested": 51,
+        "pass": false,
+        "worst_institution": "I686019",
+        "worst_p": 0.104144
+      },
+      "reasons_failed": [
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "pass",
+        "owner_model_only": "not_testable",
+        "rule_only": "pass"
+      },
+      "tag": "risk_assessment",
+      "total_complete_years": 33,
+      "trend": {
+        "p": 0.049506,
+        "slope_sign": "positive",
+        "z": 1.9642
+      },
+      "window_count": 25,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "experimental",
+      "flag": false,
+      "label": "plastisphere",
+      "loio": {
+        "institutions_tested": 53,
+        "pass": false,
+        "worst_institution": "I170230895",
+        "worst_p": 0.415068
+      },
+      "reasons_failed": [
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "plastisphere",
+      "total_complete_years": 19,
+      "trend": {
+        "p": 0.281376,
+        "slope_sign": "positive",
+        "z": 1.0772
+      },
+      "window_count": 12,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "flag": false,
+      "label": "plastic_associated_chemicals",
+      "loio": {
+        "institutions_tested": 1,
+        "pass": false,
+        "worst_institution": "I126596746",
+        "worst_p": 1.0
+      },
+      "reasons_failed": [
+        "volume",
+        "trend",
+        "sensitivity:all_sources",
+        "sensitivity:rule_only",
+        "leave_one_institution_out"
+      ],
+      "sensitivity": {
+        "all_sources": "fail",
+        "owner_model_only": "not_testable",
+        "rule_only": "fail"
+      },
+      "tag": "plastic_associated_chemicals",
+      "total_complete_years": 1,
+      "trend": {
+        "p": 0.480394,
+        "slope_sign": "positive",
+        "z": 0.7057
+      },
+      "window_count": 1,
+      "window_years": [
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "tags_excluded": [],
+  "test": "cochran-armitage-normal-approximation",
+  "version": {
+    "builder": "scripts/build_topics_json.py",
+    "file": "topic_bursts.json",
+    "region": "poland",
+    "schema": "bq4-v1",
+    "source": "region index domain_tags"
+  },
+  "window_years": [
+    2023,
+    2024,
+    2025
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "portugal",
+  "name": "Portugal",
+  "iso": "PT",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1765,
+    "first_year": 1995,
+    "last_complete_year": 2025,
+    "works_with_pmid": 736
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 70,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 79,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 125,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 153,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 186,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 211,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 221,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 273,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 262,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 1031
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 67
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 52
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 50
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 38
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 31
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 18
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 14
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 13
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 13
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I60858718",
+      "name": "University of Aveiro",
+      "ror": "https://ror.org/00nt41z93",
+      "type": "education",
+      "works": 390
+    },
+    {
+      "id": "I182534213",
+      "name": "Universidade do Porto",
+      "ror": "https://ror.org/043pwc612",
+      "type": "education",
+      "works": 333
+    },
+    {
+      "id": "I4387155229",
+      "name": "Centro de Estudos do Ambiente e do Mar",
+      "ror": "https://ror.org/03q36qm19",
+      "type": "facility",
+      "works": 261
+    },
+    {
+      "id": "I76903346",
+      "name": "University of Coimbra",
+      "ror": "https://ror.org/04z8k9a98",
+      "type": "education",
+      "works": 232
+    },
+    {
+      "id": "I141596103",
+      "name": "University of Lisbon",
+      "ror": "https://ror.org/01c27hj86",
+      "type": "education",
+      "works": 205
+    },
+    {
+      "id": "I83558840",
+      "name": "Universidade Nova de Lisboa",
+      "ror": "https://ror.org/02xankh89",
+      "type": "education",
+      "works": 190
+    },
+    {
+      "id": "I4387153601",
+      "name": "Centro Interdisciplinar de Investigação Marinha e Ambiental",
+      "ror": "https://ror.org/05p7z7s64",
+      "type": "facility",
+      "works": 175
+    },
+    {
+      "id": "I71503853",
+      "name": "University of Algarve",
+      "ror": "https://ror.org/014g34x36",
+      "type": "education",
+      "works": 137
+    },
+    {
+      "id": "I99682543",
+      "name": "University of Minho",
+      "ror": "https://ror.org/037wpkx04",
+      "type": "education",
+      "works": 129
+    },
+    {
+      "id": "I4387152517",
+      "name": "Instituto Superior Técnico",
+      "ror": "https://ror.org/03db2by73",
+      "type": "education",
+      "works": 104
+    },
+    {
+      "id": "I4405263123",
+      "name": "Instituto de Ciências Biomédicas Albel Salazar",
+      "ror": "https://ror.org/02trb6b02",
+      "type": "education",
+      "works": 99
+    },
+    {
+      "id": "I115891769",
+      "name": "Universidade dos Açores",
+      "ror": "https://ror.org/04276xd64",
+      "type": "education",
+      "works": 83
+    },
+    {
+      "id": "I4391767730",
+      "name": "LAQV Requimte",
+      "ror": "https://ror.org/047td8p12",
+      "type": "facility",
+      "works": 67
+    },
+    {
+      "id": "I4387154462",
+      "name": "Centro de Ciências do Mar do Algarve",
+      "ror": "https://ror.org/00me37y22",
+      "type": "nonprofit",
+      "works": 64
+    },
+    {
+      "id": "I4210138594",
+      "name": "Rede de Química e Tecnologia",
+      "ror": "https://ror.org/04j14t006",
+      "type": "nonprofit",
+      "works": 53
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5060407146",
+      "name": "Teresa Rocha‐Santos",
+      "works": 80
+    },
+    {
+      "id": "A5028767308",
+      "name": "Armando C. Duarte",
+      "works": 79
+    },
+    {
+      "id": "A5086871747",
+      "name": "João Pinto da Costa",
+      "works": 70
+    },
+    {
+      "id": "A5011990719",
+      "name": "Paula Sobral",
+      "works": 57
+    },
+    {
+      "id": "A5027820970",
+      "name": "Joana C. Prata",
+      "works": 57
+    },
+    {
+      "id": "A5065712506",
+      "name": "Lúcia M. Guilhermino",
+      "works": 48
+    },
+    {
+      "id": "A5014729065",
+      "name": "Christopher Kim Pham",
+      "works": 47
+    },
+    {
+      "id": "A5023864925",
+      "name": "Miguel Oliveira",
+      "works": 47
+    },
+    {
+      "id": "A5013118118",
+      "name": "Filipa Bessa",
+      "works": 45
+    },
+    {
+      "id": "A5021536842",
+      "name": "Ana L. Patrício Silva",
+      "works": 44
+    },
+    {
+      "id": "A5039432188",
+      "name": "Sandra Ramos",
+      "works": 38
+    },
+    {
+      "id": "A5075292866",
+      "name": "Cristina Marisa R. Almeida",
+      "works": 38
+    },
+    {
+      "id": "A5045973793",
+      "name": "Yasmina Rodríguez",
+      "works": 28
+    },
+    {
+      "id": "A5046717165",
+      "name": "Maria João Bebianno",
+      "works": 28
+    },
+    {
+      "id": "A5067511868",
+      "name": "Amadeu M.V.M. Soares",
+      "works": 25
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 298
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 142
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 137
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 135
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 120
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 90
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 89
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 76
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 48
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 45
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Portugal.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Portugal.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Portugal.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Portugal.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Portugal beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Portugal.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Portugal can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

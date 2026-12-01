@@ -1,0 +1,167 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:14:17Z",
+  "region": "myanmar",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-2fea4f01bf13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I96036126",
+        "institution_name": "Kumamoto University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Myanmar\"",
+          "author country MM"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Pathein University, No.3 Quarter, Ka Thone Sint Estate, Pathein Township 10014, Ayeyarwady Region, Pathein, Myanmar",
+          "Graduate School of Science and Technology, Kumamoto University, 2-39-1 Kurokami, Chuo-ku, Kumamoto 860-8555 Japan",
+          "Graduate School of Science and Technology, Kumamoto University, 2-39-1 Kurokami, Chuo-ku, Kumamoto 860-8555, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d16d1f3928fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Myanmar\"",
+          "author country MM"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, Myeik University, Myeik 14051, Myanmar",
+          "Department of Marine Science, Myeik University, Myeik, 14051, Myanmar",
+          "Faculty of Environmental, Prince of Songkla University, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a120463b873a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I126826664",
+        "institution_name": "Udayana University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Myanmar\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Myanmar Ocean Project, 24 Myaing Hay Wun Housing, Yangon 11061, Myanmar",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31a677916ff9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I1280576195",
+        "institution_name": "Fauna and Flora International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Myanmar\""
+        ],
+        "affiliation_examples": [
+          "Marine Programme, Fauna & Flora International, Yangon, Myanmar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-172e3a3bbeb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I1288051870",
+        "institution_name": "Organisation de Coopération et de Développement Economiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Myanmar\""
+        ],
+        "affiliation_examples": [
+          "Myanmar",
+          "OECD countries , Japan , Korea , Singapore Yes No Indonesia , Malaysia , Philippines , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70208579e5df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Myanmar?",
+      "evidence": {
+        "institution_id": "I96916377",
+        "institution_name": "Walailak University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Myanmar\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Myanmar Ocean Project, 24 Myaing Hay Wun Housing, Yangon 11061, Myanmar",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

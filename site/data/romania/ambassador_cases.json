@@ -1,0 +1,1500 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:14:33Z",
+  "region": "romania",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 57,
+    "institution_type": 2,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 57,
+    "institution_type": 2,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-bc825957edf7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Faculty of Chemical Engineering and Environmental Protection, Department of Environmental Engineering and Manage",
+          "\"P. Poni\" Institute of Macromolecular Chemistry, Romanian Academy, 41A Grigore GhicaVoda Alley, 700487 Iasi, Romania;",
+          "Department of Pharmaceutical Chemistry, Faculty of Pharmacy, University of Medicine and Pharmacy \"Grigore T. Popa\", 16 University Street, 700115 Iasi, Romania;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bedf5ed7da1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dd0505545c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I110120368",
+        "institution_name": "National Agency for New Technologies, Energy and Sustainable Economic Development",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "ENEA - Agenzia Nazionale per le nuove Tecnologie, l’energia e lo sviluppo economico sostenibile = Italian National Agency for New Technologies, Energy and Susta",
+          "ENEA, Italian National Agency for New Technologies, Energy and Sustainable Economic Development, Department of Sustainability, Trisaia Research Center, SS Jonic",
+          "Institutul National De Cercetare-Dezvoltare Marina, Grigore Antipa, Mamaia Blvd 300, 900581 Constanta, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b7a9f522451",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I115752224",
+        "institution_name": "University of Insubria",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Management, Politehnica University of Timisoara, 14 Remus str., 300191 Timisoara, Romania",
+          "Department of Theoretical and Applied Science, University of Insubria, Via g.B. Vico 46, Varese, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a08f9afa4c5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I26999989",
+        "institution_name": "University of the Free State",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Disaster Management Training and Education Centre for Africa (DiMTEC), University of the Free State, Bloemfontein, South Africa",
+          "Faculty of Environmental Science and Engineering - 30 Fantanele Street, Babeş-Bolyai University of Cluj-Napoca, Cluj-Napoca-Napoca, Romania",
+          "Research Institute for Sustainability and Disaster Management Based on High-Performance Computing, Faculty of Environmental Science and Engineering, Babes-Bolya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-242108f7c65a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210141827",
+        "institution_name": "Universidad Ecotec",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Advanced Polymer Materials Group, Faculty of Chemical Engineering and Biotechnologies, Department of Bioresources and Polymer Science National University of Sci",
+          "National University of Science and Technology POLITEHNICA Bucharest, 1-7 Gh. Polizu str., Bucharest, Romania",
+          "Universidad ECOTEC Samborondón Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d432ec402bee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I157674565",
+        "institution_name": "University of Liège",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Economy and Rural Development, Faculty of Gembloux Agro-Bio Tech, University of Liège, Gembloux, Belgium",
+          "Department of Hospitality Services, Faculty of Business, Babes-Bolyai University, Cluj-Napoca, Cluj, Romania",
+          "Doctoral School “International Relations and Security Studies”, Babes-Bolyai University, Cluj-Napoca, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acb3a8150128",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\""
+        ],
+        "affiliation_examples": [
+          "Group of Sustainable Composites, Department of Manufacturing and Civil Engineering, Norwegian University of Science and Technology, Gjøvik, Norway",
+          "SC All Green SRL, Iasi, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd460cb62ca6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I2802931824",
+        "institution_name": "Institut Pprime",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Physics, West University of Timisoara, Timisoara, Romania",
+          "PPRIME Institute CNRS-University of Poitiers-ISAE/ENSMA, Angoulême, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f65134a00cae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I32881790",
+        "institution_name": "Université de Poitiers",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Physics, West University of Timisoara, Timisoara, Romania",
+          "PPRIME Institute CNRS-University of Poitiers-ISAE/ENSMA, Angoulême, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b08035b93e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210147335",
+        "institution_name": "East African University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science and Engineering - 30 Fantanele Street, Babeş-Bolyai University of Cluj-Napoca, Cluj-Napoca-Napoca, Romania",
+          "School of Computer Science and Information Technology, The East African University (TEAU), P. O. Box 18583, Nairobi, 00100, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d47046fae79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4405253368",
+        "institution_name": "Consiglio Nazionale delle Ricerche - Istituto di Ricerca sugli Ecosistemi Terrestri",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0039b5a9c70b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I141596103",
+        "institution_name": "University of Lisbon",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "3cE3c—Centre for Ecology, Evolution and Environmental Changes & CHANGE—Global Change and Sustainability Institute, Departamento de Biologia Animal, Faculdade de",
+          "Emil Racovita Institute of Speleology, Romanian Academy, Clinicilor 5, Cluj Napoca, 400006, Romania",
+          "NBFC (National Biodiversity Future Center), 90133 Palermo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7335ad5146f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I146583814",
+        "institution_name": "Mykolas Romeris University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Environmental Management Research Laboratory, Mykolas Romeris University, Vilnius, Lithuania",
+          "Research Institute for Analytical Instrumentation, INCDO INOE, Cluj-Napoca, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e42acabe557",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Biology, Faculty of Science and Engineering, University of Groningen, Nijenborgh 4, 9747 AG Groningen, The Netherlands",
+          "Non-Governmental Research Organization Biologic, 14 Schitului Str., 032044 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05e8f83b28df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I171246369",
+        "institution_name": "École Nationale Supérieure de Mécanique et d'Aérotechnique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Physics, West University of Timisoara, Timisoara, Romania",
+          "PPRIME Institute CNRS-University of Poitiers-ISAE/ENSMA, Angoulême, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32639faf6ad9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I27895137",
+        "institution_name": "Gembloux Agro-Bio Tech",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Economy and Rural Development, Faculty of Gembloux Agro-Bio Tech, University of Liège, Gembloux, Belgium",
+          "Department of Hospitality Services, Faculty of Business, Babes-Bolyai University, Cluj-Napoca, Cluj, Romania",
+          "Doctoral School “International Relations and Security Studies”, Babes-Bolyai University, Cluj-Napoca, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dac821ced6f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I32699454",
+        "institution_name": "Joint Institute for Nuclear Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear Physics, Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, Bucharest, Romania",
+          "Department of Nuclear Physics, Joint Institute for Nuclear Research, Dubna, Russia",
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-309638b0f8d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210087982",
+        "institution_name": "Fachhochschule Salzburg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Furniture Design and Wood Engineering, Transilvania University of Brasov, Brasov, Romania",
+          "Forest Products Technology and Timber Construction Department, Salzburg University of Applied Sciences, Markt 136a, 5431, Kuchl, Austria",
+          "Forest Products Technology and Timber Constructions Department, Salzburg University of Applied Sciences, Kuchl, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99f3a781a1a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210127465",
+        "institution_name": "Instituts Universitaires de Technologie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Electronics and Electrostatics Research Units, LAII-ESIP, UPRES-EA 1219, Institut Universitaire de Technologie, 4 Avenue de Varsovie, 16021 Angoulême, France",
+          "The High-Intensity Electric Fields Laboratory, Technical University of Cluj-Napoca, 15 C. Daicoviciu Street, 400020, Cluj-Napoca, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14057999cd2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210155527",
+        "institution_name": "Al-Furat Al-Awsat Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Animal Physiology and Biophysics, Faculty of Biology, University of Bucharest, 91–95 Splaiul Independenței Str., 050095 Bucharest, Romani",
+          "Department of Animal Production Techniques, Almussib Technical Instated, Al-Furat Al-Awsat Technical University, Babylon-Najaf Street, Najaf 54003, Iraq",
+          "Department of Animal Production Techniques, Almussib Technical Instated, Al-Furat Al-Awsat Technical University, Najaf Str., Najaf 54003, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e7068b61444",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Dipartimento di Scienze Chimiche, Complesso Universitario Monte S. Angelo, via Cintia 4, 80126 Napoli"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b536c75b4c81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I106245021",
+        "institution_name": "Çankaya University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, Cankaya University, Balgat, Ankara, Turkey",
+          "Institute of Space Science, Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb00fad97c5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I122534668",
+        "institution_name": "Marche Polytechnic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Department of Life and Environmental Sciences, Universita Politecnica delle Marche, Via Brecce Bianche, Ancona, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6cfdac87a63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I125454184",
+        "institution_name": "Tekirdağ Namık Kemal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Tekirdag Namik Kemal University, Faculty of Engineering, Department of Environmental Engineering, Tekirdag, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b807857375c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I1306687154",
+        "institution_name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Biology and Environmental Engineering, University of Craiova, A. I. Cuza 13, 200585, Craiova, Romania",
+          "Division of Biochemistry, Sher-E-Kashmir University of Agricultural Sciences and Technology, SKUAST-J, Chatha, J&K, 180009, India",
+          "Division of Vegetable Science, Sher-E-Kashmir University of Agricultural Sciences and Technology, SKUAST-J, Chatha, J&K, 180009, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcc8cb1c14ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I142444530",
+        "institution_name": "University of Trieste",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Pharmaceutical Sciences, University of Trieste, Via L. Giorgieri 1, 34127 Trieste, Italy",
+          "Faculty of Industrial Chemistry and Environmental Engineering, University Politehnica Timisoara, Vasile Pârvan 6, 300223 Timisoara, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a74b69ddb750",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I145847075",
+        "institution_name": "TU Wien",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Applied Chemistry and Materials Science, Politehnica University of Bucharest, Bucharest, Romania",
+          "Institute of Chemical Technologies and Analytics, Vienna University of Technology, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-338261785c5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I158949172",
+        "institution_name": "Curtin University Sarawak",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Science and Engineering of Oxide Materials and Nanomaterials, National University of Science and Technology POLITEHNICA Bucharest, 011061 Buchares",
+          "Environmental Engineering Program, Faculty of Engineering and Science, Curtin University Malaysia, CDT 250, Miri 98009, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4afc1affbe1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I199388852",
+        "institution_name": "École de Biologie Industrielle",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Ecole de Biologie Industrielle, Cergy, France",
+          "University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90ba11ef899b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I20272500",
+        "institution_name": "University of Basilicata",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Department of European and Mediterranean Cultures: Architecture, Environment, Cultural Heritage (DiCEM) University of Basilicata, University Campus of Matera, 7"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd4675ec0d83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I205640436",
+        "institution_name": "Curtin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Science and Engineering of Oxide Materials and Nanomaterials, National University of Science and Technology POLITEHNICA Bucharest, 011061 Buchares",
+          "Environmental Engineering Program, Faculty of Engineering and Science, Curtin University Malaysia, CDT 250, Miri 98009, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac3ee147e6a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I20581793",
+        "institution_name": "University of Kent",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\""
+        ],
+        "affiliation_examples": [
+          "Nofima AS, Deptartment of Processing Technology, Muninbakken 9-13, Tromsø 9291, Norway;",
+          "University of Kent, School of Physical Sciences, Canterbury CT2 7NH, UK;",
+          "Veterinary and Food Safety Laboratory, Department of Food Safety, 700115 Iasi, Romania;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d11eedd95560",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I28710699",
+        "institution_name": "Hellenic Mediterranean University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Computer Engineering, Hellenic Mediterranean University, Estavromenos, 710 04 Heraklion, Greece",
+          "Institute of Electronic Structure and Laser, Foundation for Research and Technology–Hellas, N. Plastira 100, 700 13 Heraklion, Greece",
+          "National Institute for R&D in Microtechnologies-IMT Bucharest, 077190 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a14af5ad4f9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I29920723",
+        "institution_name": "Moldova State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "ICI RECENT AIR Center, Laboratory of Interdisciplinary Research on the Marine Environment and Marine Terrestrial Atmosphere Al. I. Cuza University of Iasi, Prof",
+          "Institute of Ecology and Geography, of the Moldova State University Chisinau Republic of Moldova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff46b5d4620e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I41173762",
+        "institution_name": "Mawlana Bhashani Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Department of Environmental Science and Resource Management, Mawlana Bhashani Science and Technology University, Santosh, Tangail-1902"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9951efd2dfaf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210086371",
+        "institution_name": "Azerbaijan State University of Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a9410da82d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210090783",
+        "institution_name": "Institut des Sciences Chimiques de Rennes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Faculty of Chemical Engineering and Environmental Protection, Department of Environmental Engineering and Manage",
+          "Superior National School of Chemistry in Rennes, UMR CNRS 6226, Institute of Chemical Sciences Rennes,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-958aae2ebe64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210096565",
+        "institution_name": "Institute of Ecology and Geography",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "ICI RECENT AIR Center, Laboratory of Interdisciplinary Research on the Marine Environment and Marine Terrestrial Atmosphere Al. I. Cuza University of Iasi, Prof",
+          "Institute of Ecology and Geography, of the Moldova State University Chisinau Republic of Moldova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f73faeaeed8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210097709",
+        "institution_name": "National Laboratory of Energy and Geology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          ") INMA Bucharest / Romania;",
+          "LNEG – Laboratório Nacional de Energia e Geologia, Unidade de Bioenergia e Biorrefinarias, Lisboa / Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2288a889a46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210121781",
+        "institution_name": "Nofima",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\""
+        ],
+        "affiliation_examples": [
+          "Nofima AS, Deptartment of Processing Technology, Muninbakken 9-13, Tromsø 9291, Norway;",
+          "University of Kent, School of Physical Sciences, Canterbury CT2 7NH, UK;",
+          "Veterinary and Food Safety Laboratory, Department of Food Safety, 700115 Iasi, Romania;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-965e34994057",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210125105",
+        "institution_name": "Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria - Unita di ricerca per la suinicoltura, 345 Via Beccastecca, 41018 San Cesario sul Pan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1792b873f6a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210127348",
+        "institution_name": "FORTH Institute of Electronic Structure and Laser",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Computer Engineering, Hellenic Mediterranean University, Estavromenos, 710 04 Heraklion, Greece",
+          "Institute of Electronic Structure and Laser, Foundation for Research and Technology–Hellas, N. Plastira 100, 700 13 Heraklion, Greece",
+          "National Institute for R&D in Microtechnologies-IMT Bucharest, 077190 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db99f75a66a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210136301",
+        "institution_name": "Institute for Nuclear Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3855862cd6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210141565",
+        "institution_name": "Institut de Chimie Organique et Analytique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"P. Poni\" Institute of Macromolecular Chemistry, Romanian Academy, 41A Grigore GhicaVoda Alley, 700487 Iasi, Romania;",
+          "Department of Pharmaceutical Chemistry, Faculty of Pharmacy, University of Medicine and Pharmacy \"Grigore T. Popa\", 16 University Street, 700115 Iasi, Romania;",
+          "Department of Physical Chemistry of Polymers, \"Petru Poni\" Institute of Macromolecular Chemistry, 41A Gr. Ghica Voda Alley, 700487 Iasi, Romania;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78ab2fe6586a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4210155175",
+        "institution_name": "Agri Food and Biosciences Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Academy of Romanian Scientists, Bucharest, Romania",
+          "Bacteriology Branch, Veterinary Sciences Division, Agri-Food and Biosciences Institute, Belfast, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3918609b3eb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4387152888",
+        "institution_name": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56f512f11914",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4405266558",
+        "institution_name": "Global Water Partnership",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Global Water Partnership Romania/Asociația Parteneriatul Global al Apei din România GWP ROMÂNIA, Roșiori 4, Tg. Bujor, Galați, Romania",
+          "Laboratory of Nanochemistry/Centre of Nanostructures and Functional Materials/LNC-CNMF, “Dunărea de Jos” University of Galați, 111 Domnească Street, 800201, Gal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a88572527620",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I4405277533",
+        "institution_name": "Viện Vật lý",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8f759d21b33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I51314090",
+        "institution_name": "University of Osijek",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering, Transilvania University of Brașov, Brașov, Romania",
+          "Josip Juraj Strossmayer University of Osijek, Faculty of Civil Engineering and Architecture Osijek, Osijek, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29a17cda9521",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I59725666",
+        "institution_name": "University of Reggio Calabria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "ABITAlab, Department Architecture and Territory, Mediterranea University of Reggio Cal. (IT)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e8f8a248783",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I70349855",
+        "institution_name": "Vietnam Academy of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6012dc4b398c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I76248293",
+        "institution_name": "National Nuclear Energy Commission",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\""
+        ],
+        "affiliation_examples": [
+          "INCDIE ICPE-CA, Radiochemistry Center, 313 Splaiul Unirii, 030138, Bucharest, Romania",
+          "IPEN-CNEN, Av. Professor Lineu Prestes 2242, 05508-000, São Paulo, SP, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fc78b712afa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I8901234",
+        "institution_name": "Foundation for Research and Technology Hellas",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Computer Engineering, Hellenic Mediterranean University, Estavromenos, 710 04 Heraklion, Greece",
+          "Institute of Electronic Structure and Laser, Foundation for Research and Technology–Hellas, N. Plastira 100, 700 13 Heraklion, Greece",
+          "National Institute for R&D in Microtechnologies-IMT Bucharest, 077190 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7328fd872e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Chemical, Environmental and Materials Engineering, University of Bologna, Bologna, 40131, Italy",
+          "Department of Environmental Engineering and Management, \"Cristofor Simionescu\"Faculty of Chemical Engineering and Environmental Protection, \"Gheorghe Asachi\" Te"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01f2bbcfad01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I95634034",
+        "institution_name": "Gazi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Romania\"",
+          "author country RO"
+        ],
+        "affiliation_examples": [
+          "\"Gheorghe Asachi\" Technical University of Iasi, Romania",
+          "Gazi University, Faculty of Technology, Department of Civil Engineering, Ankara, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d6942210129",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Romania?",
+      "evidence": {
+        "institution_id": "I168879160",
+        "institution_name": "Zhejiang University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country RO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7d751c8b7a9",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210132571",
+        "institution_name": "National Institute of Research and Development for Optoelectronics",
+        "works": 12
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca5f2707158b",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210096169",
+        "institution_name": "Research Institute for Analytical Instrumentation",
+        "works": 7
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15f7f4c3575c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2952282641",
+        "title": "Common birds of Jambelí Island (Ecuador)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-291fc7eeeb4d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3160586703",
+        "title": "HEMP – IMPORTANT ASPECTS AND BENEFITS FOR HUMANS",
+        "language": "ro"
+      },
+      "current_value": "language ro",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a4d4cc5c8d8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4393171712",
+        "title": "Spre un drept mondial al mediului și al climei.Premise, căi și tendințe de dezvoltare.",
+        "language": "ro"
+      },
+      "current_value": "language ro",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

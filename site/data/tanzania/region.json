@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "tanzania",
+  "name": "Tanzania",
+  "iso": "TZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 113,
+    "first_year": 2013,
+    "last_complete_year": 2025,
+    "works_with_pmid": 32
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 41,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 66
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 6
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 5
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 3
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 2
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 2
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 2
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 2
+    },
+    {
+      "id": "T10005",
+      "name": "Ecology and Vegetation Dynamics Studies",
+      "count": 1
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I182078086",
+      "name": "University of Dar es Salaam",
+      "ror": "https://ror.org/0479aed98",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I28285804",
+      "name": "The University of Dodoma",
+      "ror": "https://ror.org/009n8zh45",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I84641585",
+      "name": "Sokoine University of Agriculture",
+      "ror": "https://ror.org/00jdryp44",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I912052591",
+      "name": "Open University of Tanzania",
+      "ror": "https://ror.org/02m6yfe37",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I97231232",
+      "name": "Nelson Mandela African Institution of Science and Technology",
+      "ror": "https://ror.org/041vsn055",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I140534913",
+      "name": "Ardhi University",
+      "ror": "https://ror.org/05k903r09",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I4403386538",
+      "name": "Mwenge Catholic University",
+      "ror": "https://ror.org/05p03kd02",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I195608997",
+      "name": "Dar es Salaam Institute of Technology",
+      "ror": "https://ror.org/038c55s31",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I3129830433",
+      "name": "Mbeya University of Science and Technology",
+      "ror": "https://ror.org/055326464",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4405263296",
+      "name": "Tanzania Agriculture Research Institute",
+      "ror": "https://ror.org/04y5y0036",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I114292369",
+      "name": "Ifakara Health Institute",
+      "ror": "https://ror.org/04js17g72",
+      "type": "nonprofit",
+      "works": 2
+    },
+    {
+      "id": "I248621492",
+      "name": "Ministry of Livestock and Fisheries",
+      "ror": "https://ror.org/0369jpd83",
+      "type": "government",
+      "works": 2
+    },
+    {
+      "id": "I4210106625",
+      "name": "National Institute of Transport",
+      "ror": "https://ror.org/01g454487",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210164902",
+      "name": "National Institute for Medical Research",
+      "ror": "https://ror.org/05fjs7w98",
+      "type": "facility",
+      "works": 2
+    },
+    {
+      "id": "I72235472",
+      "name": "State University of Zanzibar",
+      "ror": "https://ror.org/0316x1478",
+      "type": "education",
+      "works": 2
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5076254344",
+      "name": "Daniel Abel Shilla",
+      "works": 15
+    },
+    {
+      "id": "A5112081221",
+      "name": "Dativa J. Shilla",
+      "works": 14
+    },
+    {
+      "id": "A5009807305",
+      "name": "Bahati Sosthenes Mayoma",
+      "works": 7
+    },
+    {
+      "id": "A5015971445",
+      "name": "Emmanuel Mogusu",
+      "works": 6
+    },
+    {
+      "id": "A5044623947",
+      "name": "Minza Igunda Selele",
+      "works": 5
+    },
+    {
+      "id": "A5126398387",
+      "name": "Cornelius Benedict Mushumbusi",
+      "works": 5
+    },
+    {
+      "id": "A5040398789",
+      "name": "Jacob Mabula Kihila",
+      "works": 4
+    },
+    {
+      "id": "A5078958752",
+      "name": "John J. Mbugani",
+      "works": 4
+    },
+    {
+      "id": "A5079809668",
+      "name": "Amina Asiya Nchimbi",
+      "works": 4
+    },
+    {
+      "id": "A5003269172",
+      "name": "Matobola Joel Mihale",
+      "works": 3
+    },
+    {
+      "id": "A5012234212",
+      "name": "Rwaichi J. A. Minja",
+      "works": 3
+    },
+    {
+      "id": "A5031615226",
+      "name": "Zainab Katima",
+      "works": 3
+    },
+    {
+      "id": "A5033871966",
+      "name": "Macarius Pancras Mtega",
+      "works": 3
+    },
+    {
+      "id": "A5034054370",
+      "name": "James Joseph Mwesiga",
+      "works": 3
+    },
+    {
+      "id": "A5048057138",
+      "name": "Kessy F. Kilulya",
+      "works": 3
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DK",
+      "name": "Denmark",
+      "works": 15
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 14
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 8
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 8
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 8
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 7
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 6
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 4
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 4
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Tanzania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Tanzania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Tanzania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Tanzania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Tanzania beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Tanzania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tanzania can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -1,0 +1,2042 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:49:09Z",
+  "region": "united-arab-emirates",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 84,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 84,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f5e4173653ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Center for Membrane and Advanced Water Technology, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong, VIC 3216, Australia",
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong, Victoria 3216, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caa601f16e10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture, Canadian University of Dubai, City Walk, Dubai P.O. Box 415053, United Arab Emirates",
+          "Department of Civil and Building Engineering, Université de Sherbrooke, Sherbrooke, QC J1K 2R1, Canada",
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3231437eee4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Marine Science and Aquatic Biology, University of Khorfakkan, Sharjah, United Arab Emirates",
+          "Discipline of Clinical Pharmacy , School of Pharmaceutical Sciences , Universiti Sains Malaysia (USM) , Pulau Pinang , 11500 , Malaysia",
+          "Environmental Technology, School of Industrial Technology, Universiti Sains Malaysia, 11800 Pulau Pinang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5be736ac602d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I155043079",
+        "institution_name": "University of Nottingham Malaysia Campus",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, Khalifa University, P.O. Box 127788, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d68a577d0bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I159247623",
+        "institution_name": "Mansoura University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture, Mansoura University, Mansoura 35516, Egypt",
+          "Department of Civil and Environmental Engineering, University of Sharjah, Sharjah P.O. Box 27272, United Arab Emirates",
+          "Department of Integrative Agriculture, College of Agriculture and Veterinary Medicine, United Arab Emirates University, P.O. Box 15551, Al Ain, Abu Dhabi, Unite"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7497e1e1f708",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I131729948",
+        "institution_name": "University of Salerno",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Center for Membranes and Advanced Water Technology (CMAT), Department of Chemical Engineering, Khalifa University of Science and Technology, P.O. Box 127788, Ab",
+          "Department of Chemical Engineering, Khalifa University of Science and Technology, P.O. Box 127788, Abu Dhabi, United Arab Emirates",
+          "Sanitary Environmental Engineering Division (SEED), Department of Civil Engineering, University of Salerno -Via Giovanni Paolo II #132, 84084 Fisciano (SA), Ita"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed735df15157",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I20942203",
+        "institution_name": "Hainan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture , University of Al Dhaid , Al Dhaid , Sharjah , United Arab Emirates",
+          "College of Agriculture, University of Al Dhaid, Al Dhaid, Sharja, United Arab Emirates",
+          "College of Tropical Agriculture and Forestry Hainan University, Haikou, 570000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5001efb51bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210145259",
+        "institution_name": "Institut Supérieur de Plasturgie d'Alençon",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Natural and Health Sciences, Zayed University, P.O. Box 144534, Abu Dhabi, United Arab Emirates",
+          "Institut Supérieur de Plasturgie d'Alençon (ISPA), Pôle Universitaire d'Alençon, Campus de Damigny, 61250 Damigny, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d425cc2138c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I66752286",
+        "institution_name": "University of Milano-Bicocca",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Science, University of Milano Bicocca, Piazza della Scienza 1, 20126 Milano, Italy",
+          "Department of Earth and Environmental Science, University of Milano Bicocca, Piazza della Scienza 1, 20126 Milano, Italy; MaRHE Center (Marine Research and High",
+          "Department of Earth and Environmental Sciences University of Milano-Bicocca Piazza della Scienza, 1 20126 Milano Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4095dee97580",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I68891433",
+        "institution_name": "Indian Institute of Technology Delhi",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Indian Institute of Technology Delhi, Hauz Khas, New Delhi 110016, India",
+          "Higher Colleges of Technology (Zakhir Campus), Al Ain, United Arab Emirates",
+          "Indian Institute of Technology Delhi - Abu Dhabi, Khalifa City B, Abu Dhabi, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-383724bd050f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Chemical and Petroleum Engineering Department, College of Engineering, United Arab Emirates University (UAEU), PO Box 15551, Al Ain, United Arab Emirates",
+          "FiberStrong Pvt Ltd, INTROP, Universiti Putra Malaysia, UPM, 43400, Serdang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1832662bd1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I146620803",
+        "institution_name": "Wenzhou University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khalifa University, P.O. Box 127788, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, Jalan Broga, Semenyih 43500, Selang",
+          "Zhejiang Provincial Key Laboratory for Subtropical Water Environment and Marine Biological Resources Protection, Wenzhou University, Wenzhou 325035, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4416a5f91208",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I55741626",
+        "institution_name": "Technical University of Crete",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Dep. of Civil Infrastructure and Environmental Engineering, Khalifa Univ. of Science and Technology, Abu Dhabi, 127788 United Arab Emirates",
+          "Department of Civil and Environmental Engineering, Khalifa University of Science and Technology, Abu Dhabi, United Arab Emirates; Center for Membranes and Advan",
+          "School of Chemical and Environmental Engineering, Technical Univ. of Crete, Chania, 73100 Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d733839965c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Diagnostic Imaging, College of Health Sciences, University of Sharjah, P.O. Box 27272, Sharjah, United Arab Emirates",
+          "Operational Research Centre in Healthcare, Near East University, Nicosia, Cyprus",
+          "Research Institute for Medical and Health Sciences, University of Sharjah, P.O. Box 27272, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e12512cf2591",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I9617848",
+        "institution_name": "Universitat Politècnica de Catalunya",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, UAE University, Al Ain P.O. Box 15551, United Arab Emirates",
+          "CommSensLab-UPC, Departament Teoria del Senyal i Comunicacions, Universitat Politècnica de Catalunya, 08034 Barcelona, Spain",
+          "Institut d’Estudis Espacials de Catalunya/CTE-UPC, 08034 Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cccd0c34627",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I114845381",
+        "institution_name": "National Institute of Technology Calicut",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Petroleum Engineering, United Arab Emirates University, Al Ain-15551, Abu Dhabi, UAE",
+          "Department of Chemistry, National Institute of Technology Calicut, Kozhikode, Kerala 673601, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-213f5587c275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I114972647",
+        "institution_name": "University of Jordan",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Land, Water and Environment , the University of Jordan , Amman , Jordan,",
+          "Teacher Training Institute, Ministry of Education, Dubai, 3962, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-415baec1dd49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I120125038",
+        "institution_name": "Bond University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Bond University, Gold Coast, QLD, Australia",
+          "Dubai Police Scientific Council, Dubai 1493, United Arab Emirates",
+          "Dubai Police Scientific Council, Dubai, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3fcffdde9c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I142263535",
+        "institution_name": "University of Nottingham",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, Khalifa University, P.O. Box 127788, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d343917f8f4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I161237661",
+        "institution_name": "Lahore College for Women University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, College of Sciences, University of Sharjah, Sharjah 27272, United Arab Emirates",
+          "Department of Biotechnology, Lahore College for Women University, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fa499944991",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Bond University, Gold Coast, QLD, Australia",
+          "Dubai Police Scientific Council, Dubai 1493, United Arab Emirates",
+          "Dubai Police Scientific Council, Dubai, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caf088da5a1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I193670377",
+        "institution_name": "University of Karachi",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Dr. Mouhammed Ajmal Khan Institute of Sustainable Halophyte Utilization, University of Karachi, Karachi, Pakistan",
+          "Sharjah Seed Bank and Herbarium, Environment and Protected Areas Authority, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68ec08d268cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I3132702812",
+        "institution_name": "Uttaranchal University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09fcd98afd14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Center for Separation Science & Technology (CSST), Department of Chemical Engineering, Faculty of Engineering, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Chemical and Petroleum Engineering, Khalifa University of Science & Technology, Abu Dhabi, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e664ff0a80e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210129200",
+        "institution_name": "O. P. Jindal Global University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Marketing and Supply Chain Management, School of Business, American University of Sharjah, Sharjah P.O. Box 26666, United Arab Emirates",
+          "Jindal Global Business School, OP Jindal Global University, Sonipat 131001, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df4bc6a5a5ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4387153262",
+        "institution_name": "Institute of Sustainable Halophyte Utilization",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Dr. Mouhammed Ajmal Khan Institute of Sustainable Halophyte Utilization, University of Karachi, Karachi, Pakistan",
+          "Sharjah Seed Bank and Herbarium, Environment and Protected Areas Authority, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75d23e295e36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I57206974",
+        "institution_name": "New York University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Division of Engineering, New York University Abu Dhabi, Abu Dhabi, United Arab Emirates",
+          "Tandon School of Engineering, New York University, New York, NY 11201, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ae04334ffb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I67042835",
+        "institution_name": "Australian University, Kuwait",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Research Institute of Sciences and Engineering (RISE) University of Sharjah Sharjah United Arab Emirates",
+          "Scientific Research Center Australian University Safat Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58c1f9eccc4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research Impact & Outcome, Chitkara College of Pharmacy, Chitkara University, Rajpura, 140401, Punjab, India",
+          "Centre for Research Impact & Outcome, Chitkara College of Pharmacy, Chitkara University, Rajpura, Punjab, India",
+          "Centre of Medical and Bio-allied Health Sciences Research, Ajman University, Ajman, 346, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a2ef94bd963",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, Faculty of Science, University of Sharjah, Sharjah, United Arab Emirates",
+          "Department of Microbiology, Faculty of Science, Ain Shams University, Cairo, 11566, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7104573ffd89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I114794399",
+        "institution_name": "Suez Canal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Industrial Management Department, Business Faculty, Liwa College, Abu Dhabi, United Arab Emirates",
+          "Mechanical Department, Faculty of Engineering, Suez Canal University, Ismailia, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f354df426d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I11662577",
+        "institution_name": "Monash University Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Public Health, Abu Dhabi University, Abu Dhabi, 59911, United Arab Emirates",
+          "School of Engineering, Monash University, Subang Jaya, 47500, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4b285d63485",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I130309236",
+        "institution_name": "Kafrelsheikh University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacology, Faculty of Veterinary Medicine, Kafrelsheikh University, Kafr El-Sheikh 33516, Egypt",
+          "Department of Veterinary Medicine, College of Agriculture and Veterinary Medicine, United Arab Emirates University, Al Ain P.O. Box 1555, United Arab Emirates",
+          "Faculty of Veterinary Medicine, Kafrelsheikh University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a243acaa873",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I1336856363",
+        "institution_name": "Natural History Museum",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, United Arab Emirates University, 15551, Al Ain, United Arab Emirates",
+          "Department of Biology, United Arab Emirates University, 15551, Al Ain, United Arab Emirates; Department of Science, The Natural History Museum, Cromwell Road, S",
+          "Department of Biology, United Arab Emirates University, Al Ain 15551, United Arab Emirates; Department of Science, The Natural History Museum, Cromwell Road, So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eec73477f492",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Center for Membranes and Advanced Water Technology (CMAT), Department of Chemical and Petroleum Engineering, Khalifa University of Science and Technology, P.O.",
+          "NYUAD Water Research Center, New York University Abu Dhabi, P.O. Box 129188, Abu Dhabi, United Arab Emirates",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong Special Administrative Region"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bedd4df5820b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture, University of Al Dhaid, Al Dhaid, Sharjah, United Arab Emirates; Liebig Centre for Agroecology and Climate Impact Research, Justus Liebi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-baed06195505",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I207789805",
+        "institution_name": "Lahore University of Management Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ec910891cb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210092024",
+        "institution_name": "Institut d'Estudis Espacials de Catalunya",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, UAE University, Al Ain P.O. Box 15551, United Arab Emirates",
+          "CommSensLab-UPC, Departament Teoria del Senyal i Comunicacions, Universitat Politècnica de Catalunya, 08034 Barcelona, Spain",
+          "Institut d’Estudis Espacials de Catalunya/CTE-UPC, 08034 Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b99b6fd2ebb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210120379",
+        "institution_name": "Marine Research Centre",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences University of Milano-Bicocca Piazza della Scienza, 1 20126 Milano Italy",
+          "Dubai Business School University of Dubai, United Arab Emirates Goumbook Ras Al Khaimah 500001 United Arab Emirates",
+          "MaRHE Centre (Marine Research and High Education Center) Magoodhoo Island 12030 Maldives"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af7d612adde0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4403928320",
+        "institution_name": "Harry Butler Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Dubai Police Scientific Council, Dubai 1493, United Arab Emirates",
+          "Dubai Police Scientists Council, Dubai Police, Dubai, United Arab Emirates",
+          "Faculty of Health Sciences and Medicine, Bond University, Gold Coast, QLD 4226, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc0c2073cd5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\""
+        ],
+        "affiliation_examples": [
+          "Pediatric Department , Al Jalila Children’s Specialty Hospital, Dubai Health Corporation , Dubai , United Arab Emirates",
+          "School of Public Health , Imperial College London , London , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ccaf47919b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I47904161",
+        "institution_name": "Sindh Agriculture University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3936003b6713",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I74796645",
+        "institution_name": "Birla Institute of Technology and Science, Pilani",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, BITS Pilani, Dubai, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af820ad20960",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, Ocean College, Zhejiang University & Donghai Laboratory, Zhoushan 316021, China",
+          "Division of Science and Math, New York University Abu Dhabi, Abu Dhabi 129188, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f94e825e1e42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Laboratory Analysis, College of Medical & Health Sciences, Liwa University, Abu Dhabi, United Arab Emirates",
+          "Medical Research Institute, Alexandria University, Alexandria, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39894c003265",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I89466785",
+        "institution_name": "Minia University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Minia University, Minya, Egypt",
+          "Sustainable Energy & Power Systems Research Centre, RISE, University of Sharjah, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-180525387da3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Sustainable and Renewable Energy Engineering Department, University of Sharjah, P.O. Box 27272, Sharjah, United Arab Emirates",
+          "U.S.-Pakistan Center for Advanced Studies in Energy, National University of Sciences and Technology, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6734d8a4d95a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e09e4ca00b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I102516824",
+        "institution_name": "Université de Technologie de Compiègne",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9692a84f8996",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I114457229",
+        "institution_name": "University of Geneva",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, College of Sciences, University of Sharjah, University City, Sharjah, United Arab Emirates",
+          "Faculty of Medicine, University of Geneva, Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-053219bcef94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I114499477",
+        "institution_name": "University of Fort Hare",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health Sciences, College of Health Sciences, University of Sharjah, Sharjah, P.O. Box 27272, United Arab Emirates",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa; Department of Environmental Health Sciences, Colleg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44fb864fe56f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I116970179",
+        "institution_name": "University of Jijel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Molecular Toxicology, Faculty of Nature and Life Sciences, University of Jijel, Jijel, Algeria",
+          "Sharjah Smart Center for Climate Resilience, University of Sharjah, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ab4399ab9e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I119668213",
+        "institution_name": "Karunya University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Karunya Institute of Technology and Sciences (India)",
+          "Univ. of Sharjah (United Arab Emirates)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4caa5817079",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I12150220",
+        "institution_name": "University of Mosul",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Sciences, Mosul University, Mosul, 41002, Iraq",
+          "Integrated Water Processing Research Group, Water and Environment Research Center, Research Institute of Sciences and Engineering, University of Sharjah, Sharja"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff8713d2bf02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Management Science and Engineering, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Energy Planning Program, Cenergia-COPPE, Universidade Federal do Rio de Janeiro (UFRJ), Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4153e6e1f78d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I135117807",
+        "institution_name": "Université de Sherbrooke",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture, Canadian University of Dubai, City Walk, Dubai P.O. Box 415053, United Arab Emirates",
+          "Department of Civil and Building Engineering, Université de Sherbrooke, Sherbrooke, QC J1K 2R1, Canada",
+          "LaSIE, UMR-7356 CNRS, La Rochelle University, Avenue Michel Crépeau, 17042 La Rochelle Cedex 1, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9147e62768ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I153718931",
+        "institution_name": "University of Ottawa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Ottawa, Ottawa, ON K1N 6N5, Canada",
+          "Department of Civil and Environmental Engineering, University of Sharjah, Sharjah P.O. Box 27272, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f0ea34b484e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I157674565",
+        "institution_name": "University of Liège",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Division of Science and Math, New York University Abu Dhabi, Abu Dhabi 129188, United Arab Emirates",
+          "Laboratory of Viral Interactomes Networks, Unit of Molecular Biology of Diseases, Interdisciplinary Cluster for Applied Genoproteomics (GIGA Institute), Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d564cf56e92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I174878644",
+        "institution_name": "University of Patras",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Center for Catalysis and Separations (CeCaS), Khalifa University, PO Box 127788, Abu Dhabi, United Arab Emirates",
+          "Center for Membranes and Advanced Water Technology (CMAT), Khalifa University, PO Box 127788, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, Khalifa University, PO Box 127788, Abu Dhabi, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e44b474e2eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I212220629",
+        "institution_name": "Peter the Great St. Petersburg Polytechnic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4428e6717d26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-605e41cac5b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210103659",
+        "institution_name": "Laboratoire des Sciences de l'Ingénieur pour l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture, Canadian University of Dubai, City Walk, Dubai P.O. Box 415053, United Arab Emirates",
+          "Department of Civil and Building Engineering, Université de Sherbrooke, Sherbrooke, QC J1K 2R1, Canada",
+          "LaSIE, UMR-7356 CNRS, La Rochelle University, Avenue Michel Crépeau, 17042 La Rochelle Cedex 1, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c16e5fd60e30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210121333",
+        "institution_name": "Istinye University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "College of Arts and Sciences, American University of Sharjah, Sharjah, United Arab Emirates",
+          "Department of Clinical Sciences, College of Medicine, University of Sharjah, Sharjah, United Arab Emirates",
+          "Department of Medical Biology, Faculty of Medicine, Istinye University, Istanbul, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95c2b2ff625e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb3b587faf91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210143168",
+        "institution_name": "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b69fddfd5b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210147398",
+        "institution_name": "Institut Supérieur d'Agriculture Rhône-Alpes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e45a57057fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4389425385",
+        "institution_name": "Laboratoire Médiations",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Planning, Sorbonne University, Abu Dhabi, United Arab Emirates",
+          "MÉDIATIONS - Sciences des lieux, sciences des liens (28 rue serpente 75006 PARIS - France)",
+          "SUAD - Sorbonne University Abu Dhabi (Ile d’Al Reem Abu Dhabi Émirats Arabes Unis PO Box 38044 - United Arab Emirates)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17ea70c420a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4405262992",
+        "institution_name": "Al Salam University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, College of Sciences, University of Sharjah, Sharjah 27272, United Arab Emirates",
+          "Faculty of Pharmacy, Al Salam University, Tanta, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ee53bd190b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4405263023",
+        "institution_name": "Siemens Energy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Innovation Center Abu Dhabi, Siemens Energy, United Arab Emirates",
+          "Research & Development Centre, Dubai Electricity and Water Authority (DEWA), Dubai P.O. Box 564, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-512ee6ca0f89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Liverpool John Moores University, School of Computer Science and Mathematics, Liverpool, Merseyside, UK",
+          "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Masdar City - Abu Dhabi, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b500a2328622",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "ISARA (ISARA Lyon Agrapole 23 rue Jean Baldassini 69364 LYON Cedex 07 / ISARA Avignon 105 Rue Pierre Bayle 84918 AVIGNON Cedex 9 - France)",
+          "Institut Supérieur d’Agriculture et Agroalimentaire Rhône-Alpes (ISARA), 23 Rue Jean Baldassini, CEDEX 07, 69364 Lyon, France",
+          "LAGEPP - Laboratoire d'automatique, de génie des procédés et de génie pharmaceutique (bât 308G ESCPE-Lyon, 2ème étage 43 bd du 11 Novembre 1918 69622 Villeurban"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5fd2b3b508f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I78744979",
+        "institution_name": "La Rochelle Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture, Canadian University of Dubai, City Walk, Dubai P.O. Box 415053, United Arab Emirates",
+          "Department of Civil and Building Engineering, Université de Sherbrooke, Sherbrooke, QC J1K 2R1, Canada",
+          "LaSIE, UMR-7356 CNRS, La Rochelle University, Avenue Michel Crépeau, 17042 La Rochelle Cedex 1, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-195ac223dbfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I84392919",
+        "institution_name": "Temple University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Civil and Environmental Engineering Department, Temple University, Philadelphia, PA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89d3d242659f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I85507684",
+        "institution_name": "Yarmouk University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Electrical and Communication Engineering Department, College of Engineering, United Arab Emirates University, Al Ain P.O. Box 15551, United Arab Emirates",
+          "Telecommunications Engineering Department, Hijjawi Faculty for Engineering Technology, Yarmouk University, Irbid 21163, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23d1aaf1f4c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"United Arab Emirates\"",
+          "author country AE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, KU Leuven, Celestijnenlaan 200F, B-3001 Leuven, Belgium",
+          "Department of Civil and Environmental Engineering, College of Engineering, United Arab Emirates University, 15551, Al Ain, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e71d856c2fc0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I191972202",
+        "institution_name": "Amity University",
+        "works": 13,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43be6df3c23a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 3,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a282aafad69d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 2,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79fd3c2cef07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I102272798",
+        "institution_name": "INSEAD",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49f2a7964729",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I186903577",
+        "institution_name": "University of Luxembourg",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca46da16b83f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210128557",
+        "institution_name": "Ministry of Higher Education and Scientific Research",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2b791e6dff2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4210152270",
+        "institution_name": "INSEAD",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-622632fd417a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4405260009",
+        "institution_name": "Scientific Research Commission",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6976422d3dda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in United Arab Emirates?",
+      "evidence": {
+        "institution_id": "I4405262955",
+        "institution_name": "Amity University Gurugram",
+        "works": 1,
+        "signals": [
+          "author country AE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-646de0026a49",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7124296775",
+        "title": "Monitoring and Assessment of Environmental Pollution by Micro- and Nano-Plastics in the Arab Region",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

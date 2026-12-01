@@ -1,0 +1,96 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:34:38Z",
+  "region": "sierra-leone",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-185f0dd63100",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sierra Leone?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sierra Leone\"",
+          "author country SL"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics, University of Cape Coast, Cape Coast, Ghana",
+          "Institute of Marine Biology and Oceanography, Fourabay College, University of Sierra Leone, Freetown, Sierra Leone"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9c6c1b0e7d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sierra Leone?",
+      "evidence": {
+        "institution_id": "I308837",
+        "institution_name": "Suzhou University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sierra Leone\"",
+          "author country SL"
+        ],
+        "affiliation_examples": [
+          "School of Agriculture and Food Sciences, Department of Agribusiness Management, Njala University, Sierra Leone and School of Environmental Science and Engineeri"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba8c453e522d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sierra Leone?",
+      "evidence": {
+        "institution_id": "I44675526",
+        "institution_name": "Shanghai Ocean University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sierra Leone\"",
+          "author country SL"
+        ],
+        "affiliation_examples": [
+          "College of Marine Living Resource Sciences and Management, Shanghai Ocean University, 999 Huchenghuan Road, Lingang New District, Shanghai 201306, China",
+          "College of Marine Living Resource Sciences and Management, Shanghai Ocean University, Shanghai, China",
+          "Freetown Fisheries Research Centre, Sierra Leone Agricultural Research Institute, Freetown, Sierra Leone"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

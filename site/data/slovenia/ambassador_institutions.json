@@ -1,0 +1,238 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:40:46Z",
+  "region": "slovenia",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I153976015",
+      "name": "University of Ljubljana",
+      "type": "education",
+      "works": 240,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05njb9z20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210140619",
+      "name": "National Institute of Biology",
+      "type": "facility",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s5t0r17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152560",
+      "name": "National Institute of Chemistry",
+      "type": "facility",
+      "works": 56,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/050mac570",
+      "acronyms": [
+        "NIC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I37696226",
+      "name": "University of Maribor",
+      "type": "education",
+      "works": 56,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01d5jce07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210113529",
+      "name": "Jožef Stefan International Postgraduate School",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hdkb925",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3006985408",
+      "name": "Jožef Stefan Institute",
+      "type": "facility",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05060sz93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192455894",
+      "name": "University of Nova Gorica",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mw0tw28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086064",
+      "name": "Institute for Water of the Republic of Slovenia",
+      "type": "facility",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00exes624",
+      "acronyms": [
+        "IWRS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135823",
+      "name": "Slovenian National Building and Civil Engineering Institute",
+      "type": "facility",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xry4v27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091278",
+      "name": "Faculty of Polymer Technology",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0198m6535",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118905719",
+      "name": "University of Primorska",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05xefg082",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210115143",
+      "name": "Institute of Metals and Technology",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01h8mzz32",
+      "acronyms": [
+        "IMT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1306099058",
+      "name": "Geological Survey of Slovenia",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05aw7p057",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210121693",
+      "name": "College of Environmental Protection",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02kqed404",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135109",
+      "name": "Euro Mediterranean University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03761pf32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4392738086",
+      "name": "InnoRenew CoE",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0538nf417",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210131202",
+      "name": "Institute for Sustainable Innovative Technologies",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03h7kv823",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114821",
+      "name": "Karst Research Institute",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ffqaw45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

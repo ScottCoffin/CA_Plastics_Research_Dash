@@ -1,0 +1,117 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:53:16Z",
+  "region": "paraguay",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7953edf9a93f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Paraguay?",
+      "evidence": {
+        "institution_id": "I11019714",
+        "institution_name": "Universidade da Coruña",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Paraguay\"",
+          "author country PY"
+        ],
+        "affiliation_examples": [
+          "Group of Applied Analytical Chemistry (QANAP), Instituto Universitario de Medio Ambiente (IUMA), Centro de Innovación Tecnolóxica en Edificación e Enxeñería Civ",
+          "National University of Asunción, Faculty of Chemical Sciences, Department of Physical Chemistry, San Lorenzo, Paraguay",
+          "National University of Asunción, Faculty of Chemical Sciences, Department of Physical Chemistry, San Lorenzo, Paraguay; University of A Coruña, Group of Applied"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aed8372669db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Paraguay?",
+      "evidence": {
+        "institution_id": "I4210086505",
+        "institution_name": "Instituto Universitario de La Paz",
+        "works": 1,
+        "signals": [
+          "author country PY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b42a588f7f85",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4379278606",
+        "title": "Microplastics in surface water of the Bay of Asunción, Paraguay",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df74d96ed02b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404536536",
+        "title": "Elaboración de filamentos para impresión 3D a partir del reciclaje de botellas plásticas",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-312c276fe452",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220014234",
+        "title": "Polihidroxialcanoatos (PHAs): Definición y aplicaciones industriales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

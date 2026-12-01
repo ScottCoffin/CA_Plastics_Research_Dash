@@ -1,0 +1,462 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:05:51Z",
+  "region": "uruguay",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-2c378b32dd07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "James Cook University, 1 James Cook Dr, Douglas, QLD 4811, Australia",
+          "James Cook University, QLD, Australia",
+          "James Cook University, Townsville, QLD, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27bd58ac74a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I126460647",
+        "institution_name": "Universidade Federal do Rio Grande",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Departamento de Geociencias, Centro Universitario Regional del Este (CURE), Universidad de la Republica, Ruta 9 y Ruta 15, 27000 Rocha, Uruguay",
+          "Instituto de Oceanografia, Universidade Federal do Rio Grande (FURG), Rio Grande, Brazil; Centro Universitario Regional del Este (CURE), Universidad de la Repúb",
+          "Instituto de Oceanografia, Universidade Federal do Rio Grande (FURG), Rio Grande, RS 96203-900, Brazil; Centro Universitario Regional del Este (CURE), Ruta 9 in"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80a5baa59daf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Karumbe NGO, Av. Rivera 3245, CP 11400, Montevideo, Uruguay",
+          "Karumbé, Av. Rivera 3245, CP 11600, Montevideo, Uruguay",
+          "Marine Zoology Unit, Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia, Apdo. 22085, 46071, Valencia, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b092b2fbc8a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Centro Universitario Regional del Este (CURE), Universidad de la República, Rocha, Uruguay",
+          "Instituto de Oceanografia, Universidade Federal do Rio Grande (FURG), Rio Grande, Brazil; Centro Universitario Regional del Este (CURE), Universidad de la Repúb",
+          "Laboratório de Química Inorgânica Marinha, Instituto Oceanográfico, Universidade de São Paulo, São Paulo, SP, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6e1744bec6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Avenida Ossandón 877, Coquimbo, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile; Millennium Nucleus of Ecology and Sustainable Management of Oceanic Islands (ESMO"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ca8b5f143ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge CB3 0ET, UK",
+          "Proyecto Albatros y Petreles – Uruguay, Centro de Investigación y Conservación Marina (CICMAR), Uruguay",
+          "Recursos Pelágicos, Dirección Nacional de Recursos Acuáticos, Constituyente 1497, 11200 Montevideo, Uruguay"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a899f7f7caf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I141816643",
+        "institution_name": "Natural Environment Research Council",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Madingley Road, Cambridge CB3 0ET, UK",
+          "Proyecto Albatros y Petreles – Uruguay, Centro de Investigación y Conservación Marina (CICMAR), Uruguay",
+          "Recursos Pelágicos, Dirección Nacional de Recursos Acuáticos, Constituyente 1497, 11200 Montevideo, Uruguay"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73d6f10fda8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I4210149719",
+        "institution_name": "Universidade Regional Integrada do Alto Uruguai e das Missões",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uruguay\""
+        ],
+        "affiliation_examples": [
+          "Biology Undergraduate, Regional Integrated University of the High Uruguay and of the Missions, Erechim, Brazil",
+          "Biomedicine Undergraduate, Regional Integrated University of the High Uruguay and of the Missions, Erechim, Brazil",
+          "Graduate Program in Ecology, Regional Integrated University of the High Uruguay and of the Missions, Erechim, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1662d2127470",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I1293226324",
+        "institution_name": "UNESCO",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Colorado School of Mines, Golden, CO 80401, USA",
+          "Intergovernmental Hydrological Programme, United Nations Educational, Scientific and Cultural Organization (UNESCO), Luis Piera 1992, Edificio Mercosur, 2do pis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caefe30768b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I167576493",
+        "institution_name": "Colorado School of Mines",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Colorado School of Mines, Golden, CO 80401, USA",
+          "Intergovernmental Hydrological Programme, United Nations Educational, Scientific and Cultural Organization (UNESCO), Luis Piera 1992, Edificio Mercosur, 2do pis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-272df2c7cddc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\""
+        ],
+        "affiliation_examples": [
+          "Independent Consultant, Montevideo, Uruguay",
+          "School of Aquatic and Fishery Sciences, University of Washington, Seattle, Washington, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c98ef5efc259",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación y Conservación Marina - CICMAR, Avenida Giannattasio Km 30.5, Canelones 15008, Uruguay",
+          "Department of Forestry and Natural Resources & Ecological Sciences and Engineering Program, Purdue University, 715 West State Street, West Lafayette, IN 47907,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76bbda9879bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I24571045",
+        "institution_name": "University of North Dakota",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación y Conservación Marina –CICMAR, Avenida Giannattasio Km 30.5, Canelones 15008, Uruguay",
+          "Department of Biology, University of North Dakota, 10 Cornell St. Stop 9019, Grand Forks, ND 58202-9019, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2990f328806a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I4141589",
+        "institution_name": "National University of Rosario",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Karumbé NGO, Av Rivera 3245, Montevideo 11300, Uruguay",
+          "Universidad Nacional de Rosario, Bv. Ovidio Lagos 1000, Casilda S2170, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ecbd87c1a97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I60053951",
+        "institution_name": "Universitat Politècnica de València",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\"",
+          "author country UY"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería, Universidad Católica del Uruguay, Montevideo, 11600, Uruguay",
+          "Food Microstructure and Chemistry Research Group, Department of Food Technology, Universitat Politècnica de València, Valencia 46022, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abca54235d11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I80180929",
+        "institution_name": "Universidad de Murcia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uruguay\""
+        ],
+        "affiliation_examples": [
+          "Taxon Estudios Ambientales, C/Uruguay (Pol I), s/n–Par. 8/27. Nave 31, 30820 Murcia, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ad19502699c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uruguay?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 2,
+        "signals": [
+          "author country UY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4673b6fe52e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389222679",
+        "title": "Reciclaje de plásticos en Uruguay: realidades y complejidades",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49acee9d056d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409959238",
+        "title": "EPIBIONTES ASOCIADOS A LA BASURA MARINA EN PLAYAS DE URUGUAY, POSIBLES INDICADORES DE SU ORIGEN",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

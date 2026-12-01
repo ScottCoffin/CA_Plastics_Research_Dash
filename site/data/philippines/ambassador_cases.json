@@ -1,0 +1,1363 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:58:25Z",
+  "region": "philippines",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 56,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 56,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-9f65cadf20ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4387154394",
+        "institution_name": "National Kaohsiung University of Science and Technology",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Center for the Study of Sediments, National Kaohsiung University of Science and Technology, Kaohsiung 81157, Taiwan",
+          "Center for the Study of Sediments, National Kaohsiung University of Science and Technology, Kaohsiung, 81157, Taiwan",
+          "College of Fisheries and Allied Sciences, Northern Negros State College of Science and Technology, Sagay City 6122, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2959ea3e2edb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a214b6050ad3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75cb2ebd26f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I2800920820",
+        "institution_name": "Istituto Universitario di Studi Superiori di Pavia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering and Architecture Ateneo de Naga University Naga Philippines",
+          "Department of Civil Engineering and Architecture, Ateneo de Naga University, Naga, Philippines",
+          "Department of Civil Engineering and Architecture, Ateneo de Naga University, Naga, Philippines;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24ebb66430ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering and Architecture Ateneo de Naga University Naga Philippines",
+          "Department of Civil Engineering and Architecture, Ateneo de Naga University, Naga, Philippines",
+          "Department of Civil Engineering and Architecture, Ateneo de Naga University, Naga, Philippines;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91304c90b38f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Universiti Putra Malaysia and Department of Agricultural and Biosystems Engineering, Visayas State University, Baybay City, Leyte 6521-Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0604d4410951",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I142974352",
+        "institution_name": "National Sun Yat-sen University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2290dd58ceff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , College of Arts and Sciences , University of the Philippines Visayas , Miagao 5023 , Iloilo Philippines",
+          "Department of Chemistry, University of the Philippines Visayas, Miagao, Iloilo, Philippines, 5023; 3School of Materials Science and Engineering, Nanyang Technol",
+          "School of Materials Science and Engineering , Nanyang Technological University , Singapore , 639798 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d540ec9b3d6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Materials and Resources Engineering and Technology, College of Engineering, Mindanao State University-Iligan Institute of Technology, Iligan 9200,",
+          "Resource Processing and Technology Center, Research Institute for Engineering and Innovative Technology (RIEIT), Mindanao State University-Iligan Institute of T",
+          "School of Minerals and Energy Resources Engineering, The University of New South Wales, Sydney, NSW 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b259413e4be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand",
+          "Department of Science and Technology, MIMAROPA, DOST Compound, Taguig City, 1631, Metro Manila, Philippines",
+          "Mariano Marcos State University, Ilocos Norte, City of Batac, 2906, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-753d3b5b72c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Biological Sciences, University of Portsmouth, Portsmouth, Hampshire PO1 2DY, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e2701b4dc7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I96413208",
+        "institution_name": "Swinburne University of Technology Sarawak Campus",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology Sarawak Campus, Kuching 93350, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eb60e0c5e9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I169090423",
+        "institution_name": "Tunghai University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Life Science, Tunghai University, No. 1727, Sec. 4, Taiwan Boulevard, Xitun District, 407224, Xitun District, Taichung City, Taiwan (Republic of C",
+          "Negros Oriental State University, Main Campus I, Kagawasan Ave., 6200 Dumaguete City, Negros Oriental Philippines",
+          "Silliman University-Angelo King Center for Research & Environmental Management, A.C. Alcala Marine & Environmental Science Laboratories, Silliman Beach, 6200, B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb6f971e914e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies University of the Philippines Open University Los Baños Laguna Philippines",
+          "Faculty of Management and Development Studies, University of the Philippines Open University, Los Baños, Laguna, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f65647ec2cb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I84653119",
+        "institution_name": "Academia Sinica",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Silliman University-Angelo King Center for Research & Environmental Management, A.C. Alcala Marine & Environmental Science Laboratories, Silliman Beach, 6200, B",
+          "Taiwan International Graduate Program (TIGP) - Ph.D. Program on Biodiversity, Tunghai University, 1727, Sec. 4, Taiwan Boulevard, Xitun District, Taichung City,",
+          "Taiwan International Graduate Program-Biodiversity (TIGP-BIODIV), Academia Sinica, Nanggang District, Taipei, 11529 Taiwan (Republic of China)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46f971c1eaf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, University of St. La Salle, Bacolod City, Philippines",
+          "School of Economics and Management, University of Kassel, Kassel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e422d9926aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I126863827",
+        "institution_name": "Pace University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Physical Sciences Dyson College of Arts and Sciences , Pace University , W340 One Pace Plaza , New York , NY 10038",
+          "Department of Chemistry and Physical Sciences Dyson College of Arts and Sciences, Pace University, W340 One Pace Plaza, New York, NY 10038; Institute of Chemist",
+          "Institute of Chemistry , University of the Philippines Los Baños , Los Baños , Laguna 4030 , Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b74ca7b2efdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I1288051870",
+        "institution_name": "Organisation de Coopération et de Développement Economiques",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Myanmar",
+          "OECD countries , Japan , Korea , Singapore Yes No Indonesia , Malaysia , Philippines , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd84d17d0d3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0b017a2777e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Circularity Informatics Lab, University of Georgia, Athens, GA, USA",
+          "Save Philippine Seas, Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-738052731ec0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Biological Sciences, University of Portsmouth, Portsmouth, Hampshire PO1 2DY, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b3640a2008d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I223822909",
+        "institution_name": "Heidelberg University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Biostatistics, Research Institute for Tropical Medicine – Department of Health, Manila, Philippines",
+          "Heidelberg Institute of Global Health, University Hospital and Faculty of Medicine, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5c267495af7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I25399158",
+        "institution_name": "Mahidol University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies University of the Philippines Open University Los Baños Laguna Philippines",
+          "Faculty of Public Health Mahidol University Bangkok Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7a3de6a3a26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Aquaculture & Artemia Reference Center - Faculty of Bioscience Engineering - Blok F; Ghent University; Gent Belgium",
+          "Southeast Asian Fisheries Development Centre/Aquaculture Department (SEAFDEC/AQD); Tigbauan Iloilo Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14aebe5ee6a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I41461413",
+        "institution_name": "Universiti Malaysia Sarawak",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44414bc014ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4405263306",
+        "institution_name": "Heidelberg Institute of Global Health",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Biostatistics, Research Institute for Tropical Medicine – Department of Health, Manila, Philippines",
+          "Heidelberg Institute of Global Health, University Hospital and Faculty of Medicine, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d6a839cf7f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines",
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines af Jeffrey Sachs Centre on Sustainable Develo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5f64eee91cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I907135538",
+        "institution_name": "Rotterdam University of Applied Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Delft University of Technology, Faculty of Architecture and the Built Environment, Julianalaan 134, 2628, BL, Delft, the Netherlands",
+          "Rotterdam University of Applied Sciences, Centre of Expertise Social Innovation (EMI), Hillevliet 90, 3074, KD, Rotterdam, the Netherlands",
+          "Rotterdam University of Applied Sciences, HR-Tech Centre of Expertise, Heijplaatstraat 23, 3089, JB, Rotterdam, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f30b36783a44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I91807558",
+        "institution_name": "National Cheng Kung University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Aeronautics and Astronautics, National Cheng Kung University, Tainan 701, Taiwan",
+          "Department of Mechanical Engineering, De La Salle University, 2401 Taft Avenue, 0922 Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2e06b3e300c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Delft University of Technology, Faculty of Architecture and the Built Environment, Julianalaan 134, 2628, BL, Delft, the Netherlands",
+          "Rotterdam University of Applied Sciences, Centre of Expertise Social Innovation (EMI), Hillevliet 90, 3074, KD, Rotterdam, the Netherlands",
+          "Rotterdam University of Applied Sciences, HR-Tech Centre of Expertise, Heijplaatstraat 23, 3089, JB, Rotterdam, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-719f077cf248",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I12093191",
+        "institution_name": "University of Stirling",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore",
+          "Division of Biological and Environmental Sciences, Faculty of Natural Sciences, University of Stirling, Stirling FK9 4LA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f746de48ce2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I126826664",
+        "institution_name": "Udayana University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Independent Marine Megafauna Researcher, Quezon City, Philippines",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f34269ec8b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I135140700",
+        "institution_name": "University of Bonn",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Eberswalde University for Sustainable Development, Eberswalde, Germany; Non-Timber Forest Products, Exchange Programme Asia, Quezon City, Philippines; Manila Ob"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6e5727f19f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I155093810",
+        "institution_name": "University of Idaho",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "BYCO Philippines, San Lorenzo, Makati City, Philippines",
+          "Department of Forest, Rangeland and Fire Sciences, University of Idaho, Moscow, ID, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d32da35e624f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I191378831",
+        "institution_name": "Kazakh National Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies, University of the Philippines Open University, Los Baños, Laguna, Philippines",
+          "School of Public Health, Asfendiyarov Kazakh National Medical University, Almaty, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef0ba968af8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Asian Development Bank, Metro Manila, Philippines",
+          "Department of Economics, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China",
+          "Division of Public Policy, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8a5463de656",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I200859690",
+        "institution_name": "Universiti Teknologi Brunei",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83521cb5b11b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Davao Oriental State University , Mati , Philippines ; Czech University of Life Sciences Prague, Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17b907b56a67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I2802164966",
+        "institution_name": "University Hospital Heidelberg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Biostatistics, Research Institute for Tropical Medicine – Department of Health, Manila, Philippines",
+          "Heidelberg Institute of Global Health, University Hospital and Faculty of Medicine, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7b396ef6837",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I29894533",
+        "institution_name": "Charles Darwin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Charles Darwin University, Ellengowan Drive, Northern Territory, Australia 0810",
+          "Department of Biology, College of Arts and Sciences, University of the Philippines Manila, Padre Faura St., Ermita Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed93a42042b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I32915989",
+        "institution_name": "University of the Ryukyus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "University of the Philippines Visayas",
+          "University of the Ryukyus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e6a8d228f5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210114884",
+        "institution_name": "Eberswalde University for Sustainable Development",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Eberswalde University for Sustainable Development, Eberswalde, Germany; Non-Timber Forest Products, Exchange Programme Asia, Quezon City, Philippines; Manila Ob"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd5a00d356f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210129200",
+        "institution_name": "O. P. Jindal Global University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Jindal School of Government and Public Policy, O.P. Jindal Global University, Haryana, India",
+          "School of Economics, De La Salle University, City of Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e15ce68aa74f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210151841",
+        "institution_name": "CLU (Italy)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Bureau of Postharvest Research and Extension (BPRE), CLUS Compound, Science City of Munoz, Nueva Ecija, Philippines",
+          "CLUS Compound"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9eb98f3ba1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4405254104",
+        "institution_name": "Junior Chamber International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Junior Chamber International (JCI-Philippines)",
+          "Junior Chamber International (JCI-Philippines), CPADS, Baliwasan, Zamboanga City, Zamboanga del Sur 7000, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ccf7ef81099",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4405263474",
+        "institution_name": "Rotman Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Baycrest, Rotman Research Institute, Toronto, Ontario, Canada",
+          "Department of Biology, College of Arts and Sciences, University of the Philippines Manila, Padre Faura St., Ermita Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4ff700db925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4405269916",
+        "institution_name": "Asia Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\"",
+          "author country PH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology Sarawak Campus, Kuching 93350, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86671b6bb201",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I96916377",
+        "institution_name": "Walailak University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Philippines\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Independent Marine Megafauna Researcher, Quezon City, Philippines",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da8163ebbd3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 8,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c72d19804f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210112098",
+        "institution_name": "National University",
+        "works": 4,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4c2e1505302",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I184220567",
+        "institution_name": "Asian Development Bank Institute",
+        "works": 3,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97f7913f8960",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210095035",
+        "institution_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+        "works": 2,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48097bf42d77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I111979921",
+        "institution_name": "Northwestern University",
+        "works": 1,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cde174596905",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4210118585",
+        "institution_name": "National Institute of Fisheries Science",
+        "works": 1,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d3c47aab388",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I4394709130",
+        "institution_name": "Indiana University School of Medicine",
+        "works": 1,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4886a1808eb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Philippines?",
+      "evidence": {
+        "institution_id": "I77501641",
+        "institution_name": "University of Kalyani",
+        "works": 1,
+        "signals": [
+          "author country PH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ea9621f2f75",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210129130",
+        "institution_name": "Asian Development Bank",
+        "works": 10
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    }
+  ]
+}

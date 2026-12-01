@@ -1,0 +1,4806 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:47:30Z",
+  "region": "south-korea",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 270,
+    "institution_type": 7,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 7,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-326de2805376",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 58,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai, 6",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600 077, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-400443f8ca16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181 - UCCS - Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littor",
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181-UCCS-Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littoral C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17fd19e1fa29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I170238339",
+        "institution_name": "Duy Tan University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, 16227, South Korea",
+          "Institute of Research and Development, Duy Tan University, Da Nang, Vietnam",
+          "School of Engineering & Technology, Duy Tan University, Da Nang, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbe95c6b4e60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "Department of Sustainable Engineering, Saveetha School of Engineering, SIMATS, Chennai, 602105, India",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e203e1cd06c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I141445968",
+        "institution_name": "Ton Duc Thang University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department for Management of Science and Technology Development, Ton Duc Thang University, Ho Chi Minh City, Viet Nam",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, 16227, South Korea",
+          "Department of Environmental Energy Engineering, Kyonggi University, Suwon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4abe0a8b95b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department Environmental & Energy Engineering, Yonsei University, Wonju, 26493, South Korea",
+          "Department of Environmental Science and Engineering, Government College University, Faisalabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48d4f73c977d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210094302",
+        "institution_name": "KIST Europe",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Environmental Safety Group, KIST Europe Forschungsgesellschaft mbH, Saarbrücken 66123, Germany; Division of Energy & Environment Technology, University of Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d57d15cf7457",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University 50 Yonsei‐ro, Seodaemun‐gu Seoul 03722 South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1541580c1f51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering, University of Science and Technology (UST), Daejeon, South Korea | Structural Research Division, Korea Institute of Civil E",
+          "Tianjin University, Tianjin, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f08916178eb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I3020192730",
+        "institution_name": "Trường ĐH Nguyễn Tất Thành",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon 16227, South Korea",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, 16227, South Korea",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9474857bc75a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04d57025e3e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, South Korea",
+          "Department of Chemistry, University of Belgrade, Serbia",
+          "Department of Food Technology, Safety and Health, Ghent University, Ghent, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f825ab4c352",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19804e4536e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University 50 Yonsei‐ro, Seodaemun‐gu Seoul 03722 South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1a555d58784",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I65220239",
+        "institution_name": "Karpagam Academy of Higher Education",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon-Si, South Korea",
+          "Department of Microbiology, Faculty of Arts Science Commerce and Management, Karpagam Academy of Higher Education, Coimbatore, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d514c9c4187f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Korea Biochar Research Center, APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering, Korea University, Seoul",
+          "Ministry of Education of Key Laboratory of Energy Thermal Conversion and Control, School of Energy and Environment, Southeast University, Nanjing, 210096, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f169417bf672",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environment, Energy & Geoinformatics, Sejong University, 98 Gunja-Dong, Guangjin-Gu, Seoul, South Korea",
+          "University of Wuppertal, School of Architecture and Civil Engineering, Institute of Foundation Engineering, Water- and Waste-Management, Laboratory of Soil- and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3c7403ebc8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Center for Biosystems and Biotech Data Science, Ghent University Global Campus, Incheon, South Korea",
+          "Center for Biotech Data Science, Ghent University Global Campus, Incheon, South Korea",
+          "Center for Environmental and Energy Research (CEER) - Engineering of Materials Via Catalysis and Characterization, Ghent University Global Campus, 119-5 Songdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a83eafe32eff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181 - UCCS - Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littor",
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181-UCCS-Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littoral C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4466d18cc1d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1310815967",
+        "institution_name": "Central European Institute of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University 50 Yonsei‐ro, Seodaemun‐gu Seoul 03722 South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e838861e9f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181 - UCCS - Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littor",
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181-UCCS-Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littoral C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e28092041cf0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181 - UCCS - Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littor",
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181-UCCS-Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littoral C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc858895a28b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I70349855",
+        "institution_name": "Vietnam Academy of Science and Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Seoul National University of Science & Technology, 232 Gongneung-to, Nowon-gu, Seoul, 01811, South Korea",
+          "Institute of Chemistry, Vietnam Academy of Science and Technology, A18 18 Hoang Quoc Viet, Cau Giay, Hanoi, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf5250e8366d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I137902535",
+        "institution_name": "North Carolina State University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Science, North Carolina State University, Plants for Human Health Institute, NC Research Campus, Kannapolis, NC, USA",
+          "Department of Environmental and Prevention Sciences, University of Ferrara, Ferrara, Italy",
+          "Department of Food and Nutrition, Kyung Hee University, Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ece3c30b881",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Kyung Hee University , , 1732 Deogyeong-daero, Giheung-gu, Yongin-si, Gyeonggi-do, South Korea, 17104",
+          "Nagoya University, Nagoya, Japan, 464−8603",
+          "The University of Queensland, Brisbane, Queensland, Australia, 4072"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0a39429190a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I48018076",
+        "institution_name": "Christ University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Bio-Technology, Sejong University, Seoul, South Korea",
+          "Department of Life Sciences, CHRIST University, Bengaluru, Karnataka, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a18db8c8be7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Korea\""
+        ],
+        "affiliation_examples": [
+          "College of Natural Resources and Environment, Northwest A&F University, Yangling, 712100, China",
+          "Shaanxi Ghanshan Cui Environmental Protection Technology Co., Ltd., Room 202-2, Zone A, China–South Korea Industrial Park, Gaoke 3rd Road, Shaanxi Province, 712"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf481246e340",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Economics, Texas A&M University, College Station, Texas, USA",
+          "Department of Food and Resource Economics, Korea University, Seoul, South Korea",
+          "Korea University, Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee564fcc34f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1338511612",
+        "institution_name": "Serbian Academy of Sciences and Arts",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Center for Food Chemistry and Technology, Ghent University Global Campus, Incheon, South Korea",
+          "Department of Chemistry, University of Belgrade, Serbia",
+          "Department of Food Technology, Safety and Health, Ghent University, Ghent, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5071f219511",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b52ded0e3605",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I36258959",
+        "institution_name": "University of California San Diego",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ce35e8e2eec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210141930",
+        "institution_name": "Unité de Catalyse et Chimie du Solide",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181 - UCCS - Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littor",
+          "Univ. Lille, CNRS, Centrale Lille, Univ. Artois, UMR 8181-UCCS-Unité de Catalyse et Chimie du Solide, F-59000 Lille, France; Univ. Lille, CNRS, Univ. Littoral C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-471935fc608f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Ocean Circulation Research Center, Korea Institute of Ocean Science and Technology (KIOST), 385 Haeyang-ro, Yeongdo-gu, Busan 49111, South Korea",
+          "Ocean Circulation and Climate Research Department, Korea Institute of Ocean Science and Technology (KIOST), 385 Haeyang-ro, Yeongdo-gu, Busan 49111, South Korea",
+          "Research Center for Oceanography, National Research and Innovation Agency of Indonesia, Pasir Putih 1, Ancol Timur, Jakarta 14430, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95c7ee46ed25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I67357951",
+        "institution_name": "KIIT University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "KIIT School of Biotechnology, KIIT University, Bhubaneswar 751024, Odisha, India",
+          "KIIT School of Biotechnology, KIIT University, Bhubaneswar 751024, Odisha, India; Plasma Bioscience Research Center, Department of Electrical and Biological Phy",
+          "Plasma Bioscience Research Center, Department of Electrical and Biological Physics, Kwangwoon University, 01897 Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fb9f136bf96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Material Science, Yuan Ze University, Taiwan",
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ef12056fbc5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Environmental Studies (CEES), King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, South Korea",
+          "School of Engineering, Physics and Mathematics, Faculty of Science and Environment, Northumbria University, NE1 8ST Newcastle, Upon Tyne, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e94cde02df51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7fe95764d10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I220840466",
+        "institution_name": "Chettinad Academy of Research and Education",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba",
+          "Department of Chemistry, Soongsil University, Seoul, 06978 South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-348a1afa5306",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Ajou University, Department of Environmental and Safety Engineering, College of Engineering, 443-749 Suwon, Gyeonggi-do, South Korea",
+          "Shoolini University of Biotechnology and Management Sciences, Faculty of Applied Sciences and Biotechnology, 173229 Solan, H.P., India",
+          "These authors contributed equally to this work"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0dab8e25c0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "Department of Sustainable Engineering, Saveetha School of Engineering, SIMATS, Chennai, 602105, India",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18c187436721",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea",
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea; Department of Environmental Engineering and Ea",
+          "Department of Environmental Engineering and Earth Sciences, Clemson University, Anderson 29634, SC, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17bb75735c3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Seoul National University, Kwanak-gu, Seoul, 151-742, Korea, Republic of (South Korea)",
+          "UC Berkeley School of Law, 302 JSP, 2240 Piedmont Ave, Berkeley, CA 94720, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abd161750ca7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I106826634",
+        "institution_name": "Jain University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Centre for Nano & Material Sciences, JAIN (Deemed to be University), Jain Global Campus, Bangalore 562112, India",
+          "Centre for Nano & Material Sciences, JAIN (Deemed-to-be-University), Jain Global Campus, Bangalore 562112, India",
+          "Centre for Nano and Material Sciences, Jain Global Campus, Jain University, Jakkasandra Post, Ramanagara, Bangalore 562112, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-500c36ec0d27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Urban, Earth, and Environmental Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan, South Korea",
+          "Division of Environmental Engineering, Faculty of Engineering, Hokkaido University, Sapporo, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-886bb24d5569",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I3132975163",
+        "institution_name": "KLE Technological University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, 580031, India",
+          "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, Karnataka, 580 031, India",
+          "Korea University, Seoul, 02841, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32b10acd22d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210089074",
+        "institution_name": "Coconut Research Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Korea Biochar Research Center APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering Korea University Seoul So",
+          "Soils and Plant Nutrition Division Coconut Research Institute Lunuwila Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d76c7f2c466c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I74885063",
+        "institution_name": "Sharda University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Life Science, School of Basic Science and Research, Sharda University, Greater Noida, India",
+          "Research Institute of Cell Culture, Yeungnam University, Gyeongsan, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1dcd5db5495",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Korea Institute of Industrial Technology, Bucheon-si Gyeonggi-do, 421-742, South Korea",
+          "School of Packaging, Michigan State University, East Lansing, MI, 48824, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-426d64faeda3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I111199411",
+        "institution_name": "University of Peradeniya",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, Faculty of Agriculture, University of Peradeniya, 20400, Sri Lanka",
+          "Department of Soil Science, Faculty of Agriculture, University of Peradeniya, 20400, Sri Lanka; Korea Biochar Research Centre, APRU Sustainable Waste Management",
+          "Korea Biochar Research Centre, APRU Sustainable Waste Management & Division of Environmental Science and Ecological Engineering, Korea University, Seoul, 02841,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6bd01e80c04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I119454577",
+        "institution_name": "Nanjing Agricultural University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "College of Life Sciences Nanjing Agricultural University Nanjing China",
+          "College of Life Sciences, Nanjing Agricultural University, Nanjing, 210095 China",
+          "Korea Biochar Research Center APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering Korea University Seoul So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39beddb1afe5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I123565023",
+        "institution_name": "Vietnam National University Ho Chi Minh City",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea",
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea; School of Chemical & Environmental Engineering",
+          "Ecotoxicological Laboratory, Institute for Environment and Resources (IER), Viet Nam National University, Linh Trung Ward, Thu Duc City, Ho Chi Minh City, Viet"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef2662278a64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Environmental Engineering, Shenzhen university, Shenzhen, China; Department of Environment and Energy, Center for Earth and Environm"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ce7a8c1309a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I32971472",
+        "institution_name": "Yale University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Ajou University, Suwon 16499, South Korea",
+          "Department of Materials Science and Engineering, Ajou University, Suwon, 16499, South Korea",
+          "Department of Mechanical Engineering and Materials Science, Yale University, New Haven, CT 06511, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a7917f9078c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210088711",
+        "institution_name": "Max Planck Institute for Dynamics and Self-Organization",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb7bd96d0690",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210090456",
+        "institution_name": "Harcourt Butler Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Basic & Applied Sciences, Harcourt Butler Technical University, Kanpur 208002 Uttar Pradesh, India",
+          "Division of Chemical Engineering, Konkuk University, Seoul 05029, South Korea",
+          "Division of Chemical Engineering, Konkuk University, Seoul 05029, South Korea; Department of Chemistry, School of Basic & Applied Sciences, Harcourt Butler Tech"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdd944a8d98c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405290272",
+        "institution_name": "Australian Institute for Bioengineering and Nanotechnology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbd92c025b5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I56081889",
+        "institution_name": "Mendel University in Brno",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Department of Chemical and Biomolecular Engineering Yonsei University 50 Yonsei‐ro, Seodaemun‐gu Seoul 03722 South Korea",
+          "Department of Medical Research China Medical University Hospital China Medical University No. 91 Hsueh‐Shih Road Taichung City 40402 Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d03db495665",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I63664421",
+        "institution_name": "Swiss Federal Institute of Aquatic Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea",
+          "Department of Environmental Chemistry, Eawag, Swiss Federal Institute of Aquatic Science and Technology, Dübendorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcd2285c90ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I88126159",
+        "institution_name": "Egyptian Petroleum Research Institute",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt",
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt; Nanobiotechnology Program, Faculty of Nanotechnology f",
+          "Department of Civil & Environmental Engineering, Hanyang University, 222 Wangsimni-Ro, Seoul 04763, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4883cdf423e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Ulsan, Ulsan 680817, South Korea",
+          "Institute of Environmental Sciences and Engineering, School of Civil and Environmental Engineering, National University of Sciences and Technology, Islamabad 44"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14e296590ce6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I108688024",
+        "institution_name": "Qingdao University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Electronic Engineering, Kwangwoon University, Seoul, South Korea",
+          "Shandong Key Laboratory of Micro-nano Packaging and System Integration, College of Electronic and Information, Qingdao University, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2ffbabdb809",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6bd2a4b3a63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt",
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt; Nanobiotechnology Program, Faculty of Nanotechnology f",
+          "Department of Civil & Environmental Engineering, Hanyang University, 222 Wangsimni-Ro, Seoul 04763, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65fbdee28a9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I146367977",
+        "institution_name": "Applied Science Private University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe1056bf4d66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I152269853",
+        "institution_name": "Qilu University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Life Science, Chung-Ang University, Seoul, South Korea",
+          "School of Bioengineering, State Key Laboratory of Biobased Material and Green Papermaking, Qilu University of Technology (Shandong Academy of Sciences), Jinan,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89dc7b27b067",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I201324441",
+        "institution_name": "University of Ferrara",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Science, North Carolina State University, Plants for Human Health Institute, NC Research Campus, Kannapolis, NC, USA",
+          "Department of Environmental and Prevention Sciences, University of Ferrara, Ferrara, Italy",
+          "Department of Food and Nutrition, Kyung Hee University, Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce0d7da22a88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I204250578",
+        "institution_name": "University of California, Irvine",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Earth System Science, University of California, Irvine, Irvine, CA, United States",
+          "School of Earth and Environmental Sciences/Research Institute of Oceanography, Seoul National University, Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38be2ab4c06d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "The University of Johannesburg, Department of Chemical Engineering, P.O. Box 17011, Doornfontein 2088, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccd9537ef9b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I39422238",
+        "institution_name": "University of Illinois Chicago",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Korea University, Seoul 136-701, South Korea",
+          "Department of Mechanical and Industrial Engineering, University of Illinois at Chicago, 842 W. Taylor St., Chicago, Illinois 60607-7022, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ff1efe3a944",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210105138",
+        "institution_name": "Ningxia Hui Autonomous Region Peoples Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Ophthalmology (Ningxia Clinical Research Center of Blinding Eye Disease), People Hospital of Ningxia Hui Autonomous Region (People's Hospital of A",
+          "Department of Ophthalmology, Guro Hospital, Korea University College of Medicine, 80, Guro-Dong, Guro-Gu, Seoul, 152-703, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e4f24cca7f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210110442",
+        "institution_name": "James Cook University Singapore",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "School of Business, James Cook University, Singapore, Singapore",
+          "Visiting Professor of International Trade, Chungnam National University, Daejeon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12b8319da472",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210127460",
+        "institution_name": "Ningxia Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Ophthalmology (Ningxia Clinical Research Center of Blinding Eye Disease), People Hospital of Ningxia Hui Autonomous Region (People's Hospital of A",
+          "Department of Ophthalmology, Guro Hospital, Korea University College of Medicine, 80, Guro-Dong, Guro-Gu, Seoul, 152-703, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ef4e7fb8b46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210142748",
+        "institution_name": "Shandong Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Life Science, Chung-Ang University, Seoul, South Korea",
+          "School of Bioengineering, State Key Laboratory of Biobased Material and Green Papermaking, Qilu University of Technology (Shandong Academy of Sciences), Jinan,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff6424c067a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a65178fc8e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405278084",
+        "institution_name": "Viện Hóa học",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Seoul National University of Science & Technology, 232 Gongneung-to, Nowon-gu, Seoul, 01811, South Korea",
+          "Institute of Chemistry, Vietnam Academy of Science and Technology, A18 18 Hoang Quoc Viet, Cau Giay, Hanoi, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-094d08c4b311",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I60134161",
+        "institution_name": "Nagoya University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Kyung Hee University , , 1732 Deogyeong-daero, Giheung-gu, Yongin-si, Gyeonggi-do, South Korea, 17104",
+          "Nagoya University, Nagoya, Japan, 464−8603",
+          "The University of Queensland, Brisbane, Queensland, Australia, 4072"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe66ebad8cc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I78577930",
+        "institution_name": "Columbia University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, College of Engineering, Konkuk University, 120 Neungdong-ro, Gwangjin-gu, Seoul 05029, South Korea",
+          "Department of Earth and Environmental Engineering, Columbia University in the City of New York, 500 West 120th Street, New York, NY 10027, USA",
+          "Department of Earth and Environmental Engineering, Columbia University in the City of New York, 500 West 120th Street, New York, NY 10027, USA; Department of Ci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7426e00c6600",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Korea\""
+        ],
+        "affiliation_examples": [
+          "Canada, South Korea",
+          "Institute for Environmental Studies , Vrije Universiteit Amsterdam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed689a47453b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I119217307",
+        "institution_name": "Opole University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Mechanical Engineering, Opole University of Technology, Opole 45-758, Poland",
+          "Yonsei Frontier Lab, Yonsei University, Seoul 03722, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42be01892598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I135836153",
+        "institution_name": "Shenyang Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "College of Water Conservancy, Shenyang Agricultural University, Shenyang, China",
+          "Korea Biochar Research Centre, APRU Sustainable Waste Management & Division of Environmental Science and Ecological Engineering, Korea University, Seoul, 02841,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0413510e9375",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I15823474",
+        "institution_name": "Linyi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Science, The University of Suwon, San 2-2, Wau-ri, Bongdam-eup, Hwaseong-si, Gyeonggi-do, 445-743, South Korea",
+          "Department of Electrical Engineering, The University of Suwon, San 2-2, Wau-ri, Bongdam-eup, Hwaseong-si, Gyeonggi-do, 445-743, South Korea",
+          "Key Laboratory of Complex systems and Intelligent Computing in Universities of Shandong, Linyi University, Linyi, 276005, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe5251833f0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I165799507",
+        "institution_name": "Rensselaer Polytechnic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Materials Division, Daejeon, South Korea",
+          "Howard P. Isermann Department of Chemical and Biological Engineering, Troy, United States",
+          "Korea Research Institute of Chemical Technology, Daejeon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fd1e35ef53d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I189109744",
+        "institution_name": "Indian Institute of Technology Dhanbad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry, Indian Institute of Technology (ISM), Dhanbad, Jharkhand, India",
+          "Department of Mechanical Engineering, Hanyang University, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f8d9a661452",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I196355604",
+        "institution_name": "National Research Tomsk State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "National Research Tomsk State University, Tomsk, Russia",
+          "R&D Center, TiNiKo Co., Osong, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cccd8dec64d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I228151691",
+        "institution_name": "Ho Chi Minh City International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea",
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea; School of Chemical & Environmental Engineering",
+          "Ecotoxicological Laboratory, Institute for Environment and Resources (IER), Viet Nam National University, Linh Trung Ward, Thu Duc City, Ho Chi Minh City, Viet"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0178f2a0a984",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I32394136",
+        "institution_name": "Northumbria University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Environmental Studies (CEES), King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, South Korea",
+          "School of Engineering, Physics and Mathematics, Faculty of Science and Environment, Northumbria University, NE1 8ST Newcastle, Upon Tyne, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce796970f575",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210092610",
+        "institution_name": "VIZJA University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-531a65d81c5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210117288",
+        "institution_name": "Central European Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c76e98f0ba09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210119417",
+        "institution_name": "Université d'Abomey-Calavi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Crop Science and Biotechnology, Jeonbuk National University, Jeonju, 54896, South Korea",
+          "Department of Crop Science and Biotechnology, Jeonbuk National University, Jeonju, 54896, South Korea; Department of Management of Environment, Polytechnic Scho",
+          "Department of Management of Environment, Polytechnic School of Abomey-Calavi, University of Abomey-Calavi, 01 POB 2009, Cotonou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f83a46e836e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210155331",
+        "institution_name": "Institut Méditerranéen d’Océanologie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Science, Incheon National University, Incheon, South Korea",
+          "MIO - Institut méditerranéen d'océanologie (M.I.O. Institut Méditerranéen d'Océanologie Bâtiment Méditerranée 163 Avenue de Luminy 13288 Marseille - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9b9ae6b1b16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210161095",
+        "institution_name": "Badan Pengkajian dan Penerapan Teknologi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Keimyung University, South Korea",
+          "Department of Environmental Science, Keimyung University, South Korea; Deputy for Natural Resources Development Technology, The Agency for Assessment and Applic",
+          "Deputy for Natural Resources Development Technology, The Agency for Assessment and Application of Technology (BPPT), Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c2bb4eb5cdc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405277316",
+        "institution_name": "Viện Môi trường và Tài nguyên",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea",
+          "Department of Environment and Energy, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea; School of Chemical & Environmental Engineering",
+          "Ecotoxicological Laboratory, Institute for Environment and Resources (IER), Viet Nam National University, Linh Trung Ward, Thu Duc City, Ho Chi Minh City, Viet"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f054596ba992",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405279560",
+        "institution_name": "Hebei Minzu Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Chemical Engineering, Hebei Minzu Normal University, Chengde, China",
+          "School of Semiconductor and Chemical Engineering, Clean Energy Research Center, Jeonbuk National University, Jeonju, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-182be8e0d200",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405287862",
+        "institution_name": "Shobhit University, Gangoh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Ulsan, Ulsan 680817, South Korea",
+          "School of Agriculture & Environmental Science, Shobhit University, Gangoh Campus Adarsh Institutional Area, Babu Vijendra Marg, Gangoh, Saharanpur, U.P., India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9a260036824",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I69072986",
+        "institution_name": "University of Mauritius",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "School of Civil and Environmental Engineering, Yonsei University, Seoul, South Korea",
+          "University of Mauritius Department of Chemical and Environmental Engineering, Reduit, Mauritius"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-366beedcc6c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I875646752",
+        "institution_name": "Damascus University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Korea\"",
+          "author country KR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Materials Rheology (LMR), Faculty of Science, Department of Chemistry, University of Damascus, Damascus, Syria",
+          "Plasticity Control and Mechanical Modeling Laboratory, School of Materials Science and Engineering, Yeungnam University, Gyeongsan 712-749, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd4dc421083f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 31,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-571bbb8c1776",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 23,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97236d404269",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 21,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-802de2e11aef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 20,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0496de27ac63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 20,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-901f4d6ebf9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I191972202",
+        "institution_name": "Amity University",
+        "works": 18,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1130cbc9502",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 14,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d40a515c3fac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 14,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b148b869003",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 13,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-197c6470ade3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 12,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a36a518f66ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 12,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0a40c7495d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c54a52be3ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54761b1683c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I308837",
+        "institution_name": "Suzhou University of Science and Technology",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b25458a07da6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210118442",
+        "institution_name": "Berlin Brandenburg Institute of Advanced Biodiversity Research",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0dfa9133b02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b584077e66d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I46247651",
+        "institution_name": "University of Manitoba",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-145f0894978b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I91712215",
+        "institution_name": "Saarland University",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79552af67e2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 11,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-953e88d160c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I119668213",
+        "institution_name": "Karunya University",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-753136fbec17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I131155284",
+        "institution_name": "Alagappa University",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8f44563d43a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a1b7c2f19da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4405270648",
+        "institution_name": "Collaborative Innovation Center for Water Treatment Technology and Materials",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d918833f7a15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9964a55b3b53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 10,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95699d886ccc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 9,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72b1933627ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I200606013",
+        "institution_name": "Daffodil International University",
+        "works": 8,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ad1fa2d7cb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4076070",
+        "institution_name": "Bharathidasan University",
+        "works": 8,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef6c41f2df85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I119311299",
+        "institution_name": "Kumaun University",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6ac3435a0eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fe90300137a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8725c2a5c3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21b6774f5d6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I168889406",
+        "institution_name": "Begum Rokeya University",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0ed12f55c94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I43879129",
+        "institution_name": "Government College University, Lahore",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1d1dd5d580e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46ff5a930c0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I66760702",
+        "institution_name": "Council of Scientific and Industrial Research",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3278db1a6f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I85145500",
+        "institution_name": "Indian Institute of Toxicology Research",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1a0f67755c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I859038795",
+        "institution_name": "Virginia Tech",
+        "works": 7,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b92abdb7f83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I105454292",
+        "institution_name": "Guru Gobind Singh Indraprastha University",
+        "works": 6,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41f3d48a77d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 6,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6189b6b0bc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 6,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92b267a62875",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 6,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c9655900f63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I32284924",
+        "institution_name": "Copperbelt University",
+        "works": 6,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4d6a5f0df5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I115228651",
+        "institution_name": "Agency for Science, Technology and Research",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97b1af79c488",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I130238516",
+        "institution_name": "University of Minnesota",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13c7486e2c29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I157349981",
+        "institution_name": "SUNY College of Environmental Science and Forestry",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f683b90640",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I170347488",
+        "institution_name": "National Environmental Engineering Research Institute",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bbd4639965c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210134189",
+        "institution_name": "Xiamen University Malaysia",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-549dec9afc9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-990f77ce0c70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4537092",
+        "institution_name": "Addis Ababa University",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-575f20701954",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I75390827",
+        "institution_name": "Beijing University of Chemical Technology",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6bfaab5aebc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I75421653",
+        "institution_name": "University of Missouri–Kansas City",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2d1609c51f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I875944469",
+        "institution_name": "Koneru Lakshmaiah Education Foundation",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-485e7501fdfb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I894293524",
+        "institution_name": "University of Chittagong",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f6f380ba41a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I90340485",
+        "institution_name": "Sher-e-Bangla Agricultural University",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e32fded62530",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 5,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-752c388db4ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I196829312",
+        "institution_name": "La Trobe University",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3aa1e5f9965",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I209803261",
+        "institution_name": "University of Nizwa",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c95d654f3e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15687c9b5c32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I343975184",
+        "institution_name": "Dawood University of Engineering and Technology",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-192eb20c3d76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8055b342b6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb347ce7cf18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I9073902",
+        "institution_name": "University of Chemistry and Technology, Prague",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c59a42cf363",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I92008406",
+        "institution_name": "University of Stavanger",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c18b72c24d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I98499257",
+        "institution_name": "Kalasalingam Academy of Research and Education",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e879a83c7bed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I99364266",
+        "institution_name": "Academy of Scientific and Innovative Research",
+        "works": 4,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b9839971426",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22f4ca4e2514",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I110166357",
+        "institution_name": "University of Delhi",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-540a80d4a79a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I111979921",
+        "institution_name": "Northwestern University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1d35ddd964a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I118692353",
+        "institution_name": "University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a473e3ef827",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f65e60e1cfd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I129708740",
+        "institution_name": "Fujian Medical University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d96bdbde52bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I138006243",
+        "institution_name": "University of Arizona",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-711e0fd8d705",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I143578492",
+        "institution_name": "Asia University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff28c249f713",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I181631907",
+        "institution_name": "University of Ibadan",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aeb2e3c3e06d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I185052938",
+        "institution_name": "Hemwati Nandan Bahuguna Garhwal University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8076650b6a92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I196486160",
+        "institution_name": "National Institute of Technology Agartala",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d08218db91c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I197842652",
+        "institution_name": "Hajee Mohammad Danesh Science and Technology University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-495886daee46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210087915",
+        "institution_name": "Massachusetts General Hospital",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b690451be8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4210155419",
+        "institution_name": "Center for Systems Biology",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cef85e7c1bd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I4387154592",
+        "institution_name": "St. Joseph’s College of Engineering",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d91f61303fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c24d26a21d16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-956d2143f2d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I75573869",
+        "institution_name": "Institute of Molecular and Cell Biology",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d610692ec08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I87780372",
+        "institution_name": "Chongqing Medical University",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9cfd0506e77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I902853133",
+        "institution_name": "University of Rajshahi",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c12eeec40de6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I94948490",
+        "institution_name": "B.S. Abdur Rahman Crescent Institute of Science & Technology",
+        "works": 3,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2953ee8bd29e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c10966b0cf32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I120089902",
+        "institution_name": "Ho Chi Minh City University of Transport",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ffb82c3b58a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e43c5ab7e31e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1283280774",
+        "institution_name": "Brigham and Women's Hospital",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e6d0ebc9ca8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1327163397",
+        "institution_name": "State University of New York",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4808f86c2506",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I132877587",
+        "institution_name": "Gopalganj Science and Technology University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fcd3631b789",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I133190216",
+        "institution_name": "Shahjalal University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7721701787ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I1340254884",
+        "institution_name": "Minnesota Pollution Control Agency",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad6fbb9a1cc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc905521e84e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5605915d5060",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I149213910",
+        "institution_name": "University of Antwerp",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49689f331ede",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I149744451",
+        "institution_name": "Valparaiso University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-731dccd12b99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e636b5430741",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I165682329",
+        "institution_name": "Guru Nanak Dev University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e6b6398ade9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I169333911",
+        "institution_name": "Gdańsk University of Technology",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e1d98f80936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I170558118",
+        "institution_name": "Sri Venkateswara University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-938197f94ca9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Korea?",
+      "evidence": {
+        "institution_id": "I172324550",
+        "institution_name": "Gomal University",
+        "works": 2,
+        "signals": [
+          "author country KR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c92f460267de",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I89004649",
+        "institution_name": "Korea Institute of Industrial Technology",
+        "works": 121
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0914df30ccb8",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210162961",
+        "institution_name": "Daegu-Gyeongbuk Medical Innovation Foundation",
+        "works": 22
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6b7ca4361b9",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210140519",
+        "institution_name": "Korean Association Of Science and Technology Studies",
+        "works": 11
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff189dbacabd",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I49946491",
+        "institution_name": "Hyundai Motors (South Korea)",
+        "works": 11
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5218ed12058",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405260881",
+        "institution_name": "Korea Water Resources Corporation (South Korea)",
+        "works": 10
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46ed5993e321",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210108406",
+        "institution_name": "Korea Testing Certification",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dc943a94219",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210110126",
+        "institution_name": "Intelligent Synthetic Biology Center",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3b1fadd0813",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1996126173",
+        "title": "Features of Foreign Marine Debris on the Dune Beach of U-i Island, Korea",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb62c208fef7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2047586018",
+        "title": "Effect of Various Forms of Floor System on Performance of Meat-type Duck and Environments of Duck House",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e29d59a15bb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2050170427",
+        "title": "Development of Analytical Method for Microplastics in Seawater",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a668f69a432f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2068089438",
+        "title": "Heavy metal exposure assessment of recycled plastic buckets",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bfc058ac798",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2073683320",
+        "title": "A Study on the Characteristics of Marine Debris in Coastline : Daekwang Beach In Imja Island, Jeollanam-Do, Korea",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f44d7bcaf502",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2471545473",
+        "title": "Environmental Impact Assessment on Dismantling·Crushing·Sorting Process for Recycling of Used Small Household Appliances",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2984738ec667",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2508347372",
+        "title": "Production of PBT(polybutylene terephthalate) Oligomer from Recycled PET(polyethylene terephthalate)",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c4a607f17db",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2980918143",
+        "title": "토의 . 토론 기법을 활용한 해양환경교육 프로그램이 초등학생의 환경소양 및 비판적 사고력에 미치는 영향",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca04410c7ef9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4391809575",
+        "title": "Transesterification of Bis 2-Hydroxyethyl Terephthalate for Production of Bis 4-Hydroxybutyl Terephthalate over Homogenous Catalysts",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f7af58a8f53",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402082998",
+        "title": "Quaternarized chitosan nanofiber and ZIF aerogel composites for synergetic CO2 cycloaddition catalysis",
+        "language": "vo"
+      },
+      "current_value": "language vo",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77a45e2446ee",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4408394615",
+        "title": "녹색 자기 정체성과 지속 가능한 소비 : F&B 산업에서 관리자의 시사점",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10017c7b87f6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416610294",
+        "title": "Heterogeneously Catalyzed Depolymerization of Polyurethane for the Efficient Recovery of Polyol and Dianiline",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5071d0cffd94",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7211894358",
+        "title": "Association of depressive symptom severity with food delivery use and plastic-use lifestyle habits among young adults",
+        "language": "ko"
+      },
+      "current_value": "language ko",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

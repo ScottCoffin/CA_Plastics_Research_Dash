@@ -16,8 +16,8 @@ assert.equal(byIso.size, regions.regions.length);
 assert.equal(byIso.get("KE").slug, "kenya");
 assert.equal(byIso.get("KE").name, "Kenya");
 assert.equal(byIso.get("NO").slug, "norway");
-assert.equal(byIso.has("US"), false, "California must not match the US country");
-assert.equal(byIso.has("DE"), false, "an unlisted country has no region");
+assert.equal(byIso.get("US")?.slug, "united-states", "the US country maps to its own region, never California");
+assert.equal(byIso.has("ZZ"), false, "an unlisted country has no region");
 assert.equal(byIso.get("CN").slug, "china");
 
 // An unknown schema or a missing list gives an empty index, so every country gets the rollout note.

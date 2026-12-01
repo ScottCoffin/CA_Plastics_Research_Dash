@@ -1,0 +1,615 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "panama",
+  "name": "Panama",
+  "iso": "PA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 31,
+    "first_year": 2003,
+    "last_complete_year": 2025,
+    "works_with_pmid": 12
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 13,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 23
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 1
+    },
+    {
+      "id": "T10324",
+      "name": "Microbial bioremediation and biosurfactants",
+      "count": 1
+    },
+    {
+      "id": "T10780",
+      "name": "Reliability and Maintenance Optimization",
+      "count": 1
+    },
+    {
+      "id": "T10825",
+      "name": "Plant Pathogens and Fungal Diseases",
+      "count": 1
+    },
+    {
+      "id": "T11228",
+      "name": "Bat Biology and Ecology Studies",
+      "count": 1
+    },
+    {
+      "id": "T12321",
+      "name": "Insect Pheromone Research and Control",
+      "count": 1
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 1
+    },
+    {
+      "id": "T13404",
+      "name": "Geological and Tectonic Studies in Latin America",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I86831216",
+      "name": "Universidad Tecnológica de Panamá",
+      "ror": "https://ror.org/030ve2c48",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I106845459",
+      "name": "Universidad de Panamá",
+      "ror": "https://ror.org/0070j0q91",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I128212801",
+      "name": "Smithsonian Tropical Research Institute",
+      "ror": "https://ror.org/035jbxr46",
+      "type": "facility",
+      "works": 5
+    },
+    {
+      "id": "I4405254062",
+      "name": "Centro de Investigaciones Históricas, Antropológicas y Culturales - AIP",
+      "ror": "https://ror.org/01c8th393",
+      "type": "facility",
+      "works": 3
+    },
+    {
+      "id": "I145845281",
+      "name": "Universidad Autónoma de Chiriquí",
+      "ror": "https://ror.org/05s3rh916",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210134317",
+      "name": "Secretaría Nacional de Ciencia, Tecnología e Innovación",
+      "ror": "https://ror.org/03gat5t60",
+      "type": "government",
+      "works": 2
+    },
+    {
+      "id": "I4405255814",
+      "name": "Coiba Scientific Station (Coiba AIP)",
+      "ror": "https://ror.org/03ev5xa26",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I121100312",
+      "name": "Instituto Conmemorativo Gorgas de Estudios de la Salud",
+      "ror": "https://ror.org/019ev8b82",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4210110457",
+      "name": "Universidad Especializada de las Américas",
+      "ror": "https://ror.org/01z110311",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210148852",
+      "name": "Instituto de Investigaciones Científicas y Servicios de Alta Tecnología",
+      "ror": "https://ror.org/04ngphv84",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4387155933",
+      "name": "Instituto de Innovación Agropecuaria de Panamá",
+      "ror": "https://ror.org/04jc9bc30",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5067241565",
+      "name": "Denise Delvalle-Borrero",
+      "works": 5
+    },
+    {
+      "id": "A5014928321",
+      "name": "Jafet Cárdenas-Escudero",
+      "works": 4
+    },
+    {
+      "id": "A5114566117",
+      "name": "Lourdes Arjona",
+      "works": 3
+    },
+    {
+      "id": "A5138922608",
+      "name": "Juan Guillermo Martín",
+      "works": 2
+    },
+    {
+      "id": "A5006752875",
+      "name": "José Fábrega",
+      "works": 1
+    },
+    {
+      "id": "A5007335974",
+      "name": "Aurelio Boya",
+      "works": 1
+    },
+    {
+      "id": "A5007349740",
+      "name": "Vidal Antonio Aguilera Cogley",
+      "works": 1
+    },
+    {
+      "id": "A5012853104",
+      "name": "M. González Jaén",
+      "works": 1
+    },
+    {
+      "id": "A5014076578",
+      "name": "Juan Guillermo Martín",
+      "works": 1
+    },
+    {
+      "id": "A5015311856",
+      "name": "Arthur M. James",
+      "works": 1
+    },
+    {
+      "id": "A5015916131",
+      "name": "Tina A. Hofmann",
+      "works": 1
+    },
+    {
+      "id": "A5017902953",
+      "name": "Aydeé Cornejo",
+      "works": 1
+    },
+    {
+      "id": "A5019163986",
+      "name": "Alex Ríos-Moreno",
+      "works": 1
+    },
+    {
+      "id": "A5019269596",
+      "name": "Dineilys Aparicio",
+      "works": 1
+    },
+    {
+      "id": "A5020643120",
+      "name": "Luis Carlos Mejía",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 15
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 13
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 9
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 7
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 4
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 4
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 4
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 3
+    },
+    {
+      "iso": "MA",
+      "name": "Morocco",
+      "works": 3
+    },
+    {
+      "iso": "AR",
+      "name": "Argentina",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Panama.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Panama.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Panama.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Panama.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Panama beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Panama.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Panama can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

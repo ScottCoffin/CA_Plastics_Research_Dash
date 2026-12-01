@@ -1,0 +1,461 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:30:49Z",
+  "region": "senegal",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-6016ad5dcd65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Gaston Berger University , Saint-Louis , Senegal",
+          "IRD - Institut de Recherche pour le Développement (Siège Le Sextant 44, bd de Dunkerque CS 90009 13572 Marseille cedex 02 - France)",
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19ede42206f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210162872",
+        "institution_name": "Laboratoire des Sciences de l'Environnement Marin",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "IRD - Institut de Recherche pour le Développement (Siège Le Sextant 44, bd de Dunkerque CS 90009 13572 Marseille cedex 02 - France)",
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal",
+          "ISRA - Institut Sénégalais de Recherches Agricoles [Dakar] (Rte des hydrocarbures, Dakar - Senegal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbe5dd712baa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Institut Pasteur de Dakar (B.P. 220 Dakar - Senegal)",
+          "MIVEGEC - Maladies infectieuses et vecteurs : écologie, génétique, évolution et contrôle (911 Avenue Agropolis BP 64501 34394 Montpellier cedex 5 - France)",
+          "MIVEGEC, Univ. Montpellier, CNRS, IRD, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-933384855f3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "IFREMER, RMPF, Tahiti, Polynésie Française,",
+          "IRD - Institut de Recherche pour le Développement (Siège Le Sextant 44, bd de Dunkerque CS 90009 13572 Marseille cedex 02 - France)",
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d68c4c026976",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210087127",
+        "institution_name": "Maladies Infectieuses et Vecteurs: Écologie, Génétique, Évolution et Contrôle",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Institut Pasteur de Dakar (B.P. 220 Dakar - Senegal)",
+          "MIVEGEC - Maladies infectieuses et vecteurs : écologie, génétique, évolution et contrôle (911 Avenue Agropolis BP 64501 34394 Montpellier cedex 5 - France)",
+          "MIVEGEC, Univ. Montpellier, CNRS, IRD, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ae120b016c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210157108",
+        "institution_name": "Institut Universitaire Européen de la Mer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "IRD - Institut de Recherche pour le Développement (Siège Le Sextant 44, bd de Dunkerque CS 90009 13572 Marseille cedex 02 - France)",
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal",
+          "ISRA - Institut Sénégalais de Recherches Agricoles [Dakar] (Rte des hydrocarbures, Dakar - Senegal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8947fa592b86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I187272911",
+        "institution_name": "Wetlands International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\""
+        ],
+        "affiliation_examples": [
+          "Wetlands International Africa, Rue 111, Dakar, Senegal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f760aaf8398",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I2802204017",
+        "institution_name": "Université de Bretagne Sud",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "Laboratoire de Toxicologie et d’hydrologie, Université Cheikh Anta Diop de Dakar, UCAD, BP 5246, Dakar-Fann, Senegal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bc2caae665c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Gaston Berger University , Saint-Louis , Senegal",
+          "UGB - Université Gaston Berger de Saint-Louis Sénégal (Route de Ngallèle, B.P. 234 Saint-Louis - Senegal)",
+          "UMI 209 UMMISCO , Sorbonne University IRD"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba8526190ec6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Institut Pasteur de Dakar (B.P. 220 Dakar - Senegal)",
+          "MIVEGEC - Maladies infectieuses et vecteurs : écologie, génétique, évolution et contrôle (911 Avenue Agropolis BP 64501 34394 Montpellier cedex 5 - France)",
+          "MIVEGEC, Univ. Montpellier, CNRS, IRD, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10cbdc92cb8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210090230",
+        "institution_name": "Laboratoire de Biotechnologie et Chimie Marines",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "IRD, Univ Brest, CNRS, Ifremer, Lemar, SRFC, CSRP, BP1386, Dakar, Senegal",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "Laboratoire de Toxicologie et d’hydrologie, Université Cheikh Anta Diop de Dakar, UCAD, BP 5246, Dakar-Fann, Senegal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-534a912b5c41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210153851",
+        "institution_name": "Unité de Modélisation Mathématique et Informatique des Systèmes Complexes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Gaston Berger University , Saint-Louis , Senegal",
+          "UGB - Université Gaston Berger de Saint-Louis Sénégal (Route de Ngallèle, B.P. 234 Saint-Louis - Senegal)",
+          "UMI 209 UMMISCO , Sorbonne University IRD"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c287f9a2ee5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I63341726",
+        "institution_name": "Université du Québec à Trois-Rivières",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Senegal\"",
+          "author country SN"
+        ],
+        "affiliation_examples": [
+          "Département Physique Appliquée, UFR SAT, Université Gaston Berger, Saint, BP 234, Saint-Louis, Senegal",
+          "Innovation Institute on Ecomaterials, Ecoproducts and Ecoenergies Based on Biomass (I2E3), Université du Québec à Trois-Rivières, 3351 Boulevard des Forges, Tro"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33bd26d6decd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I1306264927",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country SN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f3deebe8bf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "author country SN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7e780822d1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210091584",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country SN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14591b70dc08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country SN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65c7ce99c9f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Senegal?",
+      "evidence": {
+        "institution_id": "I4210134548",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country SN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61c4434d0095",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2227837343",
+        "title": "Gestion des déchets biomédicaux au sein de cinq structures hospitalières de Dakar, Sénégal",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

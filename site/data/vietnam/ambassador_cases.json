@@ -1,0 +1,2273 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:15:27Z",
+  "region": "vietnam",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 90,
+    "institution_type": 0,
+    "local_language_relevance": 8,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 90,
+    "institution_type": 0,
+    "local_language_relevance": 8,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-73a2d8bcb93a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 42,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "1-Institute of Science and Technology for Energy and Environment, VAST, Hanoi, Vietnam; 2-PhyMedExp UMR 9214, Univ Montpellier, Inserm U1046, CNRS, Montpellier,",
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Universite de Toulon, CNRS/IRD, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64b366633c16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "CNRS/IRD , France",
+          "Faculty of Geology and Petroleum Engineering, Ho Chi Minh City University of Technology (HCMUT), Ho Chi Minh City, Vietnam",
+          "Faculty of Water Resources, Hanoi University of Natural Resources and Environment, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86210aa824f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Universite de Toulon, CNRS/IRD, Marseille, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Université de Toulon, CNRS/IRD, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c0d99fa239c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Marseille, Universit e de Toulon, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Universite de Toulon, CNRS/IRD, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9178ff0b30e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4387154394",
+        "institution_name": "National Kaohsiung University of Science and Technology",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Shipping & Transportation Management, National Kaohsiung University of Science and Technology, 142, Hai Jhuan Rd, Nanzih District, Kaohsiung Count",
+          "Faculty of Economics‑Management, Dong Nai Technology University, Dong Nai Province, Vietnam",
+          "Faculty of Environment and Natural Resources, Nong Lam University of Ho Chi Minh City, Hamlet 6, Linh Trung Ward, Thu Duc City, Ho Chi Minh City, 700000, Vietna"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6e47b5196e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I28615091",
+        "institution_name": "Kyonggi University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, 16227, South Korea",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, Republic of Korea",
+          "Department of Civil and Energy System Engineering, Kyonggi University, Suwon, 16227, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ae706f2cc2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210155331",
+        "institution_name": "Institut Méditerranéen d’Océanologie",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Marseille, Universit e de Toulon, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Universite de Toulon, CNRS/IRD, Marseille, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Université de Toulon, CNRS/IRD, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44c10ea25607",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I143002897",
+        "institution_name": "Université de Toulon",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Universite de Toulon, CNRS/IRD, Marseille, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Université de Toulon, CNRS/IRD, Marseille, France",
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (MIO), Marseille, Universite de Toulon, CNRS /IRD, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-087953e28529",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Central Institute for Natural Resources and Environmental Studies, Vietnam National University, Hanoi, 100000, Vietnam",
+          "Faculty of Engineering and IT, University of Technology Sydney (UTS), Sydney, NSW 2007, Australia",
+          "Faculty of Engineering and IT, University of Technology Sydney (UTS), Sydney, NSW, 2007, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-259914a1c8d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, National University of Singapore, Singapore",
+          "NUS Environmental Research Institute, National University of Singapore, 5A Engineering Drive 1, 117411, Singapore; Department of Environmental Engineering, Facu",
+          "University of Cuu Long, Vinh Long, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f60db180cf4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "School of Communication and Design, Royal Melbourne Institute of Technology University Vietnam, Ho Chi Minh 700000, Vietnam",
+          "School of Communication and Design, Royal Melbourne Institute of Technology University Vietnam, RMIT, Ho Chi Minh City, Vietnam",
+          "The Business School, RMIT University, Saigon South Campus, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fb48470163c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077, India",
+          "Department of Energy and Environmental Engineering, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, C",
+          "Facultad de Arquitectura y Urbanismo, Universidad UTE, Calle Rumipamba S/N y Bourgeois, 170147, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52a332c26ee1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210149923",
+        "institution_name": "Severtsov Institute of Ecology and Evolution",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Institute of Ecology and Evolution of RAS -IEE RAS E m Pavlov Institute of Ecology and Evolution of RAS -IEE RAS Dien Tran Duc Coastal Branch of Joint Vietnam-R",
+          "Joint Russian‑Vietnamese Tropical Research and Technological Center, Ho Chi Minh, Vietnam",
+          "Joint Russian–Vietnamese Tropical Research and Technological Center, Severtsov Institute of Ecology and Evolution, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc217b2b0e03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I78650965",
+        "institution_name": "Technische Universität Dresden",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "1Faculty of Chemical Engineering , Industrial University of Ho Chi Minh City , Vietnam",
+          "Center for Advancing Electronics Dresden (CFAED) and Faculty of Chemistry and Food Chemistry, Technische Universität Dresden, Dresden01062, Germany",
+          "Department of Polymer and Composite Materials, University of Science, Vietnam National University, Ho Chi Minh City700000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-331279b62650",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Central Institute for Natural Resources and Environmental Studies (CRES), Vietnam National University (VNU), Ha Noi, Vietnam",
+          "Central Institute for Natural Resources and Environmental Studies, Vietnam National University, Ha Noi, Vietnam",
+          "Coastal Oceanography and Climate Change Research Center (COCC), Prince of Songkla University (PSU), Hat Yai, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87057aa97a4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I43545212",
+        "institution_name": "Ehime University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, 790-8577, Japan",
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, Ehime 790-8577, Japan",
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, Ehime 790-8577, Japan; Key Laboratory of Analytical Technology for"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0fbcf4b6c58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I899635006",
+        "institution_name": "Université Grenoble Alpes",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix-Marseille Univ., Mediterranean Institute of Oceanography (M I O), Université de Toulon, CNRS/IRD, Marseille, France",
+          "CARE - Centre Asiatique de Recherche sur l'Eau (268 Ly Thuong Kiet Street, District 10, Ho Chi Minh City - Vietnam)",
+          "CARE, Ho Chi Minh City University of Technology, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48f9299d4214",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Griffith University, Queensland, Australia",
+          "Institute for Tourism Development Research, Hanoi, Vietnam",
+          "Institute of Strategy and Policy on Natural Resources and Environment, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b20c3c69f25d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Sciences, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam",
+          "School of Chemical Engineering, Universiti Sains Malaysia, Engineering Campus, 14300 Nibong Tebal, Penang Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cbaf8fb36a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management and Technology, Institute of Life Sciences, Vietnam Academy of Science and Technology, 85 Tran Quoc Toan, Dist. 3, Ho Chi",
+          "Department of Environmental Management and Technology, Institute of Life Sciences, Vietnam Academy of Science and Technology, 85 Tran Quoc Toan, Dist.3, Ho Chi",
+          "LL.M Globalisation and Law, Faculty of Law, Maastricht University, Maastricht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f1501a5fea7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210126119",
+        "institution_name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "CARE - Centre Asiatique de Recherche sur l'Eau (268 Ly Thuong Kiet Street, District 10, Ho Chi Minh City - Vietnam)",
+          "LEESU - Laboratoire Eau Environnement et Systèmes Urbains (6-8 avenue Blaise Pascal, Cité Descartes, Champs sur Marne77 455 Marne-La-Vallée Cedex 2 - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbf90b2f34a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I106785703",
+        "institution_name": "Institut polytechnique de Grenoble",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "CARE, Ho Chi Minh City University of Technology, Ho Chi Minh City, Vietnam",
+          "CNRS, IRD, Grenoble INP, IGE, University of Grenoble Alpes, Saint-Martin-d’Hères, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8813cc6f8d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I1313323035",
+        "institution_name": "Russian Academy of Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Joint Russian‑Vietnamese Tropical Research and Technological Center, Ho Chi Minh, Vietnam",
+          "Joint Russian–Vietnamese Tropical Research and Technological Center, Severtsov Institute of Ecology and Evolution, Ho Chi Minh City, Vietnam",
+          "Kovalevsky Federal Research Center, Russian Academy of Sciences, pr. Nakhimova 2, 299011, Sevastopol, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8fbcf4df75b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I33096239",
+        "institution_name": "National Dong Hwa University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien 97401, Taiwa",
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien, Taiwan",
+          "Faculty of Natural Resources & Environment, Dong Nai Campus, Vietnam National University of Forestry, Bien Hoa 810000, Dong Nai, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5841d4c9837",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210121220",
+        "institution_name": "Institut des Géosciences de l'Environnement",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "CARE - Centre Asiatique de Recherche sur l'Eau (268 Ly Thuong Kiet Street, District 10, Ho Chi Minh City - Vietnam)",
+          "CARE, Ho Chi Minh City University of Technology, Ho Chi Minh City, Vietnam",
+          "CNRS, IRD, Grenoble INP, IGE, University of Grenoble Alpes, Saint-Martin-d’Hères, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c0f3534c391",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405286249",
+        "institution_name": "Center for Marine Environmental Studies, Ehime University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, 790-8577, Japan",
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, Ehime 790-8577, Japan",
+          "Center for Marine Environmental Studies (CMES), Ehime University, 2-5 Bunkyo-cho, Matsuyama, Ehime 790-8577, Japan; Key Laboratory of Analytical Technology for"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13cb314040b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Food Technology, Nha Trang University, Nha Trang, Vietnam",
+          "School of Environmental and Life Sciences, The University of Newcastle, Ourimbah, New South Wales, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-661ba42f76e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "LL.M International Business Law, Newcastle Law School, Newcastle University, Newcastle Upon Tyne, UK",
+          "The Business School, RMIT University Vietnam, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51ccb805fd53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I97188460",
+        "institution_name": "Nantes Université",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacy, Centre for Drug Research and Technology Transfer , 4th floor, Fushico Building , PhuTho College of Medicine and Pharmacy , 2201 Hung Vuo",
+          "Institut des Substances et Organismes de la Mer, Nantes Université, ISOMer , UR 2160, F-44000 Nantes , France",
+          "Laboratoire Mer, Molécules, Santé (MMS, EA 2160), Université Catholique de l'Ouest, F-49000, Angers, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b8a6e8bf549",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I118347636",
+        "institution_name": "Australian National University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "a Department of Chemical Engineering, Hanoi University of Mining and Geology, 18 Pho Vien, Duc Thang, Bac Tu Liem, Hanoi, Vietnam",
+          "b Research School of Chemistry, The Australian National University, Canberra, ACT 2601, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d12757af4e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I118373667",
+        "institution_name": "Seoul National University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering Seoul National University of Science and Technology Seoul 01811 Republic of Korea",
+          "Department of Environmental Engineering, Seoul National University of Science & Technology, 232 Gongneung-to, Nowon-gu, Seoul, 01811, South Korea",
+          "Environmental Chemistry and Ecotoxicology Lab Phenikaa University Yen Nghia Ha Dong Hanoi 12116 Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9597626d7f6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "School of Agriculture and Natural Resources, Vinh University, 182 Le Duan, Truong Vinh, Nghe An Province, Vietnam",
+          "Sydney Institute of Agriculture & School of Life & Environmental Sciences, The University of Sydney, NSW 2006, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50eb7a06236c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "School of Biotechnology, International University - Vietnam National University HCMC, Viet Nam",
+          "School of Chemical Engineering, The University of Queensland, Brisbane, QLD 4072, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67e5e0dc4fe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I185523456",
+        "institution_name": "University of Southern Queensland",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environment and Chemical Engineering, Duy Tan University, Da Nang, 550000, Vietnam",
+          "Institute of Research and Development, Duy Tan University, Da Nang, 550000, Vietnam",
+          "School of Civil Engineering and Surveying, Faculty of Health, Engineering and Sciences, University of Southern Queensland, West Street, Toowoomba, QLD, 4350, Au"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50ae5decc404",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "1-Institute of Science and Technology for Energy and Environment, VAST, Hanoi, Vietnam; 2-PhyMedExp UMR 9214, Univ Montpellier, Inserm U1046, CNRS, Montpellier,",
+          "LMGC - Laboratoire de Mécanique et Génie Civil (CC 048 Place Eugène Bataillon, 34095 MONTPELLIER CEDEX 5 - France)",
+          "LMGC, UMR 5508 CNRS, Université de Montpellier, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-329ce827a1ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210095273",
+        "institution_name": "Institut des Textes et Manuscrits Modernes",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f455243bd102",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4392021232",
+        "institution_name": "Institut Des Substances et Organismes de la Mer",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacy, Centre for Drug Research and Technology Transfer , 4th floor, Fushico Building , PhuTho College of Medicine and Pharmacy , 2201 Hung Vuo",
+          "Institut des Substances et Organismes de la Mer, Nantes Université, ISOMer , UR 2160, F-44000 Nantes , France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e2d02fb65d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae735c46b3fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "HCMUT - Ho Chi Minh City University of Technology [Vietnam National University, HCM] (Ho Chi Minh City University Of Technology - 268 Ly Thuong Kiet Street, Dis",
+          "École Polytechnique de Montréal, Montréal, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5dd9553cbc52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I78037679",
+        "institution_name": "UiT The Arctic University of Norway",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Nha Trang University, Nha Trang, Vietnam",
+          "Norwegian College of Fishery Science, UiT The Arctic University of Norway, Tromsø, Norway",
+          "UiT The Arctic University of Norway, Tromsø, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-127e4785cb3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, James Cook University, Townsville, QLD, Australia",
+          "Faculty of Environment and Labour Safety, Ton Duc Thang University, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-021afd37d54b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Water-Atmosphere-Environmen, Institute of Waste Managementt, University of Natural Resources and Life Sciences, Muthgasse 107, 1190, Vienna, Austr",
+          "Vietnam Cleaner Production Centre, Rm. No. 228B, Ta Quang Buu E-Library, Hanoi University of Science and Technology, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-adb80654d049",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Business Administration, Industrial University of Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam",
+          "Faculty of Business Administration, Industrial University of Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+          "Faculty of Industrial Management, Universiti Malaysia Pahang Al-Sultan Abdullah, Gambang 26300, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6ab4e9d487f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I1334329717",
+        "institution_name": "World Bank",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Environment, Natural Resources and Blue Economy, The World Bank, 63 Ly Thai To, Hanoi City 10000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1e95d5bede2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I133738476",
+        "institution_name": "University of Massachusetts Lowell",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, The University of Da Nang − University of Science and Technology, Da Nang 55608, Vietnam",
+          "Mechanical Engineering Department, University of Massachusetts Lowell, One University Avenue, Lowell, Massachusetts 01854-5043, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-443a6f307412",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I143578492",
+        "institution_name": "Asia University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Business Administration, College of Management, Asia University, Taichung, Taiwan",
+          "Foreign Trade University, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45e548e81982",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "1-Institute of Science and Technology for Energy and Environment, VAST, Hanoi, Vietnam; 2-PhyMedExp UMR 9214, Univ Montpellier, Inserm U1046, CNRS, Montpellier,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa1d01b7076e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I201537933",
+        "institution_name": "Tohoku University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Thuyloi University, Hanoi, Vietnam",
+          "Graduate School of Environmental Studies, Tohoku University, Sendai, Miyagi, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff6fefe4f7b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I36234482",
+        "institution_name": "University of Bristol",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Hanoi University of Mining and Geology, 18 Pho Vien, Duc Thang, Bac Tu Liem, Hanoi, Vietnam",
+          "School of Chemistry, University of Bristol, Bristol BS8 1TS, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f59dae5fe5ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210112630",
+        "institution_name": "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, LCE, Laboratoire Chimie Environnement, FR ECCOREV, ITEM, OCEAN, Aix-en-Provence, France; Department of Water-Environment-Oceanography,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03866511b3fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210132551",
+        "institution_name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Joint Russian–Vietnamese Tropical Research and Technological Center, Severtsov Institute of Ecology and Evolution, Ho Chi Minh City, Vietnam",
+          "Kovalevsky Institute of Biology of the Southern Seas, Russian Academy Sciences, Sevastopol, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efee6a921196",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210158014",
+        "institution_name": "Ministry of Natural Resources and Environment",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Bảo tồn Thiên nhiên tại Việt Nam",
+          "Vietnam Institute of Seas and Islands (VISI), Ministry of Natural Resources and Environment (MONRE);",
+          "Vietnam Institute of Seas and Islands, Ministry of Natural Resources and Environment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d73a1a79eaf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I58716616",
+        "institution_name": "Korea Institute of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Center for Water Cycle Research, Korea Institute of Science and Technology, Seoul 02792, Republic of Korea",
+          "Center for Water Cycle Research, Korea Institute of Science and Technology, Seoul 02792, Republic of Korea; Faculty of Environment and Labour Safety, Ton Duc Th",
+          "Faculty of Environment and Labour Safety, Ton Duc Thang University, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-715d608aab0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I1293719834",
+        "institution_name": "Ministry of Natural Resources and Environment",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Bảo tồn Thiên nhiên tại Việt Nam",
+          "Vietnam Institute of Seas and Islands (VISI), Ministry of Natural Resources and Environment (MONRE);"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9108a197b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I130438778",
+        "institution_name": "Memorial University of Newfoundland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Fisheries and Marine Institute, Memorial University of Newfoundland, St. John’s, Newfoundland and Labrador, Canada;",
+          "Nha Trang University, Nha Trang, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15ae1f4b7257",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I1319689352",
+        "institution_name": "Fisheries and Oceans Canada",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Marine Resource Economics and Management, Nha Trang University, 2 Nguyen Dinh Chieu, Nha Trang City, Vietnam",
+          "Science Branch, Fisheries and Oceans Canada, St. John's, NL A1C 5X1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44de61da1ca0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I149672521",
+        "institution_name": "Federation University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environment and Labour Safety, Ton Duc Thang University, No. 19 Nguyen Huu Tho Street, Tan Hung Ward, Ho Chi Minh City 700000, Vietnam",
+          "Institute of Innovation, Science and Sustainability, Federation University Australia, Ballarat, VIC 3350, Australia",
+          "Laboratory of Sustainable Development in Natural Resources and Environment, Institute for Advanced Study in Technology, Ton Duc Thang University, No. 19 Nguyen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65f04f020a8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I157674565",
+        "institution_name": "University of Liège",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, School of Biotechnology, International University, Quarter 6, Linh Trung Ward, Thu Duc City, Ho Chi Minh City 700000, Vietnam",
+          "Laboratory of Biomass and Green Technologies, University of Liege, Gembloux 2 B-5030, Belgium",
+          "Vietnam National University, Ho Chi Minh City 700000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-561e13c851c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I196137440",
+        "institution_name": "International University of Japan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Banking University HCM Ho Chi Minh city Vietnam, International University of Japan, Niigata, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56fb000a9d9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I22265921",
+        "institution_name": "National Central University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Graduate Institute of Applied Geology, National Central University, Taiwan",
+          "Key Laboratory of Geoenvironment and Climate change Response, University of Science, Vietnam National University, Hanoi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a013bcebdb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I32699454",
+        "institution_name": "Joint Institute for Nuclear Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47be0c79b12b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I32956416",
+        "institution_name": "Université catholique de l'ouest",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire Mer, Molécules, Santé (MMS, EA 2160), Université Catholique de l'Ouest, F-49000, Angers, France",
+          "Laboratoire de Mer, Molécules, Santé (MMS, EA 2160), Université de Nantes, F-44322, Nantes, France",
+          "PhuTho College of Pharmacy, Viettri City PhuTho Province, 290000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d235ebde5c1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I34352273",
+        "institution_name": "Maastricht University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "LL.M Globalisation and Law, Faculty of Law, Maastricht University, Maastricht, The Netherlands",
+          "LL.M, Master of Laws in International and European Law: International and National Legal Orders, Ghent University, Ghent, Belgium",
+          "The School of Law, University of Economics Ho Chi Minh City (UEH), Ho Chi Minh, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aef5cae616c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210086516",
+        "institution_name": "Physiologie et Médecine Expérimentale du Coeur et des Muscles",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "1-Institute of Science and Technology for Energy and Environment, VAST, Hanoi, Vietnam; 2-PhyMedExp UMR 9214, Univ Montpellier, Inserm U1046, CNRS, Montpellier,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de60c1b05d9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077, India",
+          "Facultad de Arquitectura y Urbanismo, Universidad UTE, Calle Rumipamba S/N y Bourgeois, 170147, Quito, Ecuador",
+          "Institute of Research and Development, Duy Tan University, Da Nang, 550000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-145500f80557",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210092312",
+        "institution_name": "Horia Hulubei National Institute for R and D in Physics and Nuclear Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66e157887ee4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210115072",
+        "institution_name": "Laboratoire de Mécanique et Génie Civil",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "LMGC - Laboratoire de Mécanique et Génie Civil (CC 048 Place Eugène Bataillon, 34095 MONTPELLIER CEDEX 5 - France)",
+          "LMGC, UMR 5508 CNRS, Université de Montpellier, Montpellier, France",
+          "PMMD - Physique et Mécanique des Milieux Divisés (France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8864be4e3a4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210146542",
+        "institution_name": "Department of Marine and Coastal Resources",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Central Institute for Natural Resources and Environmental Studies (CRES), Vietnam National University (VNU), Ha Noi, Vietnam",
+          "Coastal Oceanography and Climate Change Research Center (COCC), Prince of Songkla University (PSU), Hat Yai, Songkhla 90110, Thailand",
+          "Department of Marine and Coastal Resources, Songkhla 90100, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4079915e1ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405260337",
+        "institution_name": "Université de Nantes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire Mer, Molécules, Santé (MMS, EA 2160), Université Catholique de l'Ouest, F-49000, Angers, France",
+          "Laboratoire de Mer, Molécules, Santé (MMS, EA 2160), Université de Nantes, F-44322, Nantes, France",
+          "PhuTho College of Pharmacy, Viettri City PhuTho Province, 290000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5e1757cf572",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405266956",
+        "institution_name": "Center for Advancing Electronics Dresden",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Center for Advancing Electronics Dresden (CFAED) and Faculty of Chemistry and Food Chemistry, Technische Universität Dresden, Dresden01062, Germany",
+          "Department of Polymer and Composite Materials, University of Science, Vietnam National University, Ho Chi Minh City700000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72bdb3455ea4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405278299",
+        "institution_name": "NUS Environmental Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, 5A Engineering Drive 1, 117411, Singapore; Department of Environmental Engineering, Facu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e08b6ed9ec0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4405288268",
+        "institution_name": "Fisheries and Marine Institute of Memorial University of Newfoundland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Fisheries and Marine Institute, Memorial University of Newfoundland, St. John’s, Newfoundland and Labrador, Canada;",
+          "Nha Trang University, Nha Trang, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5d393d56383",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I57093077",
+        "institution_name": "Swinburne University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Center for Materials Innovation and Technology and College of Engineering and Computer Science VinUniversity Hanoi Vietnam",
+          "School of Science, Engineering and Emerging Technologies Swinburne University of Technology Melbourne Victoria Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19f462823b67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I872614749",
+        "institution_name": "Unitec Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Vietnam\"",
+          "author country VN"
+        ],
+        "affiliation_examples": [
+          "Unitec Institute of Technology, New Zealand",
+          "VNU University of Economics and Business, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-937381fe2501",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I28777354",
+        "institution_name": "Sejong University",
+        "works": 6,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c029a0416469",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 5,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bb8515c7964",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 4,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-497b9691208c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 3,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33fef61ec555",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I134560555",
+        "institution_name": "Université Toulouse III - Paul Sabatier",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4324a51da53f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4143c772e3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I22248866",
+        "institution_name": "AgroParisTech",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f646bf3012",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I3019092743",
+        "institution_name": "University of Agriculture in Krakow",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5489465422b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5408c0d4169b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 2,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9a8c65eaf5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I119060216",
+        "institution_name": "Hankyong National University",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c80f950b3f29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I4575257",
+        "institution_name": "Hanyang University",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd8af4f75216",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I51226738",
+        "institution_name": "Dong-A University",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-873b7eff61a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I72816309",
+        "institution_name": "Drexel University",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-030be1edf011",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I83202590",
+        "institution_name": "Jeju National University",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc54ad8df18d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Vietnam?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 1,
+        "signals": [
+          "author country VN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-863e01c71209",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2724440425",
+        "title": "Nghiên cứu tận dụng rác thải nhựa gia công bê tông làm vật liệu xây dựng",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b9be66d65e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3082656758",
+        "title": "Nghiên cứu phương pháp xác định hạt vi nhựa trong môi trường trầm tích bãi triều ven biển, áp dụng thử nghiệm tại xã Đa Lộc, huyện Hậu Lộc, tỉnh Thanh Hóa",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18b3e452be16",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3117379991",
+        "title": "Đặc điểm thành phần và phân bố hạt vi nhựa trong môi trường trầm tích tầng mặt khu vực vịnh Tiên Yên",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6120a7ac259",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4387055365",
+        "title": "Đánh giá rác thải nhựa, vi nhựa trong nước thải từ cộng đồng dân cư xả thải vào các sông Sài Gòn - Đồng Nai, đề xuất giải pháp xử lý đảm bảo mục tiêu phát triển bền vững",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef12d1c37023",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7160757028",
+        "title": "NGHIÊN CỨU MÔ PHỎNG LAN TRUYỀN RÁC THẢI NHỰA KHU VỰC VEN BIỂN ĐỒ SƠN – HẢI PHÒNG BẰNG MÔ HÌNH SỐ",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9385991687f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216953995",
+        "title": "HOÀN THIỆN PHÁP LUẬT VỀ PHÒNG NGỪA Ô NHIỄM BIỂN DO RÁC THẢI NHỰA Ở VIỆT NAM",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3391ef6a4a9f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217891013",
+        "title": "BƯỚC ĐẦU NGHIÊN CỨU KHẢO SÁT HIỆN TRẠNG VÀ ĐÁNH GIÁ TÁC ĐỘNG CỦA VI NHỰA TRONG TRẦM TÍCH VEN BIỂN ĐẾN MÔI TRƯỜNG VÀ HỆ SINH THÁI VÙNG VEN BIỂN CÁT BÀ",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42d7499dbc0e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7236224668",
+        "title": "Assessment of the status of microplastic distribution in surface water and water column in the dry season at the Cai river estuary (Khanh Hoa)",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "somalia",
+  "name": "Somalia",
+  "iso": "SO",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 11,
+    "first_year": 2022,
+    "last_complete_year": 2025,
+    "works_with_pmid": 3
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 4,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 4
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 2
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 1
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 1
+    },
+    {
+      "id": "T13756",
+      "name": "International Environmental Law and Policies",
+      "count": 1
+    },
+    {
+      "id": "T13793",
+      "name": "Environmental and Analytical Chemistry Studies",
+      "count": 1
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I2801301251",
+      "name": "Somali National University",
+      "ror": "https://ror.org/03f3jde70",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210110361",
+      "name": "Mogadishu University",
+      "ror": "https://ror.org/025zbpk71",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I246527472",
+      "name": "University of Hargeisa",
+      "ror": "https://ror.org/023tegq12",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210097056",
+      "name": "Horseed International University",
+      "ror": "https://ror.org/00zpwvr27",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210127735",
+      "name": "SIMAD University",
+      "ror": "https://ror.org/03dynh639",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210140896",
+      "name": "Abrar University",
+      "ror": "https://ror.org/0419b0d30",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4387154936",
+      "name": "Salaam University",
+      "ror": "https://ror.org/05g7ez988",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405266575",
+      "name": "Abrar Research and Training Centre (ARACHTI)",
+      "ror": "https://ror.org/03z7ybj77",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405270951",
+      "name": "Mogadishu Institute of Health",
+      "ror": "https://ror.org/01kn4yr12",
+      "type": "nonprofit",
+      "works": 1
+    },
+    {
+      "id": "I4405276881",
+      "name": "Red Sea University",
+      "ror": "https://ror.org/00mppg773",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5012949009",
+      "name": "Aamir Muse Osman",
+      "works": 1
+    },
+    {
+      "id": "A5018195198",
+      "name": "Ahmed Madey Mohamoud",
+      "works": 1
+    },
+    {
+      "id": "A5023868244",
+      "name": "Yasin Hussein Sh Hassan",
+      "works": 1
+    },
+    {
+      "id": "A5034506059",
+      "name": "Sharmaarke Abdi Musse",
+      "works": 1
+    },
+    {
+      "id": "A5035240920",
+      "name": "Mohamed Ahmed Jimale",
+      "works": 1
+    },
+    {
+      "id": "A5057307275",
+      "name": "Mohamed A. Shair",
+      "works": 1
+    },
+    {
+      "id": "A5075419680",
+      "name": "Ahmed A. Hassan‐Kadle",
+      "works": 1
+    },
+    {
+      "id": "A5092116831",
+      "name": "Jeilani BusuriMio",
+      "works": 1
+    },
+    {
+      "id": "A5102806767",
+      "name": "Abdulkarim A. Yusuf",
+      "works": 1
+    },
+    {
+      "id": "A5104244939",
+      "name": "Abdisatar A. Ibrahim",
+      "works": 1
+    },
+    {
+      "id": "A5113395156",
+      "name": "Mohamed Salad Abdi",
+      "works": 1
+    },
+    {
+      "id": "A5114433458",
+      "name": "Abdallah Hussain Ibraheim",
+      "works": 1
+    },
+    {
+      "id": "A5116349362",
+      "name": "Yakub Burhan Abdullahi",
+      "works": 1
+    },
+    {
+      "id": "A5128726083",
+      "name": "Qaali Salad",
+      "works": 1
+    },
+    {
+      "id": "A5133254327",
+      "name": "Iqro Omar Ibrahim",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 1
+    },
+    {
+      "iso": "CY",
+      "name": "Cyprus",
+      "works": 1
+    },
+    {
+      "iso": "GH",
+      "name": "Ghana",
+      "works": 1
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 1
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 1
+    },
+    {
+      "iso": "SD",
+      "name": "Sudan",
+      "works": 1
+    },
+    {
+      "iso": "SE",
+      "name": "Sweden",
+      "works": 1
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Somalia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Somalia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Somalia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Somalia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Somalia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Somalia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Somalia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

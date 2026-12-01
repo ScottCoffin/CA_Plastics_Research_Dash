@@ -1,0 +1,607 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:38:40Z",
+  "region": "slovakia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-2c59f4090d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I21250087",
+        "institution_name": "Charles University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Charles University, Faculty of Mathematics and Physics, Department of Physics of Materials, Ke Karlovu 5, 12116 Prague, Czech Republic",
+          "University of Žilina, Research Centre, Univerzitná 8215/1, Žilina 01026, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5504027d612f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I202391551",
+        "institution_name": "Czech Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Institute of Inorganic Chemistry of the Czech Academy of Sciences, Husinec-Řež č. P. 1001, Řež 250 68, Czech Republic",
+          "Polymer Institute, Slovak Academy of Sciences, Dúbravská Cesta 9, Bratislava 845 41, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76ae6d5c31dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210106307",
+        "institution_name": "Czech Academy of Sciences, Institute of Inorganic Chemistry",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Institute of Inorganic Chemistry of the Czech Academy of Sciences, Husinec-Řež č. P. 1001, Řež 250 68, Czech Republic",
+          "Polymer Institute, Slovak Academy of Sciences, Dúbravská Cesta 9, Bratislava 845 41, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab95150a1023",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I127439422",
+        "institution_name": "Indian Institute of Science Education and Research Kolkata",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Environmental Nanoscience Laboratory, Department of Earth Sciences, Indian Institute of Science Education and Research Kolkata, Mohanpur, West Bengal 741246, In"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c33af428b41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I14245010",
+        "institution_name": "University of Kragujevac",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "University of Žilina, Research Center, Univerzitná 8215/1, 01026 Žilina, Slovakia and Faculty of Engineering, University of Kragujevac, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffd863f2f61f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I21449261",
+        "institution_name": "Masaryk University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Comenius University (Slovakia)",
+          "Masaryk University (Slovakia)",
+          "Slovak Center of Scientific and Technical Information (Slovakia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc1a4956b43e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I25822123",
+        "institution_name": "Sumy State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Sumy State University, Sumy, Ukraine",
+          "Technical University of Košice, Prešov, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54d053279ab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210088296",
+        "institution_name": "Institute of Polymers",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "National Research Center, Giza, Egypt",
+          "Polymer Institute of Slovak Academy of Sciences, Bratislava, Slovakia",
+          "Polymer Institute of Slovak Academy of Sciences, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26e95539e7f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210101365",
+        "institution_name": "City of Scientific Research and Technological Applications",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55ed76125d39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210119417",
+        "institution_name": "Université d'Abomey-Calavi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Comenius University, Faculty of Natural Sciences, Department of Botany, Révová 39, 811 02 Bratislava, Slovakia",
+          "Laboratoire de Botanique et Ecologie Végétale, Faculté des Sciences et Techniques, Universite d'Abomey-Calavi, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1c1dcfe7b17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210120619",
+        "institution_name": "Regional Centre of Advanced Technologies and Materials",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Department of Analytical Chemistry, Faculty of Natural Sciences, Comenius University, Bratislava, Slovakia",
+          "Regional Centre of Advanced Technologies and Materials, Faculty of Science, Palacký University, Olomouc, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82b1a8b30b2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "National Research Center, Giza, Egypt",
+          "Polymer Institute of Slovak Academy of Sciences, Bratislava, Slovakia",
+          "Polymer Institute of Slovak Academy of Sciences, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3854552e93fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210143517",
+        "institution_name": "National Water Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "National Research Center, Giza, Egypt",
+          "Polymer Institute of Slovak Academy of Sciences, Bratislava, Slovakia",
+          "Polymer Institute of Slovak Academy of Sciences, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe1e1a17b999",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I4210152558",
+        "institution_name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Department of Analytical Chemistry, Faculty of Natural Sciences, Comenius University Bratislava, Iľkovičova 6, 842 15, Bratislava, Slovakia",
+          "Faculty of Fisheries and Protection of Waters, South Bohemian Research Center of Aquaculture and Biodiversity of Hydrocenoses, Zátiší 728/II, Vodňany, 389 25, C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57ab9c92c979",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I70703428",
+        "institution_name": "Palacký University Olomouc",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Department of Analytical Chemistry, Faculty of Natural Sciences, Comenius University, Bratislava, Slovakia",
+          "Regional Centre of Advanced Technologies and Materials, Faculty of Science, Palacký University, Olomouc, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc4a9c81cf16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I74485261",
+        "institution_name": "Shandong Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "College of Life Sciences, State Key Laboratory for Wheat Improvement, Shandong Agricultural University, Tai'an, China",
+          "Institute of Plant and Environmental Sciences, Faculty of Agrobiology and Food Resources, Slovak University of Agriculture, Nitra, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37270af593d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I8765205",
+        "institution_name": "V. N. Karazin Kharkiv National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Chemical Metrology Department, V.N. Karazin Kharkiv National University, Svobody Sq., 4, 61022, Kharkiv, Ukraine",
+          "Water Research Institute, Nábr. arm. gen. L. Svobodu, 5, 81249, Bratislava, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2bc477dba397",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I98559091",
+        "institution_name": "University of Rzeszów",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovakia\"",
+          "author country SK"
+        ],
+        "affiliation_examples": [
+          "Department of Bioenergy, Food Technology and Microbiology, Institute of Food Technology and Nutrition, University of Rzeszow, Rzeszow, Poland",
+          "Department of Fruit Science, Viticulture and Enology, Faculty of Horticulture and Landscape Engineering, Slovak University of Agriculture in Nitra, Nitra, Slova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a1c1ffb8856",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 5,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-754f1f74db1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 2,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc7dea9bde26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 2,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f520fedfa78e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I165259314",
+        "institution_name": "Dr. Babasaheb Ambedkar Marathwada University",
+        "works": 1,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-340cccfdb255",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I172685059",
+        "institution_name": "Uniwersytet Komisji Edukacji Narodowej w Krakowie",
+        "works": 1,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-256dc35de129",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovakia?",
+      "evidence": {
+        "institution_id": "I76835614",
+        "institution_name": "University of Missouri",
+        "works": 1,
+        "signals": [
+          "author country SK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7435067577af",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405293685",
+        "title": "Effect of environment enrichment to aggressive behaviour in piglets",
+        "language": "hu"
+      },
+      "current_value": "language hu",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8a984295c1e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7126068496",
+        "title": "Analysis of mechanical properties of bio(nano)composites",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

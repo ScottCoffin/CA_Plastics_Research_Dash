@@ -1,0 +1,2154 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:27:55Z",
+  "region": "new-zealand",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 89,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 89,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ebc1f38baf7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 43,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "The Modelling House , 3 Bay View Road, Raglan, New Zealand, 3225",
+          "The Modelling House , Raglan , New Zealand",
+          "The Modelling House , Raglan 3297 , New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66ad38042c5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "National Centre for Marine Conservation and Resource Sustainability, University of Tasmania, Locked Bag 1370, Newnham, Tasmania 7250, Australia",
+          "School of Biological Sciences, University of Canterbury, Christchurch, New Zealand",
+          "School of Medical and Applied Science, Central Queensland University, Bryan Jordan Drive, Gladstone, Queensland 4680, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bffa948e473",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "BirdLife International, The David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ, UK",
+          "Centre d’Etudes Biologiques de Chizé, UMR 7372 du CNRS-La Rochelle Université, 79360, Villiers-en-Bois, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c1fc0236589",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "IZON Science Ltd., Burnside, Christchurch 8053, New Zealand",
+          "School of Mathematics and Physics, The University of Queensland, St Lucia, QLD 4072, Australia",
+          "School of Mathematics and Physics, The University of Queensland, St Lucia, QLD 4072, Australia; IZON Science Ltd., Burnside, Christchurch 8053, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d954d998f3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec1541e9bea1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8748456cf6aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Environmental Engineering, Faculty of Engineering, The University of Auckland, Private Bag 92019, Auckland 1142, New Zealand",
+          "Department of Civil & Environmental Engineering, Faculty of Engineering, The University of Auckland, Private Bag 92019, Auckland 1142, New Zealand; The Institut",
+          "The Institute of Agriculture, The University of Western Australia, Nedlands, Perth, WA 6009, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b88f91bae06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "ARC CoE for Coral Reef Studies James Cook University Townsville Australia",
+          "ARC CoE for Coral Reef Studies, James Cook University, Townsville 4811, Australia",
+          "College of Science and Engineering James Cook University Townsville Queensland Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7a0bc00adbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "AWI - Alfred Wegener Institute for Polar and Marine Research (Allemagne)",
+          "AWI - Alfred Wegener Institute for Polar and Marine Research (Germany)",
+          "Massey University, Palmerston North, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b47a0dffe1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Eurofins Environment Testing Australia & New Zealand, Australia",
+          "Eurofins Environment Testing Australia & New Zealand, Australia; School of Science/School of Global, Urban, and Social Studies, Royal Melbourne Institute of Tec"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-530e08d6fde5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "AgResearch Ltd., Grasslands Research Centre, Palmerston North, New Zealand",
+          "Institute of Agricultural Sciences, ETH Zurich (Eidgenössische Technische Hochschule Zürich), Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fb4b8e6c392",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand",
+          "School of Environmental and Life Sciences, University of Newcastle, Callaghan, New South Wales, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60f40194948b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Cetacean Ecology Research Group, Massey University, Albany, AKL 0745, New Zealand",
+          "Department of Orthopedic Surgery & Musculoskeletal Medicine, Centre for Bioengineering & Nanomedicine, University of Otago Christchurch, Christchurch 8011, New",
+          "School of Medical Sciences, University of Sydney, Sydney, NSW 2006, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f6703248bee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Meteorology, Stockholm University, Stockholm, Sweden",
+          "School of Physical and Chemical Sciences, University of Canterbury, Christchurch, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c28c9cb7526c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I165779595",
+        "institution_name": "The University of Melbourne",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Australian Laboratory for Emerging Contaminants (ALEC), School of Chemistry, The University of Melbourne, Grattan Street, Melbourne, Victoria 3010, Australia",
+          "Australian Laboratory for Emerging Contaminants (ALEC), School of Chemistry, The University of Melbourne, Grattan Street, Melbourne, Victoria 3010, Australia; E",
+          "Centre for Anthropogenic Pollution Impact and Management, The University of Melbourne, Parkville, Victoria 3010, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cbe0ac84b9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Strathclyde, 16 Richmond St, Glasgow G11XQ, Scotland",
+          "School of Geography, Earth and Environmental Sciences, University of Birmingham, Edgbaston Birmingham, B152TT, UK",
+          "School of Physical and Chemical Sciences, University of Canterbury, 20 Kirkwood Ave, Ilam, Christchurch 8041, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c944c02327c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Institute of Agro-Products Safety and Nutrition, Zhejiang Academy of Agricultural Sciences",
+          "Institute of Agro-Products Safety and Nutrition, Zhejiang Academy of Agricultural Sciences; Key Laboratory of Information Traceability for Agricultural Products",
+          "Key Laboratory of Information Traceability for Agricultural Products, Ministry of Agriculture and Rural Affairs of China, Hangzhou 310021, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-361874903d7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Australia and New Zealand Intensive Care Research Centre, School of Public Health and Preventive Medicine, Monash University, Melbourne, Victoria, Australia",
+          "Yong Loo Lin School of Medicine, National University of Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a5265bd0895",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Strathclyde, 16 Richmond St, Glasgow G11XQ, Scotland",
+          "School of Geography, Earth and Environmental Science, University of Birmingham, B15 2TT Birmingham, U. K",
+          "School of Geography, Earth and Environmental Sciences, University of Birmingham, Edgbaston Birmingham, B152TT, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41dfef8d1a75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I157614274",
+        "institution_name": "University of Cape Town",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences University of Cape Town Cape Town South Africa",
+          "Department of Marine Science University of Otago Dunedin New Zealand",
+          "Dumpark Ltd. , Data Science , Raglan 3225 , New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a82f421f0c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I169541294",
+        "institution_name": "Flinders University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8db2ea6c5661",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics and Statistics, Murdoch University, Perth, WA, Australia",
+          "Environmental Research Institute, University of Waikato, Hamilton, New Zealand",
+          "Harry Butler Institute, Murdoch University, Murdoch, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cdd68692103",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Biogeochemical Modelling, GEOMAR Helmholtz Centre for Ocean Research Kiel, Kiel, Germany",
+          "Environmental Processes and Modelling, GNS Science, Lower Hutt, New Zealand",
+          "GEOMAR Helmholtz Centre for Ocean Research, West shore campus, Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-990e09a7f1f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I5681781",
+        "institution_name": "The University of Adelaide",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "New Zealand Institute for Public Health and Forensic Science – Formerly Institute of Environmental Science and Research Limited (ESR) Porirua New Zealand",
+          "School of Humanities University of Adelaide Adelaide Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2a7279d8f81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e09246a70f88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I1334950195",
+        "institution_name": "Australian Nuclear Science and Technology Organisation",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71005e8f1ec0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I145894827",
+        "institution_name": "Indian Institute of Technology Kharagpur",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Eastern Institute of Technology, Hawke's Bay, New Zealand",
+          "Institute of Technology, Kharagpur, and",
+          "Management at Eastern Institute of Technology, Napier, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54ca72e46a15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a9570e62c48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Auckland Bioengineering Institute, University of Auckland, Auckland 1142, New Zealand; Department of Food and Agriculture Technology, Yangtze Delta Region Insti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51420600ccf1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I1317621060",
+        "institution_name": "Indian Institute of Technology Guwahati",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable water Research, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India",
+          "Department of Civil and Environmental Engineering, The Faculty of Engineering, The University of Auckland, Private Bag 92019, Auckland 1142, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8d31a306fb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Australia and New Zealand Intensive Care Research Centre, School of Public Health and Preventive Medicine, Monash University, Melbourne, Victoria, Australia",
+          "Yong Loo Lin School of Medicine, National University of Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-791c35a57e2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "College of Biology and the Environment, Nanjing Forestry University, Nanjing 210037, China",
+          "New Zealand Forest Research Institute (Scion), Private Bag 29237 Christchurch, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95937bc7a74c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I191240316",
+        "institution_name": "University of Hull",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Current Address: Energy & Environment Institute, University of Hull, Hull, HU6 7RX, UK",
+          "Energy & Environment Institute, University of Hull, Hull HU6 7RX, England",
+          "Energy & Environment Institute, University of Hull, Hull, HU6 7RX, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f21a93ae28fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environment, Hunan Agricultural University, Hunan 410128, China",
+          "Key Laboratory of Plant Nutrition and Fertilizer, Ministry of Agriculture, China-New Zealand Joint Laboratory for soil Molecular Ecology, Institute of Agricultu",
+          "State Key Laboratory of Efficient Utilization of Arid and Semi-arid Arable Land in Northern China, China-New Zealand Joint Laboratory for Soil Molecular Ecology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c1cb137b7da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210145639",
+        "institution_name": "BirdLife international",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "BirdLife International, The David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ, UK",
+          "Centre d’Etudes Biologiques de Chizé, UMR 7372 du CNRS-La Rochelle Université, 79360, Villiers-en-Bois, France",
+          "National Institute of Water and Atmospheric Research Ltd, 10 Kyle Street, Riccarton, Christchurch, 8011, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da27eca7e045",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405259527",
+        "institution_name": "Australian Centre for Neutron Scattering",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5ca24625a99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I74485261",
+        "institution_name": "Shandong Agricultural University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Material Science, Shandong Agricultural University, Tai'an 271018, PR China",
+          "College of Chemistry and Material Science, Shandong Agricultural University, Tai'an 271018, PR China; School of Chemical Sciences, The University of Auckland, A",
+          "School of Chemical Sciences, The University of Auckland, Auckland 1142, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f609e5d9d0be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I126460647",
+        "institution_name": "Universidade Federal do Rio Grande",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, University of Otago, Dunedin, Aotearoa, New Zealand",
+          "Waterbirds and Sea Turtles Laboratory, Instituto de Ciências Biológicas, Universidade Federal do Rio Grande – FURG, Rio Grande, RS, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c4ff070236b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "School of Life and Environmental Sciences, Deakin University, Geelong, VIC, Australia",
+          "School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2a3de0599ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Institute of Marine Science, University of Auckland, Private Bag 92019, Auckland, New Zealand",
+          "Institute of Marine Science, University of Auckland, Private Bag 92019, Auckland, New Zealand; The University of St Andrews, St Andrews KY16 9AJ, United Kingdom",
+          "The University of St Andrews, St Andrews KY16 9AJ, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b205cb5d553",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Molecular Ecology and Evolution Group, Lund University, 223 62 Lund, Sweden",
+          "Plant and Food Research Limited, Nelson 7010, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09870d352559",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I26092322",
+        "institution_name": "Stellenbosch University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Stellenbosch University, Private Bag X1, Matieland, Stellenbosch 7602, South Africa",
+          "Scion, Titokorangi Drive, Private Bag 3020, Rotorua 3046, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16ad5be4ce73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I2800884089",
+        "institution_name": "Society for Conservation Biology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "David H. Smith Conservation Research Program, Society for Conservation Biology, Washington, DC 20005, USA",
+          "Northern New Zealand Seabird Trust, Leigh 0947, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7f487f75196",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210108914",
+        "institution_name": "Institute of Agricultural Resources and Regional Planning",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environment, Hunan Agricultural University, Hunan 410128, China",
+          "Key Laboratory of Plant Nutrition and Fertilizer, Ministry of Agriculture, China-New Zealand Joint Laboratory for soil Molecular Ecology, Institute of Agricultu",
+          "State Key Laboratory of Efficient Utilization of Arid and Semi-arid Arable Land in Northern China, China-New Zealand Joint Laboratory for Soil Molecular Ecology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad5136d7a97a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210126179",
+        "institution_name": "ARC Centre of Excellence for Coral Reef Studies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "ARC CoE for Coral Reef Studies James Cook University Townsville Australia",
+          "ARC CoE for Coral Reef Studies, James Cook University, Townsville 4811, Australia",
+          "Department of Anatomy, School of Biomedical Sciences University of Otago Dunedin New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34c9820d545d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4403928320",
+        "institution_name": "Harry Butler Institute",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Environmental Research Institute, University of Waikato, Hamilton, New Zealand",
+          "Harry Butler Institute, Murdoch University, Murdoch, WA, Australia",
+          "Harry Butler Institute, Murdoch University, Murdoch, Western Australia, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a829c92f1ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I59553526",
+        "institution_name": "Stony Brook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Stony Brook University, New York, USA",
+          "Department of Civil Engineering, Stony Brook University, Stony Brook, NY, USA",
+          "Department of Civil and Environmental Engineering, The University of Auckland, Auckland, 1010, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86a0fe29b6ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Central Queensland University, School of Medical and Applied Sciences, P.O. Box 1319, Gladstone, QLD 4680, Australia",
+          "National Centre for Marine Conservation and Resource Sustainability, University of Tasmania, Locked Bag 1370, Newnham, Tasmania 7250, Australia",
+          "School of Medical and Applied Science, Central Queensland University, Bryan Jordan Drive, Gladstone, Queensland 4680, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0bb7b61a61d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76befb9c368f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Dumpark Ltd. , Data Science , Raglan 3225 , New Zealand",
+          "Universidade Federal de Pernambuco (Federal University of Pernambuco)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a2827467558",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden; Te Aka Mātuatua ‑ School of Science, University of",
+          "Te Aka Mātuatua - School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-338439372edf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210095510",
+        "institution_name": "Centre d'Etudes Biologiques de Chizé",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "BirdLife International, The David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ, UK",
+          "Centre d’Etudes Biologiques de Chizé, UMR 7372 du CNRS-La Rochelle Université, 79360, Villiers-en-Bois, France",
+          "National Institute of Water and Atmospheric Research Ltd, 10 Kyle Street, Riccarton, Christchurch, 8011, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03c7302700dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210103194",
+        "institution_name": "Dr. D.Y. Patil Vidyapeeth, Pune",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Orthodontics & Dentofacial Orthopedics, Dr. D Y Patil Dental College & Hospital, Dr. D Y Patil Vidyapeeth, Pune, India",
+          "Dr. D. Y. Patil Dental College and Hospital, Dr. D. Y. Patil Vidyapeeth, Pune 411018, India",
+          "Sir John Walsh Research Institute, Faculty of Dentistry, University of Otago, Dunedin 90162, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4abee86ae0f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "College of Health and Life Sciences, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch 8140, New Zealand",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch, 8140, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fd5c2cba936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4394709116",
+        "institution_name": "UNSW Canberra",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "School of Engineering and Technology (SET) University of New South Wales Canberra ACT Australia",
+          "School of Engineering and Technology (SET), The University of New South Wales, Canberra, ACT, 2610, Australia; Department of Mechanical Engineering, School of E",
+          "School of Engineering, Computer and Mathematical Sciences Auckland University of Technology Auckland New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f07d618e65c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I78744979",
+        "institution_name": "La Rochelle Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "BirdLife International, The David Attenborough Building, Pembroke Street, Cambridge, CB2 3QZ, UK",
+          "Centre d’Etudes Biologiques de Chizé, UMR 7372 du CNRS-La Rochelle Université, 79360, Villiers-en-Bois, France",
+          "National Institute of Water and Atmospheric Research Ltd, 10 Kyle Street, Riccarton, Christchurch, 8011, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb38735ae760",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I92528248",
+        "institution_name": "Qatar Foundation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "College of Health and Life Sciences, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch 8140, New Zealand",
+          "Department of Civil and Natural Resources Engineering, University of Canterbury, Private Bag 4800, Christchurch, 8140, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e5f467f4513",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical & Materials Engineering, Faculty of Engineering, The University of Auckland, Auckland 1010, New Zealand",
+          "Department of Chemical & Materials Engineering, Faculty of Engineering, The University of Auckland, Auckland 1010, New Zealand; Process and Systems Engineering",
+          "Process and Systems Engineering Centre (PROSYS), Department of Chemical and Biochemical Engineering, Technical University of Denmark, Kgs. Lyngby, 2800, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c27c0dc00c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Monterrey Institute of Technology and Higher Education (ITESM), School of Engineering and Sciences, Zapopan, Jalisco, Mexico",
+          "i-nano Limited, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af0fd2bcae24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12573c8fbe13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I1174212",
+        "institution_name": "University of Southern California",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "ASR Limited Martine Consulting and Research, 1 Wainui Road, Raglan 3225, New Zealand",
+          "SEA·THOS Foundation, 1212 Abbot Kinney Blvd. Suite C, Venice, CA 90291, USA",
+          "University of Southern California, Department of Civil and Environmental Engineering, Los Angeles, CA 90089-2531, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-407d2a78de66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Engineering, Diponegoro University, Semarang, 50275, Indonesia",
+          "Membrane Research Center (MeR-C), Integrated Laboratory for Research and Services, Diponegoro University, Semarang, 50275, Indonesia",
+          "New Zealand Institute for Bioeconomy Science, Titokorangi Drive, Private Bag 3020, Rotorua, 3046, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31b34b6c7c70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I142910587",
+        "institution_name": "University of Salento",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences and Technologies, University of Salento, Lecce 73100, Italy",
+          "National Biodiversity Future Center (NBFC), Palermo 90133, Italy",
+          "School of Biological Sciences, Victoria University of Wellington, P.O. Box 600, Wellington, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-421336dfc07c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, COMSATS University Park Road Islamabad Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8a881630343",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I169108374",
+        "institution_name": "University of the Basque Country",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "BIOMAT Research Group, University of the Basque Country (UPV/EHU), Escuela de Ingeniería de Gipuzkoa, Plaza de Europa 1, 20018, Donostia-San Sebastián, Spain",
+          "School of Chemical Sciences 302, University of Auckland, 23 Symonds Street, Private Bag 92019, 1010, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4617b6733c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I178232147",
+        "institution_name": "Guizhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Bioeconomy Science Institute, Titokorangi Drive, Private Bag 3020, Rotorua, 3046, New Zealand",
+          "State Key Laboratory of Green Pesticides, State-Local Joint Laboratory for Comprehensive Utilization of Biomass, Center for R&D of Fine Chemicals, Guizhou Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fa9307b765a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I2799334686",
+        "institution_name": "Australian and New Zealand College of Anaesthetists",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Departments of Anaesthesia and Intensive Care, Western Health, Melbourne, Australia",
+          "Presented at the Australia and New Zealand College of Anaesthetists Annual Scientific Meeting in Melbourne, Australia, April 30 to May 4, 2021",
+          "Submitted for publication April 12, 2021. Accepted for publication August 10, 2021. Published online first on September 16, 2021"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18ca3a9031a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I28257850",
+        "institution_name": "London South Bank University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb8c393c6f72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I3130859241",
+        "institution_name": "Yili Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Efficient Utilization of Arid and Semi-arid Arable Land in Northern China, China-New Zealand Joint Laboratory for Soil Molecular Ecology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8b022a4d5a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-889059458ed4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210116486",
+        "institution_name": "Western Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Departments of Anaesthesia and Intensive Care, Western Health, Melbourne, Australia",
+          "Presented at the Australia and New Zealand College of Anaesthetists Annual Scientific Meeting in Melbourne, Australia, April 30 to May 4, 2021",
+          "Submitted for publication April 12, 2021. Accepted for publication August 10, 2021. Published online first on September 16, 2021"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ba2ffe6725d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210126939",
+        "institution_name": "ZheJiang Academy of Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Institute of Agro-Products Safety and Nutrition, Zhejiang Academy of Agricultural Sciences",
+          "Institute of Agro-Products Safety and Nutrition, Zhejiang Academy of Agricultural Sciences; Key Laboratory of Information Traceability for Agricultural Products",
+          "Key Laboratory of Information Traceability for Agricultural Products, Ministry of Agriculture and Rural Affairs of China, Hangzhou 310021, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77bff12d3bab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210142374",
+        "institution_name": "Institut Méditerranéen de Biodiversité et d'Ecologie Marine et Continentale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06f94f121662",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210146959",
+        "institution_name": "Beijing Academy of Agriculture and Forestry Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-226941dd85a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210154282",
+        "institution_name": "Instituto de Fomento Pesquero",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a93f7df8d0b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4210162544",
+        "institution_name": "Dr D Y Patil Dental College & Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Department of Orthodontics & Dentofacial Orthopedics, Dr. D Y Patil Dental College & Hospital, Dr. D Y Patil Vidyapeeth, Pune, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d14f3ada7fc2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405255032",
+        "institution_name": "Institute of Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "AgResearch Ltd., Grasslands Research Centre, Palmerston North, New Zealand",
+          "Institute of Agricultural Sciences, ETH Zurich (Eidgenössische Technische Hochschule Zürich), Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08184970b322",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405276934",
+        "institution_name": "VNU University of Economics and Business",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Unitec Institute of Technology, New Zealand",
+          "VNU University of Economics and Business, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4445a24e438f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405289178",
+        "institution_name": "Food Standards Australia New Zealand",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "Food Safety and Microbiology, Food Standards Australia New Zealand, Wellington, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-918bad118812",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I52180223",
+        "institution_name": "Hunan Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environment, Hunan Agricultural University, Hunan 410128, China",
+          "Key Laboratory of Plant Nutrition and Fertilizer, Ministry of Agriculture, China-New Zealand Joint Laboratory for soil Molecular Ecology, Institute of Agricultu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-857f4068831e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I73261627",
+        "institution_name": "Island Conservation Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Aquatic Unit, Department of Conservation, Wellington, New Zealand",
+          "Island Conservation Society, Mahé, Seychelles"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a503ad1335d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I86211378",
+        "institution_name": "University of the Arts London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Bioproduct and Fibre Technology, AgResearch Ltd, Tuhiraki, Lincoln, New Zealand",
+          "Fashion, Textiles and Technology Institute, University of the Arts London, 105 Carpenter’s Road, London, E20 2AR, United Kingdom",
+          "Textiles and Technology Institute, University of the Arts London, 105 Carpenter's Road, London E20 2AR, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0f71d96156c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Zealand\"",
+          "author country NZ"
+        ],
+        "affiliation_examples": [
+          "Centre for Advanced Composite Materials, Department of Mechanical Engineering, The University of Auckland, Auckland, New Zealand;",
+          "Department of Mechanics of Solids, Surfaces and Systems, Faculty of Engineering Technology, The University of Twente, Enschede, The Netherlands",
+          "Plastics Centre of Excellence, Department of Mechanical Engineering, The University of Auckland, Auckland, New Zealand;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d999999e8c4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I118347636",
+        "institution_name": "Australian National University",
+        "works": 5,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-441e57c0017a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 4,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c345d092866b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I1313298211",
+        "institution_name": "St. Jude Children's Research Hospital",
+        "works": 1,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fefcd974738a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I197854408",
+        "institution_name": "University of Malta",
+        "works": 1,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-265ea5457653",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405266982",
+        "institution_name": "South Australian Environment Protection Authority",
+        "works": 1,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8d3f2538892",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Zealand?",
+      "evidence": {
+        "institution_id": "I4405273018",
+        "institution_name": "Keskkonnaagentuur",
+        "works": 1,
+        "signals": [
+          "author country NZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "russia",
+  "name": "Russia",
+  "iso": "RU",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1211,
+    "first_year": 1963,
+    "last_complete_year": 2025,
+    "works_with_pmid": 213
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 36,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 80,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 132,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 139,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 134,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 168,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 178,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 205,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 620
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 51
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 21
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 20
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 17
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 17
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 12
+    },
+    {
+      "id": "T11664",
+      "name": "Fiber-reinforced polymer composites",
+      "count": 12
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 10
+    },
+    {
+      "id": "T10004",
+      "name": "Soil Carbon and Nitrogen Dynamics",
+      "count": 9
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I1313323035",
+      "name": "Russian Academy of Sciences",
+      "ror": "https://ror.org/05qrfxd25",
+      "type": "government",
+      "works": 331
+    },
+    {
+      "id": "I205220096",
+      "name": "Institute of Oceanology. PP Shirshov Russian Academy of Sciences",
+      "ror": "https://ror.org/00n1e1p60",
+      "type": "facility",
+      "works": 130
+    },
+    {
+      "id": "I19880235",
+      "name": "Lomonosov Moscow State University",
+      "ror": "https://ror.org/010pmpe69",
+      "type": "education",
+      "works": 101
+    },
+    {
+      "id": "I196355604",
+      "name": "National Research Tomsk State University",
+      "ror": "https://ror.org/02he2nc27",
+      "type": "education",
+      "works": 58
+    },
+    {
+      "id": "I126527374",
+      "name": "Peoples' Friendship University of Russia",
+      "ror": "https://ror.org/02dn9h927",
+      "type": "education",
+      "works": 54
+    },
+    {
+      "id": "I172901346",
+      "name": "St Petersburg University",
+      "ror": "https://ror.org/023znxa73",
+      "type": "education",
+      "works": 53
+    },
+    {
+      "id": "I4210127387",
+      "name": "Siberian Branch of the Russian Academy of Sciences",
+      "ror": "https://ror.org/02frkq021",
+      "type": "government",
+      "works": 51
+    },
+    {
+      "id": "I99205534",
+      "name": "Yaroslav-the-Wise Novgorod State University",
+      "ror": "https://ror.org/04qzrw529",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I4210147092",
+      "name": "V.I. Il'ichev Pacific Oceanological Institute",
+      "ror": "https://ror.org/05qc18f66",
+      "type": "facility",
+      "works": 32
+    },
+    {
+      "id": "I149643846",
+      "name": "Immanuel Kant Baltic Federal University",
+      "ror": "https://ror.org/0421w8947",
+      "type": "education",
+      "works": 31
+    },
+    {
+      "id": "I137534880",
+      "name": "Southern Federal University",
+      "ror": "https://ror.org/01tv9ph92",
+      "type": "education",
+      "works": 29
+    },
+    {
+      "id": "I30849647",
+      "name": "Tomsk Polytechnic University",
+      "ror": "https://ror.org/00a45v709",
+      "type": "education",
+      "works": 29
+    },
+    {
+      "id": "I4210148470",
+      "name": "Far Eastern Branch of the Russian Academy of Sciences",
+      "ror": "https://ror.org/05t43vz03",
+      "type": "facility",
+      "works": 26
+    },
+    {
+      "id": "I4210149923",
+      "name": "Severtsov Institute of Ecology and Evolution",
+      "ror": "https://ror.org/0577sef82",
+      "type": "facility",
+      "works": 21
+    },
+    {
+      "id": "I4210152247",
+      "name": "Karelian Research Centre",
+      "ror": "https://ror.org/05wgt8358",
+      "type": "facility",
+      "works": 21
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5073679344",
+      "name": "Irina Chubarenko",
+      "works": 50
+    },
+    {
+      "id": "A5012949827",
+      "name": "Elena Esiukova",
+      "works": 35
+    },
+    {
+      "id": "A5090462653",
+      "name": "Yulia A. Frank",
+      "works": 33
+    },
+    {
+      "id": "A5030969728",
+      "name": "Danil S. Vorobiev",
+      "works": 22
+    },
+    {
+      "id": "A5075167492",
+      "name": "Igor Zhdanov",
+      "works": 20
+    },
+    {
+      "id": "A5013099691",
+      "name": "Mikhail Zobkov",
+      "works": 19
+    },
+    {
+      "id": "A5017941109",
+      "name": "Igor Aleksandrovich Isachenko",
+      "works": 17
+    },
+    {
+      "id": "A5050131747",
+      "name": "Andrei Bagaev",
+      "works": 17
+    },
+    {
+      "id": "A5050854840",
+      "name": "E. I. Mashinskii",
+      "works": 17
+    },
+    {
+      "id": "A5088150050",
+      "name": "Alexandra A. Ershova",
+      "works": 16
+    },
+    {
+      "id": "A5091842909",
+      "name": "Maria Pogojeva",
+      "works": 16
+    },
+    {
+      "id": "A5010504186",
+      "name": "Olga Lobchuk",
+      "works": 15
+    },
+    {
+      "id": "A5008258479",
+      "name": "Victor Pavlovich Chelomin",
+      "works": 14
+    },
+    {
+      "id": "A5012807261",
+      "name": "Andrey Alexandrovich Mazur",
+      "works": 14
+    },
+    {
+      "id": "A5039414215",
+      "name": "Liliya Khatmullina",
+      "works": 14
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 76
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 61
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 56
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 54
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 39
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 33
+    },
+    {
+      "iso": "UA",
+      "name": "Ukraine",
+      "works": 28
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 24
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 23
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 21
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Russia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Russia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Russia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Russia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Russia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Russia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Russia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

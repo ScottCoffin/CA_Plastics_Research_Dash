@@ -1,0 +1,152 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:08:21Z",
+  "region": "uzbekistan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-efe88f3d90de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uzbekistan?",
+      "evidence": {
+        "institution_id": "I196355604",
+        "institution_name": "National Research Tomsk State University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Uzbekistan\"",
+          "author country UZ"
+        ],
+        "affiliation_examples": [
+          "Navoi state university, Uzbekistan",
+          "Tomsk state university, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33c3b7bfaa36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uzbekistan?",
+      "evidence": {
+        "institution_id": "I3132042963",
+        "institution_name": "Khujand State University",
+        "works": 1,
+        "signals": [
+          "author country UZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c096a2bb91e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uzbekistan?",
+      "evidence": {
+        "institution_id": "I49646691",
+        "institution_name": "Ganja State University",
+        "works": 1,
+        "signals": [
+          "author country UZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c331c7e60a51",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220090268",
+        "title": "OBTAINING AMINES FROM PLASTIC WASTE",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1faf40fa4393",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7224954906",
+        "title": "POLISTIROLBETONNING SAMARADOR TARKIBLARI VA SIFAT KO'RSATKICHLARINI BAHOLASH",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2236904b5b6e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225569312",
+        "title": "Restoration and investigation of the structural and performance properties of waste polyethylene terephthalate through recycling and modification",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1c736f6851b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7236243135",
+        "title": "Экологически устойчивое производство пиролизного конденсата из пластиковых отходов с интеграцией в системы водородного топлива",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

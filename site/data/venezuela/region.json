@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "venezuela",
+  "name": "Venezuela",
+  "iso": "VE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 38,
+    "first_year": 1995,
+    "last_complete_year": 2025,
+    "works_with_pmid": 7
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 4,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 20
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 4
+    },
+    {
+      "id": "T10774",
+      "name": "Weed Control and Herbicide Applications",
+      "count": 3
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 2
+    },
+    {
+      "id": "T10152",
+      "name": "Animal Nutrition and Physiology",
+      "count": 1
+    },
+    {
+      "id": "T10199",
+      "name": "Wildlife Ecology and Conservation",
+      "count": 1
+    },
+    {
+      "id": "T10233",
+      "name": "Geotechnical Engineering and Soil Mechanics",
+      "count": 1
+    },
+    {
+      "id": "T10290",
+      "name": "Pregnancy and preeclampsia studies",
+      "count": 1
+    },
+    {
+      "id": "T11656",
+      "name": "Turtle Biology and Conservation",
+      "count": 1
+    },
+    {
+      "id": "T12014",
+      "name": "Fish biology, ecology, and behavior",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I186442907",
+      "name": "Universidad de Oriente",
+      "ror": "https://ror.org/03xygw105",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I629287",
+      "name": "Universidad Simón Bolívar",
+      "ror": "https://ror.org/01ak5cj98",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I82002896",
+      "name": "Universidad Central de Venezuela",
+      "ror": "https://ror.org/05kacnm89",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4405280364",
+      "name": "Instituto Oceanográfico de Venezuela",
+      "ror": "https://ror.org/02v75tb58",
+      "type": "facility",
+      "works": 5
+    },
+    {
+      "id": "I1648549",
+      "name": "Universidad del Zulia",
+      "ror": "https://ror.org/04vy5s568",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I191242182",
+      "name": "Instituto Venezolano de Investigaciones Científicas",
+      "ror": "https://ror.org/02ntheh91",
+      "type": "facility",
+      "works": 4
+    },
+    {
+      "id": "I19325673",
+      "name": "Universidad Centroccidental Lisandro Alvarado",
+      "ror": "https://ror.org/03qgg3111",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I68740497",
+      "name": "Universidad de Carabobo",
+      "ror": "https://ror.org/05sj7yp62",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I203303854",
+      "name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02h1b1x27",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I234019344",
+      "name": "Universidad Católica Andrés Bello",
+      "ror": "https://ror.org/007fpb915",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210108684",
+      "name": "Instituto de Estudios Avanzados",
+      "ror": "https://ror.org/014apwk83",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I4210113460",
+      "name": "Provita",
+      "ror": "https://ror.org/023kaz366",
+      "type": "nonprofit",
+      "works": 1
+    },
+    {
+      "id": "I4210134112",
+      "name": "Universidad Nacional Experimental Politécnica Antonio José de Sucre",
+      "ror": "https://ror.org/03mnvhz29",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210142444",
+      "name": "Universidad Metropolitana",
+      "ror": "https://ror.org/046np5693",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210147102",
+      "name": "Universidad Nacional Experimental de los Llanos Centrales Rómulo Gallegos",
+      "ror": "https://ror.org/03wezdz19",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5073923696",
+      "name": "Marcos Antonio Sabino",
+      "works": 6
+    },
+    {
+      "id": "A5038665563",
+      "name": "Ivis Fermín",
+      "works": 5
+    },
+    {
+      "id": "A5026331993",
+      "name": "Ruth Ramos",
+      "works": 4
+    },
+    {
+      "id": "A5083634709",
+      "name": "Jose F. Grillo",
+      "works": 4
+    },
+    {
+      "id": "A5034662168",
+      "name": "Álvaro Anzalone",
+      "works": 3
+    },
+    {
+      "id": "A5043266067",
+      "name": "Edgar Alexander García Marcano",
+      "works": 3
+    },
+    {
+      "id": "A5013774090",
+      "name": "Luz Marina Soto",
+      "works": 2
+    },
+    {
+      "id": "A5018732010",
+      "name": "Adriana López-Ordaz",
+      "works": 2
+    },
+    {
+      "id": "A5044205618",
+      "name": "Héctor Barrios–Garrido",
+      "works": 2
+    },
+    {
+      "id": "A5046323606",
+      "name": "Edgar L. Catarí",
+      "works": 2
+    },
+    {
+      "id": "A5052582381",
+      "name": "Andrés J. Hernández",
+      "works": 2
+    },
+    {
+      "id": "A5093071785",
+      "name": "Juan José López-Marcano",
+      "works": 2
+    },
+    {
+      "id": "A5108454513",
+      "name": "Carmen Albano",
+      "works": 2
+    },
+    {
+      "id": "A5154074901",
+      "name": "Juan López-Marcano",
+      "works": 2
+    },
+    {
+      "id": "A5009391930",
+      "name": "Patricia Torena",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 6
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 5
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 5
+    },
+    {
+      "iso": "EC",
+      "name": "Ecuador",
+      "works": 3
+    },
+    {
+      "iso": "AR",
+      "name": "Argentina",
+      "works": 2
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 2
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 2
+    },
+    {
+      "iso": "DK",
+      "name": "Denmark",
+      "works": 2
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 2
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Venezuela.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Venezuela.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Venezuela.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Venezuela.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Venezuela beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Venezuela.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Venezuela can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

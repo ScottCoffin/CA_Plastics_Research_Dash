@@ -1,0 +1,4779 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:36:47Z",
+  "region": "singapore",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 196,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 196,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-655918aadf4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Reproductive Sciences, Department of Obstetrics, Gynecology and Reproductive Sciences, University of California, San Francisco (UCSF), San Francisco,",
+          "Department of Environmental Science and Engineering, Fudan University, Shanghai 200433, China",
+          "Fudan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dcb735c4026",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Cross Economy Nanyang Technological University Singapore Singapore",
+          "China-UK Low Carbon College, Shanghai Jiao Tong University, Shanghai 200240, China; Energy and Environmental Sustainability Solutions for Megacities, Campus for",
+          "Department of Chemical & Biomolecular Engineering, National University of Singapore, Singapore 117585, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edc84e5d3197",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Technology, Chulalongkorn University, 254 Phyathai Road, Bangkok, 10330 Thailand",
+          "Department of Chemical and Biomolecular Engineering, National University of Singapore, 4 Engineering Drive 4, Singapore, 117585 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7e9df1344bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "CINTRA CNRS/NTU/THALES, UMI 3288, Research Techno Plaza, Singapore",
+          "CINTRA CNRS/NTU/THALES, UMI 3288, Research Techno Plaza, Singapore 637553, Singapore",
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63a11a760969",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I24943067",
+        "institution_name": "Fudan University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Reproductive Sciences, Department of Obstetrics, Gynecology and Reproductive Sciences, University of California, San Francisco (UCSF), San Francisco,",
+          "Department of Chemistry, Laboratory of Advanced Materials, Fudan University, Shanghai 200433, China",
+          "Department of Environmental Science and Engineering, Fudan University, Shanghai 200433, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e919bb6c90e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Hydrogen Innovations, National University of Singapore, Singapore 117580, Singapore",
+          "Centre for Hydrogen Innovations, National University of Singapore, Singapore, 117580, Singapore",
+          "Chemical Engineering Research Centre, School of Chemical Engineering and Technology, Tianjin University, Tianjin 300072, PR China; Singapore Institute of Food a"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4b1ca7ee70b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute of Port, Coastal, and Offshore Engineering, Ocean College, Zhejiang University, Zhoushan, China",
+          "Institute of Port, Coastal, and Offshore Engineering, Ocean College, Zhejiang University, Zhoushan, China; School of Civil and Environmental Engineering, Nanyan",
+          "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84392349e7fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Tsinghua University, Beijing 100084, PR China",
+          "Department of Chemical Engineering, Tsinghua University, Beijing, China",
+          "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117585, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a131e0bae941",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terengganu, Malaysia",
+          "Institute of Climate Adaptation and Marine Biotechnology, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terengganu, Malaysia",
+          "Ocular Infections and Antimicrobials Research Group, Singapore Eye Research Institute, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a9f8e520dd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, Singapore, Singapore",
+          "Biomedical Engineering Programme, City University of Hong Kong (Dongguan), Dongguan, 523808, China",
+          "City University of Hong Kong, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1db29c3feb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Nankai University, Tianjin 300350, China",
+          "Department of Biological Sciences, National University of Singapore, Singapore 117543, Singapore",
+          "Nankai University, Tianjin, People’s Republic of China, 300350"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1b183cd6cb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Environmental Engineering, Shenzhen University, Shenzhen 518055, China",
+          "College of Chemistry and Environmental Engineering, Shenzhen University, Shenzhen 518060, PR China; Department of Civil and Environmental Engineering, National",
+          "College of Chemistry and Environmental Engineering, Shenzhen University, Shenzhen, 518060, China; Department of Chemical and Biomolecular Engineering, National"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d472c06d378",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE2), Agency for Science, Technology and Research (A*STAR), 1 Pesek Road, Jurong Island, Si",
+          "Key Laboratory of Bio-Based Polymeric Materials Technology and Application of Zhejiang Province, Laboratory of Polymers and Composites, Ningbo Institute of Mate",
+          "University of Chinese Academy of Sciences, Beijing 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51240de8a3d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I157773358",
+        "institution_name": "Sun Yat-sen University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Cardiovascular and Metabolic Disorders Program, Duke-National University of Singapore Medical School , ,",
+          "Cardiovascular and Metabolic Disorders Program, Duke-National University of Singapore Medical School , 169857 Singapore, Singapore",
+          "Department of Cardiology, Sun Yat-sen Memorial Hospital of Sun Yat-sen University , Guangzhou ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29c594417f37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I158248296",
+        "institution_name": "Amirkabir University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Nanofibers and Nanotechnology, Department of Mechanical Engineering, National University of Singapore, Singapore, 119260, Singapore",
+          "Department of Polymer Engineering and Color Technology, Amirkabir University of Technology, Tehran, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0eee8c3c6bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I158842170",
+        "institution_name": "Chongqing University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, National University of Singapore, Singapore",
+          "National Centre for International Research of Low-carbon and Green Buildings (Ministry of Science and Technology), School of Civil Engineering, Chongqing Univer",
+          "Tianfu Yongxing Laboratory, Chengdu 610213, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87c05a1676f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I3045169105",
+        "institution_name": "Southern University of Science and Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, 1 Create way, Create Tower, #15-02, Singapore 138602, Singapore",
+          "Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences, Changchun 130102, China",
+          "Shenzhen Municipal Engineering Lab of Environmental IoT Technologies, Southern University of Science and Technology, Shenzhen 518055, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-698d54c2a37c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Science and Technology Studies, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology Sarawak Campus, Kuching 93350, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4cc4665d485",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Sustainable Materials (SusMat), School of Materials Science and Engineering, Nanyang Technological University (NTU), Singapore, 639798 Singapore",
+          "Center for Sustainable Materials (SusMat), School of Materials Science and Engineering, Nanyang Technological University, 639798 Singapore",
+          "Department of Food Science and Technology, National University of Singapore, 117542, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e19c6ac84bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Australia and New Zealand Intensive Care Research Centre, School of Public Health and Preventive Medicine, Monash University, Melbourne, Victoria, Australia",
+          "Yong Loo Lin School of Medicine, National University of Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d200f6b52560",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agriculture and Engineering Newcastle University,Faculty of Science,Singapore,599493",
+          "Faculty of Science, Agriculture & Engineering, Newcastle University, Newcastle upon Tyne, NE1 7RU, United Kingdom",
+          "Faculty of Science, Agriculture & Engineering, Newcastle University, Newcastle upon Tyne, NE1 7RU, United Kingdom; Newcastle University in Singapore, 172A Ang M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa2223233b8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I12093191",
+        "institution_name": "University of Stirling",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore",
+          "Division of Biological and Environmental Sciences, Faculty of Natural Sciences, University of Stirling, Stirling FK9 4LA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ebf510ef756",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore",
+          "Institute of Mechanical, Process and Energy Engineering (IMPEE), School of Engineering and Physical Sciences, Heriot-Watt University, Edinburgh, EH14 4AS, UK",
+          "School of Engineering and Physical Sciences, Heriot-Watt University, Edinburgh EH14 4AS, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-910babea9398",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering Science, University of Oxford, Parks Road, Oxford, OX13PJ, United Kingdom",
+          "Department of Inorganic Chemistry, University of Oxford, S Parks Rd, Oxford, OX1 3QR, UK",
+          "NUS Environment Research Institute, National University of Singapore, 5A Engineering Drive 1, Singapore 117411, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d235e7b88961",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I12754707",
+        "institution_name": "National University of Food Technologies",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Biotechnology, Ukrainian National University of Food Technologies, Kiev, Ukraine",
+          "Nanyang Technological University, Singapore",
+          "Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-376b8effcb6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Earth Sciences and Engineering, Hohai University, Nanjing 210098, China; School of Civil and Environmental Engineering, Nanyang Technological Universi",
+          "School of Earth Sciences and Engineering, Hohai University, Nanjing, 210098, China; School of Civil and Environmental Engineering, Nanyang Technological Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64b29b4ec710",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I241749",
+        "institution_name": "University of Cambridge",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agency for Science, Technology and Research (A*STAR), Institute of Materials Research and Engineering (IMRE), 2 Fusionopolis Way #08-03 Innovis Building, 138634",
+          "Cambridge Centre for Advanced Research and Education in Singapore (CARES) , 1 Create Way #05-05 Create Tower, Singapore, Singapore, 138602",
+          "Chemical Data Intelligence (CDI) Pte Ltd , 105 Cecil Street, The Octagon #22-25, Singapore, Singapore, 069534"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1918769a8925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Singapore Institute of Manufacturing Technology (SIMTech), Agency for Science, Technology and Research (A*STAR), 2 Fusionopolis Way, Innovis #08-04, Singapore 1",
+          "Singapore Institute of Manufacturing Technology, 2 Fusionopolis Way, Singapore 138634, Singapore",
+          "Warwick Manufacturing Group, University of Warwick, Coventry, CV4 7AL, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32dd7d889ed2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Chemistry and Chemical Engineering, Huazhong University of Science and Technology, Wuhan, Hubei, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46f25e6b717b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I78978612",
+        "institution_name": "Yangzhou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Materials Science and Engineering Nanyang Technological University Singapore Singapore",
+          "School of Mechanical Engineering College of Environmental Science and Engineering Institute of Technology for Carbon Neutralization Yangzhou University Yangzhou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aec642771030",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory for Biobased Materials and Energy of Ministry of Education, College of Materials and Energy, South China Agricultural University, 483 Wushan Road",
+          "School of Chemistry, Chemical Engineering, and Biotechnology, Nanyang Technological University, 21 Nanyang Link, Singapore 637371, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26afbd1c3cd2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I123565023",
+        "institution_name": "Vietnam National University Ho Chi Minh City",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, 5A Engineering Drive 1, 117411, Singapore; Department of Environmental Engineering, Facu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54643c910caa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I130217899",
+        "institution_name": "Åbo Akademi University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Johan Gadolin Process Chemistry Centre, Laboratory of Analytical Chemistry, Åbo Akademi University, FI-20500 Turku/Åbo, Finland",
+          "Laboratory of Molecular Science and Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Turku, Finland",
+          "Laboratory of Molecular Science and Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Turku/Åbo, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12d823dc3706",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I136765683",
+        "institution_name": "Tianjin University of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Nankai University, Tianjin 300350, China",
+          "Department of Biological Sciences, National University of Singapore, Singapore 117543, Singapore",
+          "School of Environmental Science and Safety Engineering, Tianjin University of Technology, Tianjin 300384, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-413d75752fbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Environment and Water Resources, College of Chemistry and Chemical Engineering, Central South University, Changsha 410083, China",
+          "Center for Environment and Water Resources, College of Chemistry and Chemical Engineering, Central South University, Changsha 410083, PR China",
+          "Center for Environment and Water Resources, College of Chemistry and Chemical Engineering, Central South University, Changsha 410083, PR China; Key Laboratory o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-536a871997b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, National University of Singapore, 1 Engineering Drive 2, 117576, Singapore",
+          "Department of Food Science and Nutrition, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong 999077, China",
+          "Department of Food Science and Nutrition, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong SAR, 999077, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e363ec7a1bdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I165779595",
+        "institution_name": "The University of Melbourne",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Haematology, Tan Tock Seng Hospital, Singapore",
+          "Department of Medicine, Northern Health, University of Melbourne, Epping, Victoria, Australia",
+          "KLARIS Precision Health Research Clinic, Tan Tock Seng Hospital, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0a538904163",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Singapore, Singapore",
+          "Duke University, Durham, United States",
+          "National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16199047dedd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China; Department of Chemical and Biomolecular Engineering, National Univ",
+          "Department of Electrical and Computer Engineering, National University of Singapore, 4 Engineering Drive 3, Singapore 117583, Singapore",
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE2) Agency for Science, Technology and Research (A*STAR) 1 Pesek Road Jurong Island Singap"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-434c4e50a1c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University, Zhuhai 519087, China",
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University, Zhuhai 519087, China; National University of Singapore Environment",
+          "National University of Singapore Environmental Research Institute, 5A Engineering Drive 1, 117411, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7d12c723f4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210088637",
+        "institution_name": "Soka University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Engineering , Soka University , 1-236 Tangi-machi , Hachioji-shi , Tokyo 192-8577 , Japan",
+          "St. John's Island National Marine Laboratory, Tropical Marine Science Institute, National University of Singapore, 18 Kent Ridge Rd, 119227 Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4023855c6dd2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210125878",
+        "institution_name": "Suzhou Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Water Technology Laboratory, National University of Singapore (Suzhou) Research Institute, Suzhou, 215123, China",
+          "Advanced Water Technology Laboratory, National University of Singapore (Suzhou) Research Institute, Suzhou, Jiangsu 215123, China",
+          "Advanced Water Technology Laboratory, Suzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-768aa40666ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Reproductive Sciences, Department of Obstetrics, Gynecology and Reproductive Sciences, University of California, San Francisco (UCSF), San Francisco,",
+          "Department of Environmental Science and Engineering, Fudan University, Shanghai 200433, China",
+          "Fudan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a2adc93f20d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405280756",
+        "institution_name": "Beijing Normal University, Zhuhai",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Bay Area International Business School , Beijing Normal University , Zhuhai 519087 , Guangdong , China",
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University, Zhuhai 519087, China",
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University, Zhuhai 519087, China; National University of Singapore Environment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30bb9cf00cda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405286617",
+        "institution_name": "Institute for Integrated Cell-Material Sciences, Kyoto University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute For Integrated Cell‐Material Sciences Kyoto University Institute For Advanced Study Kyoto University Kyoto Japan",
+          "Institute For Integrated Cell‐Material Sciences, Kyoto University Institute For Advanced Study Kyoto University, Yoshida Ushinomiya‐Cho Sakyo‐ku Kyoto Japan",
+          "Institute for Integrated Cell‐Material Sciences Kyoto University Institute for Advanced Study Kyoto University Yoshida Ushinomiya‐cho, Sakyo‐ku Kyoto 606‐8501 J"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e90ad1119e5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405287446",
+        "institution_name": "Kyoto University Institute for Advanced Study",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute For Integrated Cell‐Material Sciences Kyoto University Institute For Advanced Study Kyoto University Kyoto Japan",
+          "Institute For Integrated Cell‐Material Sciences, Kyoto University Institute For Advanced Study Kyoto University, Yoshida Ushinomiya‐Cho Sakyo‐ku Kyoto Japan",
+          "Institute for Integrated Cell‐Material Sciences Kyoto University Institute for Advanced Study Kyoto University Yoshida Ushinomiya‐cho, Sakyo‐ku Kyoto 606‐8501 J"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-693aa07a1544",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I55741626",
+        "institution_name": "Technical University of Crete",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Residues and Resource Reclamation Centre (R3C), Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, Clean Tech",
+          "Residues and Resource Reclamation Centre, Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, CleanTech One, 6",
+          "School of Environmental Engineering, Technical University of Crete, University Campus, 73100 Chania, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa21535d0f03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I75390827",
+        "institution_name": "Beijing University of Chemical Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Residues and Resource Reclamation Centre, Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, Clean Tech One,",
+          "State Key Laboratory of Chemical Resource Engineering, Beijing Key Laboratory of Energy Environmental Catalysis, Beijing University of Chemical Technology, Beij"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51c4dd673763",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University, Wuxi 214122, Jiangsu Province, China",
+          "School of Chemistry, Chemical Engineering and Biotechnology, College of Science, Nanyang Technological University 637616, Singapore",
+          "School of Food Science and Technology, Jiangnan University, Wuxi 214122, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dabb317fab21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I118347636",
+        "institution_name": "Australian National University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Geography Department, National University of Singapore, 1 Arts Link, #03-01 Block AS2, Singapore, 117570, Singapore",
+          "Research School of Earth Sciences, The Australian National University, Building 142, Mills Road, Acton, ACT, 2601, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bb930f3b35d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I130701444",
+        "institution_name": "Georgia Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Nanyang Environment Water Research Institute (NEWRI) Nanyang Technological University Singapore Singapore",
+          "School of Civil and Environmental Engineering College of Engineering, Georgia Institute of Technology Atlanta Georgia USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-001c69118ace",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical & Biomolecular Engineering National University of Singapore 4 Engineering Drive 4 Singapore 117585 Singapore",
+          "Department of Chemical & Biomolecular Engineering, National University of Singapore, 4 Engineering Drive 4, Singapore, 117585 Singapore",
+          "Department of Chemical and Biomolecular Engineering, National University of Singapore, 4 Engineering Drive 4, Singapore, 117585 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d5980a53bae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "#601, Huangpudadaoxi, Guangzhou, China",
+          "4 Fusionopolis Way, Innovis Building, 138635, Singapore",
+          "Department of Biomedical Engineering, Jinan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40d9cee7407c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I165230279",
+        "institution_name": "Universitas Gadjah Mada",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Senior Research Fellow, Asia-Pacific Centre for Environmental Law (APCEL), Faculty of Law, National University of Singapore; Assoc. Professor, Faculty of Law, U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2cedf18abab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d4a00db6b39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be43b78c3665",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biomolecular Engineering, National University of Singapore, 4 Engineering Drive 4, Singapore 117585, Singapore",
+          "Department of Materials Physics and Chemistry, School of Materials Science and Engineering, Peking University, Beijing 100871, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-707f8172c329",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I22299242",
+        "institution_name": "Kyoto University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute for Integrated Cell‐Material Sciences Kyoto University Institute for Advanced Study Kyoto University Yoshida Ushinomiya‐cho, Sakyo‐ku Kyoto 606‐8501 J",
+          "Kyoto University - Yoshida Campus: Kyoto Daigaku iCeMS JAPAN",
+          "Laboratory of Green Porous Materials Institute of Materials Research and Engineering (IMRE) Agency for Science Technology and Research (A*STAR) 2 Fusionopolis W"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52dd5d506f11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I34949971",
+        "institution_name": "University of Jinan",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "#601, Huangpudadaoxi, Guangzhou, China",
+          "4 Fusionopolis Way, Innovis Building, 138635, Singapore",
+          "Department of Biomedical Engineering, Jinan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0c535057336",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Consiglio Nazionale delle Ricerce, CNR, Napoli, Italy",
+          "Consiglio Nazionale delle Ricerce, Italy",
+          "Division of Physics and Applied Physics, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-479778b749bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4391768037",
+        "institution_name": "State Key Laboratory of Marine Pollution",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, Singapore, Singapore",
+          "City University of Hong Kong, Hong Kong, China",
+          "Department of Civil & Environmental Engineering, National University of Singapore, 1 Engineering Drive 2, Singapore 117576, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37a90446cf0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405263052",
+        "institution_name": "Tsinghua Shenzhen International Graduate School",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Institute of Environment and Ecology, Tsinghua University Shenzhen International Graduate School, Shenzhen 518055, China; Energy and Environmental Sustainabilit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e39a444a8a75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre of Sustainable Nanotechnology, School of Chemical and Life Sciences, Nanyang Polytechnic, Singapore, Singapore",
+          "Department of Food Science and Agricultural Chemistry, Macdonald Campus, McGill University, Sainte-Anne-de-Bellevue, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df15cfe025b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, China Agricultural University, Beijing, 100083, China",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, Singapore, 637459, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d645877a8b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, Singapore, Singapore",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f613df82d19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Nanyang Technological University , , 50 Nanyang Avenue, Singapore, Singapore, 639798",
+          "Nanyang Technological University, Singapore, Singapore, 637551",
+          "Washington State University, Pullman, Washington, United States, 99164"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b6170252c9d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I78577930",
+        "institution_name": "Columbia University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Columbia University, 3022 Broadway, New York, NY 10027, United States",
+          "National University of Singapore (NUS), Department of Economics, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15bec7ecd591",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control, South China University of Technology, Guangzhou Higher Education Mega Cent",
+          "Guangdong Provincial Key Laboratory of Petrochemical Pollution Processes and Control, School of Environmental Science and Engineering, Guangdong University of P",
+          "School of Environment and Energy, South China University of Technology, Guangzhou 510006, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b28133fb766",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Singapore Centre for 3D Printing (SC3DP), Nanyang Technological University, 639798, Singapore; DTU SUSTAIN, Technical University of Denmark, Kongens, Lyngby 280"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-700e21c0ef9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, National University of Singapore , Singapore , 119077 , Singapore",
+          "Univesity Centre for Research and Development, Chandigarh University , Mohali , India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b6ae36f3879",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I113940042",
+        "institution_name": "Shanghai University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, National University of Singapore, 10 Kent Ridge, Singapore, Singapore",
+          "Department of Civil and Environmental Engineering, National University of Singapore, 10 Kent Ridge, Singapore; Key Laboratory of Organic Compound Pollution Cont",
+          "Key Laboratory of Organic Compound Pollution Control Engineering, School of Environmental and Chemical Engineering, Shanghai University, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d723a56bfc3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I114027177",
+        "institution_name": "University of North Carolina at Chapel Hill",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, Singapore, Singapore; Singapore Centre for Environmental Life Sciences Engineering, Nati"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61e5449dfb6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I114845381",
+        "institution_name": "National Institute of Technology Calicut",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, 117543, Singapore",
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, Singapore, 117543, Singapore",
+          "Department of Chemistry, National University of Singapore, 3 Science Drive-3, Singapore 117543, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4aa6d8c6158e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I12213908",
+        "institution_name": "Ming Chi University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Nanofibers and Nanotechnology, Mechanical Engineering Department, National University of Singapore, Singapore, Singapore",
+          "Center for Nanofibers and Nanotechnology, National University of Singapore, Singapore, 117576, Singapore",
+          "Center for Nanofibers and Nanotechnology, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9365d96ebb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I129923673",
+        "institution_name": "JEOL (Japan)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "JEOL Asia Pte. Ltd. Singapore Republic of Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-127d82f764c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I141649914",
+        "institution_name": "Nanchang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National Univ. of Singapore (Singapore)",
+          "NUS Environmental Research Institute, National University of Singapore, Singapore, Singapore",
+          "Nanchang Univ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f7977f2dccd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I142974352",
+        "institution_name": "National Sun Yat-sen University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "The Institute of Marine Ecology and Conservation (IMEC), National Sun Yat-sen University, Kaohsiung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90732412ee55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I16609230",
+        "institution_name": "Hunan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, PR China",
+          "School of Chemical and Biomedical Engineering, Nanyang Technological University, Singapore, 637459, Singapore",
+          "School of Chemical and Biomedical Engineering, Nanyang Technological University, Singapore, 637459, Singapore; College of Environmental Science and Engineering,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2dfc1bcac1e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, School of Biology and the Environment, Nanjing Forestry University, Nanjing 210037, China",
+          "Residues and Resource Reclamation Centre (R3C), Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, Clean Tech",
+          "Residues and Resource Reclamation Centre, Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, CleanTech One, 6"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60129547ffc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I168879160",
+        "institution_name": "Zhejiang University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "School of Civil Engineering and Architecture, Zhejiang University of Science and Technology, Hangzhou, 310023, China",
+          "School of Civil Engineering and Architecture, Zhejiang University of Science and Technology, Hangzhou, Zhejiang 310023, China; Zhejiang-Singapore Joint Laborato",
+          "Zhejiang-Singapore Joint Laboratory for Urban Renewal and Future City, Hangzhou, 310023, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c0a1149843b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I177055848",
+        "institution_name": "University of Brawijaya",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "Faculty of Fisheries and Marine Sciences, Universitas Brawijaya, Malang 65145, East Java, Indonesia aj Marine Resources Exploration and Management (MEXMA) Resea",
+          "Universitas Brawijaya, Malang 65145, East Java, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5585ac453f13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "The Institute of Marine Ecology and Conservation (IMEC), National Sun Yat-sen University, Kaohsiung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8f9279b0ec3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Polymer Science and Engineering, Sichuan University, Chengdu, 610065, China",
+          "NUS College of Design and Engineering, National University of Singapore, Singapore, 118429, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2ab1f43af09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I2738703131",
+        "institution_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "ICSM, University Montpellier, CEA, CNRS, ENSCM, 30207 Marcoule, France",
+          "Singapore-CEA Alliance for Research in Circular Economy (SCARCE), 62 Nanyang Drive, Singapore 637459, Singapore",
+          "Université Paris-Saclay, CEA, CNRS, NIMBE, LICSEN, 91191, Gif-sur-Yvette, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f6575ae4538",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Ophthalmology, National University Health System, Singapore 119228, Singapore",
+          "School of Optometry and Vision Science, University of New South Wales, Sydney, NSW 2052, Australia",
+          "Singapore Eye Research Institute, Singapore 169856, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e300056dae9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Genomics Institute at Shenzhen Chinese Academy of Agricultural Sciences Shenzhen China",
+          "Department of Biomedical Engineering National University of Singapore Singapore Singapore",
+          "Institute of Bast Fiber Crops & Center of Southern Economic Crops Chinese Academy of Agricultural Sciences Changsha China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caee7aff7b50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210154111",
+        "institution_name": "Université Gustave Eiffel",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "ESYCOM, CNRS UMR 9007, Univ. Gustave Eiffel, ESIEE Paris, 93162, Noisy-le-Grand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bb90ca53c6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210166576",
+        "institution_name": "First Affiliated Hospital Zhejiang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory for Diagnosis and Treatment of Infectious Diseases, National Clinical Research Center for Infectious Diseases, China-Singapore Belt and Roa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4126103226a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4387154752",
+        "institution_name": "ESIEE Paris",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "ESYCOM, CNRS UMR 9007, Univ. Gustave Eiffel, ESIEE Paris, 93162, Noisy-le-Grand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ceade96d3c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4387155313",
+        "institution_name": "Laboratoire d'électronique, systèmes de communication et microsystèmes",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "ESYCOM, CNRS UMR 9007, Univ. Gustave Eiffel, ESIEE Paris, 93162, Noisy-le-Grand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c0a7e18e136",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4391768041",
+        "institution_name": "State Key Laboratory of Diagnosis and Treatment of Infectious Diseases",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory for Diagnosis and Treatment of Infectious Diseases, National Clinical Research Center for Infectious Diseases, China-Singapore Belt and Roa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f35e4196db1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4391768235",
+        "institution_name": "State Key Laboratory of Heavy Oil",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Materials Science and Engineering, Nanyang Technological University, 639798, Singapore",
+          "State Key Laboratory of Heavy Oil Processing, Beijing Key Laboratory of Biogas Upgrading Utilization, China University of Petroleum-Beijing, Beijing, 102249, Ch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d1378c00ffe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405253839",
+        "institution_name": "Institute of Environmental Engineering",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, National University of Singapore, 117542, Singapore",
+          "Institute of Environmental Engineering, ETH Zürich, Laura-Hezner-Weg 7, 8093 Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-205dd50ba534",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405271766",
+        "institution_name": "State Key Laboratory of Chemical Resource Engineering",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Residues and Resource Reclamation Centre, Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, Clean Tech One,",
+          "State Key Laboratory of Chemical Resource Engineering, Beijing Key Laboratory of Energy Environmental Catalysis, Beijing University of Chemical Technology, Beij"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e23d2832fcc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom; The Nature Conservancy",
+          "Centre for Enzyme Innovation, School of Biological Sciences, University of Portsmouth, Portsmouth, Hampshire PO1 2DY, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a87a0882f3df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "Jeffrey Sachs Centre on Sustainable Development, Sunway University, Selangor Darul Ehsan 47500, Malaysia",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-017f1156b63e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I100188998",
+        "institution_name": "Harbin University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, Singapore 117543",
+          "Harbin University of Science and Technology, Harbin, Heilongjiang Province, China",
+          "School of Material Science and Chemical Engineering, Harbin University of Science and Technology, China; Department of Chemistry, National University of Singapo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db55b20564f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I11662577",
+        "institution_name": "Monash University Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Advanced Interdisciplinary Science and Technology, Henan University of Technology, 100 Lianhua Street, Zhengzhou 450001, China",
+          "Multidisciplinary Platform of Advanced Engineering, Department of Chemical Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan,",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, 21 Nanyang Link, Singapore 637371, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da4b27bc2967",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I125839683",
+        "institution_name": "Beijing Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Programmable Materials, School of Materials Science and Engineering, Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapor",
+          "Frontiers Science Center for High Energy Material, Beijing Key Laboratory of Photoelectronic/Electrophotonic Conversion Materials, Key Laboratory of Cluster Sci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fbd18aebf73b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I146620803",
+        "institution_name": "Wenzhou University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "National and Local Joint Engineering Research Center of Ecological Treatment Technology for Urban Water Pollution, Wenzhou University, Wenzhou 325035, China",
+          "School of Chemistry, Chemical Engineering, and Biotechnology, Nanyang Technological University, 62, Nanyang Drive, Singapore 637459, Singapore",
+          "School of Chemistry, Chemical Engineering, and Biotechnology, Nanyang Technological University, 62, Nanyang Drive, Singapore 637459, Singapore; National and Loc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b3ccef5ce35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore",
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "School of Ocean Sciences, Bangor University, Menai Bridge, Anglesey LL59 5AB, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9cbd7fae18c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I162827531",
+        "institution_name": "Indian Institute of Technology Bombay",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Indian Institute of Technology Bombay, Powai, Mumbai 400076, India",
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, Singapore 117543, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e62d7067bd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I173911158",
+        "institution_name": "Iowa State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Construction and Environmental Engineering, Iowa State University, Ames, IA, 50011, USA",
+          "Department of Civil, Construction and Environmental Engineering, Iowa State University, Ames, USA",
+          "Department of Civil, Construction, and Environmental Engineering, Iowa State University, Ames, IA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e30babd509d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I180670191",
+        "institution_name": "University of California, San Francisco",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Reproductive Sciences, Department of Obstetrics, Gynecology and Reproductive Sciences, University of California, San Francisco (UCSF), San Francisco,",
+          "Department of Environmental Science and Engineering, Fudan University, Shanghai 200433, China",
+          "Fudan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-233375c00976",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I187175081",
+        "institution_name": "Shaanxi University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Chinese-German Joint Laboratory for Natural Product Research, Shaanxi International Cooperation Demonstration Base, Shaanxi University of Technology, Hanzhong,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc41937ff1dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I193352282",
+        "institution_name": "Daegu Gyeongbuk Institute of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Science and Engineering, Daegu Gyeongbuk Institute of Science and Technology (DGIST), Daegu, 42988 Republic of Korea",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, 62 Nanyang Drive, Singapore, 637459 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-141ee6b90e4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I196345858",
+        "institution_name": "Chungnam National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Business, James Cook University, Singapore, Singapore",
+          "Visiting Professor of International Trade, Chungnam National University, Daejeon, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb5329f72fd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I197940685",
+        "institution_name": "National Oceanography Centre",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "National Oceanography Centre, Liverpool L3 5DA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-726937989fd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I203187632",
+        "institution_name": "University of the Philippines Visayas",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , College of Arts and Sciences , University of the Philippines Visayas , Miagao 5023 , Iloilo Philippines",
+          "Department of Chemistry, University of the Philippines Visayas, Miagao, Iloilo, Philippines, 5023; 3School of Materials Science and Engineering, Nanyang Technol",
+          "School of Materials Science and Engineering , Nanyang Technological University , Singapore , 639798 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67aa34243cb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I204553293",
+        "institution_name": "China University of Petroleum, Beijing",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Materials Science and Engineering, Nanyang Technological University, 639798, Singapore",
+          "State Key Laboratory of Heavy Oil Processing, Beijing Key Laboratory of Biogas Upgrading Utilization, China University of Petroleum-Beijing, Beijing, 102249, Ch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-378788aba9b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I277688954",
+        "institution_name": "Université Paris-Saclay",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Université Paris-Saclay, CEA, CNRS, NIMBE, LICSEN, 91191, Gif-sur-Yvette, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eef50e9bdcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I2799740997",
+        "institution_name": "Royal Perth Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Cornea and Oculoplastics Units, Department of Ophthalmology, Royal Perth Hospital, Perth, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04c60f926baf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I3018483916",
+        "institution_name": "University Medical Center Utrecht",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Respiratory Medicine, Center of Translational Immunology, University Medical Center Utrecht, Lundlaan 6, Mail Room KC02.085.2, Utrecht, 3584 EA, T",
+          "Singapore Eye Research Institute, Singapore, Singapore",
+          "Translational Immunology Institute, Singhealth DUKE-NUS Academic Medical Center, Singapore, 169857, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc988273a9eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I36399199",
+        "institution_name": "Nanjing University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemica'l and Biomolecular Engineering, National University of Singapore, 117576 Singapore",
+          "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology, Nanjing, Jiangsu 210094, PR China",
+          "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology, Nanjing, Jiangsu 210094, PR China; Department of Chemica'l and Biomo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cff978abfffe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210097354",
+        "institution_name": "Sun Yat-sen Memorial Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Cardiovascular and Metabolic Disorders Program, Duke-National University of Singapore Medical School , ,",
+          "Cardiovascular and Metabolic Disorders Program, Duke-National University of Singapore Medical School , 169857 Singapore, Singapore",
+          "Department of Cardiology, Sun Yat-sen Memorial Hospital of Sun Yat-sen University , Guangzhou ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2068d3c82040",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210101301",
+        "institution_name": "Northeast Institute of Geography and Agroecology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, 1 Create way, Create Tower, #15-02, Singapore 138602, Singapore",
+          "NUS Environmental Research Institute, National University of Singapore, Singapore 138602, Singapore",
+          "Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences, Changchun 130102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d4d80e969d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210133150",
+        "institution_name": "University of Science and Technology, Meghalaya",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Applied Sciences, University of Science and Technology, Techno City, Kling Road, Baridua 9th Mile, Ri Bhoi, Meghalaya, 793101",
+          "Division of Chemistry and Biological Chemistry, School of Physical and Mathematical Sciences, Nanyang Technological University, 21 Nanyang Link, Singapore, 6373"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c63aa636267d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210148737",
+        "institution_name": "CHA University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agency for Science, Technology and Research (A*STAR), Singapore, Singapore",
+          "CHA University, Seongnam, Republic of Korea",
+          "Department of Medical Science, School of Medicine, Seongnam, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3b59231b23e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210165339",
+        "institution_name": "Ningbo Institute of Industrial Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE2) Agency for Science, Technology and Research (A*STAR) 1 Pesek Road Jurong Island Singap",
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE2), Agency for Science, Technology and Research (A*STAR), 1 Pesek Road, Jurong Island, Si",
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE<sup>2</sup>) Agency for Science, Technology and Research (A*STAR) 1 Pesek Road Jurong Is"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03f6d59363d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I42934936",
+        "institution_name": "Dublin City University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9097fd3058a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I43313876",
+        "institution_name": "Dalian Maritime University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Dalian Maritime University, Dalian, China",
+          "Department of Civil Engineering, Dalian Maritime University, Dalian, China; School of Civil and Environmental Engineering, Nanyang Technological University, Sin",
+          "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09e0a76993d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4391768076",
+        "institution_name": "State Key Laboratory for Modification of Chemical Fibers and Polymer Materials",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Computer Engineering, National University of Singapore, 4 Engineering Drive 3, Singapore 117583, Singapore",
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE2) Agency for Science, Technology and Research (A*STAR) 1 Pesek Road Jurong Island Singap",
+          "Institute of Sustainability for Chemicals, Energy and Environment (ISCE<sup>2</sup>) Agency for Science, Technology and Research (A*STAR) 1 Pesek Road Jurong Is"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57d1d45bbb7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4396570619",
+        "institution_name": "Great Bay University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Advanced Interdisciplinary Science and Technology, Henan University of Technology, 100 Lianhua Street, Zhengzhou 450001, China",
+          "Division of Chemistry and Biological Chemistry, School of Chemistry, Chemical Engineering & Biotechnology, Nanyang Technological University, Singapore 637371, S",
+          "Multidisciplinary Platform of Advanced Engineering, Department of Chemical Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40f0ea123350",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405279373",
+        "institution_name": "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University, Wuxi 214122, Jiangsu Province, China",
+          "School of Chemistry, Chemical Engineering and Biotechnology, College of Science, Nanyang Technological University 637616, Singapore",
+          "School of Food Science and Technology, Jiangnan University, Wuxi 214122, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2874b34fdee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I5124864",
+        "institution_name": "École Polytechnique Fédérale de Lausanne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Sciences and Engineering École Polytechnique Fédérale de Lausanne (EPFL) Lausanne Switzerland",
+          "Institute of Materials Research and Engineering (IMRE) Agency for Science, Technology and Research (A*STAR) Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9bfbf70910c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I57206974",
+        "institution_name": "New York University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Psychology, New York University, New York, NY, USA",
+          "Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-970d3cf09a26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I60134161",
+        "institution_name": "Nagoya University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Systems Engineering, Nagoya University, Tokai National Higher Education and Research, 464-8603, Japan",
+          "Residues and Resource Reclamation Centre (R3C), Nanyang Environment and Water Research Institute, Nanyang Technological University, 637141, Singapore",
+          "Residues and Resource Reclamation Centre (R3C), Nanyang Environment and Water Research Institute, Nanyang Technological University, 637141, Singapore; Departmen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8695b026767b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a519d5db75c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I96413208",
+        "institution_name": "Swinburne University of Technology Sarawak Campus",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Department of Science and Technology Studies, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc9ee93c0e2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Membrane Separations, Adsorption, Catalysis, and Spectroscopy for Sustainable Solutions (cMACS), Department of Microbial and Molecular Systems, KU Leuven, Celes",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, 21 Nanyang Link, Singapore, 637371"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eac0282fbf21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I100063501",
+        "institution_name": "Brighton and Sussex Medical School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Brighton and Sussex Medical School, Brighton, UK",
+          "Centre for Sustainable Medicine, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2fb8104966d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I102345215",
+        "institution_name": "Xihua University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "School of Food and Bioengineering, Xihua University, Chengdu, Sichuan Province, China; State Key Laboratory of Food Science and Resources, Jiangnan University,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98fab743983f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I109935558",
+        "institution_name": "Ningbo University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "ADepartment of Biological Sciences, National University of Singapore, 14 Science Drive 4, Singapore 117558, Republic of Singapore",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, Singapore 117558, Republic of Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64d5341e4bd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1288051870",
+        "institution_name": "Organisation de Coopération et de Développement Economiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Myanmar",
+          "OECD countries , Japan , Korea , Singapore Yes No Indonesia , Malaysia , Philippines , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ef6b5f6915e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1310815967",
+        "institution_name": "Central European Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06132c3cf9c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1324840837",
+        "institution_name": "Hewlett-Packard (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "The Comtech, Hewlett Packard Singapore (Private) Limited, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-885a8bd36379",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1334329717",
+        "institution_name": "World Bank",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Environment, Natural Resources and Blue Economy, The World Bank, 10 Marina Blvd, Singapore 018983, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc8db9ac3b70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I1344073410",
+        "institution_name": "Howard Hughes Medical Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, Singapore, Singapore; Singapore Centre for Environmental Life Sciences Engineering, Nati"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31c4ae355c8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I141596103",
+        "institution_name": "University of Lisbon",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Engineering Product Development Pillar, Singapore University of Technology and Design, 8 Somapah Road, Singapore, 487372, Singapore",
+          "IDMEC, Instituto Superior Técnico, University of Lisbon, Av. Rovisco Pais, 1049-001, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c2d51362440",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cce84b5dbec7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I162714631",
+        "institution_name": "George Mason University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Policy, George Mason University, Fairfax, VA, United States of America",
+          "Lee Kong Chian Natural History Museum, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c66a39f62d19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I16295237",
+        "institution_name": "Gansu Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "AB Vista Asia Pte., Ltd., Singapore City, Singapore",
+          "Faculty of Animal Science and Technology, Gansu Agricultural University, Lanzhou, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d83423f2b6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I165488957",
+        "institution_name": "Lingnan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Institute of Materials Research and Engineering (IMRE), Agency for Science, Technology and Research (A*STAR), 2 Fusionopolis Way, Innovis #08-03, Singapore, 138",
+          "School of Interdisciplinary Studies, Lingnan University, Tuen Mun, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35598ba54fa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f7e2c4cba44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I189966903",
+        "institution_name": "Northern Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Haematology, Tan Tock Seng Hospital, Singapore",
+          "Department of Medicine, Northern Health, University of Melbourne, Epping, Victoria, Australia",
+          "KLARIS Precision Health Research Clinic, Tan Tock Seng Hospital, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eaea735f5df7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I197518295",
+        "institution_name": "IZA - Institute of Labor Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7923faf06b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I23582244",
+        "institution_name": "Ho Chi Minh City University of Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "NUS Environmental Research Institute, National University of Singapore, 5A Engineering Drive 1, 117411, Singapore; Department of Environmental Engineering, Facu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d926e594ace2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I253829411",
+        "institution_name": "Davao Oriental State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "Regional Integrated Coastal Resource Management Center (RIC-XI), hosted by Davao Oriental State University (DOrSU), City of Mati, Davao Oriental, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf6f038f0cb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I2802814319",
+        "institution_name": "Northern Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Haematology, Tan Tock Seng Hospital, Singapore",
+          "Department of Medicine, Northern Health, University of Melbourne, Epping, Victoria, Australia",
+          "KLARIS Precision Health Research Clinic, Tan Tock Seng Hospital, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e61699d5306",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I36152291",
+        "institution_name": "Henan University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Advanced Interdisciplinary Science and Technology, Henan University of Technology, 100 Lianhua Street, Zhengzhou 450001, China",
+          "Multidisciplinary Platform of Advanced Engineering, Department of Chemical Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan,",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, 21 Nanyang Link, Singapore 637371, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f2b98acd28d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210086020",
+        "institution_name": "Vinh Long University of Technology Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, National University of Singapore, Singapore",
+          "University of Cuu Long, Vinh Long, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cac5dbe8604b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210088191",
+        "institution_name": "Agricultural Genomics Institute at Shenzhen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Genomics Institute at Shenzhen Chinese Academy of Agricultural Sciences Shenzhen China",
+          "Department of Biomedical Engineering National University of Singapore Singapore Singapore",
+          "Institute of Bast Fiber Crops & Center of Southern Economic Crops Chinese Academy of Agricultural Sciences Changsha China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b757a2c400d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210089979",
+        "institution_name": "Carnegie Mellon University Qatar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c8134c17873",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210094438",
+        "institution_name": "Institute of Bast Fiber Crops",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Genomics Institute at Shenzhen Chinese Academy of Agricultural Sciences Shenzhen China",
+          "Department of Biomedical Engineering National University of Singapore Singapore Singapore",
+          "Institute of Bast Fiber Crops & Center of Southern Economic Crops Chinese Academy of Agricultural Sciences Changsha China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6be0a2aee76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210097148",
+        "institution_name": "World Wildlife Fund",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "The World Wide Fund for Nature (WWF), 354 Tanglin Road, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-433f235349aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210111986",
+        "institution_name": "Nanjing Hydraulic Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Eco-Environment Research, Nanjing Hydraulic Research Institute, Nanjing, 210098, China",
+          "Energy and Environmental Sustainability Solutions for Megacities (E2S2), Campus for Research Excellence and Technological Enterprise (CREATE), Singapore, 138602",
+          "National University of Singapore Environment Research Institute, National University of Singapore, Singapore, 138602, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a00fe64cc6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210117288",
+        "institution_name": "Central European Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8798f9a8e8d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210118556",
+        "institution_name": "Sichuan Cancer Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, National University of Singapore, 10 Kent Ridge, Singapore, Singapore",
+          "Department of Civil and Environmental Engineering, National University of Singapore, 10 Kent Ridge, Singapore; Sichuan Cancer Hospital, Chengdu, China",
+          "Sichuan Cancer Hospital, Chengdu, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b5254704083",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210122269",
+        "institution_name": "Wuhan Botanical Garden",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Aquatic Botany and Watershed Ecology, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, China",
+          "NUS Environmental Research Institute, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31e20fecfeb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210122878",
+        "institution_name": "Chongqing 2D Materials Institute (China)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Chongqing 2D Materials Institute Liangjiang New Area Chongqing 400714 China",
+          "Department of Materials Science and Engineering National University of Singapore 9 Engineering Drive 1 Singapore 117575 Singapore",
+          "Institute for Functional Intelligent Materials National University of Singapore 9 Engineering Drive 1 Singapore 117575 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55a5287b5b14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3e81fe290b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210128140",
+        "institution_name": "Guangdong University of Petrochemical Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control, South China University of Technology, Guangzhou Higher Education Mega Cent",
+          "Guangdong Provincial Key Laboratory of Petrochemical Pollution Processes and Control, School of Environmental Science and Engineering, Guangdong University of P",
+          "School of Environment and Energy, South China University of Technology, Guangzhou 510006, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f642e7ee512",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210128565",
+        "institution_name": "CEA Paris-Saclay",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Université Paris-Saclay, CEA, CNRS, NIMBE, LICSEN, 91191, Gif-sur-Yvette, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1242c9461b4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210131147",
+        "institution_name": "SRM University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Department of Physics, SRM University AP, Amaravati 522502, India",
+          "Organic Electronics Research Center, Mingchi University of Technology, New Taipei City 24301, Taiwan",
+          "Sunkonnect Pte Ltd., Singapore 637141, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62a1966b0a37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210143636",
+        "institution_name": "CEA Marcoule",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "ICSM, University Montpellier, CEA, CNRS, ENSCM, 30207 Marcoule, France",
+          "Singapore-CEA Alliance for Research in Circular Economy (SCARCE), 62 Nanyang Drive, Singapore 637459, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c152d4c93379",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210144285",
+        "institution_name": "Guangdong Provincial Academy of Environmental Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Laboratory of New Pollutants Risk Assessment and Control, Guangdong Provincial Academy of Environmental Science, 10th Floor, No. 7 Tengfei 1st Street, Sino-Sing",
+          "Laboratory of New Pollutants Risk Assessment and Control, Guangdong Provincial Academy of Environmental Sciences, Guangzhou 510055, People’s Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e2a696ab052",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34ae688086d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210147247",
+        "institution_name": "Institut de Chimie Séparative de Marcoule",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "ICSM, University Montpellier, CEA, CNRS, ENSCM, 30207 Marcoule, France",
+          "Singapore-CEA Alliance for Research in Circular Economy (SCARCE), 62 Nanyang Drive, Singapore 637459, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5920da9ff834",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210153550",
+        "institution_name": "Beijing Tsinghua Chang Gung Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77607de352f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210153668",
+        "institution_name": "Wenzhou-Kean University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "APD Lab, Wenzhou-Kean University, 88 Daxue Road, Ouhai, Wenzhou, 325060, Zhejiang Province, China",
+          "James Cook University, Singapore, 387380, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95b9fd9ccab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210160793",
+        "institution_name": "Institute of Geographic Sciences and Natural Resources Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "National University of Singapore (Suzhou) Research Institute, Suzhou, 215128, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a06c5f40b0c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4387152517",
+        "institution_name": "Instituto Superior Técnico",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Engineering Product Development Pillar, Singapore University of Technology and Design, 8 Somapah Road, Singapore, 487372, Singapore",
+          "IDMEC, Instituto Superior Técnico, University of Lisbon, Av. Rovisco Pais, 1049-001, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a45d87996662",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4387154156",
+        "institution_name": "NHL Stenden University of Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "The Institute of Marine Ecology and Conservation (IMEC), National Sun Yat-sen University, Kaohsiung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33f02947462d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4391767884",
+        "institution_name": "State Key Laboratory of Microbial Metabolism",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Microbial Metabolism & School of Life Sciences & Biotechnology, Shanghai Jiao Tong University, Shanghai 200240, China; SJTU Asia-Pacific"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ffbd22ed62b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405257516",
+        "institution_name": "Instituto Superior Técnico Instituto de Engenharia Mecânica",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Engineering Product Development Pillar, Singapore University of Technology and Design, 8 Somapah Road, Singapore, 487372, Singapore",
+          "IDMEC, Instituto Superior Técnico, University of Lisbon, Av. Rovisco Pais, 1049-001, Lisbon, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90074017771b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405261831",
+        "institution_name": "Collège MacDonald",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre of Sustainable Nanotechnology, School of Chemical and Life Sciences, Nanyang Polytechnic, Singapore, Singapore",
+          "Department of Food Science and Agricultural Chemistry, Macdonald Campus, McGill University, Sainte-Anne-de-Bellevue, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ccb77816eca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405263171",
+        "institution_name": "City University of Hong Kong (Dongguan)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Biomedical Engineering Programme, City University of Hong Kong (Dongguan), Dongguan, 523808, China",
+          "Institute for Health Innovation and Technology (iHealthtech), National University of Singapore, Singapore, 117599 Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23164fa35022",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405271306",
+        "institution_name": "Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control, South China University of Technology, Guangzhou Higher Education Mega Cent",
+          "Guangdong Provincial Key Laboratory of Petrochemical Pollution Processes and Control, School of Environmental Science and Engineering, Guangdong University of P",
+          "School of Environment and Energy, South China University of Technology, Guangzhou 510006, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dcc5cf6868f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405273335",
+        "institution_name": "China-Singapore International Joint Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Atmospheric Environment and Pollution Control, South China University of Technology, Guangzhou Higher Education Mega Cent",
+          "Guangdong Provincial Key Laboratory of Petrochemical Pollution Processes and Control, School of Environmental Science and Engineering, Guangdong University of P",
+          "School of Environment and Energy, South China University of Technology, Guangzhou 510006, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9d56a9a167a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I50632499",
+        "institution_name": "Chongqing University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Division of Chemistry and Biological Chemistry, School of Physical and Mathematical Sciences, Nanyang Technological University, 21 Nanyang Link, Singapore 63737",
+          "School of Materials Science and Engineering, Chongqing University of Technology, Chongqing 400054, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b32ec40d5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I56085075",
+        "institution_name": "University of Tartu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Agency for Science, Technology and Research (A*STAR) - Institute of Molecular and Cell Biology, 61 Biopolis Drive, 138673, Singapore",
+          "National University of Singapore (NUS) - Department of Psychological Medicine, Singapore, Singapore",
+          "University of Tartu - Institute of Molecular and Cell Biology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b78c2f668809",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I59270414",
+        "institution_name": "Indian Institute of Science Bangalore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Indian Institute of Science, CV Raman Avenue, Bangalore, Karnataka, 560012 India",
+          "Division of Chemistry and Biological Chemistry, School of Physical and Mathematical Sciences, Nanyang Technological University, 21 Nanyang Link, Singapore, 6373"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cb2e7e3b1c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I617233",
+        "institution_name": "University of San Carlos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "College of Alice & Peter Tan, National University of Singapore, 8 College Avenue East, 138615, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ef9dd4d3397",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I75955062",
+        "institution_name": "Henan Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Biotechnology Center, Nanyang Environment and Water Research Institute, Nanyang Technological University, Singapore 637141, Singapore",
+          "College of Life Sciences, Henan Normal University, Xinxiang 453007, China",
+          "College of Life Sciences, Henan Normal University, Xinxiang 453007, China; Henan Province Engineering Laboratory for Bioconversion Technology of Functional Micr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08629a6c12e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Center for Reproductive Sciences, Department of Obstetrics, Gynecology and Reproductive Sciences, University of California, San Francisco (UCSF), San Francisco,",
+          "Department of Environmental Science and Engineering, Fudan University, Shanghai 200433, China",
+          "Fudan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e86efdbafc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I8692664",
+        "institution_name": "University of Oklahoma",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, National University of Singapore, Singapore",
+          "School of Sustainable Chemical, Biological and Materials Engineering, The University of Oklahoma, Norman, OK, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59def08d5b29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I88830068",
+        "institution_name": "Shaanxi Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "College of Food Engineering and Nutrition Science, Shaanxi Normal University, Xi'an, Shaanxi 710119, China; Department of Food Science and Technology, Faculty o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8632aa8e72f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I90745801",
+        "institution_name": "University of New England",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": [
+          "Centre for Urban Greenery and Ecology, National Parks Board, Singapore 259569, Singapore",
+          "School of Environmental and Rural Science, University of New England, Armidale, New South Wales 2351, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4094024ba3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I92528248",
+        "institution_name": "Qatar Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Singapore\"",
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27c5ede21a7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I102272798",
+        "institution_name": "INSEAD",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c15ec3d20a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I3130258093",
+        "institution_name": "American International School in Egypt",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-beb68ad36ea7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210139915",
+        "institution_name": "American School of Milan",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6016ffb66c4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4210149427",
+        "institution_name": "INSEAD",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36823817489e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405273671",
+        "institution_name": "Sekolah Tinggi Ilmu Tarbiyah (STIT) Sunan Giri Bima",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36f482234b5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405274217",
+        "institution_name": "Universitas Bina Taruna Gorontalo",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c3485693912",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Singapore?",
+      "evidence": {
+        "institution_id": "I4405274337",
+        "institution_name": "Institut Teknologi dan Bisnis Bina Sarana Global",
+        "works": 1,
+        "signals": [
+          "author country SG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3801f7655f21",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405278348",
+        "institution_name": "Centre for Hydrogen and Carbon Innovations",
+        "works": 5
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    }
+  ]
+}

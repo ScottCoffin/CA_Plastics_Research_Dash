@@ -1,0 +1,543 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:24:57Z",
+  "region": "new-caledonia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-04cb33028c31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd08b33540dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c57692f64aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210157513",
+        "institution_name": "Écologie Marine Tropicale des Océans Pacifique et Indien",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95625dbc522f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef57aaa0d7a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I24715933",
+        "institution_name": "University of Reunion Island",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a52ed2b5168",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-730a777a9bc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a76ce7c8b092",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210142374",
+        "institution_name": "Institut Méditerranéen de Biodiversité et d'Ecologie Marine et Continentale",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13c52c73649c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210144707",
+        "institution_name": "Observatoire Océanologique de Banyuls-sur-Mer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef897251548d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210164672",
+        "institution_name": "Laboratoire d'Océanographie Microbienne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55d2c8e5f4ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I113428412",
+        "institution_name": "École Normale Supérieure de Lyon",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD—Université de La Réunion—CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf7b79da9c2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I142637625",
+        "institution_name": "Okinawa Institute of Science and Technology Graduate University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Fondation Tara Océan, Base Tara, 8 Rue de Prague, Paris 75012, France",
+          "Okinawa Institute of Science and Technology, Onna, Japan",
+          "Shimoda Marine Research Center, University of Tsukuba, Shimoda 5-10-1, Shizuoka 415-0025, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-132a1787212e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I154130895",
+        "institution_name": "University of Auckland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "3 Institut Méditerranéen de Biodiversité et d'Ecologie marine et continentale (IMBE), Aix Marseille Université, CNRS, IRD, Avignon Université, Nouméa, New Caled",
+          "School of Biological Sciences, University of Auckland, Auckland, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a31c15897c69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210109151",
+        "institution_name": "Labex Corail",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD-Université de La Réunion-CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia; Aix Marseille Univ, Avignon U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fcb32561a8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4405280901",
+        "institution_name": "Fondation Tara Océan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Fondation Tara Océan, Base Tara, 8 Rue de Prague, Paris 75012, France",
+          "Okinawa Institute of Science and Technology, Onna, Japan",
+          "Shimoda Marine Research Center, University of Tsukuba, Shimoda 5-10-1, Shizuoka 415-0025, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b5e5a617df1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4405286705",
+        "institution_name": "Shimoda Marine Research Center, University of Tsukuba",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"New Caledonia\"",
+          "author country NC"
+        ],
+        "affiliation_examples": [
+          "Fondation Tara Océan, Base Tara, 8 Rue de Prague, Paris 75012, France",
+          "Okinawa Institute of Science and Technology, Onna, Japan",
+          "Shimoda Marine Research Center, University of Tsukuba, Shimoda 5-10-1, Shizuoka 415-0025, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0f1b7adbcea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 2,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-829c7cc98831",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 2,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cadb3dbc3747",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I1306264927",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0ed22fe7d48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210091584",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ec309df56f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210108561",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8326001d489",
+      "kind": "institution_in_region",
+      "question": "Is this institution in New Caledonia?",
+      "evidence": {
+        "institution_id": "I4210134548",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country NC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

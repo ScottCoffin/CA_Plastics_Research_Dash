@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "south-africa",
+  "name": "South Africa",
+  "iso": "ZA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1119,
+    "first_year": 1983,
+    "last_complete_year": 2025,
+    "works_with_pmid": 354
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 90,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 84,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 82,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 107,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 172,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 189,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 223,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 558
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 65
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 29
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 27
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 20
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 20
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 16
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 14
+    },
+    {
+      "id": "T11119",
+      "name": "Urban Stormwater Management Solutions",
+      "count": 14
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 13
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I157614274",
+      "name": "University of Cape Town",
+      "ror": "https://ror.org/03p74gp79",
+      "type": "education",
+      "works": 167
+    },
+    {
+      "id": "I24027795",
+      "name": "University of Johannesburg",
+      "ror": "https://ror.org/04z6c2n17",
+      "type": "education",
+      "works": 159
+    },
+    {
+      "id": "I95023434",
+      "name": "University of KwaZulu-Natal",
+      "ror": "https://ror.org/04qzfn040",
+      "type": "education",
+      "works": 96
+    },
+    {
+      "id": "I177181097",
+      "name": "Durban University of Technology",
+      "ror": "https://ror.org/0303y7a51",
+      "type": "education",
+      "works": 95
+    },
+    {
+      "id": "I165390105",
+      "name": "University of South Africa",
+      "ror": "https://ror.org/048cwvf49",
+      "type": "education",
+      "works": 87
+    },
+    {
+      "id": "I26092322",
+      "name": "Stellenbosch University",
+      "ror": "https://ror.org/05bk57929",
+      "type": "education",
+      "works": 86
+    },
+    {
+      "id": "I203238179",
+      "name": "Rhodes University",
+      "ror": "https://ror.org/016sewp10",
+      "type": "education",
+      "works": 83
+    },
+    {
+      "id": "I192619145",
+      "name": "University of the Witwatersrand",
+      "ror": "https://ror.org/03rp50x72",
+      "type": "education",
+      "works": 68
+    },
+    {
+      "id": "I56947373",
+      "name": "FitzPatrick Institute of African Ornithology",
+      "ror": "https://ror.org/05rgme147",
+      "type": "nonprofit",
+      "works": 66
+    },
+    {
+      "id": "I99712911",
+      "name": "Nelson Mandela University",
+      "ror": "https://ror.org/03r1jm528",
+      "type": "education",
+      "works": 66
+    },
+    {
+      "id": "I21360634",
+      "name": "Council for Scientific and Industrial Research",
+      "ror": "https://ror.org/05j00sr48",
+      "type": "government",
+      "works": 63
+    },
+    {
+      "id": "I27765905",
+      "name": "North-West University",
+      "ror": "https://ror.org/010f1sq29",
+      "type": "education",
+      "works": 57
+    },
+    {
+      "id": "I69552723",
+      "name": "University of Pretoria",
+      "ror": "https://ror.org/00g0p6g84",
+      "type": "education",
+      "works": 53
+    },
+    {
+      "id": "I159253421",
+      "name": "Cape Peninsula University of Technology",
+      "ror": "https://ror.org/056e9h402",
+      "type": "education",
+      "works": 45
+    },
+    {
+      "id": "I869660684",
+      "name": "University of the Western Cape",
+      "ror": "https://ror.org/00h2vm590",
+      "type": "education",
+      "works": 39
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5023495526",
+      "name": "Peter G. Ryan",
+      "works": 77
+    },
+    {
+      "id": "A5091797422",
+      "name": "Tatenda Dalu",
+      "works": 37
+    },
+    {
+      "id": "A5077379900",
+      "name": "Vonica Perold",
+      "works": 28
+    },
+    {
+      "id": "A5083295199",
+      "name": "Gerardo I. Zardi",
+      "works": 24
+    },
+    {
+      "id": "A5041267807",
+      "name": "Conrad A. J. Sparks",
+      "works": 23
+    },
+    {
+      "id": "A5050344661",
+      "name": "Laurent Seuront",
+      "works": 22
+    },
+    {
+      "id": "A5014209442",
+      "name": "Katy R. Nicastro",
+      "works": 21
+    },
+    {
+      "id": "A5058721804",
+      "name": "Linton F. Munyai",
+      "works": 18
+    },
+    {
+      "id": "A5076882731",
+      "name": "Trishan Naidoo",
+      "works": 17
+    },
+    {
+      "id": "A5050511891",
+      "name": "Eleanor A. Weideman",
+      "works": 15
+    },
+    {
+      "id": "A5005055176",
+      "name": "Oghenekaro Nelson Odume",
+      "works": 14
+    },
+    {
+      "id": "A5050481392",
+      "name": "Faizal Bux",
+      "works": 14
+    },
+    {
+      "id": "A5064163343",
+      "name": "Thendo Mutshekwa",
+      "works": 14
+    },
+    {
+      "id": "A5073254183",
+      "name": "Sudhakar Muniyasamy",
+      "works": 14
+    },
+    {
+      "id": "A5019648023",
+      "name": "Sheena Kumari",
+      "works": 13
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 111
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 100
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 98
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 87
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 65
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 64
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 57
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 49
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 45
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 42
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in South Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in South Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in South Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in South Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from South Africa beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in South Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South Africa can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

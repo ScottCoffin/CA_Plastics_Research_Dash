@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "united-states",
+  "name": "United States",
+  "iso": "US",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 12764,
+    "first_year": 1951,
+    "last_complete_year": 2025,
+    "works_with_pmid": 4732
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 29,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 55,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 37,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 36,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 58,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 42,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 57,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 46,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 58,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 54,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 61,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 75,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 99,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 103,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 114,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 129,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 148,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 207,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 227,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 321,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 453,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 660,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 859,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1088,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1300,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 1760,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 1989,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 2236,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 5675
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 658
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 503
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 205
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 163
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 162
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 159
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 107
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 107
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 91
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I24603500",
+      "name": "University of Massachusetts Amherst",
+      "ror": "https://ror.org/0072zz521",
+      "type": "education",
+      "works": 254
+    },
+    {
+      "id": "I87216513",
+      "name": "Michigan State University",
+      "ror": "https://ror.org/05hs6h993",
+      "type": "education",
+      "works": 224
+    },
+    {
+      "id": "I137902535",
+      "name": "North Carolina State University",
+      "ror": "https://ror.org/04tj63d06",
+      "type": "education",
+      "works": 218
+    },
+    {
+      "id": "I91045830",
+      "name": "Texas A&M University",
+      "ror": "https://ror.org/01f5ytq51",
+      "type": "education",
+      "works": 201
+    },
+    {
+      "id": "I72951846",
+      "name": "Washington State University",
+      "ror": "https://ror.org/05dk0ce17",
+      "type": "education",
+      "works": 199
+    },
+    {
+      "id": "I97018004",
+      "name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "type": "education",
+      "works": 194
+    },
+    {
+      "id": "I173911158",
+      "name": "Iowa State University",
+      "ror": "https://ror.org/04rswrd78",
+      "type": "education",
+      "works": 192
+    },
+    {
+      "id": "I84218800",
+      "name": "University of California, Davis",
+      "ror": "https://ror.org/05rrcem69",
+      "type": "education",
+      "works": 184
+    },
+    {
+      "id": "I205783295",
+      "name": "Cornell University",
+      "ror": "https://ror.org/05bnh6r87",
+      "type": "education",
+      "works": 182
+    },
+    {
+      "id": "I102322142",
+      "name": "Rutgers, The State University of New Jersey",
+      "ror": "https://ror.org/05vt9qd57",
+      "type": "education",
+      "works": 178
+    },
+    {
+      "id": "I33213144",
+      "name": "University of Florida",
+      "ror": "https://ror.org/02y3ad647",
+      "type": "education",
+      "works": 177
+    },
+    {
+      "id": "I157725225",
+      "name": "University of Illinois Urbana-Champaign",
+      "ror": "https://ror.org/047426m28",
+      "type": "education",
+      "works": 176
+    },
+    {
+      "id": "I135310074",
+      "name": "University of Wisconsin–Madison",
+      "ror": "https://ror.org/01y2jtd41",
+      "type": "education",
+      "works": 175
+    },
+    {
+      "id": "I117965899",
+      "name": "University of Hawaiʻi at Mānoa",
+      "ror": "https://ror.org/01wspgy28",
+      "type": "education",
+      "works": 174
+    },
+    {
+      "id": "I130238516",
+      "name": "University of Minnesota",
+      "ror": "https://ror.org/017zqws13",
+      "type": "education",
+      "works": 172
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5035633946",
+      "name": "Baoshan Xing",
+      "works": 148
+    },
+    {
+      "id": "A5019205006",
+      "name": "Markus Flury",
+      "works": 59
+    },
+    {
+      "id": "A5085963115",
+      "name": "Wei‐Min Wu",
+      "works": 56
+    },
+    {
+      "id": "A5081541713",
+      "name": "Susanne M. Brander",
+      "works": 53
+    },
+    {
+      "id": "A5060724374",
+      "name": "Timothy J. Hoellein",
+      "works": 47
+    },
+    {
+      "id": "A5006583783",
+      "name": "Kuok Ho Daniel Tang",
+      "works": 44
+    },
+    {
+      "id": "A5018268999",
+      "name": "Gregg T. Beckham",
+      "works": 40
+    },
+    {
+      "id": "A5074822720",
+      "name": "Kara Lavender Law",
+      "works": 40
+    },
+    {
+      "id": "A5015823765",
+      "name": "Win Cowger",
+      "works": 38
+    },
+    {
+      "id": "A5084129541",
+      "name": "Jenna Jambeck",
+      "works": 37
+    },
+    {
+      "id": "A5004365422",
+      "name": "Anthony L. Andrady",
+      "works": 36
+    },
+    {
+      "id": "A5042231568",
+      "name": "Matthew J. Campen",
+      "works": 36
+    },
+    {
+      "id": "A5079737413",
+      "name": "Jason Christopher White",
+      "works": 36
+    },
+    {
+      "id": "A5025446566",
+      "name": "Douglas G. Hayes",
+      "works": 34
+    },
+    {
+      "id": "A5061351990",
+      "name": "Muhammad Rabnawaz",
+      "works": 34
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 1435
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 580
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 511
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 409
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 381
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 374
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 313
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 311
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 269
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 267
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in United States.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in United States.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in United States.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in United States.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from United States beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in United States.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United States can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

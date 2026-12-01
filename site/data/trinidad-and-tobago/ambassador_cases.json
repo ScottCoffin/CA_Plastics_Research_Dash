@@ -1,0 +1,187 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:19:15Z",
+  "region": "trinidad-and-tobago",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d9a8c39e5aef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I4210129319",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\"",
+          "author country TT"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Faculty of Engineering, The University of the West Indies, St. Augustine Campus, St Augustine, Trinidad and T",
+          "Department of Mechanical and Manufacturing Engineering, The University of the West Indies, St. Augustine, Trinidad and Tobago",
+          "University of the West Indies"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-435be7c80a1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I4210158067",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\"",
+          "author country TT"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Manufacturing Engineering, The University of the West Indies, St. Augustine, Trinidad and Tobago",
+          "University of the West Indies"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d04b59a859cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I154570441",
+        "institution_name": "University of California, Santa Barbara",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\""
+        ],
+        "affiliation_examples": [
+          "Marine Science Institute, University of California Santa Barbara, Bldg. 520, Santa Barbara, California 93106-6150, USA; SpeSeas, 38 Papillon Drive, Signature Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e90d03a4035",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I3045169105",
+        "institution_name": "Southern University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\"",
+          "author country TT"
+        ],
+        "affiliation_examples": [
+          "Ocean Science and Engineering Department, Southern University of Science and Technology, Shenzhen, China",
+          "The University of the West Indies, St. Augustine, Trinidad and Tobago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b4ec2ee46ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I63871047",
+        "institution_name": "Galway-Mayo Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\"",
+          "author country TT"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, The University of the West Indies, St. Augustine, Trinidad and Tobago",
+          "Marine and Freshwater Research Centre, Galway Mayo Institute of Technology, Dublin Road, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-905153ebc9ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I79510175",
+        "institution_name": "Cardiff University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Trinidad and Tobago\"",
+          "author country TT"
+        ],
+        "affiliation_examples": [
+          "School of Biosciences, Cardiff University, Cardiff, UK",
+          "The University of the West Indies, Trinidad and Tobago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ad0c337cbb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Trinidad and Tobago?",
+      "evidence": {
+        "institution_id": "I4210103039",
+        "institution_name": "University of the West Indies",
+        "works": 1,
+        "signals": [
+          "author country TT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

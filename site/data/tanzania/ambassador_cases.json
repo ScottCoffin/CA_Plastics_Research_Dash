@@ -1,0 +1,594 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:10:50Z",
+  "region": "tanzania",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-90ef1dd5aa34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I107707843",
+        "institution_name": "Roskilde University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Faculty of Science, Sokoine University of Agriculture, P.O. Box 3038, Morogoro, Tanzania",
+          "Department of Environmental, Social and Spatial Change (ENSPAC), Roskilde University, Universitetsvej 1, PO. Box 260, DK-4000 Roskilde, Denmark",
+          "Department of Livestock and Fisheries Development, Mtwara District Council, P.O. Box 528, Mtwara, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f656e9d6d11b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I4210165525",
+        "institution_name": "Kenya Marine and Fisheries Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "School of Aquatic Sciences and Fisheries Technology, University of Dar es Salaam, Dar es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-544bcea37011",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Natural and Applied Sciences, University of Dar es Salaam, P.O. Box 35061, Dar es Salaam, Tanzania",
+          "Department of Civil and Environmental Engineering and Building Science, College of Science, Engineering and Technology, University of South Africa, P.O. Box 171"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be89d73301e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Electronics and Telecommunication Engineering, Dar Es Salaam Institute of Technology, 2958 Dar Es Salaam, Tanzania",
+          "Department of Electronics and Telecommunication Engineering, Dar Es Salaam Institute of Technology, P. O. Box 2958, Dar Es Salaam, Tanzania",
+          "Department of Physics and Mathematics, University of Eastern Finland, FI-80100 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78fea5b302e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environment, Florida International University, Miami, FL, USA",
+          "Department of Geospatial Science and Technology, Ardhi University, Dar es Salaam, P.O Box 35176, Dar es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62358b243b36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I27765905",
+        "institution_name": "North-West University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural and Agricultural Sciences, North West University, Private Bag X2046, Mmabatho 2735, South Africa",
+          "School of Materials, Energy, Water and Environmental Sciences, Nelson Mandela African Institution of Science and Technology, Arusha, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13f399561043",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "College of Fisheries and Aquatic Sciences, Mwalimu Julius K. Nyerere University of Agriculture and Technology, P.O. Box 976, Musoma, Tanzania",
+          "Department of Animal, Aquaculture and Range Sciences, Sokoine University of Agriculture, P.O. Box 3004, Morogoro, Tanzania",
+          "Section for Aquaculture, The North Sea Research Centre, Technical University of Denmark, DTU Aqua, P.O. Box 101, DK-9850, Hirtshals, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8a46ae3017f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, University Institute of Biotechnology, Chandigarh University, Mohali, Punjab, India",
+          "School of Agriculture, The State University of Zanzibar, Zanzibar, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f61232775d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "College of Natural Resources and Environment, South China Agricultural University, Guangdong, 510642, PR China",
+          "College of Natural Resources and Environment, South China Agricultural University, Guangzhou, China",
+          "Tanzania Agricultural Research Institute, Dodoma, 1571, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54f23c683c7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Food Microbiology and Food Preservation, Department of Food Safety and Food Quality, Faculty of Bioscience Engineering, Ghent University, Coupure",
+          "School of Life Sciences and Bioengineering, Nelson Mandela African Institution of Science and Technology, P.O. Box 447, Arusha, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ced9d7f4886",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Environmental Health and Ecological Sciences Department, Ifakara Health Institute, Ifakara, Tanzania",
+          "School of Biodiversity, One Health and Veterinary Medicine, University of Glasgow, Glasgow, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-059be783e000",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Tanzania\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54d098a7651d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I107077323",
+        "institution_name": "Worcester Polytechnic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Wollega University, P.O. Box 395, Nekemte, Ethiopia",
+          "Department of Civil, Environmental, and Architectural Engineering, Worcester Polytechnic Institute, Worcester, USA",
+          "School of Materials, Energy, Water and Environmental Sciences (MEWES), The Nelson Mandela African Institution of Science and Technology, P.O. Box 447, Arusha, T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c89990eaae27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Civil & Environmental Engineering Department, King Fahd University of Petroleum & Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+          "Civil and Environmental Engineering Department, Ardhi University (ARU), Dar Es Salaam 35176, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4d4ce714b4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Arusha Climate and Environmental Research Centre, Aga Khan University, Arusha, 23201, Tanzania; School of Resource and Environmental Management, Simon Fraser Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57a541821813",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Vrije Universiteit Brussel, Belgium & Institute of Marine Sciences, University of Dar es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77b04bf78328",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Transport Engineering & Technology, National Institute of Transport, Dar es Salaam, Tanzania",
+          "School of Civil Engineering, Central South University, No.932 South Lushan Road, Changsha, Hunan 410083, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c80f53f71f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I159253421",
+        "institution_name": "Cape Peninsula University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable Oceans, Faculty of Applied Sciences, Cape Peninsula University of Technology District Six Campus, Cape Town, South Africa",
+          "School of Aquatic Sciences and Fisheries Technology, University of Dar Es Salaam, P.O Box 60091, Dar Es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca5bc4daa195",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I16904388",
+        "institution_name": "Eduardo Mondlane University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Departament of Chemical Engineering, Faculty of Engineering, University of Eduardo Mondlane, Maputo, 257, Mozambique",
+          "Department of Food Science and Nutrition, Tanzania Food and Nutrition Centre, P.O. Box 977, Dar Es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb5454c7bab3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I18014758",
+        "institution_name": "Simon Fraser University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Arusha Climate and Environmental Research Centre, Aga Khan University, Arusha, 23201, Tanzania; School of Resource and Environmental Management, Simon Fraser Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a3ca1e0e311",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I301615471",
+        "institution_name": "Wollega University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Wollega University, P.O. Box 395, Nekemte, Ethiopia",
+          "Department of Civil, Environmental, and Architectural Engineering, Worcester Polytechnic Institute, Worcester, USA",
+          "School of Materials, Energy, Water and Environmental Sciences (MEWES), The Nelson Mandela African Institution of Science and Technology, P.O. Box 447, Arusha, T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1580fe6321f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I39343248",
+        "institution_name": "Humboldt-Universität zu Berlin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Tanzania\"",
+          "author country TZ"
+        ],
+        "affiliation_examples": [
+          "Humboldt-Universität zu Berlin, Thaer-Institute of Agricultural and Horticultural Sciences, Division Urban Plant Ecophysiology, Berlin, Germany",
+          "Sokoine University of Agriculture, School of Engineering and Technology, Department of Food Science and Agroprocessing, Morogoro, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3d693aa632a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I4210094393",
+        "institution_name": "Amref Health Africa",
+        "works": 1,
+        "signals": [
+          "author country TZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d6a22d100fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tanzania?",
+      "evidence": {
+        "institution_id": "I4210133028",
+        "institution_name": "Amref Health Africa",
+        "works": 1,
+        "signals": [
+          "author country TZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

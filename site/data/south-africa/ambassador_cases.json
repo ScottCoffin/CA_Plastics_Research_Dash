@@ -1,0 +1,4880 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:44:52Z",
+  "region": "south-africa",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 211,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ceb8da2315b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 47,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-591d7dd74d64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed5f08fbd67f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, Grahamstown, 6140, South Africa",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3a13fa4b2f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "CCMAR - Centro de Ciências do Mar [Faro] (FCMA, Universidade Do Algarve, Campus De Gambelas, , Faro - Portugal)",
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70b75cca4516",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I48840829",
+        "institution_name": "Tokyo University of Marine Science and Technology",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CNRS, Univ. Lille, Univ. Littoral Côte d'Opale, UMR 8187, LOG, Laboratoire d'Océanologie et de Géosciences, F 62930 Wimereux, France",
+          "Department of Marine Energy and Resource, Tokyo University of Marine Science and Technology, 4-5-7 Konan, Minato-ku, Tokyo, 108-8477, Japan",
+          "Department of Marine Resource and Energy, Tokyo University of Marine Science and Technology, 4-5-7 Konan, Minato-ku, Tokyo 108-8477, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffd1405cd755",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4387154462",
+        "institution_name": "Centro de Ciências do Mar do Algarve",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "ACentro de Ciências do Mar (CCMAR), University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, 6140 Grahamstown, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9c280ba037b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I71503853",
+        "institution_name": "University of Algarve",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "ACentro de Ciências do Mar (CCMAR), University of Algarve, Campus de Gambelas, PT-8005-139 Faro, Portugal",
+          "BDepartment of Zoology and Entomology, Rhodes University, 6140 Grahamstown, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f409c03fd848",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Invasion Biology, School for Climate Studies, Stellenbosch University, Stellenbosch, South Africa",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, BT9 5DL, Belfast, Northern Ireland, UK",
+          "School of Biological Sciences, Queens University Belfast, Belfast, BT9 5DL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24a97c28a08d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Mountain Futures (CMF), Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, China",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi",
+          "Department of Soil Science, Stellenbosch University, Private Bag X1, Matieland, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb31cc5e9213",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I216286881",
+        "institution_name": "Botswana International University of Science and Technology",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Botswana International University of Science and Technology, Department of Chemical, Materials and Metallurgical Engineering, Palapye, 00000, Botswana",
+          "Botswana International University of Science and Technology,Department of Chemical, Materials and Metallurgical Engineering,Palapye,Botswana,00000",
+          "Department of Chemical Engineering Technology, University of Johannesburg, Johannesburg 2001, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b15f2c7d7c26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "/o Scuola Internazionale Superiore di Studi Avanzati (SISSA) , via Bonomea 265 , Trieste 34136 , Italy (",
+          "DAFNAE - DAFNAE, University of Padova (Italy)",
+          "Department of Agronomy Food Natural Resources Animals and Environment (DAFNAE), Padova University, Agripolis, Viale dell'Università 16, 35020 Legnaro, Padova, I"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb37089af2b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210110009",
+        "institution_name": "Biologie des Organismes et Écosystèmes Aquatiques",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biologie des Organismes et Ecosystèmes Aquatiques",
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-883c02ead598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I98702875",
+        "institution_name": "Université de Caen Normandie",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro, 8005-139, Portugal; Department of Zoology and E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e98d7cc0a9e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I76661892",
+        "institution_name": "Federal University of Technology Minna",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, School of Life Sciences, Federal University of Technology, Minna, Niger State, Nigeria",
+          "Plant Omics Laboratory, Department of Biotechnology, Faculty of Natural Sciences, University of the Western Cape, Bellville, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6e6d84a2cbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Nanomaterials Science Research, Department of Chemical Sciences, University of Johannesburg, Doornfontein, 2028, Johannesburg, South Africa",
+          "Centre for Nanomaterials Science Research, Department of Chemical Sciences, University of Johannesburg, P.O. Box 17011, Doornfontein, 2028, Johannesburg, South",
+          "Department of Chemical Engineering, University of Ilorin, PMB 1515, Ilorin, Kwara State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-148ea3cd5ba8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Mineral Biogeochemistry, University of the Free State, Bloemfontein, 9301, Free State, South Africa",
+          "Centre for Mineral Biogeochemistry, University of the Free State, Bloemfontein, South Africa",
+          "Department Ecotoxicology, Helmholtz Centre for Environmental Research, UFZ, Leipzig, Germany; Centre for Mineral Biogeochemistry, University of the Free State,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-678393abb862",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACentre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Aust",
+          "BFight Food Waste Cooperative Research Centre, Wine Innovation Central Building Level 1, Waite Campus, Urrbrae, SA 5064, Australia",
+          "Centre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Austr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a987d4cdf521",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I181631907",
+        "institution_name": "University of Ibadan",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Nanomaterials Science Research, Department of Chemical Sciences, University of Johannesburg, P.O. Box 17011, Doornfontein, 2028, Johannesburg, South",
+          "Department of Chemistry, University of Ibadan, Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b184f7d69f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute (FABI), University of Pretoria, Private Bag X20, Hatfie",
+          "Microbiology, Department of Biology, Utrecht University, Padualaan 8, Utrecht, 3584 CH, The Netherlands",
+          "Westerdijk Fungal Biodiversity Institute, Uppsalalaan 8, 3584 CT Utrecht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d108a754725",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "1.Postgraduate School of Engineering Management, University of Johannesburg, Johannesburg, South Africa",
+          "2.Department of Mechanical, Aerospace and Civil Engineering, School of Engineering, The University of Manchester, Manchester, United Kingdom",
+          "Department of Engineering for Sustainability, School of Engineering, The University of Manchester, Manchester, M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23ac2fdfa8cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Aquatic Sciences, Africa Ocean Institute, University of Cape Coast, PMB Cape Coast, Ghana",
+          "Department of Fisheries and Aquatic Sciences, University of Cape Coast, Cape Coast, Ghana",
+          "Department of Hospitality and Tourism Management, University of Cape Coast, Cape Coast, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-433182594e1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210105918",
+        "institution_name": "Normandie Université",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CCMAR-CIMAR – Associated Laboratory, University of Algarve, Campus de Gambelas, Faro, 8005–139, Portugal",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro 8005-139, Portugal; Normandie Université, UNICAE",
+          "CCMAR-Centro de Ciências do Mar, CIMAR Laboratório Associado, Universidade do Algarve, Campus de Gambelas, Faro, 8005-139, Portugal; Department of Zoology and E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-665a2464afdc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I11892038",
+        "institution_name": "University of Nigeria",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, University of Nigeria, Nsukka, Enugu State, Nigeria",
+          "Department of Mechanical Engineering, Faculty of Engineering, University of Nigeria, Nsukka, Nigeria",
+          "Department of Quality and Operations Management Faculty of Engineering and Built Environment, University of Johannesburg, P. O. Box 534 Auckland Park, South Afr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c1209ea6781",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I138801177",
+        "institution_name": "University of Ulster",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Discipline of Geology, University of KwaZulu-Natal, Durban, South Africa",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK; Discipline of Geology, University of KwaZulu-Natal,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9747bbd8ece",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall, TR10 9EZ, United Kingdom",
+          "Environment and Sustainability Institute, University of Exeter, Penryn, Cornwall TR10 9FE, UK",
+          "Environment and Sustainability Institute, University of Exeter, Penryn, Cornwall TR10 9FE, UK; FitzPatrick Institute of African Ornithology, DST-NRF Centre of E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65074892bb42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Biological and Chemical Engineering, Aarhus University, Nørrebrogade 44, 8000 Aarhus C, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9c7e976bbed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, High Cross, Madingley Road, Cambridge CB3 0ET, United Kingdom",
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo",
+          "Department of Zoology, University of Johannesburg, PO Box 524, Auckland Park 2006, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d0f582d8113",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
+          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
+          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07ff9c04a48f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I205640436",
+        "institution_name": "Curtin University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, University of the Witwatersrand, Private Bag 3, P.O. Wits, 2050, Johannesburg, Gauteng, South Africa, School of Environmental Biology,Curt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9cbb9ab9e4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CEFE - Centre d’Ecologie Fonctionnelle et Evolutive (1919 route de Mende - 34293 Montpellier cedex 5 - France)",
+          "CEFE UMR 5175, CNRS - Université de Montpellier - Université Paul-Valéry Montpellier - EPHE, Montpellier, France; FitzPatrick Institute, DST/NRF Excellence Cent",
+          "CEFE, Univ Montpellier, CNRS, EPHE, IRD, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b311a3befe79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Amsterdam Institute for Life and Environment (A-LIFE), Vrije Universiteit Amsterdam, Amsterdam, The Netherlands",
+          "Amsterdam Institute for Life and Environment (A-LIFE), Vrije Universiteit Amsterdam, Amsterdam, the Netherlands; The Southern African Grain Laboratory (SAGL), G",
+          "Amsterdam Institute for Life and Environment (A-LIFE), Vrije Universiteit Amsterdam, De Boelelaan 1085, 1081 HV, Amsterdam, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a7a5f8412cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fb2b115fa8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I141816643",
+        "institution_name": "Natural Environment Research Council",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc49af50fee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I182078086",
+        "institution_name": "University of Dar es Salaam",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable Oceans, Faculty of Applied Sciences, Cape Peninsula University of Technology District Six Campus, Cape Town, South Africa",
+          "Chemistry Department, College of Natural and Applied Sciences, University of Dar es Salaam, P.O. Box 35061, Dar es Salaam, Tanzania",
+          "Department of Civil and Environmental Engineering and Building Science, College of Science, Engineering and Technology, University of South Africa, P.O. Box 171"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-065c5c24bedb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan; Water Research Group",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido, 060-0818, Japan; Water Research Group, School of Environmental"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-582bf9762e8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210089824",
+        "institution_name": "Centre d'Écologie Fonctionnelle et Évolutive",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CEFE - Centre d’Ecologie Fonctionnelle et Evolutive (1919 route de Mende - 34293 Montpellier cedex 5 - France)",
+          "CEFE UMR 5175, CNRS - Université de Montpellier - Université Paul-Valéry Montpellier - EPHE, Montpellier, France; FitzPatrick Institute, DST/NRF Excellence Cent",
+          "CEFE, Univ Montpellier, CNRS, EPHE, IRD, Montpellier, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1aa5a7b6ced5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Department of Biological and Chemical Engineering, Aarhus University, Nørrebrogade 44, 8000 Aarhus C, Denmark",
+          "Department of Biological and Chemical Engineering, Aarhus University, Nørrebrogade 44, 8000, Aarhus C, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf97237906d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University Centre for Research & Development, Chandigarh University, Gharuan, Mohali, Punjab, India",
+          "Institute for Nanotechnology and Water Sustainability (iNanoWS), Florida Campus, College of Science, Engineering and Technology, University of South Africa, Joh",
+          "Saveetha School of Engineering, , Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai, Tamil Nadu, 602105, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e6469ee460",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I8778637",
+        "institution_name": "National Institute of Technology Srinagar",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, National Institute of Technology, Srinagar, Jammu and Kashmir, India",
+          "Department of Physics, National Institute of Technology Srinagar, Jammu and Kashmir, 190006, India",
+          "Department of Physics, University of the Free State, P.O. Box 339, Bloemfontein, 9300, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-514f91949c5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I889458895",
+        "institution_name": "University of Hong Kong",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Area of Ecology and Biodiversity, School of Biological Sciences, The University of Hong Kong, Hong Kong Special Administrative Region",
+          "Department of Biological Sciences, University of Cape Town, Cape Town, South Africa",
+          "Department of Biological Sciences, University of Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc54abfdc331",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I138006243",
+        "institution_name": "University of Arizona",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, The University of Arizona, Shantz Building Rm 4291177 E 4th St, Tucson, AZ 85721, USA",
+          "Department of Environmental Science, The University of Arizona, Shantz Building Rm 4291177 E 4th St., Tucson, AZ 85721, USA",
+          "Institute for Water and Wastewater Technology, Durban University of Technology, P.O. Box 1334, Durban 4001, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47d3872c2390",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CEFE - Centre d’Ecologie Fonctionnelle et Evolutive (1919 route de Mende - 34293 Montpellier cedex 5 - France)",
+          "CEFE UMR 5175, CNRS - Université de Montpellier - Université Paul-Valéry Montpellier - EPHE, Montpellier, France; FitzPatrick Institute, DST/NRF Excellence Cent",
+          "Centre d'Ecologie Fonctionnelle et Evolutive UMR 5175 CNRS ‐ Université de Montpellier ‐ Université Paul‐Valéry Montpellier ‐ EPHE Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-645bb124616c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CEFE - Centre d’Ecologie Fonctionnelle et Evolutive (1919 route de Mende - 34293 Montpellier cedex 5 - France)",
+          "CEFE UMR 5175, CNRS - Université de Montpellier - Université Paul-Valéry Montpellier - EPHE, Montpellier, France; FitzPatrick Institute, DST/NRF Excellence Cent",
+          "Centre d'Ecologie Fonctionnelle et Evolutive UMR 5175 CNRS ‐ Université de Montpellier ‐ Université Paul‐Valéry Montpellier ‐ EPHE Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d24689620ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I29787537",
+        "institution_name": "Afe Babalola University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Industrial Engineering Technology, University of Johannesburg, Johannesburg 2028, South Africa",
+          "Department of Mechanical and Mechatronics Engineering, Afe Babalola University, Ado 360001, Ekiti State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdde68520dcb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I3125347698",
+        "institution_name": "Babeș-Bolyai University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "\" Babeş-Bolyai\" University of Cluj-Napoca - Faculty of Environmental Science and Engineering , Cluj-Napoca , Roumania",
+          "Babeş-Bolyai University of Cluj-Napoca , Faculty of Environmental Science and Engineering , Doctoral School of Environmental Science , 30 Fantanele Street , RO-",
+          "Disaster Management Training and Education Centre for Africa (DiMTEC), University of the Free State, Bloemfontein, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78f3fef7ead8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210107808",
+        "institution_name": "NORCE Research AS",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "NORCE;",
+          "Norwegian Research Centre AS (NORCE), Nygårdstangen, 5838, Bergen, Norway",
+          "Unit for Environmental Sciences and Management - Microbiology, North-West University, Potchefstroom, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f0581772b9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I66760702",
+        "institution_name": "Council of Scientific and Industrial Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          ", Council for Scientific and Industrial Research (CSIR) , Durban , South Africa",
+          ", and South Africa",
+          "Council for Scientific and Industrial Research"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7df5f2a9a7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo",
+          "Department of Zoology and Entomology, Rhodes University, Grahamstown 6140, South Africa",
+          "School of Geography, Earth and Environmental Sciences, University of Birmingham, Birmingham, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-966d6d65ff52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I80281795",
+        "institution_name": "University of Otago",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences University of Cape Town Cape Town South Africa",
+          "Department of Marine Science University of Otago Dunedin New Zealand",
+          "Marine Science, University of Otago, PO Box 56, Dunedin, 9054, New Zealand; Department of Biological Sciences, University of Cape Town, Private Bag X3, Rondebos"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c13590f7a13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "EOMAR, ECOAQUA, Universidad de Las Palmas de Gran Canaria, Las Palmas, Spain",
+          "South African Environmental Observation Network (SAEON), Egagasini Node, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c468463e94f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "School of Biology, Faculty of Biological Sciences, University of Leeds, Leeds, UK",
+          "School of Biology, Faculty of Biological Sciences, University of Leeds, Leeds, UK; South African Institute for Aquatic Biodiversity (SAIAB), Makhanda, 6140, Sou",
+          "South African Institute for Aquatic Biodiversity (SAIAB), Makhanda, 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4870470f3021",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I157273133",
+        "institution_name": "University of Botswana",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering Technology, Faculty of Engineering & the Built Environment, University of Johannesburg, South Africa",
+          "Department of Civil Engineering, Faculty of Engineering & Technology, University of Botswana, Gaborone, Botswana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1da42656392e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I17301866",
+        "institution_name": "University of Alabama",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Water Quality, Institute for Water Research, Rhodes University, P.O. Box 94, Makhanda, 6140, South Africa; Department of Biological Sci",
+          "Department of Biological Sciences, The University of Alabama, Tuscaloosa, Alabama 35454, USA",
+          "Department of Biological Sciences, University of Alabama, Tuscaloosa, AL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d126864b8f16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I177436651",
+        "institution_name": "Mahatma Gandhi University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences University of Johannesburg Johannesburg South Africa",
+          "Department of Chemical Sciences, University of Johannesburg, P.O. Box 17011, Doornfontein, 2028 Johannesburg, South Africa",
+          "Department of Chemical Sciences, University of Johannesburg, P.O. Box 17011, Doornfontein, 2028, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-978a21c77553",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2752562790",
+        "institution_name": "Kampala International University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Artificial Intelligence and Multidisciplinary Innovations Studies, Department of Auditing College of Accounting Science University of South Africa Pr",
+          "Department of Civil, School of Engineering and Applied Sciences Kampala International University Kampala Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fc2677930fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210101907",
+        "institution_name": "Lilongwe University of Agriculture and Natural Resources",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Veterinary Tropical Diseases, University of Pretoria, Pretoria Private Bag X20, South Africa",
+          "Lilongwe University of Agriculture and Natural Resources"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a2b2f1112e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I45230691",
+        "institution_name": "Ladoke Akintola University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Johannesburg, Doornfontein 2028, South Africa",
+          "Department of Pure and Applied Chemistry, Ladoke Akintola University of Technology, P.M.B. 4000, Ogbomoso, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9c19fd8282a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I45711476",
+        "institution_name": "Obafemi Awolowo University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial and Engineering Management, University of South Africa, Pretoria, South Africa",
+          "Obafemi Awolowo University, Ile-Ife, 220282, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9ea50cd5d96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbcc6c38313c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of the Western Cape (UWC), Bellville, 7535, South Africa",
+          "Department of Chemical and Product Safety, German Federal Institute for Risk Assessment (BfR), Max-Dohrn-Strasse 8-10, 10589, Berlin, Germany",
+          "Freie Universität Berlin, Institute of Pharmacy, Königin-Luise Strasse 2-4, 14195, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05fa6d886741",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I881766915",
+        "institution_name": "Nanjing University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental & Geographical Science, University of Cape Town, Cape Town, 7701, South Africa",
+          "Department of Environmental & Geographical Science, University of Cape Town, Rondebosch , South Africa",
+          "School of Geography & Ocean Science, Nanjing University, Nanjing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1852373351a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2c545f4ac92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I98381234",
+        "institution_name": "University of Oulu",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering Technology, University of Johannesburg, P.O Box 17011, Doornfontein 2088, South Africa",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Erkki Koiso-Kanttilan Katu, Oulu 90014, Finland",
+          "Geography Research Unit, University of Oulu, P.O. Box 8000, 90014 Oulu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dddbaeea3a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I102134673",
+        "institution_name": "Linköping University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Thematic Studies – Environmental Change, Linköping University, Linköping, Sweden",
+          "Department of Thematic Studies—Environmental Change, Linköping University, Linköping, Sweden",
+          "Department of Thematic Studies—Environmental Change, Linköping University, Linköping, Sweden; Research Unit: Environmental Sciences and Management, North-West U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1251fa623fb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, University of California, Riverside, CA, 92521, USA",
+          "Gauteng City Region Observatory, University of Witwatersrand, University of Johannesburg, Gauteng, South Africa",
+          "Gauteng City-Region Observatory (GCRO), Gauteng, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22e395254450",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I12789410",
+        "institution_name": "Ahmadu Bello University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Ahmadu Bello University, Zaria 810107, Nigeria",
+          "Sustainable Environment and Transportation Research Group (SET-RG), Department of Civil Engineering Midlands, Durban University of Technology, Private Bag X01,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2044b98fbb51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I150229711",
+        "institution_name": "University of Electronic Science and Technology of China",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan 9477177870, Iran",
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan, Iran",
+          "Department of Chemical Sciences, University of Johannesburg, Doornfontein Campus, 2028, Johannesburg 17011, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e97f66b466f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-216c035a9ce6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I197610006",
+        "institution_name": "University of Lagos",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Sustainable Food Systems, University of Pretoria, Pretoria, South Africa",
+          "Department of Chemistry, University of Lagos, Akoka, Lagos State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d68ee221799d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Chemical Engineering, Aarhus University, Nørrebrogade 44, 8000 Aarhus C, Denmark",
+          "Department of Biological and Chemical Engineering, Aarhus University, Nørrebrogade 44, 8000, Aarhus C, Denmark",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein 2028, South"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9eff33e3e68a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I207227095",
+        "institution_name": "Nnamdi Azikiwe University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Bioresources Engineering, Nnamdi Azikiwe University, Awka, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa53c8b8736e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I208215962",
+        "institution_name": "Université Paul-Valéry Montpellier",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "CEFE - Centre d’Ecologie Fonctionnelle et Evolutive (1919 route de Mende - 34293 Montpellier cedex 5 - France)",
+          "CEFE UMR 5175, CNRS - Université de Montpellier - Université Paul-Valéry Montpellier - EPHE, Montpellier, France; FitzPatrick Institute, DST/NRF Excellence Cent",
+          "Centre d'Ecologie Fonctionnelle et Evolutive UMR 5175 CNRS ‐ Université de Montpellier ‐ Université Paul‐Valéry Montpellier ‐ EPHE Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0637240299aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I209803261",
+        "institution_name": "University of Nizwa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Natural and Medical Sciences Research Center, University of Nizwa, Nizwa, Oman",
+          "Natural and Medical Sciences Research Centre, University of Nizwa, Nizwa, 616, Oman",
+          "University of the Free State, Bloemfontein, 9301, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fad623ddc19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "MARBEC, IRD, LMI ICEMASA, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9132ffaace5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41dd161030c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I312958679",
+        "institution_name": "National University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Geospatial Science, Faculty of Environmental Science, National University of Science & Technology, P.O. Box AC 939 Ascot, Bulawayo, Zimbabwe",
+          "School of Animal, Plant and Environmental Sciences, University of the Witwatersrand, Johannesburg, South Africa",
+          "Spatial and Applied Ecology Research Group (SAERG), Faculty of Environmental Science, National University of Science & Technology, P.O. Box AC 939 Ascot, Bulawa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e976083ce3e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "MARBEC, IRD, LMI ICEMASA, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-646c03c82c7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210155331",
+        "institution_name": "Institut Méditerranéen d’Océanologie",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "MARBEC, IRD, LMI ICEMASA, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-310cd51e5692",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210157386",
+        "institution_name": "University of Seychelles",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3c80fffee0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210159071",
+        "institution_name": "Federal Institute of Industrial Research Oshodi",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Council for Scientific and Industrial Research , Bio-Refinery Industry Development Facility (BIDF) , Durban , South Africa , csir.org.gh",
+          "Department of Chemical , Fibre and Environmental Technology , Federal Institute of Industrial Research , Lagos , Oshodi , Nigeria , fiiro.org",
+          "Department of Chemical Engineering , School of Engineering , University of KwaZulu-Natal , Durban , South Africa , ukzn.ac.za"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46cc013e74b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405286019",
+        "institution_name": "One Health Research Center, Hokkaido University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Kita 18 Nishi 9, Kita-ku, Sapporo, Hokkaido 060-0818, Japan; Water Research Group",
+          "Laboratory of Toxicology, Faculty of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido, 060-0818, Japan; Water Research Group, School of Environmental"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38221503db3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural, Forest, and Food Sciences, University of Turin, Grugliasco, Italy",
+          "Department of Freshwater Invertebrates, Albany Museum, Makhanda (Grahamstown), South Africa",
+          "Department of Zoology and Entomology, Rhodes University, Makhanda (Grahamstown), South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf3fb12db20f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f931e5f82d88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I73417466",
+        "institution_name": "Coventry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Agroecology, Water and Resilience, Coventry University, Coventry, UK",
+          "College of Agriculture and Environmental Sciences, UNISA, Florida 1709, South Africa",
+          "College of Agriculture and Environmental Sciences, UNISA, Florida, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d3f28c4ccd5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Clemson University, Clemson, South Carolina, USA",
+          "Institute of Environmental Toxicology, Clemson University, Pendleton, South Carolina, USA",
+          "School of Biological Sciences, North West University, Potchefstroom, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e7bbef07d68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ce87cd098c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I904495901",
+        "institution_name": "Ruhr University Bochum",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of African Language Studies, University of the Western Cape, Cape Town, South Africa",
+          "Department of Geography, Ruhr University Bochum, Bochum, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2343655f6a85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biocatalysis & Organic Chemistry, Delft University of Technology, 2628 BL Delft, Netherlands",
+          "Department of Biotechnology, Section BOC, Delft University of Technology, van der Maasweg 9 , HZ Delft 2629, The Netherlands",
+          "Department of Biotechnology, Section BOC, Delft University of Technology, van der Maasweg 9, 2629 HZ Delft, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cc16bfc3aae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "KU Leuven, Department of Mechanical Engineering, Group T campus Leuven, Leuven, Belgium",
+          "Material Science, Innovation and Modelling (MaSIM), North-West University, Mmabatho, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a05fa47e8547",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I101993903",
+        "institution_name": "Namibia University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Namibia University of Science and Technology, Department of Mining and Process Engineering, Windhoek, Namibia",
+          "University of Johannesburg, Chemical Engineering Technology Department, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c95e4bdbbff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I102335020",
+        "institution_name": "Karlsruhe Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Stellenbosch University, Private Bag X1, Matieland, Stellenbosch 7602, South Africa",
+          "Institute of Catalysis Research and Technology (IKFT), Karlsruhe Institute of Technology (KIT), Hermann-von-Helmholtz-Platz 1, Eggenstein-Leopoldshafen 76344, G"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-370dbd4415aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I108103353",
+        "institution_name": "Universidad de Valladolid",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Institute of Sustainable Processes, Dr. Mergelina s/n, 47011, Valladolid, Spain",
+          "Institute of Water and Wastewater Technology, Durban University of Technology, PO Box 1334, Durban, 4000, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41c4e4e42df4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I114090438",
+        "institution_name": "Goethe University Frankfurt",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department for Evolutionary Ecology and Environmental Toxicology, Goethe University, 60438, Frankfurt am Main, Germany",
+          "Department of Environmental Sciences, College of Agriculture and Environmental Sciences, University of South Africa, Florida, 1710, Roodepoort, South Africa",
+          "Goethe University, Frankfurt am Main, Germany, 60438"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-955e20f3a22c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I11662577",
+        "institution_name": "Monash University Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "School of Science, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia",
+          "School of Science, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia; South African Institute for Aquatic Bi",
+          "South African Institute for Aquatic Biodiversity, P Bag 1015, Grahamstown 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90c862537dba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I117467261",
+        "institution_name": "Great Zimbabwe University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Life and Consumer Sciences, School of Agriculture and Life Sciences, College of Agriculture and Environmental Sciences, University of South Africa",
+          "Department of Physics, Geography and Environmental Science, School of Natural Sciences, Great Zimbabwe University, Masvingo, Zimbabwe",
+          "Department of Physics, Geography and Environmental Science, School of Natural Sciences, Great Zimbabwe University, Masvingo, Zimbabwe; Department of Life and Co"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd12ca1341aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I119449181",
+        "institution_name": "Technische Universität Ilmenau",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Research Group Bioorganic Chemistry of Bioactive Surfaces, Institute of Chemistry and Biotechnology, Prof.-Schmidt-Straße 26, 98693 Ilmenau, Germany",
+          "School of Chemistry and Physics, University of KwaZulu-Natal (Westville Campus), P/Bag X54001, Durban 4000, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-060ad4aa6cb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1293226324",
+        "institution_name": "UNESCO",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "UNESCO‐UNISA Africa Chair in Nanosciences and Nanotechnologies, College of Graduate Studies University of South Africa Pretoria Gauteng South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9bcd6436dbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I130438778",
+        "institution_name": "Memorial University of Newfoundland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Ocean Sciences, Memorial University of Newfoundland, St. John's, Newfoundland and Labrador A1C 5S7, Canada",
+          "Department of Zoology and Entomology, Rhodes University, Grahamstown 6140, South Africa",
+          "Department of Zoology and Entomology, Rhodes University, Grahamstown 6140, South Africa; Department of Ocean Sciences, Memorial University of Newfoundland, St."
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7cf226dbe6a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1319360392",
+        "institution_name": "Eurac Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, University of Johannesburg, Kingsway Campus, Auckland Park, South Africa",
+          "Institute for Alpine Environment, Eurac Research, Bolzano, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cabd9d5386b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Institute for Water and Wastewater Technology, Durban University of Technology, P O Box 1334, Durban, 4000, South Africa",
+          "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40032df09f4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I143002897",
+        "institution_name": "Université de Toulon",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ., Université de Toulon, CNRS, IRD, MIO, Marseille, France",
+          "MARBEC, IRD, LMI ICEMASA, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43a102825997",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I145894827",
+        "institution_name": "Indian Institute of Technology Kharagpur",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Indian Institute of Technology (IIT) Kharagpur, West Bengal 721302, India",
+          "Discipline of Chemical Engineering, School of Engineering, Howard College, University of Kwazulu-Natal (UKZN), Durban 4041, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80359154d04f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I152869788",
+        "institution_name": "Motilal Nehru National Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Motilal Nehru National Institute of Technology Allahabad, Prayagraj, Uttar Pradesh, India",
+          "Department of Mechanical Engineering, Motilal Nehru National Institute of Technology Allahabad, Prayagraj, India;Department of Mechanical and Industrial Enginee",
+          "Faculty of Life Science and Technology, Department of Biotechnology, AKS University, Satna, Madhya Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9dee77c6c94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I154136665",
+        "institution_name": "Scion",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Stellenbosch University, Private Bag X1, Matieland, Stellenbosch 7602, South Africa",
+          "Scion, Titokorangi Drive, Private Bag 3020, Rotorua 3046, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ac0b366e05a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "African Centre of Competencies in Enhanced Nanosciences & Nanotechnologies for SDGs (ACCENTS), University of South Africa, 1 Preller Street, P.O. Box 392, Muckl",
+          "Department of Biosciences, COMSATS University Islamabad, Islamabad, 45550, Pakistan",
+          "Department of Biosciences, COMSATS University Islamabad, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8157395a0de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain",
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain; Department of Zoology, Stockholm University, Stockholm, Sweden: an",
+          "Department of Zoology, Stockholm University, Stockholm, Sweden: and Mammal Research Institute, Department of Zoology and Entomology, University of Pretoria, Pre"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9124e5c245b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I181063083",
+        "institution_name": "Abdul Wali Khan University Mardan",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Abdul Wali Khan University, Mardan, Khyber Pakhtunkhwa 23200, Pakistan",
+          "UNESCO-UNISA Africa Chair in Nanosciences and Nanotechnology, College of Graduate Studies, University of South Africa, Muckleneuk Ridge, PO Box 392, Pretoria 00"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3e49399304c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Clinic for Zoo Animals, Exotic Pets and Wildlife, Vetsuisse Faculty, University of Zurich, Winterthurerstrasse 260, 8057 Zurich, Switzerland",
+          "Florisbad Quaternary Research, National Museum, Bloemfontein, 9300, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4c5c40d1dcb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2800190170",
+        "institution_name": "Federal University Lokoja",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Federal University Lokoja, Lokoja, 260101, Nigeria",
+          "Department of Mechanical Sciences, University of Johannesburg, Auckland Park, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-750538263368",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2801014300",
+        "institution_name": "Florida Gulf Coast University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biodiversity and Conservation Biology, University of the Western Cape, Bellville 7530, South Africa",
+          "Department of Biology and Environmental Sciences, Sefako Makgatho Health Sciences, South Africa",
+          "Department of Health Sciences and The Water School, Florida Gulf Coast University, Fort Myers, FL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-225909213ff2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2801133538",
+        "institution_name": "German Federal Institute for Risk Assessment (BfR)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of the Western Cape (UWC), Bellville, 7535, South Africa",
+          "Department of Chemical and Product Safety, German Federal Institute for Risk Assessment (BfR), Max-Dohrn-Strasse 8-10, 10589, Berlin, Germany",
+          "Freie Universität Berlin, Institute of Pharmacy, Königin-Luise Strasse 2-4, 14195, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6ee90076754",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Process Engineering (MAVT), ETH Zürich, Zürich, Switzerland",
+          "School of Engineering, University of KwaZulu-Natal, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a55318c6f691",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I37802460",
+        "institution_name": "Northwest University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Anthropology, Center for the Advanced Study of Human Paleobiology, The George Washington University, Washington, District of Columbia, USA",
+          "School of Life Sciences, University of KwaZulu-Natal, Pietermaritzburg, South Africa",
+          "School of Life Sciences, University of KwaZulu-Natal, Scottsville, Pietermaritzburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7aaf8ebc9937",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4101805",
+        "institution_name": "Yıldız Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical, Metallurgical and Materials Engineering, Faculty of Engineering and the Built Engineering, Tshwane University of Technology, Pretoria, 0",
+          "Yıldız Technical University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc276f4f4f79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210113371",
+        "institution_name": "Westerdijk Fungal Biodiversity Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute (FABI), University of Pretoria, Private Bag X20, Hatfie",
+          "Microbiology, Department of Biology, Utrecht University, Padualaan 8, Utrecht, 3584 CH, The Netherlands",
+          "Westerdijk Fungal Biodiversity Institute, P.O. Box 85167, 3508 AD Utrecht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6845104024dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210157568",
+        "institution_name": "Chrysalis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "4 Chrysalis Nature Training, Kei Mouth, South Africa",
+          "Chrysalis Nature Training,",
+          "Chrysalis Nature Training, Kei Mouth, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de3faf34e0fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Center for Nanostructures and Advanced Materials, DSI-CSIR Nanotechnology Innovation Center, Council for Scientific and Industrial Research, Pretoria, South Afr",
+          "Centre for Nanostructures and Advanced Materials, DSI-CSIR Nanotechnology Innovation Centre, Council for Scientific and Industrial Research, Pretoria, 0001 Sout",
+          "Department of Chemical Engineering, Laval University, Quebec, G1V0A6 Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64335c2f8add",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I43427933",
+        "institution_name": "Federal University Oye Ekiti",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biotechnology and structural Biology (BSB) Group, Department of Biochemistry and Microbiology, University of Zululand, KwaDlangezwa, 3886, South Africa",
+          "Phytomedicine and Molecular Toxicology Research Laboratory, Department of Biochemistry, Federal University, Oye 371104, Ekiti state, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f30c06c435b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4387154990",
+        "institution_name": "Pan African University Institute of Life and Earth Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering Science, University of Johannesburg, Johannesburg 2092, South Africa",
+          "Directorate of Pan African University Life and Earth Sciences Institute (PAULESI), Ibadan, Oyo State, Nigeria",
+          "Mechanical Engineering Department, University of Johannesburg, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35d4c30641fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4387155186",
+        "institution_name": "University of Medical Sciences, Ondo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Food Science, Durban University of Technology, Steve Biko Campus, Steve Biko Rd, Musgrave, Berea, 4001, Durban, South Africa",
+          "Department of Microbiology, University of Medical Sciences, Ondo City, Ondo State, Nigeria",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cce4e7f9bd95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405255121",
+        "institution_name": "International Centre for Biotechnology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Africa Institute for Postharvest Technology, Postharvest Technology Research Laboratory, South African Research Chair in Postharvest Technology, Faculty of Agri",
+          "Department of Horticultural Science , Packaging and Cold Chain Research Group , Africa Institute for Postharvest Technology , Faculty of AgriSciences , Stellenb",
+          "UNESCO International Centre for Biotechnology , Nsukka , 410001 , Enugu State , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-688dbc1cbf1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405275047",
+        "institution_name": "Calcutta Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Calcutta Institute of Technology, Banitabla, Uluberia, Howrah, West Bengal, 711316 India",
+          "Department of Chemical Engineering, Calcutta Institute of Technology, Howrah, India",
+          "Department of Chemical Sciences, University of Johannesburg, Doornfontein Campus, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8587532b6ef5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33fcac98b4b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I60054993",
+        "institution_name": "Graphic Era University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences, Graphic Era University, Dehra Dūn, India",
+          "Department of Chemical Sciences, University of Johannesburg, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df905fff95f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I6406202",
+        "institution_name": "University of Benin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Faculty of Life Sciences University of Benin, Private Mail Bag 1154, Benin City, 300283, Nigeria",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa; Department of Microbiology, Faculty of Life Science"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31e44faa5491",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I64295750",
+        "institution_name": "Indian Institute of Technology Indore",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Khandwa Road, Simrol 453552, Madhya Pradesh, India",
+          "Institute for Water and Wastewater Technology, Durban University of Technology, Steve Biko Campus, Berea, 4001, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff53d19c05f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, University of Glasgow, Glasgow G12 8QQ, Scotland",
+          "Percy FitzPatrick Institute of African Ornithology, University of Cape Town, Cape Town, South Africa",
+          "School of Animal, Plant and Environmental Sciences University of the Witwatersrand Johannesburg South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62362672e403",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of African Language Studies, University of Western Cape (UWC), Cape Town, South Africa",
+          "Department of Physical Geography and Climatology, RWTH Aachen University, Aachen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e5d81e1156",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I894372087",
+        "institution_name": "Olabisi Onabanjo University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Mechanical Engineering Department, Faculty of Engineering, Olabisi Onabanjo University, Ago-Iwoye, Nigeria",
+          "NRF/DST Chair: Sustainable Process Engineering, School of Chemical and Metallurgical Engineering, Faculty of Engineering and Built Environment, University of th",
+          "Sustainable Process Engineering, School of Chemical and Metallurgical Engineering, Faculty of Engineering and Built Environment, University of the Witwatersrand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cb007fdf6b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I97231232",
+        "institution_name": "Nelson Mandela African Institution of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural and Agricultural Sciences, North West University, Private Bag X2046, Mmabatho 2735, South Africa",
+          "School of Materials, Energy, Water and Environmental Sciences, Nelson Mandela African Institution of Science and Technology, Arusha, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70db50c7c5fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I106938459",
+        "institution_name": "University of New Brunswick",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "<p>1. Department of Civil Engineering, Centre for Sustainable Smart Cities, Faculty of Engineering Built Environment and Information Technology, Central Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d358d8831388",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1318617081",
+        "institution_name": "Woodrow Wilson International Center for Scholars",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Anthropology, Center for the Advanced Study of Human Paleobiology, The George Washington University, Washington, District of Columbia, USA",
+          "School of Life Sciences, University of KwaZulu-Natal, Pietermaritzburg, South Africa",
+          "Shaanxi Key Laboratory for Animal Conservation, Northwest University, Xi'an, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10571a20a996",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I135277319",
+        "institution_name": "Public Power Corporation (Greece)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Council for Scientific and Industrial Research (CSIR), Built Environment (BE), Hydraulic Infrastructure Engineering (HIE), P.O Box 395, Pretoria, 0001, South Af",
+          "Public Power Corporation (PPC) Renewables S.A., Kapodistriou 3, Ag. Paraskevi, 153 43, Attica, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36be775cc682",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I136632592",
+        "institution_name": "Bells University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "\"Department of Mechatronics Engineering, Bells University of Technology, P. M. B. 1015, Ota, Nigeria\" & \"Department of Industrial Engineering & Engineering Mana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f202eb09297b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Mountain Futures (CMF), Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, 650201, China",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi",
+          "Department of Soil Science, Stellenbosch University, Private Bag X1, Matieland, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6efc54905f32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I138549579",
+        "institution_name": "Scuola Internazionale Superiore di Studi Avanzati",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "/o Scuola Internazionale Superiore di Studi Avanzati (SISSA) , via Bonomea 265 , Trieste 34136 , Italy (",
+          "DAFNAE - DAFNAE, University of Padova (Italy)",
+          "Department of Microbiology, Stellenbosch University, Private Bag X1, Matieland 7602, South Africa. (South Africa)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-287348f29eba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I140287389",
+        "institution_name": "Technical University of Kenya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of South Africa, Florida Campus, Johannesburg, South Africa",
+          "Technical University of Kenya, Geoscience and the Environment, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d3190d15d79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I141371507",
+        "institution_name": "Soongsil University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "The University of Johannesburg, Department of Chemical Engineering, P.O. Box 17011, Doornfontein 2088, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97c1f9de59b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I141568987",
+        "institution_name": "Hong Kong Baptist University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Hong Kong Baptist University, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f88ec8df5c78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1443707",
+        "institution_name": "Jimma University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Stellenbosch University, Stellenbosch 7600, South Africa",
+          "Faculty of Civil and Environmental Engineering, Jimma Institute of Technology, Jimma University, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cec64ef4d72b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I148099405",
+        "institution_name": "Xi'an University of Architecture and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b382d32a545",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I154851008",
+        "institution_name": "Indian Institute of Technology Roorkee",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Bioprocess Engineering Laboratory, Department of Biosciences and Bioengineering, Indian Institute of Technology Roorkee, Roorkee, India; Institute for Water and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8d8b6a64bdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I168685008",
+        "institution_name": "International Centre of Insect Physiology and Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology and Entomology University of Pretoria Hatfield South Africa",
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0213bd86a639",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I170396143",
+        "institution_name": "National Botanical Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Institute for Water and Wastewater Technology, Durban University of Technology, Durban, 4000, South Africa",
+          "Phycology Laboratory, CSIR-National Botanical Research Institute, Lucknow, Uttar Pradesh, 226001, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a912e56254c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I172574986",
+        "institution_name": "Kaunas University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Food Science, Faculty of Applied Sciences , Durban University of Technology , S9L1, Department of Biotechnology and Food Science",
+          "Department of Polymer Chemistry and Technology , Kaunas University of Technology , Radvilenu Rd. 19 , Kaunas , Lithuania ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3008fdbdde8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I174216632",
+        "institution_name": "City University of New York",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-166ce8b944e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I17877952",
+        "institution_name": "Sechenov University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
+          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
+          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97649771fc19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I193531525",
+        "institution_name": "George Washington University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Anthropology, Center for the Advanced Study of Human Paleobiology, The George Washington University, Washington, District of Columbia, USA",
+          "School of Life Sciences, University of KwaZulu-Natal, Pietermaritzburg, South Africa",
+          "Shaanxi Key Laboratory for Animal Conservation, Northwest University, Xi'an, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ecfe43ad321",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I201292520",
+        "institution_name": "Bingham University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences , Faculty of Science and Technology , Bingham University , Karu , P.M.B 005 , Nigeria",
+          "Institute of Chemical and Biotechnology , Faculty of Applied and Computer Sciences , Vaal University of Technology , Science Park , Private Bag X021 , South Afr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12a152800708",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I21449261",
+        "institution_name": "Masaryk University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Research Unit: Environmental Sciences and Management, North-West University, Potchefstroom, South Africa; RECETOX, Masaryk University, Brno, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fbebf1010b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I27920566",
+        "institution_name": "Saginaw Valley State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Saginaw Valley State University, Saginaw, MI, United States",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d22d53ded05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2802079931",
+        "institution_name": "Nord University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Biosciences and Aquaculture, Nord University, 8026 Bodø, Norway; Unit for Environmental Sciences and Management, Faculty of Natural and Agricultural"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d31f70e20aa0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I2802487185",
+        "institution_name": "Université du littoral côte d'opale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+          "Rhodes University, Grahamstown (Rhodes University • Rhodes University, P.O. Box 94 Grahamstown 6140 South Africa - Afrique du Sud)",
+          "TUMSAT - Tokyo University of Marine Science and Technology (Shinagawa Campus（headquarters） 4-5-7 Konan Minato-ku, Tokyo 108-8477 - Japon)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-804eded4b494",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I28638086",
+        "institution_name": "Vancouver Island University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "School of Life Sciences, University of KwaZulu-Natal, Scottsville, Pietermaritzburg, South Africa",
+          "Shaanxi Key Laboratory for Animal Conservation, Northwest University, Xi’an, China",
+          "Vancouver Island University, Biology Department, 900 Fifth Street, Nanaimo, British Columbia, V9R 5S5, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1345033b3d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health Sciences, College of Health Sciences, University of Sharjah, Sharjah, P.O. Box 27272, United Arab Emirates",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa; Department of Environmental Health Sciences, Colleg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34039560b013",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I3129793404",
+        "institution_name": "Solusi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering, Tshwane University of Technology, Staatsartillerie Rd., Pretoria, West Pretoria, 0183, South Africa",
+          "Solusi University, Plot 1, Solusi Road, Bulawayo, Zimbabwe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35605b70a6df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I32170380",
+        "institution_name": "Medgar Evers College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fb7925aea4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I32284924",
+        "institution_name": "Copperbelt University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Chair-Environment and Development, Oliver R. Tambo Africa Research Chairs Initiative (ORTARChI), Copperbelt University, Kitwe 10101, Zambia",
+          "Forest Science Postgraduate Program, Department of Plant and Soil Sciences, Plant Sciences Complex, University of Pretoria, Private Bag x20, Hatfield, Pretoria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c700e896b1c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I34942010",
+        "institution_name": "University of Kinshasa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Sciences , Rhodes University , Makhanda , Republic of South Africa",
+          "Department of Chemistry, Faculty of Sciences , University of Kinshasa , Kinshasa , Democratic Republic of Congo",
+          "Research Center for Theoretical Chemistry and Physics in Central Africa, Faculty of Science , University of Kinshasa , Kinshasa , Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-804afd29aa70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I35601441",
+        "institution_name": "Osun State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Laboratory Science, College of Health Sciences, Osun State University, Osogbo, Nigeria; Neurotoxicology Laboratory, Sefako Makgatho Health"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-969f4c20df89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210087107",
+        "institution_name": "Jiangsu Academy of Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "China-South Africa Joint Laboratory for Prevention and Control of Major Animal Diseases, Nanjing 210014, China",
+          "Institute of Veterinary Immunology & Engineering, Jiangsu Academy of Agricultural Sciences, Nanjing 210014, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95c0de372e0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210088191",
+        "institution_name": "Agricultural Genomics Institute at Shenzhen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "African Centre of Competencies in Enhanced Nanosciences & Nanotechnologies for SDGs (ACCENTS), University of South Africa, 1 Preller Street, P.O. Box 392, Muckl",
+          "Shenzhen Branch, Guangdong Laboratory for Lingnan Modern Agriculture, Genome Analysis Laboratory of the Ministry of Agriculture, Agricultural Genomics Institute",
+          "UNESCO-UNISA Africa Chair in Nanosciences and Nanotechnologies, College of Graduate Studies, University of South Africa, 1 Preller Street, Muckleneuk Ridge, P.O"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f5435daca3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210097148",
+        "institution_name": "World Wildlife Fund",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "World Wide Fund for Nature (WWF) South Africa, Bridge House, Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed800cb85ef9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210104611",
+        "institution_name": "GenØk",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "GenØk – Centre for Biosafety, Tromsø, Norway",
+          "Unit for Environmental Sciences and Management - Microbiology, North-West University, Potchefstroom, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6143fba914f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210111834",
+        "institution_name": "Leibniz Institute of Polymer Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Stellenbosch University, Department Chemistry and Polymer Science, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c0e90bd62c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210113643",
+        "institution_name": "The Federal Polytechnic, Ado-Ekiti",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Unit, Department of Science Technology, The Federal Polytechnic, P.M.B.5351, Ado Ekiti, 360231 Ekiti State Nigeria",
+          "Department of Medical Bioscience, University of the Western Cape, Bellville, Cape Town, 7530, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24245856b180",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210113999",
+        "institution_name": "RECETOX",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Research Unit: Environmental Sciences and Management, North-West University, Potchefstroom, South Africa; RECETOX, Masaryk University, Brno, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f4fe0686877",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210117796",
+        "institution_name": "Ashesi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, Ashesi University, 1 University Avenue, Berekuso, PMB CT3, Ghana",
+          "School of Economics and Finance, Faculty of Commerce, Law, and Management, University of Witwatersrand, 1 Jan Smuts Avenue, Braamfontein, Johannesburg, 2000, So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b02980437290",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210119422",
+        "institution_name": "Botswana Institute for Technology Research and Innovation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Botswana Institute for Technology Research and Innovation (BITRI), Private Bag 0082, Gaborone, Botswana",
+          "Department of Chemical Engineering, University of South Africa, P/Bag X6, Florida, Johannesburg, 1710, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e9551727ecb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "African Centre of Competencies in Enhanced Nanosciences & Nanotechnologies for SDGs (ACCENTS), University of South Africa, 1 Preller Street, P.O. Box 392, Muckl",
+          "Shenzhen Branch, Guangdong Laboratory for Lingnan Modern Agriculture, Genome Analysis Laboratory of the Ministry of Agriculture, Agricultural Genomics Institute",
+          "UNESCO-UNISA Africa Chair in Nanosciences and Nanotechnologies, College of Graduate Studies, University of South Africa, 1 Preller Street, Muckleneuk Ridge, P.O"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae27b018164a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210147242",
+        "institution_name": "Amicable Knowledge Solution University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Motilal Nehru National Institute of Technology Allahabad, Prayagraj, Uttar Pradesh, India",
+          "Faculty of Life Science and Technology, Department of Biotechnology, AKS University, Satna, Madhya Pradesh, India",
+          "Institute for Water and Wastewater Technology, Durban University of Technology, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92f32e3e1481",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210155137",
+        "institution_name": "Cuyahoga County Board of Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Environmental Public Health Services, Cuyahoga County Board of Health, Parma, OH, 44130, USA",
+          "University of the Free State, Department of Soil and Crop Science, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b610649dbdeb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4210167363",
+        "institution_name": "Vlakwa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\""
+        ],
+        "affiliation_examples": [
+          "Cape Metro. Council , Vlaeberg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63ffb77f38a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I43480833",
+        "institution_name": "Kyambogo University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, Faculty of Science, Kyambogo University, Kampala P.O. Box 1, Uganda",
+          "Stellenbosch Institute for Advanced Study (STIAS), Wallenberg Research Centre at Stellenbosch University, Stellenbosch 7600, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7f5c5cec28e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4387154752",
+        "institution_name": "ESIEE Paris",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, Tshwane University of Technology, Pretoria, South Africa",
+          "ESIEE Paris, Noisy le Grand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b7662956b09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4388891793",
+        "institution_name": "Instituto Mixto de Investigación en Biodiversidad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain",
+          "Biodiversity Research Institute (CSIC-Univ. Oviedo-Princ. Asturias), Mieres, Asturias, Spain; Department of Zoology, Stockholm University, Stockholm, Sweden: an",
+          "Department of Zoology, Stockholm University, Stockholm, Sweden: and Mammal Research Institute, Department of Zoology and Entomology, University of Pretoria, Pre"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d4f17d059ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405252891",
+        "institution_name": "Marondera University of Agricultural Sciences and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Marondera University of Agricultural Sciences and Technology, Marondera, Zimbabwe",
+          "University of Kwazulu-Natal, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d635eb594131",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405260289",
+        "institution_name": "Ulster University, Derry-Londonderry Campus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Discipline of Geology, University of KwaZulu-Natal, Durban, South Africa",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK; Discipline of Geology, University of KwaZulu-Natal,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-572608c6aa3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405260745",
+        "institution_name": "Mahatma Gandhi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences University of Johannesburg Johannesburg South Africa",
+          "International and Inter University Centre for Nanoscience and Nanotechnology Mahatma Gandhi University Kottayam India",
+          "School of Energy Materials Mahatma Gandhi University Kottayam India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a4265a133b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405262389",
+        "institution_name": "Aditya University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Aditya College of Engineering, Surampalem, Andhra Pradesh, India",
+          "Department of Chemistry, Durban University of Technology, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c761a58c84c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405266581",
+        "institution_name": "African Leadership University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "School of Tourism and Hospitality, University of Johannesburg, Johannesburg, South Africa",
+          "School of Wildlife Conservation, African Leadership University, Kigali, Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-198d5dbc7aba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405271645",
+        "institution_name": "Chandigarh University Uttar Pradesh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, University of Cape Town, Rondebosch 7701, South Africa",
+          "School of Computer Science and Engineering, Chandigarh University Uttar Pradesh, Parsandan 209859, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-222fb08d7ffa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405288940",
+        "institution_name": "Queensland Alliance for Agriculture and Food Innovation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACentre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Aust",
+          "BFight Food Waste Cooperative Research Centre, Wine Innovation Central Building Level 1, Waite Campus, Urrbrae, SA 5064, Australia",
+          "Centre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Austr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc0f359b746c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405289601",
+        "institution_name": "Centre for Nutrition and Food Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACentre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Aust",
+          "BFight Food Waste Cooperative Research Centre, Wine Innovation Central Building Level 1, Waite Campus, Urrbrae, SA 5064, Australia",
+          "Centre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Austr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09ae65fb4a19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I4405291337",
+        "institution_name": "End Food Waste Australia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "ACentre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Aust",
+          "BFight Food Waste Cooperative Research Centre, Wine Innovation Central Building Level 1, Waite Campus, Urrbrae, SA 5064, Australia",
+          "Centre for Nutrition and Food Sciences, Queensland Alliance for Agriculture and Food Innovation (QAAFI), The University of Queensland, Brisbane, Qld 4072, Austr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ce9412c52b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I5001481",
+        "institution_name": "Collin College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering , School of Engineering , University of KwaZulu-Natal , Durban , South Africa , ukzn.ac.za",
+          "Engineering Technology , Collin College , McKinney , Texas , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-113628eeea01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I62318514",
+        "institution_name": "University of Duisburg-Essen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecology and Centre for Water and Environmental Research, University of Duisburg-Essen, Essen, Germany; Research Center One Health Ruhr, Research Allianc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3ec037de0c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Health, School of the Environment, and Life Sciences, University of Portsmouth, Portsmouth, PO1 3QL, United Kingdom; Africa Centre for Ev"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6646a86165d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I78037679",
+        "institution_name": "UiT The Arctic University of Norway",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Water Research Group, Unit for Environmental Sciences and Management, North-West University, Potchefstroom, South Africa; Department of Arctic and Marine Biolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c442975c76d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I8087733",
+        "institution_name": "University of Tübingen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, University of Johannesburg, Johannesburg 2001, South Africa",
+          "Department of Plant Biochemistry, Center of Plant Molecular Biology, University of Tübingen, D-72076 Tübingen, Germany;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e454d09b356",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I85145500",
+        "institution_name": "Indian Institute of Toxicology Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Centre for Energy and Environmental Sustainability, Lucknow, India",
+          "Centre for Innovation and Translational Research, CSIR – Indian Institute for Toxicology Research, Lucknow, India",
+          "Durban University of Technology, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-635f29b84d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I865572129",
+        "institution_name": "Adama Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Adama Science and Technology University, Adama, Ethiopia",
+          "Department of Chemistry, University of Pretoria, Private Bag X20, Hatfield, 0028, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-feefa4fbca40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Anthropology, University of Amsterdam, The Netherlands",
+          "School of Public Health, University of the Witwatersrand, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-598e055651bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I89466785",
+        "institution_name": "Minia University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Computational Chemistry Laboratory, Chemistry Department, Faculty of Science, Minia University, Minia 61519, Egypt; School of Health Sciences, University of Kwa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb5653984ff7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I9086337",
+        "institution_name": "Taiyuan University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Engineering, Research Center for Nano-biomaterials & AMP, Regenerative Medicine, College of Artificial Intelligence, Taiyuan University",
+          "UNESCO-UNISA Africa Chair in Nanosciences and Nanotechnologies, College of Graduate Studies, University of South Africa, 1 Preller Street, Muckleneuk Ridge, P.O"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f883b3dab82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I90871651",
+        "institution_name": "University of Toledo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Motilal Nehru National Institute of Technology Allahabad, Prayagraj, India;Department of Mechanical and Industrial Enginee"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2093f15091d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I91972364",
+        "institution_name": "Tai Solarin University of Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"South Africa\"",
+          "author country ZA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, Tai Solarin University of Education, Ijebu Ode, PMB 2118, Nigeria",
+          "School of Chemistry and Physics, University of KwaZulu-Natal, Durban 4000, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eba7e5fef1fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 5,
+        "signals": [
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6095de00488f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1312222531",
+        "institution_name": "Agricultural Research Service",
+        "works": 3,
+        "signals": [
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2263582cc4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in South Africa?",
+      "evidence": {
+        "institution_id": "I1330876588",
+        "institution_name": "Australian Antarctic Division",
+        "works": 3,
+        "signals": [
+          "author country ZA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

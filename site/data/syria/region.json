@@ -1,0 +1,620 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "syria",
+  "name": "Syria",
+  "iso": "SY",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 21,
+    "first_year": 2010,
+    "last_complete_year": 2025,
+    "works_with_pmid": 4
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 8,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 5
+    },
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 4
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 2
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 1
+    },
+    {
+      "id": "T10180",
+      "name": "Analytical chemistry methods development",
+      "count": 1
+    },
+    {
+      "id": "T10404",
+      "name": "Enzyme Catalysis and Immobilization",
+      "count": 1
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 1
+    },
+    {
+      "id": "T10507",
+      "name": "Biodiesel Production and Applications",
+      "count": 1
+    },
+    {
+      "id": "T10822",
+      "name": "Acoustic Wave Phenomena Research",
+      "count": 1
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I108907416",
+      "name": "Latakia University",
+      "ror": "https://ror.org/04nqts970",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I875646752",
+      "name": "Damascus University",
+      "ror": "https://ror.org/03m098d13",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I107575416",
+      "name": "University of Aleppo",
+      "ror": "https://ror.org/03mzvxz96",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210145107",
+      "name": "Atomic Energy Commission of Syria",
+      "ror": "https://ror.org/03nk2rw89",
+      "type": "other",
+      "works": 2
+    },
+    {
+      "id": "I137613304",
+      "name": "Homs University",
+      "ror": "https://ror.org/01pwpsf61",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I2801484940",
+      "name": "Arab International University",
+      "ror": "https://ror.org/05skgxb48",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I3131294651",
+      "name": "Al-Wataniya Private University",
+      "ror": "https://ror.org/04mw1hy69",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210112897",
+      "name": "Al Furat University",
+      "ror": "https://ror.org/02c7fax93",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405254749",
+      "name": "Al-Sham Private University",
+      "ror": "https://ror.org/026csjr38",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405261622",
+      "name": "University of Tartus",
+      "ror": "https://ror.org/05kbz9h69",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405286267",
+      "name": "Ebla Private University",
+      "ror": "https://ror.org/01nz89889",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5028252096",
+      "name": "Fawaz Déri",
+      "works": 3
+    },
+    {
+      "id": "A5006178080",
+      "name": "Mosab Kaseem",
+      "works": 2
+    },
+    {
+      "id": "A5009129160",
+      "name": "A. AL-Zier",
+      "works": 2
+    },
+    {
+      "id": "A5012891568",
+      "name": "Abdul Wahab Allaf",
+      "works": 2
+    },
+    {
+      "id": "A5031072936",
+      "name": "Abdul Ghaffar Al Lafi",
+      "works": 2
+    },
+    {
+      "id": "A5035880393",
+      "name": "Mayas Saad",
+      "works": 2
+    },
+    {
+      "id": "A5054520248",
+      "name": "Kotiba Hamad",
+      "works": 2
+    },
+    {
+      "id": "A5091979571",
+      "name": "Hussam Alrakkad",
+      "works": 2
+    },
+    {
+      "id": "A5093785836",
+      "name": "Shahd Adriby",
+      "works": 2
+    },
+    {
+      "id": "A5119839437",
+      "name": "Abdelkarim Elhamad",
+      "works": 2
+    },
+    {
+      "id": "A5006642567",
+      "name": "Loai Aljerf",
+      "works": 1
+    },
+    {
+      "id": "A5009602813",
+      "name": "H.E. Laika",
+      "works": 1
+    },
+    {
+      "id": "A5010002507",
+      "name": "Abdo Hassoun",
+      "works": 1
+    },
+    {
+      "id": "A5011972371",
+      "name": "Samer Ghadeer",
+      "works": 1
+    },
+    {
+      "id": "A5029300380",
+      "name": "Jaedaa Abdulhamid",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 3
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 3
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 3
+    },
+    {
+      "iso": "IQ",
+      "name": "Iraq",
+      "works": 2
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 2
+    },
+    {
+      "iso": "AZ",
+      "name": "Azerbaijan",
+      "works": 1
+    },
+    {
+      "iso": "BD",
+      "name": "Bangladesh",
+      "works": 1
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 1
+    },
+    {
+      "iso": "CY",
+      "name": "Cyprus",
+      "works": 1
+    },
+    {
+      "iso": "DZ",
+      "name": "Algeria",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Syria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Syria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Syria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Syria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Syria beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Syria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Syria can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

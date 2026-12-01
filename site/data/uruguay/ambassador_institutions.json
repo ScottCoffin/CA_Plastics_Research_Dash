@@ -1,0 +1,82 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T16:05:51Z",
+  "region": "uruguay",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I180910786",
+      "name": "Universidad de la República de Uruguay",
+      "type": "education",
+      "works": 52,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030bbe882",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102559",
+      "name": "Karumbé",
+      "type": "nonprofit",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0113ps589",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257044",
+      "name": "Centro de Investigación y Conservación Marina",
+      "type": "nonprofit",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04tt6wm54",
+      "acronyms": [
+        "CICMAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405273338",
+      "name": "Dirección Nacional de Recursos Acuáticos",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p9m2z88",
+      "acronyms": [
+        "DINARA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210157419",
+      "name": "Instituto de Investigaciones Biológicas Clemente Estable",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b50ej63",
+      "acronyms": [
+        "IIBCE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

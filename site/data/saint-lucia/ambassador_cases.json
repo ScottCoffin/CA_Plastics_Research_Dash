@@ -1,0 +1,72 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:23:32Z",
+  "region": "saint-lucia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-47edfce0ddc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saint Lucia?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saint Lucia\""
+        ],
+        "affiliation_examples": [
+          "BSchool of Agriculture and Food Sustainability, The University of Queensland, Saint Lucia, Qld 4072, Australia",
+          "Center for Graphene Research and Innovation (CGRI), University of Mississippi, University, MS 38677, USA",
+          "Department of Chemical Engineering, University of Mississippi, University, MS 38677, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bffa3a5ea656",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saint Lucia?",
+      "evidence": {
+        "institution_id": "I368840534",
+        "institution_name": "University of Mississippi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saint Lucia\""
+        ],
+        "affiliation_examples": [
+          "Center for Graphene Research and Innovation (CGRI), University of Mississippi, University, MS 38677, USA",
+          "Department of Chemical Engineering, University of Mississippi, University, MS 38677, USA",
+          "School of Mechanical and Mining Engineering, University of Queensland, Saint Lucia, QLD 4067, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

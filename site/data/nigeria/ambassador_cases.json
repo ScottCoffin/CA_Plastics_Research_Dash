@@ -1,0 +1,4220 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:35:14Z",
+  "region": "nigeria",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 174,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 174,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f12768701abf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Advanced Medical and Dental Institute, Universiti Sains Malaysia, Kepala Batas, Penang, Malaysia",
+          "Building Technology Department, Federal Polytechnic Ado, Ado Ekiti, Ekiti, +234, Nigeria",
+          "Chemistry Unit of Applied Mathematics Programme, National Mathematical Centre Abuja, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-702bdaf56926",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centre for Nanoengineering and Advanced Material, University of Johannesburg, Doornfontein Campus, Johannesburg, 2028, South Africa",
+          "Centre for Nanomaterials Science Research, Department of Chemical Sciences, University of Johannesburg, Doornfontein, 2028, Johannesburg, South Africa",
+          "Centre for Nanomaterials Science Research, Department of Chemical Sciences, University of Johannesburg, P.O. Box 17011, Doornfontein, 2028, Johannesburg, South"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd47cd2dd783",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d666d9d7dff9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I72253084",
+        "institution_name": "Saitama University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Physical Sciences, Imo State University, Owerri, Imo State Nigeria",
+          "Department of Chemistry, Imo State University (IMSU), Imo State, Nigeria",
+          "Department of Environmental Technology, School of Environmental Science, Federal University of Technology, Owerri, P.M.B.1526, Imo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46222b5b1e4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Research Centre for Eco-Environmental Sciences, Key Laboratory of Environmental Biotechnology, Beijing, 100085 PR China",
+          "Department of Civil and Environmental Engineering, Federal University of Technology, Akure, Nigeria",
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4e1a29e936f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Advanced Membrane Technology Research Centre (AMTEC), School of Chemical and Energy Engineering, Universiti Teknologi Malaysia, 81310, Skudai, Johor, Malaysia",
+          "Advanced Membrane Technology Research Centre (AMTEC), School of Chemical and Energy Engineering, Universiti Teknologi Malaysia, 81310, Skudai, Johor, Malaysia;",
+          "Chemical Engineering Department, Faculty of Engineering, University of Port-Harcourt, Port-Harcourt, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7ce01a9c27b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I2752562790",
+        "institution_name": "Kampala International University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Faculty of Basic Medical Sciences, Federal University of Health Sciences, Benue State, Otukpo, Nigeria",
+          "Department of Biochemistry, Faculty of Biomedical Sciences, Kampala International University Bushenyi, Kampala, Uganda",
+          "Department of Biochemistry, Faculty of Science, Ebonyi State University, P.M.B., 053, Abakaliki, Ebonyi State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eabc62b4bfd8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Molecular Biology, Faculty of Sciences, Sokoto State University, Sokoto State, 852101, Nigeria",
+          "Department of Biochemistry, Faculty of Biological Science, University of Nigeria, Nsukka, Enugu State 410001, Nigeria",
+          "Department of Chemical Engineering, Faculty of Engineering, University of Maiduguri, PO Box 1069, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-026f3c0e0d68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biofuels Institute, School of Environment & Safety Engineering, Jiangsu University, Zhenjiang 212013, China",
+          "Biofuels Institute, School of Environment and Safety Engineering Jiangsu University 212013, Zhenjiang, China",
+          "Biofuels Institute, School of Environment and Safety Engineering, Jiangsu University Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48ce86e8b952",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia; Department of Microbiology, Federal University",
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc5f7d394603",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "\"Department of Mechatronics Engineering, Bells University of Technology, P. M. B. 1015, Ota, Nigeria\" & \"Department of Industrial Engineering & Engineering Mana",
+          "Department of Chemistry, University of Ilorin, P.M.B 1515, Ilorin, Nigeria",
+          "Department of Chemistry, University of Ilorin, P.M.B.1515, Ilorin 240003, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cc6304522bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I129902397",
+        "institution_name": "Dalhousie University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Plant, Food and Environmental Sciences, Faculty of Agriculture, Dalhousie University, Truro, NS B2N 5E3, Canada",
+          "Department of Plant, Food, and Environmental Sciences , Faculty of Agriculture , Dalhousie University , Canada",
+          "Department of Plant, Food, and Environmental Sciences, Faculty of Agriculture, Dalhousie University, Truro, NS B2N 5E3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d12e1928df7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I177181097",
+        "institution_name": "Durban University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Food Science, Durban University of Technology, Steve Biko Campus, Steve Biko Rd, Musgrave, Berea, 4001, Durban, South Africa",
+          "Department of Civil Engineering, Ahmadu Bello University, Zaria 810107, Nigeria",
+          "Department of Microbiology, University of Medical Sciences, Ondo City, Ondo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d779a9e07ae0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "African Centre of Excellence for Water and Environmental Research (ACEWATER), Redeemer's University, P.M.B 230, Ede, 232101, Osun State, Nigeria",
+          "Chair of Urban Water Systems Engineering, School of Engineering and Design, Technical University of Munich (TUM), 85748, Garching, Germany",
+          "Chair of Urban Water Systems Engineering, School of Engineering and Design, Technical University of Munich (TUM), Am Coulombwall 3, 85748 Garching, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffdd685aba47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Council for Scientific and Industrial Research , Bio-Refinery Industry Development Facility (BIDF) , Durban , South Africa , csir.org.gh",
+          "Department of Chemical , Fibre and Environmental Technology , Federal Institute of Industrial Research , Lagos , Oshodi , Nigeria , fiiro.org",
+          "Department of Chemical Engineering , School of Engineering , University of KwaZulu-Natal , Durban , South Africa , ukzn.ac.za"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efd72b6367c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I1334329717",
+        "institution_name": "World Bank",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Pure and Industrial Chemistry, University of Port Harcourt, East-West Road, Choba, PMB 5323, Port Harcourt, Nigeria and Institute of Natural Resou",
+          "World Bank Africa Centre of Excellence for Sustainable Power and Energy Development (ACE-SPED), University of Nigeria ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2875691deb96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences and Biotechnology, Faculty of Science, University of Medical Sciences, Ondo City 351101, Nigeria",
+          "Department of Biosciences and Biotechnology, Faculty of Science, University of Medical Sciences, Ondo City, 351101, Nigeria",
+          "Department of Biosciences and Biotechnology, Faculty of Science, University of Medical Sciences, Ondo, 351101, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a41494ba736",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Ilorin, PMB 1515, Ilorin, Kwara State, Nigeria",
+          "Mechanical Engineering Department, Faculty of Engineering, Olabisi Onabanjo University, Ago-Iwoye, Nigeria",
+          "NRF/DST Chair: Sustainable Process Engineering, School of Chemical and Metallurgical Engineering, Faculty of Engineering and Built Environment, University of th"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62025352c69b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I203899302",
+        "institution_name": "Universiti Teknologi Petronas",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biofuel and Biochemical Research Group, Department of Chemical Engineering, Universiti Teknologi, PETRONAS, Seri Iskandar 32610, Malaysia",
+          "Department of Chemistry, Abubakar Tafawa Balewa University, Gubi Campus, 740102, Bauchi, Nigeria",
+          "Department of Chemistry, Abubakar Tafawa Balewa University, Gubi Campus, 740102, Bauchi, Nigeria; Biofuel and Biochemical Research Group, Department of Chemical"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dffffc1ec5ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Sustainable Food Systems, University of Pretoria, Pretoria, South Africa",
+          "Department of Agricultural and Bioresources Engineering, Nnamdi Azikiwe University, Awka, Nigeria",
+          "Department of Chemistry, University of Lagos, Akoka, Lagos State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52c7d321f225",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I72227227",
+        "institution_name": "Makerere University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Applied Hydrobiology Unit, Department of Animal Biology, Federal University of Technology, PMB 65, Minna, Nigeria",
+          "Department of Chemistry, Gombe State University, P.M. B. 127, Gombe, Nigeria",
+          "Department of Chemistry, Makerere University, P.O. Box 7062, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6209da1ea8e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I32915989",
+        "institution_name": "University of the Ryukyus",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department Graduate School of Engineering and Science, Department of Marine and Environmental Science, University of the Ryukyus, Nishihara, Okinawa, Japan",
+          "Department of Industrial Chemistry, Madonna University, Elele Campus, Rivers State, Nigeria",
+          "Environmental Chemistry Unit, Department of Industrial Chemistry, Madonna University, Elele Campus, Rivers State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3177a8285e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Environmental Engineering, Faculty of Engineering, Bayero University, Kano, Nigeria",
+          "Department of Animal & Environmental Biology, University of Uyo, Akwa Ibom State, 1017, Nigeria",
+          "Department of Mechanical Engineering, Faculty of Engineering, Bayero University, Kano, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-012dbfebcf29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (CCM)/ Africa Centre of Excellence in Coastal Resilience (ACECoR), Africa Ocean Institute, University of Cape Coast, PMB Cape Coas",
+          "Fisheries Department, Lagos State University, Ojo, P.O. Box 001, LASU, Lagos, Nigeria",
+          "School of Physical Science, Graduate Research Programme in Climate Change and Human Habitat, Federal University of Technology Minna, Minna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96ab51abbe75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Sciences, Babcock University, P. M. B. 4003, Ilishan Remo, Ogun State, Nigeria",
+          "Department of Basic Sciences, School of Science and Technology, Babcock University, Ogun State, Nigeria",
+          "Department of Basic Sciences, School of Science and Technology, Babcock University, Ogun State, Nigeria; Department of Chemistry, School of Sciences, Federal Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76b1e753c34b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "King Abdulaziz University",
+          "Nile University of Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ab4540d5d52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "1. Faculty of fisheries and marine, Airlangga University, Surabaya, Indonesia 2. University of Agriculture, P.M.B 2373 Makurdi, Nigeria",
+          "Department of Chemical Sciences, Tai Solarin University of Education, Ijebu Ode, PMB 2118, Nigeria",
+          "Department of Chemistry, Airlangga University Surabaya Indonesia, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6735881c98c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Obafemi Awolowo University, Ile-Ife, Nigeria",
+          "Department of Chemical Engineering, School of Engineering, Engineering A, University of Manchester, Oxford Road, Manchester M13 9PL, UK",
+          "Department of Chemical Engineering, School of Engineering, University of Manchester, Oxford Road, Manchester, M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84f659b4b240",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I31419693",
+        "institution_name": "Kyungpook National University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Civil Engineering, Kyungpook National University, Daegu, Republic of Korea",
+          "Department of Agricultural and Biosystems Engineering, University of Ilorin, Ilorin, Nigeria",
+          "Kyungpook National University, Department of Agricultural Civil Engineering, Daegu, 41566 Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe0ec03eef5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I32021983",
+        "institution_name": "Christian-Albrechts-Universität zu Kiel",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Alex-Ekwueme Federal University Ndufu-Alike, Dept. of Fisheries and Aquaculture, Ebonyi State, Nigeria",
+          "Department of Waste and Resource Management, Technische Universität Braunschweig, Germany and Institute of Ecosystem Research, Christian-Albrecht University of",
+          "Department of Waste and Resource Management, Technische Universität Braunschweig, Germany. Institute of Ecosystem Research, Christian-Albrecht University of Kie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a80b9fe14ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I34002243",
+        "institution_name": "Mae Fah Luang University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biochemical Toxicology Laboratory, Department of Environmental Health Sciences, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, Nigeria",
+          "Biochemical/EnTox Lab, Department of Environmental Health Science, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, 211001, Oyo State, Nigeria",
+          "Biomedical Technology Research Group for Vulnerable Populations and School of Health Science, Mae Fah Luang University, Chiang Rai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c34cc53df8a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Research Centre for Eco-Environmental Sciences, Key Laboratory of Environmental Biotechnology, Beijing, 100085 PR China",
+          "Department of Civil and Environmental Engineering, Federal University of Technology, Akure, Nigeria",
+          "Federal University of Technology, Department of Civil and Environmental Engineering, Akure, PMB 704 Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a992a03f7706",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I56409017",
+        "institution_name": "Nahrain University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Sciences, Al-Nahrain University, Baghdad, Iraq",
+          "Department of Chemistry, Faculty of Science, Delta State University of Science and Technology, Ozoro, Delta State, Nigeria",
+          "Department of Chemistry, Faculty of Science, Delta State University of Science and Technology, Ozoro, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-407ce175dc8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I59270414",
+        "institution_name": "Indian Institute of Science Bangalore",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Cell Biology and Genetics Unit, Department of Zoology, Faculty of Life Sciences, University of Ilorin, Ilorin, Nigeria",
+          "Cell Biology and Genetics Unit, Department of Zoology, University of Ilorin, Ilorin, PMB 1515, Nigeria",
+          "Department of Developmental Biology and Genetics Indian Institute of Science Bangalore India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d7232801342",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I74885063",
+        "institution_name": "Sharda University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Umaru Musa Yar’adua University Katsina, Katsina, Katsina State, Nigeria",
+          "Department of Biology, Umaru Musa Yar’adua University, Katsina, Nigeria",
+          "Department of Environmental Sciences, School of Basic Sciences and Research, Sharda University, Greater Noida, Uttar Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c350e55d3a51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I94509681",
+        "institution_name": "Technische Universität Braunschweig",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Waste and Resource Management, Technische Universität Braunschweig, Germany and Institute of Ecosystem Research, Christian-Albrecht University of",
+          "Department of Waste and Resource Management, Technische Universität Braunschweig, Germany. Institute of Ecosystem Research, Christian-Albrecht University of Kie",
+          "Department of Waste and Resource Management, Technische Universität Braunschweig, Germany.<br> Institute of Ecosystem Research, Christian-Albrecht University of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-007ab94fdc5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I99041443",
+        "institution_name": "Mississippi State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Mississippi State University, Starkville, USA",
+          "Department of Civil & Environmental Engineering, Louisiana State University, Baton Rouge, USA",
+          "Department of Environmental Science, Louisiana State University, Baton Rouge, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb6ccca3d0ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-966f65497d3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Mississippi State University, Starkville, USA",
+          "Department of Civil & Environmental Engineering, Louisiana State University, Baton Rouge, USA",
+          "Department of Environmental Science, Louisiana State University, Baton Rouge, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1697544dc040",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I151654608",
+        "institution_name": "Madonna University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department Graduate School of Engineering and Science, Department of Marine and Environmental Science, University of the Ryukyus, Nishihara, Okinawa, Japan",
+          "Department of Pharmacology and Toxicology, Madonna University, Elele Campus, Rivers State, Nigeria",
+          "Environmental Chemistry Unit, Department of Industrial Chemistry, Madonna University, Elele Campus, Rivers State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e80635d5f2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Aquaculture, Federal University, Oye Ekiti, Ekiti State, Nigeria",
+          "Department of Fisheries and Aquaculture, Joseph Sarwuan Tarka University (Formerly, Federal University of Agriculture Makurdi), P.M.B.2373, Makurdi, Benue, Nige",
+          "Department of Fisheries and Aquaculture, Joseph Sarwuan Tarka University (formerly, Federal University of agriculture Makurdi), Makurdi, P.M.B.2373, Benue State"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e84a27d33a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of Science, Health, Engineering and Education, Murdoch University, Murdoch, 6150, Australia",
+          "College of Science, Health, Engineering, and Education, Murdoch University, 6150, Murdoch, Australia",
+          "Department of Pure and Applied Chemistry, College of Natural Sciences, Veritas University, P.M.B. 5171, Abuja, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fae44ece3a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I189590672",
+        "institution_name": "Kansas State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Faculty of Engineering, Nnamdi Azikiwe University, Awka, Nigeria",
+          "Department of Chemical Engineering, Kansas State University, Manhattan, KS, USA",
+          "Department of Chemical Engineering, Nnamdi Azikiwe University, P. M. B. 5025, Awka, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8bde2d79ff1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Analytical/Environmental Chemistry Unit, Department of Pure and Applied Chemistry, Ladoke Akintola University of Technology, P.M.B, 4000, Ogbomoso, Nigeria",
+          "Department of Chemistry and Biochemistry, Florida International University, 11200 SW 8th St, Miami FL33199, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07f39f5edc13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I227486990",
+        "institution_name": "University of Szeged",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Egyetem Str. 2-6, Szeged, 6722, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Szeged, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1565426f06df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I24057909",
+        "institution_name": "Bangladesh Agricultural University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Imo State University (IMSU), Imo State, Nigeria",
+          "Department of Environmental Technology, School of Environmental Science, Federal University of Technology, Owerri, P.M.B.1526, Imo State, Nigeria",
+          "Dept. of Agricultural Chemistry, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3225402991e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Green Chemistry and Technology, Ghent University, Ghent, Belgium",
+          "National Center for Energy Research, University of Nigeria, Nsukka, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c77b1d94c713",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210125530",
+        "institution_name": "Université Evangélique en Afrique",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Independent Researcher, Nigeria",
+          "Molecular Biology Service of the Université Evangélique en Afrique"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80171ef226a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210128546",
+        "institution_name": "Federal Institute of Hydrology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Ecology, Federal Institute of Hydrology, Am Mainzer Tor 1, 56068, Koblenz, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1d76610ab08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I79516672",
+        "institution_name": "University of Louisiana at Lafayette",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Covenant University, Ota, Nigeria",
+          "Department of Mechanical Engineering, Federal University of Petroleum Resources Effurun, Delta–State. Nigeria",
+          "Department of Mechanical Engineering. University of Louisiana. Lafayette Louisiana. U.S.A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ee8558b2a7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f19d2fbb41df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I90810661",
+        "institution_name": "World Heart Federation",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Medicine, College of Medicine, University of Lagos , Lagos 100245, Lagos, Nigeria",
+          "Department of Medicine, College of Medicine, University of Lagos, Lagos 100245, Lagos, Nigeria",
+          "Department of Medicine, College of Medicine, University of Lagos, Lagos 100245, Lagos, Nigeria; World Heart Federation, 32, rue de Malatrex, 1201 Geneva, Switze"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8566916ab08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I92614990",
+        "institution_name": "Tokyo University of Agriculture and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Nigerian Institute of Social and Economic Research, Oyo, Nigeria",
+          "United Graduate School of Agricultural Science, Tokyo University of Agriculture and Technology, Tokyo, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65edf7fb251f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I110200422",
+        "institution_name": "Universidade Federal de Minas Gerais",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Metallurgical and Materials Engineering, Federal University of Technology, Akure, Ondo, Nigeria",
+          "Universidade Federal de Minas Gerais, Departamento de Química, Laboratório de Materiais Nanoestruturados, Belo Horizonte, Brazil",
+          "Universidade Federal de Minas Gerais, Departamento de Química, Laboratório de Materiais Nanoestruturados, Belo Horizonte, Brazil; Department of Metallurgical an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fba83758e15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I12315562",
+        "institution_name": "Texas Tech University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, College of Art and Science, Texas Tech University, Lubbock, USA",
+          "Department of Chemistry and Biochemistry, College of Art and Science, Texas Tech University, USA",
+          "Department of Chemistry, Lagos State University, Ojo, Lagos, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10c73e174b3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I129975664",
+        "institution_name": "Albert Einstein College of Medicine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Faculty of Basic Medical Sciences, University of Medical Sciences, Ondo State, Nigeria",
+          "Department of Molecular Pharmacology, Albert Einstein College of Medicine, Bronx, NY, United States",
+          "Laboratory for Experimental and Translational Neurobiology, University of Medical Sciences, Ondo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c402739af605",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I130442723",
+        "institution_name": "Universidade Federal do Rio Grande do Sul",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Genetics and Molecular Biology, Universidade Federal do Rio Grande do Sul, Rio Grande do Sul, Brazil",
+          "Drosophila Research and Training Centre (DRTC), Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db16dc7a53dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, 90110, Songkhla, Thailand",
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, Songkhla, Thailand",
+          "Institute of Geoscience and Environmental Management, Rivers State University, Nkpolu-Oroworukwo, Port Harcourt, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a120448a9477",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I173899330",
+        "institution_name": "Henan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management, Kaduna State University, Kaduna, Nigeria",
+          "Henan Key Laboratory of Synthetic Biology and Biomanufacturing, Henan University, Kaifeng, China",
+          "School of Biological Science and Technology, University of Jinan, Jinan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce66043735a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I2802393258",
+        "institution_name": "Sefako Makgatho Health Sciences University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Laboratory Science, College of Health Sciences, Osun State University, Osogbo, Nigeria; Neurotoxicology Laboratory, Sefako Makgatho Health"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d21a095f531",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Faculty of Science. Yusuf Maitama Sule University Kano, Muhammad Buhari Way, PM 3220 Kabuga, Kano State, Nigeria",
+          "Discipline of Microbes, Infection and Immunity, School of Biosciences, Faculty of Health and Medical Sciences, University of Surrey, Guildford GU2 7XH, UK; Depa",
+          "School of Biosciences and Medicine, University of Surrey, Guildford, GU2 7XH, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-991ed577456d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I32625721",
+        "institution_name": "University of Saskatchewan",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural & Biosystems Engineering, University of Ilorin, Ilorin PMB 1515, Nigeria",
+          "Department of Chemical and Biological Engineering, University of Saskatchewan, 57 Campus Drive, Saskatoon, SK S7N 5A9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90fe53538fb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany",
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany; Sokoto State University, Department of Micr",
+          "Sokoto State University, Department of Microbiology, Birnin Kebbi Rd, 852101, Sokoto, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4abb01ec8f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210119653",
+        "institution_name": "Institute of Urban Environment",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Federal University of Technology, Akure, Nigeria",
+          "Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, P.R. China",
+          "University of Chinese Academy of Sciences, Beijing, P.R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac7f02805141",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Division of Sustainable Development, Hamad Bin Khalifa University, Qatar Foundation, Education City, Doha, Qatar; Global Eco",
+          "Division of Sustainable Development, College of Science and Engineering, Hamad Bin Khalifa University, Doha, Qatar",
+          "Global Eco-Oasis Sustainable Initiative (GESI), Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d135c533faa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Research Centre for Eco-Environmental Sciences, Key Laboratory of Environmental Biotechnology, Beijing, 100085 PR China",
+          "Department of Civil and Environmental Engineering, Federal University of Technology, Akure, Nigeria",
+          "Federal University of Technology, Department of Civil and Environmental Engineering, Akure, PMB 704 Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b36331a47780",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Science Laboratory Technology, School of Applied Sciences, Nuhu Bamalli Polytechnic Zaria, Kaduna State, Nigeria",
+          "University , Doha , Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbd3ecf2fa8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Nnamdi Azikiwe University Awka, Nigeria, Industrial Engineering, Clemson University South Carolina, Clemson, SC, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45232bc97b55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I869660684",
+        "institution_name": "University of the Western Cape",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Unit, Department of Science Technology, The Federal Polytechnic, P.M.B.5351, Ado Ekiti, 360231 Ekiti State Nigeria",
+          "Department of Biochemistry, School of Life Sciences, Federal University of Technology, Minna, Niger State, Nigeria",
+          "Department of Medical Bioscience, University of the Western Cape, Bellville, Cape Town, 7530, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-baf9f0416851",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I92528248",
+        "institution_name": "Qatar Foundation",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Division of Sustainable Development, Hamad Bin Khalifa University, Qatar Foundation, Education City, Doha, Qatar; Global Eco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dfd7220de86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I92579986",
+        "institution_name": "Walter Sisulu University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Faculty of Engineering, Built Environment and IT, Walter Sisulu University, PO Box 1421, East London, 5200, South Africa",
+          "Physics Advanced Research Centre, Sheda Science and Technology Complex (SHESTCO), P.M.B. 186 Garki, Abuja, FCT, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7441c03daa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I100005738",
+        "institution_name": "Brigham Young University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Brigham Young University, Provo, USA",
+          "Department of Chemistry, University of Benin, Benin City, Nigeria",
+          "Department of Chemistry, University of Benin, Benin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-636e49943cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I106645853",
+        "institution_name": "Changchun University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Science Laboratory Technology, Hussaini Adamu Federal Polytechnic, Kazaure, Nigeria",
+          "School of Chemistry and Environmental Engineering, Changchun University of Science and Technology, Changchun, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c986faadac2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I116528569",
+        "institution_name": "European University of Lefke",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Advanced Research Centre, European University of Lefke, Lefke, Turkey",
+          "African Centre of Excellence for Public Health and Toxicological Research (ACE-PUTOR), University of Port Harcourt, PMB, Choba, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45fb2f8bb74a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I119273862",
+        "institution_name": "Central South University of Forestry and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Engineering, Central South University of Forestry and Technology, Changsha, Hunan, 41004, China",
+          "College of Food Science and Engineering, Central South University of Forestry and Technology, Hunan, China",
+          "Department of Microbiology, Akwa-Ibom State University, Akwa-Ibom, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-591b3562f015",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Centro de Ciências da Saúde, Instituto de Ciências Biomédicas, Laboratório de Endocrinologia Experimental, Universidade Federal do Rio de Janeiro, Av. Carlos Ch",
+          "Department of Chemical Sciences, Biochemistry Unit Afe‐Babalola University Ado‐Ekiti Ekiti State Nigeria",
+          "Department of Chemical Sciences, Biochemistry Unit, Afe-Babalola University, Ado-Ekiti, Ekiti State 36001, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-397040c999ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I12553626",
+        "institution_name": "University of Zululand",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biotechnology and structural Biology (BSB) Group, Department of Biochemistry and Microbiology, University of Zululand, KwaDlangezwa, 3886, South Africa",
+          "Phytomedicine and Molecular Toxicology Research Laboratory, Department of Biochemistry, Federal University, Oye 371104, Ekiti state, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31aa3c921210",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Adeyemi Federal University of Education, Ondo City, Ondo, PMB 520 Nigeria",
+          "Department of Mechanical Engineering, Joseph Sarwuan Tarka University, P.M.B 2373, Makurdi, Nigeria",
+          "Ecology and Evolution, School of Biology, University of Leeds, Leeds, LS2 9JT UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0f1f9ec4550",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I137616099",
+        "institution_name": "Tshwane University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, College of Engineering and the Build Environment, Tshwane University of Technology, South Africa",
+          "Department of Civil Engineering, College of Engineering, Federal University of Agriculture, Nigeria",
+          "Department of Civil Engineering, College of Engineering, Federal University of Agriculture, Nigeria; Department of Civil Engineering, College of Engineering and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab2fe537085b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Covenant University, Km 10, Idiroko Rd, Ota, Ogun State 112212, Nigeria",
+          "SRM Institute of Science and Technology, Kattankulathur 603203, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47fabc52c07a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I150729083",
+        "institution_name": "Universidade de Brasília",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f70990f079",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, School of Sciences, Federal University of Technology, P.M.B. 704, Akure, Ondo State, Nigeria",
+          "Department of Clinical Analyses, Toxicology and Food Sciences, School of Pharmaceutical Sciences of Ribeirão Preto, University of São Paulo, Avenida do Café s/n"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18b8ce18bfa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I18014758",
+        "institution_name": "Simon Fraser University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Arusha Climate and Environmental Research Centre, Aga Khan University, Arusha, 23201, Tanzania; School of Resource and Environmental Management, Simon Fraser Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dc3067ec00d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I181565077",
+        "institution_name": "Georgia State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Federal University of Technology Akure , Ondo State , Nigeria",
+          "Georgia State University, Atlanta, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0431a3a1ea6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Bayero University Kano, Kano, Nigeria",
+          "Department of Instrument Science and Engineering, School of Electronics, Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, P.R Ch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4e517a6370e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I194450716",
+        "institution_name": "Jilin University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of New Energy and Environment, Jilin University, Changchun, P.R. China",
+          "Department of Chemical Sciences, Topfaith University, Mkpatak, Nigeria",
+          "Department of Environmental Management, Kaduna State University, Kaduna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09ef5488026a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I196355604",
+        "institution_name": "National Research Tomsk State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biological Institute, Tomsk State University, Tomsk, 634050, Russian Federation",
+          "UNESCO International Centre for Biotechnology, Nsukka, 410001, Enugu State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e72340a3185",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I197854408",
+        "institution_name": "University of Malta",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Geological Sciences, Nnamdi Azikiwe University, Awka, Anambra State, Nigeria and Department of Geosciences, Marine Geology and Seafloor Surveying,",
+          "Department of Geological Sciences, Nnamdi Azikiwe University, Awka, Anambra State, Nigeria and Marine Geology & Seafloor Surveying, Department of Geosciences, U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9a62198007f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Norwegian University of Science and Technology (NTNU), Høgskoleringen 5, N-7491, Trondheim, Norway",
+          "Department of Zoology and Environmental Biology, University of Calabar, Calabar, Nigeria",
+          "Department of Zoology, University of Ibadan, Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec8444bf5dd8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfce08929785",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I21360634",
+        "institution_name": "Council for Scientific and Industrial Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Council for Scientific and Industrial Research , Bio-Refinery Industry Development Facility (BIDF) , Durban , South Africa , csir.org.gh",
+          "Department of Chemical , Fibre and Environmental Technology , Federal Institute of Industrial Research , Lagos , Oshodi , Nigeria , fiiro.org",
+          "Department of Chemical Engineering , School of Engineering , University of KwaZulu-Natal , Durban , South Africa , ukzn.ac.za"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5bec5726cda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I26092322",
+        "institution_name": "Stellenbosch University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Africa Institute for Postharvest Technology, Postharvest Technology Research Laboratory, South African Research Chair in Postharvest Technology, Faculty of Agri",
+          "Department of Horticultural Science , Packaging and Cold Chain Research Group , Africa Institute for Postharvest Technology , Faculty of AgriSciences , Stellenb",
+          "UNESCO International Centre for Biotechnology , Nsukka , 410001 , Enugu State , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce2e3703e49b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I33501960",
+        "institution_name": "Universidade Federal de Santa Maria",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, Center of Rural Sciences, Federal University of Santa Maria, Camobi, Santa Maria, RS, Brasil",
+          "Nauphoeta cinerea Research Laboratory (NaciReL), Drug Metabolism and Toxicology Unit, Department of Biochemistry, College of Medicine, University of Ibadan, Iba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88dfd10a02ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Physical Sciences, Federal University of Technology Akure, P. M. B. 704 Akure, Ondo State, Nigeria",
+          "Department of Chemistry, University of Warwick, Coventry, CV4 7AL, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c2f284689c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Institute of Environment and Sustainable Development in Agriculture, Chinese Academy of Agricultural Sciences (CAAS), Haidian District, Beijing 100081, China; D"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc65d3be8511",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210143868",
+        "institution_name": "Institute of Environment and Sustainable Development in Agriculture",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Institute of Environment and Sustainable Development in Agriculture, Chinese Academy of Agricultural Sciences (CAAS), Haidian District, Beijing 100081, China; D"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-440c701691a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210152758",
+        "institution_name": "Institute of Atmospheric Physics",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria",
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria & Key Laboratory of Regional Climate-Environment for Temperate E",
+          "Key Laboratory of Regional Climate-Environmental for Temperate East Asia, Institute of Atmospheric Physics, Chinese Academy of Sciences, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffa98440620e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4399598459",
+        "institution_name": "Bolgatanga Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Bolgatanga Technical University, Bolgatanga, Ghana",
+          "School of Physical Science, Graduate Research Programme in Climate Change and Human Habitat, Federal University of Technology Minna, Minna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22c2188ee3ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I522815984",
+        "institution_name": "Robert Gordon University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Polymer and Textile Engineering, Faculty of Engineering, Ahmadu Bello University, Zaria, Nigeria",
+          "School of Engineering, Sir Ian Wood Building, Robert Gordon University, Garthee Road, Aberdeen AB10 7GJ, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c78c95d86486",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I52590639",
+        "institution_name": "Nottingham Trent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Lagos, Akoka-Yaba 100213, Lagos, Nigeria",
+          "School of Science & Technology, Nottingham Trent University, Nottingham NG1 4FQ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ea2a4a4f98c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I5728261",
+        "institution_name": "University of Sunderland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, University of Ibadan, Ibadan, Nigeria",
+          "Department of Science Education, University of Ilorin, Nigeria",
+          "National Biotechnology Development Agency, Abuja, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a208f8a5f6ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I885392262",
+        "institution_name": "GITAM University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Federal University Dutse, Jigawa State, Nigeria",
+          "Department of Environmental Science, GITAM School of Science, GITAM (Deemed to be University), Visakhapatnam, A.P, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1b8c6ff1801",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Federal University of Technology, PMB 704, Akure, Nigeria",
+          "Swammerdam Institute of Life Sciences, University of Amsterdam, Science Park 904 1098 XH Amsterdam, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81e138b42bc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Federal University of Technology , PMB 704 Akure , Ondo State , Nigeria",
+          "School of Geosciences , University of Edinburgh , Edinburgh EH8 9XP , Scotland , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e4e25da9e86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I114499477",
+        "institution_name": "University of Fort Hare",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Food Science, Durban University of Technology, Steve Biko Campus, Steve Biko Rd, Musgrave, Berea, 4001, Durban, South Africa",
+          "Department of Microbiology, Faculty of Life Sciences University of Benin, Private Mail Bag 1154, Benin City, 300283, Nigeria",
+          "Department of Microbiology, University of Medical Sciences, Ondo City, Ondo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-341f6fd37647",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38cf88e46b33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I12003341",
+        "institution_name": "National University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Advanced Material Science, National University of Science and Technology MISIS, Moscow, Russia",
+          "Department of Chemistry, University of Ilorin, P.M.B 1515, Ilorin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91653dca74eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I12093191",
+        "institution_name": "University of Stirling",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Sciences, Faculty of Natural Sciences, University of Stirling, Stirling, FK9 4LA UK",
+          "Department of Microbiology, Adekunle Ajasin University, Akungba-Akoko, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a99499578619",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I129615261",
+        "institution_name": "Vaal University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences , Faculty of Science and Technology , Bingham University , Karu , P.M.B 005 , Nigeria",
+          "Institute of Chemical and Biotechnology , Faculty of Applied and Computer Sciences , Vaal University of Technology , Science Park , Private Bag X021 , South Afr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f61963766ae7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I1301390666",
+        "institution_name": "Qatar Airways (Qatar)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Qatar Airways Medical Division, Qatar Airways, Doha, Qatar",
+          "School of Public Health, University of Port Harcourt, Rivers State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2d81845e7bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I132735039",
+        "institution_name": "University of Debrecen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Hydrobiology, University of Debrecen, Debrecen, Hungary; Pál Juhász-Nagy Doctoral School of Biology and Environmental Sciences, University of Debr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73797755ed9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I1329621470",
+        "institution_name": "Bhabha Atomic Research Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Bhabha Atomic Research Centre (BARC), Mumbai, India,",
+          "Faculty of Pharmaceutical Sciences, Department of Pharmacology, Enugu State University of Science and Technology, Agbani, Enugu State, Nigeria",
+          "Mumbai University, India, in 2006"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43eec417957e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I1331084196",
+        "institution_name": "National Forensic Sciences University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Bhabha Atomic Research Centre (BARC), Mumbai, India,",
+          "Faculty of Pharmaceutical Sciences, Department of Pharmacology, Enugu State University of Science and Technology, Agbani, Enugu State, Nigeria",
+          "Mumbai University, India, in 2006"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33be81af6eb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I146165071",
+        "institution_name": "Universidade Federal de Viçosa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Veterinary Medicine, Michael Okpara University of Agriculture, Umudike, Abia State, Nigeria",
+          "Laboratory of Bacterial Disease (LDBAC), Department of Veterinary, Federal University of Viçosa, Minas Gerais, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8760b515303",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I146655781",
+        "institution_name": "University of Liverpool",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b17534355b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I153297377",
+        "institution_name": "Medical University of South Carolina",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Drug Discovery and Biomedical Sciences , Medical University of South Carolina , 29425 Charleston , South Carolina , USA",
+          "Zankli Research Centre , Bingham University , Karu , P.M.B 005 , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9f0d42367a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I156144747",
+        "institution_name": "Harbin Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya",
+          "TOF-MR, PET/CT, Molecular Imaging Research Center, Harbin Medical University & Biological Trace Element Laboratory, Department of Physics and Engineering Physic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-660ee7f9e12e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management, Kaduna State University, Kaduna, Nigeria",
+          "School of Pharmacy, Jinan University, Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-beb9c93eeda9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I16038530",
+        "institution_name": "Aberystwyth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Science Laboratory Technology, Faculty of Physical Sciences, University of Nigeria, Nsukka, 410001, Enugu State, Nigeria",
+          "Institute of Biological Environmental and Rural Science, Aberystwyth University, Aberystwyth, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-051d371fea82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I1629065",
+        "institution_name": "Central Michigan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Central Michigan University, MI 48859 (USA)",
+          "Department of Medical Biochemistry, University of Benin, Benin-City 300001 (Nigeria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b7a456f7356",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I165735259",
+        "institution_name": "Gunma University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Pure and Applied Botany, Federal University of Agriculture, PMB 2240, Abeokuta, Ogun State, Alabata Road, 110111, Nigeria",
+          "Division of Molecular Science, Graduate School of Science and Technology, Gunma University, 1-5-1 Tenjin, Kiryu, Gunma 376-8515, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3a0fcd82bbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd042ac8231b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I169877490",
+        "institution_name": "University of Mumbai",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Bhabha Atomic Research Centre (BARC), Mumbai, India,",
+          "Faculty of Pharmaceutical Sciences, Department of Pharmacology, Enugu State University of Science and Technology, Agbani, Enugu State, Nigeria",
+          "Mumbai University, India, in 2006"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92d665c6f19f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I172780181",
+        "institution_name": "University of the Punjab",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Biotechnology Department, Federal Institute of Industrial Research, Lagos, Nigeria",
+          "Department of Microbiology and Molecular Genetics, University of the Punjab, Quaid-e-Azam Campus, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79328035425c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I172980758",
+        "institution_name": "Kennesaw State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Author Affiliations: Wellstar School of Nursing, Kennesaw State University, Kennesaw, Georgia (C. Nwozichi)",
+          "Oncology Nursing Society of Nigeria (O. Salako)",
+          "Published online 5 June 2025"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53b6f974cf18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I177055848",
+        "institution_name": "University of Brawijaya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Veterinary Medicine, Surgery and Theriogenology, Usmanu Danfodiyo University. P.M.B. 2346 Sokoto, Nigeria",
+          "Department of Veterinary Reproduction, Faculty of Veterinary Medicine, Universitas Brawijaya. Jl. Puncak Dieng, Malang 65151, East Java, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd248a6b9924",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I177725633",
+        "institution_name": "Chinese University of Hong Kong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, University of Ibadan, Ibadan, Oyo State 200243, Nigeria",
+          "School of Life Sciences, Centre for Cell and Development Biology and State Key Laboratory of Agrobiotechnology, The Chinese University of Hong Kong, Shatin, New"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b666f762450",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I200332995",
+        "institution_name": "TU Dortmund University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Cell Biology and Genetics unit, Department of Zoology, University of Ibadan, Nigeria",
+          "Cell Biology and Genetics unit, Department of Zoology, University of Ibadan, Nigeria; Leibniz Research Centre for Working Environment and Human Factors (IfADo),",
+          "Leibniz Research Centre for Working Environment and Human Factors (IfADo), Technical University of Dortmund, 44139 Dortmund, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bded2286d95d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Environmental Fate of Chemicals and Remediation (EnFaCRe) Laboratory, Department of Environmental Management and Toxicology, University of Delta, Agbor, Nigeria",
+          "Institute of Soil Science and Soil Conservation, Research Center for Biosystems, Land Use and Nutrition, Justus Liebig University, Giessen, Germany",
+          "Institute of Soil Science and Soil Conservation, Research Center for Biosystems, Land Use and Nutrition, Justus Liebig University, Giessen, Germany; Environment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-685a7b46bdaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I200845125",
+        "institution_name": "Nanjing University of Information Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering , Department of Mechanical Engineering , Lead City University , Oyo State , Nigeria",
+          "Faculty of Engineering , School of Automation , Nanjing University of Information Science and Technology , Nanjing China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50b50dd54839",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Peking University, Atmospheric Chemistry and Modeling Group, Department of Atmospheric and Oceanic Sciences, Beijing, China",
+          "University of Ilorin, Department of Chemical Engineering, Ilorin, PMB 1515 Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb3c58787160",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I22513696",
+        "institution_name": "Agriculture Food and Rural Development",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Crop Diversification Centre North, Alberta Agriculture Food and Rural Development, 17507 Fort Road, Edmonton, Alberta, Canada, T5Y 6H3",
+          "Crop Diversification Centre North, Alberta Agriculture Food and Rural Development, 17507 Fort Road, Edmonton, Alberta, Canada, T5Y 6H3; International Institute",
+          "International Institute of Tropical Agriculture, Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bc1d07ba6af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I25041050",
+        "institution_name": "Augusta University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, Kings University, Odeomu, Osun State, Nigeria",
+          "Department of Physiology, Medical College of Georgia, Augusta University, Augusta, GA, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1def76380191",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I2802089280",
+        "institution_name": "Maricopa County Community College District",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Nnamdi Azikiwe University, P. M. B. 5025, Awka, 420218, Nigeria",
+          "Department of Physical Sciences, Mesa Community College, Maricopa Community Colleges, Mesa, AZ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3aaacada0354",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I28257850",
+        "institution_name": "London South Bank University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-465f8a38b3fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I308837",
+        "institution_name": "Suzhou University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology & Environmental Biology, University of Nigeria, Nsukka 410001, Nigeria",
+          "Jiangsu Collaborative Innovation Center of Technology and Material of Water Treatment, Suzhou University of Science and Technology, Suzhou 215009, China",
+          "Key Laboratory of Zhenjiang, School of Environment and Safety Engineering, Jiangsu University, Zhenjiang 212013, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87f69e1ccbd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I34949971",
+        "institution_name": "University of Jinan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management, Kaduna State University, Kaduna, Nigeria",
+          "School of Biological Science and Technology, University of Jinan, Jinan, China",
+          "State Key Laboratory of Crop Stress Adaptation and Improvement, School of Life Sciences, Henan University, Kaifeng, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-819efc7328ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210094054",
+        "institution_name": "University of Lay Adventists of Kigali",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Science Olusegun Agagu University of Science and Technology Okitipupa Ondo State Nigeria",
+          "Faculty of Environmental Studies Lay University of Adventist Kigali Rwamagana Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01c8fbf7723e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210100039",
+        "institution_name": "IHub",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Co-Creation Hub Lagos Nigeria",
+          "iHub Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6d023d03c9d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210108557",
+        "institution_name": "Sultan Agung Islamic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Law , Adekunle Ajasin University Nigeria",
+          "Universitas Islam Sultan Agung-Unissula , Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc2c19e845d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210112894",
+        "institution_name": "Ernst & Young (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Ernst and Young, Marina, Lagos State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff62da3ce42b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210124924",
+        "institution_name": "Université Catholique de Bukavu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Department of Gynaeco-Obstetrics of the Provincial General Referral Hospital of Bukavu/ Université Catholique de Bukavu",
+          "Kaybat Pharmacy and Stores, Benin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c30023c84ed7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210125477",
+        "institution_name": "INES-Ruhengeri",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Faculty of Engineering and Technology, Institute of Applied Sciences (INES Ruhengeri), Ruhengeri, P.O. Box 155, Rwanda",
+          "Department of Civil Engineering, University of Ibadan, Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59012714c5b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210129917",
+        "institution_name": "Aga Khan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Arusha Climate and Environmental Research Centre, Aga Khan University, Arusha, 23201, Tanzania; School of Resource and Environmental Management, Simon Fraser Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6c487ac9b82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210130518",
+        "institution_name": "Fraunhofer-Einrichtung für Individualisierte Medizintechnik",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Alex-Ekwueme Federal University Ndufu-Alike, Dept. of Fisheries and Aquaculture, Ebonyi State, Nigeria",
+          "Fraunhofer IMTE, Fraunhofer Research Institution for Individualized and Cell-Based Medical Engineering, Aquaculture and Aquatic Resources, Hafentörn 3, 25761 Bü",
+          "Institute of Animal Breeding and Husbandry, Dept. Marine Aquaculture, Christian-Albrechts-University Kiel, Olshausenstraße 40, 24098 Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1020c1e0184c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210139760",
+        "institution_name": "Ballsbridge University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\""
+        ],
+        "affiliation_examples": [
+          "Nigeria",
+          "Public Health Department. Ballsbridge University, Roseau, Commonwealth of Dominica, West Indies"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f72ab72ecbe8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210146599",
+        "institution_name": "Institute of Biological, Environmental and Rural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Science Laboratory Technology, Faculty of Physical Sciences, University of Nigeria, Nsukka, 410001, Enugu State, Nigeria",
+          "Institute of Biological Environmental and Rural Science, Aberystwyth University, Aberystwyth, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0991f9a679d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210149531",
+        "institution_name": "National Advanced School of Public Works",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Nile University of Nigeria, Abuja, Federal Capital Territory, Nigeria. and Department of Building, Ecole Nationale Supérieure d"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4c4c5d56cd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Environmental Engineering, Faculty of Engineering, Bayero University, Kano, Nigeria",
+          "Key Laboratory of Equipment and Informatization in Environment Controlled Agriculture, Ministry of Agriculture and Rural Affairs, College of Biosystems Engineer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a03897e98915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210166399",
+        "institution_name": "Leibniz Research Centre for Working Environment and Human Factors",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Cell Biology and Genetics unit, Department of Zoology, University of Ibadan, Nigeria",
+          "Cell Biology and Genetics unit, Department of Zoology, University of Ibadan, Nigeria; Leibniz Research Centre for Working Environment and Human Factors (IfADo),",
+          "Leibniz Research Centre for Working Environment and Human Factors (IfADo), Technical University of Dortmund, 44139 Dortmund, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3be39111a4fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4391768087",
+        "institution_name": "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of Education, Joseph Sarwuan Tarka University, P.M.B. 2373, Makurdi, Nigeria",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-Ecosystems, College of Ecology, Lanzhou University, Lanzhou, 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e0c42fe9de8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4405270648",
+        "institution_name": "Collaborative Innovation Center for Water Treatment Technology and Materials",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology & Environmental Biology, University of Nigeria, Nsukka 410001, Nigeria",
+          "Jiangsu Collaborative Innovation Center of Technology and Material of Water Treatment, Suzhou University of Science and Technology, Suzhou 215009, China",
+          "Key Laboratory of Zhenjiang, School of Environment and Safety Engineering, Jiangsu University, Zhenjiang 212013, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-544e0bbb6274",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I44666525",
+        "institution_name": "University of the South Pacific",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Covenant University Department of Civil Engineering, , Ota, and Department of Civil Engineering, The University of the South Pacific, Suva, Nigeria Fiji",
+          "Department of Civil Engineering, Covenant University, Ota, Nigeria and Department of Civil Engineering, The University of the South Pacific, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89957c293065",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I47818738",
+        "institution_name": "Sultan Qaboos University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "National Research Institute for Chemical Technology , Basawa , Zaria , Kaduna State , Nigeria",
+          "Salah Jellali (Sultan Qaboos University , Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7af191d2b81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I55664587",
+        "institution_name": "Indian Institute of Chemical Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Bioengineering and Environmental Science Lab, Department of Energy and Environmental Engineering (DEEE), CSIR-India Institute of Chemical Technology (CSIR-IICT)",
+          "Department of Biological Sciences, College of Science and Technology, Covenant University, Canaan Land, Ota, Ogun State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc840c46b23f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I63135867",
+        "institution_name": "University of Cincinnati",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Miami University, Middletown, OH, USA",
+          "Department of Chemical and Environmental Engineering, University of Cincinnati, Cincinnati, OH, USA",
+          "Department of Geology, Federal University of Technology, Owerri, Imo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-964c3fd9a3e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I63190737",
+        "institution_name": "University at Buffalo, State University of New York",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, State University of New York at Buffalo, Buffalo NY 14260, USA",
+          "Department of Chemistry, University of Lagos, Akoka-Yaba 100213, Lagos, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a459f975659",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I64852412",
+        "institution_name": "Sichuan University of Science and Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of Chemical Engineering, Sichuan University of Science and Engineering, Zigong 643000, China",
+          "Department of Chemical Sciences, Redeemer's University, P.M.B. 230, Ede, 232101, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d7395b13428",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I66760702",
+        "institution_name": "Council of Scientific and Industrial Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Bioengineering and Environmental Science Lab, Department of Energy and Environmental Engineering (DEEE), CSIR-India Institute of Chemical Technology (CSIR-IICT)",
+          "Department of Biological Sciences, College of Science and Technology, Covenant University, Canaan Land, Ota, Ogun State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd02babc3cff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I72448560",
+        "institution_name": "Mesa Community College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Nnamdi Azikiwe University, P. M. B. 5025, Awka, 420218, Nigeria",
+          "Department of Physical Sciences, Mesa Community College, Maricopa Community Colleges, Mesa, AZ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2cd2740a1ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I74775410",
+        "institution_name": "Rice University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, Faculty of Natural Sciences, Redeemer's University, Ede, Osun State, Nigeria",
+          "Department of Civil and Environmental Engineering, Rice University, 6100 Main Street, Houston 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52e0f9836d0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Ahmadu Bello University Zaria, Kaduna, Nigeria",
+          "Department of Biomedical Chemistry, Graduate School of Medicine, The University of Tokyo, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-230932694e5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "College of Education, Joseph Sarwuan Tarka University, P.M.B. 2373, Makurdi, Nigeria",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-Ecosystems, College of Ecology, Lanzhou University, Lanzhou, 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90ef682e74ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Materials and Metallurgical Engineering Department, Federal University of Technology, Owerri, Nigeria",
+          "Offshore Renewable Energy Engineering Centre, Cranfield University, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d41157c4b2c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I83328450",
+        "institution_name": "Miami University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Miami University, Middletown, OH, USA",
+          "Department of Chemical and Environmental Engineering, University of Cincinnati, Cincinnati, OH, USA",
+          "Department of Geology, Federal University of Technology, Owerri, Imo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fabd0eda3db5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I879563668",
+        "institution_name": "Universidade Estadual Paulista (Unesp)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, São Paulo State University (UNESP), Institute of Science and Technology, São José dos Campos, 12247-016, Brazil",
+          "Department of Water Resources Management and Agrometeorology, Federal University of Agriculture Abeokuta (FUNAAB), Abeokuta, P.M.B 2240, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fce3dae17783",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I96749437",
+        "institution_name": "Texas A&M University – Corpus Christi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA",
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA; Microplastics",
+          "Microplastics Research Group (MRG), Division of Environmental and Earth Sciences, Center for Energy Research and Development, Obafemi Awolowo University, Ile-If"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76f39431f801",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I9694494",
+        "institution_name": "Parul University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nigeria\"",
+          "author country NG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Covenant University, Km 10 Idiroko road, Ota 112104 (Nigeria)",
+          "Department of Chemical Engineering, Faculty of Engineering and Technology, Parul University, Vadodara, Gujarat 391760 (India)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ecdf42ed865",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 4,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d41cddc2ac8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I111277659",
+        "institution_name": "Chonnam National University",
+        "works": 1,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-526609d48a3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I123946342",
+        "institution_name": "Binghamton University",
+        "works": 1,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8087ff3f580e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210120736",
+        "institution_name": "National Veterinary Research Institute",
+        "works": 1,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1608a08d200c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I4210155088",
+        "institution_name": "Institute of Chemistry",
+        "works": 1,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c5ae356bf8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nigeria?",
+      "evidence": {
+        "institution_id": "I904495901",
+        "institution_name": "Ruhr University Bochum",
+        "works": 1,
+        "signals": [
+          "author country NG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

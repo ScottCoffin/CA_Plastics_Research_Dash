@@ -1,0 +1,760 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T15:03:06Z",
+  "region": "switzerland",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I35440088",
+      "name": "ETH Zurich",
+      "type": "education",
+      "works": 317,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05a28rw58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71824836",
+      "name": "Empa",
+      "type": "facility",
+      "works": 142,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02x681a42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I5124864",
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "type": "education",
+      "works": 111,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s376052",
+      "acronyms": [
+        "EPFL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63664421",
+      "name": "Swiss Federal Institute of Aquatic Science and Technology",
+      "type": "facility",
+      "works": 110,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pc48d59",
+      "acronyms": [
+        "EAWAG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I114457229",
+      "name": "University of Geneva",
+      "type": "education",
+      "works": 76,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01swzsf04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118564535",
+      "name": "University of Bern",
+      "type": "education",
+      "works": 74,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k7v4d05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I202697423",
+      "name": "University of Zurich",
+      "type": "education",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02crff812",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1850255",
+      "name": "University of Basel",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s6k3f65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802229908",
+      "name": "Paul Scherrer Institute",
+      "type": "facility",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03eh3y714",
+      "acronyms": [
+        "PSI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I154338468",
+      "name": "University of Fribourg",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022fs9h90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153152",
+      "name": "Food Packaging Forum Foundation",
+      "type": "nonprofit",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05s6t3255",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I97565354",
+      "name": "University of Lausanne",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/019whta54",
+      "acronyms": [
+        "UNIL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210110454",
+      "name": "Adolphe Merkle Institute",
+      "type": "facility",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01yx62742",
+      "acronyms": [
+        "AMI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800262456",
+      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research",
+      "type": "facility",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bs5yc70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1299204452",
+      "name": "Oeschger Centre for Climate Change Research",
+      "type": "facility",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0329s8h62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210139035",
+      "name": "Agroscope",
+      "type": "facility",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04d8ztx87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257012",
+      "name": "Institute of Biogeochemistry and Pollutant Dynamics",
+      "type": "facility",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04sm24z48",
+      "acronyms": [
+        "IBP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257618",
+      "name": "Institute for Chemical and Bioengineering",
+      "type": "facility",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05fhwqj89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405253839",
+      "name": "Institute of Environmental Engineering",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014vhw898",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210161504",
+      "name": "International Union for Conservation of Nature",
+      "type": "nonprofit",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04tehfn33",
+      "acronyms": [
+        "IUCN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I173439891",
+      "name": "HES-SO University of Applied Sciences and Arts Western Switzerland",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xkakk17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2972652528",
+      "name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04mq2g308",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I15196421",
+      "name": "University of Applied Sciences and Arts of Southern Switzerland",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ep8g269",
+      "acronyms": [
+        "SUPSI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405252660",
+      "name": "NCCR Catalysis",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qf6ek79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405271075",
+      "name": "United Nations Conference on Trade and Development",
+      "type": "government",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tt7eg66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105654",
+      "name": "World Health Organization",
+      "type": "government",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01f80g185",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I858936495",
+      "name": "ZHAW Zurich University of Applied Sciences",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05pmsvm27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210129267",
+      "name": "HES-SO Valais-Wallis",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03r5zec51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257520",
+      "name": "Institute for Atmospheric and Climate Science",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bzz1e33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257276",
+      "name": "Institute of Polymers",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0533nhm89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405281650",
+      "name": "Swiss Centre for Applied Ecotoxicology",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04pfa1v97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I67311998",
+      "name": "European Organization for Nuclear Research",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ggx4157",
+      "acronyms": [
+        "CERN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257157",
+      "name": "IUCN Species Survival Commission",
+      "type": "nonprofit",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04yndey86",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57825437",
+      "name": "University of Neuchâtel",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00vasag41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142250",
+      "name": "Forschungsinstitut für Biologischen Landbau",
+      "type": "nonprofit",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039t93g49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391768042",
+      "name": "Swiss Centre for Applied Human Toxicology",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03wma5x57",
+      "acronyms": [
+        "SCAHT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210109379",
+      "name": "HES-SO Fribourg",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02kkwkt79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254693",
+      "name": "Institute of Food, Nutrition, and Health",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024bje446",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405253661",
+      "name": "IUCN Commission on Ecosystem Management",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ybvyr04",
+      "acronyms": [
+        "CEM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210129390",
+      "name": "OST - Ostschweizer Fachhochschule",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038mj2660",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I90810661",
+      "name": "World Heart Federation",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04srq1z60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130692619",
+      "name": "Bern University of Applied Sciences",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02bnkt322",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210150162",
+      "name": "Federal Office for the Environment",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t48sm91",
+      "acronyms": [
+        "FOEN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I951315",
+      "name": "Graduate Institute of International and Development Studies",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007ygn379",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405255978",
+      "name": "Institute for Building Materials",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03mkrhh61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254174",
+      "name": "Institute of Science, Technology and Policy",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gqd2r46",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256472",
+      "name": "IUCN World Commission on Protected Areas",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/046wpeg62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210095958",
+      "name": "School of Engineering and Architecture of Fribourg",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00px2aj27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256944",
+      "name": "WSL Institute for Snow and Avalanche Research SLF",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04pzmmv39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257359",
+      "name": "Institute for Technology in Architecture",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0565zqf96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254385",
+      "name": "Institute of Biochemistry",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01rd8n845",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256724",
+      "name": "Institute of Energy and Process Engineering",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04fev5t41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254656",
+      "name": "Institute of Terrestrial Ecosystems",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023b7n604",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254201",
+      "name": "Laboratory of Hydraulics, Hydrology and Glaciology",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hs9md59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405252814",
+      "name": "Scientific Center for Optical and Electron Microscopy",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0007wfz33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12708293",
+      "name": "SIB Swiss Institute of Bioinformatics",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002n09z45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122261",
+      "name": "Swiss Data Science Center",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02hdt9m26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I158937107",
+      "name": "Swiss Tropical and Public Health Institute",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03adhka07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152326",
+      "name": "University of Applied Sciences of Eastern Switzerland",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0441mgk24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57201433",
+      "name": "Università della Svizzera italiana",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03c4atk17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

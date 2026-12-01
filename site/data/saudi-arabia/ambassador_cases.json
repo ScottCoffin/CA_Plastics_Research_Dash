@@ -1,0 +1,4569 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:28:57Z",
+  "region": "saudi-arabia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 185,
+    "institution_type": 1,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 185,
+    "institution_type": 1,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b6311f95730d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, India",
+          "Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, Tamil Nadu, India",
+          "Department of Chemical Engineering, College of Engineering, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11432, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34f2c2278f01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Biological Sciences, Faculty of Science, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5864d59be4ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Electrical Engineering, Universiti Teknologi Malaysia, 81310, UTM Johor Bahru, Johor, Malaysia",
+          "Interdisciplinary Research Center for Hydrogen Technologies and Carbon Management (IRC-HTCM), King Fahd University of Petroleum & Minerals, KFUPM Box 5040, Dhah"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8fe081c2d5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I21376657",
+        "institution_name": "Tanta University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Applied College, Center of Bee Research and its Products, King Khalid University , Abha, Saudi Arabia",
+          "Central Labs, King Khalid University , AlQura'a, Abha, P.O. Box 960, Saudi Arabia",
+          "Department of Biological Science, Faculty of Science, Jeddah, King Abdulaziz University, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9c8a1e81125",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "American Univ. in Cairo, Egypt",
+          "Assistant Lecturer, Faculty of Engineering, Cairo Univ., Egypt",
+          "Assistant Professor, Dept. of Civil Engineering, College of Engineering, King Saud Univ., Riyadh, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e70d1784df4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Florida International University, Miami, FL, 33174, USA",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan",
+          "Mechanical Engineering Department, Faculty of Engineering, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d975c69a970f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Basic Science Department, Preparatory Year, University of Ha'il, Hail, 1560, Saudi Arabia",
+          "Basic Science Department, Preparatory Year, University of Ha’il, Hail , Saudi Arabia",
+          "Chemistry Department, Faculty of Science, Al-Azhar University, 11884, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28dec90119d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70ad5806e408",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I192398990",
+        "institution_name": "Zagazig University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, College of Medicine, University of Ha'il, 55476, Hail, Saudi Arabia",
+          "Department of Human Anatomy and Embryology, Faculty of Medicine, Zagazig University, Zagazig, 44519, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdfb1a99eb82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Program, Institute of Biological Science, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia",
+          "Program of Biotechnology, Department of Biology, Faculty of Science, University of Hail, Hail 2440, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8628d3a83b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I113643904",
+        "institution_name": "Beni-Suef University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological Science Department, College of Science, King Faisal University, P.O. Box 400, Al-Ahsa 31982, Saudi Arabia",
+          "Bioproducts Research Chair, Zoology Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Botany and Microbiology Department, Faculty of Science, Beni-Suef University, Beni-Suef 62511, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e9ba10a10d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre de Biochimie Structurale, CNRS, INSERM, Université de Montpellier, 34090 Montpellier, France",
+          "King Abdullah University of Science and Technology (KAUST), Computational Bioscience Research Center (CBRC), Biological and Environmental Science and Engineerin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6001e5ac209",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df862c071b38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research, ICRA- CERCA, Technological Park of the University of Girona, Emili Grahit 101, 17003, Girona, Spain",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P O Box 2455, Ryadh, 11451, Saudi Arabia",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a3ec9c7a9c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I179097149",
+        "institution_name": "University of Carthage",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, College of Engineering, Prince Sattam bin Abdulaziz University, Alkharj 16273, Saudi Arabia",
+          "Laboratory of Systems and Applied Mechanics, Polytechnic School of Tunisia, University of Carthage, Tunis 1054, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e864fecfbbc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I189949046",
+        "institution_name": "Integral University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, College of Medicine, University of Hail, Hail, Saudi Arabia",
+          "Department of Bioengineering, Integral University, Lucknow, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b341e41e7df7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I91041137",
+        "institution_name": "Assiut University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Assiut University, Faculty of Science, Botany and Microbiology Department, Assiut, 71516, Egypt",
+          "Biology Department, Faculty of Science, Taibah University, Almadinah Almunawarah, Saudi Arabia",
+          "Botany and Microbiology Department, Faculty of Science, Assiut University, Assiut, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-748e6323b494",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Advanced Engineering Materials and Composites (AEMC) Research Centre, Department of Mechanical and Manufacturing Engineering, Universiti Putra Malaysia, 43400 U",
+          "Interdisciplinary Research Center for Advanced Materials, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd664de29436",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Environmental Studies (CEES), King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4279bdb434db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Department of Chemical Engineering, College of Engineering, King Khalid University, 61411, Abha, Kingdom of Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d77bc991022",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Bioresource Technology Division, School of Industrial Technology, Universiti Sains Malaysia, Minden campus, Jalan Sungai Dua, Penang 11800, Malaysia",
+          "Department of Chemistry, Faculty of Science, Islamic University of Madinah, Madinah 42351, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16a88cb428fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I159247623",
+        "institution_name": "Mansoura University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Botany Department, Faculty of Science, Mansoura University, Mansoura, 35511, Egypt",
+          "Deanship of Scientific Research, Umm Al-Qura University, Saudi Arabia",
+          "Department of Biology, Faculty of Science, University of Tabuk, Tabuk, 71491, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33a205a540c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biology Department, Faculty of Science, Taibah University, Almadinah Almunawarah, Saudi Arabia",
+          "Botany and Microbiology Department, Faculty of Science, Alexandria University, Alexandria, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fac14f4fcd67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I171210897",
+        "institution_name": "Aligarh Muslim University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+          "Interdisciplinary Nanotechnology Centre, Aligarh Muslim University, Aligarh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83aa800f2789",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I88126159",
+        "institution_name": "Egyptian Petroleum Research Institute",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, Taif University, Taif, Saudi Arabia",
+          "Department of Chemistry, Faculty of Applied Sciences, Umm Al-Qura University, Makkah Al Mukarrama, Saudi Arabia",
+          "Department of Petrochemicals, Egyptian Petroleum Research Institute, Nasr City, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1193664330a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Ain Shams University, Cairo, Egypt",
+          "Department of Pharmacology and Toxicology, Faculty of Pharmacy, Ain Shams University, Cairo 11566, Egypt",
+          "Department of Pharmacology and Toxicology, Faculty of Pharmacy, King Saud University, Riyadh 11211, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc2b975f00a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Research Center - Construction and Building Materials, King Fahd University of Petroleum & Minerals, Dhahran, 31261, Saudi Arabia",
+          "Key Laboratory of Coastal Urban Resilient Infrastructures (Shenzhen University), Ministry of Education, Shenzhen, 518060, China",
+          "State Key Laboratory of Intelligent Geotechnics and Tunnelling, College of Civil and Transportation Engineering, Shenzhen University, Shenzhen, 518060, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-504227a6b960",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Air Pollution Research Department, Research Institute of Environment and Climate Change, National Research Center, El Buhouth St., Dokki, Cairo, 12622, Egypt",
+          "Biology Department, Faculty of Science, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Department of Environment, Faculty of Environmental Sciences, King Abdulaziz University, P.O. Box 80208, Jeddah, 21589, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1726d60587f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I63596082",
+        "institution_name": "Tunis El Manar University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "National Centre of Wildlife, Rhiyadh (Saudi Arabia)",
+          "University of Tunis El Manar (Université de Tunis El Manar : Campus Universitaire Farhat Hached B.P. n° 94 - ROMMANA 1068 Tunis, Tunisie - Tunisia)",
+          "University of Tunis El Manar, Faculty of Science of Tunis, Laboratory of Biodiversity and Parasitology of Aquatic Ecosystems (LR18ES05), 2092 Tunis, Tunisia; Na"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3eed74adbba9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I108714496",
+        "institution_name": "Tunis University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "National Centre of Wildlife, Rhiyadh (Saudi Arabia)",
+          "University of Tunis El Manar (Université de Tunis El Manar : Campus Universitaire Farhat Hached B.P. n° 94 - ROMMANA 1068 Tunis, Tunisie - Tunisia)",
+          "University of Tunis El Manar, Faculty of Science of Tunis, Laboratory of Biodiversity and Parasitology of Aquatic Ecosystems (LR18ES05), 2092 Tunis, Tunisia; Na"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6156c692a46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I114794399",
+        "institution_name": "Suez Canal University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Suez Canal University, Ismailia 41522, Egypt",
+          "Department of Biology, College of Science and Arts at Khulis, University of Jeddah, Jeddah 21921, Saudi Arabia",
+          "Department of Biology, College of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11623, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7aa8f1b9e481",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I130309236",
+        "institution_name": "Kafrelsheikh University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biology Department, Faculty of Science, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Botany Department, Faculty of Science, Kafr El-Sheikh University, Egypt",
+          "Department of Biomedical Sciences, College of Veterinary Medicine, King Faisal University, Al-Hofuf, 31982 Al-Ahsa, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-effdcd97ba69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Chemistry, Faculty of Marine Sciences, King Abdulaziz University, P.O. Box 80207, Jeddah, 21589, Saudi Arabia",
+          "Research Center for Oceanography, National Research and Innovation Agency (BRIN), Ancol, Jakarta, 14430, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57fa029a5d66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5854f00207c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, King Saud University, Saudi Arabia",
+          "Department of Civil Engineering, University of Birmingham, UK",
+          "King Abdulaziz University, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc2ebc630fe8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I88017793",
+        "institution_name": "Port Said University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Membrane-Based Water Desalination Technology for Testing and Characterization (CEMTC), Port Said University, Port Said, Egypt",
+          "Department of Chemical Engineering, Faculty of Engineering, Islamic University of Madinah, Madinah, Saudi Arabia",
+          "Department of Chemical Engineering, Faculty of Engineering, Port Said University, Port Said, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dae13400996",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d84703e32d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b10f53cf40ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I875944469",
+        "institution_name": "Koneru Lakshmaiah Education Foundation",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Koneru Lakshmaiah Education Foundation, Vaddeswaram, Guntur, Andhra Pradesh 522502, India",
+          "Department of Mechanical Engineering, Koneru Lakshmaiah Education Foundation, Vaddeswaram, Guntur, Andhra Pradesh 522502, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e54812974cf0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Engineering, Northwest A&F University Shaanxi, Yangling 712100 P.R. China",
+          "Water Technologies Innovation Institute & Research advancement (WTIIRA), Saline Water Conversion Corporation (SWCC), P.O. Box 8328, Al-Jubail 31951, Kingdom of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a88d254e6368",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Systems Research Institute, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c7c407bd5fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre for Technology in Water and Wastewater, School of Civil and Environmental Engineering, University of Technology Sydney, NSW 2007, Australia",
+          "Centre for Technology in Water and Wastewater, School of Civil and Environmental Engineering, University of Technology Sydney, NSW 2007, Australia; Mechanical E",
+          "Mechanical Engineering Department, Prince Mohammad Bin Fahd University, Al Khobar 31952, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b894cea86f10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I16609230",
+        "institution_name": "Hunan University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Research Excellence in Renewable Energy and Power Systems, Center of Excellence in Desalination Technology, Department of Mechanical Engineering, Facu",
+          "College of Environmental Science and Engineering, Hunan University and Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministr",
+          "College of Environmental Science and Engineering, Hunan University and Key Laboratory of Environmental Biology and Pollution Control (Ministry of Education), Hu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca7384f10a9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center for Renewable Energy and Storage Technologies (CREST) Clean Energy Research Platform (CERP) Chemical Engineering Program Physical Science and Engineering",
+          "School of Energy and Environment City University of Hong Kong Hong Kong 999077 P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59b45417bee0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210143256",
+        "institution_name": "Institute of Environmental Assessment and Water Research",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research, ICRA- CERCA, Technological Park of the University of Girona, Emili Grahit 101, 17003, Girona, Spain",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P O Box 2455, Ryadh, 11451, Saudi Arabia",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8798f58375a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I5681781",
+        "institution_name": "The University of Adelaide",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Taif University, Taif, Saudi Arabia",
+          "School of Chemical Engineering, University of Adelaide, Adelaide, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5482bc4f8bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I80693520",
+        "institution_name": "American University in Cairo",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "American Univ. in Cairo, Egypt",
+          "Assistant Lecturer, Faculty of Engineering, Cairo Univ., Egypt",
+          "Assistant Professor, Dept. of Civil Engineering, College of Engineering, King Saud Univ., Riyadh, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14931c27ea24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I97455420",
+        "institution_name": "Sohag University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, College of Science, University of Jeddah, Jeddah 23890, Saudi Arabia",
+          "Physics Department, Faculty of Science, Sohag University, Sohag, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b05f49fb7ab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I130009713",
+        "institution_name": "Suez University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Environment, Faculty of Fish Resources, Suez University, Egypt",
+          "Department of Aquatic Environment, Faculty of Fish Resources, Suez University,Egypt",
+          "Department of Chemistry, College of Science, Qassim University, Buraidah 51452, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96e70a98b1cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I131249849",
+        "institution_name": "Oregon State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chair of Green Energy Research (COGER), King Saud University, Riyadh, Saudi Arabia",
+          "Department of Biomedical Sciences, Oregon State University, Corvallis, Oregon, United States of America",
+          "Department of Chemistry, Oregon State University, Corvallis, Oregon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb854271b516",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I151746483",
+        "institution_name": "University of Waterloo",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Architectural Engineering, Jazan University, Jazan, Saudi Arabia",
+          "Department of Civil and Environmental Engineering, University of Waterloo, Waterloo, ON, Canada",
+          "Jazan Univ., Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5a51e77b181",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210165448",
+        "institution_name": "Agricultural Research Center",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Science and Arts, King Khalid University, Mohail Assir 61321, Saudi Arabia",
+          "Department of Microbiology, Soils, Water and Environment Research Institute, Agricultural Research Center, Giza 12112, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42d226694a52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering (BESE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-6900, Kingdom of",
+          "Centre for Urban Sustainability and Resilience, Department of Civil, Environmental and Geomatic Engineering, University College London, Gower St, Bloomsbury, Lo",
+          "Department of Pharmaceutical and Biological Chemistry School of Pharmacy, University College London London WC1N 1AX UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cc1ee4b51e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Global Change Research, Instituto Mediterráneo de Estudios Avanzados (Universidad de las Islas Baleares-Consejo Superior de Investigaciones Cientí",
+          "Faculty of Marine Sciences, King Abdulaziz University, Jeddah 21589, Kingdom of Saudi Arabia",
+          "School of Plant Biology, The University of Western Australia, Crawley, WA 6009, Australia; and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-844695b1cd43",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Arctic Research Centre, Department of Bioscience, Aarhus University, C.F. Møllers Allé 8, DK-8000 Århus C, Denmark",
+          "KAUST - King Abdullah University of Science and Technology [Saudi Arabia] (King Abdullah University of Science and Technology P.O.Box 55455 Jeddah 21534, Saudi",
+          "King Abdullah University of Science and Technology, Red Sea Research Center, Thuwal 23955-6900, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2704540d011b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, School of Engineering, Engineering A, University of Manchester, Oxford Road, Manchester M13 9PL, UK",
+          "King Abdulaziz City for Science and Technology, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-228e90574483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I3089115",
+        "institution_name": "Egyptian Atomic Energy Authority",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Science, Al-Baha University, 65779, P.O. Box 1988, Al-Baha, Saudi Arabia",
+          "Department of Radiation Physics, National Center of Radiation Research and Technology NCRRT, Atomic Energy Authority, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ec416f6031a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210116941",
+        "institution_name": "Mediterranean Institute for Advanced Studies",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Global Change Research, IMEDEA (CSIC-UIB), Instituto Mediterráneo de Estudios Avanzados, Miquel Marqués 21, 07190, Esporles, Spain",
+          "Department of Global Change Research, IMEDEA (CSIC-UIB), Instituto Mediterráneo de Estudios Avanzados, Miquel Marqués 21, 07190, Esporles, Spain; Red Sea Resear",
+          "Department of Global Change Research, Instituto Mediterráneo de Estudios Avanzados (Universidad de las Islas Baleares-Consejo Superior de Investigaciones Cientí"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3dad1c77a2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry Faculty of Science and Arts Najran University Najran 11001 Kingdom of Saudi Arabia",
+          "Department of Chemistry, Faculty of Science and Arts and Promising Centre for Sensors and Electronic Devices (PCSED), Najran University, Najran, 11001, Kingdom",
+          "Department of Materials Science and Engineering The Ohio State University Columbus OH 43210 USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d318cd03ae33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I68916915",
+        "institution_name": "University of Gabès",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, Ha'il, Saudi Arabia",
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia",
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia; Chemical Engineering Process Department,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd7769a97b85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31ea92dfbf40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I84058292",
+        "institution_name": "Capital University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Al Bilad Bank Scholarly Chair for Food Security in Saudi Arabia, The Deanship of Scientific Research, The Vice Presidency for Graduate Studies and Scientific Re",
+          "Applied Medical Science Department, Biomedical Engineering Dept. Faculty of Engineering, Helwan University,, Helwan, Egypt",
+          "Biological Sciences Department, College of Science, King Faisal University, Al Ahsa, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdadcccb4138",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I89466785",
+        "institution_name": "Minia University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Tourism and Archaeology, College of Arts, University of Hail, Hail 2440, Saudi Arabia",
+          "Tourist Studied Department, Faculty of Tourism and Hotels, Minia University, El Minya 61111, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06dae4da0df3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I126427551",
+        "institution_name": "Damietta University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science King Abdulaziz University, P. O. Box 80203, Jeddah, 21589, Saudi Arabia",
+          "Department of Chemistry, Faculty of Science King Abdulaziz University, P. O. Box 80203, Jeddah, 21589, Saudi Arabia; Department of Chemistry, Faculty of Science",
+          "Department of Chemistry, Faculty of Science, Damiatta University, New Damiatta, Damiatta, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2357c4dc83d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "On secondment from the Department of Chemical Engineering, Jazan University, Jazan, Saudi Arabia",
+          "School of Chemical and Process Engineering, University of Leeds, Leeds, LS2 9JT, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-403ff815562b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1317774081",
+        "institution_name": "International Institute for Applied Systems Analysis",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering Division King Abdullah University of Science and Technology Thuwal Kingdom of Saudi Arabia",
+          "International Institute for Applied Systems Analysis (IIASA) Laxenburg Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fff2d380a2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1332124652",
+        "institution_name": "Centre for Environment, Fisheries and Aquaculture Science",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": [
+          "Cefas Laboratory , Pakefield Road, Lowestoft, Suffolk NR33 0HT , UK",
+          "Nature Conservation Department , NEOM , Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a15c4d44e5a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d949fb3d6814",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I153687341",
+        "institution_name": "Zarqa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "College of Business Administration, University of Business and Technology, Jeddah, Saudi Arabia",
+          "Department of English Language and Literature, Zarqa University, Zarqa, Jordan",
+          "Faculty of Information Technology, Zarqa University, Zarqa, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35c49406de1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Systems Research Institute, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f0da62cb4d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, Singapore, Singapore",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c4b0a4f7b52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Global Change Research, Instituto Mediterráneo de Estudios Avanzados (Universidad de las Islas Baleares-Consejo Superior de Investigaciones Cientí",
+          "Faculty of Marine Sciences, King Abdulaziz University, Jeddah 21589, Kingdom of Saudi Arabia",
+          "School of Plant Biology, The University of Western Australia, Crawley, WA 6009, Australia; and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dfe390a75f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Advanced Diagnostics and Therapeutics Institute, Health Sector, King Abdulaziz City for Science and Technology (KACST), Riyadh, Saudi Arabia",
+          "Comparative Pathobiology Department, Purdue University Center for Cancer Research, Purdue University, West Lafayette, IN, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af20e154389",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I27570832",
+        "institution_name": "Jadara University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Jadara Research Center, Jadara University, Irbid 21110, Jordan",
+          "University of Business and Technology (UBT), Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24731f09e610",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre , 39 Fairway, Perth, Australia, 6009",
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre, 39 Fairway, Perth 6009, Australia",
+          "King Abdullah University of Science and Technology, Thuwal, Saudi Arabia, 23955"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b7b36de3dd5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210094421",
+        "institution_name": "AZTI",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "AZTI, Arrantza eta Elikaigintzarako Institutu Teknologikoa, 20110 Pasaia, Spain;",
+          "Red Sea Research Center, King Abdullah University of Science and Technology, Thuwal 23955-6900, Kingdom of Saudi Arabia;",
+          "Red Sea Research Center, King Abdullah University of Science and Technology, Thuwal 23955-6900, Kingdom of Saudi Arabia;AZTI, Arrantza eta Elikaigintzarako Inst"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f1111a27a4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Florida International University, Miami, FL, 33174, USA",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan",
+          "Mechanical Engineering Department, Faculty of Engineering, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c5a27f64bb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210154218",
+        "institution_name": "University of Science and Technology Bannu",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93c7c3d0c7c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Red Sea Research Center (RSRC) and Computational Bioscience Research Center (CBRC), King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Ar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bedb4ee0a39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210160302",
+        "institution_name": "Amran University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Amran University, 9677, Amran, Yemen",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, 11942, Alkharj, Saudi Arabia",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, Alkharj 11942, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ba38a77115d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4429535",
+        "institution_name": "State University of Makassar",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Alumni Association of the Department of Biology (IKAPROBIO), Universitas Negeri Makassar, Makassar, South Sulawesi, Indonesia",
+          "Beacon Development Department, King Abdullah University of Science and Technology (KBD) Thuwal, Makkah Province, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbbba0f42f96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I63601056",
+        "institution_name": "Menoufia University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Basic Engineering Science Department, Faculty of Engineering, Menoufia University, Shebin El-Kom, Egypt",
+          "Department of Mathematics, College of Science and Humanities in Al-Kharj, Prince Sattam bin Abdulaziz University, Al-Kharj, Saudi Arabia",
+          "Department of Physics, College of Science and Humanities in Al-Kharj, Prince Sattam bin Abdulaziz University, Al-Kharj 11942, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1e7059c71a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Enhanced Composite and Structures Centre, Cranfield University, Cranfield MK43 0AL, UK",
+          "Innovation Parks, King Abdulaziz City for Science and Technology, Riyadh 11442, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc6cf4808a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494b9c29e446",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I130194489",
+        "institution_name": "University of Alicante",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Advanced Catalytic Materials KAUST Catalysis Center King Abdullah University of Science and Technology Thuwal 23955‐6900 Saudi Arabia",
+          "Laboratory of Advanced Materials Inorganic Chemistry Department University Materials Institute of Alicante University of Alicante Apartado 99 Alicante E‐03080 S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3c40a5ebbb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I150406212",
+        "institution_name": "University of Khartoum",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, College of Food and Agriculture Sciences King Saud University, Riyadh, Kingdom of Saudi Arabia",
+          "Department of Agricultural and Biological Engineering, Faculty of Engineering, University of Khartoum, Khartoum, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d81f0e40715",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I156983542",
+        "institution_name": "Jordan University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Prince Mohammad Bin Fahd University, Al Khobar, Kingdom of Saudi Arabia (On leave from Jordan University of Science and Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bce078d9e519",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1648549",
+        "institution_name": "Universidad del Zulia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b247fc55fd11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "King Abdulaziz University, Faculty of Meteorology, Environment, and Arid Land Agriculture, Department of Arid Land Agriculture, 21589, Jeddah, Saudi Arabia",
+          "King Abdulaziz University, Faculty of Meteorology, Environment, and Arid Land Agriculture, Department of Arid Land Agriculture, Jeddah 21589, Saudi Arabia",
+          "University of Kafrelsheikh, Faculty of Agriculture, Department of Soil and Water Sciences, 33 516 Kafr El-Sheikh, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0eafcd1f46dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I180437899",
+        "institution_name": "University of Bremen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Geosciences, University of Bremen, Bremen, Germany",
+          "Geoecology and Carbonate Sedimentology Group, Leibniz Centre for Tropical Marine Research (ZMT), Bremen, Germany",
+          "King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0abc4aacc1bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I189575948",
+        "institution_name": "South Valley University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "King Khalid University, College of Science, Biology Department, Abha, Saudi ArabiaSouth Valley University, Faculty of Veterinary Medicine, Department of Theriog",
+          "King Khalid University, Saudi Arabia; South Valley University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8de381038ef7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12c5bc9e7ed9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Florida International University, Miami, FL, 33174, USA",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan",
+          "Mechanical Engineering Department, Faculty of Engineering, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-843c34860209",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for Environmental Studies (CEES), King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Department of Aquaculture, Faculty of Fisheries and Marine Science. Universitas Airlangga, Surabaya, East Java, Indonesia",
+          "Department of Environmental Health, Faculty of Public Health, Universitas Airlangga, Surabaya, East Java, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa1fc42f24c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I22465464",
+        "institution_name": "University of Münster",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Institut für Molekulare Mikrobiologie und Biotechnologie, Westfälische Wilhelms-Universität Münster, Corrensstrasse 3, 48149, Münster, Germany",
+          "Institut für Molekulare Mikrobiologie und Biotechnologie, Westfälische Wilhelms-Universität Münster, Corrensstraße 3, 48149, Münster, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-145d0af565e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Geosciences, University of Bremen, Bremen, Germany",
+          "Geoecology and Carbonate Sedimentology Group, Leibniz Centre for Tropical Marine Research (ZMT), Bremen, Germany",
+          "King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13bd8d1a36db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Deanship of Educational Services, Qassim University, Buraidah, 51452, Saudi Arabia",
+          "State Key Laboratory of Environmental Chemistry and Ecotoxicology, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, P. O. Box 2871,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f0ccbe1db5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210149494",
+        "institution_name": "Institute of Animal Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff576808c535",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4391767711",
+        "institution_name": "State Key Laboratory of Animal Nutrition",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6ac78372cc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4391767931",
+        "institution_name": "State Key Laboratory of Environmental Chemistry and Ecotoxicology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Deanship of Educational Services, Qassim University, Buraidah, 51452, Saudi Arabia",
+          "State Key Laboratory of Environmental Chemistry and Ecotoxicology, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, P. O. Box 2871,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2a34db4439c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4405283614",
+        "institution_name": "UCL School of Pharmacy",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmaceutical and Biological Chemistry School of Pharmacy, University College London London WC1N 1AX UK",
+          "UCL Centre for Advanced Research Computing, University College London, London, WC1H 9RL UK",
+          "University of Tabuk (PFSCBR), Tabuk, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca3e0b6d54d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I49595703",
+        "institution_name": "Ethiopian Institute of Agricultural Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-392eca28f5f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I55021457",
+        "institution_name": "World Agroforestry Centre",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Deparment of Botany and Microbiology, College of Science, King Saud University, P.O Box 2455 Riyadh 11451, Kingdom of Saudi Arabia",
+          "Department of Biotechnology, Faculty of Natural Sciences, University of Science and Technology, Bannu 28100, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Economic Plants and Biotechnology, Yunnan Key Laboratory for Wild Plant Resources, Kunming Institute of Botany, Chinese Academy of Sciences, Kunmi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6be6ef35ddc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA",
+          "Department of Materials Science and Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA ; Department of Mechanical Engineering, King Fahd Uni",
+          "Department of Mechanical Engineering/CENT, King Fahd University of Petroleum & Minerals, Dhahran 31261, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0d3d3f2cb1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I83332908",
+        "institution_name": "University of Blida",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, Ha'il, Saudi Arabia",
+          "Chemical Engineering Department, Faculty of Engineering, University of Blida, Blida, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0075e7343403",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I86310350",
+        "institution_name": "Aswan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for Research in Engineering Materials (CEREM), Advanced Manufacturing Institute, King Saud University, Riyadh, Saudi Arabia",
+          "Civil Engineering Department, College of Engineering, Imam Mohammad Ibn Saud Islamic University (IMSIU), 13318 Riyadh, Saudi Arabia",
+          "Civil Engineering Department, Faculty of Engineering, Aswan University, Aswan, 81542, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68020acbc870",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I91807558",
+        "institution_name": "National Cheng Kung University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal ,",
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal 23955-6900, Saudi Arabia",
+          "Department of Life Sciences, National Cheng Kung University , No. 1 University Road, Tainan City 701401, Taiwan (R.O.C.)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b60876f297b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Civil EngineeringDepartment, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia",
+          "Interdisciplinary Research Center for Membranes and Water Security (IRC-MWS), King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-068552a18c0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, King Fahd University of Petroleum and Minerals, Dharan, Saudi Arabia",
+          "College of Science, School of Physics, University College Dublin (UCD), Belfield, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91fac4c8906f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1118541",
+        "institution_name": "University of East Anglia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Climate Change Research/Department of Meteorology, King Abdulaziz University, PO Box 80208, Jeddah 21589, Saudi Arabia",
+          "Climatic Research Unit, School of Environmental Sciences, University of East Anglia, Norwich, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28be95144b66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b0bf8e749f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I12912129",
+        "institution_name": "Northeastern University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Industrial Engineering, Northeastern University, Boston, MA 02115, USA",
+          "Material Science Engineering, Physical Science Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f10844146f09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1298060332",
+        "institution_name": "New York State Department of Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Department, Faculty of Science and Experimental Biochemistry Unit, King Fahd Medical Research Center, King Abdulaziz University, Jeddah, Saudi Arab",
+          "Wadsworth Center, New York State Department of Health, and Department of Environmental Health Sciences, School of Public Health, State University of New York at"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b89af63f2f9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1327163397",
+        "institution_name": "State University of New York",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Department, Faculty of Science and Experimental Biochemistry Unit, King Fahd Medical Research Center, King Abdulaziz University, Jeddah, Saudi Arab",
+          "Wadsworth Center, New York State Department of Health, and Department of Environmental Health Sciences, School of Public Health, State University of New York at"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ee749228f0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1328540965",
+        "institution_name": "Australian Institute of Marine Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre , 39 Fairway, Perth, Australia, 6009",
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre, 39 Fairway, Perth 6009, Australia",
+          "King Abdullah University of Science and Technology, Thuwal, Saudi Arabia, 23955"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85fa2a8098e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I1339417872",
+        "institution_name": "Wadsworth Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Department, Faculty of Science and Experimental Biochemistry Unit, King Fahd Medical Research Center, King Abdulaziz University, Jeddah, Saudi Arab",
+          "Wadsworth Center, New York State Department of Health, and Department of Environmental Health Sciences, School of Public Health, State University of New York at"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfc174111e0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I136259955",
+        "institution_name": "Toyohashi University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Life Sciences, Toyohashi University of Technology, Toyohashi 441-8580, Japan and Department of Zoology, College of Science, King"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7abac13809b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Research Excellence in Renewable Energy and Power Systems, Center of Excellence in Desalination Technology, Department of Mechanical Engineering, Facu",
+          "College of Environmental Science and Engineering, Hunan University and Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministr",
+          "Department of Dermatology, Second Xiangya Hospital, Central South University, Changsha 410011, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa0becfa434e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I140534913",
+        "institution_name": "Ardhi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Civil & Environmental Engineering Department, King Fahd University of Petroleum & Minerals (KFUPM), Dhahran 31261, Saudi Arabia",
+          "Civil and Environmental Engineering Department, Ardhi University (ARU), Dar Es Salaam 35176, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-613d425b9897",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I152031979",
+        "institution_name": "Nanjing Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Environmental Science Department, Faculty of Science, Port-Said University, Port- Said, Egypt",
+          "School of Chemistry and Materials Science, Nanjing Normal University, Nanjing 210023, China",
+          "University of Jeddah, College of Science, Department of Environmental Science, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-660b89930a2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre de Biochimie Structurale, CNRS, INSERM, Université de Montpellier, 34090 Montpellier, France",
+          "King Abdullah University of Science and Technology (KAUST), Computational Bioscience Research Center (CBRC), Biological and Environmental Science and Engineerin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df45c1fec907",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I170535673",
+        "institution_name": "Sana'a University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Soil, Water and Environment, Faculty of Agriculture, Food and Environment, Sana'a University, Sana'a, Yemen",
+          "Soil Sciences Department, College of Food & Agricultural Sciences, King Saud University, P.O. Box 2460, Riyadh, 11451, Kingdom of Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e40ccf8483d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Instituto Andaluz de Ciencias de la Tierra. IACT (CSIC–UGR), Avenida de Las Palmeras 4, 18100 Armilla, Granada, Spain",
+          "King Abdullah University of Science and Technology (KAUST), BESE Division, Red Sea Research Center, Thuwal 23955-6900, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70d0137129bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I177181097",
+        "institution_name": "Durban University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Institute for Water and Wastewater Technology, Durban University of Technology, P O Box 1334, Durban, 4000, South Africa",
+          "Interdisciplinary Research Center for Membranes and Water Security, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0a8c2d3e2d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I178169726",
+        "institution_name": "Southern Methodist University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering, Southern Methodist University, 6425 Boaz Lane, Dallas, TX, 75275, USA",
+          "Department of Environment, Faculty of Environmental Sciences, King Abdulaziz University, P.O. Box 80208, Jeddah, 21589, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef840cdd0f98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I196699116",
+        "institution_name": "Wuhan University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Science, King Abdulaziz University, Jeddah 21589, Saudi Arabia",
+          "State Key Laboratory of Advanced Technology for Materials Synthesis and Processing, Wuhan University of Technology, Luoshi Road 122, Wuhan 430070, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-393ee60aad2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre de Biochimie Structurale, CNRS, INSERM, Université de Montpellier, 34090 Montpellier, France",
+          "King Abdullah University of Science and Technology (KAUST), Computational Bioscience Research Center (CBRC), Biological and Environmental Science and Engineerin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96ec19d41399",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, College of Engineering, King Saud University, Riyadh, Saudi Arabia",
+          "Robert F. Smith School of Chemical and Biomolecular Engineering, Cornell University, Ithaca, New York, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4837dd4a61f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I207789805",
+        "institution_name": "Lahore University of Management Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center for Hydrogen Technologies and Carbon Management King Fahd University of Petroleum & Minerals Dhahran Saudi Arabia",
+          "Department of Chemistry and Chemical Engineering Syed Babar Ali School of Science and Engineering Lahore University of Management Sciences Lahore Pakistan",
+          "Department of Materials Science and Engineering King Fahd University of Petroleum & Minerals Dhahran Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0b3776d0387",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research, ICRA- CERCA, Technological Park of the University of Girona, Emili Grahit 101, 17003, Girona, Spain",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia; Water and Soil Quality Research Grou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba0a210b03d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I256760539",
+        "institution_name": "Natural Resources Wales",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Beacon Development, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia",
+          "Natural Resources Wales, Swansea, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69827c620aab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I2799562678",
+        "institution_name": "Catalan Institute for Water Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research, ICRA- CERCA, Technological Park of the University of Girona, Emili Grahit 101, 17003, Girona, Spain",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia",
+          "Department of Botany and Microbiology, College of Science, King Saud University, P.O. Box 2455, Riyadh 11451, Saudi Arabia; Water and Soil Quality Research Grou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11b3746b95fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I2799656382",
+        "institution_name": "University of Arkansas Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Pharmacy, Al-Baha University , Al-Baha , 65779, Kingdom of, Saudi Arabia",
+          "UAMS Donald W. Reynolds Institute on Aging , Little Rock, 72205, AR, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af41a2d83bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I2800887215",
+        "institution_name": "Tunisia Polytechnic School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, College of Engineering, Prince Sattam bin Abdulaziz University, Alkharj 16273, Saudi Arabia",
+          "Laboratory of Systems and Applied Mechanics, Polytechnic School of Tunisia, University of Carthage, Tunis 1054, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd3634e5597b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Research (NIVA), Oslo, Norway",
+          "Red Sea Research Center (RSRC) and Computational Bioscience Research Center (CBRC), King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Ar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7133a80b24a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I3129370870",
+        "institution_name": "Bayan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Building & Construction Technology Department, Bayan College of Science and Technology, Khartoum 210, Sudan",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, Alkharj 16273, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6734f59c46ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I3130401523",
+        "institution_name": "Universidad Yachay Tech",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia",
+          "School of Biological Sciences and Engineering, Universidad Yachay Tech, Urcuquí, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2de3c84fd7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I31605765",
+        "institution_name": "Hodeidah University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Marine Science and Environments, Department of Marine Biology and Fisheries, Hodeidah University, Hodeidah, Yemen",
+          "Faculty of Sciences, Department of Biological Sciences, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Marine Natural Products Research Unit, King Fahad Medical Research Centre, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7d7626844cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I32394136",
+        "institution_name": "Northumbria University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Environmental Studies (CEES), King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, South Korea",
+          "School of Engineering, Physics and Mathematics, Faculty of Science and Environment, Northumbria University, NE1 8ST Newcastle, Upon Tyne, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb5af7dc732e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Environmental Studies, King Abdulaziz University, P. O. Box 80200, Jeddah, 21589, Saudi Arabia",
+          "GEOMAR Helmholtz Center for Ocean Research Kiel, Wischhofstrasse 1-3, 24148, Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eeca06477ee5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I392282",
+        "institution_name": "University at Albany, State University of New York",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biochemistry Department, Faculty of Science and Experimental Biochemistry Unit, King Fahd Medical Research Center, King Abdulaziz University, Jeddah, Saudi Arab",
+          "Wadsworth Center, New York State Department of Health, and Department of Environmental Health Sciences, School of Public Health, State University of New York at"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb1898c8ac44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I39706905",
+        "institution_name": "German University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3b65b73c616",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210089474",
+        "institution_name": "Centro Cardiologico Monzino",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centro Cardiologico Monzino, IRCCS , Via Parea, 4, Milan 20138, Italy",
+          "College of Medicine Alfaisal University , Riyadh, Saudi Arabia",
+          "King Faisal Specialist Hospital & Research Centre , Riyadh, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d55e7668100",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210092610",
+        "institution_name": "VIZJA University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47e67216255e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210095677",
+        "institution_name": "Instituto Andaluz de Ciencias de la Tierra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Instituto Andaluz de Ciencias de la Tierra. IACT (CSIC–UGR), Avenida de Las Palmeras 4, 18100 Armilla, Granada, Spain",
+          "King Abdullah University of Science and Technology (KAUST), BESE Division, Red Sea Research Center, Thuwal 23955-6900, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ca70d50696c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210100279",
+        "institution_name": "Centre de Biologie Structurale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre de Biochimie Structurale, CNRS, INSERM, Université de Montpellier, 34090 Montpellier, France",
+          "King Abdullah University of Science and Technology (KAUST), Computational Bioscience Research Center (CBRC), Biological and Environmental Science and Engineerin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3023f1bbe24f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210106624",
+        "institution_name": "École Nationale d'Ingénieurs de Gabès",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia",
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, P.O. Box 2440, Ha'il 81441, Saudi Arabia; Chemical Engineering Process Department,",
+          "Chemical Engineering Process Department, National School of Engineers Gabes, University of Gabes, Gabes 6029, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38c50e294427",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210106808",
+        "institution_name": "Guangzhou Institute of Advanced Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Desalination Technologies Research Institute (DTRI), Saline Water Conversion Corporation (SWCC), Al-Jubail 31951, Saudi Arabia",
+          "Guangdong Key Laboratory of Membrane Materials and Separation Technologies, Guangzhou Institute of Advanced Technology, Chinese Academy of Sciences, Guangzhou 5",
+          "Qingdao Yonglixing Water Purification Technology Co., Ltd., Qingdao 266061, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cec3856ba36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210112368",
+        "institution_name": "National Centre for Atmospheric Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "King Abdulaziz University, Saudi Arabia",
+          "University of Birmingham, United Kingdom",
+          "e National Centre for Atmospheric Science, Division of Environmental Health and Risk Management, School of Geography, Earth & Environmental Sciences , Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75bd30c28ac2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210113371",
+        "institution_name": "Westerdijk Fungal Biodiversity Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "College of Science, King Saud University , Riyadh, Saudi Arabia",
+          "Institute of Biodiversity and Ecosystem Dynamics (IBED), University of Amsterdam , Amsterdam, The Netherlands",
+          "Westerdijk Fungal Biodiversity Institute , Utrecht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ad875d9c684",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210114340",
+        "institution_name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Red Sea Research Center (RSRC) and Computational Bioscience Research Center (CBRC), King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Ar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad470fcd9293",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210114698",
+        "institution_name": "Institute of Plasma Physics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Faculty of Science, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Key Laboratory of Photovoltaic and Energy Conversation, Institute of Plasma Physics, Chinese Academy of Sciences, P.O. Box 1126, Hefei, 230031, PR China",
+          "Key Laboratory of Photovoltaic and Energy Conversation, Institute of Plasma Physics, Chinese Academy of Sciences, P.O. Box 1126, Hefei, 230031, PR China; NAAM R"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c37289ea9671",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210120363",
+        "institution_name": "Higher Institute of Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Higher Institute of Engineering and Technology, Department of Basic Science, El Arish, North Sinai 9004, Egypt",
+          "Physics Department, Aljamoum University College, Umm Al-Qura University, Makkah 21955, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fdba88626c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210127102",
+        "institution_name": "Korea Institute of Energy Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Clean Energy Research Platform, Physical Sciences, and Engineering (PSE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, 23955-690",
+          "Korea Institute of Energy Research (KIER), 152 Gajeong-ro, Yuseong-gu, Daejeon, 34129, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0858af74eb82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210136241",
+        "institution_name": "Central Metallurgical Research and Development Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Central Metallurgical R&D Institute, Helwan, 11421, Cairo, Egypt",
+          "Department of Environmental Sciences, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17f44a0dd91c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210137199",
+        "institution_name": "Aerospace Information Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e4abbfd1c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210144188",
+        "institution_name": "Desert Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biology Department, University College of Tayma, University of Tabuk, Tabuk, Saudi Arabia",
+          "Eco-physiology Unit, Plant Ecology and Ranges Department, Desert Research Center, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-789ea513ab70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210153856",
+        "institution_name": "Second Xiangya Hospital of Central South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Research Excellence in Renewable Energy and Power Systems, Center of Excellence in Desalination Technology, Department of Mechanical Engineering, Facu",
+          "College of Environmental Science and Engineering, Hunan University and Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministr",
+          "Department of Dermatology, Second Xiangya Hospital, Central South University, Changsha 410011, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e184f714424",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210159865",
+        "institution_name": "Xiangya Hospital Central South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Center of Research Excellence in Renewable Energy and Power Systems, Center of Excellence in Desalination Technology, Department of Mechanical Engineering, Facu",
+          "College of Environmental Science and Engineering, Hunan University and Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministr",
+          "Department of Dermatology, Second Xiangya Hospital, Central South University, Changsha 410011, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b41dcdb90c0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210166112",
+        "institution_name": "State Key Laboratory of Remote Sensing Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-748334b74985",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4390039259",
+        "institution_name": "Purdue University Institute for Cancer Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Advanced Diagnostics and Therapeutics Institute, Health Sector, King Abdulaziz City for Science and Technology (KACST), Riyadh, Saudi Arabia",
+          "Comparative Pathobiology Department, Purdue University Center for Cancer Research, Purdue University, West Lafayette, IN, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2613524c6cc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4391767798",
+        "institution_name": "State Key Laboratory of Advanced Technology For Materials Synthesis and Processing",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Science, King Abdulaziz University, Jeddah 21589, Saudi Arabia",
+          "State Key Laboratory of Advanced Technology for Materials Synthesis and Processing, Wuhan University of Technology, Luoshi Road 122, Wuhan 430070, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cd7f431a354",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4405252610",
+        "institution_name": "Oceans Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Global Change Research, Instituto Mediterráneo de Estudios Avanzados (Universidad de las Islas Baleares-Consejo Superior de Investigaciones Cientí",
+          "Faculty of Marine Sciences, King Abdulaziz University, Jeddah 21589, Kingdom of Saudi Arabia",
+          "School of Plant Biology, The University of Western Australia, Crawley, WA 6009, Australia; and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a48cd1a182ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4405261718",
+        "institution_name": "St. Paul's College, Kalamassery",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre for Refining & Advanced Chemicals, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+          "Department of Chemistry, St. Paul’s College, H.M.T colony P.O, Kalamassery, Kochi, Kerala, 683503, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83d632614553",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4405292214",
+        "institution_name": "Centre for Tropical Water and Aquatic Ecosystem Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia",
+          "Departamento de Biología, Facultad Experimental de Ciencias, Universidad de Zulia, Maracaibo, Venezuela",
+          "Marine Science Program, Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-540b397dfcc5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal ,",
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal 23955-6900, Saudi Arabia",
+          "Department of Agriculture, Forestry and Food Sciences, University of Turin , Grugliasco, Turin 10095, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29640b9bacd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I55712492",
+        "institution_name": "Zhejiang University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": [
+          "Center for Electron Microscopy, Zhejiang Key Laboratory of Surface and Interface Science and Engineering for Catalysts, China-Saudi Arabia Joint Laboratory on M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85585daf3483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I57328836",
+        "institution_name": "North Dakota State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Cereal Science Graduate Program, Peltier Complex, Department of Plant Sciences, North Dakota State University, Fargo, ND 58102, USA",
+          "Department of Food Science and Nutrition, College of Food and Agricultural Sciences, King Saud University, Riyadh 11451, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49d8e735c523",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "King Abdullah University of Science and Technology, Computational Bioscience Research Center, Biological and Environmental Sciences and Engineering Division, Th",
+          "Technical University of Munich, Department of Mechanical Engineering, Institute of Biochemical Engineering, Garching, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e4b3df30bb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I66083562",
+        "institution_name": "Systems Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Systems Research Institute, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fc46d064800",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I66513531",
+        "institution_name": "Fayoum University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Agricultural Microbiology Department, Faculty of Agriculture, Fayoum University, Fayoum Egypt",
+          "Biology Department, Faculty of Science, Taibah University, Almadinah Almunawarah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3987577f2f69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I79238269",
+        "institution_name": "Universidad de Sevilla",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Sciences and Engineering (BESE), King Abdullah University of Science and Technology (KAUST), Thuwal 23955-6900, Saudi Arabia",
+          "Laboratorio de Biología Marina, Departamento de Zoología, Facultad de Biología, Universidad de Sevilla, Avda Reina Mercedes 6, 41012 Sevilla, Spain",
+          "Red Sea Research Center (RSRC), King Abdullah University of Science and Technology (KAUST), Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-883bd7681755",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I79620101",
+        "institution_name": "University of Arkansas for Medical Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Pharmacy, Al-Baha University , Al-Baha , 65779, Kingdom of, Saudi Arabia",
+          "UAMS Donald W. Reynolds Institute on Aging , Little Rock, 72205, AR, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-857f031b551e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I8636806",
+        "institution_name": "University of Sousse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, College of Engineering, Alasala Colleges, 31483, Dammam, Kingdom of Saudi Arabia",
+          "National Engineering School of Sousse (ENISO), University of Sousse, 4023, Sousse, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-082616c3e82c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I882248123",
+        "institution_name": "Delta University for Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "College of Veterinary Medicine , King Faisal University , 31982 Al-Ahsa , Saudi Arabia",
+          "Delta University for Science and Technology , Faculty of Medicine , Gamasa 11152 , Egypt;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25fbeef20148",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "College of Science, King Saud University , Riyadh, Saudi Arabia",
+          "Institute of Biodiversity and Ecosystem Dynamics (IBED), University of Amsterdam , Amsterdam, The Netherlands",
+          "Westerdijk Fungal Biodiversity Institute , Utrecht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f95153f606",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I9300472",
+        "institution_name": "Bournemouth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Department of Design and Engineering, Faculty of Science & Technology, Bournemouth University, Poole, Dorset BH12 5BB, United Kingdom",
+          "Department of Visual Art, Faculty of Design & Arts, Taibah University, Madinah, 42353, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c8184af97a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I99434035",
+        "institution_name": "University of Wales Trinity Saint David",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Saudi Arabia\"",
+          "author country SA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Applied Design and Engineering, University of Wales Trinity Saint David, Swansea, Wales SA1 6ED, UK",
+          "Geography Department, Umm Al-Qura University, Makkah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6caae3780df6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 44,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-622b47a4af8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210145418",
+        "institution_name": "Saudi Arabia Basic Industries (Netherlands)",
+        "works": 8,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-500e271d6e8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I263208278",
+        "institution_name": "Hazara University",
+        "works": 5,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-adcf0b115f57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I51409038",
+        "institution_name": "Saudi Arabia Basic Industries (United States)",
+        "works": 5,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-498b4c884520",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I4210165297",
+        "institution_name": "Nile University of Nigeria",
+        "works": 4,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d933b30290b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I92446798",
+        "institution_name": "Colorado State University",
+        "works": 2,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b05ee297aa01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Saudi Arabia?",
+      "evidence": {
+        "institution_id": "I179193067",
+        "institution_name": "Khon Kaen University",
+        "works": 1,
+        "signals": [
+          "author country SA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fd257df55ac",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210143841",
+        "institution_name": "Saudi Aramco (Saudi Arabia)",
+        "works": 21
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce30bdb6e7e5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4366769007",
+        "title": "مقترحات ملبسيه لاستدامة أقمشة البولي بروبلين المنسوجة",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e6d26365048",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4410476324",
+        "title": "Impact of graphic design on sustainability practices",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

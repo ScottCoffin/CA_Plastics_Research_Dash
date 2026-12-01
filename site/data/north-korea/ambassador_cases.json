@@ -1,0 +1,201 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:37:37Z",
+  "region": "north-korea",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-dd9719120888",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I133437993",
+        "institution_name": "Korea Institute of Ocean Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"North Korea\""
+        ],
+        "affiliation_examples": [
+          "Department of Marine Environmental Science, Korea University of Science and Technology, Daejeon, 34113, North Korea",
+          "Risk Assessment Research Center, Korea Institute of Ocean Science and Technology, Geoje, 53201, North Korea",
+          "Risk Assessment Research Center, Korea Institute of Ocean Science and Technology, Geoje, 53201, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85e6a3319ca9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I145808223",
+        "institution_name": "Hanbat National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"North Korea\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biological Engineering, Hanbat National University, 125 Dongseodaero, Yuseong-gu, Daejeon, 305-719, North Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29869f39129d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I4210101668",
+        "institution_name": "Theragen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"North Korea\""
+        ],
+        "affiliation_examples": [
+          "Theragen Bio Co., Ltd, Seongnam, 13488, North Korea",
+          "Theragen Bio Co., Ltd, Seongnam, 13488, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f2526a163a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I4210151417",
+        "institution_name": "Korea Research Institute of Chemical Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"North Korea\""
+        ],
+        "affiliation_examples": [
+          "Bio & Drug Discovery Division, Korea Research Institute of Chemical Technology (KRICT), Daejeon 34114, North Korea",
+          "Bio & Drug Discovery Division, Korea Research Institute of Chemical Technology (KRICT), Daejeon 34114, Republic of Korea; Department of Medicinal Chemistry and",
+          "Chemical Analysis Center, Korea Research Institute of Chemical Technology (KRICT), Daejeon, 34114, North Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b54222eb0ede",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I88761825",
+        "institution_name": "Korea University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"North Korea\""
+        ],
+        "affiliation_examples": [
+          "Bio & Drug Discovery Division, Korea Research Institute of Chemical Technology (KRICT), Daejeon 34114, North Korea",
+          "Bio & Drug Discovery Division, Korea Research Institute of Chemical Technology (KRICT), Daejeon 34114, Republic of Korea; Department of Medicinal Chemistry and",
+          "Department of Marine Environmental Science, Korea University of Science and Technology, Daejeon, 34113, North Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-668940f13b37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I191996457",
+        "institution_name": "Dalian Medical University",
+        "works": 1,
+        "signals": [
+          "author country KP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-adaf3d1481fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I194450716",
+        "institution_name": "Jilin University",
+        "works": 1,
+        "signals": [
+          "author country KP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-450c8a80cb13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in North Korea?",
+      "evidence": {
+        "institution_id": "I4210100868",
+        "institution_name": "Second Affiliated Hospital of Dalian Medical University",
+        "works": 1,
+        "signals": [
+          "author country KP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

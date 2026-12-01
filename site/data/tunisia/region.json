@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "tunisia",
+  "name": "Tunisia",
+  "iso": "TN",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 271,
+    "first_year": 2008,
+    "last_complete_year": 2025,
+    "works_with_pmid": 131
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 41,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 59,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 54,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 173
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 18
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 7
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 5
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 5
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 4
+    },
+    {
+      "id": "T11656",
+      "name": "Turtle Biology and Conservation",
+      "count": 4
+    },
+    {
+      "id": "T10116",
+      "name": "Sperm and Testicular Function",
+      "count": 3
+    },
+    {
+      "id": "T10212",
+      "name": "Electrochemical sensors and biosensors",
+      "count": 3
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I166928557",
+      "name": "University of Monastir",
+      "ror": "https://ror.org/00nhtcg76",
+      "type": "education",
+      "works": 79
+    },
+    {
+      "id": "I179097149",
+      "name": "University of Carthage",
+      "ror": "https://ror.org/057x6za15",
+      "type": "education",
+      "works": 71
+    },
+    {
+      "id": "I8636806",
+      "name": "University of Sousse",
+      "ror": "https://ror.org/00dmpgj58",
+      "type": "education",
+      "works": 57
+    },
+    {
+      "id": "I63596082",
+      "name": "Tunis El Manar University",
+      "ror": "https://ror.org/029cgt552",
+      "type": "education",
+      "works": 44
+    },
+    {
+      "id": "I4210144488",
+      "name": "Institut National des Sciences et Technologies de la Mer",
+      "ror": "https://ror.org/04abnen92",
+      "type": "facility",
+      "works": 42
+    },
+    {
+      "id": "I142899784",
+      "name": "University of Sfax",
+      "ror": "https://ror.org/04d4sd432",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I108714496",
+      "name": "Tunis University",
+      "ror": "https://ror.org/02q1spa57",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I68916915",
+      "name": "University of Gabès",
+      "ror": "https://ror.org/022efad20",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I54316950",
+      "name": "University of Jendouba",
+      "ror": "https://ror.org/000g0zm60",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4210162466",
+      "name": "Centre of Biotechnology of Sfax",
+      "ror": "https://ror.org/05acynk65",
+      "type": "facility",
+      "works": 10
+    },
+    {
+      "id": "I4405252705",
+      "name": "Faculty of Sciences of Sfax",
+      "ror": "https://ror.org/01thp0k37",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I83259278",
+      "name": "Manouba University",
+      "ror": "https://ror.org/0503ejf32",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I4210159243",
+      "name": "Institution de la Recherche et de l’Enseignement Supérieur Agricoles",
+      "ror": "https://ror.org/04yy66p73",
+      "type": "facility",
+      "works": 7
+    },
+    {
+      "id": "I42731748",
+      "name": "National Institute of Applied Science and Technology",
+      "ror": "https://ror.org/00qn2rd91",
+      "type": "facility",
+      "works": 7
+    },
+    {
+      "id": "I4210130933",
+      "name": "Institut National Agronomique de Tunisie",
+      "ror": "https://ror.org/02zdnfn05",
+      "type": "education",
+      "works": 6
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5003571565",
+      "name": "Mohamed Bannı",
+      "works": 52
+    },
+    {
+      "id": "A5040896603",
+      "name": "Iteb Boughattas",
+      "works": 17
+    },
+    {
+      "id": "A5075257769",
+      "name": "Omayma Missawi",
+      "works": 15
+    },
+    {
+      "id": "A5085965961",
+      "name": "Nesrine Zitouni",
+      "works": 13
+    },
+    {
+      "id": "A5084115511",
+      "name": "Sami Abidli",
+      "works": 11
+    },
+    {
+      "id": "A5009093219",
+      "name": "Imed Messaoudi",
+      "works": 10
+    },
+    {
+      "id": "A5070398767",
+      "name": "Ilef Romdhani",
+      "works": 10
+    },
+    {
+      "id": "A5007543343",
+      "name": "Hana Najahi",
+      "works": 8
+    },
+    {
+      "id": "A5052265281",
+      "name": "Mohamed Allouche",
+      "works": 8
+    },
+    {
+      "id": "A5001840261",
+      "name": "Monia El Bour",
+      "works": 7
+    },
+    {
+      "id": "A5009747577",
+      "name": "Siwar Abouda",
+      "works": 7
+    },
+    {
+      "id": "A5009807006",
+      "name": "Sana Ben Ismail",
+      "works": 7
+    },
+    {
+      "id": "A5009932651",
+      "name": "Youssef Lahbib",
+      "works": 7
+    },
+    {
+      "id": "A5061105009",
+      "name": "Najoua Trigui El Menif",
+      "works": 7
+    },
+    {
+      "id": "A5062818257",
+      "name": "Hamouda Beyrem",
+      "works": 7
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 68
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 66
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 27
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 24
+    },
+    {
+      "iso": "MA",
+      "name": "Morocco",
+      "works": 24
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 20
+    },
+    {
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 12
+    },
+    {
+      "iso": "DZ",
+      "name": "Algeria",
+      "works": 11
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
+      "works": 11
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 10
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Tunisia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Tunisia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Tunisia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Tunisia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Tunisia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Tunisia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Tunisia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

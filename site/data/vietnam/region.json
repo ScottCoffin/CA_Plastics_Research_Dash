@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "vietnam",
+  "name": "Vietnam",
+  "iso": "VN",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 791,
+    "first_year": 2006,
+    "last_complete_year": 2025,
+    "works_with_pmid": 200
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 47,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 105,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 113,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 137,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 167,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 151,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 449
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 27
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 21
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 20
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 19
+    },
+    {
+      "id": "T10880",
+      "name": "Environmental Sustainability in Business",
+      "count": 15
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 14
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 12
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 11
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 10
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I70349855",
+      "name": "Vietnam Academy of Science and Technology",
+      "ror": "https://ror.org/02wsd5p50",
+      "type": "government",
+      "works": 130
+    },
+    {
+      "id": "I123565023",
+      "name": "Vietnam National University Ho Chi Minh City",
+      "ror": "https://ror.org/00waaqh38",
+      "type": "education",
+      "works": 120
+    },
+    {
+      "id": "I177233841",
+      "name": "Vietnam National University, Hanoi",
+      "ror": "https://ror.org/02jmfj006",
+      "type": "education",
+      "works": 99
+    },
+    {
+      "id": "I47265099",
+      "name": "Ho Chi Minh City University of Technology",
+      "ror": "https://ror.org/04qva2324",
+      "type": "education",
+      "works": 73
+    },
+    {
+      "id": "I67868205",
+      "name": "VNU University of Science",
+      "ror": "https://ror.org/05w54hk79",
+      "type": "education",
+      "works": 65
+    },
+    {
+      "id": "I4405269321",
+      "name": "Graduate University of Science and Technology",
+      "ror": "https://ror.org/03t0zs859",
+      "type": "education",
+      "works": 62
+    },
+    {
+      "id": "I3020192730",
+      "name": "Trường ĐH Nguyễn Tất Thành",
+      "ror": "https://ror.org/04r9s1v23",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I4405277486",
+      "name": "Trường Đại học Khoa học và Công nghệ Hà Nội",
+      "ror": "https://ror.org/02wdwrr89",
+      "type": "education",
+      "works": 59
+    },
+    {
+      "id": "I79775147",
+      "name": "Nong Lam University Ho Chi Minh City",
+      "ror": "https://ror.org/03030f487",
+      "type": "education",
+      "works": 51
+    },
+    {
+      "id": "I170238339",
+      "name": "Duy Tan University",
+      "ror": "https://ror.org/05ezss144",
+      "type": "education",
+      "works": 47
+    },
+    {
+      "id": "I94518387",
+      "name": "Hanoi University of Science and Technology",
+      "ror": "https://ror.org/04nyv3z04",
+      "type": "education",
+      "works": 47
+    },
+    {
+      "id": "I4210093468",
+      "name": "Hanoi University of Natural Resources and Environment",
+      "ror": "https://ror.org/00gxs8147",
+      "type": "education",
+      "works": 45
+    },
+    {
+      "id": "I141445968",
+      "name": "Ton Duc Thang University",
+      "ror": "https://ror.org/01drq0835",
+      "type": "education",
+      "works": 44
+    },
+    {
+      "id": "I4210123993",
+      "name": "Van Lang University",
+      "ror": "https://ror.org/02ryrf141",
+      "type": "education",
+      "works": 39
+    },
+    {
+      "id": "I23582244",
+      "name": "Ho Chi Minh City University of Science",
+      "ror": "https://ror.org/05jfbgm49",
+      "type": "education",
+      "works": 37
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5032091221",
+      "name": "Minh‐Ky Nguyen",
+      "works": 33
+    },
+    {
+      "id": "A5012007387",
+      "name": "Thi Thuy Duong",
+      "works": 28
+    },
+    {
+      "id": "A5017617373",
+      "name": "Thi Phuong Quynh Le",
+      "works": 23
+    },
+    {
+      "id": "A5032486639",
+      "name": "Thuy-Chung Kieu-Le",
+      "works": 19
+    },
+    {
+      "id": "A5011077680",
+      "name": "Thanh-Khiet L. Bui",
+      "works": 17
+    },
+    {
+      "id": "A5018891325",
+      "name": "Van Manh Do",
+      "works": 16
+    },
+    {
+      "id": "A5063544098",
+      "name": "Emilie Strady",
+      "works": 15
+    },
+    {
+      "id": "A5072272612",
+      "name": "Dai‐Viet N. Vo",
+      "works": 15
+    },
+    {
+      "id": "A5077657890",
+      "name": "Dinh Duc Nguyen",
+      "works": 15
+    },
+    {
+      "id": "A5080216121",
+      "name": "Xuan‐Thanh Bui",
+      "works": 13
+    },
+    {
+      "id": "A5060225029",
+      "name": "Arivalagan Pugazhendhi",
+      "works": 12
+    },
+    {
+      "id": "A5026149302",
+      "name": "Thanh‐Son Dao",
+      "works": 10
+    },
+    {
+      "id": "A5029734601",
+      "name": "Huong Mai",
+      "works": 10
+    },
+    {
+      "id": "A5047784506",
+      "name": "Thom Thi Dang",
+      "works": 10
+    },
+    {
+      "id": "A5070085640",
+      "name": "Manh Van Do",
+      "works": 10
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 69
+    },
+    {
+      "iso": "TW",
+      "name": "Taiwan",
+      "works": 61
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 60
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 56
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 54
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 39
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 35
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 33
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 32
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 31
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Vietnam.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Vietnam.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Vietnam.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Vietnam.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Vietnam beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Vietnam.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Vietnam can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

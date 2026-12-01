@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "germany",
+  "name": "Germany",
+  "iso": "DE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 5124,
+    "first_year": 1975,
+    "last_complete_year": 2025,
+    "works_with_pmid": 2081
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 36,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 45,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 95,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 120,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 144,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 239,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 414,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 460,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 538,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 563,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 569,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 831,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 833,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 2886
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 272
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 145
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 118
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 66
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 55
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 39
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 37
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 35
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 35
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I54009628",
+      "name": "University of Bayreuth",
+      "ror": "https://ror.org/0234wmv40",
+      "type": "education",
+      "works": 413
+    },
+    {
+      "id": "I887968799",
+      "name": "RWTH Aachen University",
+      "ror": "https://ror.org/04xfq0f34",
+      "type": "education",
+      "works": 285
+    },
+    {
+      "id": "I75951250",
+      "name": "Freie Universität Berlin",
+      "ror": "https://ror.org/046ak2485",
+      "type": "education",
+      "works": 245
+    },
+    {
+      "id": "I137479271",
+      "name": "Helmholtz Centre for Environmental Research",
+      "ror": "https://ror.org/000h6jb29",
+      "type": "facility",
+      "works": 234
+    },
+    {
+      "id": "I127251866",
+      "name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+      "ror": "https://ror.org/032e6b942",
+      "type": "facility",
+      "works": 230
+    },
+    {
+      "id": "I62916508",
+      "name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "type": "education",
+      "works": 195
+    },
+    {
+      "id": "I2800614204",
+      "name": "Leibniz Institute for Baltic Sea Research Warnemünde",
+      "ror": "https://ror.org/03xh9nq73",
+      "type": "facility",
+      "works": 133
+    },
+    {
+      "id": "I102335020",
+      "name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "type": "education",
+      "works": 132
+    },
+    {
+      "id": "I129877168",
+      "name": "Carl von Ossietzky Universität Oldenburg",
+      "ror": "https://ror.org/033n9gh91",
+      "type": "education",
+      "works": 122
+    },
+    {
+      "id": "I4210118442",
+      "name": "Berlin Brandenburg Institute of Advanced Biodiversity Research",
+      "ror": "https://ror.org/02ewzby52",
+      "type": "other",
+      "works": 116
+    },
+    {
+      "id": "I4577782",
+      "name": "Technische Universität Berlin",
+      "ror": "https://ror.org/03v4gjf40",
+      "type": "education",
+      "works": 116
+    },
+    {
+      "id": "I34403800",
+      "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+      "ror": "https://ror.org/02h2x0161",
+      "type": "facility",
+      "works": 115
+    },
+    {
+      "id": "I159176309",
+      "name": "Universität Hamburg",
+      "ror": "https://ror.org/00g30e956",
+      "type": "education",
+      "works": 108
+    },
+    {
+      "id": "I1330165540",
+      "name": "Federal Institute For Materials Research and Testing",
+      "ror": "https://ror.org/03x516a66",
+      "type": "facility",
+      "works": 105
+    },
+    {
+      "id": "I62318514",
+      "name": "University of Duisburg-Essen",
+      "ror": "https://ror.org/04mz5ra38",
+      "type": "education",
+      "works": 101
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5077603870",
+      "name": "Christian Laforsch",
+      "works": 141
+    },
+    {
+      "id": "A5068567739",
+      "name": "Matthias C. Rillig",
+      "works": 134
+    },
+    {
+      "id": "A5010958197",
+      "name": "Martin G. J. Löder",
+      "works": 85
+    },
+    {
+      "id": "A5054142461",
+      "name": "Gunnar Gerdts",
+      "works": 75
+    },
+    {
+      "id": "A5070768533",
+      "name": "Sebastian Primpke",
+      "works": 72
+    },
+    {
+      "id": "A5084327362",
+      "name": "Melanie Bergmann",
+      "works": 50
+    },
+    {
+      "id": "A5060171750",
+      "name": "Ren Wei",
+      "works": 46
+    },
+    {
+      "id": "A5090580143",
+      "name": "Korinna Altmann",
+      "works": 46
+    },
+    {
+      "id": "A5045455405",
+      "name": "Matthias Labrenz",
+      "works": 43
+    },
+    {
+      "id": "A5009502500",
+      "name": "Barbara M. Scholz‐Böttcher",
+      "works": 40
+    },
+    {
+      "id": "A5035597074",
+      "name": "Christina Bogner",
+      "works": 38
+    },
+    {
+      "id": "A5007700138",
+      "name": "Wendel Wohlleben",
+      "works": 37
+    },
+    {
+      "id": "A5009350958",
+      "name": "Hans‐Peter Grossart",
+      "works": 37
+    },
+    {
+      "id": "A5032300625",
+      "name": "Natalia P. Ivleva",
+      "works": 37
+    },
+    {
+      "id": "A5019067519",
+      "name": "Lars Gutow",
+      "works": 36
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 450
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 417
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 409
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 342
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 278
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 260
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 237
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 203
+    },
+    {
+      "iso": "DK",
+      "name": "Denmark",
+      "works": 179
+    },
+    {
+      "iso": "CH",
+      "name": "Switzerland",
+      "works": 170
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Germany.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Germany.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Germany.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Germany.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Germany beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Germany.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Germany can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

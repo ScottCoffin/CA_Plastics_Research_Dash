@@ -1,0 +1,142 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T15:10:50Z",
+  "region": "tanzania",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I182078086",
+      "name": "University of Dar es Salaam",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0479aed98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28285804",
+      "name": "The University of Dodoma",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/009n8zh45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84641585",
+      "name": "Sokoine University of Agriculture",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00jdryp44",
+      "acronyms": [
+        "SUA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I912052591",
+      "name": "Open University of Tanzania",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02m6yfe37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I97231232",
+      "name": "Nelson Mandela African Institution of Science and Technology",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041vsn055",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I140534913",
+      "name": "Ardhi University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05k903r09",
+      "acronyms": [
+        "ARU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4403386538",
+      "name": "Mwenge Catholic University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p03kd02",
+      "acronyms": [
+        "MWECAU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195608997",
+      "name": "Dar es Salaam Institute of Technology",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038c55s31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129830433",
+      "name": "Mbeya University of Science and Technology",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/055326464",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405263296",
+      "name": "Tanzania Agriculture Research Institute",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04y5y0036",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "oman",
+  "name": "Oman",
+  "iso": "OM",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 142,
+    "first_year": 2004,
+    "last_complete_year": 2025,
+    "works_with_pmid": 31
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 27,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 39,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 54
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 16
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 7
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 6
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 5
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 5
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 4
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 2
+    },
+    {
+      "id": "T10210",
+      "name": "Advanced oxidation water treatment",
+      "count": 2
+    },
+    {
+      "id": "T10324",
+      "name": "Microbial bioremediation and biosurfactants",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I47818738",
+      "name": "Sultan Qaboos University",
+      "ror": "https://ror.org/04wq8zb47",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I209803261",
+      "name": "University of Nizwa",
+      "ror": "https://ror.org/01pxe3r04",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I45998257",
+      "name": "Sohar University",
+      "ror": "https://ror.org/02ftvf862",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I39706905",
+      "name": "German University of Technology",
+      "ror": "https://ror.org/055hq4920",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4405257541",
+      "name": "University of Technology and Applied Sciences-Salalah",
+      "ror": "https://ror.org/05ck8hg96",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4405258755",
+      "name": "University of Technology and Applied Sciences",
+      "ror": "https://ror.org/0157tcg24",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4387152582",
+      "name": "A'Sharqiyah University",
+      "ror": "https://ror.org/044v96v72",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4403386702",
+      "name": "University of Technology and Applied Sciences-Suhar",
+      "ror": "https://ror.org/018g8cj68",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4405253504",
+      "name": "National University of Science and Technology",
+      "ror": "https://ror.org/00rb2rb24",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4405253677",
+      "name": "University of Technology and Applied Sciences, Muscat",
+      "ror": "https://ror.org/00ywn4q28",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4210109238",
+      "name": "University of Buraimi",
+      "ror": "https://ror.org/01q0sjp54",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I204409756",
+      "name": "Middle East College",
+      "ror": "https://ror.org/03z34n548",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4210108041",
+      "name": "Sur University College",
+      "ror": "https://ror.org/01m58xt27",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210131232",
+      "name": "Modern College of Business and Science",
+      "ror": "https://ror.org/02hvzvg02",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210148924",
+      "name": "Majan College",
+      "ror": "https://ror.org/04dzesb62",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5068071150",
+      "name": "Huda Sultan Al-Battashi",
+      "works": 7
+    },
+    {
+      "id": "A5077759771",
+      "name": "Nallusamy Sivakumar",
+      "works": 7
+    },
+    {
+      "id": "A5049933729",
+      "name": "Natarajan Rajamohan",
+      "works": 6
+    },
+    {
+      "id": "A5101742319",
+      "name": "Michael J. Barry",
+      "works": 6
+    },
+    {
+      "id": "A5015577370",
+      "name": "Aziz A. Al-Habsi",
+      "works": 5
+    },
+    {
+      "id": "A5050187487",
+      "name": "Khalid I. Alzebdeh",
+      "works": 5
+    },
+    {
+      "id": "A5088902167",
+      "name": "Ala'a Hamed Al-Muhtaseb",
+      "works": 5
+    },
+    {
+      "id": "A5018194320",
+      "name": "Sachinandan Dutta",
+      "works": 4
+    },
+    {
+      "id": "A5020627076",
+      "name": "Raeid M. M. Abed",
+      "works": 4
+    },
+    {
+      "id": "A5045933107",
+      "name": "Neelamegam Annamalai",
+      "works": 4
+    },
+    {
+      "id": "A5051256512",
+      "name": "Yasmine Souissi",
+      "works": 4
+    },
+    {
+      "id": "A5067828070",
+      "name": "Motasem Y.D. Alazaiza",
+      "works": 4
+    },
+    {
+      "id": "A5072602273",
+      "name": "Saif N. Al-Bahry",
+      "works": 4
+    },
+    {
+      "id": "A5077443636",
+      "name": "Saurabh Bhatia",
+      "works": 4
+    },
+    {
+      "id": "A5077516160",
+      "name": "Sergey Dobretsov",
+      "works": 4
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 35
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 19
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 15
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 13
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 8
+    },
+    {
+      "iso": "AE",
+      "name": "United Arab Emirates",
+      "works": 7
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 7
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 7
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 7
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 6
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Oman.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Oman.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Oman.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Oman.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Oman beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Oman.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oman can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:33:49Z",
+  "region": "turkmenistan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 0,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 0,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-430fb698c5cc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223513942",
+        "title": "Эндокринная дисрупция в XXI веке: новые загрязнители, долгосрочные последствия и механизмы трансгенерационного эффекта",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

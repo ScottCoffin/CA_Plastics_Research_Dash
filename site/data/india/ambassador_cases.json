@@ -1,0 +1,5060 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:08:44Z",
+  "region": "india",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 457,
+    "institution_type": 3,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 3,
+    "local_language_relevance": 4,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f66c76e4bde9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 94,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-531d72046025",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 52,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "CAS-Key Laboratory of Tropical Marine Bio-resources and Ecology, Guangdong Provincial Key Laboratory of Applied Marine Biology, South China Sea Institute of Oce",
+          "Chemical Oceanography Division, CSIR-National Institute of Oceanography, Dona Paula, Goa, 403004, India",
+          "Chongqing Institute of Green and Intelligent Technology, Chinese Academy of Sciences, Chongqing, 400714, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e48a2bf1a13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 49,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Indian Institute of Technology Bombay, Powai, Mumbai 400076, India",
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, 117543, Singapore",
+          "Department of Chemistry, National University of Singapore, 3 Science Drive 3, Singapore 117543, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fbfe4127dac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 43,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Science and Technology, Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh, India",
+          "Department of Ecology & Environmental Sciences, Pondicherry University (Kalapet, Pondicherry 605014 - India)",
+          "Department of Social Sciences, French Institute of Pondicherry, UMIFRE 21 CNRSMAEE/USR 3330, 11, St. Louis Street, P.B. 33, Pondicherry, 60500, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4610660db5a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 42,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Automotive Development Centre (ADC), Institute for Vehicle Systems and Engineering (IVeSE), Universiti Teknologi Malaysia (UTM), Johor Bahru 81310, Johor, Malay",
+          "Centre for Advanced Composite Materials (CACM), Universiti Teknologi Malaysia, Skudai, Johor Bahru 81310, Johor, Malaysia",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600077, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf39686d1e0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 41,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, 580031, India",
+          "Center for Energy and Environment, School of Advanced Sciences, KLE Technological University, Hubballi, Karnataka, 580 031, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85b53532f846",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I55240360",
+        "institution_name": "Yeungnam University",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Sciences, School of Sciences and Humanities, SR University, Warangal, Telangana, 506371, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospitals, SIMATS, Saveetha University, Chennai 600077, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospitals, SIMATS, Saveetha University, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acb4ad77ed29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Automotive Development Centre (ADC), Institute for Vehicle Systems and Engineering (IVeSE), Universiti Teknologi Malaysia (UTM), Johor Bahru 81310, Johor, Malay",
+          "BIOSES Research Interest Group, Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030, Kuala Nerus, Malaysia",
+          "Center for Global Health Research (CGHR), Saveetha Medical College, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72c8dd742bde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "AU-Sophisticated Testing and Instrumentation center, Alliance University, Chandapura- Anekal Main Road, Bengaluru 562106, Karnataka, India",
+          "Center of Excellence in Polymeric Materials for Medical Practice Devices, Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University,",
+          "Center of Excellence on Natural Products for Neuroprotection and Anti-ageing (Neur-Age NatChula), Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3062b6f129a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, University of Kerala, Kerala, India",
+          "Department of Environmental Sciences, University of Kerala, Thiruvananthapuram, India",
+          "Department of Environmental Sciences, University of Kerala, Thiruvananthapuram, India; Global Innovative Centre for Advanced Nanomaterials (GIGCAN), University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b83bc38a4e9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Aarhus University , , Gustav Wieds Vej 14, Aarhus C, Denmark, 8000",
+          "Aarhus University, Arts, School of Culture and Society, School of Culture and Society - India and South Asia Studies, DK",
+          "Aarhus University, Faculty of Technological Sciences, Department of Ecoscience, DK-4000, Roskilde, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bb4c07cfcd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Aeronautical and Automobile Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal 576104, Karnataka, India",
+          "Department of Aerospace Engineering, Faculty of Engineering, Universiti Putra Malaysia, Serdang, 43400, Selangor, Darul Ehsan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c48e3719496",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I28777354",
+        "institution_name": "Sejong University",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Jaysingpur College, Jaysingpur 416101, MH, India",
+          "Department of Food Science and Bio-Technology, Sejong University, Seoul, South Korea",
+          "Department of Life Sciences, CHRIST University, Bengaluru, Karnataka, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04d4776d7f3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I31419693",
+        "institution_name": "Kyungpook National University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Advanced Institute of Water Industry, Kyungpook National University, 80 Daehak-ro, Buk-gu, Daegu, 41566, Republic of Korea",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai, 6",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600 077, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6e4242ad6ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, School of Engineering and Sciences, SRM University AP, Amaravati, Guntur, Andhra Pradesh, India",
+          "Escuela de Ingenieria y Ciencias, Tecnologico de Monterrey, Campus Monterrey, Eugenio Garza Sada 2501 Sur, Monterrey, 64849, Mexico",
+          "Escuela de Ingenieria y Ciencias, Tecnologico de Monterrey, Campus Monterrey, Monterrey 64849, Nuevo Leon, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e45b665543c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4575257",
+        "institution_name": "Hanyang University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry, Indian Institute of Technology (ISM), Dhanbad, Jharkhand, India",
+          "Department of Mechanical Engineering, Hanyang University, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37361272acf1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eb03497225c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I172828483",
+        "institution_name": "University of Sri Jayewardenepura",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc54cd43ff24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I177181097",
+        "institution_name": "Durban University of Technology",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Bioprocess Engineering Laboratory, Department of Biosciences and Bioengineering, Indian Institute of Technology Roorkee, Roorkee, India; Institute for Water and",
+          "Centre for Energy and Environmental Sustainability, Lucknow, India",
+          "Centre for Innovation and Translational Research, CSIR – Indian Institute for Toxicology Research, Lucknow, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce786dca9428",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4405259362",
+        "institution_name": "Islamic University of Najaf",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "- Department of Computers Techniques Engineering , College of Technical Engineering , Islamic University of Najaf , Najaf , Iraq;",
+          "- Department of Marine Engineering , AMET University , Kanathur , Tamil Nadu , India",
+          "- Department of Marine Engineering , AMET University , Tamil Nadu , India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-958098fdc011",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Refining & Advanced Chemicals, King Fahd University of Petroleum and Minerals, Dhahran, 31261, Saudi Arabia",
+          "Department of Chemistry, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+          "Department of Chemistry, St. Paul’s College, H.M.T colony P.O, Kalamassery, Kochi, Kerala, 683503, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a9649341671",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Technology, School of Engineering and Technology, Nagaland University, Dimapur, Nagaland, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7462140d7fde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Algae Bioseparation Research Laboratory, Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan",
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kalpakk",
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e96d990ad352",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I35928602",
+        "institution_name": "Kyung Hee University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Energy and Environmental Sustainability, Lucknow 226029, India",
+          "Centre for Energy and Environmental Sustainability, Lucknow, 226029, India",
+          "Centre for Energy and Environmental Sustainability, Lucknow, 226029, India; Centre for Innovation and Translational Research, CSIR-Indian Institute of Toxicolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1b1e8992c7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry & Centre of Advanced Studies in Chemistry, Panjab University, Chandigarh, India",
+          "Department of Hydrology, Indian Institute of Technology Roorkee, Uttarakhand, India",
+          "Department of Hydrology, Indian Institute of Technology Roorkee, Uttarakhand, India; School of Geography, Earth and Environmental Sciences, University of Birmin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c44ffc68bec7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf3a85ef1fcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biofuels Institute, School of Environment and Safety Engineering, Jiangsu University, Zhenjiang, People’s Republic of China",
+          "Biofuels Institute, School of the Environment and Safety Engineering Jiangsu University Zhenjiang China",
+          "Biofuels Institute, School of the Environment and Safety Engineering, Jiangsu University, Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90dbc67b858d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ecobiomaterial Research Laboratory, School of Biological Sciences, Universiti Sains Malaysia, 11800, Penang, Malaysia",
+          "Indian Institute of Science Education and Research, Mohali, Knowledge City, Sector 81, Manauli PO, Sahibzada Ajit Singh Nagar, Punjab, 140306, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf759ce4318e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Indian Institute of Science, CV Raman Avenue, Bangalore, Karnataka, 560012 India",
+          "Department of Chemistry, School of Applied Sciences, University of Science and Technology, Techno City, Kling Road, Baridua 9th Mile, Ri Bhoi, Meghalaya, 793101",
+          "Division of Chemistry and Biological Chemistry, School of Physical and Mathematical Sciences, Nanyang Technological University, 21 Nanyang Link, Singapore, 6373"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23f63f5d72c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Petroleum Engineering, United Arab Emirates University, Al Ain-15551, Abu Dhabi, UAE",
+          "Department of Chemistry, National Institute of Technology Calicut, Kozhikode, Kerala 673601, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bb56b04e1e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Allied Sciences, School of Health Sciences and Technology, UPES, Dehradun, 248007, India",
+          "Department of Mechanical Engineering, Faculty of Engineering, Brawijaya University, MT Haryono 167, Malang, 65145, Indonesia",
+          "Nanotechnology & Catalysis Research Centre (NANOCAT), Institute for Advanced Studies (IAS), University of Malaya (UM), 50603, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-570be3e2ff4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad 201002, India",
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Chemical & Environmental Engineering, School of Engineering, RMIT University, Melbourne, Victoria 3000, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68d7ef56f62c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I24062138",
+        "institution_name": "Konkuk University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Hemvati Nandan Bahuguna Garhwal University (A Central University), Srinagar 246174, Uttarakhand, India",
+          "Department of Chemical Engineering, Konkuk University, 120 Neungdong-ro, Gwangjin-gu, Seoul 05029, Republic of Korea",
+          "Department of Chemistry, School of Basic & Applied Sciences, Harcourt Butler Technical University, Kanpur 208002 Uttar Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e8cb600a0cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering & Technology, Central Institute of Technology, Kokrajhar, 783370, Assam, India",
+          "Department of Physics, Indian Institute of Technology Palakkad, Palakkad 678 557, India",
+          "Functional Materials, Department of Applied Physics, SCI School, KTH Royal Institute of Technology, SE-164 40 Kista, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4317aa5144c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, College of Medicine, University of Hail, Hail, Saudi Arabia",
+          "Department of Bioengineering, Integral University, Lucknow, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39d226a9b851",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4387154453",
+        "institution_name": "Al-Ayen Iraqi University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Department of Environmental Science, Parul Institute of Applied Sciences, Parul University Vadodara, Gujrat, 391760, India",
+          "Department of Environmental Science, Parul Institute of Applied Sciences, Parul University, Vadodara, Gujarat 391760, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d210d30fa1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Punjab, 140401, India",
+          "Graphene & Advanced 2D Materials Research Group (GAMRG), School of Engineering and Technology, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, 47500,",
+          "Graphene and Advanced 2D Materials Research Group (GAMRG), School of Engineering and Technology, Sunway University, No. 5, Jalan University, Bandar Sunway, Peta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2c46f7fe7f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I8961855",
+        "institution_name": "Universidad Nacional Autónoma de México",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Sciences, Bharathidasan University, Tiruchirapalli, 620024, Tamil Nadu, India",
+          "Unidad de Procesos Oceánicos y Costeros, Instituto de Ciencias del Mar y Limnología, Universidad Nacional Autónoma de México, Ciudad Universitaria, Ciudad de Mé"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97b1efbb1a18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "International Marine Litter Research Unit, University of Plymouth, UK",
+          "International Marine Litter Research Unit, University of Plymouth, UK; School of Biological and Marine Sciences, University of Plymouth, UK",
+          "Wildlife Institute of India, Dehradun, Uttarakhand, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ac1f74455ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I165507594",
+        "institution_name": "Kangwon National University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Askoscen Probionics (R&D), Thiruchirappalli, Tamilnadu, India",
+          "Food Science and Biotechnology, School of Agriculture and Life Sciences, Kangwon National University, Chuncheon, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0cfc9f1e2b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba",
+          "Centre for Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University , Rajpura , 140401, Punjab , India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d9154da64a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Inflammation, Faculty of Science, School of Life Sciences, Centenary Institute and University of Technology Sydney, Sydney, New South Wales, Australi",
+          "Centre for Inflammation, School of Life Sciences, Faculty of Science, Centenary Institute and University of Technology, Sydney, NSW, 2007, Australia",
+          "Faculty of Health, Australian Research Centre in Complementary and Integrative Medicine, University of Technology Sydney, Ultimo, NSW, 2007, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb1e13059274",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I205640436",
+        "institution_name": "Curtin University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, 721302, India",
+          "Department of Civil Engineering, MVGR College of Engineering (A), Vizianagaram, 535005, India",
+          "Sustainable Engineering Group, Curtin University, Perth, 6102, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-891482c74ac6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I3020192730",
+        "institution_name": "Trường ĐH Nguyễn Tất Thành",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Energy and Environmental Engineering, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, C",
+          "Institute of Environmental Sciences, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fe5abf92b01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I55285296",
+        "institution_name": "UCSI University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha Nagar, Thandalam, Chennai,",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, 602 105, Tamil N",
+          "Department of Biotechnology, UCSI University, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a02665a399ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I82497590",
+        "institution_name": "Auburn University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biosystems Engineering, Auburn University, Auburn, AL, 36849, USA",
+          "School of Ecology and Environment Studies, Nalanda University, Rajgir, Bihar, 803116, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f023262ec282",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I12649496",
+        "institution_name": "INTI International University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Advanced Composite Materials (CACM), Universiti Teknologi Malaysia, Skudai, Johor Bahru 81310, Johor, Malaysia",
+          "Department of Automobile Engineering, Vels Institute of Science, Technology & Advanced Studies, Chennai, India",
+          "Department of Biotechnology, Dwaraka Doss Goverdhan Doss Vaishnav College, (Affiliated to University of Madras), Chennai, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9e9969605e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Interdisciplinary Programs, Indian Institute of Technology Hyderabad, Kandi, Sangareddy, Telangana 502284, India",
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong Waurn Ponds Campus, Geelong, VIC, Australia",
+          "Deakin University, Institute for Frontier Materials, Geelong, Victoria 3216, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e27f57e0d2b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aed8b06bcd7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I240666556",
+        "institution_name": "Imam Mohammad ibn Saud Islamic University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, India",
+          "Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, Tamil Nadu, India",
+          "Department of Chemical Engineering, College of Engineering, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11432, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-335bfa8657c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4387154394",
+        "institution_name": "National Kaohsiung University of Science and Technology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "Centre for Energy and Environmental Sustainability, Lucknow, 226029, India",
+          "Centre for Energy and Environmental Sustainability, Lucknow, India",
+          "Institute of Aquatic Science and Technology, College of Hydrosphere, National Kaohsiung University of Science and Technology, Kaohsiung City 81157, Taiwan; Cent"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98afedc03988",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I58716616",
+        "institution_name": "Korea Institute of Science and Technology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Composite Materials Application Research Center, Korea Institute of Science and Technology (KIST), 92 Chudong-ro, Bongdong-eup, Wanju-gun, Jeonbuk, 55324, Repub",
+          "Institute of Advanced Composite Materials, Korea Institute of Science and Technology (KIST) 92 Chudong-ro, Bongdongeup, Wanju-gun, Republic of Korea",
+          "Institute of Advanced Composite Materials, Korea Institute of Science and Technology (KIST), 92 Chudong-ro, Bongdong-eup, Wanju-gun, Jeonbuk 55324, Republic of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbab332168c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I82828225",
+        "institution_name": "King Mongkut's University of Technology North Bangkok",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biorefinery and Process Automation Engineering Center, Department of Chemical and Process Engineering, The Sirindhorn International Thai-German Graduate School",
+          "Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Coimbatore, 641112, India",
+          "Department of Mechanical Engineering, Kalasalingam Academy of Research and Education, Krishnankoil, 626126, Tamil Nadu India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52cacd391232",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Advanced Intelligent Materials, Universiti Malaysia Pahang Al-Sultan Abdullah, Kuantan, Pahang 26300, Malaysia",
+          "Centre for Automotive Engineering, Universiti Malaysia Pahang Al-Sultan Abdullah, Pekan 26600, Malaysia",
+          "Energy Centre, Maulana Azad National Institute of Technology, Bhopal 462003, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78dbd912405b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Biotechnology and Biochemical Engineering, Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh 201301, India",
+          "School of Food Science and Nutrition, Faculty of Environment, University of Leeds, LS29JT, United Kingdom",
+          "School of Food Science and Nutrition, University of Leeds, LS2 9JT, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cb137f99abe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I154130895",
+        "institution_name": "University of Auckland",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable water Research, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India",
+          "Department of Civil and Environmental Engineering, The Faculty of Engineering, The University of Auckland, Private Bag 92019, Auckland 1142, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c02a8673c3f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I200606013",
+        "institution_name": "Daffodil International University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d528d71f7d2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210126505",
+        "institution_name": "Amity University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Amity Institute of Applied Sciences, Amity University, Jharkhand, India",
+          "Amity School of Applied Sciences, Amity University, Lucknow, U.P, India",
+          "Amity School of Communication, Amity University, Patna, Bihar, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6f0a8dc913a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210143256",
+        "institution_name": "Institute of Environmental Assessment and Water Research",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnol'ogic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, Girona 17003, Spa",
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnològic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, 17003 Girona, Spai",
+          "Department of Environmental Chemistry, Institute of Environmental Assessment and Water Research (IDAEA-CSIC), Jordi Girona, 18-26, Barcelona 08034, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71c8d80fcf21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology Manav Rachna International Institute of Research and Studies Faridabad Haryana India",
+          "Research Center for Molecular Chemistry National Research and Innovation Agency (BRIN) Tangerang Selatan Banten Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffdffb4e1bf7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a05ed799a97d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "Guizhou University, China",
+          "Independent researcher, Rajgir, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ac6506b2859",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I91807558",
+        "institution_name": "National Cheng Kung University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, Sustainability Advocacy and Climate Change (REACH), SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, Ind",
+          "Environmental Science and Technology Laboratory, Centre for Research in Environment, Sustainability Advocacy and Climate Change (REACH), Directorate of Research",
+          "Institute of Clinical Medicine, College of Medicine, National Cheng Kung University, Tainan, 704, Taiwan, ROC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e35bc83ea6c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b922194f0d33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I189462010",
+        "institution_name": "Universiti Brunei Darussalam",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38347d6e64da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I48566637",
+        "institution_name": "Ulsan National Institute of Science and Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Amity Institute of Biotechnology, Amity University Uttar Pradesh, Lucknow Campus, Lucknow, India",
+          "Amity Institute of Biotechnology, Amity University Uttar Pradesh, Noida, India",
+          "Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dcc1aac5275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I119004910",
+        "institution_name": "Silesian University of Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Technologies and Installations for Waste Management, Faculty of Energy and Environmental Engineering, Silesian University of Technology, Gliwice,",
+          "Mass Transfer Group, School of Chemical Engineering, Vellore Institute of Technology, Vellore, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb9159d42404",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I138925566",
+        "institution_name": "Ewha Womans University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Climate and Energy System Engineering, EWHA Womans University, Seoul, Republic of Korea",
+          "Department of Climate and Energy Systems Engineering, Ewha Womans University, Seoul, Republic of Korea",
+          "Division of Civil Engineering, Karunya Institute of Technology and Sciences, Coimbatore 641 114, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d9da7acd258",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I153512688",
+        "institution_name": "National Taiwan Ocean University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, School of Life Sciences, Bharathiar University, Coimbatore 641046, India",
+          "Institute of Marine Biology, National Taiwan Ocean University, Keelung 202301, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2580b5c65fa2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I155028946",
+        "institution_name": "Tribhuvan University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Environmental Engineering Division, Indian Institute of Technology, Madras, Chennai, 600036, India",
+          "Department of Civil Engineering, Thapathali Campus, Institute of Engineering, Tribhuvan University, Kathmandu, Bagmati Province, Nepal",
+          "Department of Civil Engineering, Thapathali Campus, Institute of Engineering, Tribhuvan University, Kathmandu, Bagmati, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cb13d29e6b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I157725225",
+        "institution_name": "University of Illinois Urbana-Champaign",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Distillate and Heavy Oil Processing Division, CSIR-Indian Institute of Petroleum, Dehradun 248005, India",
+          "Distillate and Heavy Oil Processing Division, CSIR-Indian Institute of Petroleum, Dehradun, India",
+          "Prairie Research Institute-Illinois Sustainable Technology Center, University of Illinois Urbana, Champaign, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba8a6bb5a8dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I28615091",
+        "institution_name": "Kyonggi University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon, 16227, Korea",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon-Si, South Korea",
+          "Department of Civil & Energy System Engineering, Kyonggi University, Suwon-si, Gyeonggi-do, 16227, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a80d805d538",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Science and Technology, Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh, India",
+          "Géosciences Environnement Toulouse, UPS, CNRS, IRD, CNES, 31400, Toulouse, France",
+          "Indo-French Cell for Water Sciences, ICWAR, Indian Institute of Science, Bangalore, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e59ee53e8da4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I79817857",
+        "institution_name": "University of Guelph",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Guelph, Guelph, ON, N1G 2W1, Canada",
+          "ICAR-Central Institute of Agricultural Engineering, Regional Station, Coimbatore, Tamil Nadu, 641007, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ff32c18fa8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0e71532d2f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I111277659",
+        "institution_name": "Chonnam National University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Nano & Material Sciences, JAIN (Deemed to be University), Jain Global Campus, Bangalore 562112, India",
+          "Centre for Nano & Material Sciences, JAIN (Deemed-to-be-University), Jain Global Campus, Bangalore 562112, India",
+          "Centre for Nano and Material Sciences, Jain Global Campus, Jain University, Jakkasandra Post, Ramanagara, Bangalore 562112, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-757e60885c68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Simrol, Madhya Pradesh, India",
+          "Institute of Sanitary Engineering and Waste Management, Leibniz University Hannover, Hannover, Germany",
+          "Institute of Sanitary Engineering and Waste Management, Leibniz University Hannover, Welfengarten 1, Hannover, Germany, 30167"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c0f1ab77298",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Condensed Matter Theory Group, Materials Theory Division, Department of Physics and Astronomy, Uppsala University, Sweden",
+          "School of Biotechnology, KIIT University, Bhubaneswar, Odisha, 751024, India; Department of Physics and Astronomy, Uppsala University, Box 516, SE-751 20, Uppsa",
+          "School of Biotechnology, KIIT deemed to be University, Campus XI, Bhubaneswar, 751024, Odisha, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea13cb27a6a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I1315852903",
+        "institution_name": "Japan Agency for Marine-Earth Science and Technology",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Environmental Nanoscience Laboratory, Department of Earth Sciences, Indian Institute of Science Education and Research Kolkata, Mohanpur, West Bengal, 741246, I",
+          "Environmental Nanoscience Laboratory, Department of Earth Sciences, Indian Institute of Science Education and Research, Kolkata, Mohanpur, West Bengal, 741246,",
+          "Japan Agency for Marine-Earth Science and Technology (JAMSTEC), 2-15 Natsushima, Yokosuka, Kanagawa, 237-0061, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b674031de4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Cell Biology and Genetics Unit, Department of Zoology, Faculty of Life Sciences, University of Ilorin, Ilorin, Nigeria",
+          "Cell Biology and Genetics Unit, Department of Zoology, University of Ilorin, Ilorin, PMB 1515, Nigeria",
+          "Department of Developmental Biology and Genetics Indian Institute of Science Bangalore India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-888f69b2baf0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I137534880",
+        "institution_name": "Southern Federal University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Academy of Biology and Medicine Southern Federal University Rostov‐on‐Don Russia",
+          "Academy of Biology and Medicine, Southern Federal University, Rostov-on-Don, Russia",
+          "Centre for Research Impact and Outcome Chitkara University Institute of Engineering and Technology, Chitkara University Rajpura India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87bb857d9919",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Rural Development and Technology, Indian Institute of Technology Delhi, New Delhi 110016, India",
+          "Centre for Rural Development and Technology, Indian Institute of Technology Delhi, New Delhi 110016, India; Department of Environmental and Biological Sciences,",
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, Kuopio 70211, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c5c7943cfc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, 721302, India",
+          "Department of Chemistry, School of Natural Sciences, The University of Manchester, Oxford Road, Manchester, M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e558afadf167",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biological Oceanography Division, CSIR- National Institute of Oceanography, Dona Paula, Goa 403004, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ce0545c3358",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I45998257",
+        "institution_name": "Sohar University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Research & Incubation Centre, Rayat Bahra University, Chandigarh-Ropar NH 205, Greater Mohali, Punjab, 140103, India",
+          "Faculty of Engineering, Sohar University, PO Box 44, Sohar, PCI 311, Oman",
+          "Rayat Bahra University, Kharar, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6e770d36000",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I52354020",
+        "institution_name": "University of Almería",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnol'ogic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, Girona 17003, Spa",
+          "Chemistry and Physics Department, University of Almeria, Ctra Sacramento S/N, 04120, Almería, Spain",
+          "Chemistry and Physics Department, University of Almeria, Ctra Sacramento s/n, 04120 Almería, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cfec32e5f6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I12079687",
+        "institution_name": "Edith Cowan University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Discipline, Edith Cowen University, Perth, Australia",
+          "Department of Civil Engineering, BIT Sindri, India",
+          "Department of Civil Engineering, Delhi Technological University, Delhi, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d94893d6b83f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I142263535",
+        "institution_name": "University of Nottingham",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia",
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia;",
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, Jalan Broga, 43500, Semenyih, Selan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b5e015858d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I1443707",
+        "institution_name": "Jimma University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Sciences, Institute of Health, Jimma University, Ethiopia",
+          "Department of Biomedical Sciences, Institute of Health, Jimma University, Jimma, 378, Ethiopia",
+          "Department of Biomedical Sciences, Institute of Health, Jimma University, Jimma, Ethopia-378"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9525aee7911f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences and Bioengineering, Indian Institute of Technology at Guwahati, Assam, India",
+          "Laboratory of Biosensors and Bioanalysis (LABB), Department of Biological Chemistry and IQUIBICEN, Faculty of Sciences, University of Buenos Aires and CONICET,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-310caba2d92b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "ARC-Centre of Excellence for Design in Light Metals, Materials Engineering, School of Engineering, The University of Queensland, Brisbane, QLD 4072, Australia",
+          "Department of Metallurgical and Materials Engineering, National Institute of Technology (NIT) Rourkela, Rourkela 769 008, Odisha, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1deaaedd2c41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University Centre for Research & Development, Chandigarh University, Gharuan, Mohali, Punjab, India",
+          "Institute for Nanotechnology and Water Sustainability (iNanoWS), Florida Campus, College of Science, Engineering and Technology, University of South Africa, Joh",
+          "Saveetha School of Engineering, , Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai, Tamil Nadu, 602105, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7ffc84e32c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I191879574",
+        "institution_name": "Inha University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "BK21 Four Convergence Program for Full Cycle Control of Microplastics, INHA University, 100, Inha-ro, Michuhol-gu, Incheon, 22212, Republic of Korea",
+          "Department of Chemical Engineering, National Institute of Technology Agartala, West Tripura, 799046, India",
+          "Department of Chemistry, University of Delhi, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-780c26ed7181",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I26999989",
+        "institution_name": "University of the Free State",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, National Institute of Technology Srinagar, Jammu and Kashmir, 190006, India",
+          "Department of Physics, University of the Free State, P.O. Box 339, Bloemfontein, 9300, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-641d0fb5c965",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I36909309",
+        "institution_name": "National Institute of Technology Hamirpur",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "Centre for Energy and Environmental Engineering, National Institute of Technology Hamirpur, Hamirpur, Himachal Pradesh, India",
+          "Department of Chemical Engineering, National Institute of Technology, Hamirpur, 177005, Himachal Pradesh, India",
+          "Department of Chemistry National Institute of Technology Hamirpur Hamirpur India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03021fe6cf77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82693c03b1f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I80611190",
+        "institution_name": "Jeonbuk National University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Division of Biotechnology, Advanced Institute of Environment and Bioscience, College of Environmental and Bioresource Sciences Jeonbuk National University, Spec",
+          "Interdisciplinary Institute of Indian System of Medicine SRM Institute of Science and Technology Kattankulathur Tamil Nadu India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bef7e36341c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biological Oceanography Division, CSIR-National Institute of Oceanography, Dona Paula, Panaji, Goa 403004, India; Department of Biological Sciences, Clemson Uni"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c4dda7a7da8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Materials Engineering, Indian Institute of Science, Bangalore, 560012, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d670a7a9975d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I12832649",
+        "institution_name": "Gachon University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Bionanotechnology, Gachon University, San 65, Bokjeong-dong, Sujeong-gu, Seongnam-si, Gyeonggi-do 461 701, Republic of Korea",
+          "Department of Virology and DST-PURSE Centre, Sri Venkateswara University, Tirupati 517502, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-820be333bbf3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Food, Nutrition and Health Program, Faculty of Land and Food System, The University of British Columbia, Vancouver, British Columbia, Canada",
+          "Food, Nutrition and Health, Faculty of Land and Food Systems, The University of British Columbia, Vancouver, BC, V6T 1Z4, Canada",
+          "School of Bioengineering and Food Technology, Shoolini University of Biotechnology and Management Sciences, Solan, Himachal Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d96a4c85df47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "CSIR-National Environmental Engineering Research Institute (CSIR-NEERI), Nehru Marg, Nagpur, 440020, Maharashtra, India",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong, China",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong, China; CSIR-National Environmental Engine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b704b601f489",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I151746483",
+        "institution_name": "University of Waterloo",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ramanujan Fellow, Centre for Rural Development and Technology, Indian Institute of Technology Delhi, New Delhi, India",
+          "Wetland Hydrology Research Laboratory, University of Waterloo, Waterloo, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54af58bfd55e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I155043079",
+        "institution_name": "University of Nottingham Malaysia Campus",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia",
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia;",
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, 43500 Semenyih, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16701e4f96bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I170238339",
+        "institution_name": "Duy Tan University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077, India",
+          "Facultad de Arquitectura y Urbanismo, Universidad UTE, Calle Rumipamba S/N y Bourgeois, 170147, Quito, Ecuador",
+          "Institute of Research and Development, Duy Tan University, Da Nang, 550000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e720ac380770",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Luleå 97754, Sweden",
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Sweden",
+          "Institute for Ocean Management, Anna University, Chennai 600025, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-245e56661834",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I196345858",
+        "institution_name": "Chungnam National University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Academy of Scientific and Innovative Research (AcSIR) Ghaziabad India",
+          "CSIR‐Advanced Materials and Processes Research Institute (AMPRI) Bhopal India",
+          "Department of Physics Maulana Azad National Institute of Technology (MANIT) Bhopal India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bde3cff4f77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I209803261",
+        "institution_name": "University of Nizwa",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Natural and Medical Sciences Research Center University of Nizwa Nizwa Oman",
+          "Natural and Medical Sciences Research Center, University of Nizwa, Birkat Al Mauz, Nizwa, 616, P.O. Box 33, Oman",
+          "Natural and Medical Sciences Research Center, University of Nizwa, P.O. Box 33, Birkat Al Mauz, Nizwa, 616, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33ea5ceebc10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I865572129",
+        "institution_name": "Adama Science and Technology University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Adama Science and Technology University, Department of Applied Biology, P.O. Box 1888, Adama, Ethiopia",
+          "Department of Biomaterials, Saveetha Dental College and Hospitals, SIMATS, Saveetha University, Chennai, India",
+          "Department of Chemical Engineering, School of Mechanical, Chemical and Materials Engineering, Adama Science and Technology University, Adama, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5150bcdc4b42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Aavis Pharmaceuticals, 9488 Jackson Trail Road, Hoschton, GA 30548, USA",
+          "Chemical Engineering and Materials Science Department and Composite Materials and Structures Center, Michigan State University, 428 S Shaw Ln #1148, East Lansin",
+          "Department of Chemical Engineering & Materials Science, Michigan State University, East Lansing, MI, 48825, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab2e55c81759",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Indian Institute of Technology (IIT) Kharagpur, West Bengal 721302, India",
+          "Discipline of Chemical Engineering, School of Engineering, Howard College, University of Kwazulu-Natal (UKZN), Durban 4041, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53fde5ff4aa4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Fish Processing Technology, Tamil Nadu Dr. J Jayalalithaa Fisheries University, Dr. M.G.R Fisheries College and Research Institute, Ponneri campus",
+          "International Center of Excellence in Seafood Science and Innovation, Faculty of Agro-Industry, Prince of Songkla University, Hat Yai, Songkhla, 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a7f4a560653",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center of Advanced Innovation Technologies, VŠB-Technical University of Ostrava, 70800, Ostrava-Poruba, Czech Republic",
+          "Centre of Advanced Innovation Technologies, VSB-Technical University of Ostrava, Ostrava-Poruba, Czech Republic",
+          "Faculty of Applied Sciences and Biotechnology, Shoolini University, Himachal Pradesh, Solan, 173229, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-892fb10c4ed3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I152743029",
+        "institution_name": "Kaohsiung Medical University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Institute of Bioinformatics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, Tamil Nadu 60",
+          "Department of Computational Biology, Institute of Bioinformatics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai,",
+          "Department of Medicinal and Applied Chemistry, College of Life Science, Kaohsiung Medical University, Kaohsiung City, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb182f54217d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I157614274",
+        "institution_name": "University of Cape Town",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, University of Cape Town, Cape Town, South Africa",
+          "Department of Electrical Engineering, University of Cape Town, Rondebosch 7701, South Africa",
+          "School of Computer Science and Engineering, Chandigarh University Uttar Pradesh, Parsandan 209859, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41644394eca7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I182000528",
+        "institution_name": "Ajman University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Research Impact & Outcome, Chitkara College of Pharmacy, Chitkara University, Rajpura, 140401, Punjab, India",
+          "Centre for Research Impact & Outcome, Chitkara College of Pharmacy, Chitkara University, Rajpura, Punjab, India",
+          "Centre of Medical and Bio-allied Health Sciences Research, Ajman University, Ajman, 346, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d81d5cba620c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6f42869760f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I203899302",
+        "institution_name": "Universiti Teknologi Petronas",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai 602105, Tamil Nadu, India",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai 602105, Tamil Nadu, India; HICoE-Cent",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, 602105, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8214724935dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I25399158",
+        "institution_name": "Mahidol University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Faculty of Engineering, Mahidol University, Nakhon Pathom 73170, Thailand",
+          "Energy and Environmental Nanomaterials Laboratory (E<sup>2</sup>Nano Lab), Department of Research Analytics, Saveetha Dental College and Hospitals, Saveetha Ins"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4d0145caeae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I260719752",
+        "institution_name": "Scotland's Rural College",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biorefining & Advanced Materials Research Centre, SRUC, Kings Buildings, West Mains Road, Edinburgh EH9 3JG, U.K",
+          "Biorefining and Advanced Materials Research Center, SRUC, Barony Campus, Parkgate, Dumfries DG1 3NE, United Kingdom",
+          "Biorefining and Advanced Materials Research Center, SRUC, Edinburgh, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ef865b14d11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I32284924",
+        "institution_name": "Copperbelt University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Aarupadai Veedu Institute of Technology, Vinayaka Missions Research Foundation (VMRF - DU), Paiyanur, Chennai, Tamil Nadu, 603",
+          "Oliver R. Tambo Africa Research Chair Initiative (ORTARChI) Environment and Development, The Copperbelt University, Kitwe, 21692 Zambia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67c6e4674931",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing, China",
+          "School of Studies in Pharmaceutical Sciences, Jiwaji University, Gwalior, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-621b7adf7134",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I5681781",
+        "institution_name": "The University of Adelaide",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "Department of Chemical Engineering and Biochemical Engineering, Rajiv Gandhi Institute of Petroleum Technology, An Institution of National Importance, Uttar Pra",
+          "Department of Chemical Engineering, Indian Institute of Technology Delhi, Hauz Khas, New Delhi, 110016, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b81000b56b8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I82724352",
+        "institution_name": "Universiti Teknologi MARA",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Technology, Pandit Deendayal Energy University, Gandhinagar, Gujarat, 382426, India",
+          "Department of Chemistry, School of Technology, Pandit Deendayal Energy University, Gandhinagar, Gujarat, India",
+          "Faculty of Applied Sciences, Universiti Teknologi MARA Cawangan Negeri Sembilan, Kampus Kuala Pilah, 40450, Kuala Pilah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16bd88bce7ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Ocean Engineering Indian Institute of Technology Madras Chennai India",
+          "Institute of Hydraulic Engineering and Water Resources Management, RWTH Aachen University Aachen Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcdd5f4511b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I114395901",
+        "institution_name": "University of Nebraska–Lincoln",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, SRM Institute of Science and Technology, Kancheepuram District, Tamil Nadu, 603203, India",
+          "SRM Research Institute, SRM Institute of Science and Technology, Kancheepuram District, Tamil Nadu, 603203, India",
+          "Water Science Laboratory, University of Nebraska, Lincoln, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a71d9ad6eb0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I12213908",
+        "institution_name": "Ming Chi University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, SRM University AP - Andhra Pradesh, Guntur, Andhra Pradesh, 522240, India",
+          "Department of Chemistry, SRM University AP - Andhra Pradesh, Guntur, India",
+          "Department of Electronic Engineering and Organic Electronics Research Center, Mingchi University of Technology, New Taipei City, 24301, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77de7ed4413c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I124227911",
+        "institution_name": "Ben-Gurion University of the Negev",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ben Gurion University of Negev 2 , Beer-Sheva 84105, Israel",
+          "Department of Civil Engineering, Indian Institute of Technology Guwahati 1 , Guwahati 781039 ,",
+          "Department of Civil Engineering, Indian Institute of Technology Guwahati 1 , Guwahati781039, India , https://orcid.org/0000-0001-5251-9494 (H.K.), https://orcid"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a688beeac11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Academy of Scientific and Innovative Research, Delhi 201002, India",
+          "Department of Sophisticated Analytical Instrumentation Facility, Panjab University, Chandigarh, India",
+          "Metabolomics Laboratory, CSIR-Central Institute of Medicinal & Aromatic Plants (CIMAP), Lucknow 226015, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56ee464024e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I131249849",
+        "institution_name": "Oregon State University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, OR 97331, USA",
+          "Department of Chemical and Petroleum Engineering, School of Advanced Engineering, UPES, Dehradun, Uttarakhand 248007, India",
+          "Department of Chemical and Petroleum Engineering, School of Advanced Engineering, UPES, Dehradun, Uttarakhand 248007, India; Department of Biological and Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6860bdde39f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Sustainability Cluster, School of Advanced Engineering, UPES, Dehradun, Uttarakhand 248007, India",
+          "Sustainability Cluster, School of Advanced Engineering, UPES, Dehradun, Uttarakhand 248007, India; Water and Soil Quality Research Group, Department of Environm",
+          "Water and Soil Quality Research Group, Department of Environmental Chemistry, Institute of Environmental Assessment and Water Research (IDAEA-CSIC), Jordi Giron"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6874cc1e873c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I141371507",
+        "institution_name": "Soongsil University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba",
+          "Department of Chemistry, Soongsil University, Seoul, 06978 South Korea",
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8801ef734d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I146620803",
+        "institution_name": "Wenzhou University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia",
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia;",
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, 43500 Semenyih, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bdeaa0a10b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a26bbaefb16f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I172787465",
+        "institution_name": "Universidad de Concepción",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional de Excelencia para la Industria de la Madera (CENAMAD), Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, Santiago 8331150, Ch",
+          "Centro Nacional de Excelencia para la Industria de la Madera (CENAMAD), Pontificia Universidad Católica de Chile, Santiago 8330024, Chile",
+          "Departamento de Ingeniería Civil, Universidad de Concepción, Concepción 4070386, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6fd94c88b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I176453806",
+        "institution_name": "University of Potsdam",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany",
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany; ICAR-Central Soil Salinity Research Institu",
+          "ICAR-Central Soil Salinity Research Institute, Karnal, 132001 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eb8527f5deb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I177055848",
+        "institution_name": "University of Brawijaya",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Allied Sciences, School of Health Sciences and Technology, UPES, Dehradun, 248007, India",
+          "Department of Mechanical Engineering, Faculty of Engineering, Brawijaya University, MT Haryono 167, Malang, 65145, Indonesia",
+          "Department of Mechanical Engineering, Faculty of Engineering, Brawijaya University, Malang, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b602b859ed6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Bombay, Mumbai, India",
+          "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-538a6d66b53b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biological Oceanography Division, CSIR- National Institute of Oceanography, Dona Paula, Goa 403004, India",
+          "Center for Marine Science and Technology, Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh, India",
+          "Univ. Lille, Institut Mines-Télécom, Univ. Artois, Junia, ULR 4515 - LGCgE, Laboratoire de Génie Civil et géo-Environnement, F-59000 Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27fbd087ef69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnol'ogic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, Girona 17003, Spa",
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnològic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, 17003 Girona, Spai",
+          "Department of Environmental Chemistry, Institute of Environmental Assessment and Water Research (IDAEA-CSIC), Jordi Girona, 18-26, Barcelona 08034, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ad129746b25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I2799562678",
+        "institution_name": "Catalan Institute for Water Research",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnol'ogic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, Girona 17003, Spa",
+          "Catalan Institute for Water Research (ICRA-CERCA), Parc Científic i Tecnològic de la Universitat de Girona, c/Emili Grahit, 101, Edifici H2O, 17003 Girona, Spai",
+          "Department of Environmental Chemistry, Institute of Environmental Assessment and Water Research (IDAEA-CSIC), Jordi Girona, 18-26, Barcelona 08034, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55ec0638ed22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600 077, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600077, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bac66c9d8e79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Experimental Limnology Leibniz Institute of Freshwater Ecology and Inland Fisheries Müggelseedamm 310 Berlin 12587 Germany",
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany",
+          "Department of Experimental Limnology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany; ICAR-Central Soil Salinity Research Institu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71d8e94b889d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I42405503",
+        "institution_name": "Gifu University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "River Basin Research Center, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan",
+          "Waste Re-processing Division, CSIR-National Environmental Engineering Research Institute (CSIR-NEERI), Nehru Marg, Nagpur, 440 020, Maharashtra, India",
+          "Waste Re-processing Division, CSIR-National Environmental Engineering Research Institute (CSIR-NEERI), Nehru Marg, Nagpur, 440 020, Maharashtra, India; River Ba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63b3b0d0fdd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I46247651",
+        "institution_name": "University of Manitoba",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Dr B R Ambedkar National Institute of Technology, Jalandhar, Punjab, 144008, India",
+          "Department of Civil Engineering, University of Manitoba, Winnipeg, Manitoba R3T 5V6, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00bb7d43e650",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I78577930",
+        "institution_name": "Columbia University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Columbia Law School",
+          "High Court of Punjab and Haryana, Chamber No. 69, High Court of Punjab and Haryana, Chandigarh, India",
+          "Office of Hon'ble Mr. Justice M.M. Sundresh, Supreme Court of India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bad978f76598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, Edinburgh EH9 3JG, UK",
+          "Centre for Climate and Environmental Protection, School of Water, Energy and Environment, Cranfield University, Cranfield MK43 0AL, UK",
+          "Department of Mechanical Engineering, School of Engineering, Shiv Nadar University, Uttar Pradesh 201314, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10cb35288794",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Quantitative Sustainability Assessment, Department of Technology, Management and Economics, Technical University of Denmark (DTU), Lyngby 2800, Denmark",
+          "Vinod Gupta School of Management, Indian Institute of Technology Kharagpur, Kharagpur 721302, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b180e6bea69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I102335020",
+        "institution_name": "Karlsruhe Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology Engineering, KIT's College of Engineering (Autonomous), Kolhapur, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c36a14fb2626",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I130238516",
+        "institution_name": "University of Minnesota",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "University of Minnesota, Minneapolis, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bb60e64f755",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I160993911",
+        "institution_name": "Queensland University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "School of Civil and Environmental Engineering, Queensland University of Technology (QUT), 2 George Street, Brisbane, QLD, 4000, Australia; Department of Civil E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8792cc003c77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I161024014",
+        "institution_name": "Kwangwoon University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "KIIT School of Biotechnology, KIIT University, Bhubaneswar 751024, Odisha, India",
+          "KIIT School of Biotechnology, KIIT University, Bhubaneswar 751024, Odisha, India; Plasma Bioscience Research Center, Department of Electrical and Biological Phy",
+          "Plasma Bioscience Research Center, Department of Electrical and Biological Physics, Kwangwoon University, 01897 Seoul, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a1bfbed61af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I161350542",
+        "institution_name": "China Three Gorges University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "College of Hydraulic & Environmental Engineering, Three Gorges University, Yichang 443002, Hubei, China",
+          "University School of Environment Management, Guru Gobind Singh Indraprastha University, New Delhi-110078, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-145f16ffc773",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Aarhus University, Roskilde, Denmark",
+          "Jiangsu Co-Innovation Center of Efficient Processing and Utilization of Forest Resources, International Innovation Center for Forest Chemicals and Materials, Co",
+          "Universiti Malaysia Terengganu, Terengganu, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8944202071e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I169090423",
+        "institution_name": "Tunghai University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Graduate Program for Biomedical and Materials Science, Tunghai University, Taichung, Taiwan",
+          "Polymer Science and Engineering Lab, Department of Chemistry, Sri Sivasubramaniya Nadar College of Engineering, Kalavakkam 603 110, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78ae45517ecd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I173899330",
+        "institution_name": "Henan University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Molecular Science, Henan University, Kaifeng 475004, China",
+          "College of Chemistry and Molecular Sciences, Henan University, Kaifeng 475004, PR China",
+          "Department of Physics, Vivekanand College (Empowered Autonomous) Kolhapur, 416003 Maharashtra, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42dd737fa89a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I178574317",
+        "institution_name": "Mie University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Bombay, Powai, Mumbai, Maharashtra, India, 400076",
+          "Department of Zoology, Goa University, Taleigao Plateau, Goa 403206, India",
+          "Department of Zoology, Goa University, Taleigao Plateau, Goa 403206, India; Graduate School of Regional Innovation Studies, Mie University, Tsu, Mie 514-8507, J"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5836816f7f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Applied Chemistry, University of Toronto, Toronto, M5R OA3, Canada",
+          "Department of Materials Science and Engineering, Faculty of Applied Sciences and Engineering, School of Graduate Studies, University of Toronto, Toronto, Ontari",
+          "Membrane and Separation Technology Laboratory, Department of Chemistry, National Institute of Technology Karnataka, Surathkal, Mangalore, 575 025, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b21b194c0fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I186771145",
+        "institution_name": "Covenant University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Bioengineering and Environmental Science Lab, Department of Energy and Environmental Engineering (DEEE), CSIR-India Institute of Chemical Technology (CSIR-IICT)",
+          "Covenant University, Km 10, Idiroko Rd, Ota, Ogun State 112212, Nigeria",
+          "Department of Biological Sciences, College of Science and Technology, Covenant University, Canaan Land, Ota, Ogun State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9eaf8401ae41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92f0db3b229f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I2752562790",
+        "institution_name": "Kampala International University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , Faculty of Science , University of Kerala , Kariavattom , Thiruvananthapuram 695581 , India,",
+          "Department of Chemistry, University of Kerala, Thiruvananthapuram 695581, India",
+          "Department of Mechanical Engineering, Kampala International University, P. O. Box 71, Ishaka, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a7bdf651538",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Karunya Institute of Technology and Sciences (India)",
+          "Univ. of Sharjah (United Arab Emirates)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e246b2ae3cd8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I32574673",
+        "institution_name": "Shantou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Environmental Nanoscience Laboratory, Department of Earth Sciences, Indian Institute of Science Education and Research Kolkata, Mohanpur, West Bengal 741246, In",
+          "Guangdong Provincial Key Laboratory of Marine Disaster Prediction and Prevention, Shantou University, Shantou 515063, China",
+          "Guangdong Provincial Key Laboratory of Marine Disaster Prediction and Prevention, Shantou University, Shantou, 515063, China; Zhejiang Ecological Civilization A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8555247d5667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4750791",
+        "institution_name": "Henan Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Ecoscience, Arctic Research Centre (ARC), Aarhus University, Frederiksborgvej 399, PO Box 358, DK-4000, Roskilde, Denmark",
+          "Henan Province International Collaboration Lab of Forest Resources Utilization, School of Forestry, Henan Agricultural University, Zhengzhou, 450002, China",
+          "Sustainability Cluster, School of Engineering, University of Petroleum & Energy Studies, Dehradun, Uttarakhand, 248007, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dd3107fb432",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I55931168",
+        "institution_name": "Cukurova University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Technology, School of Engineering and Technology, Nagaland University, Dimapur, Nagaland, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-841fe62d9b7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I57664883",
+        "institution_name": "Ajou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Ajou University, Department of Environmental and Safety Engineering, College of Engineering, 443-749 Suwon, Gyeonggi-do, South Korea",
+          "Shoolini University of Biotechnology and Management Sciences, Faculty of Applied Sciences and Biotechnology, 173229 Solan, H.P., India",
+          "These authors contributed equally to this work"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3474f7903725",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, Lanzhou University, Lanzhou, 730000, PR China",
+          "Nivetha Institute of Earth and Environmental Sciences, Kovilpatti, 628501, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-add7babbccb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I99043593",
+        "institution_name": "Macquarie University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Inflammation, Faculty of Science, School of Life Sciences, Centenary Institute and University of Technology Sydney, Sydney, New South Wales, Australi",
+          "Centre for Inflammation, School of Life Sciences, Faculty of Science, Centenary Institute and University of Technology, Sydney, NSW, 2007, Australia",
+          "NICM Health Research Institute, Western Sydney University, Westmead, NSW, 2145, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c7502288745",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Indian Institute of Technology Bombay, India",
+          "University of Kassel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28cc5a136030",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Marine College, Shandong University, Weihai, People’s Republic of China, 264209",
+          "Nanobiosciences and Nanopharmacology Division, Biomaterials and Biotechnology in Animal Health Lab, Department of Animal Health and Management, Alagappa Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-feebad8b0fac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, 721302, India",
+          "Department of Mechanical Engineering, University of Alberta, Edmonton, Alberta, T6G 2R3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd39c4341fed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Humanities and Social Sciences, Indian Institute of Technology Madras, Chennai, Tamil Nadu, India",
+          "State Key Laboratory of Hydrology-Water Resources and Hydraulic Engineering, Hohai University, Nanjing, China",
+          "Yangtze Institute for Conservation and Development, Hohai University, Nanjing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ae370f0b24a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I164936912",
+        "institution_name": "The University of Texas at El Paso",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Advanced Materials Research (CMR) University of Texas at El Paso El Paso Texas USA",
+          "Department of Chemistry, Prof. Rajendra Singh Nanoscience and Nanotechnology Centre DSB Campus, Kumaun University Nainital India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c040c089da36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I165779595",
+        "institution_name": "The University of Melbourne",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Kharagpur, Kharagpur, India",
+          "Department of Infrastructure Engineering, The University of Melbourne, Melbourne, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-908cd5ecee3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-399d25d910f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b936582cb34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I189442560",
+        "institution_name": "Gyeongsang National University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Core-Facility Center for Photochemistry & Nanomaterials, Department of Chemistry (BK21 FOUR), Research Institute of Advanced Chemistry, Gyeongsang National Univ",
+          "Department of Chemistry, Centre for Energy and Environment, Karpagam Academy of Higher Education, Coimbatore 641021, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecc04d7161ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "Head, UN Environment Programme (UNEP), India Office",
+          "Marine Pollution Expert (Consultant), UNEP, India Office",
+          "United Nations Environment Programme, UNEP, Marine and Fresh Water Branch, Ecosystems Division, UNEP India, New Delhi, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08c18afcece6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Davidson School of Chemical Engineering, Purdue University, West Lafayette, Indiana 47907, United States",
+          "Department of Chemistry, Indian Institute of Technology Hyderabad, Kandi, Sangareddy, Telangana 502285, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5178f5727ee6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I2801549625",
+        "institution_name": "Kuwait Institute for Scientific Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry , Dr. Ram Manohar Lohia Avadh University Ayodhya , Faizabad , India",
+          "Desert Agriculture and Ecosystem Program , Environment and Life Sciences Research Center , Kuwait Institute for Scientific Research , Safat , Kuwait",
+          "Environment & Life Science Research Center, Kuwait Institute for Scientific Research (KISR), Kuwait, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dad94257b756",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I2802910988",
+        "institution_name": "University of Cyberjaya",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Graduate Studies, University of Cyberjaya, Persiaran Bestari, 63000, Cyberjaya, Selangor, Malaysia",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, 602105, India",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f93fd1ce848",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I34250744",
+        "institution_name": "University of Łódź",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, Sustainability Advocacy and Climate Change (REACH), SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, Ind",
+          "Environmental Science and Technology Laboratory, Centre for Research in Environment, Sustainability Advocacy and Climate Change (REACH), Directorate of Research",
+          "Faculty of Biology and Environmental Protection, University of Lodz, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3bd942a784f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Geoinformatics, Jamsetji Tata School of Disaster Studies, Tata Institute of Social Sciences, Deonar, Mumbai 400088, India",
+          "Department of Development and Sustainability, School of Environment, Resources and Development, Asian Institute of Technology (AIT), P O. Box 4, Klong Luang, Pa",
+          "Global Change Programme, Jadavpur University, Kolkata, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7727124643dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"INDIA\"",
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry School of Engineering and Sciences SRM University AP Neerukonda (P.O.), Guntur (dist) 522 240 Andhra Pradesh India",
+          "Department of chemistry University of Warwick Coventry United Kingdom",
+          "Indian Institute of Technology Bombay, Department of Chemistry, Powai, 400 076 MUMBAI, INDIA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f20b18ab3953",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Science and Technology, Amity Institute of Biotechnology, Amity University, Noida, Uttar Pradesh, India",
+          "Univ. Littoral Côte d’Opale, CNRS, Univ. Lille, IRD, UMR 8187, LOG, Laboratoire d’Océanologie et de Géosciences, Wimereux, France",
+          "University Lille, CNRS, University Littoral Côte d’Opale, IRD, UMR–8187–LOG, Laboratoire d’Océanologie et de Géosciences, Station Marine de Wimereux, Lille, Fra"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62f10b713802",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I43545212",
+        "institution_name": "Ehime University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Center for Marine Environmental Studies, Ehime University, Matsuyama, Japan",
+          "National Centre for Coastal Research, Ministry of Earth Sciences, Government of India, Chennai, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b31bcadb5e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4405253661",
+        "institution_name": "IUCN Commission on Ecosystem Management",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Agroecosystem Specialist Group, IUCN-Commission on Ecosystem Management, Gland, Switzerland",
+          "Commission On Ecosystem Management (CEM), IUCN, Ambikapur, India",
+          "Department of Environmental Science, Indira Gandhi National Tribal University (IGNTU), Amarkantak, Anuppur, 484887, Madhya Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cee5c8aa09d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I4528857",
+        "institution_name": "University of Kuala Lumpur",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, University Centre for Research and Development, Chandigarh University, India",
+          "Faculty of Pharmacy and Health Sciences, Universiti Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-531633905525",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I5996616",
+        "institution_name": "De La Salle University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Jindal School of Government and Public Policy, O.P. Jindal Global University, Haryana, India",
+          "School of Economics, De La Salle University, City of Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35a2c860c619",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental and Marine Studies (CESAM) Department of Chemistry, University of Aveiro, Portugal",
+          "Department of Biotechnology, Vignans Foundation for Science, Deemed to be University, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2bf88ae8bb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I63190737",
+        "institution_name": "University at Buffalo, State University of New York",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Chemical and Biological Engineering Department, University at Buffalo, Buffalo, NY 14260, USA",
+          "Materials Science Group, Indira Gandhi Centre for Atomic Research, HBNI, Kalpakkam 603102, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ce5b60c6be3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Kurukshetra University, Kurukshetra, Haryana 136 119, India",
+          "USDA-ARS Root Disease and Biocontrol Research Unit, Department of Plant Pathology, Lab No. 329 (A-D), Washington State University, Pullman, WA 99164-6430, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26b0bb142e48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\""
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "Guizhou University, China",
+          "Independent researcher, Rajgir, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d15db27c250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I83202590",
+        "institution_name": "Jeju National University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Biotechnology, Faculty of Biotechnology, College of Applied Life Sciences, Jeju National University, Jeju Special Self-Governing Province,",
+          "Department of Biotechnology, School of Bio, Chemical and Processing Engineering (SBCE), Kalasalin-Gam Academy of Research and Educational, Krishnankoil, 626126,",
+          "Nanomaterials and System Lab, Major of Mechatronics Engineering, Faculty of Applied Energy Systems, Jeju National University, Jeju 690-756, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e54ccc788499",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I84392919",
+        "institution_name": "Temple University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Science & Technology School of Biological Sciences Kolkata West Bengal India",
+          "Department of Pathology and Laboratory Medicine, Thoracic Medicine and Surgery, Center for Inflammation and Lung Research, Lewis Katz School of Medicine Temple",
+          "Department of Sports Science and Yoga School of Rehabilitation and Sports Science, Ramakrishna Mission Vivekananda Educational and Research Institute (RKMVERI)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7e3039f1f4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, BITS Pilani, Hyderabad Campus, Jawahar Nagar, Kapra Mandal, Medchal District, Hyderabad 500078, Telangana, India",
+          "Department of Civil and Environmental Engineering, University of California, Berkeley, Berkeley, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a75d57c0bb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "School of Biotechnology, KIIT Deemed to be University, Bhubaneswar, Odisha, 751024, India; UCD School of Chemical and Bioprocess Engineering, University College"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64e2ee676cea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I108103353",
+        "institution_name": "Universidad de Valladolid",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Genetic Engineering, College of Engineering & Technology (CET), SRM Institute of Science and Technology, Kattankulathur, Chennai 603203, Tamil Nad",
+          "Department of Genetic Engineering, College of Engineering & Technology (CET), SRM Institute of Science and Technology, Kattankulathur, Chennai, Tamil Nadu, Indi",
+          "Institute of Sustainable Processes, Dr. Mergelina s/n, 47011 Valladolid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a07c281f46c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I119217307",
+        "institution_name": "Opole University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Mepco Schlenk Engineering College, Sivakasi 626005, Tamil Nadu, India",
+          "Faculty of Mechanical Engineering, Opole University of Technology, Proszkowska 76, 45-758 Opole, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ef1a55aeffa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in India?",
+      "evidence": {
+        "institution_id": "I126527374",
+        "institution_name": "Peoples' Friendship University of Russia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"India\"",
+          "author country IN"
+        ],
+        "affiliation_examples": [
+          "Algal Research and Bioenergy Lab, Department of Food Science & Technology, Graphic Era (Deemed to Be University), Dehradun, Uttarakhand, 248002, India",
+          "Department of Environmental Safety and Product Quality Management, Institute of Environmental Engineering, Peoples' Friendship University of Russia (RUDN Univer",
+          "Department of Life Sciences, Graphic Era (Deemed to Be University), Dehradun, Uttarakhand, 248002, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b06f43683700",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210136064",
+        "institution_name": "Reliance Industries (India)",
+        "works": 10
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5028cabf5d2b",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210145585",
+        "institution_name": "Patanjali Research Foundation",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6aeb1ff63c1f",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210155917",
+        "institution_name": "India Habitat Centre",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9292a288bf3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1989830962",
+        "title": "Carryover of cigarette smoke effects on hematopoietic cytokines to F1 mouse litters",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c61bdb0d270d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3173293930",
+        "title": "Plastic and its Effect on Marine Environment",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33c255d4918e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4393124741",
+        "title": "How many microplastics do you need to (sub)sample?",
+        "language": "ceb"
+      },
+      "current_value": "language ceb",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1886342e02e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7155184013",
+        "title": "Optimising Injection Strategies and EGR in Modified Piston Diesel Engines Fuelled with Waste Plastic Oil",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

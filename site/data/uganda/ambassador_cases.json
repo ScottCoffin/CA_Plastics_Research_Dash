@@ -1,0 +1,882 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:42:02Z",
+  "region": "uganda",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 36,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 36,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-6d6a90b689a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I100633361",
+        "institution_name": "University of Massachusetts Dartmouth",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries Oceanography, School for Marine Science and Technology University of Massachusetts Dartmouth New Bedford Massachusetts USA",
+          "Department of Fisheries Oceanography, School for Marine Science and Technology, University of Massachusetts Dartmouth, 836 South Rodney French Blvd, New Bedford",
+          "Department of Zoology, Entomology and Fisheries Sciences, College of Natural Sciences Makerere University Kampala Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb1d4b117d81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I129877168",
+        "institution_name": "Carl von Ossietzky Universität Oldenburg",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Carl von Ossietzky Universität Oldenburg, Schleusenstraße 1, 26382 Wilhelmshaven, Germany",
+          "Department of Geomatics and Land Management, Makerere University, PO Box 7062, Kampala, Uganda",
+          "Department of Geomatics and Land Management, Makerere University, PO Box 7062, Kampala-Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d846c9680b26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I114027177",
+        "institution_name": "University of North Carolina at Chapel Hill",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Construction Economics and Management, Makerere University, Kampala, Uganda",
+          "Department of Construction Economics and Management, Makerere University, P.O Box 7062, Kampala, Uganda",
+          "Department of Construction Economics and Management, School of Built Environment, College of Engineering, Design, Art and Technology, Makerere University, P.O."
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b3570a1f36c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Centre for Artificial Intelligence and Multidisciplinary Innovations Studies, Department of Auditing College of Accounting Science University of South Africa Pr",
+          "Department of Civil, School of Engineering and Applied Sciences Kampala International University Kampala Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a74294f1b1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4405252970",
+        "institution_name": "Institute for Chemistry and Biology of the Marine Environment",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Geomatics and Land Management, Makerere University, PO Box 7062, Kampala, Uganda",
+          "Marine Sensor Systems Group, Institute for Chemistry and Biology of the Marine Environment, Carl von Ossietzky Universität Oldenburg, Schleusenstraße 1, 26382 W"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b0df6d0b573",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I51601045",
+        "institution_name": "University of Bath",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Bath, Claverton Down, Bath BA2 7AY, UK",
+          "Department of Chemistry, College of Natural Sciences, Makerere University, P.O. Box 7062, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eacc8aea7e80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Blue Economy and Maritime Studies, Busitema University Institute, Namasagali, Uganda",
+          "Department of Chemistry, College of Natural Sciences, Makerere University, P.O. Box 7062, Kampala, Uganda",
+          "Institute of Chemistry of Renewable Resources, Department of Natural Sciences and Sustainable Resources, BOKU University, Konrad-Lorenz-Straße 24, 3430, Tulln,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c9e29aa3466",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I96009557",
+        "institution_name": "Ebonyi State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Faculty of Biomedical Sciences, Kampala International University Bushenyi, Kampala, Uganda",
+          "Department of Biochemistry, Faculty of Science, Ebonyi State University, P.M.B., 053, Abakaliki, Ebonyi State, Nigeria",
+          "Department of Biochemistry, Faculty of Sciences, Ebonyi State University Abakaliki, Abakaliki, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e15eb1c85e5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\""
+        ],
+        "affiliation_examples": [
+          "Great Ape Conservation Project (GACP), Sebitoli Research Station, Kibale National Park, Fort Portal, Uganda",
+          "Laboratoire de Métrologie et d'Essais, rue Gaston Boissier, 75724, Paris cedex 15, France",
+          "UMR 7206 CNRS/MNHN/P7, Eco-anthropologie, Hommes et Environnements, Muséum national d'Histoire naturelle, Musée de l'Homme, 17 place du Trocadéro, 75016, Paris,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1253182bb318",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I145847075",
+        "institution_name": "TU Wien",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Biosystems Engineering, Makerere University, P.O.Box 7062, Kampala, Uganda",
+          "Institute of Water Quality and Resource Management, TU Wien, Karlsplatz 13/226, 1040 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b05d4a4fd28d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Busitema University, Tororo, P.O Box 236, Tororo, Uganda",
+          "Department of Civil Engineering, Ndejje University, Kampala, P.O Box 7080, Kampala, Uganda",
+          "Department of Earth and Environment, Florida International University, Miami, FL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c0bf3410e08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210134697",
+        "institution_name": "Éco-Anthropologie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\""
+        ],
+        "affiliation_examples": [
+          "Great Ape Conservation Project (GACP), Sebitoli Research Station, Kibale National Park, Fort Portal, Uganda",
+          "Laboratoire de Métrologie et d'Essais, rue Gaston Boissier, 75724, Paris cedex 15, France",
+          "UMR 7206 CNRS/MNHN/P7, Eco-anthropologie, Hommes et Environnements, Muséum national d'Histoire naturelle, Musée de l'Homme, 17 place du Trocadéro, 75016, Paris,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c915780658d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4405256319",
+        "institution_name": "Federal University of Health Sciences, Otukpo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Faculty of Basic Medical Sciences, Federal University of Health Sciences, Benue State, Otukpo, Nigeria",
+          "Department of Research and Publications, Kampala International University, P. O. Box 20000, Kampala, Uganda; Department of Biochemistry, Faculty of Basic Medica",
+          "Department of Research and Publications, Kampala International University, P.O. Box 20000, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-801adb5672b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Fiber and Polymer Technology, KTH Royal Institute of Technology, Stockholm, Sweden",
+          "Department of Mechanical Engineering, Makerere University, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a7fdce036d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I876237426",
+        "institution_name": "Gombe State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Gombe State University, P.M. B. 127, Gombe, Nigeria",
+          "Department of Chemistry, Makerere University, P.O. Box 7062, Kampala, Uganda",
+          "Department of Chemistry, Makerere University, P.O. Box 7062, Kampala, Uganda; Department of Chemistry, Gombe State University, P.M. B. 127, Gombe, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7317ab8cb87b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Ndejje University, Kampala, P.O Box 7080, Kampala, Uganda",
+          "School of Civil Engineering and Technology, Sirindhorn International Institute of Technology, Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1f6e9bb4179",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I133999245",
+        "institution_name": "University of Nevada, Las Vegas",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering & Construction, University of Nevada Las Vegas, 4505 S. Maryland PKWY, Las Vegas, NV 89154, USA",
+          "Department of Physical Sciences, School of Natural and Applied Sciences, Kampala International University, Kampala P.O. Box 20000, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3cb383595ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I147168166",
+        "institution_name": "Moi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Faculty of Engineering and Applied Sciences, Uganda Martyrs University, Fort Portal, Uganda",
+          "Department of Mechanical, Production and Energy Engineering, Moi University, P.O. Box 3900 -30100, Eldoret, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d9d42ad1570",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I158338959",
+        "institution_name": "University of Kerala",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , Faculty of Science , University of Kerala , Kariavattom , Thiruvananthapuram 695581 , India,",
+          "Department of Chemistry, University of Kerala, Thiruvananthapuram 695581, India",
+          "Department of Physical Sciences , School of Natural and Applied Sciences , Kampala International University , Kampala P.O. Box 20000 , Uganda;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87493dfafaa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I19515543",
+        "institution_name": "National Root Crops Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmaceutical Chemistry and Pharmacognosy, Kampala International University, Bushenyi, Western Campus, Ishaka, Uganda",
+          "National Root Crops Research Institute, Umudike, P.M.B, Umuahia, Abia, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71544703baee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I202391551",
+        "institution_name": "Czech Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science and Education, Busitema University, P.O Box 236, Tororo, Uganda; Institute of Inorganic Chemistry, The Czech Academy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c3a0aad3c06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I26092322",
+        "institution_name": "Stellenbosch University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, Faculty of Science, Kyambogo University, Kampala P.O. Box 1, Uganda",
+          "Stellenbosch Institute for Advanced Study (STIAS), Wallenberg Research Centre at Stellenbosch University, Stellenbosch 7600, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76ef55b12065",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210094054",
+        "institution_name": "University of Lay Adventists of Kigali",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of International Development Studies, University of Lay Adventists of Kigali (UNILAK), Kigali, Rwanda;Department of Environmental Management and Rene"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f402397e4cb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210106307",
+        "institution_name": "Czech Academy of Sciences, Institute of Inorganic Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science and Education, Busitema University, P.O Box 236, Tororo, Uganda; Institute of Inorganic Chemistry, The Czech Academy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d50112993f7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210107682",
+        "institution_name": "Laboratoire National de Métrologie et d'Essais",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\""
+        ],
+        "affiliation_examples": [
+          "Great Ape Conservation Project (GACP), Sebitoli Research Station, Kibale National Park, Fort Portal, Uganda",
+          "Laboratoire de Métrologie et d'Essais, rue Gaston Boissier, 75724, Paris cedex 15, France",
+          "UMR 7206 CNRS/MNHN/P7, Eco-anthropologie, Hommes et Environnements, Muséum national d'Histoire naturelle, Musée de l'Homme, 17 place du Trocadéro, 75016, Paris,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c6a6dfc3daa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Education Committee, Association of Anesthesiologists of Uganda",
+          "Lifebox Pulse Oximeter Clinical Advisory Group, Lifebox Foundation",
+          "Makerere University College of Health Sciences, Kampala, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33bc279f9020",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210123595",
+        "institution_name": "Muséum national d'Histoire naturelle",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\""
+        ],
+        "affiliation_examples": [
+          "Great Ape Conservation Project (GACP), Sebitoli Research Station, Kibale National Park, Fort Portal, Uganda",
+          "Laboratoire de Métrologie et d'Essais, rue Gaston Boissier, 75724, Paris cedex 15, France",
+          "UMR 7206 CNRS/MNHN/P7, Eco-anthropologie, Hommes et Environnements, Muséum national d'Histoire naturelle, Musée de l'Homme, 17 place du Trocadéro, 75016, Paris,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36a6e94f72a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210163586",
+        "institution_name": "Musée de l'Homme",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\""
+        ],
+        "affiliation_examples": [
+          "Great Ape Conservation Project (GACP), Sebitoli Research Station, Kibale National Park, Fort Portal, Uganda",
+          "Laboratoire de Métrologie et d'Essais, rue Gaston Boissier, 75724, Paris cedex 15, France",
+          "UMR 7206 CNRS/MNHN/P7, Eco-anthropologie, Hommes et Environnements, Muséum national d'Histoire naturelle, Musée de l'Homme, 17 place du Trocadéro, 75016, Paris,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9a57ccf9541",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I74885063",
+        "institution_name": "Sharda University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Kampala International University, P. O. Box 71, Ishaka, Uganda",
+          "Department of Mechanical and Automobile Engineering, Sharda University, Knowledge Park-III, Greater Noida 201310, Uttar Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bafcca98036e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I76661892",
+        "institution_name": "Federal University of Technology Minna",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Applied Hydrobiology Unit, Department of Animal Biology, Federal University of Technology, PMB 65, Minna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4ce74ebefe8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I98220444",
+        "institution_name": "Michael Okpara University of Agriculture",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Micheal Okpara University of Agriculture, Umudike P.M.B, Umuahia, Abia, Nigeria",
+          "Department of Pharmacology and Toxicology, Kampala International University, Bushenyi, Western Campus, Ishaka, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05f6a1908e1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I99041443",
+        "institution_name": "Mississippi State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Gulu University, Gulu, Uganda",
+          "Department of Chemistry, Mississippi State University, Starkville, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c33642f83d86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Uganda\"",
+          "author country UG"
+        ],
+        "affiliation_examples": [
+          "Department of Biosystems, KU Leuven, Willem De Croylaan 42, 3001 Leuven, Belgium",
+          "International Institute of Tropical Agriculture, Sendusu, Uganda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c230cff00cef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I100236772",
+        "institution_name": "St. Lawrence University",
+        "works": 2,
+        "signals": [
+          "author country UG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7281bd02fdbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I1323638106",
+        "institution_name": "National Agriculture and Food Research Organization",
+        "works": 1,
+        "signals": [
+          "author country UG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf7209091448",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Uganda?",
+      "evidence": {
+        "institution_id": "I4210164228",
+        "institution_name": "Western Region Agricultural Research Center",
+        "works": 1,
+        "signals": [
+          "author country UG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

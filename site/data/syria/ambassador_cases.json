@@ -1,0 +1,68 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:05:02Z",
+  "region": "syria",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b663bac98ff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Syria?",
+      "evidence": {
+        "institution_id": "I55240360",
+        "institution_name": "Yeungnam University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Syria\"",
+          "author country SY"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Materials Rheology (LMR), Faculty of Science, Department of Chemistry, University of Damascus, Damascus, Syria",
+          "Plasticity Control and Mechanical Modeling Laboratory, School of Materials Science and Engineering, Yeungnam University, Gyeongsan 712-749, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3605b2df0536",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Syria?",
+      "evidence": {
+        "institution_id": "I4391768262",
+        "institution_name": "United States Atomic Energy Commission",
+        "works": 1,
+        "signals": [
+          "author country SY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "spain",
+  "name": "Spain",
+  "iso": "ES",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 4444,
+    "first_year": 1986,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1990
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 38,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 49,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 87,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 82,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 123,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 191,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 303,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 343,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 428,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 477,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 597,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 726,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 799,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 2382
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 320
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 122
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 121
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 100
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 42
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 39
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 38
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 38
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 38
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I134820265",
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "ror": "https://ror.org/02gfc7t72",
+      "type": "government",
+      "works": 675
+    },
+    {
+      "id": "I39147953",
+      "name": "Universidad de Cádiz",
+      "ror": "https://ror.org/04mxxkb11",
+      "type": "education",
+      "works": 262
+    },
+    {
+      "id": "I4210091775",
+      "name": "Instituto Español de Oceanografía",
+      "ror": "https://ror.org/00f3x4340",
+      "type": "government",
+      "works": 259
+    },
+    {
+      "id": "I123044942",
+      "name": "Universitat Autònoma de Barcelona",
+      "ror": "https://ror.org/052g8jq94",
+      "type": "education",
+      "works": 234
+    },
+    {
+      "id": "I169108374",
+      "name": "University of the Basque Country",
+      "ror": "https://ror.org/000xsnr85",
+      "type": "education",
+      "works": 222
+    },
+    {
+      "id": "I71999127",
+      "name": "Universitat de Barcelona",
+      "ror": "https://ror.org/021018s57",
+      "type": "education",
+      "works": 210
+    },
+    {
+      "id": "I4210143256",
+      "name": "Institute of Environmental Assessment and Water Research",
+      "ror": "https://ror.org/056yktd04",
+      "type": "facility",
+      "works": 199
+    },
+    {
+      "id": "I9617848",
+      "name": "Universitat Politècnica de Catalunya",
+      "ror": "https://ror.org/03mb6wj31",
+      "type": "education",
+      "works": 180
+    },
+    {
+      "id": "I60053951",
+      "name": "Universitat Politècnica de València",
+      "ror": "https://ror.org/01460j859",
+      "type": "education",
+      "works": 167
+    },
+    {
+      "id": "I119635470",
+      "name": "Universidad de Las Palmas de Gran Canaria",
+      "ror": "https://ror.org/01teme464",
+      "type": "education",
+      "works": 163
+    },
+    {
+      "id": "I79238269",
+      "name": "Universidad de Sevilla",
+      "ror": "https://ror.org/03yxnpp24",
+      "type": "education",
+      "works": 151
+    },
+    {
+      "id": "I189268942",
+      "name": "Universidad de Alcalá",
+      "ror": "https://ror.org/04pmn0e78",
+      "type": "education",
+      "works": 150
+    },
+    {
+      "id": "I6289922",
+      "name": "Universidade de Vigo",
+      "ror": "https://ror.org/05rdf8595",
+      "type": "education",
+      "works": 143
+    },
+    {
+      "id": "I200284239",
+      "name": "Universidade de Santiago de Compostela",
+      "ror": "https://ror.org/030eybx10",
+      "type": "education",
+      "works": 133
+    },
+    {
+      "id": "I63634437",
+      "name": "Universidad Autónoma de Madrid",
+      "ror": "https://ror.org/01cby8j38",
+      "type": "education",
+      "works": 126
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5003866204",
+      "name": "‪Damià Barceló",
+      "works": 104
+    },
+    {
+      "id": "A5012415632",
+      "name": "Alba Hernández",
+      "works": 69
+    },
+    {
+      "id": "A5033934354",
+      "name": "Roberto Rosal",
+      "works": 62
+    },
+    {
+      "id": "A5000064654",
+      "name": "Ricard Marcos",
+      "works": 59
+    },
+    {
+      "id": "A5070731155",
+      "name": "Giorgio Anfuso",
+      "works": 57
+    },
+    {
+      "id": "A5020495424",
+      "name": "Andrés Cózar",
+      "works": 50
+    },
+    {
+      "id": "A5062438200",
+      "name": "Miguel González-Pleiter",
+      "works": 50
+    },
+    {
+      "id": "A5084236493",
+      "name": "Daniel González‐Fernández",
+      "works": 50
+    },
+    {
+      "id": "A5060003673",
+      "name": "Salud Deudero",
+      "works": 47
+    },
+    {
+      "id": "A5024068434",
+      "name": "Francisca Fernández‐Piñas",
+      "works": 46
+    },
+    {
+      "id": "A5089072746",
+      "name": "Javier Hernández‐Borges",
+      "works": 46
+    },
+    {
+      "id": "A5055344628",
+      "name": "Montserrat Compa",
+      "works": 45
+    },
+    {
+      "id": "A5003110581",
+      "name": "Alberto Romero",
+      "works": 43
+    },
+    {
+      "id": "A5058027949",
+      "name": "Carme Alomar",
+      "works": 42
+    },
+    {
+      "id": "A5009936560",
+      "name": "Haritz Sardón",
+      "works": 41
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 500
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 300
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 299
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 298
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 269
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 260
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 210
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 187
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 131
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 127
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Spain.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Spain.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Spain.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Spain.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Spain beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Spain.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Spain can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:16:21Z",
+  "region": "namibia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-312620a85f5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Namibia?",
+      "evidence": {
+        "institution_id": "I142974352",
+        "institution_name": "National Sun Yat-sen University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Namibia\"",
+          "author country NA"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung 804, Taiwan",
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804 Taiwan",
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95b08ff2ed56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Namibia?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Namibia\"",
+          "author country NA"
+        ],
+        "affiliation_examples": [
+          "Namibia University of Science and Technology, Department of Mining and Process Engineering, Windhoek, Namibia",
+          "University of Johannesburg, Chemical Engineering Technology Department, Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d90163a2900",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Namibia?",
+      "evidence": {
+        "institution_id": "I24906876",
+        "institution_name": "Institut Agro Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Namibia\"",
+          "author country NA"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fe643f4e072",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Namibia?",
+      "evidence": {
+        "institution_id": "I4210088087",
+        "institution_name": "Ingénierie des Agropolymères et Technologies Emergentes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Namibia\"",
+          "author country NA"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68d52870d5d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Namibia?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Namibia\"",
+          "author country NA"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

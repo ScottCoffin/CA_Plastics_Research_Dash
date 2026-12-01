@@ -1,0 +1,3986 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:02:25Z",
+  "region": "poland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 149,
+    "institution_type": 1,
+    "local_language_relevance": 24,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 149,
+    "institution_type": 1,
+    "local_language_relevance": 24,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b953c825b407",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 2655,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecin, ulica Pulaskiego 10, 70-322 Szczecin, Poland",
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecinul. Pulaskiego 10, 70-322 Szczecin, Poland",
+          "State Key Laboratory of Polymer Physics and Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun 130022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71bbe7fc7d49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 1275,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université d’Orléans, Conditions Extrêmes Matériaux Haute Température et Irradiation (CEMHTI) UPR3079, Orléans, France, 45100",
+          "Chair of Analytical Chemistry, Department of Chemistry, Warsaw University of Technology, ul. Noakowskiego 3, 00-664 Warszawa, Poland",
+          "Department of Organic Chemistry, Bioorganic Chemistry and Biotechnology, Faculty of Chemistry, Silesian University of Technology, Gliwice, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a530425be81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 681,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Huzhou Institute of Zhejiang University, Huzhou, People's Republic of China",
+          "Institute of Physics - Centre for Science and Education at the Silesian University of Technology, Gliwice, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab118f957cf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 633,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Computational Intelligence, Czestochowa University of Technology, Czestochowa, Poland",
+          "Department of Computer, Automation and Management Engineering (DIAG), Sapienza University of Rome, Rome, Italy",
+          "Institute for Systems Analysis and Computer Science, Italian National Research Council, Rome, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95cc553a442d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 337,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Department of Sanitary Engineering, Faculty of Civil and Environmental Engineering, Gdansk University of Technology, G. Narutowicza St. 11/12, 80 – 233 Gdansk,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22d2602eea09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 291,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a1936de4c2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 278,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Resource Engineering, Circularity & Environmental Impact, Technical University of Denmark, Lyngby, Denmark",
+          "Institute of Chemical Technology and Engineering, Faculty of Chemical Technology, Poznan University of Technology, Poznan, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12db301df22c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 266,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry, Bioorganic Chemistry and Biotechnology, Faculty of Chemistry, Silesian University of Technology, Gliwice, Poland",
+          "Toulouse Biotechnology Institute, TBI, Université de Toulouse, CNRS, INRAE, INSA, 135 avenue de Rangueil, Toulouse F-31077 Cedex 04, France",
+          "Tunneling Group, Biotechnology Centre, Silesian University of Technology, Bolesława Krzywoustego 8, Gliwice 44-100, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85503509b733",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I861853513",
+        "institution_name": "Sapienza University of Rome",
+        "works": 258,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Computational Intelligence, Czestochowa University of Technology, Czestochowa, Poland",
+          "Department of Computer, Automation and Management Engineering (DIAG), Sapienza University of Rome, Rome, Italy",
+          "Department of Oral and Maxillofacial Sciences, Sapienza University of Rome; Student Scientific Society, Department of Interdisciplinary Dentistry, Pomerian Medi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2373c49f9660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 237,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07e5696120bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 233,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Research Center for Food Technology and Processing, National Research and Innovation Agency (BRIN), Gading, Playen, Gunungkidul, 55861 Yogyakarta, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f0ee6da09fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 228,
+        "signals": [
+          "affiliation mentions \"Poland\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33c6e0b5bf4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 227,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Technologies and Installations for Waste Management, Faculty of Energy and Environmental Engineering, Silesian University of Technology, Gliwice,",
+          "Mass Transfer Group, School of Chemical Engineering, Vellore Institute of Technology, Vellore, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5af8f9044f37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 222,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Chemical, Environmental and Materials Engineering, University of Bologna, Bologna, Italy",
+          "Department of Civil, Chemical, Environmental, and Material Engineering, University of Bologna, Bologna, Italy",
+          "Department of Civil, Chemical, Environmental, and Materials Engineering, University of Bologna, Bologna, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9f3a591dbf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 172,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Mechanical Engineering, Opole University of Technology, Opole 45-758, Poland",
+          "Yonsei Frontier Lab, Yonsei University, Seoul 03722, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2c694e16b26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 151,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Biotechnology, Helmholtz Centre for Environmental Research – UFZ, Permoserstraße 15, 04318 Leipzig, Germany",
+          "Department of Molecular Environmental Biotechnology, Helmholtz Centre for Environmental Research - UFZ, Permoserstraße 15, 04318 Leipzig, Germany",
+          "Department of Molecular Environmental Biotechnology, Helmholtz Centre for Environmental Research - UFZ, Permoserstraße 15, 04318, Leipzig, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bba2fa351ca8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I23946033",
+        "institution_name": "University of Tehran",
+        "works": 148,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Machinery, Faculty of Agricultural Engineering and Technology, University of Tehran, P.O. Box 4111, Karaj, Iran",
+          "Department of Bioeconomy and Systems Analysis, Institute of Soil Science and Plant Cultivation, State Research Institute, Pulawy, Poland",
+          "Department of Economics, Faculty of Economics and Management, Czech University of Life Science, Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c18cc7f6d4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I21370196",
+        "institution_name": "Aristotle University of Thessaloniki",
+        "works": 145,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, 54124, Greece",
+          "Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, Greece",
+          "Department of Chemistry, Aristotle University of Thessaloniki, University Campus, Thessaloniki, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcc00102380b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 143,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry, Bioorganic Chemistry and Biotechnology, Faculty of Chemistry, Silesian University of Technology, Gliwice, Poland",
+          "Toulouse Biotechnology Institute, TBI, Université de Toulouse, CNRS, INRAE, INSA, 135 avenue de Rangueil, Toulouse F-31077 Cedex 04, France",
+          "Tunneling Group, Biotechnology Centre, Silesian University of Technology, Bolesława Krzywoustego 8, Gliwice 44-100, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aadf7744b788",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 142,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, Sustainability Advocacy and Climate Change (REACH), SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, Ind",
+          "Environmental Science and Technology Laboratory, Centre for Research in Environment, Sustainability Advocacy and Climate Change (REACH), Directorate of Research",
+          "Faculty of Biology and Environmental Protection, University of Lodz, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd85876f8635",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 140,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Systems Research Institute, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2e83264f30f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I59361560",
+        "institution_name": "Instituto Politécnico Nacional",
+        "works": 138,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Genética, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Unidad Irapuato, Irapuato, Mexico",
+          "Institute of Biochemistry and Biophysics, Polish Academy of Sciences, Pawinskiego 5A, Warsaw, 02-106, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85a842cebb2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 134,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Entomology Department, University of Wisconsin, 1630 Linden Dr., Madison, WI 53706, USA; Institute of Geography and Spatial Organization, Polish Academy of Scie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de0fc9a23f76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 134,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Bioprocess Engineering, Micro and Nanoengineering, Faculty of Chemistry, Wroclaw University of Science and Technology, Wroclaw, Poland",
+          "Department of Chemistry, Faculty of Science, Aix-Marseille University, Marseille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49f8ea67592e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I166459259",
+        "institution_name": "Shiraz University",
+        "works": 125,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran; Department of Radiochemistry and Environmental Chemistry, Faculty of Ch",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-083cbb73f860",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 121,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Jerzy Haber Institute of Catalysis and Surface Chemistry Polish Academy of Sciences, 30-239 Kraków, Poland",
+          "School of Biomolecular and Biomedical Sciences, BiOrbic Bioeconomy SFI Research Centre, UCD O'Brien Centre for Science, University College Dublin, Belfield, Dub"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f39fc47603fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I66752286",
+        "institution_name": "University of Milano-Bicocca",
+        "works": 114,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research (Stockholm, Sweden)",
+          "Instytut Oceanologii Polskiej Akademii Nauk (Sopot, Poland)",
+          "Stockholm University (Stockholm, Sweden)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d7f95b1e92c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 110,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research (Stockholm, Sweden)",
+          "Bolin Centre for Climate Research, Stockholm University, 10691 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be82bcc92639",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I39063666",
+        "institution_name": "University of Catania",
+        "works": 108,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering and Architecture, University of Catania, Via Santa Sofia 64, Catania, Italy",
+          "Institute for Environmental Studies, Faculty of Science, Charles University in Prague, Benátská 2, 128 01 Prague, Czech Republic",
+          "Institute of Chemical Technology and Engineering, Faculty of Chemical Technology, Poznan University of Technology, Berdychowo 4, 60-965 Poznan, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6f3076f7742",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 98,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Polymer and Dye Technology, Faculty of Chemistry, Lodz University of Technology, Stefanowskiego 16, 90-924 Lodz, Poland",
+          "Research Group in Materials Technology and Sustainability (MATS), Department of Chemical Engineering, School of Engineering, University of Valencia, Av. Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c43344f034ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210114340",
+        "institution_name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+        "works": 95,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4b387f71bf4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 86,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Biodiversity, Ecology and Evolution, Complutense University of Madrid, José Antonio Novais, 12, 28040, Madrid, Spain",
+          "Institute of Zoology, Poznań University of Life Sciences, Wojska Polskiego 71C, 60-625, Poznań, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe5f29d5bc5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I144889574",
+        "institution_name": "Université de Pau et des Pays de l'Adour",
+        "works": 83,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Chair of Analytical Chemistry, Department of Chemistry, Warsaw University of Technology, ul. Noakowskiego 3, 00-664 Warszawa, Poland",
+          "IPREM UMR 5254, CNRS, E2S UPPA, Université de Pau et des Pays de L’Adour, Hélioparc, 64053 Pau, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-528035041650",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 83,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Poznań University of Life Sciences, Wojska Polskiego 71C, 60-625, Poznań, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53c5137a423c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I68368234",
+        "institution_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+        "works": 82,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Genética, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Unidad Irapuato, Irapuato, Mexico",
+          "Institute of Biochemistry and Biophysics, Polish Academy of Sciences, Pawinskiego 5A, Warsaw, 02-106, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dddaa323f5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 79,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Systems Research Institute, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3257f6e0fb2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I172780181",
+        "institution_name": "University of the Punjab",
+        "works": 77,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, 54000, Pakistan",
+          "Department of Water Ecology, Faculty of Biology, University of Bialystok, Ciołkowskiego 1J, 15-245, Białystok, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4280702cbb2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I142444530",
+        "institution_name": "University of Trieste",
+        "works": 76,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "*CRP — Centro Ricerche Plast‐Optica, Via Jacopo Linussio, 1 ‐ 33020 Amaro (UD), Italy",
+          "Delegate for Friuli Venezia-Giulia Region, WWF Italia, via Po 25/c, Rome 00198, Italy",
+          "Department of General Biophysics, Faculty of Biology and Environmental Protection, University of Lodz, ul. Pomorska 141/143, Łódź 90-236, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42276209b9a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1336856363",
+        "institution_name": "Natural History Museum",
+        "works": 75,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Oceanology, Polish Academy of Sciences, Powstancow Warszawy 55, Sopot 81-712, Poland",
+          "Katharsis II, World Ocean",
+          "Natural History Museum, Department of Life Sciences, London SW7 5BD, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d895252ad76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 74,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Biotechnology, University of Warmia and Mazury in Olsztyn, Słoneczna 45G, 10-709 Olsztyn, Poland",
+          "Institute of Environmental Technology, Centre for Energy and Environmental Technologies, VSB-Technical University of Ostrava, 17. Listopadu 15/2172, Poruba, 708"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36c0343ae2a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210092492",
+        "institution_name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux",
+        "works": 74,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Chair of Analytical Chemistry, Department of Chemistry, Warsaw University of Technology, ul. Noakowskiego 3, 00-664 Warszawa, Poland",
+          "IPREM UMR 5254, CNRS, E2S UPPA, Université de Pau et des Pays de L’Adour, Hélioparc, 64053 Pau, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe85f2291292",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 68,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Centre, The Silesian University of Technology, Krzywoustego 8, 44-100 Gliwice, Poland",
+          "Zernike Institute for Advanced Materials, Groningen University, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3ad467e6f75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210092888",
+        "institution_name": "Changchun Institute of Applied Chemistry",
+        "works": 64,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecin, ulica Pulaskiego 10, 70-322 Szczecin, Poland",
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecinul. Pulaskiego 10, 70-322 Szczecin, Poland",
+          "State Key Laboratory of Polymer Physics and Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun 130022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff48e6d18455",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1319689352",
+        "institution_name": "Fisheries and Oceans Canada",
+        "works": 63,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Fisheries and Oceans (Canada)",
+          "Freshwater Institute, Fisheries and Oceans Canada, 501 University Crescent, Winnipeg, MB R3T 2N6, Canada; Institute of Oceanology, Polish Academy of Sciences, P",
+          "Institute of Oceanology (Poland)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebd5148ba114",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 62,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, Alexandria 21521, Egypt",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, Moharam Bek, Alexandria 21521, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-360493d170ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I337868014",
+        "institution_name": "Klaipėda University",
+        "works": 60,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Chemistry and Bioanalytics, Faculty of Chemistry, Nicolaus Copernicus University, Gagarina 7, 87-100 Torun, Poland",
+          "Faculty of Health Science, Klaipeda University, H. Manto St. 84, Klaipeda 92294, Lithuania",
+          "Faculty of Health Sciences, Klaipeda University, H. Manto Street 84, 92294, Klaipeda, Lithuania; Prof. Jan Czochralski Kuyavian-Pomeranium Scientific and Techno"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64a72376401b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I166337079",
+        "institution_name": "Queen Mary University of London",
+        "works": 59,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Professor Krzysztof Skóra Hel Marine Station, Faculty of Oceanography and Geography, University of Gdańsk, ul. Morska 2, 84-150 Hel, Poland",
+          "School of Biological and Behavioural Sciences, Queen Mary University of London, London E1 4NS, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1dd1517e2bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 56,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad, 22060, Pakistan",
+          "Faculty of Civil Engineering, Cracow University of Technology, 24 Warszawska Str., 31-155, Cracow, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e99101db9257",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I36522303",
+        "institution_name": "Universität Greifswald",
+        "works": 56,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Collegium Medicum Vizja University Warsaw Poland",
+          "Department Pharmaceutical Biology, Institute of Pharmacy University of Greifswald Greifswald Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba276ad82104",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 53,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, Alexandria 21521, Egypt",
+          "Department of Engineering Physics, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b9fa63b27ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 53,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Geophysics Polish Academy of Sciences, Księcia Janusza 64, 01-452 Warszawa, Poland",
+          "Institute of Geophysics Polish Academy of Sciences, Księcia Janusza 64, 01-452 Warszawa, Poland; University of Twente, Water Engineering and Management Departme",
+          "University of Twente, Water Engineering and Management Department, Drienerlolaan 5, 7522 NB Enschede, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4210dc950245",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 50,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Adam Mickiewicz University, Poznań, Poland",
+          "Adam Mickiewicz University, Poznań, Poland; Faculty of Forestry and Wood Sciences (CZU), Czech Republic",
+          "Department of Agricultural Machinery, Faculty of Agricultural Engineering and Technology, University of Tehran, P.O. Box 4111, Karaj, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bdb3411726e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I21250087",
+        "institution_name": "Charles University",
+        "works": 49,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering and Architecture, University of Catania, Via Santa Sofia 64, Catania, Italy",
+          "Faculty of Chemical Technology, Poznan University of Technology, Berdychowo 4, Poznan 60-965, Poland; Institute for Environmental Studies, Faculty of Science, C",
+          "Institute for Environmental Studies, Faculty of Science, Charles University in Prague, Benátská 2, 128 01 Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62847d106d88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I56081889",
+        "institution_name": "Mendel University in Brno",
+        "works": 47,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Agrochemistry, Soil Science, Microbiology and Plant Nutrition, Faculty of AgriSciences, Mendel University in Brno, 613 00, Brno, Czech Republic",
+          "Department of Applied and Landscape Ecology, Faculty of AgriSciences, Mendel University in Brno, Brno, Czech Republic",
+          "Department of Applied and Landscape Ecology, Faculty of AgriSciences, Mendel University in Brno, Zemědělská 1, 613 00 Brno, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0c3bca19dad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I7947594",
+        "institution_name": "University of Maine",
+        "works": 46,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Antarctic Biology, Institute of Biochemistry and Biophysics Polish Academy of Sciences, Pawińskiego St. 5a, 02-106 Warsaw, Poland",
+          "Lobster Institute, University of Maine, 5722 Deering Hall 144, Orono, ME 04469, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ee72648a3ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I55952717",
+        "institution_name": "Universitat Rovira i Virgili",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Universitat Rovira i Virgili, Av. Països Catalans 26, 43007, Tarragona, Spain",
+          "Eurecat, Centre Tecnològic de Catalunya, Unitat de Tecnologia Química, C/ Marcel·lí Domingo 2, Tarragona, 43007, Spain",
+          "Faculty of Health Science, Department of Clinical Neuropsychology, Nicolaus Copernicus University in Toruń, Collegium Medicum in Bydgoszcz, ul. Skłodowskiej Cur"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9004f101780e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-371fd94f12a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I145608581",
+        "institution_name": "University of Miami",
+        "works": 44,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61b7101c0596",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 43,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Energy, Environment, and Climate Change, School of Environment, Resources, and Development, Asian Institute of Technology, PO Box 4, Klong Luang,",
+          "Department of Geodesy and Geoinformatics, Faculty of Geoengineering, Mining and Geology, Wroclaw University of Science and Technology, wybrzeże Stanisława Wyspi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-059378ab6896",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 40,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Astronomy Uppsala University Box 516 Uppsala SE‐751 20 Sweden",
+          "Faculty of Chemistry Wroclaw University of Science and Technology Wyb. Wyspianskiego 27 Wroclaw PL‐50370 Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da4fa59a726c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I167751958",
+        "institution_name": "Institute of Chemical Technology",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences and Biotechnology, Institute of Chemical Technology, Mumbai, Maharashtra, India",
+          "Department of Microbiology, Faculty of Biological and Veterinary Sciences, Nicolaus Copernicus University in Toruń, Toruń, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25c8f33f9634",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Mechanical and Industrial Engineering, Warsaw University of Technology, Narbutta 85, 02-524 Warsaw, Poland",
+          "Graphic Communications Management, Toronto Metropolitan University, Toronto, ON M5B 2K3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c11c5b786b52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I9086337",
+        "institution_name": "Taiyuan University of Technology",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Water Supply and Drainage, Taiyuan University of Technology, Taiyuan 030024, China; Faculty of Civil and Environmental Engineering, Gdansk Univers",
+          "Department of Water Supply and Drainage, Taiyuan University of Technology, Taiyuan, 030024, China",
+          "Faculty of Civil and Environmental Engineering, Gdansk University of Technology, ul. Narutowicza 11/12, 80-233, Gdansk, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be60257c4333",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I74973139",
+        "institution_name": "Carnegie Mellon University",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Carnegie Mellon University , , 4400 Fifth Avenue, Pittsburgh, Pennsylvania, United States, 15213",
+          "Łódź University of Technology , , Street 114, Żeromskiego, Łódź, Poland, 90-543"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5e220f4e12f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I100066346",
+        "institution_name": "University of Stuttgart",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Medical University of Gdansk, Poland; 4Department of Biophysics, Institute of Biomaterials and Biomolecular Systems, University of Stuttgart, Germany; 5Euro-Med"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b50fcce5f077",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I146655781",
+        "institution_name": "University of Liverpool",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Danish Center for Health Services Research, Department of Clinical Medicine, Aaborg University, Aaborg, Denmark",
+          "Department of Cardiology, Lipidology and Internal Medicine with Intensive Coronary Care Unit, Medical University of Bialystok, Bialystok, Poland",
+          "Liverpool Centre for Cardiovascular Science at University of Liverpool, Liverpool John Moores University and Liverpool Heart and Chest Hospital, Liverpool, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1de7121346ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210125105",
+        "institution_name": "Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Council for Agricultural Research And Economics (CREA) -Center for Viticulture and Enology , Asti , Italy",
+          "Department of Plant Protection , The National Institute of Horticultural Research , Konstytucji 3 Maja 1-3 , 96-100 Skierniewice , Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-461ff4c917cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I153390918",
+        "institution_name": "Universidad de Cartagena",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Environmental Chemistry and Ecotoxicology, University of Gdańsk, 80-308, Gdańsk, Poland",
+          "Environmental Chemistry and Ecotoxicology, University of Gdańsk, 80-308, Gdańsk, Poland; Environmental and Computational Chemistry Group, School of Pharmaceutic",
+          "Environmental and Computational Chemistry Group, School of Pharmaceutical Sciences, Zaragocilla Campus, University of Cartagena, 130015, Cartagena, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3442c488040",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I57092466",
+        "institution_name": "Bahir Dar University",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Products Processing, University of Agriculture, Kraków, Poland",
+          "Faculty of Chemical and Food Engineering, Bahir Dar Institute of Technology, Bahir Dar University, Bahir Dar, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3d42c1f9c8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I34771391",
+        "institution_name": "University of Cyprus",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Cyprus, P.O. Box 20537, 1678 Nicosia, Cyprus, Cyprus",
+          "Institute of Chemical Sciences, Faculty of Chemistry, Maria Curie-Sklodowska University, Maria Curie Sklodowska Sq. 3, 20-031 Lublin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-923404106e54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210087412",
+        "institution_name": "Center for Physical Sciences and Technology",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df8baab4a359",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I67357951",
+        "institution_name": "KIIT University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2752bdb956be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01ea8edc67a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I150540706",
+        "institution_name": "University of Veterinary Medicine Vienna",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Poznań University of Life Sciences, Wojska Polskiego 71C, 60-625, Poznań, Poland",
+          "Konrad Lorenz Institute of Ethology, University of Veterinary Medicine Vienna, Savoyenstraβe 1a, 1160, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87f22b8ab233",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1443707",
+        "institution_name": "Jimma University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil and Environmental Engineering , Gdańsk University of Technology Gdańsk , Poland",
+          "Faculty of Civil and Environmental Engineering, Gdańsk University of Technology Gdańsk",
+          "Jimma Institute of Technology , Jimma University , Oromia , Jimma , Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e1bd20ebe1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I196454796",
+        "institution_name": "Institut National des Sciences Appliquées de Toulouse",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry, Bioorganic Chemistry and Biotechnology, Faculty of Chemistry, Silesian University of Technology, Gliwice, Poland",
+          "Toulouse Biotechnology Institute, TBI, Université de Toulouse, CNRS, INRAE, INSA, 135 avenue de Rangueil, Toulouse F-31077 Cedex 04, France",
+          "Tunneling Group, Biotechnology Centre, Silesian University of Technology, Bolesława Krzywoustego 8, Gliwice 44-100, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e73089b46d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I33459947",
+        "institution_name": "Charotar University of Science and Technology",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, P. D. Patel Institute of Applied Sciences, Charotar University of Science and Technology (CHARUSAT), Changa 388 421, Gujarat, I",
+          "International Centre for Research on Innovative Biobased Materials (ICRI-BioM) – International Research Agenda, Lodz University of Technology, Zeromskiego 116,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e30fe73c2bfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Danish Center for Health Services Research, Department of Clinical Medicine, Aaborg University, Aaborg, Denmark",
+          "Department of Cardiology, Lipidology and Internal Medicine with Intensive Coronary Care Unit, Medical University of Bialystok, Bialystok, Poland",
+          "Liverpool Centre for Cardiovascular Science at University of Liverpool, Liverpool John Moores University and Liverpool Heart and Chest Hospital, Liverpool, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6456cf337d3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210152478",
+        "institution_name": "State Key Laboratory of Polymer Physics and Chemistry",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecin, ulica Pulaskiego 10, 70-322 Szczecin, Poland",
+          "Institute of Chemical and Environment Engineering, West Pomeranian University of Technology, Szczecinul. Pulaskiego 10, 70-322 Szczecin, Poland",
+          "State Key Laboratory of Polymer Physics and Chemistry, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun 130022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bea92da88264",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210146027",
+        "institution_name": "Leibniz Institute for Agricultural Engineering and Bioeconomy",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB) , Technology Assessment, Potsdam, Germany",
+          "Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB), Department of Technology Assessment , Postdam, Germany",
+          "University of Zielona Góra, Institute of Environmental Engineering , Zielona Góra, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df9c217a38b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405392",
+        "institution_name": "Boğaziçi University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc0d91ae0b29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I61893789",
+        "institution_name": "TU Bergakademie Freiberg",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Technology and Engineering, Faculty of Chemical Technology, Poznan University of Technology, Berdychowo 4, 60965, Poznan, Poland",
+          "Institute of Chemical Technology and Engineering, Faculty of Chemical Technology, Poznan University of Technology, Berdychowo 4, 60965, Poznan, Poland; Institut",
+          "Institute of Electronics and Sensor Materials, TU Bergakademie Freiberg, Gustav Zeuner Str. 3, 09599, Freiberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-950ef79fcef6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I79946792",
+        "institution_name": "Muğla University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Basic Sciences Faculty of Fisheries, Muğla Sıtkı Koçman University Muğla Türkiye",
+          "University of Lodz Faculty of Biology and Environmental Protection, Department of Ecology and Vertebrate Zoology Lodz Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-804e8030943c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I121243025",
+        "institution_name": "International Islamic University, Islamabad",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Gdansk University of Technology, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82e2c538adcc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I128193699",
+        "institution_name": "Slovak University of Agriculture in Nitra",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Bioenergy, Food Technology and Microbiology, Institute of Food Technology and Nutrition, University of Rzeszow, Rzeszow, Poland",
+          "Department of Fruit Science, Viticulture and Enology, Faculty of Horticulture and Landscape Engineering, Slovak University of Agriculture in Nitra, Nitra, Slova",
+          "Slovak University of Agriculture in Nitra , Faculty of Biotechnology and Food Sciences , Institute of Applied Biology , Trieda Andreja Hlinku 2 , 94976 Nitra ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3f0fdb1c95e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210110888",
+        "institution_name": "Toulouse Biotechnology Institute, Bio & Chemical Engineering",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry, Bioorganic Chemistry and Biotechnology, Faculty of Chemistry, Silesian University of Technology, Gliwice, Poland",
+          "Toulouse Biotechnology Institute, TBI, Université de Toulouse, CNRS, INRAE, INSA, 135 avenue de Rangueil, Toulouse F-31077 Cedex 04, France",
+          "Tunneling Group, Biotechnology Centre, Silesian University of Technology, Bolesława Krzywoustego 8, Gliwice 44-100, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9204641de88f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I119664326",
+        "institution_name": "University of Wolverhampton",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "1University of Wolverhampton, Wolverhampton, United Kingdom",
+          "2Centre of Polymer and Carbon Materials, Polish Academy of Sciences, Zabrze, Poland",
+          "Centre of Polymer and Carbon Materials, Polish Academy of Sciences, 41-800 Zabrze, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-099f3b231ad5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I20230540",
+        "institution_name": "University of Miskolc",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Chemistry, Faculty of Chemistry, University of Lodz, Pomorska 163/165, 90-236 Lodz, Poland",
+          "Institute of Chemistry, University of Miskolc, Egyetemváros A/2, H-3515 Miskolc, Hungary",
+          "University of Lodz , , Pomorska 163/165, Lodz, Poland, 90-236"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23315470d3fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I2802561039",
+        "institution_name": "Elettra-Sincrotrone Trieste S.C.p.A.",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "AGH University of Science and Technology, Faculty of Physics and Applied Computer Science, Al. Mickiewicza 30, 30-059, Kraków, Poland",
+          "Elettra-Sincrotrone Trieste S.C.p.A., SS 14, Km 163,5, Basovizza, Trieste, TS, 34149, Italy",
+          "Elettra-Sincrotrone Trieste S.C.p.A., SS 14, Km 163,5, Basovizza, Trieste, TS, 34149, Italy; AGH University of Science and Technology, Faculty of Physics and Ap"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-554c970486fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c63215ca69de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405268244",
+        "institution_name": "Mepco Schlenk Engineering College",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Mepco Schlenk Engineering College, Sivakasi 626005, Tamil Nadu, India",
+          "Faculty of Mechanical Engineering, Opole University of Technology, Proszkowska 76, 45-758 Opole, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ebfdd4e9b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I223464139",
+        "institution_name": "Linnaeus University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Jagiellonian University, Institute of Environmental Sciences, Gronostajowa 7, 30-387 Kraków, Poland",
+          "Jagiellonian University, Institute of Environmental Sciences, Gronostajowa 7, 30-387 Kraków, Poland; Linnaeus University, School of Business and Economics, Kalm",
+          "Linnaeus University, School of Business and Economics, Kalmar, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-650c6801ca14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I26805570",
+        "institution_name": "Jomo Kenyatta University of Agriculture and Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Jomo Kenyatta University of Agriculture and Technology, Nairobi, Kenya",
+          "Department of Physics and Biophysics, University of Warmia and Mazury in Olsztyn, Olsztyn, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e693261dd1dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I202483615",
+        "institution_name": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c217c7774226",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1304256225",
+        "institution_name": "University of Wisconsin System",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Entomology Department, University of Wisconsin, 1630 Linden Dr., Madison, WI 53706, USA; Institute of Geography and Spatial Organization, Polish Academy of Scie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5187bc6f59e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405280116",
+        "institution_name": "Zernike Institute for Advanced Materials",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Centre, The Silesian University of Technology, Krzywoustego 8, 44-100 Gliwice, Poland",
+          "Zernike Institute for Advanced Materials, Groningen University, Nijenborgh 4, 9747 AG Groningen, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0afa19ca1451",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I12449238",
+        "institution_name": "Université d'Orléans",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université d’Orléans, Conditions Extrêmes Matériaux Haute Température et Irradiation (CEMHTI) UPR3079, Orléans, France, 45100",
+          "Institute of Physical Chemistry, Polish Academy of Sciences , Kasprzaka 44/52, Warsaw, Poland, 01-224"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39ea59558729",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I8765205",
+        "institution_name": "V. N. Karazin Kharkiv National University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mycology and Plant Resistance, Vasily Nazarovich Karazin (VN) Karazin Kharkiv National University, Kharkiv, Ukraine",
+          "Department of Plant Ecophysiology, Institute of Experimental Biology, Faculty of Biology, School of Natural Sciences, Adam Mickiewicz University, Poznań, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-713cfcd98160",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210162772",
+        "institution_name": "Istituto Euro Mediterraneo di Scienza e Tecnologia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Medical University of Gdansk, Poland; 4Department of Biophysics, Institute of Biomaterials and Biomolecular Systems, University of Stuttgart, Germany; 5Euro-Med"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27025ef0e8a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405254681",
+        "institution_name": "EURECAT Centre Tecnològic de Catalunya",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Universitat Rovira i Virgili, Av. Països Catalans 26, 43007, Tarragona, Spain",
+          "Department of Clinical Neuropsychology, Faculty of Health Science, Ludwik Rydygier Collegium Medicum in Bydgoszcz, Nicolaus Copernicus University in Torun, ul.",
+          "Eurecat, Centre Tecnològic de Catalunya, Unitat de Tecnologia Química, C/ Marcel·lí Domingo 2, Tarragona, 43007, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc851e00e861",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405257520",
+        "institution_name": "Institute for Atmospheric and Climate Science",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-faa76abddbfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I179863766",
+        "institution_name": "Western Norway University of Applied Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Business Administration, Faculty of Business Administration and Social Sciences, Western Norway University of Applied Sciences, NO-6856 Sogndal, N",
+          "Department of Economics, Faculty of Economic Sciences, Koszalin University of Technology, 75-453 Koszalin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edc535548989",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210097954",
+        "institution_name": "Chuiko Institute of Surface Chemistry",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Chuik Institute of Surface Chemistry, Ukrainian Academy of Sciences, 03680 Kiev, Ukraine",
+          "Department of Interfacial Phenomena, Maria Curie-Skłodowska University, 20-031 Lublin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7ccabfcde17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210145418",
+        "institution_name": "Saudi Arabia Basic Industries (Netherlands)",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Technology of Functional Materials, Chemical Faculty, Gdansk University of Technology, G. Narutowicza Str. 11/12, 80-233 Gdansk, Pol",
+          "Laboratory of Applied Macromolecular Materials, Faculty of Chemistry, Gdansk University of Technology, G. Narutowicza Str. 11/12, Gdansk 80-233, Poland",
+          "SABIC Technology & Innovation, STC Geleen, Urmonderbaan 22, Geleen, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c875c1af38c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I75092371",
+        "institution_name": "University of Hradec Králové",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Science, University of Hradec Králové, Rokitanského 62, 500 03 Hradec Králové, Czech Republic",
+          "Institute of Materials Engineering, University of Silesia, 75 Pułku Piechoty 1A, 41-500 Chorzów, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66dda913c75f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I94951947",
+        "institution_name": "University of Westminster",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Applied Biotechnology Research Cluster, Faculty of Science and Technology, University of Westminster, London, UK",
+          "Krakow University of Technology, Faculty of Chemical Engineering and Technology, Krakow, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f394c0847d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I98435010",
+        "institution_name": "Lviv Polytechnic National University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Design Systems, Lviv Polytechnic National University, 5 Mytropolyta Andreia, 79000 Lviv, Ukraine",
+          "Department of Semiconductor and Optoelectronic Devices, Lodz University of Technology, 116 Zeromskiego, 90-924 Łódź, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c39b168d8374",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71342c198dc2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210127902",
+        "institution_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Biology and Environmental Protection, University of Silesia, Jagiellonska, 28, 40-032, Katowice, Poland",
+          "Faculty of Biology and Environmental Protection, University of Silesia, Katowice, Poland",
+          "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstr. 3, 06466, Gatersleben, Saxony-Anhalt, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3127dbf01fe9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210161097",
+        "institution_name": "Bolin Centre for Climate Research",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Bolin Centre for Climate Research (Stockholm, Sweden)",
+          "Bolin Centre for Climate Research, Stockholm University, 10691 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a55cbb98e02f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I20521324",
+        "institution_name": "Ukrainian National Forestry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Lublin University of Technology, Lublin, Poland",
+          "Ukrainian National Forestry University, Lviv, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d376e809ffb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210102010",
+        "institution_name": "Cowi (Norway)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          ") Department of Inorganic Chemistry , Chemical Faculty , Gdansk University of Technology , Narutowicza 11/12 , 80-233 , Gdańsk , Poland;",
+          "Aquateam COWI AS , Oslo , Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5cbad5e53d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210103238",
+        "institution_name": "WWF Italia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Delegate for Friuli Venezia-Giulia Region, WWF Italia, via Po 25/c, Rome 00198, Italy",
+          "Department of General Biophysics, Faculty of Biology and Environmental Protection, University of Lodz, ul. Pomorska 141/143, Łódź 90-236, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2776280c8be2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405264089",
+        "institution_name": "Kien Giang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Kien Giang University, Faculty of Natural Resources – Environment, 320A National Highway 61, 91706, Minh Luong Town, Viet Nam",
+          "University of Agriculture in Krakow, Poland, Department of Land Reclamation and Environmental Development, Al. Mickiewicza 24/28, 30-059 Kraków, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5156cc8b286c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405273653",
+        "institution_name": "Universitas Teknologi Sumbawa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Nature Resource Conservation, Sumbawa University of Technology, Olat Maras Street, Moyohulu District, Sumbawa Regency 84371, Indonesia",
+          "Section of Basic Research in Horticulture, Department of Plant Protection, Institute of Horticultural Sciences, Warsaw University of Life Sciences—SGGW (WULS—SG"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2e722412d17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I3129452663",
+        "institution_name": "Kandahar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Faculty of Education , Kandahar University , 3801 , Afghanistan",
+          "Department of Biology, Faculty of Education, Kandahar University, Kandahar 3801, Afghanistan",
+          "Department of Plant Production Technology and Commodities Science , University of Life Science in Lublin , Akademicka 13 , 20-950 Lublin , Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-134c5a6c009f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I40734275",
+        "institution_name": "Hakim Sabzevari University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Centre Silesian University of Technology Krzywoustego 8 Gliwice 44–100 Poland",
+          "Department of Polymer Engineering Hakim Sabzevari University Sabzevar 9617976487 Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4186d3f2b9a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210139596",
+        "institution_name": "Conditions Extrêmes et Matériaux Haute Température et Irradiation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université d’Orléans, Conditions Extrêmes Matériaux Haute Température et Irradiation (CEMHTI) UPR3079, Orléans, France, 45100",
+          "Institute of Physical Chemistry, Polish Academy of Sciences , Kasprzaka 44/52, Warsaw, Poland, 01-224"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0edf00c9d156",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210155364",
+        "institution_name": "Institute of Cell Biology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Molecular Genetics and Biotechnology, Institute of Cell Biology NAS of Ukraine, 79005 Lviv, Ukraine",
+          "Faculty of Biotechnology, Collegium Medicum, University of Rzeszow, 35-601 Rzeszow, Poland",
+          "Institute of Cell Biology NAN of Ukraine, Department of Molecular Genetics and Biotechnology, Lviv, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-330e7e14f2bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210162062",
+        "institution_name": "Istituto di Analisi dei Sistemi ed Informatica Antonio Ruberti",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Computational Intelligence, Czestochowa University of Technology, Czestochowa, Poland",
+          "Department of Computer, Automation and Management Engineering (DIAG), Sapienza University of Rome, Rome, Italy",
+          "Institute for Systems Analysis and Computer Science, Italian National Research Council, Rome, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c660efa65732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4387155385",
+        "institution_name": "Inland Fisheries Ireland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d01426c87a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I110263422",
+        "institution_name": "University West",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Science Engineering, University West, 461 32 Trollhättan, Sweden",
+          "Department of Earth Observation, Faculty of Space Technology, AGH Univeristy of Science and Technology, Al. Adama Mickiewicza 30, 30-059 Kraków, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7dccab276e14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I136040515",
+        "institution_name": "Universidad de Deusto",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Centre for International Studies and Development, Jagellonian University, Krakow, Poland",
+          "Faculty Social Sciences and Humanities, University of Deusto, Bilbao, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e89ee4a4d2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210086861",
+        "institution_name": "Liverpool Heart and Chest Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Danish Center for Health Services Research, Department of Clinical Medicine, Aaborg University, Aaborg, Denmark",
+          "Department of Cardiology, Lipidology and Internal Medicine with Intensive Coronary Care Unit, Medical University of Bialystok, Bialystok, Poland",
+          "Liverpool Centre for Cardiovascular Science at University of Liverpool, Liverpool John Moores University and Liverpool Heart and Chest Hospital, Liverpool, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03926375273a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210097829",
+        "institution_name": "\"Institute\" Energosetproject\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-396a1b3bfdf4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210101935",
+        "institution_name": "University of Miami Health System",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b76336eb7ccc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210104793",
+        "institution_name": "Second People Hospital of Hunan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\""
+        ],
+        "affiliation_examples": [
+          "Provincial Hospital in Bielsko-Biała, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62f75835ff22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210134732",
+        "institution_name": "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18d80ac8db09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210139692",
+        "institution_name": "\"VNIINM\" named after AA Bochvar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b38dfe5aed59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210153483",
+        "institution_name": "Centro RIcerche Plast-Optica",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "*CRP — Centro Ricerche Plast‐Optica, Via Jacopo Linussio, 1 ‐ 33020 Amaro (UD), Italy",
+          "§Materials Recycling Center of Excellence, Wroclaw University of Technology, Ul. Gdanska 7/9, 50‐344 Wroclaw, Poland",
+          "†The Computer Aided Systems Laboratory, University of Trieste, Piazzale Europa 1 ‐ 134127 Trieste Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9ed811527c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210155269",
+        "institution_name": "Vasyl Stefanyk Carpathian National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Jagiellonian University, ul. Gronostajowa 2, Kraków, 30-387, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30d9d5758087",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210157065",
+        "institution_name": "Sylvester Comprehensive Cancer Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f80f79ef2e48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210158820",
+        "institution_name": "'s Heeren Loo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3513285c66df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4387152622",
+        "institution_name": "(ISC)²",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c51dec1d80d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405258723",
+        "institution_name": "Institut de Recherche en Gestion des Organisations",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\""
+        ],
+        "affiliation_examples": [
+          "Independent Researcher, 41-920 Bytom, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22a116119264",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4405261703",
+        "institution_name": "Finnish Society for Science Fiction and Fantasy Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Poland\"",
+          "author country PL"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-025adf92c3b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 143,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-716a89f9bdbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I181391015",
+        "institution_name": "Universidade Estadual de Campinas (UNICAMP)",
+        "works": 118,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bea076cd24c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 43,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48294d12dce5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1290523313",
+        "institution_name": "Magyar Agrár- és Élettudományi Egyetem",
+        "works": 34,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07ee5ac18eb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I33501960",
+        "institution_name": "Universidade Federal de Santa Maria",
+        "works": 30,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d72224b7b874",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I91123046",
+        "institution_name": "University of Latvia",
+        "works": 24,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ee4abdd5307",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I155660961",
+        "institution_name": "University of Turku",
+        "works": 22,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90c14c8579a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I159650629",
+        "institution_name": "University of Sassari",
+        "works": 22,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec5290a659cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210119855",
+        "institution_name": "Latvian Institute of Aquatic Ecology",
+        "works": 17,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e66012a6d8e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I169248161",
+        "institution_name": "Universidade Federal de Pelotas",
+        "works": 13,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f58d2174abcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I1331168281",
+        "institution_name": "Ludovika University of Public Service",
+        "works": 1,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71a9d8fc8a38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210111119",
+        "institution_name": "National Research Institute",
+        "works": 1,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94826bde071a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Poland?",
+      "evidence": {
+        "institution_id": "I4210158556",
+        "institution_name": "National Veterinary Research Institute",
+        "works": 1,
+        "signals": [
+          "author country PL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91ae34d45f16",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210124661",
+        "institution_name": "Institute of Nature Conservation",
+        "works": 34
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd1c48c556f9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W10799704",
+        "title": "[Determination of the overall migration of chemicals from the plastic packaging into the aqueous models of food using the EU methods].",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7deb717f5b35",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2396951340",
+        "title": "[Examination of plastic food-packaging materials].",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38d42b5739c6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2734353879",
+        "title": "Isolation and characterization of Arctic microorganisms decomposing bioplastics",
+        "language": "ca"
+      },
+      "current_value": "language ca",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2e161e8a39b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2901886676",
+        "title": "Research on the impact of oxobio- and biodegradable plastics on the environment",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48128e39f30f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2950285371",
+        "title": "Możliwości usuwania mikroplastiku w procesie oczyszczania ścieków",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68d125cbecf9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3092404571",
+        "title": "A new occupational and environmental hazard – nanoplastic",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7756d75ed2a1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3115270602",
+        "title": "Humanistic Environmental Governance : a Novel Paradigm for Addressing Plastic Reduction",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af985698817b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4210507815",
+        "title": "Dynamic panel model in bioeconomy modeling",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a6213c6a6dc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4283730409",
+        "title": "Andrzej Bobkowski and Józef Czapski",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0e663aaddc4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4308813919",
+        "title": "Effects of microplastic-contaminated foods on the digestive system",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a00ef694db4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4377081972",
+        "title": "РОЗДІЛ 1. КОМПОЗИЦІЙНІ МАТЕРІАЛИ НА ОСНОВІ ПОЛІМЕРІВ (МАТЕРІАЛИ, ТЕХНОЛОГІЇ, ОБЛАДНАННЯ, ВИРОБИ)",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9e3c66636ea",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392760821",
+        "title": "The exposure routes of micro- and nanoplastics and their potential toxic effects on human health",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5c2be67bbbd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404381825",
+        "title": "Our life with plastic, a review of plastic product abuse in the age of consumerism",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2cea5d3b124a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409511343",
+        "title": "Zanieczyszczenie gleb mikroplastikami i jego skutki dla roślin",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf3282c69b45",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W50468102",
+        "title": "[Studies on primary aromatic amines (PAAs) migration from multi-layer plastic food packaging by HPLC method].",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54f530e41f19",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117543823",
+        "title": "Microplastics in Polish freshwater ecosystems: Current state of knowledge and research gaps",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c5172fe4e0d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7129034131",
+        "title": "Dataset on lab experiments with macroplastic in veg channel at IHE PAS",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17424f999d26",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7134037323",
+        "title": "Life cycle assessment of an experimental extensive green roof – a case study",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f8b8b0fa67c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7157527076",
+        "title": "Structural and functional changes in human erythrocyte membranes and model albumin protein exposed to polystyrene nanoparticles of various diameters (in vitro)",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3aa4f5f2d699",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215837270",
+        "title": "Microplastic and mesoplastic in selected waters flowing in the Kraków agglomeration",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4830910943f3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216352573",
+        "title": "A review of methods for identification of microplastics in municipal wastewater",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d5689f61307",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216455019",
+        "title": "Removal of microplastics from water and wastewater",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f3d2de48521",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216581818",
+        "title": "The occurrence of microplastics in fresh surface waters",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7e15fc25d83",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W968326199",
+        "title": "BIOFILTERS IN WASTEWATER TREATMENT AFTER RECYCLED PLASTIC MATERIALS",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

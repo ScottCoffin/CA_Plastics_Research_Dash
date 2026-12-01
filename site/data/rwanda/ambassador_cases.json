@@ -1,0 +1,345 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:19:45Z",
+  "region": "rwanda",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d4aa53ffab5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Rwanda\""
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Bioresources Engineering, Nnamdi Azikiwe University, Awka, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a98b30576106",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I181631907",
+        "institution_name": "University of Ibadan",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Faculty of Engineering and Technology, Institute of Applied Sciences (INES Ruhengeri), Ruhengeri, P.O. Box 155, Rwanda",
+          "Department of Civil Engineering, University of Ibadan, Ibadan, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a04c282f8f01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I207227095",
+        "institution_name": "Nnamdi Azikiwe University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Rwanda\""
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Bioresources Engineering, Faculty of Engineering, Nnamdi Azikiwe University, Awka, Nigeria",
+          "Department of Agricultural and Bioresources Engineering, Nnamdi Azikiwe University, Awka, Nigeria",
+          "Department of Agriculture, Faculty of Agriculture, Environmental Science and Renewable Energy, University of Technology and Arts of Byumba, Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e447f6e0a477",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I4388482657",
+        "institution_name": "Shenzhen MSU-BIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Rwanda\""
+        ],
+        "affiliation_examples": [
+          "Center for Earth and Natural Resource Sciences, Kigali, Rwanda",
+          "Faculty of Biology, Shenzhen MSU-BIT University, Shenzhen, 518172, China",
+          "Faculty of Biology, Shenzhen MSU-BIT University, Shenzhen, Guangdong Province, P.R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-406426b33389",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I125839683",
+        "institution_name": "Beijing Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Cluster Science of Ministry of Education, Beijing Key Laboratory of Photoelectronic/Electrophotonic Conversion Materials, School of Chemistry",
+          "School of Education, College of Education, University of Rwanda, Rwamagana, P.O. Box 55, Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f516faa5874c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I1320745970",
+        "institution_name": "Food and Agriculture Organization of the United Nations",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\""
+        ],
+        "affiliation_examples": [
+          "Food and Agriculture Organization of the United Nations (FAO)–Rwanda,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4ef5046a36b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I152031979",
+        "institution_name": "Nanjing Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\""
+        ],
+        "affiliation_examples": [
+          "Department of Agriculture , Faculty of Agriculture , Environmental Management and Renewable Energy , University of Technology and Arts of Byumba , Byumba , Rwan",
+          "School of Geography , Nanjing Normal University , Nanjing 210023 , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce4620303fe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "School of Tourism and Hospitality, University of Johannesburg, Johannesburg, South Africa",
+          "School of Wildlife Conservation, African Leadership University, Kigali, Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b0f882d1880",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I3129482412",
+        "institution_name": "Kabale University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "Department of International Development Studies, University of Lay Adventists of Kigali (UNILAK), Kigali, Rwanda;Department of Environmental Management and Rene"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d29771a3479d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I74973139",
+        "institution_name": "Carnegie Mellon University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "AfriqAir, Rwanda and Carnegie Mellon University, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e71e2cc2b5b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I904009604",
+        "institution_name": "Olusegun Agagu University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Science Olusegun Agagu University of Science and Technology Okitipupa Ondo State Nigeria",
+          "Faculty of Environmental Studies Lay University of Adventist Kigali Rwamagana Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8888cebe611",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Rwanda\"",
+          "author country RW"
+        ],
+        "affiliation_examples": [
+          "Soil Physics and Land Management group, Wageningen University, Wageningen, The Netherlands",
+          "University of Rwanda, Kigali, Rwanda"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d01edcef0ee6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I177436651",
+        "institution_name": "Mahatma Gandhi University",
+        "works": 1,
+        "signals": [
+          "author country RW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b38f9c673327",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Rwanda?",
+      "evidence": {
+        "institution_id": "I4405260745",
+        "institution_name": "Mahatma Gandhi University",
+        "works": 1,
+        "signals": [
+          "author country RW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "sweden",
+  "name": "Sweden",
+  "iso": "SE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1379,
+    "first_year": 1961,
+    "last_complete_year": 2025,
+    "works_with_pmid": 483
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 36,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 73,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 64,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 100,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 99,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 116,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 126,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 168,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 216,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 200,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 654
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 89
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 59
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 37
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 31
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 20
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 18
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 17
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 17
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 15
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I881427289",
+      "name": "University of Gothenburg",
+      "ror": "https://ror.org/01tm6cn81",
+      "type": "education",
+      "works": 221
+    },
+    {
+      "id": "I86987016",
+      "name": "KTH Royal Institute of Technology",
+      "ror": "https://ror.org/026vcq606",
+      "type": "education",
+      "works": 215
+    },
+    {
+      "id": "I187531555",
+      "name": "Lund University",
+      "ror": "https://ror.org/012a77v79",
+      "type": "education",
+      "works": 183
+    },
+    {
+      "id": "I161593684",
+      "name": "Stockholm University",
+      "ror": "https://ror.org/05f0yaq80",
+      "type": "education",
+      "works": 140
+    },
+    {
+      "id": "I66862912",
+      "name": "Chalmers University of Technology",
+      "ror": "https://ror.org/040wg7k59",
+      "type": "education",
+      "works": 134
+    },
+    {
+      "id": "I298625061",
+      "name": "Swedish University of Agricultural Sciences",
+      "ror": "https://ror.org/02yy8x990",
+      "type": "education",
+      "works": 103
+    },
+    {
+      "id": "I4210114607",
+      "name": "IVL Swedish Environmental Research Institute",
+      "ror": "https://ror.org/020r6p262",
+      "type": "nonprofit",
+      "works": 68
+    },
+    {
+      "id": "I190632392",
+      "name": "Luleå University of Technology",
+      "ror": "https://ror.org/016st3p78",
+      "type": "education",
+      "works": 65
+    },
+    {
+      "id": "I123387679",
+      "name": "Uppsala University",
+      "ror": "https://ror.org/048a87296",
+      "type": "education",
+      "works": 56
+    },
+    {
+      "id": "I90267481",
+      "name": "Umeå University",
+      "ror": "https://ror.org/05kb8h459",
+      "type": "education",
+      "works": 55
+    },
+    {
+      "id": "I26437253",
+      "name": "Örebro University",
+      "ror": "https://ror.org/05kytsw45",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I2800664555",
+      "name": "RISE Research Institutes of Sweden",
+      "ror": "https://ror.org/03nnxqz81",
+      "type": "other",
+      "works": 43
+    },
+    {
+      "id": "I139559945",
+      "name": "World Maritime University",
+      "ror": "https://ror.org/00v542r37",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I102134673",
+      "name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I28166907",
+      "name": "Karolinska Institutet",
+      "ror": "https://ror.org/056d84691",
+      "type": "education",
+      "works": 35
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5036856574",
+      "name": "Bethanie Carney Almroth",
+      "works": 74
+    },
+    {
+      "id": "A5023825214",
+      "name": "Minna Hakkarainen",
+      "works": 33
+    },
+    {
+      "id": "A5086811552",
+      "name": "Martin Hassellöv",
+      "works": 26
+    },
+    {
+      "id": "A5010403363",
+      "name": "Elena Gorokhova",
+      "works": 21
+    },
+    {
+      "id": "A5024132556",
+      "name": "Tommy Cedervall",
+      "works": 18
+    },
+    {
+      "id": "A5029565428",
+      "name": "Kerstin Magnusson",
+      "works": 18
+    },
+    {
+      "id": "A5082877588",
+      "name": "Mikael Stefan Hedenqvist",
+      "works": 18
+    },
+    {
+      "id": "A5102912945",
+      "name": "Karin Mattsson",
+      "works": 18
+    },
+    {
+      "id": "A5015936914",
+      "name": "Steffen  H. Keiter",
+      "works": 17
+    },
+    {
+      "id": "A5032122185",
+      "name": "Matthew MacLeod",
+      "works": 17
+    },
+    {
+      "id": "A5002052573",
+      "name": "Sigbritt Karlsson",
+      "works": 16
+    },
+    {
+      "id": "A5009619505",
+      "name": "Maria Granberg",
+      "works": 16
+    },
+    {
+      "id": "A5026543300",
+      "name": "Mikael T. Ekvall",
+      "works": 16
+    },
+    {
+      "id": "A5037479620",
+      "name": "Thomas Backhaus",
+      "works": 16
+    },
+    {
+      "id": "A5055510669",
+      "name": "Martyn Norman Futter",
+      "works": 16
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 167
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 139
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 133
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 133
+    },
+    {
+      "iso": "DK",
+      "name": "Denmark",
+      "works": 113
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 105
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 105
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 102
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 93
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 82
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Sweden.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Sweden.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Sweden.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Sweden.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Sweden beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Sweden.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sweden can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

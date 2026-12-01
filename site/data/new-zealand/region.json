@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "iso": "NZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 592,
+    "first_year": 1963,
+    "last_complete_year": 2025,
+    "works_with_pmid": 206
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 47,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 56,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 64,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 66,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 75,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 89,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 69,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 331
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 26
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 9
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 8
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 8
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 8
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 8
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 7
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 7
+    },
+    {
+      "id": "T10060",
+      "name": "Smoking Behavior and Cessation",
+      "count": 6
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I154130895",
+      "name": "University of Auckland",
+      "ror": "https://ror.org/03b94tp07",
+      "type": "education",
+      "works": 181
+    },
+    {
+      "id": "I185492890",
+      "name": "University of Canterbury",
+      "ror": "https://ror.org/03y7q9t39",
+      "type": "education",
+      "works": 104
+    },
+    {
+      "id": "I80281795",
+      "name": "University of Otago",
+      "ror": "https://ror.org/01jmxt844",
+      "type": "education",
+      "works": 69
+    },
+    {
+      "id": "I51158804",
+      "name": "Massey University",
+      "ror": "https://ror.org/052czxv31",
+      "type": "education",
+      "works": 49
+    },
+    {
+      "id": "I41156924",
+      "name": "Victoria University of Wellington",
+      "ror": "https://ror.org/0040r6f76",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I52179390",
+      "name": "University of Waikato",
+      "ror": "https://ror.org/013fsnh78",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I154136665",
+      "name": "Scion",
+      "ror": "https://ror.org/048r72142",
+      "type": "facility",
+      "works": 33
+    },
+    {
+      "id": "I39854758",
+      "name": "Auckland University of Technology",
+      "ror": "https://ror.org/01zvqw119",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I4210132331",
+      "name": "New Zealand Institute for Public Health and Forensic Science",
+      "ror": "https://ror.org/0405trq15",
+      "type": "facility",
+      "works": 29
+    },
+    {
+      "id": "I62912653",
+      "name": "Cawthron Institute",
+      "ror": "https://ror.org/03sffqe64",
+      "type": "nonprofit",
+      "works": 24
+    },
+    {
+      "id": "I1320288732",
+      "name": "Plant & Food Research",
+      "ror": "https://ror.org/02bchch95",
+      "type": "facility",
+      "works": 22
+    },
+    {
+      "id": "I11886867",
+      "name": "GNS Science",
+      "ror": "https://ror.org/03vaqfv64",
+      "type": "facility",
+      "works": 20
+    },
+    {
+      "id": "I184746854",
+      "name": "Lincoln University",
+      "ror": "https://ror.org/04ps1r162",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I45935490",
+      "name": "National Institute of Water and Atmospheric Research",
+      "ror": "https://ror.org/04hxcaz34",
+      "type": "facility",
+      "works": 13
+    },
+    {
+      "id": "I99121787",
+      "name": "MacDiarmid Institute for Advanced Materials and Nanotechnology",
+      "ror": "https://ror.org/04gjfdj81",
+      "type": "facility",
+      "works": 13
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5065070834",
+      "name": "Sally Gaw",
+      "works": 28
+    },
+    {
+      "id": "A5041174407",
+      "name": "Olga Pantos",
+      "works": 22
+    },
+    {
+      "id": "A5083510400",
+      "name": "Laura E. Revell",
+      "works": 22
+    },
+    {
+      "id": "A5085463461",
+      "name": "Weiwen Qiu",
+      "works": 20
+    },
+    {
+      "id": "A5030542679",
+      "name": "Trisia Angela Farrelly",
+      "works": 19
+    },
+    {
+      "id": "A5062336642",
+      "name": "Gavin Lear",
+      "works": 16
+    },
+    {
+      "id": "A5025275857",
+      "name": "Simon F. Thrush",
+      "works": 15
+    },
+    {
+      "id": "A5033118920",
+      "name": "Ajit Kumar Sarmah",
+      "works": 15
+    },
+    {
+      "id": "A5006887926",
+      "name": "Karin Kvale",
+      "works": 14
+    },
+    {
+      "id": "A5050474967",
+      "name": "James H. Bridson",
+      "works": 14
+    },
+    {
+      "id": "A5016425246",
+      "name": "Helena Ruffell",
+      "works": 12
+    },
+    {
+      "id": "A5001590457",
+      "name": "Louis A. Tremblay",
+      "works": 11
+    },
+    {
+      "id": "A5044327694",
+      "name": "Robert Abbel",
+      "works": 11
+    },
+    {
+      "id": "A5078717654",
+      "name": "Bridie J. M. Allan",
+      "works": 11
+    },
+    {
+      "id": "A5083465171",
+      "name": "Lokesh P. Padhye",
+      "works": 11
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 108
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 80
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 79
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 71
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 44
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 36
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 30
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 28
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 26
+    },
+    {
+      "iso": "CH",
+      "name": "Switzerland",
+      "works": 21
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in New Zealand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in New Zealand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in New Zealand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in New Zealand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from New Zealand beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in New Zealand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Zealand can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

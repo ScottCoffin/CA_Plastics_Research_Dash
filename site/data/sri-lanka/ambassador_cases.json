@@ -1,0 +1,1027 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:52:37Z",
+  "region": "sri-lanka",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 41,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 41,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-99348b833bbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc233e062b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39566ecf2dcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I2801979204",
+        "institution_name": "Geological Survey of Denmark and Greenland",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, Sri Lanka; Department of Geochemistry, Geologica",
+          "Ecosphere Resilience Research Center, University of Sri Jayewardenepura, Nugegoda, Sri Lanka / Department of Geochemistry, Geological Survey of Denmark and Gree"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93eb371c8cb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, Faculty of Agriculture, University of Peradeniya, 20400, Sri Lanka",
+          "Department of Soil Science, Faculty of Agriculture, University of Peradeniya, 20400, Sri Lanka; Korea Biochar Research Centre, APRU Sustainable Waste Management",
+          "Korea Biochar Research Center APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering Korea University Seoul So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9b013b5141a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, 81110 Matara, Southern Province, Sri Lanka",
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,",
+          "Guangdong Remote Sensing Center for Marine Ecology and Environment, Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangzhou, 511458,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9bd6e27e813",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"SRI LANKA\"",
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Bangor University, School of Biological Sciences",
+          "School of Environmental & Natural Sciences, Bangor University, Bangor, Gwynedd LL57 2UW UK",
+          "School of Environmental & Natural Sciences, Bangor University, Bangor, UK; Sri Lanka Institute of Nanotechnology, Homogama, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59186526b1e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Faculty of Applied Sciences, Sabaragamuwa University of Sri Lanka, Belihuloya 70140, Sri Lanka",
+          "Global Centre for Environmental Remediation (GCER), Advanced Technology Centre, Faculty of Science, The University of Newcastle, Callaghan, NSW 2308, Australia",
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fd47c9c850c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210103685",
+        "institution_name": "South China Sea Institute Of Oceanology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, 81110 Matara, Southern Province, Sri Lanka",
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, Matara, 81100, Sri Lanka; University of Chine",
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da968c914ef5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I67415387",
+        "institution_name": "Lancaster University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Centre, Faculty of Applied Sciences, University of Sri Jayewardenepura, Sri Lanka",
+          "Lancaster Environment Centre, Lancaster University 2 , Lancaster LA1 4YQ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfd98892e164",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, 81110 Matara, Southern Province, Sri Lanka",
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, Matara, 81100, Sri Lanka; University of Chine",
+          "Key Laboratory of Breeding Biotechnology and Sustainable Aquaculture (CAS), Key Laboratory of Tropical Marine Bio-resources and Ecology, Guangdong Provincial Ke"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a25873c1aa2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I72253084",
+        "institution_name": "Saitama University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Manufacturing Engineering, Faculty of Engineering, University of Ruhuna, Hapugala, Galle 80000, Sri Lanka",
+          "Department of Mechanical and Manufacturing Engineering, Faculty of Engineering, University of Ruhuna, Hapugala, Galle, 80000, Sri Lanka",
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-okubo, Sakura-ku, Saitama-shi, Saitama 338-8570, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ac1308f2799",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Aquaculture and Aquatic Resources Management, School of Environment, Resources and Development, Asian Institute of Technology, P.O. Box 4, Klongluang, Pathumtha",
+          "Department of Animal Science, Faculty of Animal Science and Export Agriculture, Uva Wellassa University, Passara Road, Badulla, Sri Lanka",
+          "Department of Animal Science, Faculty of Animal Science and Export Agriculture, Uva Wellassa University, Passara Road, Badulla, Sri Lanka; Aquaculture and Aquat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0057ed88b0c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology and Environmental Management Faculty of Science University of Kelaniya Colombo Sri Lanka",
+          "Faculty of Engineering, University of Peradeniya, Peradeniya 20400, Sri Lanka",
+          "School of Engineering RMIT University Melbourne VIC Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e58c4fc6893e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I1292875679",
+        "institution_name": "Commonwealth Scientific and Industrial Research Organisation",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "CSIRO , Waite Campus , Urrbrae , Australia",
+          "Department of Soil Science , Faculty of Agriculture , University of Peradeniya , Peradeniya , Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a75da53cf892",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4391768091",
+        "institution_name": "State Key Laboratory of Tropical Oceanography",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,",
+          "Guangdong Remote Sensing Center for Marine Ecology and Environment, Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangzhou, 511458,",
+          "Sabaragamuwa University of Sri Lanka, P.O. Box 02, Belihuloya, 70140, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d5062784271",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, The University of Queensland, St. Lucia, Queensland, 4072, Australia",
+          "Small Cat Advocacy and Research, 381/14, Spring Hills Estate, Bowalawatta, Kandy, 20024, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b2f2a139d83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Alliance for Aquatic Research and Conservation (AARC), Wadduwa 12560, Sri Lanka",
+          "Department of Biology, Faculty of Sciences, Ghent University, 9000 Ghent, Belgium",
+          "National Aquatic Resources Research and Development Agency, Crow Island, Colombo 01500, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f6af95d0d2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210105365",
+        "institution_name": "Qujing Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Center for Yunnan Plateau Biological Resources Protection and Utilization, Yunnan Engineering Research Center of Fruit Wine, College of Biological Resource and",
+          "Department of Botany, Faculty of Applied Sciences, University of Sri Jayewardenepura, Gangodawila, Nugegoda 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-505f89af13c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering and Environmental Technology, Faculty of Agriculture, University of Ruhuna, 81110 Matara, Southern Province, Sri Lanka",
+          "Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing, 100085 China",
+          "University of Chinese Academy of Sciences, Beijing, 100049 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a560e757943",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4405252610",
+        "institution_name": "Oceans Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "Oceanswell, 9 Park Gardens, Colombo 00500, Sri Lanka",
+          "Oceanswell, 9 Park Gardens, Colombo 5 00500, Sri Lanka",
+          "The Oceans Institute, University of Western Australia, 35 Stirling Highway, Perth, WA 6009, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb9346de6b4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "School of Environment and Natural Resources, The Ohio State University, Columbus, OH, 43201, USA",
+          "Small Cat Advocacy and Research, 381/14, Spring Hills Estate, Bowalawatta, Kandy, 20024, Sri Lanka",
+          "Small Cat Advocacy and Research, 381/14, Spring Hills Estate, Bowalawatta, Kandy, 20024, Sri Lanka; School of Environment and Natural Resources, The Ohio State"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0243d58ced1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Science, Faculty of Animal Science & Export Agriculture, Uva Wellassa University, Passara Road, Badulla 90 000, Sri Lanka",
+          "Department of Animal Science, Faculty of Animal Science and Export Agriculture, Uva Wellassa University, Passara road Badulla, Badulla 90000, Sri Lanka",
+          "Department of Aquatic Bioscience, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f03fe97884a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Faculty of Science, University of Jaffna, Sri Lanka",
+          "Department of the Built Environment, Aalborg University, Denmark",
+          "National Institute of Aquatic Resource, Technical University of Denmark, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-912adff2366e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Faculty of Science, University of Jaffna, Sri Lanka",
+          "Department of the Built Environment, Aalborg University, Denmark",
+          "National Institute of Aquatic Resource, Technical University of Denmark, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdc5f91d993a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I125839683",
+        "institution_name": "Beijing Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Beijing Institute of Technology, Beijing, China",
+          "University of Sri Jayewardenepura, Nugegoda, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2faaca533cbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I1332460256",
+        "institution_name": "Wildlife Conservation Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "Wildlife Conservation Society-Galle , Biodiversity Research & Education Center , Hiyare Reservoir , Galle ( 80000) , Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37f3f6703331",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I189210763",
+        "institution_name": "Yunnan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, University of Colombo, 00300 Sri Lanka",
+          "Yunnan International Cooperative Center of Plateau Lake Ecological Restoration and Watershed Management & Yunnan Think Tank of Ecological Civilization, Kunming,",
+          "Yunnan Key Laboratory for Plateau Mountain Ecology and Restoration of Degraded Environments, School of Ecology and Environmental Sciences, Yunnan University, Ku"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a58694a7a5f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I197867492",
+        "institution_name": "Korea Maritime and Ocean University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "Department of Coastal and Marine Resources Management, Faculty of Engineering and Management, Ocean University of Sri Lanka, Colombo, Sri Lanka, and Division of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b4143e06676",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I2799351866",
+        "institution_name": "Government of India",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Coastal Research, Ministry of Earth Sciences, Government of India, Chennai",
+          "South Asian Seas Programme, South Asian Co-operative Environment Programme, Colombo, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6310545ecb04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I2801380234",
+        "institution_name": "University of South-Eastern Norway",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Materials & Mechanical Technology, Faculty of Technology, University of Sri Jayewardenepura, Homagama, 10200, Sri Lanka",
+          "Department of Process, Energy and Environmental Technology, Faculty of Technology, Natural Sciences and Maritime Sciences, University of South-Eastern Norway, P",
+          "Faculty of Graduate Studies, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37037edc9a51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I2802802402",
+        "institution_name": "Queen Alexandra Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"SRI LANKA\"",
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacology, Faculty of Medicine, University of Colombo, PO Box 271, Kinsey Road, Colombo 8, Sri Lanka",
+          "Department of Research & Innovation, Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth PO6 3LY, United Ki",
+          "Pharmacology , University of Colombo Faculty of Medicine, PO BOX 271, Kinsey Rd, Colombo 08, Colombo, 00800, SRI LANKA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9d7adcb604e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210090003",
+        "institution_name": "Portsmouth Hospitals NHS Trust",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"SRI LANKA\"",
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacology, Faculty of Medicine, University of Colombo, PO Box 271, Kinsey Road, Colombo 8, Sri Lanka",
+          "Department of Research & Innovation, Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth PO6 3LY, United Ki",
+          "Pharmacology , University of Colombo Faculty of Medicine, PO BOX 271, Kinsey Rd, Colombo 08, Colombo, 00800, SRI LANKA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7c35beb6cc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210100914",
+        "institution_name": "Ministry of Earth Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Coastal Research, Ministry of Earth Sciences, Government of India, Chennai",
+          "South Asian Seas Programme, South Asian Co-operative Environment Programme, Colombo, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10d39df80abe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210100923",
+        "institution_name": "Munster Technological University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Sri Lanka Institute of Information Technology, Sri Lanka",
+          "Department of Civil Engineering, Sri Lanka Institute of Information Technology, Sri Lanka; Department of Process, Energy and Transport Engineering, Munster Tech",
+          "Department of Process, Energy and Transport Engineering, Munster Technological University, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d867acfe1e4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210106122",
+        "institution_name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,",
+          "Guangdong Remote Sensing Center for Marine Ecology and Environment, Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangzhou, 511458,",
+          "Sabaragamuwa University of Sri Lanka, P.O. Box 02, Belihuloya, 70140, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5ff8ce884d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210117185",
+        "institution_name": "National Centre for Coastal Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Coastal Research, Ministry of Earth Sciences, Government of India, Chennai",
+          "South Asian Seas Programme, South Asian Co-operative Environment Programme, Colombo, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f4d39a52da3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210150056",
+        "institution_name": "Westsächsische Hochschule Zwickau",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka",
+          "Fakultät Physikalische Technik/ Informatik, University of Applied Sciences, Westsächsische Hochschule Zwickau, 08056, Zwickau, Germany",
+          "University of Sri Jayewardenepura, Nugegoda, 10250"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bac49734fa0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\""
+        ],
+        "affiliation_examples": [
+          "International Union for Conservation of Nature (IUCN), Sri Lanka Country Office, Battaramulla"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f7fe8f2f9c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I42934936",
+        "institution_name": "Dublin City University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile and Apparel Engineering, University of Moratuwa, Katubedda, Moratuwa, 10400, Sri Lanka",
+          "School of Electronic Engineering, Dublin City University, Collins Ave Ext, Whitehall, Dublin, 9, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d75f761c550f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I78037679",
+        "institution_name": "UiT The Arctic University of Norway",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Limnology and Water Technology, Faculty of Fisheries and Marine Sciences & Technology, University of Ruhuna, Matara, Sri Lanka",
+          "UiT The Arctic University of Norway, Postbox 6050 Stakkevollan, Tromsø, 9037, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fd580eb1ac7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sri Lanka?",
+      "evidence": {
+        "institution_id": "I992397",
+        "institution_name": "University of Borås",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sri Lanka\"",
+          "author country LK"
+        ],
+        "affiliation_examples": [
+          "Department of Textile and Apparel Engineering, University of Moratuwa, Katubedda, Moratuwa, 10400, Sri Lanka",
+          "Swedish School of Textiles, University of Borås, 501 90, Borås, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

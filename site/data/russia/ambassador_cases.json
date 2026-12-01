@@ -1,0 +1,3411 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:17:47Z",
+  "region": "russia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 99,
+    "institution_type": 0,
+    "local_language_relevance": 68,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 99,
+    "institution_type": 0,
+    "local_language_relevance": 68,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d3eac06fad34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 1195,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France",
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France; Vorozhtsov Novosibirsk Institute of Organic Chemistry Office 312, 9 Prospect Academic",
+          "Aix Marseille Univ, CNRS, ICR, case 551, 13397 Marseille cedex 20, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73d6960acf75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 493,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Instituto de Catálisis y Petroleoquímica, Consejo Superior de Investigaciones Científicas, Marie Curie 2, 28049 Madrid, Spain",
+          "Research School of Chemistry & Applied Biomedical Sciences, National Research Tomsk Polytechnic University, Lenin Av. 30, 634050 Tomsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df93d438f0ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I211433327",
+        "institution_name": "Ministry of Natural Resources",
+        "works": 370,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Safety, and Product Quality Management, Peoples’ Friendship University of Russia, Miklukho-Maklaya Str. 6, 117198 Moscow, Russia",
+          "Qingdao Key Laboratory of Ecological Protection and Restoration, Ministry of Natural Resources Key Laboratory of Ecological Prewarning, Protection and Restorati"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d014ada1efec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 355,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Safety, and Product Quality Management, Peoples’ Friendship University of Russia, Miklukho-Maklaya Str. 6, 117198 Moscow, Russia",
+          "Qingdao Key Laboratory of Ecological Protection and Restoration, Ministry of Natural Resources Key Laboratory of Ecological Prewarning, Protection and Restorati"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-408f1293a8a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 272,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Engineering, People's Friendship University of Russia, Moscow, Russia",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, Chinese Research Academy of Environmental Sciences, Beijing, 100012, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73ae9d032005",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 226,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          ", Physical, Moscow, Russian Federation",
+          "Il’ichov Pacific Oceanological Institute, Far-East Branch of the Russian Academy of Sciences, Vladivostok 690041, Russia",
+          "Norwegian Institute for Water Research (NIVA), Gaustadalléen 21, 0349 Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489c04a2ba9d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 195,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
+          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
+          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f280ce130cae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 189,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics Imperial College London London UK",
+          "Department of Mathematics, Imperial College London, Huxley Building, 180 Queen's Gate, London SW7 2AZ, UK",
+          "Institute of Numerical Mathematics Russian Academy of Sciences Moscow Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce13b88f2042",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 141,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemistry, Saratov State University, 410012 Saratov, Russia",
+          "Institute of Inorganic Chemistry, University of Vienna, 1090 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4eea735248d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 141,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Agro-Technological Institute, RUDN University, Miklukho-Maklaya 6, Moscow, 117198, Russia",
+          "Department of Soil Ecology, UFZ-Helmholtz Centre for Environmental Research, Theodor-Lieser-Str. 4, 06120, Halle (Saale), Germany",
+          "RUDN University, 6 Miklukho-Maklaya St, Moscow, 117198, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fda728aceea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 126,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France",
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France; Vorozhtsov Novosibirsk Institute of Organic Chemistry Office 312, 9 Prospect Academic",
+          "Aix Marseille Univ, CNRS, ICR, case 551, 13397 Marseille cedex 20, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52927bd60382",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 119,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Academy of Biology and Medicine, Southern Federal University, Rostov-on-Don, Russia",
+          "Centre for Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Rajpura, Punjab, 140417, India",
+          "School of Bioengineering and Bioscience, Lovely Professional University, Phagwara, Punjab 144411, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7830bd19101f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 109,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering Science, University of Oxford, Oxford, UK",
+          "Skoltech Institute of Science and Technology, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3a111311144",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 101,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Earth Cryosphere Institute, Tyumen Scientific Center, SB, RAS, Tyumen, Russia",
+          "Energy Cluster, School of Advanced Engineering, UPES, Dehradun, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb314d035efa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 98,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, the Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+          "Southern Federal University, Rostov-on-Don, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f3481516a59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 86,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Lomonosov Moscow State University Marine Research Center, Moscow, Russia",
+          "Marine Research Centre, The Lomonosov Moscow State University, Moscow, Russia",
+          "School of GeoSciences, The University of Edinburgh, Edinburgh, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0a4318b4ca2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I145847075",
+        "institution_name": "TU Wien",
+        "works": 85,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Applied Physics, Vienna University of Technology, Vienna, Austria",
+          "Tomsk Polytechnic University, Research School of Chemistry & Applied Biomedical Sciences, Tomsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3aff51c9988",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 85,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Physics and Technology, Ural Federal University, Yekaterinburg, 620002, Russia",
+          "Physics Department, Faculty of Science, Al-Azhar University, 71524, Assuit, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d79a6b03cf08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210086892",
+        "institution_name": "Education University of Hong Kong",
+        "works": 85,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Consortium on Health, Environment, Education, and Research (CHEER), Department of Science and Environmental Studies, The Education University of Hong Kong, Tai",
+          "Southern Federal University, Rostov-on-Don 344006, Russia",
+          "Southern Federal University, Rostov-on-Don 344006, Russia; Consortium on Health, Environment, Education, and Research (CHEER), Department of Science and Environ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62915258397d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I70349855",
+        "institution_name": "Vietnam Academy of Science and Technology",
+        "works": 85,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e7a98d7b921",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I51622183",
+        "institution_name": "Shaanxi University of Science and Technology",
+        "works": 78,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Photoactive Nanocomposite Materials , Saint-Petersburg State University, Ulyanovskaya Str. Peterhof, Saint-Petersburg 198504, Russia",
+          "School of Environmental Science and Engineering, Shaanxi University of Science and Technology, Xi'an 710021, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e245d5f591b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I5124864",
+        "institution_name": "École Polytechnique Fédérale de Lausanne",
+        "works": 74,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "A.F. Ioffe Institute, Politekhnicheskaja 26, 194021 St. Petersburg, Russia",
+          "IGA-DP, Ecole Polytechnique Fédérale de Lausanne, CH-1015 Lausanne, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da2dcfd2c4f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I119273862",
+        "institution_name": "Central South University of Forestry and Technology",
+        "works": 65,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "College of Life Science and Technology, Central South University of Forestry and Technology, Changsha 410004, China",
+          "College of Life Science and Technology, Central South University of Forestry and Technology, Changsha 410004, China; Department of Agricultural Soil Science, Un",
+          "Department of Agricultural Soil Science, University of Goettingen, 37077 Göttingen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0aba9e8b11a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 60,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institut fuer Technische Chemie, Gottfried Wilhelm Leibniz Universitaet Hannover, Hannover, Germany",
+          "Institute of Soil Science, Leibniz Universität Hannover, Herrenhäuser Str. 2, 30419, Hannover, Germany",
+          "Laboratory \"Photoactive Nanocomposite Materials\", Saint-Petersburg State University Peterhof, Saint-Petersburg, Russia, 198504"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba248cb460cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I60054993",
+        "institution_name": "Graphic Era University",
+        "works": 59,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Algal Research and Bioenergy Lab, Department of Food Science & Technology, Graphic Era (Deemed to Be University), Dehradun, Uttarakhand, 248002, India",
+          "Department of Environmental Safety and Product Quality Management, Institute of Environmental Engineering, Peoples' Friendship University of Russia (RUDN Univer",
+          "Department of Life Sciences, Graphic Era (Deemed to Be University), Dehradun, Uttarakhand, 248002, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d785b9a12a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 56,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Academy of Biology and Medicine Southern Federal University Rostov‐on‐Don Russia",
+          "Academy of Biology and Medicine, Southern Federal University, Rostov-on-Don, Russia",
+          "Centre for Research Impact and Outcome Chitkara University Institute of Engineering and Technology, Chitkara University Rajpura India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f80fcf605769",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I74656192",
+        "institution_name": "University of Göttingen",
+        "works": 52,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Agro‐Technological Institute RUDN University Moscow Russia",
+          "College of Life Science and Technology, Central South University of Forestry and Technology, Changsha 410004, China",
+          "College of Life Science and Technology, Central South University of Forestry and Technology, Changsha 410004, China; Department of Agricultural Soil Science, Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b16bdc057c25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4665924",
+        "institution_name": "University of Rostock",
+        "works": 50,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Chemical Department, Samara State Technical University, 443100 Samara, Russia",
+          "Department of Physical Chemistry and Department, Science and Technology of Life, Light and Matter, Universität Rostock, Dr-Lorenz-Weg 2, 18059 Rostock, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d94feaec6a6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I27483092",
+        "institution_name": "University of Perugia",
+        "works": 48,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural, Food and Environmental Sciences, University of Perugia, Italy; Laboratory of Soil Carbon and Microbial Ecology, Dokuchaev Soil Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46cc771beeb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I159247623",
+        "institution_name": "Mansoura University",
+        "works": 44,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Peoples’ Friendship University of Russia Named After Patrice Lumumba (RUDN), Moscow, Russian Federation",
+          "Structural Engineering Department, Mansoura University, Mansoura, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ce788769a23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I172574986",
+        "institution_name": "Kaunas University of Technology",
+        "works": 40,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science, South Ural State University, Lenin prospect 76, 454080 Chelyabinsk, Russia",
+          "Department of Production Engineering, Faculty of Mechanical Engineering and Design, Kaunas University of Technology, LT-51424 Kaunas, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35bad153e9b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I223822909",
+        "institution_name": "Heidelberg University",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Transfusion Medicine and Immunology, Institute for Innate Immunoscience (MI3), Medical Faculty Mannheim, Heidelberg University, Mannheim, Germany",
+          "Laboratory of Translational Cellular and Molecular Biomedicine, National Research Tomsk State University, Tomsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e370c209c91d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I65220239",
+        "institution_name": "Karpagam Academy of Higher Education",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Karpagam Academy of Higher Education, Coimbatore, 641021, India",
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg 620002, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1886ff995394",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I94509681",
+        "institution_name": "Technische Universität Braunschweig",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institut Werkstoffe, Technische Universität Braunschweig, Langer Kamp 8, D-38106 Braunschweig, Germany",
+          "Tula State University, Tula 300600, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1241dc0a9425",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I9086337",
+        "institution_name": "Taiyuan University of Technology",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Geoecology, Saint Petersburg Mining University, Saint Petersburg, 199106, Russia",
+          "Department of Water Supply and Drainage, Taiyuan University of Technology, Taiyuan 030024, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee4ee92c597c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I91203450",
+        "institution_name": "University of Haifa",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "N.N.Zubov State Oceanographic Institute, Roshydromet, Moscow, Russia",
+          "Shirshov Institute of Oceanology RAS, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ae5f366de1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Neuroscience, Functional Pharmacology, Uppsala University, Uppsala, Sweden",
+          "Institute of Translational Medicine and Biotechnology, I. M. Sechenov First Moscow State Medical University, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b931865b062",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
+          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
+          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a13ddfdf5c11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I142617266",
+        "institution_name": "University of Crete",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f884443d3679",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210085921",
+        "institution_name": "Instituto de Catálisis y Petroleoquímica",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Instituto de Catálisis y Petroleoquímica, Consejo Superior de Investigaciones Científicas, Marie Curie 2, 28049 Madrid, Spain",
+          "Research School of Chemistry & Applied Biomedical Sciences, National Research Tomsk Polytechnic University, Lenin Av. 30, 634050 Tomsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e97650fc44f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I904495901",
+        "institution_name": "Ruhr University Bochum",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Applied Laser Technologies, Ruhr University Bochum, Universitätsstr. 150, Bochum 44801, Germany",
+          "Institute of Chemistry, Saint Petersburg State University, Universitetskaya nab. 7/9, St. Petersburg 199034, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-afa6c12a4fa7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Chemistry, University of Kassel, 37213, Witzenhausen, Germany",
+          "Department of Environmental Chemistry, University of Kassel, 37213, Witzenhausen, Germany; Peoples Friendship University of Russia (RUDN University), 117198, Mo",
+          "Peoples Friendship University of Russia (RUDN University), 117198, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-647f9f07910a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I151727225",
+        "institution_name": "Harbin Engineering University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Qingdao Innovation and Development Center, Harbin Engineering University, Qingdao 266000, China",
+          "School of Physics and Engineering, ITMO University, St. Petersburg 197101, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48a812dfd3b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210141827",
+        "institution_name": "Universidad Ecotec",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09ad93b7dadf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Advanced Material Science, National University of Science and Technology MISIS, Moscow, Russia",
+          "Department of Chemistry, University of Ilorin, P.M.B 1515, Ilorin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0ba52b27610",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I1317774081",
+        "institution_name": "International Institute for Applied Systems Analysis",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Advancing Systems Analysis Program, International Institute for Applied Systems Analysis, Laxenburg, Austria",
+          "Faculty of Computational Mathematics and Cybernetics, Lomonosov Moscow State University, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4961c97d616c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210122847",
+        "institution_name": "Czech Academy of Sciences, Institute of Microbiology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Environmental Microbiology, Institute of Microbiology of the ASCR, Vídeňská 1083, 142 20 Prague 4, Czech Republic",
+          "Saint Petersburg State University , Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-198a78c79865",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210132551",
+        "institution_name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "A. O. Kovalevsky Institute of Biology of the Southern Seas Russian Academy of Sciences (IBSS), Sevastopol 299011, Russia",
+          "A.O. Kovalevsky Institute of Biology of the Southern Seas RAS, 2, Nakhimov Av., Sevastopol, Russia",
+          "A.O. Kovalevsky Institute of Biology of the Southern Seas of RAS, Sevastopol, 299011, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c5bfed1c7cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I81365321",
+        "institution_name": "Old Dominion University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Russia\""
+        ],
+        "affiliation_examples": [
+          "Old Dominion University , Norfolk , Virginia , USA",
+          "Russian of , Moscow , Russia, , .. .. of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b22bd79bdb45",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Ecological and Industrial Safety Bauman Moscow State Technical University Moscow Russia",
+          "Department of Mathematics and Natural Sciences Gulf University for Science and Technology (Mishref Campus) Mubarak Al-Abdullah Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac9557148dba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210091534",
+        "institution_name": "Institut de Chimie Radicalaire",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France",
+          "Aix Marseille Univ, CNRS, ICR, Case 551, 13397 Marseille Cedex 20, France; Vorozhtsov Novosibirsk Institute of Organic Chemistry Office 312, 9 Prospect Academic",
+          "Aix Marseille Univ, CNRS, ICR, case 551, 13397 Marseille cedex 20, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72b4da8af00a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I42775652",
+        "institution_name": "Link Campus University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "National Research University Higher School of Economics, Moscow, Russia",
+          "University of Rome “Link Campus University”, Rome, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7695c31776b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405253246",
+        "institution_name": "Joint Vietnam-Russia Tropical Science and Technology Research Center",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Coastal Branch of Joint Vietnam-Russia Tropical Science and Technology Research Center, Nha Trang 65000, Vietnam",
+          "Department of Biotechnology , Joint Vietnam -Russia Tropical Science and Technology Research Center , Nguyen Van Huyen Street , Hanoi , Vietnam",
+          "Department of Chemistry and Environment, Joint Vietnam-Russia Tropical Science and Technology Research Center, 63 Nguyen Van Huyen, Cau Giay, Hanoi 100000, Viet"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3ec4b1a9c00",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405259362",
+        "institution_name": "Islamic University of Najaf",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fd49f589f37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210126504",
+        "institution_name": "University of Al-Qadisiyah",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Peoples’ Friendship University of Russia Named After Patrice Lumumba (RUDN), Moscow, Russian Federation",
+          "Roads and Transport Engineering Department, University of Al-Qadisiyah, Ad Diwaniyah, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dccfede1f4b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I89466785",
+        "institution_name": "Minia University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Minia University, Faculty of Engineering, Department of Mechanical Power Engineering and Energy, 61111, Egypt",
+          "Saint-Petersburg State Polytechnic University, Department of Thermal Physics, Polytechnicheskaya 29, Saint-Petersburg 195251, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f72c25e371d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5dad2644a5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210117864",
+        "institution_name": "European Center for Nanostructured Polymers",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "European Center for Nanostructured Polymers (ECNP) 2 , 05100 Terni, Italy",
+          "European Center for Nanostructured Polymers (ECNP), 05100 Terni, Italy",
+          "European Center for Nanostructured Polymers (ECNP), Loc. Pentima Bassa, 21, Terni, 05100, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae6f9a0ae4f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4388482657",
+        "institution_name": "Shenzhen MSU-BIT University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "A.N. Severtsov Institute of Ecology and Evolution, Russian Academy of Sciences, Leninskiy Ave. 33, Moscow, 117071, Russia",
+          "Department of Chemistry, Lomonosov Moscow State University, 119234 Moscow, Russia",
+          "Department of Materials Sciences, Shenzhen MSU-BIT University, Shenzhen 518172, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c22e9515e7af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405269161",
+        "institution_name": "Circe Biotechnologie GmbH",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Circe Biotechnologie GmbH, Austria",
+          "Circe Biotechnologie GmbH, Vienna, Austria",
+          "Institute of Biochemistry and Physiology of Microorganisms (RAS), Pushchino, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b79b2481fb38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405277533",
+        "institution_name": "Viện Vật lý",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1196521e8f66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I25974101",
+        "institution_name": "University of Würzburg",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Bioinformatics, Würzburg University, Würzburg, Germany",
+          "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University, Saint Petersburg, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e681405f24bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210092312",
+        "institution_name": "Horia Hulubei National Institute for R and D in Physics and Nuclear Engineering",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear Physics, Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, Bucharest, Romania",
+          "Department of Nuclear Physics, Joint Institute for Nuclear Research, Dubna, Russia",
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a48a295900a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210099640",
+        "institution_name": "Marine Hydrophysical Institute",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "MHI - Marine Hydrophysical Institute (2, Kapitanskaya St.,Sevastopol, 99011, Ukraine - Ukraine)",
+          "Marine Hydrophysical Institute, Russian Academy of Sciences, Russia",
+          "Marine Hydrophysical Institute, Sevastopol, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a16bc701f1be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210140980",
+        "institution_name": "Institute of General and Physical Chemistry",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Biomedical Systems and Biotechnology, Peter the Great Saint-Petersburg Polytechnic University, Polytechnicheskaya Street 29, 195251 Saint-Petersbur",
+          "Institute of the General and Physical Chemistry, Studentski trg 12/V, P.O. Box 45, 11158 Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f07fa5e195ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4387153978",
+        "institution_name": "Medizinische Fakultät Mannheim",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Institute of Transfusion Medicine and Immunology, Institute for Innate Immunoscience (MI3), Medical Faculty Mannheim, Heidelberg University, Mannheim, Germany",
+          "Laboratory of Translational Cellular and Molecular Biomedicine, National Research Tomsk State University, Tomsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ae7f18ac1f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210136301",
+        "institution_name": "Institute for Nuclear Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Frank Laboratory of Neutron Physics, Joint Institute for Nuclear Research, 6 Joliot-Curie, 141980 Dubna, Russia",
+          "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering, 30 Reactorului Str., MG-6, Bucharest -Magurele, Romania",
+          "Institute for Nuclear Science and Technology, 179 Hoang Quoc Viet, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8fa09a93bb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210155048",
+        "institution_name": "Osong Medical Innovation Foundation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "National Research Tomsk State University, Tomsk, Russia",
+          "R&D Center, TiNiKo Co., Osong, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-142ebb01cfcb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I297557266",
+        "institution_name": "Vasil Levski National Military University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "National Military University, Veliko Tarnovo, Bulgaria,",
+          "National Research University \"Moscow Power Engineering Institute\", Moscow, Russia,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-576221fda230",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210117727",
+        "institution_name": "D. Serikbayev East Kazakhstan State Technical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Serikbaev East Kazakhstan Technical University, Ust-Kamenogorsk, Kazakhstan",
+          "St. Petersburg State Institute of Technology (Technical University), 198216, St. Petersburg, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94745c2f02f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210139342",
+        "institution_name": "Navoi State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Navoi state university, Uzbekistan",
+          "Tomsk state university, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7cacac583a17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210146314",
+        "institution_name": "Senckenberg Museum für Naturkunde Görlitz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Russia\"",
+          "author country RU"
+        ],
+        "affiliation_examples": [
+          "Senckenberg Museum of Natural History Görlitz, Görlitz, Germany",
+          "Severtsov Institute of Ecology and Evolution, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c48e48ebb31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I89207983",
+        "institution_name": "Donetsk National Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Russia\""
+        ],
+        "affiliation_examples": [
+          "M. Gorky Donetsk State Medical University, Donetsk, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06eb77bddc77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 278,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43ca2b45e034",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 204,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-384755dd2147",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I141649914",
+        "institution_name": "Nanchang University",
+        "works": 136,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96eb30edd9aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 60,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0f85e469287",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I9073902",
+        "institution_name": "University of Chemistry and Technology, Prague",
+        "works": 58,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df29347a0915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I3132702812",
+        "institution_name": "Uttaranchal University",
+        "works": 33,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f8dbf719aa2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210086780",
+        "institution_name": "Japan Science and Technology Agency",
+        "works": 27,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82f3c754811f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I205401836",
+        "institution_name": "National Institute for Materials Science",
+        "works": 20,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5993b0271b93",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I1320320070",
+        "institution_name": "United States Food and Drug Administration",
+        "works": 17,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f22c2a9c64e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I2801030728",
+        "institution_name": "German Centre for Integrative Biodiversity Research",
+        "works": 16,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01fb6c03ee76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210105654",
+        "institution_name": "World Health Organization",
+        "works": 8,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7a8ca3e41d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405286814",
+        "institution_name": "Research Center for Materials Nanoarchitectonics",
+        "works": 7,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51cddcb84db2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210124779",
+        "institution_name": "National Aeronautics and Space Administration",
+        "works": 6,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f6e78b9d55d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210162784",
+        "institution_name": "Kompetenzzentrum für elektrochemische Oberflächentechnologie",
+        "works": 3,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b37140beddc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I312958679",
+        "institution_name": "National University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e4d5e72c588",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210107754",
+        "institution_name": "V.E. Lashkaryov Institute of Semiconductor Physics",
+        "works": 2,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14f0b605988c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210158014",
+        "institution_name": "Ministry of Natural Resources and Environment",
+        "works": 2,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d94c3594def8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4387155385",
+        "institution_name": "Inland Fisheries Ireland",
+        "works": 2,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28d4f5850bad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405255121",
+        "institution_name": "International Centre for Biotechnology",
+        "works": 2,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be74a09eabef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210137903",
+        "institution_name": "Charisma University",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-053d5ba90ddb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210146107",
+        "institution_name": "PricewaterhouseCoopers (United States)",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ca68c1a0805",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210155142",
+        "institution_name": "+H2O (Poland)",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ee88a7e7471",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4210158820",
+        "institution_name": "'s Heeren Loo",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9550bf74ed6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4387152622",
+        "institution_name": "(ISC)²",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c0e6d28cbcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405261703",
+        "institution_name": "Finnish Society for Science Fiction and Fantasy Research",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b0ce425ce3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Russia?",
+      "evidence": {
+        "institution_id": "I4405283691",
+        "institution_name": "T.I. Vyazemsky Karadag Scientific Station – Nature Reserve of the RAS",
+        "works": 1,
+        "signals": [
+          "author country RU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b555ca42f25",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2782696715",
+        "title": "ПЕРСПЕКТИВЫ РАЗВИТИЯ КОМПАНИИ TETRA PAK",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a810d1f72470",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2791787535",
+        "title": "THE WATER AREA POLLUTION ANALYSIS OF PETER THE GREAT BAY (SEA OF JAPAN) BY MICROPLASTIC",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-306185d405c2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3045231144",
+        "title": "Plastic waste pyrolysis - a review",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-508e9a741e73",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3093369370",
+        "title": "Разработка эпокси-каучуковых связующих для создания армированных композиционных материалов",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79029cdf36a7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3153592786",
+        "title": "Органические компоненты и биота в составе городского атмосферного пылеаэрозоля: потенциальное влияние на городские почвы",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6f08cd47163",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3165255462",
+        "title": "Солнечные теплофотоэлектрические модули стационарной и мобильной конструкции",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc820498485c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3176338311",
+        "title": "Advanced broilers cultivation technology on mesh floors (review)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50077fdba338",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3200336403",
+        "title": "Озера как аккумуляторы микропластика на пути с суши в Мировой океан: обзор исследований",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-122f728d5f8b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4205667116",
+        "title": "The impact of single-use plastics on the environment",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c7752461d7e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4213188901",
+        "title": "Микропластики – новая экологическая ниша в пластисфере для мультивидовых микробных биопленок",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-039e0ee71592",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4229043454",
+        "title": "POLYMER WASTE MANAGEMENT STRATEGY",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0ea2cbd835a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4297186345",
+        "title": "MICROPLASTICS IN SOIL: IMPACTS ON ECOSYSTEMS, POTENTIAL SOURCES AND ANALYTICAL RESEARCH METHODS (REVIEW)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18a369d8a81f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4307835602",
+        "title": "MICROPLASTIC TOXICITY AND WATER TREATMENT METHODS",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18b0f5a68dd8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4318537572",
+        "title": "MICROPLASTICS IN THE ENVIRONMENT",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f2dc5f80c0d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4318537608",
+        "title": "NANOPLASTICS: IS THE DANGER REAL?",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b7584055344",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4382698543",
+        "title": "Xây dựng bản đồ vị trí bãi rác, bãi chôn lấp, đánh giá nguy cơ thất thoát rác thải nhựa thông qua dữ liệu ảnh vệ tinh có độ phân giải cao từ chương trình Copernicus",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5aef303d41e8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389763155",
+        "title": "Effect of micro- and nanoplastics as food contaminants on the immune system",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea4489e53fd2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389764338",
+        "title": "Methods for the identification and quantification of microplastics in foods (a review)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cdebf8742c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4390792719",
+        "title": "[Effect of microand nanoplastics on the gastrointestinal mucosa and intestinal microbiome].",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e736f67bcac",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4398149213",
+        "title": "Аналитическое и численное исследование задачи динамики планктонных популяций при наличии микропластика",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c346b761b00",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4399474769",
+        "title": "Effectiveness of the use of additives for the modification of asphalt concrete",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecfdd2486bb3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4401913704",
+        "title": "Processing of biomass and plastics waste by their copyrolysis – a review",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-270ab3c53c8f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404720144",
+        "title": "Международный и российский опыт в сфере обращения с отходами тары и упаковки",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e822ab56528",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404720752",
+        "title": "Управление инновациями в области циркуляции пластика: опыт международной инициативы «New plastic economy»",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c21407ac31b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404965998",
+        "title": "Современное состояние и тенденции в экологической биотехнологии",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-134ca8bd9418",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404972045",
+        "title": "Влияние биогенных элементов на донорно-акцепторные отношения в растениях ячменя ( L.) в различных условиях выращивания",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a14bb32ec37",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404975678",
+        "title": "ИСТОЧНИКИ И ПУТИ ТРАНСЛОКАЦИИ МИКРОПЛАСТИКА В ПОЧВЕ И РАСТЕНИЯХ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b71adac411b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405020925",
+        "title": "МИКРОПЛАСТИК В ВОДЕ ТРАНСГРАНИЧНОГО ОЗЕРА ХАНКА И РЕК ЕГО БАССЕЙНА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-291c06638490",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405422923",
+        "title": "Оценка экономической эффективности вторичной переработки пластика в обустройстве автомобильных дорог",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc1cf827aa46",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4406589900",
+        "title": "ОЦЕНКА И МОНИТОРИНГ ЗАГРЯЗНЕНИЯ ВОДНЫХ ОБЪЕКТОВ МИКРОПЛАСТИКОМ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fac3416e33a1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407050378",
+        "title": "Contamination of food and beverages with microplastic particles",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7014123ada52",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412008282",
+        "title": "Динамика аккумуляции микропластика в пресноводных экосистемах России: пространственно-временные закономерности и экологические последствия",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a42986b294e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412057044",
+        "title": "ИССЛЕДОВАНИЕ ПРОЦЕССА КИСЛОТНОГО ГИДРОЛИЗА АЦЕТАТА ЦЕЛЛЮЛОЗЫ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c71815293be7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413189990",
+        "title": "Анализ физико-химических показателей полиэтиленовых высоконаполненных пленочных материалов с антиоксидантной добавкой",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6f9722c8f13",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413467157",
+        "title": "ЧАСТИЦЫ МИКРОПЛАСТИКА В ВОДАХ И ПОЧВАХ КАВКАЗА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83ad63535915",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413891524",
+        "title": "ASSESSMENT OF THE CONTENT OF PLASTIC INCLUSIONS IN PET FOOD",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ead91dc4841",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414707532",
+        "title": "Микропластик в пищевых продуктах: анализ загрязненности и обзор способов идентификации",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d852256ee3cb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4415052075",
+        "title": "ЭКОНОМИЧЕСКОЕ ОБОСНОВАНИЕ СОЗДАНИЯ СТАРТАПА ПО ПРОИЗВОДСТВУ ФИЛАМЕНТА ИЗ ПЕРЕРАБОТАННОГО ПЭТ-ПЛАСТИКА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5bc97bab7b7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4415438473",
+        "title": "Microplastic accumulation in terrestrial insects on the example of social wasps (Hymenoptera: Vespidae)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b74add70bd8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4415985118",
+        "title": "Modeling the Impact of Microplastics on Metabolic Rates and Mortality of Zooplankton",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-119416269b5f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416538888",
+        "title": "The assessment of the consumption of food packaged in plastic containers",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be25d9b672cd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416892398",
+        "title": "ПЕРЕНОС ПЛАСТИКОВЫХ ОТХОДОВ В ПРИБРЕЖНУЮ ЗОНУ МОРСКИМИ ПТИЦАМИ НА ПРИМЕРЕ СЕРЕБРИСТОЙ ЧАЙКИ LARUS ARGENTATUS PONTOPPIDAN, 1763 (CHARADRIIFORMES: LARIDAE)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f39c277b1cb1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4417501319",
+        "title": "Влияние ультрафиолетового излучения на фрагментацию полимеров в водной среде",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d7679da1577",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117155533",
+        "title": "Влияние микропластика на загрязнение почв тяжелыми металлами",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2464d9c9e469",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7119481371",
+        "title": "ОСОБЕННОСТИ ПОВЕДЕНИЯ МИКРОПЛАТИКА В ВОДНОЙ СРЕДЕ: ПЛАСТИСФЕРА - НОВАЯ МОРСКАЯ ЭКОСИСТЕМА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bec9d139f8bd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7124261707",
+        "title": "Possibilities of using spectral indices for plastic debris identification in satellite multispectral ocean images",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b384f2a86a49",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7125961364",
+        "title": "НЕКОТОРЫЕ АСПЕКТЫ ПРИСУТСТВИЯ ЧАСТИЦ ПЛАСТИКА В РАЗНЫХ ТКАНЯХ ОРГАНИЗМА ЧЕЛОВЕКА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5088db5d993",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128429169",
+        "title": "СЛЕД МИКРОПЛАСТИКА В ГЕРОНТОЛОГИИ: МЕТААНАЛИЗ ЕГО РОЛИ В МОДУЛЯЦИИ ДОЛГОЛЕТИЯ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1692c59f8de7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7134903930",
+        "title": "Исследование и идентификация микропластиков в меде",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c703be65e24",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7151868600",
+        "title": "Идентификация частиц микропластика в сухом молоке и сыворотке с применением оптической и электронной микроскопии",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-063ebe5d7448",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7152604057",
+        "title": "ВЛИЯНИЕ МИКРОВОЛНОВОЙ ПЕЧИ НА ДЕТСКОЕ ПИТАНИЕ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a4741623ab2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7162029825",
+        "title": "МЕЖДУНАРОДНО-ПРАВОВЫЕ МЕХАНИЗМЫ БОРЬБЫ С МИКРОПЛАСТИКОМ В ВОДАХ АНТАРКТИКИ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62d00ac9758e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7168055938",
+        "title": "ЧАСТИЦЫ ИЗНОСА АВТОМОБИЛЬНЫХ ШИН В ГОРОДСКОМ СТОКЕ И ПРИДОРОЖНЫХ ПОЧВАХ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb84c094d8f0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7169973024",
+        "title": "MODELING OF PARTICLE MOTION IN A CONVECTING FLUID LAYER",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3b3c1c70ee4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171535396",
+        "title": "Does adsorption of polycations affect the biodegradation rate of cellulose particles?",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-807a020c5a7d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171538593",
+        "title": "Микропластик в пищевых и молочных продуктах. Анализ существующих методов концентрирования и экстракции",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78277e49ba4f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204881471",
+        "title": "ЭКОНОМИЧЕСКИЕ МЕХАНИЗМЫ РАЗВИТИЯ ОТРАСЛИ ПЕРЕРАБОТКИ ПОЛИМЕРНЫХ ОТХОДОВ В УСЛОВИЯХ ЭКОНОМИКИ ЗАМКНУТОГО ЦИКЛА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41a45664e948",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7211886697",
+        "title": "Микропластик в молоке и молочных продуктах. Влияние технологических операций переработки на его распределение и обнаружение",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c5e9d09aea0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214113783",
+        "title": "Microplastics as a reservoir for fecal indicator microorganisms in recreational marine beach areas",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b554b34875b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218313557",
+        "title": "СОВРЕМЕННЫЕ ТЕНДЕНЦИИ В ПРОИЗВОДСТВЕ ЭКОЛОГИЧЕСКИ ЧИСТОЙ УПАКОВКИ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ea4efc83d94",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223448996",
+        "title": "Глобальный договор о пластике: международно-правовые перспективы борьбы с пластиковым загрязнением и политическое сопротивление нефтехимических государств",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0df2d60ea21b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223478491",
+        "title": "Сравнительное исследование накопления микропластика разного размера в яичниках крыс с использованием автоматизированного алгоритма количественной оценки",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73ae9acecb70",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223502213",
+        "title": "ВЛИЯНИЕ МИКРОПЛАСТИКА НА ФОТОСИНТЕТИЧЕСКИЕ ПИГМЕНТЫ TRITICUM AESTIVUM L.",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4364d725fc0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223526074",
+        "title": "Гигиенические подходы к определению безопасного уровня микропластика в воде",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f8ec5342d13",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225032942",
+        "title": "Analytical control of microplastics in environmental objects",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96ce33901d0f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7231330849",
+        "title": "ЭКОНОМИЧЕСКАЯ ОЦЕНКА ЖИЗНЕННОГО ЦИКЛА ПРОДУКЦИИ ЛЕСНОГО СЕКТОРА И РАЗРАБОТКА ЦЕНОВЫХ СИГНАЛОВ ДЛЯ СТИМУЛИРОВАНИЯ ПЕРЕХОДА К БИОЭКОНОМИКЕ И ЗАМЕЩЕНИЮ УГЛЕРОДОЕМКИХ МАТЕРИАЛОВ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69bee5232a7c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7237257880",
+        "title": "ОПЫТ ПРОВЕДЕНИЯ ЭКОЛОГИЧЕСКОГО БИОМОНИТОРИНГА НА УРБАНИЗИРОВАННОЙ ТЕРРИТОРИИ АРКТИКИ (ГОРОДСКОЙ ОКРУГ НОВЫЙ УРЕНГОЙ)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68f8542b9634",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238600099",
+        "title": "ОПЫТ ИСПОЛЬЗОВАНИЯ ФИЛЬТРАЦИОННОЙ УСТАНОВКИ ДЛЯ ИЗУЧЕНИЯ ВЕРТИКАЛЬНОГО РАСПРЕДЕЛЕНИЯ МИКРОПЛАСТИКА В ВОДНОЙ ТОЛЩЕ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

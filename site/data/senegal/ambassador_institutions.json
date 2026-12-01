@@ -1,0 +1,56 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:30:49Z",
+  "region": "senegal",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I96840727",
+      "name": "Cheikh Anta Diop University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04je6yw13",
+      "acronyms": [
+        "UCAD"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I112713213",
+      "name": "Université Gaston Berger",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jp0tk64",
+      "acronyms": [
+        "UGB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79793008",
+      "name": "Université de Thiès",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05nfkgg69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

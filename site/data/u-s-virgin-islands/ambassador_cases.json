@@ -1,0 +1,114 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:39:18Z",
+  "region": "u-s-virgin-islands",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-1fbcf54d5761",
+      "kind": "institution_in_region",
+      "question": "Is this institution in U.S. Virgin Islands?",
+      "evidence": {
+        "institution_id": "I243754102",
+        "institution_name": "Universidade Federal do Ceará",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"U.S. Virgin Islands\"",
+          "author country VI"
+        ],
+        "affiliation_examples": [
+          "Center for Marine and Environmental Studies (CMES), University of the Virgin Islands (UVI), Saint Thomas, U.S. Virgin Islands",
+          "Instituto de Ciências Do Mar (LABOMAR), Universidade Federal Do Ceará (UFC), Fortaleza, Brazil",
+          "Reef Systems Group, Leibniz Center for Tropical Marine Research (ZMT), Bremen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cf0f25a596b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in U.S. Virgin Islands?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"U.S. Virgin Islands\"",
+          "author country VI"
+        ],
+        "affiliation_examples": [
+          "Center for Marine and Environmental Studies (CMES), University of the Virgin Islands (UVI), Saint Thomas, U.S. Virgin Islands",
+          "Instituto de Ciências Do Mar (LABOMAR), Universidade Federal Do Ceará (UFC), Fortaleza, Brazil",
+          "Reef Systems Group, Leibniz Center for Tropical Marine Research (ZMT), Bremen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcaadca0e8dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in U.S. Virgin Islands?",
+      "evidence": {
+        "institution_id": "I4210154041",
+        "institution_name": "Blue Marble Space Institute of Science",
+        "works": 2,
+        "signals": [
+          "author country VI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52c57faf554e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in U.S. Virgin Islands?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 1,
+        "signals": [
+          "author country VI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

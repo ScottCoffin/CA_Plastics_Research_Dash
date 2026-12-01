@@ -1,0 +1,553 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "myanmar",
+  "name": "Myanmar",
+  "iso": "MM",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 12,
+    "first_year": 2013,
+    "last_complete_year": 2025,
+    "works_with_pmid": 4
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 2,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 9
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 1
+    },
+    {
+      "id": "T12916",
+      "name": "COVID-19 impact on air quality",
+      "count": 1
+    },
+    {
+      "id": "T13171",
+      "name": "Polymer Science and PVC",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I4405277798",
+      "name": "Pathein University",
+      "ror": "https://ror.org/03y86za07",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4405277725",
+      "name": "Myeik University",
+      "ror": "https://ror.org/03pd96e92",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I90923520",
+      "name": "University of Yangon",
+      "ror": "https://ror.org/038724806",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I133821349",
+      "name": "Mandalay University",
+      "ror": "https://ror.org/030xx9n34",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I3131622653",
+      "name": "Yangon Technological University",
+      "ror": "https://ror.org/008pxsf13",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I3132135528",
+      "name": "Mawlamyine University",
+      "ror": "https://ror.org/01rckwh32",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I3132915206",
+      "name": "Dagon University",
+      "ror": "https://ror.org/05rn78z96",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405276936",
+      "name": "Sittwe University",
+      "ror": "https://ror.org/00wnvb924",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405277457",
+      "name": "Lashio University",
+      "ror": "https://ror.org/02rbtc243",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405278293",
+      "name": "Naypyitaw State Academy",
+      "ror": "https://ror.org/05m9b7225",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5053253693",
+      "name": "Thant Zin Tun",
+      "works": 3
+    },
+    {
+      "id": "A5058519394",
+      "name": "Ei Ei Mon",
+      "works": 3
+    },
+    {
+      "id": "A5042152114",
+      "name": "Myint Myint Khine",
+      "works": 2
+    },
+    {
+      "id": "A5061974190",
+      "name": "Kay Khine Soe",
+      "works": 2
+    },
+    {
+      "id": "A5032908909",
+      "name": "Aung Than Htwe",
+      "works": 1
+    },
+    {
+      "id": "A5049157692",
+      "name": "Moh Moh Zaw Thin",
+      "works": 1
+    },
+    {
+      "id": "A5058174780",
+      "name": "Hla Myoe Min",
+      "works": 1
+    },
+    {
+      "id": "A5059155542",
+      "name": "Seinn Lei Aye",
+      "works": 1
+    },
+    {
+      "id": "A5085068052",
+      "name": "Ni Ni Than",
+      "works": 1
+    },
+    {
+      "id": "A5091269549",
+      "name": "Soe Thaw Thaw Htun",
+      "works": 1
+    },
+    {
+      "id": "A5096839404",
+      "name": "Khin Aye Tue",
+      "works": 1
+    },
+    {
+      "id": "A5116355560",
+      "name": "Yoon Nandar LYNN",
+      "works": 1
+    },
+    {
+      "id": "A5116355561",
+      "name": "Cho Cho THAN",
+      "works": 1
+    },
+    {
+      "id": "A5146821676",
+      "name": "Thet Htwe Aung",
+      "works": 1
+    },
+    {
+      "id": "A5152359310",
+      "name": "Aung Aye Latt",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 5
+    },
+    {
+      "iso": "TH",
+      "name": "Thailand",
+      "works": 3
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 2
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Myanmar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Myanmar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Myanmar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Myanmar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Myanmar beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Myanmar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Myanmar can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

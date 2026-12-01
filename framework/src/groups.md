@@ -61,6 +61,7 @@ head: |
   <h1>Community groups</h1>
   <p>Only organisations are listed. Volunteer ambassadors add tags from public evidence. Select a group to see its sources. <b>Not yet tagged</b> means the group has not been tagged yet. It never means the group has no plastics work.</p>
 </div>
+<div data-updates-entry="groups" hidden></div>
 <div id="groups-scope-map" class="gv-root" aria-label="Community groups map"><p class="gv-status">Loading the map and scope counts…</p></div>
 <div id="groups-scope-panels" class="gv-root"><p class="gv-status">Loading scope views…</p></div>
 <section class="gv-panel gv-root" aria-labelledby="gv-methods-title" id="gv-methods">
@@ -149,6 +150,21 @@ void invalidation.then(() => {
   groupsMap?.dispose();
   updateScopePanels.dispose?.();
 });
+```
+
+```js
+import {parseHash} from "./components/groups.js";
+import {UPDATES_OPEN, continentPlaceKey, fillUpdatesSlot, updatesBlockHtml} from "./components/updates_entry.js";
+// The current region of the groups view (hash state): a country code, else a continent from the region filter.
+const groupsUpdatesSlot = document.querySelector('[data-updates-entry="groups"]');
+const paintGroupsUpdates = () => {
+  const state = parseHash(location.hash);
+  const country = String(state.country || "").trim().toUpperCase();
+  const place = country || continentPlaceKey(state.region);
+  fillUpdatesSlot(groupsUpdatesSlot, UPDATES_OPEN ? updatesBlockHtml("Get research updates for this view by email.", "Get research updates", place ? {places: [place]} : {}, {className: "gv-updates", linkClass: "btn"}) : "");
+};
+paintGroupsUpdates();
+window.addEventListener("hashchange", paintGroupsUpdates);
 ```
 
 ```js

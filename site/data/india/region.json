@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "india",
+  "name": "India",
+  "iso": "IN",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 10034,
+    "first_year": 1981,
+    "last_complete_year": 2025,
+    "works_with_pmid": 2211
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 27,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 42,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 53,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 83,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 104,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 196,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 314,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 559,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 866,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1136,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 1753,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 2294,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 2457,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 4550
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 776
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 563
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 186
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 170
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 161
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 160
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 149
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 117
+    },
+    {
+      "id": "T10324",
+      "name": "Microbial bioremediation and biosurfactants",
+      "count": 111
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I85461943",
+      "name": "Saveetha University",
+      "ror": "https://ror.org/0034me914",
+      "type": "education",
+      "works": 333
+    },
+    {
+      "id": "I876193797",
+      "name": "Vellore Institute of Technology University",
+      "ror": "https://ror.org/00qzypv28",
+      "type": "education",
+      "works": 310
+    },
+    {
+      "id": "I99364266",
+      "name": "Academy of Scientific and Innovative Research",
+      "ror": "https://ror.org/053rcsq61",
+      "type": "education",
+      "works": 249
+    },
+    {
+      "id": "I110360157",
+      "name": "Lovely Professional University",
+      "ror": "https://ror.org/00et6q107",
+      "type": "education",
+      "works": 233
+    },
+    {
+      "id": "I145286018",
+      "name": "SRM Institute of Science and Technology",
+      "ror": "https://ror.org/050113w36",
+      "type": "education",
+      "works": 232
+    },
+    {
+      "id": "I191972202",
+      "name": "Amity University",
+      "ror": "https://ror.org/02n9z0v62",
+      "type": "education",
+      "works": 200
+    },
+    {
+      "id": "I66760702",
+      "name": "Council of Scientific and Industrial Research",
+      "ror": "https://ror.org/021wm7p51",
+      "type": "government",
+      "works": 184
+    },
+    {
+      "id": "I101407740",
+      "name": "Chandigarh University",
+      "ror": "https://ror.org/05t4pvx35",
+      "type": "education",
+      "works": 173
+    },
+    {
+      "id": "I110166357",
+      "name": "University of Delhi",
+      "ror": "https://ror.org/04gzb2213",
+      "type": "education",
+      "works": 155
+    },
+    {
+      "id": "I164861460",
+      "name": "Manipal Academy of Higher Education",
+      "ror": "https://ror.org/02xzytt36",
+      "type": "education",
+      "works": 149
+    },
+    {
+      "id": "I5847235",
+      "name": "University of Petroleum and Energy Studies",
+      "ror": "https://ror.org/04q2jes40",
+      "type": "education",
+      "works": 148
+    },
+    {
+      "id": "I68891433",
+      "name": "Indian Institute of Technology Delhi",
+      "ror": "https://ror.org/049tgcd06",
+      "type": "education",
+      "works": 138
+    },
+    {
+      "id": "I145894827",
+      "name": "Indian Institute of Technology Kharagpur",
+      "ror": "https://ror.org/03w5sq511",
+      "type": "education",
+      "works": 123
+    },
+    {
+      "id": "I154851008",
+      "name": "Indian Institute of Technology Roorkee",
+      "ror": "https://ror.org/00582g326",
+      "type": "education",
+      "works": 122
+    },
+    {
+      "id": "I91357014",
+      "name": "Banaras Hindu University",
+      "ror": "https://ror.org/04cdn2797",
+      "type": "education",
+      "works": 113
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5060923921",
+      "name": "Natarajan Chandrasekaran",
+      "works": 72
+    },
+    {
+      "id": "A5085092983",
+      "name": "Amitava Mukherjee",
+      "works": 64
+    },
+    {
+      "id": "A5051511236",
+      "name": "Alok Prasad Das",
+      "works": 62
+    },
+    {
+      "id": "A5026005734",
+      "name": "Gopala Krishna Darbha",
+      "works": 47
+    },
+    {
+      "id": "A5090621534",
+      "name": "Anish Kumar Warrier",
+      "works": 37
+    },
+    {
+      "id": "A5008006795",
+      "name": "Suja Purushothaman Devipriya",
+      "works": 32
+    },
+    {
+      "id": "A5033957142",
+      "name": "S. Raja Balasaraswathi",
+      "works": 32
+    },
+    {
+      "id": "A5082843649",
+      "name": "K.A. Martin Xavier",
+      "works": 29
+    },
+    {
+      "id": "A5026508642",
+      "name": "Venkatramanan Senapathi",
+      "works": 28
+    },
+    {
+      "id": "A5000237959",
+      "name": "Sudha Goel",
+      "works": 25
+    },
+    {
+      "id": "A5111059897",
+      "name": "Mahua Saha",
+      "works": 25
+    },
+    {
+      "id": "A5028114748",
+      "name": "Ashok Pandey",
+      "works": 24
+    },
+    {
+      "id": "A5032667138",
+      "name": "Thanamegam Kaviarasan",
+      "works": 22
+    },
+    {
+      "id": "A5044875412",
+      "name": "Suryasarathi Bose",
+      "works": 22
+    },
+    {
+      "id": "A5059977069",
+      "name": "Prabhakar Sharma",
+      "works": 21
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 381
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 304
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 274
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 250
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 228
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 205
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 199
+    },
+    {
+      "iso": "TW",
+      "name": "Taiwan",
+      "works": 114
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 112
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 101
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in India.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in India.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in India.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in India.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from India beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in India.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows India can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

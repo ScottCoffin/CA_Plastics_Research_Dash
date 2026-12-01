@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "nigeria",
+  "name": "Nigeria",
+  "iso": "NG",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1427,
+    "first_year": 1988,
+    "last_complete_year": 2025,
+    "works_with_pmid": 196
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 38,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 51,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 84,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 92,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 140,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 251,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 292,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 420,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 636
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 86
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 84
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 67
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 48
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 35
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 32
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 29
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 18
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 18
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I181631907",
+      "name": "University of Ibadan",
+      "ror": "https://ror.org/03wx2rr30",
+      "type": "education",
+      "works": 85
+    },
+    {
+      "id": "I197610006",
+      "name": "University of Lagos",
+      "ror": "https://ror.org/05rk03822",
+      "type": "education",
+      "works": 76
+    },
+    {
+      "id": "I180664298",
+      "name": "Federal University of Technology",
+      "ror": "https://ror.org/01pvx8v81",
+      "type": "education",
+      "works": 70
+    },
+    {
+      "id": "I11892038",
+      "name": "University of Nigeria",
+      "ror": "https://ror.org/01sn1yx84",
+      "type": "education",
+      "works": 62
+    },
+    {
+      "id": "I186771145",
+      "name": "Covenant University",
+      "ror": "https://ror.org/00frr1n84",
+      "type": "education",
+      "works": 62
+    },
+    {
+      "id": "I100116408",
+      "name": "University of Port Harcourt",
+      "ror": "https://ror.org/005bw2d06",
+      "type": "education",
+      "works": 53
+    },
+    {
+      "id": "I16443873",
+      "name": "Federal University of Technology Owerri",
+      "ror": "https://ror.org/05xzf9508",
+      "type": "education",
+      "works": 52
+    },
+    {
+      "id": "I76661892",
+      "name": "Federal University of Technology Minna",
+      "ror": "https://ror.org/0568y3j03",
+      "type": "education",
+      "works": 52
+    },
+    {
+      "id": "I207227095",
+      "name": "Nnamdi Azikiwe University",
+      "ror": "https://ror.org/02r6pfc06",
+      "type": "education",
+      "works": 51
+    },
+    {
+      "id": "I134542131",
+      "name": "University of Ilorin",
+      "ror": "https://ror.org/032kdwk38",
+      "type": "education",
+      "works": 49
+    },
+    {
+      "id": "I45711476",
+      "name": "Obafemi Awolowo University",
+      "ror": "https://ror.org/04snhqa82",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I6406202",
+      "name": "University of Benin",
+      "ror": "https://ror.org/04mznrw11",
+      "type": "education",
+      "works": 41
+    },
+    {
+      "id": "I166934088",
+      "name": "Imo State University",
+      "ror": "https://ror.org/0257ekp23",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I3970730",
+      "name": "University of Calabar",
+      "ror": "https://ror.org/05qderh61",
+      "type": "education",
+      "works": 35
+    },
+    {
+      "id": "I96576516",
+      "name": "Rivers State University",
+      "ror": "https://ror.org/01kr7aq59",
+      "type": "education",
+      "works": 35
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5078317802",
+      "name": "Christian Ebere Enyoh",
+      "works": 19
+    },
+    {
+      "id": "A5043231294",
+      "name": "Nsikak U. Benson",
+      "works": 18
+    },
+    {
+      "id": "A5000761384",
+      "name": "Omowunmi H. Fred-Ahmadu",
+      "works": 17
+    },
+    {
+      "id": "A5103282409",
+      "name": "Charles Oluwaseun Adetunji",
+      "works": 15
+    },
+    {
+      "id": "A5002376048",
+      "name": "Johnson C. Agbasi",
+      "works": 14
+    },
+    {
+      "id": "A5090719216",
+      "name": "Johnbosco C. Egbueri",
+      "works": 14
+    },
+    {
+      "id": "A5043319481",
+      "name": "Andrew Wirnkor Verla",
+      "works": 12
+    },
+    {
+      "id": "A5062698417",
+      "name": "Abel Inobeme",
+      "works": 12
+    },
+    {
+      "id": "A5070225954",
+      "name": "Gideon Aina Idowu",
+      "works": 11
+    },
+    {
+      "id": "A5057047276",
+      "name": "Emmanuel Sunday Okeke",
+      "works": 10
+    },
+    {
+      "id": "A5060655208",
+      "name": "Oluwafemi Adebayo Oyewole",
+      "works": 10
+    },
+    {
+      "id": "A5085535317",
+      "name": "John Tsado Mathew",
+      "works": 10
+    },
+    {
+      "id": "A5004159534",
+      "name": "Sesan Abiodun Aransiola",
+      "works": 9
+    },
+    {
+      "id": "A5018904321",
+      "name": "Oludele Mayowa Solaja",
+      "works": 9
+    },
+    {
+      "id": "A5061143093",
+      "name": "Adekunle Akanni Adeleke",
+      "works": 9
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 138
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 104
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 87
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 80
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 63
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 63
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 42
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 32
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 32
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 27
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Nigeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Nigeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Nigeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Nigeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Nigeria beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Nigeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Nigeria can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

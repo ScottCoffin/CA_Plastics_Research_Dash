@@ -1,0 +1,502 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T14:44:52Z",
+  "region": "south-africa",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I157614274",
+      "name": "University of Cape Town",
+      "type": "education",
+      "works": 167,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03p74gp79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24027795",
+      "name": "University of Johannesburg",
+      "type": "education",
+      "works": 159,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04z6c2n17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I95023434",
+      "name": "University of KwaZulu-Natal",
+      "type": "education",
+      "works": 96,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04qzfn040",
+      "acronyms": [
+        "UKZN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I177181097",
+      "name": "Durban University of Technology",
+      "type": "education",
+      "works": 95,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0303y7a51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165390105",
+      "name": "University of South Africa",
+      "type": "education",
+      "works": 87,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048cwvf49",
+      "acronyms": [
+        "UNISA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I26092322",
+      "name": "Stellenbosch University",
+      "type": "education",
+      "works": 86,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bk57929",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I203238179",
+      "name": "Rhodes University",
+      "type": "education",
+      "works": 83,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/016sewp10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192619145",
+      "name": "University of the Witwatersrand",
+      "type": "education",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rp50x72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I56947373",
+      "name": "FitzPatrick Institute of African Ornithology",
+      "type": "nonprofit",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rgme147",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I99712911",
+      "name": "Nelson Mandela University",
+      "type": "education",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03r1jm528",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21360634",
+      "name": "Council for Scientific and Industrial Research",
+      "type": "government",
+      "works": 63,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05j00sr48",
+      "acronyms": [
+        "CSIR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I27765905",
+      "name": "North-West University",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010f1sq29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I69552723",
+      "name": "University of Pretoria",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00g0p6g84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I159253421",
+      "name": "Cape Peninsula University of Technology",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056e9h402",
+      "acronyms": [
+        "CPUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I869660684",
+      "name": "University of the Western Cape",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00h2vm590",
+      "acronyms": [
+        "UWC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I26999989",
+      "name": "University of the Free State",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/009xwd568",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I69416788",
+      "name": "South African Institute for Aquatic Biodiversity",
+      "type": "facility",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bfgxv06",
+      "acronyms": [
+        "SAIAB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84929415",
+      "name": "University of Venda",
+      "type": "education",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0338xea48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130933589",
+      "name": "University of Mpumalanga",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02vxcq142",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I137616099",
+      "name": "Tshwane University of Technology",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/037mrss42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802393258",
+      "name": "Sefako Makgatho Health Sciences University",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003hsr719",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12553626",
+      "name": "University of Zululand",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03v8ter60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I92579986",
+      "name": "Walter Sisulu University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02svzjn28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I114499477",
+      "name": "University of Fort Hare",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0184vwv17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I90546491",
+      "name": "University of Limpopo",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017p87168",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I129615261",
+      "name": "Vaal University of Technology",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ey7mm31",
+      "acronyms": [
+        "VUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210110670",
+      "name": "Department of Forestry, Fisheries and the Environment",
+      "type": "government",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vm69c87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I110603874",
+      "name": "Central University of Technology",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033z08192",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210140899",
+      "name": "South African Environmental Observation Network",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041j42q70",
+      "acronyms": [
+        "SAEON"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I866804994",
+      "name": "National Research Foundation",
+      "type": "nonprofit",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05s0g1g46",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3131135081",
+      "name": "Sol Plaatje University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01kn7bc28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I160825796",
+      "name": "Mangosuthu University of Technology",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054r97095",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107920810",
+      "name": "National Health Laboratory Service",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00znvbk37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I17948180",
+      "name": "Mintek",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05snt2t16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155312",
+      "name": "National Institute for Communicable Diseases",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007wwmx82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210099204",
+      "name": "Scientific Services",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00yt1z637",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405265363",
+      "name": "Sustainable Seas Trust",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04k7ghc69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210119037",
+      "name": "National Metrology Institute of South Africa",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j01mp63",
+      "acronyms": [
+        "NMISA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1336432201",
+      "name": "South African National Parks",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/037adk771",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

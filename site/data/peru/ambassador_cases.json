@@ -1,0 +1,1365 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:55:49Z",
+  "region": "peru",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 35,
+    "institution_type": 1,
+    "local_language_relevance": 32,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 35,
+    "institution_type": 1,
+    "local_language_relevance": 32,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b3593aeb0ca9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Universidad Nacional de Ingeniería, Av. Tupac Amaru 210, Lima, 15333, Peru",
+          "Université de Lorraine, CNRS UMR 7198, Institut Jean Lamour, Nancy, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ed2da52f366",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigaciones en Biología de la Conservación, Laboratorio Ecotono, INIBIOMA, Universidad Nacional del Comahue - CONICET, Quintral 1250, R8400FRF, San",
+          "Área de Ornitología, Colección Científica, Museo de Historia Natural (MUSA), Universidad Nacional de San Agustín de Arequipa, Av. Alcides Carrión s/n, Arequipa,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1c815bb01dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "Carrera de Biologia Marina, Universidad Científica del Sur, Lima, Peru",
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall TR10 9FE, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9902b767687b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I51235708",
+        "institution_name": "Universidade Federal do Espírito Santo",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Carbon and Ceramic Materials, Department of Chemistry, Federal University of Espírito Santo, Brazil",
+          "Laboratory of Carbon and Ceramic Materials, Department of Physics, Federal University of Espírito Santo, Brazil",
+          "Universidad Tecnológica del Peru, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b14713468bc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Peru\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82609bc6f156",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I2405095",
+        "institution_name": "University of Guayaquil",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Sciences, University of Guayaquil, Guayaquil, Ecuador",
+          "Posgraduate School, National University of Tumbes, Tumbes, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-054f18c19339",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Ambientales, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador, Lima, Peru",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, Australia",
+          "Unidad de Investigación de Ecosistemas Marinos - Grupo de Aves Marinas, Universidad Científica del Sur, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94320592e6e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Aquatic Health Program, School of Veterinary Medicine, Department of Anatomy, Physiology, and Cell Biology, One Shields Avenue, University of California, Davis,",
+          "Aquatic Health Program, School of Veterinary Medicine, University of California, Davis, Davis, CA, United States",
+          "Laboratory of Ecology and Animal Biodiversity, Universidad Nacional Federico Villarreal, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e1f1cd3deac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4104125",
+        "institution_name": "Universidade Federal de Santa Catarina",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Biomarkers of Aquatic Contamination and Immunochemistry, Department of Biochemistry, Federal University of Santa Catarina, UFSC, Florianópolis, SC",
+          "Universidad San Ignacio de Loyola, Av. La Fontana 501, Lima 12, Peru",
+          "Universidad San Ignacio de Loyola, Av. La Fontana 501, Lima 12, Peru; Laboratory of Biomarkers of Aquatic Contamination and Immunochemistry, Department of Bioch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-431879c79809",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4394709165",
+        "institution_name": "Institute for Marine and Antarctic Studies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Ambientales, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador, Lima, Peru",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, Australia",
+          "Unidad de Investigación de Ecosistemas Marinos - Grupo de Aves Marinas, Universidad Científica del Sur, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a23274ae392",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Universidad Nacional de Ingeniería, Av. Tupac Amaru 210, Lima, 15333, Peru",
+          "Université de Lorraine, CNRS UMR 7198, Institut Jean Lamour, Nancy, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5efef17d0e58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Engineering and Natural Resources, National University of Callao, Peru 2Faculty of Geological Sciences, Complutense University of Madri"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80aab9b9e8c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Federal University of Pernambuco, Brazil; Universidad Nacional de San Agustín de Arequipa, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-391240c48180",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210163111",
+        "institution_name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Consejo Nacional de Ciencia y Tecnología (CONACYT), Mexico",
+          "Grupo de Investigación en Sostenibilidad Ambiental (GISA), Escuela Universitaria de Posgrado, Universidad Nacional Federico Villarreal, Lima, Peru",
+          "Grupo de investigación One Health-Una Salud, Universidad Ricardo Palma, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dd3856f156b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I50357001",
+        "institution_name": "Universidad Carlos III de Madrid",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Applied Mechanics, Machines and Mechanisms Group, Pontificia Universidad Católica, Lima 15088, Peru",
+          "Mechanical Engineering Department, Universidad Carlos III de Madrid, 28911 Leganés, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cb951df371b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I70368782",
+        "institution_name": "Universidad Nacional del Comahue",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigaciones en Biología de la Conservación, Laboratorio Ecotono, INIBIOMA, Universidad Nacional del Comahue - CONICET, Quintral 1250, R8400FRF, San",
+          "Área de Ornitología, Colección Científica, Museo de Historia Natural (MUSA), Universidad Nacional de San Agustín de Arequipa, Av. Alcides Carrión s/n, Arequipa,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7279fa46b44a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I1311688040",
+        "institution_name": "Amazon (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\""
+        ],
+        "affiliation_examples": [
+          "Amazon Science Peru, Atahuallpa 1074, Iquitos, Peru",
+          "Amazon Science Peru, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c77693393a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland",
+          "ProDelphinus, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-899f67fed91c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I3132087064",
+        "institution_name": "Universidad Autónoma del Carmen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Consejo Nacional de Ciencia y Tecnología (CONACYT), Mexico",
+          "Grupo de Investigación en Sostenibilidad Ambiental (GISA), Escuela Universitaria de Posgrado, Universidad Nacional Federico Villarreal, Lima, Peru",
+          "Grupo de investigación One Health-Una Salud, Universidad Ricardo Palma, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33f67fabde7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210087226",
+        "institution_name": "Universidad Técnica de Cotopaxi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"PERU\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Universidad Nacional Mayor San Marcos, Lima, PERU also with Universidad Técnica de Cotopaxi, Latacunga, ECUADOR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-275150055062",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210147295",
+        "institution_name": "Institut Jean Lamour",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Universidad Nacional de Ingeniería, Av. Tupac Amaru 210, Lima, 15333, Peru",
+          "Université de Lorraine, CNRS UMR 7198, Institut Jean Lamour, Nancy, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f83d2ef511a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall, UK",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0f8cc121da4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4405257157",
+        "institution_name": "IUCN Species Survival Commission",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall, UK",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67f65238f22a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4405264838",
+        "institution_name": "Metropolitan Water District of Southern California",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\"",
+          "author country PE"
+        ],
+        "affiliation_examples": [
+          "Aquatic Health Program, School of Veterinary Medicine, University of California, Davis, Davis, CA, United States",
+          "Laboratory of Ecology and Animal Biodiversity, Universidad Nacional Federico Villarreal, Lima, Peru",
+          "Metropolitan Water District of Southern California, Sacramento, CA, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b9299170b78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I47251452",
+        "institution_name": "Wake Forest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Peru\""
+        ],
+        "affiliation_examples": [
+          "Biology, Sabin Center for Environment and Sustainability, Wake Forest University, Winston-Salem, NC 27109, USA",
+          "Centro de Innovación Científica Amazónica (CINCIA), Puerto Maldonado 17001, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed3db5d4c8df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 7,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7c35270251e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I8961855",
+        "institution_name": "Universidad Nacional Autónoma de México",
+        "works": 6,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1716e81a6cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 2,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44b4021a74d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I119942576",
+        "institution_name": "University of the Pacific",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fbe93b84eb7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I1313142568",
+        "institution_name": "Florida Museum of Natural History",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21dfd6954d5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I197025333",
+        "institution_name": "Universidad Nacional de La Pampa",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5aa147fac8cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210089208",
+        "institution_name": "University of the Pacific",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f95f520241d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210091878",
+        "institution_name": "National University of Engineering",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff9cc3cae1a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I4210154873",
+        "institution_name": "Maestro (Sweden)",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78cdb86d29d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Peru?",
+      "evidence": {
+        "institution_id": "I95674353",
+        "institution_name": "UCLouvain",
+        "works": 1,
+        "signals": [
+          "author country PE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67270bbc5d09",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210142801",
+        "institution_name": "Centro de Ornitología y Biodiversidad",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ec6c2ce359d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1905667546",
+        "title": "Chemical recycling of plastic wastes",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40f5102514e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2769606642",
+        "title": "Estudio de pre-factibilidad para la instalación de una planta productora de baldosas de plástico reciclado para piso y pared",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89ca5a798570",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3092314954",
+        "title": "Microplásticos en contenido estomacal de la “lisa” Mugil cephalus, Lima -Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ee01d5591c1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3093089587",
+        "title": "Plan de negocios de una empresa productora y comercializadora de shampoo sólido para el mercado peruano",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-737b99fccb01",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3099084770",
+        "title": "Microbial biodegradation of polyethylene of low density, under controlled thermal conditions in air lift bio-reactor",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84e6374eb98d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3105338629",
+        "title": "Construcción de una máquina trituradora de plástico",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ee6de03e717",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3128426910",
+        "title": "ANÁLISIS DE FLUJO DE MATERIALES DE PLÁSTICOS PARA LA PRODUCCIÓN, CONSUMO Y COMERCIO DE ENVASES RÍGIDOS DEL POLIETILENO DE TEREFTALATO (PET) EN PERÚ DURANTE 2018",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8221d671e128",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3145978173",
+        "title": "Proyecto BioPack. Platos biodegradables",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f78b64eef6d3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3159191770",
+        "title": "Biodegradabilidad de los bioplásticos elaborados a partir de cáscaras de Mangifera indica y Musa paradisiaca",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fed91b047aa1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3211598612",
+        "title": "Consumo de botellas y vasos de plástico en desayunos carretilleros, nuevas pautas de comportamiento Lima 2019-2020",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25b3f8fbbd18",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4200245600",
+        "title": "Effect of temperature and microplastic concentration on the filtration rate of the mussel Semimytilus algosus (Myiloida: Mytilidae)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2a07dd1c19c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4282959470",
+        "title": "MICROPLASTICOS EN SEDIMENTOS DE CANALES DE RIEGO EN EL CENTRO POBLADO DE MADEÁN, DISTRITO DE MADEÁN, PROVINCIA DE YAUYOS, REGIÓN LIMA, PERÚ",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43538467e719",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4310909400",
+        "title": "Microplastics on Three Sandy Beaches along the Central Coast of Peru",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f14dc092ef2b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389102254",
+        "title": "Influence of geometric configurations of recycled plastic micropiles on the safety factor of coastal slopes: Case study of the slope adjacent to the Manuel Bonilla-Peru port complex.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b26330fe571",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402858562",
+        "title": "Abundancia de microplásticos del agua, sedimento, y en peces y camarones de la cuenca baja del río Lacramarca (Ancash, Perú)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16913b56ab3c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409865675",
+        "title": "Impuesto a las bolsas plásticas convencionales en Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-981937b9f048",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4411728937",
+        "title": "Elaboración de una columna filtrante mediante el uso de PET para un pretratamiento de aguas residuales, Samán 2024",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17cb81112fa3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413861520",
+        "title": "Microplásticos y nanoplásticos: mecanismos de bioacumulación y toxicidad",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-602dbb29462c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4417342501",
+        "title": "Persistent macroplastics in the stomach contents of the green turtle Chelonia mydas (Linnaeus, 1758) on the northern coast of Peru",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c104baa2dcd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113636293",
+        "title": "Proposal for a plaster mortar mix design incorporating PET plastic particles into the fine aggregate to improve thermal conductivity and sustainability in single-family homes in Pauza, Ayacucho",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e00cc39250b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117539458",
+        "title": "MICROPLÁSTICOS EN TRES PLAYAS DEL CORREDOR TURÍSTICO DEL NORTE, PIURA, PERÚ",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52a3121b3771",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7125369474",
+        "title": "Microplásticos en agua y sedimentos superficiales de la subcuenca Huangáscar del río Cañete, Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c094dcc2f57a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7127556265",
+        "title": "Evaluation of Atmospheric Microplastic Presence at the UPC Villa Campus, Chorrillos District, Lima – Peru",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73e50d8c74c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135359150",
+        "title": "Modelo Prolab: Ksaflex, construcción sostenible de viviendas modulares mediante el uso de paneles de madera plástica plegables",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ad712b3132e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7165147912",
+        "title": "Microplásticos en los sedimentos de la cuenca media y alta del río Lurín, Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd8da1c7270b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7165739154",
+        "title": "Impacto de los microplásticos en la fauna de agua dulce: Una revisión sistemática",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20c631516739",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7166438103",
+        "title": "EVALUACIÓN DEL DESEMPEÑO DEL USO DE PLÁSTICOS RECICLADOS EN PAVIMENTOS FLEXIBLES - HUANCAYO, JUNÍN - 2026",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a64c3ef1a6b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167054356",
+        "title": "Microplásticos en agua y sedimento superficial del rio chaparra, Arequipa, Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3113bbd0d29",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204769722",
+        "title": "Eficiencia de los sistemas de gestión de aguas pluviales en la retención de microplásticos: una revisión sistemática",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5d1b0ef78ee",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220844400",
+        "title": "Retención de residuos plásticos por vegetación ribereña: Reporte de caso y revisión sistemática",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ab8b6c51c77",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221741271",
+        "title": "Situación de negocios en la gestión integral de residuos plásticos en la industria de alimentos en Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45eee61daa79",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7222657941",
+        "title": "Partículas tipo microplástico en el erizo negro Arbacia nigra (Molina, 1782) (Echinoidea: Arbaciidae) en tres playas de la costa central del Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

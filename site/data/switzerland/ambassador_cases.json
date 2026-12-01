@@ -1,0 +1,4994 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:03:06Z",
+  "region": "switzerland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 235,
+    "institution_type": 3,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 3,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-8e3a361aa3e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 71,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F. A. Forel for Environmental and Aquatic Sciences, Section of Earth and Environmental Sciences and Institute for Environmental Sciences University o",
+          "Department of Environmental Systems Science, ETH Zurich, Universitätstrasse 16, Zurich 8092, Switzerland",
+          "Institute of Biogeochemistry and Pollutant Dynamics (IBP), Department of Environmental Systems Science, ETH Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60bfb3271324",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 55,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ETH Zürich, Zürich, Switzerland, 8092",
+          "Hydrology and Quantitative Water Management Group, Wageningen University, 6708 PB Wageningen, The Netherlands",
+          "Institute for Atmospheric and Climate Science, ETH Zürich, 8092 Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15ea07eaf8ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 39,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Climate and Environmental Physics, Physics Institute, University of Bern, 3012 Bern, Switzerland",
+          "Climate and Environmental Physics, Physics Institute, University of Bern, 3012Bern, Switzerland",
+          "Climate and Environmental Physics, Physics Institute, University of Bern, Bern, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cd74a1ee0fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Anthropological Institute and Museum, University of Zurich, Winterthurerstr. 190, Zurich 8057, Switzerland and Centro de Estudios Avanzados de Blanes (CEAB-CSIC",
+          "CEAB.CSIC Centre d’Estudis Avançats de Blanes (CEAB-CSIC), Blanes, Spain",
+          "Ceab.CSIC Centre D'Estudis Avançats de Blanes (CEAB-CSIC), Access a La Cala St, Francesc 14, 17300, Blanes, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41faa496fbc0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Early PostDoc Mobility Grant - Swiss National Science Foundation, Bern, Switzerland",
+          "National Research Council (CNR) - Institute for the Study of Anthropic Impacts and Sustainability in Marine Environment (IAS), Via De Marini 16, 16149, Genova,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7c781c8274c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F. A. Forel for Environmental and Aquatic Sciences, Section of Earth and Environmental Sciences and Institute for Environmental Sciences University o",
+          "ITAP, Univ Montpellier, INRAE, Institut Agro, Montpellier, France",
+          "Institute of Environmental Engineering, ETH Zurich, Zurich, 8039, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-182d15b457f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Egger Research and Consulting , St. Gallen 9014 , Switzerland",
+          "Egger Research and Consulting, 9000 St. Gallen, Switzerland",
+          "Egger Research and Consulting, St Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70daca593cc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre for Ocean Life, DTU Aqua, Technical University of Denmark, DK-2800 Kgs Lyngby, Denmark;",
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, University of Geneva, CH-1211 Geneva, Switzerland;",
+          "Department of Environmental and Resource Engineering, Technical University of Denmark, Bygningstorvet Building 115, 2800, Kgs. Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac20115b4c17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Environmental and Geomatic Engineering, Institute of Environmental Engineering and Institute of Science, Technology and Policy, Swiss Feder",
+          "Department of Environmental Sciences, Man-Society-Environment Program, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland",
+          "Department of Marine Zoology, Senckenberganlage 25, 60325 Frankfurt am Main, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489dccbeecb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I31512782",
+        "institution_name": "Technische Universität Darmstadt",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering Sciences, Institute IWAR, Chair of Water and Environmental Biotechnology, Technical University of Darmstadt, F",
+          "Institute of Applied Geoscience, Technical University of Darmstadt, Schnittspahnstraβe 9, Darmstadt, 64287 Germany",
+          "Institute of Geography, University of Bern, Hallerstraβe 12, Bern, 3012 Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e80d9923fa6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Materials and Ceramic Engineering, CICECO—Aveiro Institute of Materials, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Institute of Food and Beverage Innovation, Zurich University of Applied Sciences, 8820 Wädenswil, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b1c98c09e96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Cell Toxicology, UFZ Leipzig-Halle, 04318, Leipzig, Germany",
+          "Institute of Biogeochemistry and Pollutant Dynamics, ETH Zürich, 8092, Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22863156f1d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Agroscope − Standort Reckenholz, Soil Quality and Soil Use, Reckenholzstrasse 191, 8046 Zürich, Switzerland",
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Geography, University of Zurich, Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9351a85f3020",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Technical University of Munich, Chair of Animal Nutrition, TUM School of Life Sciences, Freising, Bavaria, Germany; Ruminant Nutrition and Emissions, Agroscope,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99429dc7389b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210118689",
+        "institution_name": "Joint Research Centre",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Directorate D-Sustainable Resources-Bio-Economy Unit, European Commission Joint Research Centre, Ispra, Italy",
+          "European Commission Joint Research Centre, Directorate D-Sustainable Resources-Bio-Economy Unit, I - 21027 Ispra (VA), Italy",
+          "European Commission Joint Research Centre, Directorate D-Sustainable Resources-Bio-Economy Unit, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85e1e8f17d24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, Environmental Biogeochemistry and Ecotoxicology, Faculty of Sciences, Earth and Environment Scien",
+          "East China Normal University, Shanghai, China",
+          "Environmental Biogeochemistry and Ecotoxicology, Department F.-A. Forel for Environmental and Aquatic Sciences, Faculty of Sciences, Earth and Environment Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0bab0f79706",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland",
+          "Dipartimento di Ingegneria Chimica, dei Materiali e della Produzione Industriale, Università degli Studi di Napoli “Federico II”, P.le V. Tecchio 80, 80125 Napo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68a0e86ee405",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I183935753",
+        "institution_name": "King's College London",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Molecular Cardiology, University of Zurich , Wagistrasse 12, 8952 Schlieren, Switzerland",
+          "Center for Molecular Cardiology, University of Zurich, Schlieren, Switzerland (T.L.)",
+          "Center for Molecular Cardiology, University of Zurich, Wagistrasse 12, 8952 Schlieren, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6791dc877a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ETH Zürich, Department of Civil, Environmental and Geomatic Engineering, Institute of Science, Technology and Policy, Hauptgebäude Rämistrasse 101, 8092 Zürich,",
+          "Ghent University, Green Chemistry and Technology, Coupure Links 653, 9000 Ghent, Belgium",
+          "Ghent University, Green Chemistry and Technology, Coupure Links 653, 9000 Ghent, Belgium; ETH Zürich, Department of Civil, Environmental and Geomatic Engineerin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08274480d89a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I54009628",
+        "institution_name": "University of Bayreuth",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82f166c23886",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Applied Microbiology, University of Applied Sciences and Arts of Southern Switzerland, via Mirasole 22A, 6501, Bellinzona, Switzerland",
+          "MARE-Marine and Environmental Sciences Centre, University of Coimbra, PT-3004-517, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9e2637623b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Biodiversity and Conservation Biology, WSL, Birmensdorf, Switzerland",
+          "Central Research Laboratories, Natural History Museum Vienna, Burgring 7, 1010, Vienna, Austria",
+          "Department of Landscape, Water and Infrastructure, BOKU University, 1190 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50170c9b12d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Central Environmental Laboratory (GR-CEL), Ecole Polytechnique Fédérale de Lausanne (EPFL), Lausanne CH-1015, Switzerland",
+          "Institute for Environmental Science, University of Geneva, Geneva, Switzerland",
+          "Institute for Environmental Sciences [Geneva]"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28237c619a63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I121797337",
+        "institution_name": "Leiden University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Sciences (CML), Leiden University, Leiden, The Netherlands",
+          "LCA Research Group, Agroscope, Reckenholzstrasse 191, Zurich, 8046, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b116424e4c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall, UK",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a151d729d51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I241749",
+        "institution_name": "University of Cambridge",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Cambridge Centre for Environmental, Energy and Natural Resource Governance, University of Cambridge, Cambridge, UK",
+          "Department of Physics University of Fribourg Chemin du Musée 3 1700 Fribourg Switzerland",
+          "Group for Sustainability and Technology, ETH Zurich, Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fb08e199cb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I66752286",
+        "institution_name": "University of Milano-Bicocca",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Material Science Università di Milano-Bicocca Via Roberto Cozzi 55 Milan 20125 Italy",
+          "Institute of Environmental Engineering, ETH Zurich, 8093 Zurich, Switzerland",
+          "Laboratory of Polymeric Materials, Department of Materials, ETH Zurich, Vladimir-Prelog-Weg-5, Zurich, 8093 Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a3ff3bc3957",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Energy & Process Systems Engineering, ETH Zurich, Zurich, Switzerland",
+          "Energy & Process Systems Engineering, ETH Zurich, Zurich, Switzerland; Institute of Technical Thermodynamics, RWTH Aachen University, Germany",
+          "Energy & Process Systems Engineering, ETH Zurich, Zurich, Switzerland; Institute of Technical Thermodynamics, RWTH Aachen University, Germany; Institute of Ener"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0613b68bda94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, Environmental Biogeochemistry and Ecotoxicology, Faculty of Sciences, Earth and Environment Scien",
+          "East China Normal University, Shanghai, China",
+          "Environmental Biogeochemistry and Ecotoxicology, Department F.-A. Forel for Environmental and Aquatic Sciences, Faculty of Sciences, Earth and Environment Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c7d7aa26c8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          ". Academy of Global Food Economics and Policy , China Agricultural University , Beijing 100083 , China",
+          ". Production Technology and Diversified Cropping Systems Group , Agroscope , Nyon 1260 , Switzerland",
+          "Academy of Global Food Economics & Policy China Agricultural University Beijing China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15a941d42135",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Sustainable Materials (SusMat), School of Materials Science and Engineering, Nanyang Technological University (NTU), Singapore, 639798 Singapore",
+          "Department of Food Science and Technology, National University of Singapore, 117542, Singapore",
+          "Department of Food Science and Technology, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5456dcce6a70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Chair of Ecological Systems Design, Institute of Environmental Engineering, ETH Zürich, 8093 Zürich, Switzerland",
+          "Department of Earth Sciences, University of Toronto, Toronto, Ontario M5S 1A1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c82e8a7a97d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2800387288",
+        "institution_name": "European Commission",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Directorate D-Sustainable Resources-Bio-Economy Unit, European Commission Joint Research Centre, Ispra, Italy",
+          "European Commission Joint Research Centre, Directorate D-Sustainable Resources-Bio-Economy Unit, I - 21027 Ispra (VA), Italy",
+          "European Commission Joint Research Centre, Directorate D-Sustainable Resources-Bio-Economy Unit, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e59968a59a10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering Mechanics, School of Aeronautics and Astronautics, Zhejiang University, Hangzhou, China",
+          "Department of Mechanical and Process Engineering, ETH Zürich, Zürich, Switzerland",
+          "ETH Zürich"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fdd82f8bc94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e085e6e4d467",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "( ) WSL Swiss Federal Research Institute , Birmensdorf ( Switzerland ); (",
+          ") Department of Forest and Conservation Sciences, Faculty of Forestry, University of British Columbia, Vancou-ver BC (Canada); (",
+          "EqualSea Lab, Cross-disciplinary Research Center in Environmental Technologies, Universidade de Santiago de Compostela, Santiago de Compostela, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5025965a182",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I189158943",
+        "institution_name": "University of Milan",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Facoltà de Science Agrarie e Alimentari, University Degli Studi di Milano, Milano, Italy",
+          "Swiss Federal Institute for Forest, Forest Soils and Biogeochemistry, Snow and Landscape Research WSL, Birmensdorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ccf51868e46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be78d1382661",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I900890020",
+        "institution_name": "University of Palermo",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centro Italiano Studi Ornitologici, Department SAF (Scienze Agrarie E Forestali), University of Palermo, Palermo, Italy",
+          "Vulture Conservation Foundation, Wuhrstrasse 12, 8003, Zurich, CH, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5aa94622fb8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F. A. Forel for Environmental and Aquatic Sciences, Section of Earth and Environmental Sciences and Institute for Environmental Sciences University o",
+          "Université Claude Bernard Lyon 1, Laboratoire d' Ecologie Microbienne, UMR CNRS 5557, UMR INRAE 1418 Villeurbanne France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0870959ee64b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre of Hydrogeology and Geothermics (CHYN), University of Neuchâtel, Neuchâtel, Switzerland",
+          "Department Water Resources and Drinking Water, Swiss Federal Institute of Aquatic Science and Technology Eawag, Dübendorf, Switzerland",
+          "Department Water Resources and Drinking Water, Swiss Federal Institute of Aquatic Science and Technology Eawag, Dübendorf, Switzerland; Centre of Hydrogeology a"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-999b4bc93200",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68d4ff54089c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I141596103",
+        "institution_name": "University of Lisbon",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Bioengineering and Biosciences and Institute for Health and Bioeconomy (i4HB), Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portuga",
+          "École Polytechnique Fédérale de Lausanne, Écublens, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e932f334581",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Analytical Chemistry (ACES), Stockholm University, Svante Arrhenius väg 8, SE 114 18 Stockholm, Sweden",
+          "Institute for Chemical and Bioengineering, ETH Zurich, Vladimir-Prelog-Weg 1, CH-8093 Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66e94181f301",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I184983240",
+        "institution_name": "Northeast Normal University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, Ministry of Education, China; School of Geographical Sciences, Northeast",
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, Ministry of Education, School of Geographical Sciences, Northeast Normal",
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, School of Geographical Sciences, Ministry of Education, Northeast Normal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489ad51d2649",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), C/ Emili Grahit 101, 17003, Girona, Spain",
+          "Catalan Institute for Water Research (ICRA-CERCA), C/ Emili Grahit 101, 17003, Girona, Spain; University of Girona, Girona, Spain; Plant-Soil Interactions group",
+          "Plant-Soil Interactions group, Agroscope, 8046, Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c403326bbda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210141319",
+        "institution_name": "International Iberian Nanotechnology Laboratory",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700, Fribourg, Switzerland; Water Quality Group, International Iberian Nanotechnology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34800950f487",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical System Engineering, The University of Tokyo, 113-8656 Tokyo, Japan",
+          "Institute for Chemical and Bioengineering, Swiss Federal Institute of Technology (ETH), 8093 Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1bdfd69c5c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Chemical, Environmental and Materials Engineering (DICAM)-University of Bologna, Italy",
+          "School of Life Sciences, FHNW, Muttenz, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e55d871b7755",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "POLYU - The Hong Kong Polytechnic University [Hong Kong] (Hung Hom, Kowloon, Hong Kong - China)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3756d28772a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Eawag: Swiss Federal Institute of Aquatic Science and Technology, Dübendorf, Switzerland",
+          "University of Groningen, Groningen, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1409ff41f639",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Central Environmental Laboratory (GR-CEL), Ecole Polytechnique Fédérale de Lausanne (EPFL), Lausanne CH-1015, Switzerland",
+          "Ecole Polytechnique Fédérale de Lausanne – EPFL, Central Environmental Laboratory, IIE, ENAC, Station 2, CH-1015 Lausanne, Switzerland",
+          "Key Laboratory for Earth Surface and Processes, College of Urban and Environmental Sciences, Peking University, Beijing 100871, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18fa8cde386f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I3133055985",
+        "institution_name": "Westlake University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Academy of Global Food Economics & Policy China Agricultural University Beijing China",
+          "Key Laboratory of Coastal Environment and Resources of Zhejiang Province, School of Engineering, Westlake University, Hangzhou, China",
+          "Production Technology & Cropping Systems Group Department of Plant Production AgroScope Nyon Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6747e4b4fada",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, McGill University, Montreal, Quebec H3A 0C5, Canada",
+          "Technology and Society Laboratory, Empa - Swiss Federal Laboratories for Materials Science and Technology, Lerchenfeldstrasse 5, 9014 St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5142388c5043",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedicine, University of Basel, University Hospital of Basel, Hebelstrasse 20, 4031 Basel, Switzerland",
+          "Department of Civil and Environmental Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA",
+          "Institute of Fluid Dynamics, ETH Zurich, Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e0ea6c76531",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I881766915",
+        "institution_name": "Nanjing University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "School of Life Sciences, University of Applied Sciences and Arts Northwestern Switzerland, Gründenstrasse 40, Muttenz CH-4132, Switzerland",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Xianlin Avenue 163, 210023 Nanjing, China",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Xianlin Avenue 163, 210023 Nanjing, China; School o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-565b4e53adf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I114090438",
+        "institution_name": "Goethe University Frankfurt",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department Aquatic Ecotoxicology, Faculty of Biological Sciences, Goethe University, Frankfurt am Main, Max-von-Laue-Str. 13, 60438 Frankfurt am Main, Germany",
+          "Department of Environmental Sciences, Man-Society-Environment Program, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland",
+          "Department of Environmental Toxicology, Eawag, Überlandstrasse 133, 8600 Dübendorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99a98a152d58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I129627893",
+        "institution_name": "University of Molise",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Bioscience and Territory, Contrada Fonte Lappone, University of Molise, 86090 Pesche, Isernia, Italy; IUCN SSC Otter Specialist Group, Gland, Swit",
+          "Department of Bioscience and Territory, Contrada Fonte Lappone, University of Molise, Pesche, Isernia, 86090, Italy; IUCN SSC Otter Specialist Group, Gland, Swi",
+          "ZooMod, Department of Biosciences and Territory, University of Molise, Contrada Fonte Lappone, Pesche, IS, 86090, Italy; IUCN SSC Otter Specialist Group, Rue Ma"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24e9aefa81e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Environmental Engineering, Duke University, Durham, NC 27708, United States",
+          "TEMAS Solutions GmbH, Lätterweg 5, 5212 Hausen, Switzerland",
+          "TEMAS Solutions GmbH, Lätterweg 5, 5212 Hausen, Switzerland; Department of Civil & Environmental Engineering, Duke University, Durham, NC 27708, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b51ef7c4bea9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I171892758",
+        "institution_name": "Forschungszentrum Jülich",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Energy & Process Systems Engineering, ETH Zurich, Zurich, Switzerland",
+          "Energy & Process Systems Engineering, ETH Zurich, Zurich, Switzerland; Institute of Technical Thermodynamics, RWTH Aachen University, Germany; Institute of Ener",
+          "Energy & Process Systems Engineering, ETH Zürich, 8092 Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86981c3fa742",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I189712700",
+        "institution_name": "University of Konstanz",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Chair of Science Education, Department of Chemistry, University of Konstanz, 78464 Konstanz, Germany",
+          "Chair of Science Education, Thurgau University of Education, 8280 Kreuzlingen, Switzerland",
+          "Department of Biology, University of Konstanz, Konstanz, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cd531a20570",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ITAP, Univ Montpellier, INRAE, Institut Agro, Montpellier, France",
+          "Institute of Environmental Engineering, ETH Zurich, Zurich, 8039, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02c537d3001d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Chair of Ecological Systems Design, Institute of Environmental Engineering, ETH Zürich, 8093 Zürich, Switzerland",
+          "Department of Environmental and Occupational Health Sciences, University of Washington, Seattle, Washington 98195, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac863138c0fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I25217355",
+        "institution_name": "University of Pavia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, University of Pavia, Italy",
+          "Department of Earth and Environmental Sciences, University of Pavia, Pavia, Italy; Institute of Earth Sciences, University of Applied Sciences and Arts of South",
+          "Department of Earth and Environmental Sciences, University of Pavia, Via Ferrata 1, Pavia, 27100 Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fa2b1c7fee6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Evolution and Ecology Research Centre, School of Biological Earth and Environmental Sciences, University of New South Wales, Sydney, New South Wales 2052, Austr",
+          "UNSW Sydney, Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec15c15aa6ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Aga Khan Health Services, Geneva, Switzerland",
+          "Faculty of Epidemiology and Population Health, London School of Hygiene & Tropical Medicine, London WC1E 7HT, UK",
+          "Faculty of Epidemiology and Population Health, London School of Hygiene & Tropical Medicine, London, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46b6ffbc8454",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I43337087",
+        "institution_name": "Hebei University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, Ministry of Education, China; School of Geographical Sciences, Northeast",
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, Ministry of Education, School of Geographical Sciences, Northeast Normal",
+          "Key Laboratory of Geographical Processes and Ecological Security in Changbai Mountains, School of Geographical Sciences, Ministry of Education, Northeast Normal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-446d09e7d1b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387152517",
+        "institution_name": "Instituto Superior Técnico",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Bioengineering and Biosciences and Institute for Health and Bioeconomy (i4HB), Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portuga",
+          "École Polytechnique Fédérale de Lausanne, Écublens, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d99a09645702",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute University of Fribourg Chemin des Verdiers 4 1700 Fribourg Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "School of Chemistry and Chemical Engineering Frontiers Science Center for Transformative Molecules State Key Laboratory for Metal Matrix Composite Materials Sha"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b41066e72ef1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I197610006",
+        "institution_name": "University of Lagos",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Medicine, College of Medicine, University of Lagos , Lagos 100245, Lagos, Nigeria",
+          "Department of Medicine, College of Medicine, University of Lagos, Lagos 100245, Lagos, Nigeria",
+          "Department of Medicine, College of Medicine, University of Lagos, Lagos 100245, Lagos, Nigeria; World Heart Federation, 32, rue de Malatrex, 1201 Geneva, Switze"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29f6da6786bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I200284239",
+        "institution_name": "Universidade de Santiago de Compostela",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "EqualSea Lab, Cross-disciplinary Research Center in Environmental Technologies, Universidade de Santiago de Compostela, Santiago de Compostela, Spain",
+          "People and the Ocean Specialist Group, Commission on Environmental, Economic and Social Policy, International Union for the Conservation of Nature, Gland, Switz",
+          "School of Public Policy and Global Affairs, University of British Columbia, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6769f1eb24ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2746051580",
+        "institution_name": "Université Paris Sciences et Lettres",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre of Observations, Impacts, Energy, MINES Paris Tech, PSL University, Sophia Antipolis, Paris, France",
+          "LCA Research Group, Agroscope, Reckenholzstrasse 191, Zurich, 8046, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca71e88de159",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2799562678",
+        "institution_name": "Catalan Institute for Water Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Catalan Institute for Water Research (ICRA-CERCA), C/ Emili Grahit 101, 17003, Girona, Spain",
+          "Catalan Institute for Water Research (ICRA-CERCA), C/ Emili Grahit 101, 17003, Girona, Spain; University of Girona, Girona, Spain; Plant-Soil Interactions group",
+          "Plant-Soil Interactions group, Agroscope, 8046, Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-740e416ce9bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2802782613",
+        "institution_name": "Harefield Hospital",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Molecular Cardiology, University of Zurich , Wagistrasse 12, 8952 Schlieren, Switzerland",
+          "Center for Molecular Cardiology, University of Zurich, Schlieren, Switzerland (T.L.)",
+          "Center for Molecular Cardiology, University of Zurich, Wagistrasse 12, 8952 Schlieren, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-562adeb7944e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I308269434",
+        "institution_name": "European Society of Cardiology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Molecular Cardiology, University of Zurich , Wagistrasse 12, 8952 Schlieren, Switzerland",
+          "Center for Molecular Cardiology, University of Zurich, Schlieren, Switzerland (T.L.)",
+          "Center for Molecular Cardiology, University of Zurich, Wagistrasse 12, 8952 Schlieren, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3a18c34286b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210101295",
+        "institution_name": "Centre d'Estudis Avançats de Blanes",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Anthropological Institute and Museum, University of Zurich, Winterthurerstr. 190, Zurich 8057, Switzerland and Centro de Estudios Avanzados de Blanes (CEAB-CSIC",
+          "CEAB.CSIC Centre d’Estudis Avançats de Blanes (CEAB-CSIC), Blanes, Spain",
+          "Ceab.CSIC Centre D'Estudis Avançats de Blanes (CEAB-CSIC), Access a La Cala St, Francesc 14, 17300, Blanes, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c283dd253cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210161337",
+        "institution_name": "Swedish National Road and Transport Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Particle Vision GmbH, Passage du Cardinal 13b, 1700 Fribourg, Switzerland",
+          "Swedish National Road and Transport Research Institute (VTI), SE-581 95 Linköping, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3d50965fa8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I59028903",
+        "institution_name": "Ocean University of China",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Ocean University of China, Qingdao, China",
+          "College of Environmental Science and Engineering, Ocean University of China, Qingdao, China; Technology and Society Laboratory, Swiss Federal Laboratories for M",
+          "Technology and Society Laboratory, Swiss Federal Laboratories for Materials Science and Technology (Empa), 9014 St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bfc59c2c7e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I78650965",
+        "institution_name": "Technische Universität Dresden",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Endocrinology, Diabetology and Clinical Nutrition, University Hospital Zurich (USZ) and University of Zurich (UZH), 8091 Zurich, Switzerland",
+          "Department of Internal Medicine III, University Hospital Carl Gustav Carus, Technische Universität Dresden, 01307 Dresden, Germany",
+          "Department of Internal Medicine III, University Hospital Carl Gustav Carus, Technische Universität Dresden, Dresden 01307, Germany; School of Cardiovascular and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c63ab9bd19d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I83816512",
+        "institution_name": "University of Genoa",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "Department of Chemistry and Industrial Chemistry, University of Genoa, Via Dodecaneso 31, 16146 Genoa, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5890da60011",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I131835042",
+        "institution_name": "Bursa Uludağ Üni̇versi̇tesi̇",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Christine Kühne-Center for Allergy Research and Education (CK-CARE), Davos, Switzerland",
+          "Department of Genetics, Faculty of Veterinary Medicine Bursa Uludag University Bursa Turkiye",
+          "Department of Genetics, Faculty of Veterinary Medicine Bursa Uludag University Bursa Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c04577872bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I149218525",
+        "institution_name": "Ankara University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Chest Diseases, Division of Allergy and Immunology, Ankara University School of Medicine, Ankara, Turkey",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Herman-Burchard Strasse 9, Davos, Switzerland",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Herman-Burchard Strasse 9, Davos, Switzerland; Department of Chest Diseases, Divisi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00db182197d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Sustainable Materials (SusMat), School of Materials Science and Engineering, Nanyang Technological University (NTU), Singapore, 639798 Singapore",
+          "Center for Sustainable Materials (SusMat), School of Materials Science and Engineering, Nanyang Technological University, 639798 Singapore",
+          "Department of Materials, ETH Zurich, Zurich, 8093 Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc64a5d41cfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I177969490",
+        "institution_name": "University of Southern Denmark",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Green Technology & Danish Institute for Advanced Study, Odense, Denmark",
+          "ETH Zürich, Zürich, Switzerland",
+          "Empa─Swiss Federal Laboratories for Materials Science and Technology, St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cccb14236e44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Swiss National Center of Competence in Research Bio-Inspired Materials, Fribourg, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17491ea29175",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Ecole Polytechnique Fédérale de Lausanne – EPFL, Central Environmental Laboratory, IIE, ENAC, Station 2, CH-1015, Lausanne, Switzerland",
+          "State Key Laboratory of Urban Water Resource and Environment (SKLUWRE), School of Environment, Harbin Institute of Technology, Harbin 150090, China; Ecole Polyt",
+          "State Key Laboratory of Urban Water Resource and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, People's Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93119f27a420",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Theoretical Physics, ETH Zurich, Zurich 8093, Switzerland",
+          "Robert Frederick Smith School of Chemical and Biomolecular Engineering, Cornell University, Ithaca, NY 14853, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ded1f2d76f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I21449261",
+        "institution_name": "Masaryk University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Science, ETH Zürich, Zürich, Switzerland",
+          "Institute of Biogeochemistry and Pollutant Dynamics, ETH Zürich, 8092, Zürich, Switzerland",
+          "RECETOX, Masaryk University, 625 00, Brno, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38237a2ba903",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I223822909",
+        "institution_name": "Heidelberg University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ETH Zurich, Department of Health Sciences and Technology, Laboratory of Toxicology, Zurich, Switzerland",
+          "Faculty of Medicine, University of Heidelberg, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d468ad51eb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Science, ETH Zurich, 8092 Zurich, Switzerland",
+          "Eawag-Swiss Federal Institute of Aquatic Science and Technology, 8600 Dübendorf, Switzerland",
+          "State Key Laboratory of Water Environment Simulation, School of Environment, Beijing Normal University, Beijing, 100875 People’s Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c82e24402080",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I3130945570",
+        "institution_name": "Université Bordeaux Montaigne",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, University of Geneva, 1205 Geneva, Switzerland",
+          "Department of Geological Engineering, Mugla Sitki Kocman University, Mugla 48000, Türkiye",
+          "Ecole Doctorale, Sciences et Technologies, Université de Bordeaux Montaigne, 33607 Pessac, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-563d27282524",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I36234482",
+        "institution_name": "University of Bristol",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc664b0cebca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210096640",
+        "institution_name": "Royal Brompton Hospital",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Center for Molecular Cardiology, University of Zurich , Wagistrasse 12, 8952 Schlieren, Switzerland",
+          "Center for Molecular Cardiology, University of Zurich, Schlieren, Switzerland (T.L.)",
+          "Center for Molecular Cardiology, University of Zurich, Wagistrasse 12, 8952 Schlieren, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b7b378846f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210096833",
+        "institution_name": "Géosciences Rennes",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Science, ETH Zurich, Universitätstrasse 16, Zurich 8092, Switzerland",
+          "Institute of Biogeochemistry and Pollutant Dynamics (IBP), Department of Environmental Systems Science, ETH Zürich, Switzerland",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5975b3d6c5d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210106474",
+        "institution_name": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre for Fish and Wildlife Health, Department of Infectious Diseases and Pathobiology, University of Bern, Bern CH-3012, Switzerland",
+          "Department of Environment and Agronomy, Spanish National Institute for Agricultural and Food Research and Technology (INIA-CSIC), Crta. de la Coruña, km 7.5, 28",
+          "Eawag, Swiss Federal Institute of Aquatic Science and Technology, Ueberlandstrasse 133, 8600 Duebendorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9459ab74e8ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210113999",
+        "institution_name": "RECETOX",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Science, ETH Zürich, Zürich, Switzerland",
+          "Institute of Biogeochemistry and Pollutant Dynamics, ETH Zürich, 8092, Zürich, Switzerland",
+          "RECETOX, Masaryk University, 625 00, Brno, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1db317cb30d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210118442",
+        "institution_name": "Berlin Brandenburg Institute of Advanced Biodiversity Research",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e942ec85b3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210153052",
+        "institution_name": "Ecologie microbienne",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F. A. Forel for Environmental and Aquatic Sciences, Section of Earth and Environmental Sciences and Institute for Environmental Sciences University o",
+          "Université Claude Bernard Lyon 1, Laboratoire d' Ecologie Microbienne, UMR CNRS 5557, UMR INRAE 1418 Villeurbanne France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1e3973bb4c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, and State Environmental Protection Key Laboratory of Simulation and Control of Groundwater P"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c09a848e39dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210162051",
+        "institution_name": "University Hospital Carl Gustav Carus",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Endocrinology, Diabetology and Clinical Nutrition, University Hospital Zurich (USZ) and University of Zurich (UZH), 8091 Zurich, Switzerland",
+          "Department of Internal Medicine III, University Hospital Carl Gustav Carus, Technische Universität Dresden, 01307 Dresden, Germany",
+          "Department of Internal Medicine III, University Hospital Carl Gustav Carus, Technische Universität Dresden, Dresden 01307, Germany; School of Cardiovascular and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a39c1b40266",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I63634437",
+        "institution_name": "Universidad Autónoma de Madrid",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biología, Facultad de Ciencias, Universidad Autónoma de Madrid, Cantoblanco, E-28049 Madrid, Spain",
+          "Departamento de Biología, Facultad de Ciencias, Universidad Autónoma de Madrid, Cantoblanco, E-28049 Madrid, Spain; Eawag, Swiss Federal Institute of Aquatic Sc",
+          "Eawag, Swiss Federal Institute of Aquatic Science and Technology, Ueberlandstrasse 133, 8600 Duebendorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf2cf1e3a8ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I68522396",
+        "institution_name": "Flemish Institute for Technological Research",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Cellulose & Wood Materials Group, Swiss Federal Laboratories for Materials Science and Technology (Empa), Ueberlandstrasse 129, 8600 Dübendorf, Switzerland",
+          "Sustainable Polymer Technologies (SPOT) Team, Flemish Institute for Technological Research (VITO), Boeretang 200, Mol, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1517ba48a25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I899635006",
+        "institution_name": "Université Grenoble Alpes",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Nestle Research Center, 1000 Lausanne, Switzerland",
+          "University Grenoble Alpes, CNRS, Grenoble INP, LGP2, F-38400 Grenoble, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b6bd0f4ec0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I115228651",
+        "institution_name": "Agency for Science, Technology and Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Sciences and Engineering École Polytechnique Fédérale de Lausanne (EPFL) Lausanne Switzerland",
+          "Institute of Materials Research and Engineering (IMRE) Agency for Science, Technology and Research (A*STAR) Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de5c136e7cb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I115752224",
+        "institution_name": "University of Insubria",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Life Sciences, University of Insubria, Via J. H. Dunant 3, 21100 Varese, Italy",
+          "Medical Devices Area, Institute of Digital Technologies for Personalized Healthcare—MeDiTech, Scuola Universitaria Professionale della Svizzera Italiana, Via La"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41c88b373517",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I133738476",
+        "institution_name": "University of Massachusetts Lowell",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Eastern Switzerland University of Applied Sciences (OST) Rapperswil‐Jona Switzerland",
+          "Plastics Engineering Department University of Massachusetts Lowell Massachusetts"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ecfa4f73729",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I145847075",
+        "institution_name": "TU Wien",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Microtechnology and Photonics, Hochschule OST (Eastern Switzerland University of Applied Sciences), Buchs SG, Switzerland",
+          "Institute of Materials Science and Technology, Faculty of Mechanical and Industrial Engineering, TU Wien, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e305070ebaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, University of Alberta, Edmonton, Canada",
+          "Department of Renewable Resources, University of Alberta, 751 General Services Building, Edmonton, Alberta, T6G 2H1 Canada",
+          "Man-Society-Environment (Programme MGU), Department of Environmental Sciences, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fb32aed4ec6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I161318765",
+        "institution_name": "University of California, Los Angeles",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Microbiology, Swiss Federal Institute of Aquatic Science and Technology, Dübendorf, Switzerland",
+          "Department of Human Genetics, Department of Biological Chemistry, and Howard Hughes Medical Institute, University of California Los Angeles, Los Angeles, USA",
+          "Department of Human Genetics, Department of Biological Chemistry, and Howard Hughes Medical Institute, University of California Los Angeles, Los Angeles, United"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74fc611e4f95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Environmental and Geomatic Engineering, ETH Zürich, Zurich, 8093, Switzerland",
+          "Key Laboratory of Integrated Regulation and Resources Development on Shallow Lakes, Ministry of Education, College of Environment, Hohai University, Nanjing, 21"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d78014e4c29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Secretariat of the Basel, Rotterdam and Stockholm Conventions, UN Environment Program, Geneva, Switzerland",
+          "UNEP Basel, Rotterdam and Stockholm Conventions Secretariat, Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b334acbfd857",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I204823248",
+        "institution_name": "Huazhong Agricultural University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "College of Plant Science and Technology, Department of Plant Protection, Huazhong Agricultural University, Wuhan, 430070, China",
+          "Institute of Environmental Engineering, ETH Zurich, Zurich 8093, Switzerland",
+          "National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Wuhan, 430070, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-532f7e7317cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I31528381",
+        "institution_name": "National Institute of Chemical Physics and Biophysics",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "National Institute of Chemical Physics and Biophysics, Tallinn, Estonia",
+          "The Compact Muon Solenoid (CMS) experiment, The European Organization for Nuclear Research (CERN), Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-615a1d57dc68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210124661",
+        "institution_name": "Institute of Nature Conservation",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce1e2526ef86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210133162",
+        "institution_name": "DVGW - Technologiezentrum Wasser",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Federal Office for the Environment FOEN (Hydrology Division), 3003, Bern, Switzerland",
+          "Federal Office for the Environment FOEN (Hydrology Division), CH-3003, Bern, Switzerland",
+          "TZW: DVGW-Technologiezentrum Wasser (German Water Centre), Karlsruher Str. 84, 76139, Karlsruhe, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f56dd7b4f28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387153651",
+        "institution_name": "Institute for the Study of Anthropic Impact and Sustainability in the Marine Environment",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Early PostDoc Mobility Grant - Swiss National Science Foundation, Bern, Switzerland",
+          "National Research Council (CNR) - Institute for the Study of Anthropic Impacts and Sustainability in Marine Environment (IAS), Via De Marini 16, 16149, Genova,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c524f4489a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I56067802",
+        "institution_name": "Université de Rennes",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Biogeochemistry and Pollutant Dynamics (IBP), Department of Environmental Systems Science, ETH Zürich, Switzerland",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3eb0e534efbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymeric Materials, Department of Materials, ETH Zurich, Vladimir-Prelog-Weg 5, 8093 Zurich, Switzerland",
+          "Monash Institute of Pharmaceutical Sciences, Monash University, 399 Royal Parade, Parkville, VIC 3152, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a1bb1f62e8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I79946792",
+        "institution_name": "Muğla University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department F.-A. Forel for Environmental and Aquatic Sciences, University of Geneva, 1205 Geneva, Switzerland",
+          "Department of Geological Engineering, Mugla Sitki Kocman University, Mugla 48000, Türkiye",
+          "Ecole Doctorale, Sciences et Technologies, Université de Bordeaux Montaigne, 33607 Pessac, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60beebfeb50a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I8901234",
+        "institution_name": "Foundation for Research and Technology Hellas",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ab972a914fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I106785703",
+        "institution_name": "Institut polytechnique de Grenoble",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Nestle Research Center, 1000 Lausanne, Switzerland",
+          "University Grenoble Alpes, CNRS, Grenoble INP, LGP2, F-38400 Grenoble, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7f9b726854c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I1344073410",
+        "institution_name": "Howard Hughes Medical Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Microbiology, Swiss Federal Institute of Aquatic Science and Technology, Dübendorf, Switzerland",
+          "Department of Human Genetics, Department of Biological Chemistry, and Howard Hughes Medical Institute, University of California Los Angeles, Los Angeles, USA",
+          "Department of Human Genetics, Department of Biological Chemistry, and Howard Hughes Medical Institute, University of California Los Angeles, Los Angeles, United"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bcdbc05deef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I143804889",
+        "institution_name": "Loughborough University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Evolutionary Anthropology University of Zurich Zurich Switzerland",
+          "School of Sport, Exercise and Health Sciences Loughborough University Loughborough UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b8c40a71d48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I153230381",
+        "institution_name": "Charles Sturt University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Institute for Land, Water and Society, Charles Sturt University, Albury, NSW, Australia",
+          "Ramsar Convention Secretariat, Rue Mauverney 28 1196, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e8d38d30eea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I157591606",
+        "institution_name": "University of Malawi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health, The Polytechnic, University of Malawi, Blantyre, Malawi",
+          "Department of Mechanical and Process Engineering (MAVT), ETH Zürich, Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc389696250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland",
+          "ProDelphinus, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f7960227800",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I27357992",
+        "institution_name": "Dalian University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Infrastructure Engineering, Dalian University of Technology, Dalian, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21836724b4b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2800048442",
+        "institution_name": "Center for International Environmental Law",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Center for International Environmental Law, Geneva, Switzerland",
+          "Center for International Environmental Law, Washington, DC, USA",
+          "Center for International Environmental Law, Washington, DC, USA; Center for International Environmental Law, Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45fd44bcb6de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          ") Department of Chemistry , University of Surrey , Stag Hill , Guild- ford , GU2 7XH , Surrey ( United Kingdom) ; (",
+          ") Institute of Terrestrial Ecosystems, ETH Zurich, Zurich (Switzerland",
+          ") WSL Swiss Federal Research Institute, Birmensdorf (Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4194267930e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210090489",
+        "institution_name": "State Key Laboratory of Pollution Control and Resource Reuse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "School of Life Sciences, University of Applied Sciences and Arts Northwestern Switzerland, Gründenstrasse 40, Muttenz CH-4132, Switzerland",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Xianlin Avenue 163, 210023 Nanjing, China",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Xianlin Avenue 163, 210023 Nanjing, China; School o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ed268ce5515",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210144807",
+        "institution_name": "Agricultural University Plovdiv",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre For Cleantech And Biomass Resource Efficiency, Agricultural University, 12 Mendeleev Boulevard, 4000 Plovdiv, Bulgaria",
+          "Centre for Cleantech and Biomass Resource Efficiency, Agricultural University, 12 Mendeleev Boulevard, 4000 Plovdiv, Bulgaria",
+          "Institute for Biomass and Resource Efficiency, University of Applied Sciences Northwestern Switzerland, 5210 Klosterzelgstrasse 2, 5210 Windisch, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3feb66548a28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4388891844",
+        "institution_name": "Centro de Investigación en Sanidad Animal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre for Fish and Wildlife Health, Department of Infectious Diseases and Pathobiology, University of Bern, Bern CH-3012, Switzerland",
+          "Fish Immunology and Pathology Laboratory, Animal Health Research Center (CISA-INIA), Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f0ab524cbd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4389425283",
+        "institution_name": "State of California",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "SEED Inc. Co., Los Angeles, California, USA",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be366f8e2a92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4390039253",
+        "institution_name": "Koch Institute for Integrative Cancer Research At MIT",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedicine, University of Basel, University Hospital of Basel, Hebelstrasse 20, 4031 Basel, Switzerland",
+          "Koch Institute for Integrative Cancer Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c99cc16d64d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4391767745",
+        "institution_name": "State Key Laboratory of Metal Matrix Composites",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Adolphe Merkle Institute University of Fribourg Chemin des Verdiers 4 1700 Fribourg Switzerland",
+          "Adolphe Merkle Institute, University of Fribourg, Chemin des Verdiers 4, 1700 Fribourg, Switzerland",
+          "School of Chemistry and Chemical Engineering Frontiers Science Center for Transformative Molecules State Key Laboratory for Metal Matrix Composite Materials Sha"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6679e45df37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I59606676",
+        "institution_name": "Universidade Federal do Pará",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Fish Ecology and Evolution, EAWAG Swiss Federal Institute of Aquatic Science and Technology, Kastanienbaum, Switzerland",
+          "Núcleo de Ecologia Aquática e Pesca da Amazônia (NEAP), Universidade Federal do Pará, Belém, Brazil",
+          "Núcleo de Ecologia Aquática e Pesca da Amazônia (NEAP), Universidade Federal do Pará, Belém, Brazil; Department of Fish Ecology and Evolution, EAWAG Swiss Feder"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf41d3bb86f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I67031392",
+        "institution_name": "Carleton University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Carleton University, Canada",
+          "Department of Biology, Carleton University, Ottawa, ON, Canada",
+          "Institute of Biology, University of Neuchâtel, Neuchâtel, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7de224a95342",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I91357014",
+        "institution_name": "Banaras Hindu University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Agroecosystem Specialist Group, IUCN-Commission on Ecosystem Management, Gland, Switzerland",
+          "Institute of Environment and Sustainable Development, Banaras Hindu University, Varanasi, Uttar Pradesh, 221005, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcc3ff2a7152",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Process Engineering (MAVT), ETH Zürich, Zürich, Switzerland",
+          "School of Engineering, University of KwaZulu-Natal, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c92be37b4afa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "(IFREMER, Laboratoire LER/PAC) Mathieu Pernice (University of Technology, Sydney)",
+          "EA -Shaping Environmental Action & University of Applied Sciences and Arts Western Switzerland // HES-SO, HEIG-VD, Yverdon-les-Bains, Switzerland",
+          "http://earthmind.org)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6e866ae77ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I115475287",
+        "institution_name": "Oklahoma State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department Environmental Toxicology, EAWAG – Swiss Federal Institute of Aquatic Science and Technology, Überlandstrasse 133, 8600 Dübendorf, Switzerland",
+          "Department of Integrative Biology, Oklahoma State University, 501 Life Science West, Stillwater, Oklahoma 74078, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a819bef4ba90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I118185606",
+        "institution_name": "Aga Khan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Aga Khan Development Network, Geneva, Switzerland",
+          "Department of Community Health Sciences, The Aga Khan University, Karachi, Sindh, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64b28606514d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I1279955124",
+        "institution_name": "Natural History Museum Vienna",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Central Research Laboratories, Natural History Museum Vienna, Burgring 7, 1010, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-deec4a28f77c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I13897259",
+        "institution_name": "Universidad Andrés Bello",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación para la Sustentabilidad, Facultad Ciencias de la Vida, Universidad Andrés Bello, Santiago, Chile",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a5860535590",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I147962203",
+        "institution_name": "Democritus University of Thrace",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, University of Pavia, Pavia, Italy; Institute of Earth Sciences, University of Applied Sciences and Arts of South",
+          "GERi Lab (Geomorphology, Edaphology and Riparian Area Laboratory), Democritus University of Thrace, Drama, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-469b153a7292",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I152429107",
+        "institution_name": "Jawaharlal Nehru University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Bioenergy and Energy Planning Research Group (BPE), IIC, ENAC, Station 18, Ecole Polytechnique Fédérale de Lausanne (EPFL), CH-1015, Lausanne, Switzerland",
+          "School of Environmental Sciences, Jawaharlal Nehru University, New Delhi, 110067, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d92a97174391",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I153648349",
+        "institution_name": "University of Leicester",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15b00ed5a3cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I157485424",
+        "institution_name": "Korea Advanced Institute of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea",
+          "Department of Environmental Chemistry, Eawag, Swiss Federal Institute of Aquatic Science and Technology, Dübendorf, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0ea2b7aa1df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I179531654",
+        "institution_name": "Shifa Tameer-e-Millat University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Monarch Business School, Flurstrasse 1, PO Box 30, CH-6332, Hagendorn-Zug, Switzerland",
+          "Monarch Business School, Hagendorn-Zug, Switzerland",
+          "Shifa Tameer-E-Millat University, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-294265e11a14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I181418319",
+        "institution_name": "SKEMA Business School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Moraltive, Olten, Switzerland",
+          "Skema Business School, Sophia-Antipolis, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10d320132788",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I184999862",
+        "institution_name": "Universidad de Salamanca",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical & Diagnostic Sciences, Faculty of Medicine University of Salamanca Salamanca Spain",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e55622950016",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I200166805",
+        "institution_name": "Guy's and St Thomas' NHS Foundation Trust",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Department of Intensive Care Medicine, Guy's and St Thomas’ NHS Foundation Trust, SE1 7EH London, UK",
+          "Santersus AG, 8001 Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47a65e513af0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I203474044",
+        "institution_name": "National Centre of Scientific Research \"Demokritos\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ENRACT, Agia Paraskevi, Greece",
+          "ENRACT, Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. \"Demokritos\", Agia Paraskevi 15310, Greece",
+          "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. “Demokritos”, Agia Paraskevi, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21e838091283",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I204722609",
+        "institution_name": "Queen's University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Geological Sciences, University of Bern, Bern, Switzerland",
+          "School of Environmental Studies, Queen's University, Kingston, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22e704cb5c4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I24906876",
+        "institution_name": "Institut Agro Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ITAP, Univ Montpellier, INRAE, Institut Agro, Montpellier, France",
+          "Institute of Environmental Engineering, ETH Zurich, Zurich, 8039, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59cf5ce66ac0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I263512288",
+        "institution_name": "Universidad Científica del Sur",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Carrera de Biologia Marina, Universidad Cientifica del Sur, Lima, Peru",
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall, UK",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0347b0bac470",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2802212778",
+        "institution_name": "AdventHealth Sebring",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Seed Health Inc., Los Angeles, California, USA",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cc10544bf7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2802565870",
+        "institution_name": "Senckenberg Research Institute and Natural History Museum Frankfurt/M",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Man-Society-Environment Program, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland",
+          "Department of Marine Zoology, Senckenberganlage 25, 60325 Frankfurt am Main, Germany",
+          "Department of Microbial Ecology, Biologische Anstalt Helgoland, Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Kurpromenade 201, 2749"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d5b9c9488b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I2802697327",
+        "institution_name": "Senckenberg - Leibniz Institution for Biodiversity and Earth System Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Man-Society-Environment Program, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland",
+          "Department of Marine Zoology, Senckenberganlage 25, 60325 Frankfurt am Main, Germany",
+          "Department of Microbial Ecology, Biologische Anstalt Helgoland, Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Kurpromenade 201, 2749"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f16ad224fb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, College of Sciences, University of Sharjah, University City, Sharjah, United Arab Emirates",
+          "Faculty of Medicine, University of Geneva, Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eff285a8b178",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I3130258093",
+        "institution_name": "American International School in Egypt",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "The American School In Switzerland (TASIS)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c069fe8d469",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I41125697",
+        "institution_name": "AgResearch",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "AgResearch Ltd., Grasslands Research Centre, Palmerston North, New Zealand",
+          "Institute of Agricultural Sciences, ETH Zurich (Eidgenössische Technische Hochschule Zürich), Zurich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2be7b70df464",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210088520",
+        "institution_name": "National Museum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Clinic for Zoo Animals, Exotic Pets and Wildlife, Vetsuisse Faculty, University of Zurich, Winterthurerstrasse 260, 8057 Zurich, Switzerland",
+          "Florisbad Quaternary Research, National Museum, Bloemfontein, 9300, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e211c48c391",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210090689",
+        "institution_name": "Oncogenesis Stress Signaling",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Maiersackerweg 27, 4242 Laufen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b78e00da271",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210100928",
+        "institution_name": "Ruralis - Institute for Rural and Regional Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Ruralis, Renens, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bce9558cfe06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210101141",
+        "institution_name": "Luxembourg Institute of Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Human Biomonitoring Research Unit, Department of Precision Health, Luxembourg Institute of Health (LIH), 1 A-B, Rue Thomas Edison, L-1445 Strassen, Luxembourg",
+          "Laboratory for Particles-Biology Interactions, Swiss Federal Laboratories for Materials Science and Technology (Empa), 9014 St. Gallen, Switzerland",
+          "Laboratory for Particles-Biology Interactions, Swiss Federal Laboratories for Materials Science and Technology (Empa), 9014 St. Gallen, Switzerland; Human Biomo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d00a05e45c64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210104684",
+        "institution_name": "VetAgro Sup",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2f0fda8af80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210109443",
+        "institution_name": "Institut de Physique de Rennes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Earth Sciences, University of Lausanne, Lausanne 1015, Switzerland",
+          "University of Rennes, CNRS, IPR (Institut de Physique de Rennes), UMR 6251, Rennes F-35000, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5eeec4e83f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210113529",
+        "institution_name": "Jožef Stefan International Postgraduate School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Computational Physics, Zurich University of Applied Sciences (ZHAW), Technikumstrasse 71, 8400 Winterthur, Switzerland",
+          "Jožef Stefan International Postgraduate School, Jamova cesta 39, 1000 Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02ab7aec9e34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210118969",
+        "institution_name": "Laboratoire de génie des procédés pour la bioraffinerie, les matériaux bio-sourcés et l’impression fonctionnelle",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "LGP2 - Laboratoire Génie des procédés papetiers (461 Rue de la Papeterie - 38402 ST MARTIN D'HERES CEDEX - France)",
+          "Nestlé Research Center | Centre de recherche Nestlé [Lausanne] (Switzerland)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fbb237fde0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210122553",
+        "institution_name": "New England Fishery Management Council",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "MDPI St. Alban-Anlage 66 4052 Basel , Switzerland",
+          "New England Fishery Management Council USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce4658aaa316",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210123095",
+        "institution_name": "Institute of Materials Research and Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical Sciences and Engineering École Polytechnique Fédérale de Lausanne (EPFL) Lausanne Switzerland",
+          "Institute of Materials Research and Engineering (IMRE) Agency for Science, Technology and Research (A*STAR) Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d09af750d1e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210123126",
+        "institution_name": "Silicon Austria Labs (Austria)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Silicon Austria Labs GmbH, Villach, Austria",
+          "École Polytechnique Fédérale de Lausanne, Neuchâtel, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57547b880d40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210128533",
+        "institution_name": "State Key Joint Laboratory of Environment Simulation and Pollution Control",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Central Environmental Laboratory (GR-CEL), Ecole Polytechnique Fédérale de Lausanne (EPFL), Lausanne CH-1015, Switzerland",
+          "Key Laboratory for Earth Surface and Processes, College of Urban and Environmental Sciences, Peking University, Beijing 100871, China",
+          "State Key Joint Laboratory of Environmental Simulation and Pollution Control, School of Environment, Tsinghua University, Beijing 100084, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3bdb47d64c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210129449",
+        "institution_name": "Max Planck Institute for Innovation and Competition",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Cambridge Centre for Environmental, Energy and Natural Resource Governance, University of Cambridge, Cambridge, UK",
+          "Group for Sustainability and Technology, ETH Zurich, Zurich, Switzerland",
+          "Net Zero Lab, Max Planck Institute for Innovation and Competition, Munich, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3557a714e3b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210130300",
+        "institution_name": "Swedish Species Information Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-329218a889a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210131560",
+        "institution_name": "Université Mohammed VI Polytechnique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "African Genome Center, University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco",
+          "Department of Ecology and Evolution, University of Lausanne, Lausanne, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9909eb09239",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210136404",
+        "institution_name": "Grønlands Naturinstitut",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Laboratory, Institute of Biology, University of Neuchâtel, Switzerland",
+          "Department of Birds and Mammals, Greenland Institute of Natural Resources, 3900 Nuuk, Greenland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f21f0ca45aaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210139915",
+        "institution_name": "American School of Milan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "The American School In Switzerland (TASIS)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-721831435bf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210151127",
+        "institution_name": "Instituto de Geociencias",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Atmospheric and Climate Science, ETH Zurich, Zurich, Switzerland",
+          "Institute of Geosciences, Spanish National Research Council (IGEO-UCM-CSIC), Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77971e274f23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4210160344",
+        "institution_name": "Tongji Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology-Head and Neck Surgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, P. R. China",
+          "Department of Pediatrics, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, P. R. China",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4393bb22c1e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I43814544",
+        "institution_name": "Sathyabama Institute of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2aa1491ef6ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387153250",
+        "institution_name": "Technologies & méthodes pour les agricultures de demain",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ITAP, Univ Montpellier, INRAE, Institut Agro, Montpellier, France",
+          "Institute of Environmental Engineering, ETH Zurich, Zurich, 8039, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-374d23a179a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387155365",
+        "institution_name": "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "ENRACT, Agia Paraskevi, Greece",
+          "ENRACT, Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. \"Demokritos\", Agia Paraskevi 15310, Greece",
+          "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. “Demokritos”, Agia Paraskevi, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-afbd4f8817a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387155503",
+        "institution_name": "Unité Mixte de Recherche Epidémiologique et de Surveillance Transport Travail Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "ReSe Applications LLC, 9500 Wil, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-647892ab1826",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4387156363",
+        "institution_name": "Institut Agama Kristen Negeri Manado",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Gimac, Via roma 5, Castronno, VA, Italy",
+          "eXgineering, Via Cantonale, Manno, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-229fa9f68509",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4388482734",
+        "institution_name": "Malawi University of Business and Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health, The Polytechnic, University of Malawi, Blantyre, Malawi",
+          "Department of Mechanical and Process Engineering (MAVT), ETH Zürich, Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-586a6441c54f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4391767770",
+        "institution_name": "State Key Laboratory of Urban Water Resources and Water Environment",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Ecole Polytechnique Fédérale de Lausanne – EPFL, Central Environmental Laboratory, IIE, ENAC, Station 2, CH-1015, Lausanne, Switzerland",
+          "State Key Laboratory of Urban Water Resource and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, People's Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9030473d2a59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4403386794",
+        "institution_name": "Centre Observation, Impacts, Énergie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre of Observations, Impacts, Energy, MINES Paris Tech, PSL University, Sophia Antipolis, Paris, France",
+          "LCA Research Group, Agroscope, Reckenholzstrasse 191, Zurich, 8046, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-842e27600937",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405267552",
+        "institution_name": "Big Health Inc. (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Seed Health Inc., Los Angeles, California, USA",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5201705bafc6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405270109",
+        "institution_name": "Institute for Bioengineering and Biosciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute for Bioengineering and Biosciences and Institute for Health and Bioeconomy (i4HB), Instituto Superior Técnico, Universidade de Lisboa, Lisbon, Portuga",
+          "École Polytechnique Fédérale de Lausanne, Écublens, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b41ca46d093f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405270787",
+        "institution_name": "Universitas Muhammadiyah Manado",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "Gimac, Via roma 5, Castronno, VA, Italy",
+          "eXgineering, Via Cantonale, Manno, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06f5b489bd5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405276805",
+        "institution_name": "Singapore American School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\""
+        ],
+        "affiliation_examples": [
+          "The American School In Switzerland (TASIS)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e53fdd5a2c74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405287390",
+        "institution_name": "Central Research Laboratories",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Central Research Laboratories, Natural History Museum Vienna, Burgring 7, 1010, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50860073d445",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I4405392",
+        "institution_name": "Boğaziçi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, 34342, Istanbul, Turkey",
+          "Swiss Federal Laboratories for Materials Science and Technology, Lerchenfeldstrasse 5, 9014, Saint Gall, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02f5bc4c5e63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology-Head and Neck Surgery, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, P. R. China",
+          "Department of Pediatrics, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, P. R. China",
+          "Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad05778d7cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I5085271",
+        "institution_name": "Hanken School of Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Hanken School of Economics, Helsinki, Finland",
+          "University of St. Gallen, St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5fb7389467d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I60158472",
+        "institution_name": "Concordia University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering, Gina Cody School of Engineering and Computer Science, Concordia University, Montréal, Québec, Canada",
+          "Industrial Process and Energy Systems Engineering (IPESE), Ecole Polytechnique Fédérale de Lausanne, Sion, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e5fa9cb9dd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I70768539",
+        "institution_name": "École Nationale Supérieure des Mines de Paris",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Centre of Observations, Impacts, Energy, MINES Paris Tech, PSL University, Sophia Antipolis, Paris, France",
+          "LCA Research Group, Agroscope, Reckenholzstrasse 191, Zurich, 8046, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cc18befc65f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Switzerland?",
+      "evidence": {
+        "institution_id": "I79093821",
+        "institution_name": "Research Institute of Organic Agriculture",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Switzerland\"",
+          "author country CH"
+        ],
+        "affiliation_examples": [
+          "Department of Livestock Sciences, Research Institute of Organic Agriculture FiBL, Frick, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19dccbff9d14",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210112383",
+        "institution_name": "Nestlé (Switzerland)",
+        "works": 17
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-147b168cbee8",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405272998",
+        "institution_name": "Services Industriels de Genève (Switzerland)",
+        "works": 10
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a20fae350c5b",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I163613716",
+        "institution_name": "United Nations Economic Commission for Europe",
+        "works": 7
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2534a32ed21b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2417206691",
+        "title": "[Parasitology and human medical preventive importance of Toxoplasma gondii].",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d769fa86044",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2999397792",
+        "title": "Microplastiques primaires dans les océans",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f01df1ea5a5c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407342323",
+        "title": "Dossier « L’évaluation des jeux sérieux sur les thématiques agro-environnementales, territoriales et alimentaires » – Willy Christian Kriz: Current trends and challenges in evaluating the use of games in research",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a24dcbd9d272",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4410720890",
+        "title": "Life Cycle Assessment Comparison For Medical Nutrition Packaging",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-276b86cac27c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7131387848",
+        "title": "Microplastiques : une menace silencieuse pour vos reins ?",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

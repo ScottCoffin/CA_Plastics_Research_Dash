@@ -1,0 +1,1732 @@
+{
+  "accuracy_rule": "Validated requires human-labelled gold data; no regional gold labels are available. Small counts are marked insufficient data; other tags are experimental.",
+  "as_of": "2026-11-26T01:15:33Z",
+  "cooccurrence": {
+    "min_pair_n": 5,
+    "pairs": [
+      {
+        "N": 50,
+        "a": "air",
+        "b": "analytical_methods",
+        "jaccard": 0.0,
+        "label_a": "Air & atmosphere",
+        "label_b": "Analytical methods",
+        "lift": 0.0,
+        "n_a": 3,
+        "n_ab": 0,
+        "n_b": 7,
+        "phi": -0.1019,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "ecotoxicology_and_trophic_transfer",
+        "jaccard": 0.0588,
+        "label_a": "Air & atmosphere",
+        "label_b": "Ecotoxicology & food webs",
+        "lift": 1.1111,
+        "n_a": 3,
+        "n_ab": 1,
+        "n_b": 15,
+        "phi": 0.0184,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.4,
+        "label_a": "Air & atmosphere",
+        "label_b": "Fate & transport",
+        "lift": 8.3333,
+        "n_a": 3,
+        "n_ab": 2,
+        "n_b": 4,
+        "phi": 0.5463,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0769,
+        "label_a": "Air & atmosphere",
+        "label_b": "Human exposure & health",
+        "lift": 1.5152,
+        "n_a": 3,
+        "n_ab": 1,
+        "n_b": 11,
+        "phi": 0.0691,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.1176,
+        "label_a": "Air & atmosphere",
+        "label_b": "Occurrence & monitoring",
+        "lift": 2.0833,
+        "n_a": 3,
+        "n_ab": 2,
+        "n_b": 16,
+        "phi": 0.1878,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Air & atmosphere",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 3,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Air & atmosphere",
+        "label_b": "Risk assessment",
+        "lift": 0.0,
+        "n_a": 3,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": -0.0361,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.1429,
+        "label_a": "Air & atmosphere",
+        "label_b": "Soil & agriculture",
+        "lift": 3.3333,
+        "n_a": 3,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": 0.1965,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "air",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.1667,
+        "label_a": "Air & atmosphere",
+        "label_b": "Wastewater & treatment",
+        "lift": 4.1667,
+        "n_a": 3,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": 0.2359,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "ecotoxicology_and_trophic_transfer",
+        "jaccard": 0.0476,
+        "label_a": "Analytical methods",
+        "label_b": "Ecotoxicology & food webs",
+        "lift": 0.4762,
+        "n_a": 7,
+        "n_ab": 1,
+        "n_b": 15,
+        "phi": -0.1384,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.0,
+        "label_a": "Analytical methods",
+        "label_b": "Fate & transport",
+        "lift": 0.0,
+        "n_a": 7,
+        "n_ab": 0,
+        "n_b": 4,
+        "phi": -0.119,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0588,
+        "label_a": "Analytical methods",
+        "label_b": "Human exposure & health",
+        "lift": 0.6494,
+        "n_a": 7,
+        "n_ab": 1,
+        "n_b": 11,
+        "phi": -0.0751,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.15,
+        "label_a": "Analytical methods",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.3393,
+        "n_a": 7,
+        "n_ab": 3,
+        "n_b": 16,
+        "phi": 0.0939,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Analytical methods",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 7,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "risk_assessment",
+        "jaccard": 0.1429,
+        "label_a": "Analytical methods",
+        "label_b": "Risk assessment",
+        "lift": 7.1429,
+        "n_a": 7,
+        "n_ab": 1,
+        "n_b": 1,
+        "phi": 0.3541,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0909,
+        "label_a": "Analytical methods",
+        "label_b": "Soil & agriculture",
+        "lift": 1.4286,
+        "n_a": 7,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": 0.0576,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "analytical_methods",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.1,
+        "label_a": "Analytical methods",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.7857,
+        "n_a": 7,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": 0.0935,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.1875,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Fate & transport",
+        "lift": 2.5,
+        "n_a": 15,
+        "n_ab": 3,
+        "n_b": 4,
+        "phi": 0.2896,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.625,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Human exposure & health",
+        "lift": 3.0303,
+        "n_a": 15,
+        "n_ab": 10,
+        "n_b": 11,
+        "phi": 0.7059,
+        "status": "sufficient"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.4762,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Occurrence & monitoring",
+        "lift": 2.0833,
+        "n_a": 15,
+        "n_ab": 10,
+        "n_b": 16,
+        "phi": 0.4865,
+        "status": "sufficient"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 15,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Risk assessment",
+        "lift": 0.0,
+        "n_a": 15,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": -0.0935,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0526,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Soil & agriculture",
+        "lift": 0.6667,
+        "n_a": 15,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": -0.0727,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0556,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.8333,
+        "n_a": 15,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": -0.0322,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.1538,
+        "label_a": "Fate & transport",
+        "label_b": "Human exposure & health",
+        "lift": 2.2727,
+        "n_a": 4,
+        "n_ab": 2,
+        "n_b": 11,
+        "phi": 0.1993,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.25,
+        "label_a": "Fate & transport",
+        "label_b": "Occurrence & monitoring",
+        "lift": 3.125,
+        "n_a": 4,
+        "n_ab": 4,
+        "n_b": 16,
+        "phi": 0.4299,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Fate & transport",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 4,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Fate & transport",
+        "label_b": "Risk assessment",
+        "lift": 0.0,
+        "n_a": 4,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": -0.0421,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.125,
+        "label_a": "Fate & transport",
+        "label_b": "Soil & agriculture",
+        "lift": 2.5,
+        "n_a": 4,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": 0.1474,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "fate_transport_and_sorption",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.1429,
+        "label_a": "Fate & transport",
+        "label_b": "Wastewater & treatment",
+        "lift": 3.125,
+        "n_a": 4,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": 0.1848,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "human_exposure_and_health_risk",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.2857,
+        "label_a": "Human exposure & health",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.7045,
+        "n_a": 11,
+        "n_ab": 6,
+        "n_b": 16,
+        "phi": 0.2567,
+        "status": "sufficient"
+      },
+      {
+        "N": 50,
+        "a": "human_exposure_and_health_risk",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Human exposure & health",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 11,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "human_exposure_and_health_risk",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Human exposure & health",
+        "label_b": "Risk assessment",
+        "lift": 0.0,
+        "n_a": 11,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": -0.0759,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "human_exposure_and_health_risk",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0667,
+        "label_a": "Human exposure & health",
+        "label_b": "Soil & agriculture",
+        "lift": 0.9091,
+        "n_a": 11,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": -0.0161,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "human_exposure_and_health_risk",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0714,
+        "label_a": "Human exposure & health",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.1364,
+        "n_a": 11,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": 0.0214,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "occurrence_and_monitoring",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Plastisphere",
+        "lift": null,
+        "n_a": 16,
+        "n_ab": 0,
+        "n_b": 0,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "occurrence_and_monitoring",
+        "b": "risk_assessment",
+        "jaccard": 0.0625,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Risk assessment",
+        "lift": 3.125,
+        "n_a": 16,
+        "n_ab": 1,
+        "n_b": 1,
+        "phi": 0.2082,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "occurrence_and_monitoring",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.1053,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Soil & agriculture",
+        "lift": 1.25,
+        "n_a": 16,
+        "n_ab": 2,
+        "n_b": 5,
+        "phi": 0.0572,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "occurrence_and_monitoring",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0526,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.7812,
+        "n_a": 16,
+        "n_ab": 1,
+        "n_b": 4,
+        "phi": -0.0443,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "plastisphere",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Plastisphere",
+        "label_b": "Risk assessment",
+        "lift": null,
+        "n_a": 0,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "plastisphere",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0,
+        "label_a": "Plastisphere",
+        "label_b": "Soil & agriculture",
+        "lift": null,
+        "n_a": 0,
+        "n_ab": 0,
+        "n_b": 5,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "plastisphere",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0,
+        "label_a": "Plastisphere",
+        "label_b": "Wastewater & treatment",
+        "lift": null,
+        "n_a": 0,
+        "n_ab": 0,
+        "n_b": 4,
+        "phi": null,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "risk_assessment",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.2,
+        "label_a": "Risk assessment",
+        "label_b": "Soil & agriculture",
+        "lift": 10.0,
+        "n_a": 1,
+        "n_ab": 1,
+        "n_b": 5,
+        "phi": 0.4286,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "risk_assessment",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0,
+        "label_a": "Risk assessment",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.0,
+        "n_a": 1,
+        "n_ab": 0,
+        "n_b": 4,
+        "phi": -0.0421,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 50,
+        "a": "soil_and_agriculture",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.2857,
+        "label_a": "Soil & agriculture",
+        "label_b": "Wastewater & treatment",
+        "lift": 5.0,
+        "n_a": 5,
+        "n_ab": 2,
+        "n_b": 4,
+        "phi": 0.3932,
+        "status": "insufficient_data"
+      }
+    ],
+    "variant": "unscreened_domain_tags",
+    "window": "complete_years",
+    "window_years": {
+      "from": 2013,
+      "to": 2025
+    }
+  },
+  "generated_at": "2026-12-01T16:04:21+00:00",
+  "last_complete_year": 2025,
+  "lens": {
+    "caption": "Lens counts are not available for this regional export.",
+    "framing_rule": "not computed",
+    "message": "No regional analytic lens is computed.",
+    "series": [],
+    "status": "not_available"
+  },
+  "notice": "These are unscreened OpenAlex query hits. Topic tags are provisional domain labels; no regional relevance screening has been applied.",
+  "page_scope": "Counts and shares of unscreened Uruguay works by publication year. This is not a measure of importance.",
+  "plastic_related_by_year": [
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2013
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2014
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 2015
+    },
+    {
+      "count": 4,
+      "partial": false,
+      "year": 2016
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2017
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2018
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 2019
+    },
+    {
+      "count": 5,
+      "partial": false,
+      "year": 2020
+    },
+    {
+      "count": 7,
+      "partial": false,
+      "year": 2021
+    },
+    {
+      "count": 9,
+      "partial": false,
+      "year": 2022
+    },
+    {
+      "count": 4,
+      "partial": false,
+      "year": 2023
+    },
+    {
+      "count": 6,
+      "partial": false,
+      "year": 2024
+    },
+    {
+      "count": 7,
+      "partial": false,
+      "year": 2025
+    },
+    {
+      "count": 17,
+      "partial": true,
+      "year": 2026
+    }
+  ],
+  "region_name": "Uruguay",
+  "schema": "bq4-v1",
+  "scope": "uruguay",
+  "tags": [
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.2,
+          "year": 2020
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2021
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.1111111111111111,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 0,
+          "partial": true,
+          "share": 0.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 3,
+      "label": "Air & atmosphere",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "air"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2018
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 1.0,
+          "year": 2019
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2020
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 2021
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2025
+        },
+        {
+          "count": 6,
+          "partial": true,
+          "share": 0.35294117647058826,
+          "year": 2026
+        }
+      ],
+      "complete_works": 7,
+      "label": "Analytical methods",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "analytical_methods"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 1.0,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2016
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.6,
+          "year": 2020
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2021
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2024
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.42857142857142855,
+          "year": 2025
+        },
+        {
+          "count": 4,
+          "partial": true,
+          "share": 0.23529411764705882,
+          "year": 2026
+        }
+      ],
+      "complete_works": 15,
+      "label": "Ecotoxicology & food webs",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "ecotoxicology_and_trophic_transfer"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.2,
+          "year": 2020
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2021
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.1111111111111111,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2025
+        },
+        {
+          "count": 3,
+          "partial": true,
+          "share": 0.17647058823529413,
+          "year": 2026
+        }
+      ],
+      "complete_works": 4,
+      "label": "Fate & transport",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "fate_transport_and_sorption"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 1.0,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2016
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.4,
+          "year": 2020
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2021
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.1111111111111111,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2024
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 2025
+        },
+        {
+          "count": 2,
+          "partial": true,
+          "share": 0.11764705882352941,
+          "year": 2026
+        }
+      ],
+      "complete_works": 11,
+      "label": "Human exposure & health",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "human_exposure_and_health_risk"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 1.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.8,
+          "year": 2020
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 2021
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.7142857142857143,
+          "year": 2025
+        },
+        {
+          "count": 6,
+          "partial": true,
+          "share": 0.35294117647058826,
+          "year": 2026
+        }
+      ],
+      "complete_works": 16,
+      "label": "Occurrence & monitoring",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "occurrence_and_monitoring"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2020
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2021
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 1,
+          "partial": true,
+          "share": 0.058823529411764705,
+          "year": 2026
+        }
+      ],
+      "complete_works": 0,
+      "label": "Plastisphere",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "plastisphere"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2020
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2021
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 2,
+          "partial": true,
+          "share": 0.11764705882352941,
+          "year": 2026
+        }
+      ],
+      "complete_works": 1,
+      "label": "Risk assessment",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "risk_assessment"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.2,
+          "year": 2020
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 2021
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2025
+        },
+        {
+          "count": 1,
+          "partial": true,
+          "share": 0.058823529411764705,
+          "year": 2026
+        }
+      ],
+      "complete_works": 5,
+      "label": "Soil & agriculture",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "soil_and_agriculture"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 2019
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.2,
+          "year": 2020
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2021
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 2025
+        },
+        {
+          "count": 3,
+          "partial": true,
+          "share": 0.17647058823529413,
+          "year": 2026
+        }
+      ],
+      "complete_works": 4,
+      "label": "Wastewater & treatment",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "wastewater_and_treatment"
+    }
+  ],
+  "tags_excluded": [],
+  "unit": "unscreened Uruguay work",
+  "version": {
+    "builder": "scripts/build_topics_json.py",
+    "file": "topics_timeseries.json",
+    "region": "uruguay",
+    "schema": "bq4-v1",
+    "source": "region index domain_tags"
+  }
+}

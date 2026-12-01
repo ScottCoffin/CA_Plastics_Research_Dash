@@ -1,0 +1,188 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:30:09Z",
+  "region": "nicaragua",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-63c47e2ca017",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nicaragua?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nicaragua\"",
+          "author country NI"
+        ],
+        "affiliation_examples": [
+          "Animal Physiology Laboratory, National Autonomous University of Nicaragua (UNAN-León), Central Building, next to La Merced Church, 68, León, Nicaragua",
+          "Department of Cell Biology, Functional Biology and Physical Anthropology, Universidad de Valencia, Dr. Moliner 50, Burjassot 46100, Valencia, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cf3426ebf57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nicaragua?",
+      "evidence": {
+        "institution_id": "I4210122576",
+        "institution_name": "Universidad del Valle",
+        "works": 1,
+        "signals": [
+          "author country NI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2df605de91fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nicaragua?",
+      "evidence": {
+        "institution_id": "I62520931",
+        "institution_name": "National University of Engineering",
+        "works": 1,
+        "signals": [
+          "author country NI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65e5b1602571",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nicaragua?",
+      "evidence": {
+        "institution_id": "I91732220",
+        "institution_name": "Universidad del Valle",
+        "works": 1,
+        "signals": [
+          "author country NI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ff96d5bc734",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3008155698",
+        "title": "Microplásticos en las costas del Pacífico de Nicaragua",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-197c059c63b6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3045642410",
+        "title": "Biopolímeros para uso agroindustrial: Alternativa sostenible para la elaboración de una película de almidón termoplástico biodegradable",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d24ac56695a0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4395012993",
+        "title": "Contaminación por macrobasura marina en la barra de Hong Sound, Bluefields, Costa Caribe Sur de Nicaragua",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1141b3ba6653",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4401013633",
+        "title": "Microplásticos en un ecosistema lagunar del trópico húmedo nicaragüense y su incidencia en poblaciones de Crassostrea rhizophorae",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28d678c7b9dd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167264570",
+        "title": "Uso de plástico reciclado como reemplazo de agregado grueso en concreto permeable",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

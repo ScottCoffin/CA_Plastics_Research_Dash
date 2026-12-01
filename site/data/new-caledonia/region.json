@@ -1,0 +1,546 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "new-caledonia",
+  "name": "New Caledonia",
+  "iso": "NC",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 18,
+    "first_year": 2014,
+    "last_complete_year": 2025,
+    "works_with_pmid": 10
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 13
+    },
+    {
+      "id": "T11656",
+      "name": "Turtle Biology and Conservation",
+      "count": 2
+    },
+    {
+      "id": "T10230",
+      "name": "Marine and fisheries research",
+      "count": 1
+    },
+    {
+      "id": "T10659",
+      "name": "Marine animal studies overview",
+      "count": 1
+    },
+    {
+      "id": "T12213",
+      "name": "Marine Ecology and Invasive Species",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I1319399744",
+      "name": "Pacific Community",
+      "ror": "https://ror.org/05ewdm369",
+      "type": "government",
+      "works": 8
+    },
+    {
+      "id": "I4210107956",
+      "name": "Institut de Recherche pour le Développement",
+      "ror": "https://ror.org/01j4h9t83",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I102190016",
+      "name": "University of New Caledonia",
+      "ror": "https://ror.org/02jrgcx64",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4405258534",
+      "name": "Institut de sciences exactes et appliquées",
+      "ror": "https://ror.org/00vdhyk55",
+      "type": "facility",
+      "works": 2
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5060588028",
+      "name": "Lauriane Escalle",
+      "works": 5
+    },
+    {
+      "id": "A5083654336",
+      "name": "Karen Bourgeois",
+      "works": 2
+    },
+    {
+      "id": "A5084007929",
+      "name": "Nolwenn Callac",
+      "works": 2
+    },
+    {
+      "id": "A5088276238",
+      "name": "Carolane Giraud",
+      "works": 2
+    },
+    {
+      "id": "A5090033063",
+      "name": "Joe Scutt Phillips",
+      "works": 2
+    },
+    {
+      "id": "A5007787451",
+      "name": "Paul Hamer",
+      "works": 1
+    },
+    {
+      "id": "A5008085346",
+      "name": "Valérie Sarramégna",
+      "works": 1
+    },
+    {
+      "id": "A5016528089",
+      "name": "Kiara Vuibert",
+      "works": 1
+    },
+    {
+      "id": "A5022362734",
+      "name": "Yves Letourneur",
+      "works": 1
+    },
+    {
+      "id": "A5027074702",
+      "name": "Colette C. C. Wabnitz",
+      "works": 1
+    },
+    {
+      "id": "A5027525471",
+      "name": "C. Majorel",
+      "works": 1
+    },
+    {
+      "id": "A5031004062",
+      "name": "Sylvain Agostini",
+      "works": 1
+    },
+    {
+      "id": "A5032893277",
+      "name": "Laurent Wantiez",
+      "works": 1
+    },
+    {
+      "id": "A5035610646",
+      "name": "Tristan Berr",
+      "works": 1
+    },
+    {
+      "id": "A5054597016",
+      "name": "Cynthia Lagourgue",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 12
+    },
+    {
+      "iso": "RE",
+      "name": "Réunion",
+      "works": 8
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 7
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 5
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 5
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 3
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 2
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 2
+    },
+    {
+      "iso": "NZ",
+      "name": "New Zealand",
+      "works": 2
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in New Caledonia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in New Caledonia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in New Caledonia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in New Caledonia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from New Caledonia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in New Caledonia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows New Caledonia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

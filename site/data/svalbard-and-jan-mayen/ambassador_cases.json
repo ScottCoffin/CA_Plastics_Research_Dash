@@ -1,0 +1,84 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:58:11Z",
+  "region": "svalbard-and-jan-mayen",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b61c4bffdb53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Svalbard and Jan Mayen?",
+      "evidence": {
+        "institution_id": "I200650556",
+        "institution_name": "University of Agder",
+        "works": 1,
+        "signals": [
+          "author country SJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37f7194d499a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Svalbard and Jan Mayen?",
+      "evidence": {
+        "institution_id": "I2802079931",
+        "institution_name": "Nord University",
+        "works": 1,
+        "signals": [
+          "author country SJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a94abe6c8a4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Svalbard and Jan Mayen?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 1,
+        "signals": [
+          "author country SJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

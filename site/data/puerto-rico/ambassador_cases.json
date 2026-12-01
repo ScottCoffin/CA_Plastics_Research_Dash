@@ -1,0 +1,135 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:07:42Z",
+  "region": "puerto-rico",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-58b4e3ed2077",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Puerto Rico?",
+      "evidence": {
+        "institution_id": "I1336096307",
+        "institution_name": "United States Department of Agriculture",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Puerto Rico\""
+        ],
+        "affiliation_examples": [
+          "USDA Forest Service, Northern Research Station, Luquillo, Puerto Rico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ab4023b71aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Puerto Rico?",
+      "evidence": {
+        "institution_id": "I1313416372",
+        "institution_name": "US Forest Service",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Puerto Rico\""
+        ],
+        "affiliation_examples": [
+          "USDA Forest Service, Northern Research Station, Luquillo, Puerto Rico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35581a2fb029",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Puerto Rico?",
+      "evidence": {
+        "institution_id": "I16944753",
+        "institution_name": "Clarkson University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Puerto Rico\"",
+          "author country PR"
+        ],
+        "affiliation_examples": [
+          "Assistant Professor, Dept. of Civil and Environmental Engineering, Clarkson Univ., Potsdam, NY",
+          "Clarkson Univ",
+          "Graduate Student, Dept. of Civil and Environmental Engineering, Clarkson Univ., Potsdam, NY"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd8676d2580f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Puerto Rico?",
+      "evidence": {
+        "institution_id": "I4210107718",
+        "institution_name": "Northern Research Station",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Puerto Rico\""
+        ],
+        "affiliation_examples": [
+          "USDA Forest Service, Northern Research Station, Luquillo, Puerto Rico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1b3391f4648",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Puerto Rico?",
+      "evidence": {
+        "institution_id": "I1341432633",
+        "institution_name": "Atlantic International University",
+        "works": 1,
+        "signals": [
+          "author country PR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

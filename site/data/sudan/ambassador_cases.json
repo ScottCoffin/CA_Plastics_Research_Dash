@@ -1,0 +1,315 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:54:27Z",
+  "region": "sudan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 12,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 12,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ec46aea988b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I195459967",
+        "institution_name": "Mizoram University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, School of Earth Sciences and Natural Resources Management, Mizoram University, Aizawl, 796004, India",
+          "Department of Environmental Sciences, School of Earth Sciences & Natural Resources Management, Mizoram University, Aizawl, 796004, India",
+          "Department of Environmental Studies, College of Natural Resources & Environmental Studies, University of Bahri, Khartoum North, Khartoum, 11111, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dee9dd43a028",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, College of Food and Agriculture Sciences King Saud University, Riyadh, Kingdom of Saudi Arabia",
+          "Department of Agricultural and Biological Engineering, Faculty of Engineering, University of Khartoum, Khartoum, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e31be7b5813d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I123900574",
+        "institution_name": "Pohang University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Pohang University of Science and Technology (POSTECH), Pohang, Gyeongsangbuk-do 37673, Republic of Korea",
+          "Department of Chemical Engineering, Pohang University of Science and Technology (POSTECH), Pohang, Gyeongsangbuk-do 37673, Republic of Korea; Department of Chem",
+          "Department of Chemical Engineering, University of Khartoum, Khartoum 11115, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03f09d408f3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I142608572",
+        "institution_name": "Prince Sattam Bin Abdulaziz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Building & Construction Technology Department, Bayan College of Science and Technology, Khartoum 210, Sudan",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, Alkharj 16273, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91d1e14cdc23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I153473198",
+        "institution_name": "North China Electric Power University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, North China Electric Power University, Beijing, 102206, PR China",
+          "College of Environmental Science and Engineering, North China Electric Power University, Beijing, 102206, PR China; Department of Chemical Engineering, Faculty",
+          "Department of Chemical Engineering, Faculty of Engineering and Technical Studies, University of Kordofan, El Obeid, 51111, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f590861a8644",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I168685008",
+        "institution_name": "International Centre of Insect Physiology and Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Entomology, Faculty of Public & Environmental Health University of Kordofan El Obeid Sudan",
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6552b1e9dcde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I20230540",
+        "institution_name": "University of Miskolc",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "College of Petroleum Geology and Minerals, University of Bahri, Khartoum, Sudan",
+          "Faculty of Earth and Environmental Sciences and Engineering, University of Miskolc, Miskolc, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08dd45b65d37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I227486990",
+        "institution_name": "University of Szeged",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "College of Petroleum Geology and Minerals, University of Bahri, Khartoum, Sudan",
+          "Department of Geology, University of Szeged, Szeged, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee2dff9ebea3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I4391768087",
+        "institution_name": "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Agricultural Research Corporation, Al Jazirah, P.O. Box 126, Wad Medani, Sudan",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-Ecosystems, College of Ecology, Lanzhou University, Lanzhou, 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e9d44563ba8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I4405276881",
+        "institution_name": "Red Sea University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Faculty of Marine Sciences and Fisheries, Red Sea University, Port Sudan, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56c9137867b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Agricultural Research Corporation, Al Jazirah, P.O. Box 126, Wad Medani, Sudan",
+          "State Key Laboratory of Herbage Improvement and Grassland Agro-Ecosystems, College of Ecology, Lanzhou University, Lanzhou, 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9874fc2ffeef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Sudan?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Sudan\"",
+          "author country SD"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, College of Engineering and Technology of Industries, Sudan University of Science and Technology, Khartoum, Sudan",
+          "James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom",
+          "Safat College of Science and Technology, Khartoum, Sudan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

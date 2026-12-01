@@ -1,0 +1,4340 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:07:11Z",
+  "region": "taiwan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 183,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 183,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-af74a6653245",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Centre for Research and Graduate Studies, University of Cyberjaya, Persiaran Bestari, 63000, Cyberjaya, Selangor, Malaysia",
+          "Department of Biology, Institute of Bioinformatics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, Tamil Nadu 60"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a32a84ff464b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I79775147",
+        "institution_name": "Nong Lam University Ho Chi Minh City",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Environmental Engineering, National Kaohsiung University of Science and Technology, Kaohsiung 81157, Taiwan",
+          "Department of Marine Environmental Engineering, National Kaohsiung University of Science and Technology, Kaohsiung, 81157, Taiwan",
+          "Faculty of Environment and Natural Resources, Nong Lam University of Ho Chi Minh City, Hamlet 6, Linh Trung Ward, Thu Duc City, Ho Chi Minh City 700000, Viet Na"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5665ec3119b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Guishan 333, Taoyuan, Taiwan",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan, Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b14a5730439a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 8187, LOG, Laboratoire d’Océanologie Et de Géosciences, Station Marine de Wimereux, Univ. Lille, 59000, Lille, France",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung, 20224, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-846d0ab0dad6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) & Department of Environmental Engineering, Chung Yuan Christian University, Taoyuan 320314, Taiwan;",
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) & Department of Environmental Engineering, Chung Yuan Christian University, Taoyuan, 320314, Taiwan",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3178af10cfa4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "BDepartment of Environmental Sciences, Government College University Faisalabad, Faisalabad, Punjab 38000, Pakistan",
+          "CDepartment of Biological Sciences and Technology, China Medical University, Taichung 40402, Taiwan",
+          "China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2ff03df95a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387153834",
+        "institution_name": "Universitas Pertamina",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Environmental Solution (CVISION), Universitas Pertamina, Jalan Sinabung II, Terusan Simprug, Jakarta 12220, Indonesia",
+          "Center for Environmental Solution (CVISION), Universitas Pertamina, Jalan Sinabung II, Terusan Simprug, Jakarta, 12220, Indonesia",
+          "Center for Interdisciplinary Research on Ecology and Sustainability, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien 97"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92836c8ec690",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Marine Biology, National Taiwan Ocean University, Keelung, 202301, Taiwan",
+          "Key Laboratory of the Ministry of Education for Coastal and Wetland Ecosystems, College of the Environment and Ecology, Xiamen University, Xiamen, 361102, Fujia",
+          "Key Laboratory of the Ministry of Education for Coastal and Wetland Ecosystems, College of the Environment and Ecology, Xiamen University, Xiamen, Fujian 361102"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b19b02e8cbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory, Faculty of Electrical Engineering and Computer Science, VSB - Technical University of Ostrava, 17. listopa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32a701900721",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Tropical Marine Bio-resources and Ecology, South China Sea Institute of Oceanology, Chinese Academy of Sciences, Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff25a346209b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I24245652",
+        "institution_name": "Mindanao State University – Iligan Institute of Technology",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for the Study of Sediments, National Kaohsiung University of Science and Technology, Kaohsiung 81157, Taiwan",
+          "Center for the Study of Sediments, National Kaohsiung University of Science and Technology, Kaohsiung, 81157, Taiwan",
+          "Department of Environmental Science, School of Interdisciplinary Studies, Mindanao State University-Iligan Institute of Technology, 9200, Iligan City, Philippin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e0f3aff9bab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1310815967",
+        "institution_name": "Central European Institute of Technology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory, Faculty of Electrical Engineering and Computer Science, VSB - Technical University of Ostrava, 17. listopa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bac2968831b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I177233841",
+        "institution_name": "Vietnam National University, Hanoi",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Graduate Institute of Applied Geology, National Central University, Taiwan",
+          "Key Laboratory of Geoenvironment and Climate change Response, University of Science, Vietnam National University, Hanoi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2223ce8ae541",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Asia University, Taichung, Taiwan",
+          "Department of Business Administration, Asia University, Taichung, Taiwan",
+          "Department of Business, Faculty of Vocational Studies, Universitas Airlangga, Surabaya, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-720a7c71b632",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I119896790",
+        "institution_name": "Universitas Sebelas Maret",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Biotechnology, National Chung Hsing University, Taichung City 40227, Taiwan",
+          "Department of Food Science and Biotechnology, National Chung Hsing University, Taichung City, 402, Taiwan, Republic of China",
+          "Department of Food Science and Technology, Sebelas Maret University, Surakarta City 57126, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-852eabbfa6fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center of Atomic Initiative for New Materials (AI-MAT)/Department of Chemical Engineering, National Taiwan University, Taiwan, ROC, Taipei",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan, ROC",
+          "Department of Electronic Engineering, Mingchi University of Technology, New Taipei, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d8950eca04a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Advanced Nanorobots & Multiscale Robotics Laboratory, Faculty of Electrical Engineering and Computer Science, VSB - Technical University of Ostrava, 17. listopa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb517fd26cba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210086892",
+        "institution_name": "Education University of Hong Kong",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Environment and Sustainable Development (CESD), The Education University of Hong Kong, Tai Po, New Territories 999077, Hong Kong",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan; Department of Science and Environment Studies and State Key Laboratory in Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c76ce074da71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Nanofibers and Nanotechnology, Mechanical Engineering Department, National University of Singapore, Singapore, Singapore",
+          "Center for Nanofibers and Nanotechnology, National University of Singapore, Singapore, 117576, Singapore",
+          "Center for Nanofibers and Nanotechnology, National University of Singapore, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83c27fc70ed8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I211433327",
+        "institution_name": "Ministry of Natural Resources",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Taiwan\""
+        ],
+        "affiliation_examples": [
+          "Fujian Provincial Station for Field Observation and Research of Island and Costal Zone in Zhangzhou, Zhangzhou 363216, China",
+          "Fujian Provincial Station for Field Observation and Research of Island and Costal Zone in Zhangzhou, Zhangzhou, 363216, China",
+          "Laboratory of Marine Chemistry and Environmental Monitoring Technology, Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07c22c1e5973",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 8187, LOG, Laboratoire d’Océanologie Et de Géosciences, Station Marine de Wimereux, Univ. Lille, 59000, Lille, France",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung, 20224, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad288ad86f54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 8187, LOG, Laboratoire d’Océanologie Et de Géosciences, Station Marine de Wimereux, Univ. Lille, 59000, Lille, France",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung, 20224, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-871ee8fb8c11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) & Department of Environmental Engineering , Chung Yuan Christian University , Taoyuan 320314 , Taiw",
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) and Department of Environmental Engineering, Chung Yuan Christian University, Taoyuan 320314, Taiwa",
+          "Battery Research Center of Green Energy, Ming Chi University of Technology, New Taipei City 243303, Taiwan, ROC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-869ec53ca78c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a171e7e751c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung, 20224, Taiwan",
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung, 20224, Taiwan, ROC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cf6cb2fc8e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I271888150",
+        "institution_name": "Sriwijaya University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Biology and Fisheries Science, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Department of Environmental Biology and Fisheries Science, National Taiwan Ocean University, Keelung, Taiwan",
+          "Department of Marine Science, Faculty of Mathematics and Natural Science, Sriwijaya University, Indralaya, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cf57a9492db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I86501945",
+        "institution_name": "University of Delaware",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering, National Kaohsiung University of Science and Technology, Kaohsiung City 807, Taiwan",
+          "Department of Chemical and Materials Engineering, National Kaohsiung University of Science and Technology, Kaohsiung, Taiwan",
+          "Department of Civil and Environmental Engineering, University of Delaware, Newark, DE 19702, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b1ac795f602",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University, Taichung, Taiwan",
+          "Faculty of Economics and Management, Universiti Kebangsaan Malaysia, Malaysia",
+          "Institute of Innovation and Circular Economy, Asia University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d475372d43c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, Sustainability Advocacy and Climate Change (REACH), SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, Ind",
+          "Environmental Science and Technology Laboratory, Centre for Research in Environment, Sustainability Advocacy and Climate Change (REACH), Directorate of Research",
+          "Institute of Clinical Medicine, College of Medicine, National Cheng Kung University, Tainan, 704, Taiwan, ROC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22d586f96dd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I156087764",
+        "institution_name": "University of California, Merced",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Bioengineering, School of Engineering, University of California at Merced, Merced, CA 95343, USA",
+          "Bioengineering, School of Engineering, University of California at Merced, Merced, CA 95343, USA; Institute of Marine Environment and Ecology, National Taiwan O",
+          "Center of Excellence for the Oceans, National Taiwan Ocean University, Keelung 20224, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9394adf186c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78335c2d1183",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Engineering, Kasetsart University, Bangkok 10900, Thailand",
+          "Department of Water Resources and Environmental Engineering, Tamkang University, 151 Yingzhuan Road, Tamsui District, New Taipei City 25137, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-872b20bea02d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I220840466",
+        "institution_name": "Chettinad Academy of Research and Education",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kalpakk",
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan 32003, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a1d87785ac2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405258546",
+        "institution_name": "Third Institute of Oceanography",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\""
+        ],
+        "affiliation_examples": [
+          "Fujian Provincial Station for Field Observation and Research of Island and Costal Zone in Zhangzhou, Zhangzhou 363216, China",
+          "Fujian Provincial Station for Field Observation and Research of Island and Costal Zone in Zhangzhou, Zhangzhou, 363216, China",
+          "Laboratory of Marine Chemistry and Environmental Monitoring Technology, Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e4823f37c2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I5996616",
+        "institution_name": "De La Salle University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Aeronautics and Astronautics, National Cheng Kung University, Tainan 701, Taiwan",
+          "Department of Mechanical Engineering, De La Salle University, 2401 Taft Avenue, 0922 Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34cd90d7e620",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I102555177",
+        "institution_name": "Universitas Kristen Indonesia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Humanities and Social Sciences, National Dong Hwa University, Hualien 974, Taiwan, ROC",
+          "Department of International Relations, Faculty of Social Science and Political Science, Universitas Kristen Indonesia, Jakarta 13630, Indonesia",
+          "Department of International Relations, Faculty of Social and Political Sciences, Universitas Kristen Indonesia, Jakarta, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c3347721f25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Australian Research Centre in Complementary and Integrative Medicine, Faculty of Health, University of Technology Sydney, P.O. Box 123, Ultimo, NSW 2007, Austra",
+          "Centre for Green Technology, Faculty of Engineering and Information Technology, University of Technology Sydney, NSW 2007, Australia",
+          "Future Technology Research Center, National Yunlin University of Science and Technology, 123 University Road, Section 3, Douliou, Yunlin 64002, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-174d531e2ee4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I165230279",
+        "institution_name": "Universitas Gadjah Mada",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Doctoral Degree Program in Department of Life Science, Tunghai University, Taichung, Taiwan",
+          "Faculty of Biology, Universitas Gadjah Mada, Yogyakarta, Indonesia",
+          "Researcher in Department of Chemical and Materials Engineering, Tunghai University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cadb0fab696a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4391768037",
+        "institution_name": "State Key Laboratory of Marine Pollution",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Environment and Sustainable Development (CESD), The Education University of Hong Kong, Tai Po, New Territories 999077, Hong Kong",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan; Department of Science and Environment Studies and State Key Laboratory in Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb8d5f710513",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405277126",
+        "institution_name": "Trường Đại học Công nghệ Đồng Nai",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Shipping & Transportation Management, National Kaohsiung University of Science and Technology, 142, Hai Jhuan Rd, Nanzih District, Kaohsiung Count",
+          "Faculty of Economics‑Management, Dong Nai Technology University, Dong Nai Province, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bfdb6fccabd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I9073902",
+        "institution_name": "University of Chemistry and Technology, Prague",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Advanced Functional Nanorobots, Department of Inorganic Chemistry, Faculty of Chemical Technology, University of Chemistry and Technology Prague, Pra",
+          "Center for Advanced Functional Nanorobots, Department of Inorganic Chemistry, University of Chemistry and Technology Prague, Technicka 5, Prague 6, 166 28 Czech",
+          "Center for Advanced Functional Nanorobots, Department of Inorganic Chemistry, University of Chemistry and Technology Prague, Technicka 5, Prague, 166 28 Czech R"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f1e8c6f8a53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I111575329",
+        "institution_name": "Bharathiar University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, School of Life Sciences, Bharathiar University, Coimbatore 641046, India",
+          "Institute of Marine Biology, National Taiwan Ocean University, Keelung 202301, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7ca1bc9d68b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering, National Central University, No. 300, Zhongda Rd., Zhongli Dist., Taoyuan, 320317, Taiwan",
+          "Department of Chemical and Materials Engineering, National Central University, No. 300, Zhongda Road, Zhongli District, Taoyuan 320317, Taiwan",
+          "Division of Applied Chemistry, Faculty of Engineering, Hokkaido University, Sapporo, 060-8628, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5715dd27065",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I2802910988",
+        "institution_name": "University of Cyberjaya",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Graduate Studies, University of Cyberjaya, Persiaran Bestari, 63000, Cyberjaya, Selangor, Malaysia",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, 602105, India",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4e3f45bedbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210099821",
+        "institution_name": "International University of Management",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung 804, Taiwan",
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804 Taiwan",
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a88a3d532c97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387153566",
+        "institution_name": "Geo-Ocean",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for Ocean Engineering, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Operation Center for Enterprise Academia Networking, National Taiwan Ocean University, Keelung 20224, Taiwan",
+          "Univ. Lille, CNRS, Univ. Littoral Côte d'Opale, IRD, UMR-8187-LOG, Laboratoire d'Océanologie et de Géosciences, Station Marine de Wimereux, F-59000 Lille, Franc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3fa62280d92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Marine Biology, National Taiwan Ocean University, Keelung, 202301, Taiwan",
+          "State Key Laboratory of Marine Environmental Science, College of Ocean and Earth Sciences, Xiamen University, Xiamen, 361102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55081b4b4fd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I56081889",
+        "institution_name": "Mendel University in Brno",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB – Technical University of Ostrava 17. listopadu",
+          "Center for Advanced Functional Nanorobots, Department of Inorganic Chemistry, University of Chemistry and Technology Prague, Technicka 5, Prague 6, 166 28 Czech",
+          "Center for the Advanced Functional Nanorobots, Department of Inorganic Chemistry, University of Chemistry and Technology, Technická 5, 16628 Prague, Czech Repub"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d864282f684",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210100463",
+        "institution_name": "SRM University, Andhra Pradesh",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, SRM University AP - Andhra Pradesh, Guntur, Andhra Pradesh, 522240, India",
+          "Department of Chemistry, SRM University AP - Andhra Pradesh, Guntur, India",
+          "Department of Electronic Engineering and Organic Electronics Research Center, Mingchi University of Technology, New Taipei City, 24301, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70cfc703165c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210120396",
+        "institution_name": "Sumatera Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Biosystems Engineering, Institut Teknologi Sumatera, Jl. Terusan Ryacudu, Way Huwi, Kec. Jati Agung, Lampung Selatan 35365, Indonesia",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, 135 Yuan-Tung Road, Chung-Li, Taoyuan 32003, Taiwan",
+          "Department of Chemical Engineering, Institut Teknologi Sumatera, Jl. Terusan Ryacudu, Way Huwi, Kec. Jati Agung, Lampung Selatan 35365, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12880eeb82cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210123755",
+        "institution_name": "Vietnam National University of Forestry",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien 97401, Taiwa",
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien, Taiwan",
+          "Faculty of Natural Resources & Environment, Dong Nai Campus, Vietnam National University of Forestry, Bien Hoa 810000, Dong Nai, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edd1cf8251c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210157248",
+        "institution_name": "Universitas Hang Tuah",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Engineering, Hang Tuah University, Surabaya 60111, Indonesia",
+          "Department of Marine Engineering, Hang Tuah University, Surabaya, 60111, Indonesia",
+          "Department of System and Naval Mechatronic Engineering, National Cheng Kung University, Tainan 701, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2b70162d8ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, National Taiwan University, Taipei 10617, Taiwan",
+          "Department of Chemical Engineering, Taipei, Taiwan",
+          "National Taiwan University, Taipei, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c302fe53dc1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I67357951",
+        "institution_name": "KIIT University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Water Research and Climate Change (CWRCC), Centers for Innovations & Research (COIR), KIIT Deemed to Be University, Bhubaneswar 751024, Odisha, India",
+          "Department of Earth and Environmental Sciences, National Chung Cheng University, Minxiong, Chiayi County, Taiwan",
+          "Department of Healthcare Administration, Asia University, Taiwan, ROC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a4a1fb91ca1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, National Cheng Kung University, Tainan 70101, Taiwan",
+          "National Cheng Kung University, Tainan, Taiwan, 70101",
+          "Texas A&M University, College Station, Texas, United States, 77843-3136"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-798338d8b226",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I131155284",
+        "institution_name": "Alagappa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, National Changhua University of Education, Changhua, 500, Taiwan",
+          "Department of Biology, National Changhua University of Education, Changhua, Taiwan",
+          "Department of Botany, Alagappa University, Karaikudi, Tamil Nadu, 630003, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-735800644df4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I131729948",
+        "institution_name": "University of Salerno",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Sanitary Environmental Engineering Division (SEED), University of Salerno, Fisciano, Italy",
+          "Tamkang University, Taipei, Taiwan",
+          "University of Washington, Seattle, WA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a5e98148492",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1321296531",
+        "institution_name": "National Institute of Standards and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, National Cheng Kung University, No. 1, University Rd., Tainan 701, Taiwan",
+          "Department of Materials Science and Engineering, National Cheng Kung University, Tainan 70101, Taiwan",
+          "Engineering Laboratory, National Institute of Standards and Technology, Gaithersburg, MD 20899, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e245770c1275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I187855631",
+        "institution_name": "Foreign Trade University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Business Administration, College of Management, Asia University, Taichung, Taiwan",
+          "Foreign Trade University, Ho Chi Minh City, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97f7fc114903",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I217085601",
+        "institution_name": "University of Namibia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung 804, Taiwan",
+          "Department of Higher Education and Lifelong Learning, School of Education, Faculty of Education and Human Sciences, University of Namibia, Private Bag 13301, 34",
+          "Department of Higher Education and Lifelong Learning, School of Education, Faculty of Education and Human Sciences, University of Namibia, Private Bag, 340 Mand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d4ed05b5500",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3129492623",
+        "institution_name": "University of Da Nang",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien 97401, Taiwa",
+          "Faculty of Silviculture, Dong Nai Campus, Vietnam National University of Forestry, Bien Hoa 810000, Dong Nai, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-479102589525",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ee723fd3c38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210131147",
+        "institution_name": "SRM University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, SRM University AP, Amaravati 522502, India",
+          "Organic Electronics Research Center, Mingchi University of Technology, New Taipei City 24301, Taiwan",
+          "Sunkonnect Pte Ltd., Singapore 637141, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8fe33d6ce8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210146579",
+        "institution_name": "Institut Teknologi Adhi Tama Surabaya",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Deparment of Environmental Engineering, Adhi Tama Institute of Technology Surabaya Arief Rahman Hakim Road, 100 Surabaya",
+          "Department of Environmental Engineering, Chung Yuan Christian University 200 Zhongbei Road, Chung Li 320, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcc8741092ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405279258",
+        "institution_name": "State University of Northern Negros",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Fisheries and Allied Sciences, Northern Negros State College of Science and Technology, Sagay City 6122, Philippines",
+          "College of Fisheries and Allied Sciences, Northern Negros State College of Science and Technology, Sagay City, 6122, Philippines",
+          "College of Fisheries and Allied Sciences, Northern Negros State College of Science and Technology, Sagay, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9e3d6f82df6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I61057504",
+        "institution_name": "Fujian Agriculture and Forestry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\""
+        ],
+        "affiliation_examples": [
+          "Engineering Research Centre of Fujian-Taiwan Special Marine Food Processing and Nutrition, Ministry of Education, Fuzhou, 350002, China; College of Food Science"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0417d8154033",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I67868205",
+        "institution_name": "VNU University of Science",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Graduate Institute of Applied Geology, National Central University, Taiwan",
+          "Key Laboratory of Geoenvironment and Climate change Response, University of Science, Vietnam National University, Hanoi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2cd6ef26e4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I75867142",
+        "institution_name": "Xiamen University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Science and Information Engineering, Chaoyang University of Technology, Taichung 41349, Taiwan",
+          "School of Computer and Information Engineering, Xiamen University of Technology, Xiamen 361024, China",
+          "School of Information Engineering, Changchun Sci-Tech University, Changchun 130600, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71e257fb2574",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I91656880",
+        "institution_name": "China Medical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "China Medical University, No. 91 Hsueh-Shih Road, Taichung, 40402, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f7b1245522b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Computer-Aided Engineering, National Formosa University 3 , Yunlin, Taiwan",
+          "School of Mechanical and Manufacturing Engineering, National University of Sciences and Technology 1 , H-12 Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc9e92ed5ed8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA",
+          "National Yang Ming Chiao Tung University, Taipei, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccc913e3456f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I108688024",
+        "institution_name": "Qingdao University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Medical Care and Protection Technology Research Center, Department of Fiber and Composite Materials, Feng Chia University, Taichung City 407102, Taiwan",
+          "Advanced Medical Care and Protection Technology Research Center, Qingdao University, 308 Ningxia Road, Qingdao, PR China",
+          "College of Textile and Clothing, Qingdao University, 308 Ningxia Road, Qingdao, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d937d3f6d7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I126345244",
+        "institution_name": "Portland State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Portland State University, Portland, OR 97201, USA",
+          "Department of Industrial Management, National Taiwan University of Science and Technology, Taipei, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8928b741558a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I129708740",
+        "institution_name": "Fujian Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\""
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Health Statistics, Fujian Provincial Key Laboratory of Environment Factors and Cancer, School of Public Health, Fujian Medical Un",
+          "NHC Key Laboratory of Etiological Epidemiology of Chronic Diseases with High Incidence in Fujian-Taiwan Area (Co-construction), Fujian Medical University, Fuzho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27bbc1349100",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1325598122",
+        "institution_name": "Universitas Katolik Widya Mandala Surabaya",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Faculty of Engineering, Widya Mandala Surabaya Catholic University, Kalijudan 37, Surabaya 60114, Indonesia",
+          "Department of Chemical Engineering, National Taiwan University of Science and Technology, Taipei City 10607, Taiwan R.O.C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-680c490e7c54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I141371507",
+        "institution_name": "Soongsil University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Material Science, Yuan Ze University, Taiwan",
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-763849263b2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I150693791",
+        "institution_name": "Mount Holyoke College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) & Department of Environmental Engineering , Chung Yuan Christian University , Taoyuan 320314 , Taiw",
+          "Department of Biological Sciences , Mount Holyoke College , South Hadley , MA 01075 , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6d6cb4767b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I170347488",
+        "institution_name": "National Environmental Engineering Research Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Safety, Health, and Environmental Engineering, National Yunlin University of Science and Technology, Douliu64002, Taiwan (R.O.C)",
+          "Waste Re-processing Division, CSIR-National Environmental Engineering Research Institute, Nagpur440 020, Maharashtra, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cef1191f65a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry, National Yang Ming Chiao Tung University, Hsinchu, Taiwan, 300093",
+          "Department of Chemistry, Duke University, Durham, North Carolina 27708, United States",
+          "Duke University, Durham, North Carolina, United States, 27708"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91db8ef888a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I179193067",
+        "institution_name": "Khon Kaen University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khon Kaen University, Khon Kaen 40002, Thailand",
+          "Department of Chemical and Materials Engineering, National Kaohsiung University of Science and Technology, Kaohsiung City 807, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba29b7d2a05f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I245308123",
+        "institution_name": "Universitas Negeri Padang",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, National Cheng Kung University, 70101, Tainan, Taiwan",
+          "Department of Mechanical Engineering, National Cheng Kung University, No.1, University Road, Tainan 70101, Taiwan",
+          "Department of Mechanical Engineering, Universitas Negeri Padang, 25173, Padang, Sumatera Barat, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c755b9f7b8cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I2801133538",
+        "institution_name": "German Federal Institute for Risk Assessment (BfR)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "School of Food Safety, College of Nutrition, Taipei Medical University, Taipei, 11031, Taiwan; Department Food and Feed Safety in the Food Chain, German Federal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bebce57b4eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3129486149",
+        "institution_name": "Universitas Jember",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Ultra Research Laboratory & Department of Environmental Engineering, Chung Yuan Christian University, Taoyuan 320314, Taiwan",
+          "Department of Civil Engineering, Chung Yuan Christian University, Taoyuan 320314, Taiwan",
+          "Faculty of Engineering, University of Jember, Jember 68121, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63b19570c8bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3131163126",
+        "institution_name": "Negros Oriental State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Life Science, Tunghai University, No. 1727, Sec. 4, Taiwan Boulevard, Xitun District, 407224, Xitun District, Taichung City, Taiwan (Republic of C",
+          "Negros Oriental State University, Main Campus I, Kagawasan Ave., 6200 Dumaguete City, Negros Oriental Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5b2cf36a340",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-177c1014817e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210103685",
+        "institution_name": "South China Sea Institute Of Oceanology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Tropical Marine Bio-resources and Ecology, South China Sea Institute of Oceanology, Chinese Academy of Sciences, Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94e5b4771803",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405277811",
+        "institution_name": "Trường Đại học Sư phạm – Đại học Đà Nẵng",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies, College of Environmental Studies and Oceanography, National Dong Hwa University, Hualien 97401, Taiwa",
+          "Faculty of Silviculture, Dong Nai Campus, Vietnam National University of Forestry, Bien Hoa 810000, Dong Nai, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-631115030c77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405279368",
+        "institution_name": "Western Philippines University-Puerto Princesa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Fisheries and Aquatic Sciences, Western Philippines University, Puerto Princesa City 5300, Philippines",
+          "Department of Marine Environmental Engineering, National Kaohsiung University of Science and Technology, Kaohsiung City 81157, Taiwan",
+          "Institute of Aquatic Science and Technology, National Kaohsiung University of Science and Technology, Kaohsiung City 81157, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-937439640728",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405287179",
+        "institution_name": "Institute for Chemical Reaction Design and Discovery",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Materials Engineering, National Central University, No. 300, Zhongda Rd., Zhongli Dist., Taoyuan, 320317, Taiwan",
+          "Department of Chemical and Materials Engineering, National Central University, No. 300, Zhongda Road, Zhongli District, Taoyuan 320317, Taiwan",
+          "Division of Applied Chemistry, Faculty of Engineering, Hokkaido University, Sapporo, 060-8628, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83d798ab55d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I60134161",
+        "institution_name": "Nagoya University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Process Engineering, Graduate School of Engineering, Nagoya University, Nagoya, Japan",
+          "International Graduate Program of Molecular Science and Technology (NTU-MST), National Taiwan University, Taipei, Taiwan, ROC",
+          "Nagoya University, Nagoya, Japan, 464−8603"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47ef7e8ea5ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\""
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Biomass Utilization and Taiwan-Malaysia Innovation Centre for Clean Water and Sustainable Energy (WISE Centre), Universiti Malaysia Per",
+          "Faculty of Chemical Engineering & Technology, Universiti Malaysia Perlis (UniMAP), Arau, Perlis, 02600 Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4d947fc6d98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal ,",
+          "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology , Thuwal 23955-6900, Saudi Arabia",
+          "Department of Life Sciences, National Cheng Kung University , No. 1 University Road, Tainan City 701401, Taiwan (R.O.C.)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f651fd5dd772",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Australian Research Centre in Complementary and Integrative Medicine, Faculty of Health, University of Technology Sydney, P.O. Box 123, Ultimo, NSW 2007, Austra",
+          "Graduate Institute of Cancer Biology and Drug Discovery, College of Medical Science and Technology, Taipei Medical University, 12F, Teaching & Research Building",
+          "Sunway Biofunctional Molecules Discovery Centre, Faculty of Medical and Life Sciences, Sunway University, Bandar Sunway, Subang Jaya 47500, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7bf2b67cd37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I106645853",
+        "institution_name": "Changchun University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Science and Information Engineering, Chaoyang University of Technology, Taichung 41349, Taiwan",
+          "School of Computer and Information Engineering, Xiamen University of Technology, Xiamen 361024, China",
+          "School of Information Engineering, Changchun Sci-Tech University, Changchun 130600, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da59b5c05f61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1118541",
+        "institution_name": "University of East Anglia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Environment and Engineering, National Sun Yat-Sen University, Kaohsiung 80424, Taiwan",
+          "School of Environmental Sciences, University of East Anglia, Norwich NR4 7TJ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96489d27bd6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I126548940",
+        "institution_name": "Delaware State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Aeronautical Engineering, Chaoyang University of Technology, Taichung, 413310, Taiwan",
+          "Department of Chemistry, Delaware State University, Dover, 19901, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3611d234be4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I129994210",
+        "institution_name": "Doğuş University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia",
+          "Faculty of Engineering, Dogus University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecb09ac8e917",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I133557312",
+        "institution_name": "Rikkyo University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "International Degree Program in Climate Change and Sustainable Development, National Taiwan University, Taiwan",
+          "¹College of Intercultural Communication, Rikkyo University, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfc5ce9281f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I137967721",
+        "institution_name": "Mapúa University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Aquatic Science and Technology, College of Hydrosphere Science, National Kaohsiung University of Science and Technology, Kaohsiung, 81157, Taiwan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-968952caf431",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I146367977",
+        "institution_name": "Applied Science Private University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da72882cf479",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I162827531",
+        "institution_name": "Indian Institute of Technology Bombay",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung 413310, Taiwan",
+          "Department of Mining Engineering, Indian Institute of Technology (Banaras Hindu University), Varanasi 221005, India",
+          "Environmental Science and Engineering Department, Indian Institute of Technology Bombay, Mumbai 400076, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07d886c9c42b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I175051016",
+        "institution_name": "Universidad Pública de Navarra (UPNA)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies , National Dong Hwa University , 974 Hualien , Taiwan",
+          "Institute for Multidisciplinary Research in Applied Biology , Dep. Sciences , Public University of Navarre , 31006 , Pamplona , Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-268f7515ce8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung Taiwan",
+          "GUST Engineering and Applied Innovation Research Center (GEAR), Gulf University for Science and Technology, Mishref, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-475e08759438",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Florida International University, Miami, FL, 33174, USA",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan",
+          "Mechanical Engineering Department, Faculty of Engineering, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58f1e00793fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Florida International University, Miami, FL, 33174, USA",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan",
+          "Mechanical Engineering Department, Faculty of Engineering, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e49e4ad24e6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I200859690",
+        "institution_name": "Universiti Teknologi Brunei",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da687edb64da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Sanitary Environmental Engineering Division (SEED), University of Salerno, Fisciano, Italy",
+          "Tamkang University, Taipei, Taiwan",
+          "University of Washington, Seattle, WA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46b81db12426",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I201537933",
+        "institution_name": "Tohoku University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "National Taiwan University, Taipei, Taiwan, 10617",
+          "Tohoku University , , 6-6-07 Aoba, Aramaki, Aoba-ku, Miyagi, Sendai, Japan, 980-8579",
+          "Yuan Ze University, Taoyuan City, Taiwan, 320"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9728165d0c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I204465549",
+        "institution_name": "Washington University in St. Louis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, National Cheng Kung University, Tainan, Taiwan",
+          "Department of Chemical Engineering, National Cheng Kung University, Tainan, Taiwan; Department of Energy, Environmental and Chemical Engineering, Washington Uni",
+          "Department of Energy, Environmental and Chemical Engineering, Washington University in St. Louis, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-279313262ed1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a73df42840a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I24906876",
+        "institution_name": "Institut Agro Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a3ccc7c4d6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Mechanics and Mathematics, Western Caspian University, Baku, Azerbaijan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bd19d072a60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3132714249",
+        "institution_name": "Universitas Borneo Tarakan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Agribusiness , Agriculture Faculty , Universitas Borneo Tarakan , Indonesia",
+          "International Doctoral Program in Agriculture , College of Agriculture and Natural Science , National Chung Hsing University , Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489c894d30b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4076070",
+        "institution_name": "Bharathidasan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Algae Bioseparation Research Laboratory, Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Biotechnology, Bharathidasan University, Tiruchirappalli, 620024, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-987a27d8ed6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I41461413",
+        "institution_name": "Universiti Malaysia Sarawak",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-300f97e7229c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210088087",
+        "institution_name": "Ingénierie des Agropolymères et Technologies Emergentes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Center for Emerging Contaminants Research, National Sun Yat-Sen University, Kaohsiung, 804, Taiwan",
+          "INRAE - French National Research Institute for Agriculture, Food and Environment, UMR IATE (INRAE, Montpellier SupAgro), UMR Agropolymer Engineering and Emergin",
+          "IUM - International University of Management [Namibie] (21 - 31, Hercules Street, Windhoek, Namibie - Namibia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c6ce86b8214",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210116663",
+        "institution_name": "VieCuri Medisch Centrum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Chang Gung Memorial Hospital, Department of Dermatology, Taoyuan City, Taiwan, Republic of China;",
+          "Chang Gung Memorial Hospital, Department of Rheumatology, Allergy and Immunology, Taoyuan City, Taiwan, Republic of China;",
+          "University of Twente, Medical Cell Biophysics group, Enschede, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a99bb37792f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210117288",
+        "institution_name": "Central European Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Advanced Nanorobots & Multiscale Robotics Laboratory Faculty of Electrical Engineering and Computer Science VSB‐Technical University of Ostrava Ostrava Czech Re",
+          "Department of Chemical and Biomolecular Engineering Yonsei University Seodaemun‐gu Seoul South Korea",
+          "Department of Medical Research, China Medical University Hospital China Medical University Taichung Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e54c6c255f14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210120914",
+        "institution_name": "Western Mindanao State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Environmental Engineering, National Kaohsiung University of Science and Technology, Kaohsiung 811213, Taiwan",
+          "Environmental Engineering Department, College of Engineering, Western Mindanao State University, Baliwasan, Zamboanga City 7000, Zamboanga Del Sur, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17bc9a82cd78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210121333",
+        "institution_name": "Istinye University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Engineering, Faculty of Engineering and Natural Sciences, Istinye University, Istanbul, 34396, Turkey",
+          "Department of Research Analytics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai, 600",
+          "Graduate School of Biotechnology and Bioengineering, Yuan Ze University, Taoyuan, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3285cbbb3d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210137306",
+        "institution_name": "Stanford Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA",
+          "National Yang Ming Chiao Tung University, Taipei, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b88881969c55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210151571",
+        "institution_name": "Engineering Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, National Cheng Kung University, Tainan 70101, Taiwan",
+          "Engineering Laboratory, National Institute of Standards and Technology, Gaithersburg, MD 20899, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-198390985368",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210154041",
+        "institution_name": "Blue Marble Space Institute of Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Blue Marble Space Institute of Science, 600 First Avenue, Floor 1, Seattle, Washington 98104, United States",
+          "Department of Chemical Engineering and Materials Engineering, National Central University, No. 300, Zhongda Rd., Zhongli District, Taoyuan 32001, Taiwan (R.O.C.",
+          "Graduate Institute of Environmental Engineering, National Central University, No. 300, Zhongda Rd., Zhongli District, Taoyuan 32001, Taiwan (R.O.C.)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-deae4a34a07d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210158908",
+        "institution_name": "Universitas Pembangunan Nasional Veteran Jakarta",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "International Relations Department, Faculty of Social and Political Sciences, Universitas Pembangunan Nasional Veteran Jakarta, Jalan RS. Fatmawati Raya, Pondok",
+          "Ph.D. Program in Asia-Pacific Regional Studies, College of Humanities and Social Sciences, National Dong Hwa University, Hualien 974, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13b075979a85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I43369023",
+        "institution_name": "California State University, San Bernardino",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Asia University, Taichung, Taiwan",
+          "California State University, San Bernardino, USA",
+          "Department of Business Administration, Asia University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f1829ed1204",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I43545212",
+        "institution_name": "Ehime University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74b819b4b2a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387153201",
+        "institution_name": "Savoirs et Mondes Indiens",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c28b70d7a60d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387154156",
+        "institution_name": "NHL Stenden University of Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Department of Biological Sciences, National University of Singapore, 14 Science Drive 4, 117543, Singapore",
+          "The Institute of Marine Ecology and Conservation (IMEC), National Sun Yat-sen University, Kaohsiung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb4dc849a9b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387155212",
+        "institution_name": "Can Tho University of Medicine and Pharmacy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Faculty of Traditional Medicine, Can Tho University of Medicine and Pharmacy, Can Tho 900000, Viet Nam",
+          "Graduate Institute of Integrated Medicine, College of Chinese Medicine, China Medical University, Taichung 40402, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da5e09d77f72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4387155697",
+        "institution_name": "Laboratoire d'Etudes et de Recherche sur le Matériau Bois",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "International Doctoral Degree Program in Energy Engineering, National Cheng Kung University, Tainan 701, Taiwan",
+          "Université de Lorraine, INRAE, LERMAB, F88000, Epinal, France; International Doctoral Degree Program in Energy Engineering, National Cheng Kung University, Tain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf10318ac744",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405255079",
+        "institution_name": "Fourth Institute of Oceanography",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Biology and Fisheries Science, National Taiwan Ocean University, Keelung, Taiwan",
+          "Department of Marine Science, Faculty of Mathematics and Natural Science, Sriwijaya University, Indralaya, Indonesia",
+          "Guangxi Key Laboratory of Beibu Gulf Marine Resources, Environment and Sustainable Development, Fourth Institute of Oceanography, Ministry of Natural Resources,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66ea22169d99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405264898",
+        "institution_name": "Instituto de Investigación Multidisciplinar en Biología Aplicada",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Studies , National Dong Hwa University , 974 Hualien , Taiwan",
+          "Institute for Multidisciplinary Research in Applied Biology , Dep. Sciences , Public University of Navarre , 31006 , Pamplona , Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9b080515cb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405270119",
+        "institution_name": "Sri Aurobindo International Centre of Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f7c2032ebed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405281706",
+        "institution_name": "Romblon State University-San Agustin Campus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Institute of Aquatic Science and Technology, College of Hydrosphere Science, National Kaohsiung University of Science and Technology, Kaohsiung, Taiwan; Departm"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6cd29b3d5ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405281947",
+        "institution_name": "Changchun Sci-Tech University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Science and Information Engineering, Chaoyang University of Technology, Taichung 41349, Taiwan",
+          "School of Computer and Information Engineering, Xiamen University of Technology, Xiamen 361024, China",
+          "School of Information Engineering, Changchun Sci-Tech University, Changchun 130600, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eb32f6128f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405286249",
+        "institution_name": "Center for Marine Environmental Studies, Ehime University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e86555c5236c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I51601045",
+        "institution_name": "University of Bath",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, National Cheng Kung University, No.1, University Road, Tainan City 701, Taiwan",
+          "Department of Mechanical Engineering, University of Bath, Claverton Down, Bath, BA2 7AY, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34136540e3c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c32c2f372a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I56404289",
+        "institution_name": "Indian Institute of Technology BHU",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung 413310, Taiwan",
+          "Department of Mining Engineering, Indian Institute of Technology (Banaras Hindu University), Varanasi 221005, India",
+          "Environmental Science and Engineering Department, Indian Institute of Technology Bombay, Mumbai 400076, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05c488632ee7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, Massachusetts 02139, United States",
+          "Department of Chemical and Materials Engineering, National Central University, 300 Zhongda Road, Zhongli District, Taoyuan City 320317, Taiwan R.O.C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e09a6a306cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I69740276",
+        "institution_name": "Tokyo Metropolitan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Tokyo Metropolitan University, Japan",
+          "Taiwan Banana Research Institute, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9487a93b079b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I80947539",
+        "institution_name": "Fuzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Innovation Center for Soil Remediation and Restoration Technologies, College of Environment and Safety Engineering, Fuzhou University, Fuzhou, 350108, China; De"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f1bb3bd8e0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I86713406",
+        "institution_name": "French Institute of Pondicherry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9968db536e8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "International Doctoral Degree Program in Energy Engineering, National Cheng Kung University, Tainan 701, Taiwan",
+          "Université de Lorraine, INRAE, LERMAB, F88000, Epinal, France; International Doctoral Degree Program in Energy Engineering, National Cheng Kung University, Tain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c0ddd847d65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I91357014",
+        "institution_name": "Banaras Hindu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung 413310, Taiwan",
+          "Department of Mining Engineering, Indian Institute of Technology (Banaras Hindu University), Varanasi 221005, India",
+          "Environmental Science and Engineering Department, Indian Institute of Technology Bombay, Mumbai 400076, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a49975033aec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I916357946",
+        "institution_name": "Sri Sivasubramaniya Nadar College of Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Graduate Program for Biomedical and Materials Science, Tunghai University, Taichung, Taiwan",
+          "Polymer Science and Engineering Lab, Department of Chemistry, Sri Sivasubramaniya Nadar College of Engineering, Kalavakkam 603 110, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-948cac3e9ffd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Chang Gung Memorial Hospital, Department of Dermatology, Taoyuan City, Taiwan, Republic of China;",
+          "Chang Gung Memorial Hospital, Department of Rheumatology, Allergy and Immunology, Taoyuan City, Taiwan, Republic of China;",
+          "University of Twente, Medical Cell Biophysics group, Enschede, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5864815889ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I99714305",
+        "institution_name": "Silliman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Taiwan\"",
+          "author country TW"
+        ],
+        "affiliation_examples": [
+          "Silliman University-Angelo King Center for Research & Environmental Management, A.C. Alcala Marine & Environmental Science Laboratories, Silliman Beach, 6200, B",
+          "Taiwan International Graduate Program (TIGP) - Ph.D. Program on Biodiversity, Tunghai University, 1727, Sec. 4, Taiwan Boulevard, Xitun District, Taichung City,",
+          "Taiwan International Graduate Program-Biodiversity (TIGP-BIODIV), Academia Sinica, Nanggang District, Taipei, 11529 Taiwan (Republic of China)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69dc6156caef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 6,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae3808e66ac4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 6,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1cd67393f22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I194343955",
+        "institution_name": "Pertamina (Indonesia)",
+        "works": 3,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e07da26ec5d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4df55b4d5c7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I157773358",
+        "institution_name": "Sun Yat-sen University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94c6674d8437",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I184490438",
+        "institution_name": "Chinese Center For Disease Control and Prevention",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdc2125786ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I194450716",
+        "institution_name": "Jilin University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06eb60e0939c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I200296433",
+        "institution_name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-333ad6ba1ee1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a58d9cece35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3019309368",
+        "institution_name": "North Minzu University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec681602a2bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4405277226",
+        "institution_name": "Champasack University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7f09db78a18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d1a7d88ce71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I9340882",
+        "institution_name": "Chiang Mai Rajabhat University",
+        "works": 2,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9900e6c4a73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1285929390",
+        "institution_name": "Hubei University of Medicine",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e3f12c2eae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1314466530",
+        "institution_name": "Tokai University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51a53c8e8d45",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I1320320070",
+        "institution_name": "United States Food and Drug Administration",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a70b48a0323",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I174458059",
+        "institution_name": "National Technical University of Athens",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-846a29673187",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I193621155",
+        "institution_name": "Indonesia Open University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4a97939b717",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4a77794d3cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I24943067",
+        "institution_name": "Fudan University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffd08e428e44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I3141906898",
+        "institution_name": "Asia University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e849b047252",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I37461747",
+        "institution_name": "Wuhan University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-908c7401c346",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210090981",
+        "institution_name": "Lanzhou Veterinary Research Institute",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d2e03f55f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210113039",
+        "institution_name": "Fifth Affiliated Hospital of Sun Yat-sen University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f8fdca7b869",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210113514",
+        "institution_name": "Far East University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cef32eac2d44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210121771",
+        "institution_name": "First Affiliated Hospital of Xi'an Jiaotong University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05cee6b0e298",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210131924",
+        "institution_name": "Hellenic Centre for Marine Research",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29493b238287",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210136411",
+        "institution_name": "Guangxi Veterinary Research Institute",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0580a1539ed3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210146685",
+        "institution_name": "National Institute for Communicable Disease Control and Prevention",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-404e0906c226",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210146959",
+        "institution_name": "Beijing Academy of Agriculture and Forestry Sciences",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b62299d5cca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I4210158494",
+        "institution_name": "The Sixth People's Hospital of Shenyang",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cb9f103d683",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I5740404",
+        "institution_name": "Tianjin Medical University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f01b0293ff83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea79ea537c98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I79731167",
+        "institution_name": "Hainan Medical University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5adf905c90f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Taiwan?",
+      "evidence": {
+        "institution_id": "I85430964",
+        "institution_name": "Jinzhou Medical University",
+        "works": 1,
+        "signals": [
+          "author country TW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

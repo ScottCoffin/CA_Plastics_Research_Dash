@@ -1,0 +1,391 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:32:22Z",
+  "region": "niger",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 16,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 16,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-a995f750faad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I76661892",
+        "institution_name": "Federal University of Technology Minna",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Animal Biology, Federal University of Technology Minna Niger State, Nigeria",
+          "Department of Biochemistry , Faculty of Biosciences , Federal University Wukari , Taraba , Nigeria",
+          "Department of Biochemistry, Federal University of Technology, P.M.B. 65, Minna, Niger State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15d5df95dbf8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I147765412",
+        "institution_name": "Niger Delta University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Niger Delta University, Wilberforce Island, Bayelsa State, Nigeria",
+          "Department of Biological Sciences, Niger Delta University, Wilberforce Island, Nigeria",
+          "Department of Environmental Management , Niger Delta University , Wilberforce Island , Bayelsa State , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c7d94f8b02d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4210151986",
+        "institution_name": "Ibrahim Badamasi Babangida University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Ibrahim Badamasi Babangida University, Lapai Niger state, Nigeria",
+          "Department of Biological Sciences, Ibrahim Badamasi Babangida University, Lapai Niger State, Nigeria",
+          "Department of Biological Sciences, Ibrahim Badamasi Babangida University, Lapai Niger State, Nigeria and Department of Biological Sciences, Federal Polytechnic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cefc4c9256b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I2799775433",
+        "institution_name": "Federal University Otuoke",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Niger-Delta Institute for Emerging and Re-emerging Infectious Diseases, Federal University Otuoke, Yenagoa, Bayelsa State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c358b032ec98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I96576516",
+        "institution_name": "Rivers State University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "IDECC – Institute for Development, Ecology, Conservation and Cooperation, via G. Tomasi di Lampedusa 33, 00144 Rome, Italy",
+          "Niger Delta Ecology and Biodiversity Conservation Unit, Department of Applied and Environmental Biology, Rivers State University of Science and Technology, PMB"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d64a859d7b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4387154851",
+        "institution_name": "National Biotechnology Development Agency",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e14b7239a93",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4210165297",
+        "institution_name": "Nile University of Nigeria",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Faculty of Life Sciences , Ibrahim Babangida Badamasi University , Lapai , Niger State , Nigeria",
+          "Department of Biology, Microbiology and Science Laboratory Technology , Nile University of Nigeria , Abuja , FCT , Nigeria",
+          "Department of Chemistry, Federal University of Technology, PMB 65, Minna, Niger State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-126144a9b15a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I197610006",
+        "institution_name": "University of Lagos",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Niger Delta University",
+          "University of Lagos, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-147321ee832e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4400600929",
+        "institution_name": "Federal University Wukari",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry , Faculty of Biosciences , Federal University Wukari , Taraba , Nigeria",
+          "Department of Chemical Engineering , Faculty of Infrastructure, Processing and Engineering Technology , Federal University of Technology Minna , Niger , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd14360fce94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4400573246",
+        "institution_name": "Federal Polytechnic, Bida",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Ibrahim Badamasi Babangida University, Lapai Niger State, Nigeria and Department of Biological Sciences, Federal Polytechnic",
+          "Department of Chemical Engineering, The Federal Polytechnic Bida, Bida, Niger State, Nigeria",
+          "Department of Physics, Federal Polytechnic Bida Niger State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6631526cd90e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4210100735",
+        "institution_name": "West African Science Service Centre on Climate Change and Adapted Land Use",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\"",
+          "author country NE"
+        ],
+        "affiliation_examples": [
+          "Climate Change and Energy, West African Science Service Centre on Climate Change and Adapted Land Uses (WASCAL), Abdou Moumouni University, Niamey, Niger"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3c6abe5c227",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4210162651",
+        "institution_name": "National Cereals Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Faculty of Science and Computing, Mewar International University, Nasarawa, Nigeria and Department of Food Technology and Value Add"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d43a84113931",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4405253110",
+        "institution_name": "National Institute for Freshwater Fisheries Research - NIFFR",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "National Institute for Freshwater Fisheries Research New-Bussa Niger State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c81a85e201d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4405259034",
+        "institution_name": "Nigerian Building and Road Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Geology Department, Federal University of Technology, Minna, Niger State, Nigeria",
+          "Nigerian Building and Road Research Institute (NBRRI) , Kano Zonal Office",
+          "Nigerian Building and Road Research Institute (NBRRI), Kano Zonal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41d2c89bb5a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I4405267456",
+        "institution_name": "Abdulkadir Kure University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Niger State College of Education, Minna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5199328fccd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Niger?",
+      "evidence": {
+        "institution_id": "I869660684",
+        "institution_name": "University of the Western Cape",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Niger\""
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, School of Life Sciences, Federal University of Technology, Minna, Niger State, Nigeria",
+          "Plant Omics Laboratory, Department of Biotechnology, Faculty of Natural Sciences, University of the Western Cape, Bellville, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

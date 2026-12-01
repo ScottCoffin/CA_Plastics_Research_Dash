@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "united-kingdom",
+  "name": "United Kingdom",
+  "iso": "GB",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 5701,
+    "first_year": 1956,
+    "last_complete_year": 2025,
+    "works_with_pmid": 2322
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 38,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 51,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 81,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 108,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 124,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 182,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 246,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 421,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 482,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 560,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 612,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 715,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 882,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 871,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 3062
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 205
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 147
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 120
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 91
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 84
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 61
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 61
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 48
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 42
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I897542642",
+      "name": "University of Plymouth",
+      "ror": "https://ror.org/008n7pv89",
+      "type": "education",
+      "works": 395
+    },
+    {
+      "id": "I23923803",
+      "name": "University of Exeter",
+      "ror": "https://ror.org/03yghzc09",
+      "type": "education",
+      "works": 382
+    },
+    {
+      "id": "I79619799",
+      "name": "University of Birmingham",
+      "ror": "https://ror.org/03angcq70",
+      "type": "education",
+      "works": 313
+    },
+    {
+      "id": "I47508984",
+      "name": "Imperial College London",
+      "ror": "https://ror.org/041kmwe10",
+      "type": "education",
+      "works": 272
+    },
+    {
+      "id": "I28407311",
+      "name": "University of Manchester",
+      "ror": "https://ror.org/027m9bs27",
+      "type": "education",
+      "works": 258
+    },
+    {
+      "id": "I45129253",
+      "name": "University College London",
+      "ror": "https://ror.org/02jx3x895",
+      "type": "education",
+      "works": 211
+    },
+    {
+      "id": "I130828816",
+      "name": "University of Leeds",
+      "ror": "https://ror.org/024mrxd33",
+      "type": "education",
+      "works": 165
+    },
+    {
+      "id": "I241749",
+      "name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "type": "education",
+      "works": 157
+    },
+    {
+      "id": "I40120149",
+      "name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "type": "education",
+      "works": 156
+    },
+    {
+      "id": "I161548249",
+      "name": "Bangor University",
+      "ror": "https://ror.org/006jb1a24",
+      "type": "education",
+      "works": 154
+    },
+    {
+      "id": "I2802566253",
+      "name": "Plymouth Marine Laboratory",
+      "ror": "https://ror.org/05av9mn02",
+      "type": "facility",
+      "works": 147
+    },
+    {
+      "id": "I126231945",
+      "name": "Queen's University Belfast",
+      "ror": "https://ror.org/00hswnk62",
+      "type": "education",
+      "works": 144
+    },
+    {
+      "id": "I142263535",
+      "name": "University of Nottingham",
+      "ror": "https://ror.org/01ee9ar58",
+      "type": "education",
+      "works": 127
+    },
+    {
+      "id": "I7882870",
+      "name": "University of Glasgow",
+      "ror": "https://ror.org/00vtgdb53",
+      "type": "education",
+      "works": 125
+    },
+    {
+      "id": "I98677209",
+      "name": "University of Edinburgh",
+      "ror": "https://ror.org/01nrxwf90",
+      "type": "education",
+      "works": 117
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5034506802",
+      "name": "Richard Charles Thompson",
+      "works": 156
+    },
+    {
+      "id": "A5048146972",
+      "name": "Tamara Susan Galloway",
+      "works": 116
+    },
+    {
+      "id": "A5026511875",
+      "name": "Andrew Turner",
+      "works": 104
+    },
+    {
+      "id": "A5031817348",
+      "name": "Stefan Krause",
+      "works": 81
+    },
+    {
+      "id": "A5071179136",
+      "name": "Matthew Cole",
+      "works": 68
+    },
+    {
+      "id": "A5064381910",
+      "name": "Davey L. Jones",
+      "works": 64
+    },
+    {
+      "id": "A5087581804",
+      "name": "Penelope K. Lindeque",
+      "works": 56
+    },
+    {
+      "id": "A5010199912",
+      "name": "Stephanie Wright",
+      "works": 53
+    },
+    {
+      "id": "A5085054719",
+      "name": "Iseult Lynch",
+      "works": 53
+    },
+    {
+      "id": "A5087993814",
+      "name": "Alexander L. Bond",
+      "works": 50
+    },
+    {
+      "id": "A5007807185",
+      "name": "Allan Thomas Williams",
+      "works": 46
+    },
+    {
+      "id": "A5053075703",
+      "name": "Ceri N. Lewis",
+      "works": 46
+    },
+    {
+      "id": "A5004849204",
+      "name": "Rosa Busquets",
+      "works": 38
+    },
+    {
+      "id": "A5006918868",
+      "name": "Brendan John Godley",
+      "works": 37
+    },
+    {
+      "id": "A5075546509",
+      "name": "Richard S. Quilliam",
+      "works": 37
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 654
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 580
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 417
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 352
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 335
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 328
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 300
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 267
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 228
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 200
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in United Kingdom.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in United Kingdom.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in United Kingdom.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in United Kingdom.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from United Kingdom beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in United Kingdom.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Kingdom can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

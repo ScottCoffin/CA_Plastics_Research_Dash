@@ -1,0 +1,1072 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:40:46Z",
+  "region": "slovenia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 32,
+    "institution_type": 1,
+    "local_language_relevance": 16,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 32,
+    "institution_type": 1,
+    "local_language_relevance": 16,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-31591d6b2326",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 48,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Széchenyi István University, Győr, H-9026, Hungary",
+          "Faculty of Chemistry and Chemical Engineering, University of Maribor, Smetanova 17, SI-2000 Maribor, Slovenia",
+          "Faculty of Chemistry and Chemical Technology University of Ljubljana Ljubljana Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b7dd477cf23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "University of Ljubljana, Biotechnical Faculty, Department of Biology, Jamnikarjeva 101, SI-1000 Ljubljana, Slovenia",
+          "University of Ljubljana, Biotechnical Faculty, Department of Biology, Jamnikarjeva 101, SI-1000 Ljubljana, Slovenia; Vrije Universiteit Amsterdam, Faculty of Sc",
+          "Vrije Universiteit Amsterdam, Faculty of Science, Amsterdam Institute for Life and Environment (A-LIFE), De Boelelaan 1085, 1081 HV Amsterdam, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a52e578ce45b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Agrifood Campus of International Excellence (ceiA3), European Union Reference Laboratory for Pesticide Residues in Fruit & Vegetables. Department of Chemistry a",
+          "British Antarctic Survey, High Cross, Madingley Road, Cambridge CB3 0ET, U.K",
+          "Department of Chemistry and Physics. University of Almería. Agrifood Campus of International Excellence (ceiA3). Ctra Sacramento S/n La Cañada de San Urbano, 04"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ea9f1829b38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I142444530",
+        "institution_name": "University of Trieste",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Bioscience Research Center, Via Aurelia Vecchia, 32, 58015, Orbetello (Grosseto), Italy",
+          "Department of Life Sciences, University of Trieste, Via E. Weiss, 2, 34127, Trieste, Italy",
+          "Laboratory of Environmental and Life Sciences, University of Nova Gorica, Vipavska cesta 13, SI -5000, Rožna Dolina (Nova Gorica), Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-657e919fada7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I83558840",
+        "institution_name": "Universidade Nova de Lisboa",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Wood Sciences and Technology, Biotechnical Faculty, University of Ljubljana, 1000 Ljubljana, Slovenia",
+          "MARE—Marine and Environmental Sciences Centre, ARNET—Aquatic Research Network, NOVA School of Science and Technology, NOVA University of Lisbon, 2829-516 Capari"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95a2a12c7275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I181369854",
+        "institution_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Mechanical Engineering, University of Maribor, Maribor, Slovenia",
+          "Institute of Applied Mechanics, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d5f5889159e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210103887",
+        "institution_name": "Estacion Experimental de Zonas Aridas",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Agrifood Campus of International Excellence (ceiA3), European Union Reference Laboratory for Pesticide Residues in Fruit & Vegetables. Department of Chemistry a",
+          "Department of Chemistry and Physics. University of Almería. Agrifood Campus of International Excellence (ceiA3). Ctra Sacramento S/n La Cañada de San Urbano, 04",
+          "Experimental Station of Arid Zones, The Spanish National Research Council (CSIC-EEZA), Ctra. de Sacramento S/n, La Cañada de San Urbano, 04120, Almería, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09f8512360c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I52354020",
+        "institution_name": "University of Almería",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Agrifood Campus of International Excellence (ceiA3), European Union Reference Laboratory for Pesticide Residues in Fruit & Vegetables. Department of Chemistry a",
+          "Department of Chemistry and Physics. University of Almería. Agrifood Campus of International Excellence (ceiA3). Ctra Sacramento S/n La Cañada de San Urbano, 04",
+          "Experimental Station of Arid Zones, The Spanish National Research Council (CSIC-EEZA), Ctra. de Sacramento S/n, La Cañada de San Urbano, 04120, Almería, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c0c4c452884",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "International Postgraduate School Jožef Stefan, Ljubljana, Slovenia",
+          "KU Leuven, Department of Materials Engineering, Leuven, Belgium",
+          "Slovenian National Building and Civil Engineering Institute, Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-769d19a3e704",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Health Sciences, University of Ljubljana, Zdravstvena Pot 5, 1000, Ljubljana, Slovenia",
+          "School of Civil Engineering, BioResource Systems Research Group, University of Leeds, Woodhouse Lane, Leeds, LS2 9 JT, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e447bb5b925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I141596103",
+        "institution_name": "University of Lisbon",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Wood Sciences and Technology, Biotechnical Faculty, University of Ljubljana, 1000 Ljubljana, Slovenia",
+          "MARE—Marine and Environmental Sciences Centre, ARNET—Aquatic Research Network, NOVA School of Science and Technology, NOVA University of Lisbon, 2829-516 Capari"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17c9ab0036d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210127897",
+        "institution_name": "Czech Academy of Sciences, Heyrovsky Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Electrochemical Materials, J. Heyrovsky Institute of Physical Chemistry, Dolejškova 3, 182 23 Prague, Czech Republic",
+          "Jozef Stefan Institute, Jamova Cesta 39, 1000 Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f222fab086d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210145912",
+        "institution_name": "Instituto de Ciencias Marinas de Andalucía",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, High Cross, Madingley Road, Cambridge CB3 0ET, U.K",
+          "Department of Ecology and Coastal Management, Institute of Marine Sciences of Andalusia, ICMAN (CSIC), Campus Río San Pedro, Puerto Real, Cádiz 11510, Spain",
+          "Department of Genetic Toxicology and Cancer Biology, National Institute of Biology, Večna pot 121, Ljubljana 1000, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8930db83082",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I68891433",
+        "institution_name": "Indian Institute of Technology Delhi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Biomass and Energy Management Division Sardar Swaran Singh National Institute of Bio-energy Kapurthala Punjab 1440603 India",
+          "Department of Catalysis and Chemical Reaction Engineering National Institute of Chemistry Hajdrihova 19 1001 Ljubljana Slovenia",
+          "Department of Chemical Engineering Indian Institute of Technology Delhi Delhi 110016 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22b9a21d3a41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I83579964",
+        "institution_name": "Széchenyi István University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Széchenyi István University, Győr, H-9026, Hungary",
+          "Faculty of Chemistry and Chemical Engineering, University of Maribor, Smetanova 17, SI-2000 Maribor, Slovenia",
+          "Sustainable Process Integration Laboratory – SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology - VUT Brno, Technická 2896/2,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0060584ab6b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, High Cross, Madingley Road, Cambridge CB3 0ET, U.K",
+          "Department of Ecology and Coastal Management, Institute of Marine Sciences of Andalusia, ICMAN (CSIC), Campus Río San Pedro, Puerto Real, Cádiz 11510, Spain",
+          "Department of Genetic Toxicology and Cancer Biology, National Institute of Biology, Večna pot 121, Ljubljana 1000, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50f9f009138d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Institute for Water of the Republic of Slovenia, Enspielerjeva ulica 6, 1000 Ljubljana, Slovenia",
+          "School of Geography and Sustainable Development, University of St Andrews, Irvine Building, North Street, St Andrews, KY16 9AL Scotland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d3734d598ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I193223587",
+        "institution_name": "University of Trento",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Computer and Information Science, University of Ljubljana, 1000 Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9b7613b02f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I204824540",
+        "institution_name": "University of Wollongong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "School of Business, Faculty of Business and Law, University of Wollongong, Wollongong, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1fbfe9baf1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I2801105518",
+        "institution_name": "Confederation of Indian Industry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\""
+        ],
+        "affiliation_examples": [
+          "(Environmental Action),",
+          "(IPEN), Shourjomay Chattopadhyay (Confederation of Indian Industry),",
+          "(Plastic Collective)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b345677e1ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I32915989",
+        "institution_name": "University of the Ryukyus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Molecular Invertebrate Systematics and Ecology (MISE) Laboratory, Graduate School of Engineering and Science, University of the Ryukyus, Nishihara, Okinawa 903-"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfc81bd1d618",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210092306",
+        "institution_name": "Max Planck Institute of Colloids and Interfaces",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Max Planck Institute of Colloids and Interfaces, Research Campus Golm, 14424 Potsdam, Germany",
+          "Laboratory for Materials Chemistry, National Institute of Chemistry, 1000 Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8818c42c4d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210114217",
+        "institution_name": "National Institutes for Quantum Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Radioecology and Fukushima Project, National Institute of Radiological Sciences, National Institutes for Quantum Sciences and Technology, 4-9-1 An",
+          "Laboratory for Radiochemistry, Department of Environmental Sciences, Jožef Stefan Institute, 39 Jamova, Ljubljana, 1000, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07657bf802e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210114563",
+        "institution_name": "Ellen MacArthur Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\""
+        ],
+        "affiliation_examples": [
+          "(Environmental Action),",
+          "(IPEN), Shourjomay Chattopadhyay (Confederation of Indian Industry),",
+          "(Plastic Collective)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e90c3f798432",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210158177",
+        "institution_name": "Sardar Swaran Singh National Institute of Bio-Energy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Biomass and Energy Management Division Sardar Swaran Singh National Institute of Bio-energy Kapurthala Punjab 1440603 India",
+          "Department of Catalysis and Chemical Reaction Engineering National Institute of Chemistry Hajdrihova 19 1001 Ljubljana Slovenia",
+          "Department of Chemical Engineering Indian Institute of Technology Delhi Delhi 110016 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97e6a9904fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4387155013",
+        "institution_name": "University of Priština - Kosovska Mitrovica",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Manufacturing Machinery, Faculty of Mechanical and Computer Engineering, University of Mitrovica, 40000 Mitrovica, Kosovo",
+          "Faculty of Mechanical Engineering , University of Maribor , 2000 Maribor , Slovenia; P. M. -",
+          "Faculty of Mechanical Engineering, University of Maribor, 2000 Maribor, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e1b232f087b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4387155384",
+        "institution_name": "National Institute of Radiological Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Radioecology and Fukushima Project, National Institute of Radiological Sciences, National Institutes for Quantum Sciences and Technology, 4-9-1 An",
+          "Laboratory for Radiochemistry, Department of Environmental Sciences, Jožef Stefan Institute, 39 Jamova, Ljubljana, 1000, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50b7b24217d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4405287617",
+        "institution_name": "Institute for Radiological Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Department of Radioecology and Fukushima Project, National Institute of Radiological Sciences, National Institutes for Quantum Sciences and Technology, 4-9-1 An",
+          "Laboratory for Radiochemistry, Department of Environmental Sciences, Jožef Stefan Institute, 39 Jamova, Ljubljana, 1000, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4ff9d15c6f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f68285296a6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I858936495",
+        "institution_name": "ZHAW Zurich University of Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Slovenia\"",
+          "author country SI"
+        ],
+        "affiliation_examples": [
+          "Institute of Computational Physics, Zurich University of Applied Sciences (ZHAW), Technikumstrasse 71, 8400 Winterthur, Switzerland",
+          "Jožef Stefan International Postgraduate School, Jamova cesta 39, 1000 Ljubljana, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2430646dd448",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I4210161475",
+        "institution_name": "Goce Delcev University",
+        "works": 2,
+        "signals": [
+          "author country SI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e04e364c84f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Slovenia?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "author country SI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a3997188ca6",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4387154574",
+        "institution_name": "Research Centre of the Slovenian Academy of Sciences and Arts",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-636cb91fd95a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3184247283",
+        "title": "Additive Fertigung mit nachwachsenden Rohstoffen - Binder Jetting mit Pulver aus Pfirsichschalen",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb3acf497b27",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4291302440",
+        "title": "Lepljenje lesa z lepilom iz odpadnega polistirena",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb0c47523bf2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7130798253",
+        "title": "Marine debris detection using deep learning approaches",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d8bbc8672d2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132206088",
+        "title": "Presence of microplastics in water column and tissue of farmed mussel (Mytilus galloprovincialis) in Slovenian sea",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c214f290c22",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132286904",
+        "title": "Microplastics in karst ecosystems and its impact on drinking water quality",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48cc757aa215",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7161514767",
+        "title": "Use of biochar and recycled plastic in cement composites",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-067040473c93",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163615314",
+        "title": "Applicability of various thermoanalytical methods for analyzing plastics and corresponding microplastics",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc40d115aa6c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7169636618",
+        "title": "Soil pollution with microplastics due to the use of string mowers",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2149155a1a0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204018214",
+        "title": "The effect of conventional and biodegradable microplastics from agricultural mulching films in soil on the growth and biochemical parameters of sunflower",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff3adcdef6cb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204153101",
+        "title": "The study of biodegradable plastic product degradation under environmental conditions.",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2132c3a4073a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7210879306",
+        "title": "The effects of biodegradable microplastics on aquatic organisms",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9af04d59e3ed",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219224018",
+        "title": "Optimization of the synthesis of magnetic zeolite nanocomposites for the removal of micro and nanoplastics from water",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ccf8ebb00ab",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219310350",
+        "title": "Microplastics in food",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9243499286a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220630669",
+        "title": "The impact of the Directive on single use plastics on cost management at Ljubljanske mlekarne",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-262cb713aba5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221746003",
+        "title": "Transport of aged microplastics in sediment",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c26de160b5d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225279277",
+        "title": "effects of microplastics and tributyltin on catalase activity in the mediterranean mussel (Mytilus galloprovincialis)",
+        "language": "sl"
+      },
+      "current_value": "language sl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

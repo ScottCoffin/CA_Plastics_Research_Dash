@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "sri-lanka",
+  "name": "Sri Lanka",
+  "iso": "LK",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 371,
+    "first_year": 2012,
+    "last_complete_year": 2025,
+    "works_with_pmid": 84
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 42,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 53,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 58,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 80,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 83,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 227
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 14
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 14
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 11
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 10
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 8
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 7
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 4
+    },
+    {
+      "id": "T10139",
+      "name": "Heavy metals in environment",
+      "count": 4
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 4
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I172828483",
+      "name": "University of Sri Jayewardenepura",
+      "ror": "https://ror.org/02rm76t37",
+      "type": "education",
+      "works": 139
+    },
+    {
+      "id": "I111199411",
+      "name": "University of Peradeniya",
+      "ror": "https://ror.org/025h79t26",
+      "type": "education",
+      "works": 53
+    },
+    {
+      "id": "I195740183",
+      "name": "University of Moratuwa",
+      "ror": "https://ror.org/0491f5305",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I128559575",
+      "name": "University of Ruhuna",
+      "ror": "https://ror.org/033jvzr14",
+      "type": "education",
+      "works": 35
+    },
+    {
+      "id": "I908128300",
+      "name": "Sabaragamuwa University of Sri Lanka",
+      "ror": "https://ror.org/045vwzt11",
+      "type": "education",
+      "works": 35
+    },
+    {
+      "id": "I90678064",
+      "name": "University of Colombo",
+      "ror": "https://ror.org/02phn5242",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I181714291",
+      "name": "Open University of Sri Lanka",
+      "ror": "https://ror.org/011rrqf91",
+      "type": "education",
+      "works": 31
+    },
+    {
+      "id": "I52004705",
+      "name": "Uva Wellassa University",
+      "ror": "https://ror.org/05mqkk958",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I142651801",
+      "name": "University of Kelaniya",
+      "ror": "https://ror.org/02r91my29",
+      "type": "education",
+      "works": 24
+    },
+    {
+      "id": "I192365124",
+      "name": "Sri Lanka Institute of Information Technology",
+      "ror": "https://ror.org/00fhk4582",
+      "type": "education",
+      "works": 20
+    },
+    {
+      "id": "I4210130240",
+      "name": "National Aquatic Resources Research and Development Agency",
+      "ror": "https://ror.org/02rcm3a66",
+      "type": "government",
+      "works": 19
+    },
+    {
+      "id": "I198412587",
+      "name": "University of Jaffna",
+      "ror": "https://ror.org/02fwjgw17",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I175606534",
+      "name": "Wayamba University of Sri Lanka",
+      "ror": "https://ror.org/043yykt67",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I4210126053",
+      "name": "Industrial Technology Institute",
+      "ror": "https://ror.org/0302fn725",
+      "type": "facility",
+      "works": 9
+    },
+    {
+      "id": "I197250369",
+      "name": "General Sir John Kotelawala Defence University",
+      "ror": "https://ror.org/04n37he08",
+      "type": "education",
+      "works": 8
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5053693280",
+      "name": "Meththika Suharshini Vithanage",
+      "works": 47
+    },
+    {
+      "id": "A5056833438",
+      "name": "Hasintha Wijesekara",
+      "works": 24
+    },
+    {
+      "id": "A5088869437",
+      "name": "Anushka Upamali Rajapaksha",
+      "works": 20
+    },
+    {
+      "id": "A5057656311",
+      "name": "Madushika Sewwandi Athukorala Arachchige",
+      "works": 16
+    },
+    {
+      "id": "A5034721129",
+      "name": "M.G.Y.L. Mahagamage",
+      "works": 13
+    },
+    {
+      "id": "A5032791006",
+      "name": "R.R.M.K.P. Ranatunga",
+      "works": 11
+    },
+    {
+      "id": "A5031900799",
+      "name": "A.A.D. Amarathunga",
+      "works": 9
+    },
+    {
+      "id": "A5047074915",
+      "name": "Thilakshani Atugoda",
+      "works": 9
+    },
+    {
+      "id": "A5075948391",
+      "name": "Kushani Mahatantila",
+      "works": 9
+    },
+    {
+      "id": "A5078498680",
+      "name": "G.G.N. Thushari",
+      "works": 9
+    },
+    {
+      "id": "A5087835748",
+      "name": "Amila Sandaruwan Ratnayake",
+      "works": 9
+    },
+    {
+      "id": "A5021394573",
+      "name": "Avanthi Deshani Igalavithana",
+      "works": 8
+    },
+    {
+      "id": "A5110256341",
+      "name": "P. B. Terney Pradeep Kumara",
+      "works": 7
+    },
+    {
+      "id": "A5112025275",
+      "name": "H. M. S. P. Madawala",
+      "works": 7
+    },
+    {
+      "id": "A5008718989",
+      "name": "D. S. M. De Silva",
+      "works": 6
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 59
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 40
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 38
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 32
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 29
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 18
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 18
+    },
+    {
+      "iso": "DK",
+      "name": "Denmark",
+      "works": 17
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 14
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 11
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Sri Lanka.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Sri Lanka.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Sri Lanka.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Sri Lanka.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Sri Lanka beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Sri Lanka.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Sri Lanka can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

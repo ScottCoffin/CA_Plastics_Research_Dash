@@ -1,0 +1,430 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:18:59Z",
+  "region": "nepal",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 17,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-6fd7544c0e11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Mountain Ecological Restoration and Bio-resources Utilization, Chengdu Institute of Biology, Chinese Academy of Sciences, Chengdu 610041,",
+          "CAS Key Laboratory of Tropical Forest Ecology, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla,Yunnan 666303, China",
+          "Department of Zoology, Siddhanath Science Campus, Tribhuvan University, Mahendranagar, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d27af6280a4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Tropical Forest Ecology, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla,Yunnan 666303, China",
+          "Department of Zoology, Siddhanath Science Campus, Tribhuvan University, Mahendranagar, Nepal",
+          "University of Chinese Academy of Sciences, Beijing 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aabc6bbdb99e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Ministry of Federal Affairs and General Administration, Government of Nepal, Kathmandu, Nepal",
+          "School of Earth and Environmental Science, University of Queensland, QLD, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a111b2b3694",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Ghantaghar, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9329f8e06cbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I4210152908",
+        "institution_name": "Chengdu Institute of Biology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Mountain Ecological Restoration and Bio-resources Utilization, Chengdu Institute of Biology, Chinese Academy of Sciences, Chengdu 610041,",
+          "International Centre for Integrated Mountain Development, Kathmandu GPO Box 3226, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-852735861e3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I198089087",
+        "institution_name": "Ball State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Nepal\""
+        ],
+        "affiliation_examples": [
+          "Department of Environment, Geology and Natural Resources, Ball State University, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07ac8161e16b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Nepal Academy of Science and Technology, Khumaltar, Lalitpur, 44700, Nepal",
+          "School of Bio-Chemical Engineering and Technology, Sirindhorn International Institute of Technology, Thammasat University, Khlong Nueng, Khlong Luang, 12120, Pa",
+          "School of Bio-chemical Engineering and Technology, Sirindhorn International Institute of Technology, Thammasat University, Khlong Nueng, Khlong Luang, Pathum Th"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-718a2fc460fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I154851008",
+        "institution_name": "Indian Institute of Technology Roorkee",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecology Centre, School of Science, Kathmandu University, P.O. Box 6250, Kathmandu, Nepal",
+          "Department of Environmental Science and Engineering, Kathmandu University, Nepal",
+          "Environment and Biofuel Research Lab (EBRL), Hydro and Renewable Energy Department, Indian Institute of Technology (IIT) Roorkee, Roorkee, Uttarakhand - 247667"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e67e6c0eeeb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nepal\""
+        ],
+        "affiliation_examples": [
+          "Department of Molecular Biosciences and Bioengineering (MBBE), University of Hawai'i at Mānoa, 1955 East-West Road, Honolulu, HI, 96822, USA",
+          "Global Institute for Interdisciplinary Studies, Kathmandu, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3115bc62eb1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, Deakin University, VIC, Australia",
+          "Ministry of Federal Affairs and General Administration, Government of Nepal, Kathmandu, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3e29404073b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I146399215",
+        "institution_name": "University of Tsukuba",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nepal\""
+        ],
+        "affiliation_examples": [
+          "GRADE Academy (Pvt.) Ltd., Birgunj 44300, Nepal",
+          "Institute of Health and Sport Sciences, Global Sport Innovation Bldg., Room 403, University of Tsukuba, 1-1-1 Tennodai, Tsukuba 305-8574, Ibaraki, Japan",
+          "Organization for Educational Initiatives , University of Tsukuba , Tsukuba , Ibaraki , Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76ab5c89ae22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I196934937",
+        "institution_name": "Liaocheng University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Central Department of Chemistry, Tribhuvan University, Kirtipur, Kathmandu 44613, Nepal",
+          "Central Department of Chemistry, Tribhuvan University, Kirtipur, Kathmandu, Nepal",
+          "Liaocheng University, Liaocheng, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22cc33998f2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I24676775",
+        "institution_name": "Indian Institute of Technology Madras",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Environmental Engineering Division, Indian Institute of Technology, Madras, Chennai, 600036, India",
+          "Department of Civil Engineering, Thapathali Campus, Institute of Engineering, Tribhuvan University, Kathmandu, Bagmati Province, Nepal",
+          "Department of Civil Engineering, Thapathali Campus, Institute of Engineering, Tribhuvan University, Kathmandu, Bagmati, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10a8e7d29b15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I2801454379",
+        "institution_name": "Xishuangbanna Tropical Botanical Garden",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nepal\"",
+          "author country NP"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Tropical Forest Ecology, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla,Yunnan 666303, China",
+          "Department of Zoology, Siddhanath Science Campus, Tribhuvan University, Mahendranagar, Nepal",
+          "University of Chinese Academy of Sciences, Beijing 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b965f2ee72c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I4210145585",
+        "institution_name": "Patanjali Research Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nepal\""
+        ],
+        "affiliation_examples": [
+          "Drug Discovery and Development Division, Patanjali Research Foundation, Haridwar, Uttarakhand 249 405, India; Department of Allied and Applied Sciences, Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69f65bcac667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I77079311",
+        "institution_name": "Wonkwang University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Nepal\""
+        ],
+        "affiliation_examples": [
+          "KHAS Health Pvt. Ltd., Dhangadhi-04, Kailali, Nepal",
+          "NADIANBIO Co. Ltd., Wonkwang University School of Medicine, Business Incubation Center R201-1, Iksan, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8644b800b9ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Nepal?",
+      "evidence": {
+        "institution_id": "I4210160667",
+        "institution_name": "Ministry of Health and Population",
+        "works": 1,
+        "signals": [
+          "author country NP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

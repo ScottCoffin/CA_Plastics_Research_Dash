@@ -1,0 +1,1480 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:45:35Z",
+  "region": "ukraine",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 45,
+    "institution_type": 0,
+    "local_language_relevance": 24,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 45,
+    "institution_type": 0,
+    "local_language_relevance": 24,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-3014d24e4e94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I1313323035",
+        "institution_name": "Russian Academy of Sciences",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "MHI - Marine Hydrophysical Institute (2, Kapitanskaya St.,Sevastopol, 99011, Ukraine - Ukraine)",
+          "Marine Hydrophysical Institute, Russian Academy of Sciences, Russia",
+          "SIO - P.P. Shirshov Institute of Oceanology (36, Nakhimovsky Prospekt 117997 Moscow - Russia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00487508cc8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210159116",
+        "institution_name": "Marine Hydrophysical Institute",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "MHI - Marine Hydrophysical Institute (2, Kapitanskaya St.,Sevastopol, 99011, Ukraine - Ukraine)",
+          "Marine Hydrophysical Institute, Russian Academy of Sciences, Russia",
+          "SIO - P.P. Shirshov Institute of Oceanology (36, Nakhimovsky Prospekt 117997 Moscow - Russia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90d3b874eeb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "All authors acknowledge the support of the Inter-Sectoral Impact Model Intercomparison Project (ISIMIP) and Proclias Cost Action (CA19139)",
+          "The National University of Life and Environmental Sciences of Ukraine, Kyiv, Ukraine",
+          "V. Strokal was supported by the the Wageningen Institute for Environment and Climate Research (WIMEK) scholarship (No. WIMEK2022-097)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7cdaf60b8361",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Biotechnology, Ukrainian National University of Food Technologies, Kiev, Ukraine",
+          "Nanyang Technological University, Singapore",
+          "Nanyang Technological University, Singapore, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8cb9289ed56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences, University of Messina, Viale Ferdinando Stagno d'Alcontres, S. Agata, Messina, 31",
+          "Department of Chemistry and Methods of Its Teaching, Ternopil Volodymyr Hnatiuk National Pedagogical University, Kryvonosa Str 2, Ternopil, 46027, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a5367d1049f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ukraine\""
+        ],
+        "affiliation_examples": [
+          "State Ecol Acad Postgrad Educ & Management, Dept Environm Safety, 35 Mytropolyta Lypkivskogo St, 35, UA-03135 Kyiv, Ukraine",
+          "Univ. Rennes, CNRS, ECOBIO - UMR 6553, F-35000 Rennes, France",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c51c0a530f4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I205220096",
+        "institution_name": "Institute of Oceanology. PP Shirshov Russian Academy of Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "MHI - Marine Hydrophysical Institute (2, Kapitanskaya St.,Sevastopol, 99011, Ukraine - Ukraine)",
+          "Marine Hydrophysical Institute, Russian Academy of Sciences, Russia",
+          "SIO - P.P. Shirshov Institute of Oceanology (36, Nakhimovsky Prospekt 117997 Moscow - Russia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f637a6390c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I202391551",
+        "institution_name": "Czech Academy of Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc, 17. listopadu 12, 771 46 Olomouc, Czech Republic",
+          "Department of Physics of Biological Systems, Institute of Physics of the National Academy of Sciences of Ukraine, 46 Nauky Avenue, 03028 Kyiv, Ukraine",
+          "Institute of Organic Chemistry and Biochemistry, Czech Academy of Sciences, CZ-166 10 Prague 6, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e7b6cc0640a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I116152951",
+        "institution_name": "Latvia University of Life Sciences and Technologies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Chief Operating Officer Earth Revival Technologies Ltd. Krāsotāju st. 6-1B, Riga, LV-1009, Latvia",
+          "Earth Revival Technologies Ltd.» вул. Krāsotāju, 6-1Б, Рига",
+          "Sciences, senior researcher Leading researcher State Institution «Market Institute and Economic-Ecological Research of the National Academy of Sciences of Ukrai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ed29fcdbb03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of high‐promance Synthetic Rubber and its Composite Materials Changchun institute of applied chemistry Chinese Academy of Sciences 5625 Renmi",
+          "L. M. Lytvynenko of the National Academy of Sciences of Ukraine Department of Physical Chemistry of Fossil Fuels 3a, Naukova Str. Lviv 79060 Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d3614a52473",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I126596746",
+        "institution_name": "Jagiellonian University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Jagiellonian University, ul. Gronostajowa 2, Kraków, 30-387, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3689b6eb9fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I169541294",
+        "institution_name": "Flinders University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, Flinders University, Sturt Rd, Bedford Park, SA 5042, Australia",
+          "Institute of Marine Biology of the NAS of Ukraine, Pushkinska, 37, Odessa 65048, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a17f1a55e314",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I174183983",
+        "institution_name": "Maria Curie-Skłodowska University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Chuik Institute of Surface Chemistry, Ukrainian Academy of Sciences, 03680 Kiev, Ukraine",
+          "Department of Interfacial Phenomena, Maria Curie-Skłodowska University, 20-031 Lublin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d913e53ba13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I183764125",
+        "institution_name": "Technical University of Košice",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Sumy State University, Sumy, Ukraine",
+          "Technical University of Košice, Prešov, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6c1eeacb02c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I188884621",
+        "institution_name": "Lodz University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Design Systems, Lviv Polytechnic National University, 5 Mytropolyta Andreia, 79000 Lviv, Ukraine",
+          "Department of Semiconductor and Optoelectronic Devices, Lodz University of Technology, 116 Zeromskiego, 90-924 Łódź, Poland",
+          "Igor Sikorsky Kyiv Polytechnic Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e28c892644f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210088307",
+        "institution_name": "Water Research Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Chemical Metrology Department, V.N. Karazin Kharkiv National University, Svobody Sq., 4, 61022, Kharkiv, Ukraine",
+          "Water Research Institute, Nábr. arm. gen. L. Svobodu, 5, 81249, Bratislava, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff05a2e8d83f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210145889",
+        "institution_name": "Czech Academy of Sciences, Institute of Organic Chemistry and Biochemistry",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc, 17. listopadu 12, 771 46 Olomouc, Czech Republic",
+          "Department of Physics of Biological Systems, Institute of Physics of the National Academy of Sciences of Ukraine, 46 Nauky Avenue, 03028 Kyiv, Ukraine",
+          "Institute of Organic Chemistry and Biochemistry, Czech Academy of Sciences, CZ-166 10 Prague 6, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3482306eb17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4405392",
+        "institution_name": "Boğaziçi University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-397732d0e8c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I70703428",
+        "institution_name": "Palacký University Olomouc",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc, 17. listopadu 12, 771 46 Olomouc, Czech Republic",
+          "Department of Physics of Biological Systems, Institute of Physics of the National Academy of Sciences of Ukraine, 46 Nauky Avenue, 03028 Kyiv, Ukraine",
+          "Institute of Organic Chemistry and Biochemistry, Czech Academy of Sciences, CZ-166 10 Prague 6, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a1c5d4a1290",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Technology, Centre for Functional Ecology, Department of Life Sciences, University of Coimbra, Coimbra, Portugal",
+          "Institute of Agroecology and Environmental Management NAAN, Kyiv, Ukraine",
+          "Polytechnic University of Coimbra, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d168a664c17f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Conversion and Storage, Technical University of Denmark, Kgs. Lyngby, Denmark",
+          "Faculty of Radiophysics, Electronics and Computer Systems, Taras Shevchenko National University of Kyiv, Kyiv, Ukraine",
+          "Lightnovo ApS, Birkerød, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed8cdd10bbd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I98559091",
+        "institution_name": "University of Rzeszów",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Molecular Genetics and Biotechnology, Institute of Cell Biology NAS of Ukraine, 79005 Lviv, Ukraine",
+          "Faculty of Biotechnology, Collegium Medicum, University of Rzeszow, 35-601 Rzeszow, Poland",
+          "Institute of Cell Biology NAN of Ukraine, Department of Molecular Genetics and Biotechnology, Lviv, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-513d487b2895",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I120832542",
+        "institution_name": "Eszterhazy Karoly Catholic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Tourism, Ferenc Rákóczi II Transcarpathian Hungarian College, 90202 Beregovo, Ukraine",
+          "Department of Natural Geography and Geoinformatics, Eszterházy Károly Catholic University, 3300 Eger, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e52c98e843a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I121883995",
+        "institution_name": "Johannes Kepler University of Linz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Johannes Kepler University Linz , Institute of Polymer Science , Altenberger Str. 69 , 4040 Linz , Austria",
+          "Lviv Polytechnic National University , St. George's Square 2 , 79013 Lviv , Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f6dfd151c21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I277688954",
+        "institution_name": "Université Paris-Saclay",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Ph.D., Assistant Professor, Marketing and Logistic Department, Sumy National Agrarian University, Ukraine; Researcher, Networks, Innovation, Territories and Glo",
+          "Ph.D., Assistant Professor, Research Department, Sumy National Agrarian University, Ukraine; Researcher, Laboratoire Genie Industriel, Université Paris-Saclay"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2c9f0d755c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I293362453",
+        "institution_name": "Universidade Politécnica de Coimbra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Technology, Centre for Functional Ecology, Department of Life Sciences, University of Coimbra, Coimbra, Portugal",
+          "Institute of Agroecology and Environmental Management NAAN, Kyiv, Ukraine",
+          "Polytechnic University of Coimbra, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17d4b6080252",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210087209",
+        "institution_name": "Ecosystèmes, Biodiversité, Evolution",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\""
+        ],
+        "affiliation_examples": [
+          "State Ecol Acad Postgrad Educ & Management, Dept Environm Safety, 35 Mytropolyta Lypkivskogo St, 35, UA-03135 Kyiv, Ukraine",
+          "Univ. Rennes, CNRS, ECOBIO - UMR 6553, F-35000 Rennes, France",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd3f9da17ca8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210087412",
+        "institution_name": "Center for Physical Sciences and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d9363b9aa75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210091279",
+        "institution_name": "Université Sorbonne Paris Nord",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "A.O. Kovalevskiy Institute of Biology of Southern Seas, Nakhimov Avenue 2, 99011 Sevastopol, Ukraine",
+          "LPMTM - Laboratoire des Propriétés Mécaniques et Thermodynamiques des Matériaux (Université Paris 13 Institut Galilée 99 avenue Jean-Baptiste Clément 93430 Vill"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7800ed1fa8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210092888",
+        "institution_name": "Changchun Institute of Applied Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of high‐promance Synthetic Rubber and its Composite Materials Changchun institute of applied chemistry Chinese Academy of Sciences 5625 Renmi",
+          "L. M. Lytvynenko of the National Academy of Sciences of Ukraine Department of Physical Chemistry of Fossil Fuels 3a, Naukova Str. Lviv 79060 Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9153b7210a0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210096833",
+        "institution_name": "Géosciences Rennes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\""
+        ],
+        "affiliation_examples": [
+          "State Ecol Acad Postgrad Educ & Management, Dept Environm Safety, 35 Mytropolyta Lypkivskogo St, 35, UA-03135 Kyiv, Ukraine",
+          "Univ. Rennes, CNRS, ECOBIO - UMR 6553, F-35000 Rennes, France",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20f5144f1feb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210163247",
+        "institution_name": "Henan Institute of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Henan Institute of Engineering (Zhengzhou 451191 China - China)",
+          "Ph.D. Student, Management Department, Sumy National Agrarian University, Ukraine; Lecturer, Henan Institute of Science and Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de8badca58bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4405254534",
+        "institution_name": "NingboTech University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Ningbo Institute of Technology, Zhejiang University, No. 1 Qianhu South Road, Ningbo, Zhejiang 315100, China",
+          "Odessa National Academy of Food Technologies, 1/3, Dvoryanskaya St., Odessa 65082, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7614195037f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4405270780",
+        "institution_name": "Key Laboratory of Synthetic Rubber, Chinese Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of high‐promance Synthetic Rubber and its Composite Materials Changchun institute of applied chemistry Chinese Academy of Sciences 5625 Renmi",
+          "L. M. Lytvynenko of the National Academy of Sciences of Ukraine Department of Physical Chemistry of Fossil Fuels 3a, Naukova Str. Lviv 79060 Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0cd0baae1e96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I56067802",
+        "institution_name": "Université de Rennes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\""
+        ],
+        "affiliation_examples": [
+          "State Ecol Acad Postgrad Educ & Management, Dept Environm Safety, 35 Mytropolyta Lypkivskogo St, 35, UA-03135 Kyiv, Ukraine",
+          "Univ. Rennes, CNRS, ECOBIO - UMR 6553, F-35000 Rennes, France",
+          "Univ. Rennes, CNRS, Géosciences Rennes - UMR 6118, F-35000 Rennes, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7512d706ccd5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I56085075",
+        "institution_name": "University of Tartu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Dnipro State Agrarian and Economic University, 25 Serhii Yefremov Str., Dnipro, 49600, Ukraine",
+          "University of Tartu , Tartu , 50090 , Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a7815e14fd4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I59411706",
+        "institution_name": "Adam Mickiewicz University in Poznań",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Department of Mycology and Plant Resistance, Vasily Nazarovich Karazin (VN) Karazin Kharkiv National University, Kharkiv, Ukraine",
+          "Department of Plant Ecophysiology, Institute of Experimental Biology, Faculty of Biology, School of Natural Sciences, Adam Mickiewicz University, Poznań, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d700b44420b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I8264552",
+        "institution_name": "Lublin University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Lublin University of Technology, Lublin, Poland",
+          "Ukrainian National Forestry University, Lviv, Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66f4637c3d91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ukraine\"",
+          "author country UA"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99b44ebe74d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210149923",
+        "institution_name": "Severtsov Institute of Ecology and Evolution",
+        "works": 2,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e0f7ba7a46e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I10091056",
+        "institution_name": "Kanazawa University",
+        "works": 1,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07f9188a7665",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I1299303238",
+        "institution_name": "National Institutes of Health",
+        "works": 1,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7830d0828858",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210134348",
+        "institution_name": "National Cancer Institute",
+        "works": 1,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f6a4aa9fcda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210138567",
+        "institution_name": "Institute of Semiconductor Physics",
+        "works": 1,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-980920aa7107",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ukraine?",
+      "evidence": {
+        "institution_id": "I4210140884",
+        "institution_name": "National Cancer Institute",
+        "works": 1,
+        "signals": [
+          "author country UA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9971d3f05c0d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2995925034",
+        "title": "Дослідження аспектів біодеструкції пластику грибком Aspergillus tubingensis",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6fcdcb4f534",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3177156938",
+        "title": "Modern technologies of plastic waste processing in Ukraine",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc6a1c50262b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3194653806",
+        "title": "Економічна та екологічна складові пакування косметичної продукції",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af9775f0defa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4210506533",
+        "title": "ЕВМЕЙОБЕНТОСНІ РАКОПОДІБНІ НА ПЛАСТИКОВОМУ СМІТТІ В ПРИБЕРЕЖНІЙ ЧАСТИНІ М. МАЛИЙ ФОНТАН (ОДЕСЬКА ЗАТОКА, ЧОРНЕ МОРЕ)",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6789a250265",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4377081972",
+        "title": "РОЗДІЛ 1. КОМПОЗИЦІЙНІ МАТЕРІАЛИ НА ОСНОВІ ПОЛІМЕРІВ (МАТЕРІАЛИ, ТЕХНОЛОГІЇ, ОБЛАДНАННЯ, ВИРОБИ)",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f412542c813",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4399174043",
+        "title": "GREEN TECHNOLOGIES FOR HANDLING MICROPLASTICS. EUROPEAN PROJECT GREENLAND «GREEN COUNTRY»",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5711e06cdd85",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407998647",
+        "title": "ЧУТЛИВА РЕАКЦІЯ ПРІСНОВОДНИХ МОЛЮСКІВ UNIO TUMIDUS НА ДІЮ СУМІШІ ПСИХОАКТИВНИХ РЕЧОВИН ТА МІКРОПЛАСТИКУ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b877c5a4628",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409443815",
+        "title": "АРХІТЕКТУРА ГЕОІНФОРМАЦІЙНОЇ СИСТЕМИ ДЛЯ МОНІТОРИНГУ ТА МОДЕЛЮВАННЯ ПОШИРЕННЯ МІКРОПЛАСТИЧНИХ МАС У ПОВІТРІ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f1625587953",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412479044",
+        "title": "ECO-ANXIETY AND ITS IMPACT ON ENVIRONMENTAL DECISIONS IN URBAN COMMUNITIES",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9597fd9e3ec",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4415438473",
+        "title": "Microplastic accumulation in terrestrial insects on the example of social wasps (Hymenoptera: Vespidae)",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e1086a51320",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7118174558",
+        "title": "ОСОБЛИВОСТІ МЕТОДОЛОГІЇ ОЦІНКИ ЖИТТЄВОГО ЦИКЛУ ЗА ISO 14040/14044 ТА ЇЇ ГАЛУЗЕВА АДАПТАЦІЯ В ЛЕГКІЙ ПРОМИСЛОВОСТІ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c59a86155aa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7127283620",
+        "title": "АНАЛІЗ ДОСЛІДЖЕНЬ МІКРОПЛАСТИКУ У ВОДІ ВОДОЙМ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-beace115191b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128736014",
+        "title": "КАТАЛІТИЧНИЙ ПІРОЛІЗ ВІДХОДІВ ПОЛІЕТИЛЕНУ ВИСОКОЇ ЩІЛЬНОСТІ: ФАЗОВИЙ РОЗПОДІЛ ПРОДУКТІВ І ХІМІЧНИЙ СКЛАД",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a45ad2afa05a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7154459536",
+        "title": "ЕКОЛОГІЧНА РОЛЬ ГОЛОВАТЕНЯ ВИСОКОГО (ECHINOPS EXALTATUS SCHRAD.) У ВІДНОВЛЕННІ ДЕГРАДОВАНИХ ЗЕМЕЛЬ ТА ПІДТРИМЦІ БІОРІЗНОМАНІТТЯ В ЗАХІДНОМУ ПОДІЛЛІ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20661fff1d29",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7162855425",
+        "title": "ЕКОЛОГІЧНІ АСПЕКТИ ВИКОРИСТАННЯ ОПТОВОЛОКОННИХ БПЛА",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7111d8139a9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171225341",
+        "title": "ТЕХНОЛОГІЯ ПЕРЕРОБКИ ВІДХОДІВ ШВЕЙНОЇ ПРОМИСЛОВОСТІ У ВИТРАТНІ МАТЕРІАЛИ ДЛЯ 3D-ДРУКУ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80c31aedd4dd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213683150",
+        "title": "Plastic pollution: a global problem and solutions",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9540026785d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217644549",
+        "title": "MARKET ANALYSIS OF BIODEGRADABLE TABLEWARE AND PROSPECTS FOR ITS APPLICATION IN EUROPEAN TRADE",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc506cfa5fd8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238572381",
+        "title": "Стратегія світових компаній у рамках сталого розвитку",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e0494cc48fd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238609648",
+        "title": "Утилізація продуктів хімічної переробки поліетилентерефталату",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-573681b14cdf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238611881",
+        "title": "ПРОБЛЕМИ МАЛИХ РІЧОК УКРАЇНИ НА ПРИКЛАДІ СТРУМКА ПЛЯХОВИЙ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83b44786a1b3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238709016",
+        "title": "Екологічно чиста упаковка",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ef1c377debc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238712247",
+        "title": "ВПЛИВ ТЕХНОЛОГІЧНИХ ПАРАМЕТРІВ ВТОРИННОЇ ПЕРЕРОБКИ ПВХ-ПРОФІЛІВ НА ЕКОЛОГІЧНУ БЕЗПЕКУ",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77577f0036ab",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238715618",
+        "title": "Утилізація полімервмісних відходів",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

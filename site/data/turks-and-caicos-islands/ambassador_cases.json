@@ -1,0 +1,44 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T15:36:39Z",
+  "region": "turks-and-caicos-islands",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b280c40c75a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Turks and Caicos Islands?",
+      "evidence": {
+        "institution_id": "I44327541",
+        "institution_name": "Kursk State Medical University",
+        "works": 1,
+        "signals": [
+          "author country TC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

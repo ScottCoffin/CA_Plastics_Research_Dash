@@ -1,0 +1,634 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "rwanda",
+  "name": "Rwanda",
+  "iso": "RW",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 24,
+    "first_year": 2018,
+    "last_complete_year": 2025,
+    "works_with_pmid": 7
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 10,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 6
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 4
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 2
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 2
+    },
+    {
+      "id": "T10075",
+      "name": "Atmospheric chemistry and aerosols",
+      "count": 1
+    },
+    {
+      "id": "T10116",
+      "name": "Sperm and Testicular Function",
+      "count": 1
+    },
+    {
+      "id": "T10179",
+      "name": "Supercapacitor Materials and Fabrication",
+      "count": 1
+    },
+    {
+      "id": "T10342",
+      "name": "Circadian rhythm and melatonin",
+      "count": 1
+    },
+    {
+      "id": "T10473",
+      "name": "Postharvest Quality and Shelf Life Management",
+      "count": 1
+    },
+    {
+      "id": "T10790",
+      "name": "Heavy Metal Exposure and Toxicity",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I4210087849",
+      "name": "University of Rwanda",
+      "ror": "https://ror.org/00286hs46",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4210094054",
+      "name": "University of Lay Adventists of Kigali",
+      "ror": "https://ror.org/00p954r86",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4405266314",
+      "name": "College of Science and Technology - University of Rwanda",
+      "ror": "https://ror.org/023czzp12",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4210109517",
+      "name": "Kigali Independent University",
+      "ror": "https://ror.org/017wwgg26",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210125477",
+      "name": "INES-Ruhengeri",
+      "ror": "https://ror.org/030tm6614",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4405266581",
+      "name": "African Leadership University",
+      "ror": "https://ror.org/040n04m36",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210130200",
+      "name": "Carnegie Mellon University Africa",
+      "ror": "https://ror.org/02f33m021",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210131419",
+      "name": "Rwanda Military Hospital",
+      "ror": "https://ror.org/03qz9r039",
+      "type": "healthcare",
+      "works": 1
+    },
+    {
+      "id": "I4210143973",
+      "name": "University of Global Health Equity",
+      "ror": "https://ror.org/04c8tz716",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210152870",
+      "name": "Mahatma Gandhi University",
+      "ror": "https://ror.org/04yzyf194",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210161520",
+      "name": "Ministry of Infrastructure",
+      "ror": "https://ror.org/04vttb719",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I4392021185",
+      "name": "Foresight Institute of Research and Translation (Rwanda)",
+      "ror": "https://ror.org/00myww245",
+      "type": "company",
+      "works": 1
+    },
+    {
+      "id": "I4405262977",
+      "name": "Rwanda Polytechnic",
+      "ror": "https://ror.org/00w5bze11",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5002564924",
+      "name": "Mayowa Jeremiah Adeniyi",
+      "works": 1
+    },
+    {
+      "id": "A5007592311",
+      "name": "Jackson Akor",
+      "works": 1
+    },
+    {
+      "id": "A5009945961",
+      "name": "Telesphore Kabera",
+      "works": 1
+    },
+    {
+      "id": "A5010154282",
+      "name": "Remy Serge Isabane",
+      "works": 1
+    },
+    {
+      "id": "A5011812487",
+      "name": "Ezera Agwu",
+      "works": 1
+    },
+    {
+      "id": "A5011868838",
+      "name": "Jean Claude Dusabumuremyi",
+      "works": 1
+    },
+    {
+      "id": "A5012457674",
+      "name": "Wellars Utetiwabo",
+      "works": 1
+    },
+    {
+      "id": "A5015832737",
+      "name": "Madinat Hassan",
+      "works": 1
+    },
+    {
+      "id": "A5017621321",
+      "name": "Eugène Ngoga",
+      "works": 1
+    },
+    {
+      "id": "A5017788047",
+      "name": "Abias Uwimana",
+      "works": 1
+    },
+    {
+      "id": "A5019814654",
+      "name": "Christian Nsengimana",
+      "works": 1
+    },
+    {
+      "id": "A5020287021",
+      "name": "Thompson Faraday Ediagbonya",
+      "works": 1
+    },
+    {
+      "id": "A5021777440",
+      "name": "Abebe Bekele",
+      "works": 1
+    },
+    {
+      "id": "A5027387569",
+      "name": "Dominique Ingabire",
+      "works": 1
+    },
+    {
+      "id": "A5031789979",
+      "name": "Michael R. Giordano",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 10
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 8
+    },
+    {
+      "iso": "UG",
+      "name": "Uganda",
+      "works": 6
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 4
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 4
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 4
+    },
+    {
+      "iso": "MW",
+      "name": "Malawi",
+      "works": 4
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 4
+    },
+    {
+      "iso": "ZW",
+      "name": "Zimbabwe",
+      "works": 4
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Rwanda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Rwanda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Rwanda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Rwanda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Rwanda beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Rwanda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Rwanda can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

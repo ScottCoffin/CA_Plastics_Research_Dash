@@ -1,0 +1,591 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T14:12:15Z",
+  "region": "reunion",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ccfe7ff4b307",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France",
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France; Université de La Réunion, UMR PIMIT Processus Infe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d431b44449d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France",
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France; Université de La Réunion, UMR PIMIT Processus Infe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8dbfba1beb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "DOI - Délégation Océan Indien (Délégation Ifremer de La Réunion - Rue Jean Bertho - BP 60 - 97822 Le Port Cedex - Réunion)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-521a59449551",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD-Université de La Réunion-CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia; Aix Marseille Univ, Avignon U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-759a915eb105",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210101257",
+        "institution_name": "Softmat - Chimie des colloïdes, polymères & assemblages complexes",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université Toulouse III, Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR 5623, Toulouse, France",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas",
+          "Softmat - Chimie des colloïdes, polymères & assemblages complexes (Bat. 2R1 RECHERCHE DE CHIMIE 118 Route de Narbonne 31062 TOULOUSE CEDEX 4 - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b26b4a3bbf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD-Université de La Réunion-CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia; Aix Marseille Univ, Avignon U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc077211a0d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I134560555",
+        "institution_name": "Université Toulouse III - Paul Sabatier",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université Toulouse III, Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR 5623, Toulouse, France",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas",
+          "Softmat - Chimie des colloïdes, polymères & assemblages complexes (Bat. 2R1 RECHERCHE DE CHIMIE 118 Route de Narbonne 31062 TOULOUSE CEDEX 4 - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdd770294fed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université Toulouse III, Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR 5623, Toulouse, France",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas",
+          "Softmat - Chimie des colloïdes, polymères & assemblages complexes (Bat. 2R1 RECHERCHE DE CHIMIE 118 Route de Narbonne 31062 TOULOUSE CEDEX 4 - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5fbdf139417",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, Université Toulouse III, Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR 5623, Toulouse, France",
+          "The Ocean Cleanup, Rotterdam, the Netherlands",
+          "Université de La Réunion, UMR ENTROPIE, 15 Avenue René Cassin, CS 92003, 97744 Saint Denis Cedex 9, La Réunion, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21b532e3c5ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I102190016",
+        "institution_name": "University of New Caledonia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05f3c8df9579",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France",
+          "CHU, Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, 97400 Saint-Denis, La Réunion, France; Université de La Réunion, UMR PIMIT Processus Infe",
+          "Laboratoire de Bactériologie, CHU Félix Guyon, Allée des Topazes, Saint-Denis, La Réunion, 97400, France; Université de La Réunion, UMR PIMIT (Processus Infecti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c69aeb444cb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8cd01450c92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210142374",
+        "institution_name": "Institut Méditerranéen de Biodiversité et d'Ecologie Marine et Continentale",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD-Université de La Réunion-CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia; Aix Marseille Univ, Avignon U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6d1b55605d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210144707",
+        "institution_name": "Observatoire Océanologique de Banyuls-sur-Mer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5fdcc451503",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210164672",
+        "institution_name": "Laboratoire d'Océanographie Microbienne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "CNRS, UMR 7621, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique de Banyuls, Sorbonne Université, Paris, France",
+          "CNRS, UMR 9220 ENTROPIE, Ifremer (LEAD-NC), IRD, Univ Nouvelle-Calédonie, Univ La Réunion, Nouméa, New Caledonia",
+          "ENTROPIE [Réunion] - Ecologie marine tropicale dans les Océans Pacifique et Indien (UNIVERSITE DE LA REUNION Faculté des Sciences et Technolo 15 Avenue René Cas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0212007fb925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4405258534",
+        "institution_name": "Institut de sciences exactes et appliquées",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Ecologie marine tropicale des océans Pacifique et Indien",
+          "Institut de sciences exactes et appliquées",
+          "Sorbonne Université, CNRS LOMIC - UMR 7621, Laboratoire d'Océanographie Microbienne, 1 Avenue Pierre Fabre, 66650, Banyuls sur Mer, France; CNRS, UMR 9220 ENTRO"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53f29878a8f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I113428412",
+        "institution_name": "École Normale Supérieure de Lyon",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD—Université de La Réunion—CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-234f2567a2e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210109151",
+        "institution_name": "Labex Corail",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille Univ, Avignon Université, CNRS, IRD, IMBE, BP A5, 98848 Nouméa Cedex, New Caledonia",
+          "Département de Biologie, École Normale Supérieure de Lyon, Lyon, France",
+          "UMR ENTROPIE (IRD-Université de La Réunion-CNRS), Laboratoire d'Excellence Labex-CORAIL, BP A5, 98848 Nouméa Cedex, New Caledonia; Aix Marseille Univ, Avignon U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af70af025cd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I48890080",
+        "institution_name": "Brandon University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Réunion\"",
+          "author country RE"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Brandon University, Brandon, Manitoba, R7A 6A9, Canada",
+          "Department of Biology, Brandon University, Brandon, Manitoba, R7A 6A9, Canada; Hydrô Réunion, Z.I. Les Sables, 97427, Etang Salé, La Réunion, France; ENTROPIE,",
+          "ENTROPIE, IRD, Université de La Réunion, CNRS, Laboratoire d'Excellence CORAIL, CS 41095, 2 rue Joseph Wetzell, Parc technologique universitaire, 97495, Sainte"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab335713d39d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I78744979",
+        "institution_name": "La Rochelle Université",
+        "works": 3,
+        "signals": [
+          "author country RE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e39d1581d846",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210095510",
+        "institution_name": "Centre d'Etudes Biologiques de Chizé",
+        "works": 2,
+        "signals": [
+          "author country RE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c727f15875b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Réunion?",
+      "evidence": {
+        "institution_id": "I4210127465",
+        "institution_name": "Instituts Universitaires de Technologie",
+        "works": 1,
+        "signals": [
+          "author country RE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-403f05389813",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3084418180",
+        "title": "Video monitoring of Posidonia oceanica banquettes on pocket beaches, Northern Corsica",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0134680a4bf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7152133929",
+        "title": "Composition, abundance, origin and distribution of plastic pollution accumulated in the Southern Indian Ocean gyre",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

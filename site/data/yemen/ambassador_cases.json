@@ -1,0 +1,453 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T16:19:02Z",
+  "region": "yemen",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-62e3a6356c80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I142608572",
+        "institution_name": "Prince Sattam Bin Abdulaziz University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Amran University, 9677, Amran, Yemen",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, 11942, Alkharj, Saudi Arabia",
+          "Department of Civil Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, Alkharj 11942, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3fafe8565ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Sana'a University, Sana'a, Yemen",
+          "Civil Engineering Department, Faculty of Engineering, Sana’a University, Sana’a, Yemen",
+          "College of Civil Engineering and Architecture, Zhejiang University, 310058, Hangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b75153320db6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I184834183",
+        "institution_name": "Al-Azhar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Structural Engineering Department, Faculty of Engineering, Al-Azhar University, Cairo, Egypt",
+          "Structural Engineering Department, Faculty of Engineering, Amran University, Amran, Yemen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e40c1a908f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I55712492",
+        "institution_name": "Zhejiang University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Sana'a University, Sana'a, Yemen",
+          "Civil Engineering Department, Faculty of Engineering, Sana’a University, Sana’a, Yemen",
+          "College of Civil Engineering and Architecture, Zhejiang University, 310058, Hangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1756ecc127d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I104941359",
+        "institution_name": "Al-Ahliyya Amman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Sana’a University, Sana’a, Yemen",
+          "Department of Civil Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bccc3a61e7a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Science and Technology, Faculty of Agriculture, Sana'a University, Sana'a, Yemen",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a2d959fdb95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Thamar University, PO Box 87246, Dhamar, Yemen",
+          "Key Laboratory of Efficient Utilization of Low and Medium Grade Energy (Tianjin University), Ministry of Education of China, Tianjin 300350, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1a4e6efa83f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Faculty of Marine Science and Environments, Department of Marine Biology and Fisheries, Hodeidah University, Hodeidah, Yemen",
+          "Faculty of Sciences, Department of Biological Sciences, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Marine Natural Products Research Unit, King Fahad Medical Research Centre, King Abdulaziz University, Jeddah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edf8d06be3bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I2800828467",
+        "institution_name": "Doha Institute for Graduate Studies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Doha Institute for Graduate Studies, Doha, Qatar",
+          "Taiz University, Engineering & IT College, Industrial and Manufacturing Systems Engineering, Yemen",
+          "Taiz University, Industrial and Manufacturing Systems Engineering, Engineering & IT College, Yemen,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3093fe15c6f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Department of Soil, Water and Environment, Faculty of Agriculture, Food and Environment, Sana'a University, Sana'a, Yemen",
+          "Soil Sciences Department, College of Food & Agricultural Sciences, King Saud University, P.O. Box 2460, Riyadh, 11451, Kingdom of Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca5d5b7a65bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I32706565",
+        "institution_name": "Soran University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Soran University, Faculty of Engineering, Chemical Engineering Department, Kurdistan Region, Iraq",
+          "Soran University,Chemical Engineering Department, Faculty of Engineering, Kurdistan Region, Iraq,",
+          "Taiz University, Engineering & IT College, Industrial and Manufacturing Systems Engineering, Yemen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ebce3da41fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I4210103194",
+        "institution_name": "Dr. D.Y. Patil Vidyapeeth, Pune",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\""
+        ],
+        "affiliation_examples": [
+          "Department of Dental Research Cell , Dr. D. Y. Patil Dental College and Hospital , Dr. D. Y. Patil Vidyapeeth , Pune , India",
+          "Faculty of Dentistry , University of Ibn al-Nafis for Medical Sciences , Sana'a , Yemen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6094a7b842dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I4210152154",
+        "institution_name": "State Key Laboratory of Food Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Science and Technology, Faculty of Agriculture, Sana'a University, Sana'a, Yemen",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3fae00fe6ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I4405279373",
+        "institution_name": "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Science and Technology, Faculty of Agriculture, Sana'a University, Sana'a, Yemen",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cde64c6e0d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Yemen\"",
+          "author country YE"
+        ],
+        "affiliation_examples": [
+          "Taiz University, Engineering & IT College, Industrial and Manufacturing Systems Engineering, Yemen",
+          "Taiz University, Industrial and Manufacturing Systems Engineering, Engineering & IT College, Yemen,",
+          "University Malaysia Parlis, School of Manufacturing Systems Engineering, Parlis, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1a25101d6f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I88761825",
+        "institution_name": "Korea University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "author country YE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af36d043b7bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I133437993",
+        "institution_name": "Korea Institute of Ocean Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country YE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f83fd8cbcb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Yemen?",
+      "evidence": {
+        "institution_id": "I4210142421",
+        "institution_name": "Korea Institute of Geoscience and Mineral Resources",
+        "works": 1,
+        "signals": [
+          "author country YE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

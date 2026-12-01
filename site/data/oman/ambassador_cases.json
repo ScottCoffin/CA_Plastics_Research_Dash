@@ -1,0 +1,650 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:40:00Z",
+  "region": "oman",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 26,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 26,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-be995f84f043",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4210141426",
+        "institution_name": "Agricultural Research & Education Organization",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Oman\""
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Sciences, School of Veterinary Medicine, Shiraz University, Shiraz, Iran",
+          "Persian Gulf and Oman Sea Ecological Research Center, Iranian Fisheries Sciences Research Institute, Agricultural Research Education and Extension Organization",
+          "Persian Gulf and Oman Sea Ecological Research Institute , Iranian Fisheries Science Research Institute , Agricultural Research , Education and Extension Organiz"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bc27eb1c249",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4405268996",
+        "institution_name": "Iranian Fisheries Research Organization",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Oman\""
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Sciences, School of Veterinary Medicine, Shiraz University, Shiraz, Iran",
+          "Persian Gulf and Oman Sea Ecological Research Center, Iranian Fisheries Sciences Research Institute, Agricultural Research Education and Extension Organization",
+          "Persian Gulf and Oman Sea Ecological Research Institute , Iranian Fisheries Science Research Institute , Agricultural Research , Education and Extension Organiz"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddd708a21c92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I166459259",
+        "institution_name": "Shiraz University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Oman\""
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Sciences, School of Veterinary Medicine, Shiraz University, Shiraz, Iran",
+          "Persian Gulf and Oman Sea Ecological Research Institute, Iranian Fisheries Science Research Institute, Agricultural Research, Education and Extension Organizati"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f89fcce771d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Natural and Medical Sciences Research Center University of Nizwa Nizwa Oman",
+          "Natural and Medical Sciences Research Center, University of Nizwa, Birkat Al Mauz, Nizwa, 616, P.O. Box 33, Oman",
+          "Natural and Medical Sciences Research Center, University of Nizwa, P.O. Box 33, Birkat Al Mauz, Nizwa, 616, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acbbbba3a3c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I83259278",
+        "institution_name": "Manouba University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "BVBGR-LR11ES31, Higher Institute of Biotechnology of Sidi Thabet (ISBST), University of Manouba, Ariana, Tunisia",
+          "Department of Engineering, German University of Technology in Oman, Muscat, Oman",
+          "Department of Engineering, German University of Technology in Oman, P.O. Box 1816, PC 130, Muscat, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e02ea25ac605",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Sohar University, PO Box:44, PC:311, Sohar, Oman",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries (AKUATROP), Universiti Malaysia Terengganu, 21030, Kuala Nerus,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53d98142640d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I164861460",
+        "institution_name": "Manipal Academy of Higher Education",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Manipal Institute of Technology,",
+          "Manipal Academy of Higher Education, Manipal, Karnataka 576104, India",
+          "Post Graduate Studies and Research, College of Banking and Financial Studies, Muscat, Sultanate of Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-240fa718fac7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Bioinformatics, Korea University, Sejong-ro 2511, Sejong 30019, Republic of Korea",
+          "Department of Botany and Microbiology, Faculty of Science, Minia University, Minia 61519, Egypt",
+          "Faculty of Education and Art, Sohar University, Sohar 311, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-682ba0aeb07a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c5eeef308bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I26999989",
+        "institution_name": "University of the Free State",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Natural and Medical Sciences Research Center, University of Nizwa, Nizwa, Oman",
+          "Natural and Medical Sciences Research Centre, University of Nizwa, Nizwa, 616, Oman",
+          "University of the Free State, Bloemfontein, 9301, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9a37f224c42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I2801240201",
+        "institution_name": "Rayat Bahra University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Research & Incubation Centre, Rayat Bahra University, Chandigarh-Ropar NH 205, Greater Mohali, Punjab, 140103, India",
+          "Faculty of Engineering, Sohar University, PO Box 44, Sohar, PCI 311, Oman",
+          "Rayat Bahra University, Kharar, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b640f3ace92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ae17fc64b59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Plant Sciences, College of Agricultural and Marine Sciences, Sultan Qaboos University, Al-Khoud 123, Oman",
+          "The UWA Institute of Agriculture, The University of Western Australia, Perth, WA 6009, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-daad045fc114",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-604311848fd4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I191240316",
+        "institution_name": "University of Hull",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Sohar University, Sohar 122, Oman",
+          "School of Engineering, Chemical Engineering, Faculty of Science and Engineering, University of Hull, Kingston Upon Hull HU6 7RX, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b9e79994ac8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department , A'Sharqiyah University , Ibra , Oman",
+          "School of Civil Engineering , Vellore Institute of Technology , Vellore , India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f183d37dfb08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I104941359",
+        "institution_name": "Al-Ahliyya Amman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4af304cebaa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, College of Science, Sultan Qaboos University, PO Box 36,Muscat - 123, Oman",
+          "Department of Biology, College of Science, Sultan Qaboos University, PO Box 36,Muscat - 123, Oman; Hawaii Natural Energy Institute, University of Hawaii at Mano",
+          "Hawaii Natural Energy Institute, University of Hawaii at Manoa, 1680, East-west Road, Honolulu – 96822, HI, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a519f82bc7e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I185852735",
+        "institution_name": "University of Lancashire",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\""
+        ],
+        "affiliation_examples": [
+          "Department of Facilities and Construction Project Management International College of Engineering and Management, University of Central Lancashire (UK) Muscat O"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a2c2183d23a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4210137199",
+        "institution_name": "Aerospace Information Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c9eadacf916",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4210153869",
+        "institution_name": "Huai'an University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Basic and Applied Sciences, College of Applied and Health Sciences, A’Sharqiyah University, Sultanate of Oman, P.O. Box 42, P.O. 400, Ibra, Sultan",
+          "Key Laboratory for Palygorskite Science and Applied Technology of Jiangsu Province, Faculty of Chemical Engineering, National & Local Joint Engineering Research"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2f2bc42576e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4210166112",
+        "institution_name": "State Key Laboratory of Remote Sensing Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Geosciences, Faculty of Science, German University of Technology in Oman, Muscat 1816, Oman",
+          "Department of Hydrology and Water Resources Management, Faculty of Meteorology, Environment and Arid Land Agriculture, King Abdulaziz University, Jeddah 21589,",
+          "The State Key Laboratory of Remote Sensing, Aerospace Information Research Institute, Chinese Academy of Science (CAS), Beijing 100094, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-304b94fb5ba5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4402554141",
+        "institution_name": "Jamalpur Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Jamalpur Science and Technology University, Melandah, Jamalpur 2012, Bangladesh",
+          "Department of Marine Science and Fisheries, College of Agricultural and Marine Sciences, Sultan Qaboos University, Al-Khod, Muscat 123, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1d742b12c82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I4405253297",
+        "institution_name": "National Research Institute for Chemical Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "National Research Institute for Chemical Technology , Basawa , Zaria , Kaduna State , Nigeria",
+          "Salah Jellali (Sultan Qaboos University , Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-483b84baece5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I89466785",
+        "institution_name": "Minia University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Bioinformatics, Korea University, Sejong-ro 2511, Sejong 30019, Republic of Korea",
+          "Department of Botany and Microbiology, Faculty of Science, Minia University, Minia 61519, Egypt",
+          "Faculty of Education and Art, Sohar University, Sohar 311, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-537a39d69ac5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Oman?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Oman\"",
+          "author country OM"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Conservation Biology, Texas A&M University, College Station, Texas, USA",
+          "Geography Department, Sultan Qaboos University, Muscat, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

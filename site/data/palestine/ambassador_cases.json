@@ -1,0 +1,147 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T13:46:11Z",
+  "region": "palestine",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b072d28b20e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Palestine?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Palestine\"",
+          "author country PS"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Islamic University of Gaza, Gaza, Palestine",
+          "Civil Engineering Department, Faculty of Engineering, Islamic University of Gaza, Palestine",
+          "School of Civil Engineering, Engineering Campus, Universiti Sains Malaysia, Pulau Pinang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b32bce973f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Palestine?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Palestine\"",
+          "author country PS"
+        ],
+        "affiliation_examples": [
+          "Analysis, Poison control and Calibration Center (APCC), An-Najah National University, P.O. Box 7, Nablus, Palestine",
+          "Department of Chemical Sciences, University of Naples \"Federico II\", Complesso Universitario di Monte Sant'Angelo, Via Cinthia 4, 80126 Naples, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-739582523e64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Palestine?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Palestine\"",
+          "author country PS"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Birzeit University, Birzeit, Palestine",
+          "Department of Biology, Chemistry, Pharmacy, Institute of Biology, Freie Universität Berlin, Berlin, Germany",
+          "Department of Evolutionary and Integrative Ecology, Leibniz Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ee1c1da45dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Palestine?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Palestine\"",
+          "author country PS"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Birzeit University, Birzeit, Palestine",
+          "Department of Biology, Chemistry, Pharmacy, Institute of Biology, Freie Universität Berlin, Berlin, Germany",
+          "Department of Evolutionary and Integrative Ecology, Leibniz Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9b8ae3a7a0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Palestine?",
+      "evidence": {
+        "institution_id": "I173761726",
+        "institution_name": "Karabük University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Palestine\"",
+          "author country PS"
+        ],
+        "affiliation_examples": [
+          "Al-Aqsa Community Intermediate college, Al-Aqsa University, Gaza, Palestine, – P.B.4051",
+          "Faculty of Engineering, Karabuk University, Demir Campus, 78050 Karabuk, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

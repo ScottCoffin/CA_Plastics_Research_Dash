@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "uganda",
+  "name": "Uganda",
+  "iso": "UG",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 115,
+    "first_year": 1999,
+    "last_complete_year": 2025,
+    "works_with_pmid": 18
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 29,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 36,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 41
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 6
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 6
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 5
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 4
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 4
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 3
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 3
+    },
+    {
+      "id": "T12644",
+      "name": "Wildlife-Road Interactions and Conservation",
+      "count": 3
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I72227227",
+      "name": "Makerere University",
+      "ror": "https://ror.org/03dmz0111",
+      "type": "education",
+      "works": 55
+    },
+    {
+      "id": "I2752562790",
+      "name": "Kampala International University",
+      "ror": "https://ror.org/017g82c94",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I287756978",
+      "name": "Busitema University",
+      "ror": "https://ror.org/035d9jb31",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I43480833",
+      "name": "Kyambogo University",
+      "ror": "https://ror.org/01wb6tr49",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I3132131080",
+      "name": "Ndejje University",
+      "ror": "https://ror.org/00nmq1179",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I133388076",
+      "name": "Gulu University",
+      "ror": "https://ror.org/042vepq05",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I141930137",
+      "name": "Mbarara University of Science and Technology",
+      "ror": "https://ror.org/01bkn5154",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210111992",
+      "name": "Metropolitan International University",
+      "ror": "https://ror.org/02488qf25",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I33777917",
+      "name": "Mountains of the Moon University",
+      "ror": "https://ror.org/03s5r1026",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210118928",
+      "name": "St. Lawrence University",
+      "ror": "https://ror.org/029d56x50",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210167293",
+      "name": "National Agricultural Research Organisation",
+      "ror": "https://ror.org/05rmt1x67",
+      "type": "government",
+      "works": 2
+    },
+    {
+      "id": "I199936661",
+      "name": "Uganda Martyrs University",
+      "ror": "https://ror.org/04v4swe56",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I2800644482",
+      "name": "Uganda Wildlife Authority",
+      "ror": "https://ror.org/02kbxde97",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I3129482412",
+      "name": "Kabale University",
+      "ror": "https://ror.org/01dn27978",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I3132109944",
+      "name": "Muni University",
+      "ror": "https://ror.org/04wr6mz63",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5074921718",
+      "name": "George William Nyakairu",
+      "works": 7
+    },
+    {
+      "id": "A5018524104",
+      "name": "Emmanuel Tebandeke",
+      "works": 6
+    },
+    {
+      "id": "A5024598148",
+      "name": "Christine Mugumya Kyarimpa",
+      "works": 5
+    },
+    {
+      "id": "A5045812826",
+      "name": "Timothy Omara",
+      "works": 5
+    },
+    {
+      "id": "A5077020634",
+      "name": "Michael Lubwama",
+      "works": 5
+    },
+    {
+      "id": "A5012945012",
+      "name": "Anthony Gidudu",
+      "works": 4
+    },
+    {
+      "id": "A5020257258",
+      "name": "Lydia Mazzi Kayondo",
+      "works": 4
+    },
+    {
+      "id": "A5025760874",
+      "name": "Moses Kigozi",
+      "works": 4
+    },
+    {
+      "id": "A5029867883",
+      "name": "Ronald P. Semyalo",
+      "works": 4
+    },
+    {
+      "id": "A5040215441",
+      "name": "Drake Ssempijja",
+      "works": 4
+    },
+    {
+      "id": "A5052938661",
+      "name": "Patrick Ssebugere",
+      "works": 4
+    },
+    {
+      "id": "A5058871937",
+      "name": "Christine Betty Nagawa",
+      "works": 4
+    },
+    {
+      "id": "A5058933657",
+      "name": "Christine Atuhaire",
+      "works": 4
+    },
+    {
+      "id": "A5059644601",
+      "name": "Joyce Nakatumba Nabende",
+      "works": 4
+    },
+    {
+      "id": "A5076911096",
+      "name": "Vianney Andrew Yiga",
+      "works": 4
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 23
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 22
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 15
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 11
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 9
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 9
+    },
+    {
+      "iso": "RW",
+      "name": "Rwanda",
+      "works": 6
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 5
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 5
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Uganda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Uganda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Uganda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Uganda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Uganda beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Uganda.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uganda can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

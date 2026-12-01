@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "united-arab-emirates",
+  "name": "United Arab Emirates",
+  "iso": "AE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 438,
+    "first_year": 1994,
+    "last_complete_year": 2025,
+    "works_with_pmid": 91
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 58,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 52,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 67,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 93,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 113,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 177
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 18
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 16
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 14
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 12
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 12
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 10
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 9
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 8
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 8
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I201726411",
+      "name": "United Arab Emirates University",
+      "ror": "https://ror.org/01km6p862",
+      "type": "education",
+      "works": 121
+    },
+    {
+      "id": "I176601375",
+      "name": "Khalifa University of Science and Technology",
+      "ror": "https://ror.org/05hffr360",
+      "type": "education",
+      "works": 88
+    },
+    {
+      "id": "I29891158",
+      "name": "University of Sharjah",
+      "ror": "https://ror.org/00engpz63",
+      "type": "education",
+      "works": 47
+    },
+    {
+      "id": "I199440890",
+      "name": "American University of Sharjah",
+      "ror": "https://ror.org/001g2fj96",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I117222138",
+      "name": "Abu Dhabi University",
+      "ror": "https://ror.org/01r3kjq03",
+      "type": "education",
+      "works": 24
+    },
+    {
+      "id": "I4210126505",
+      "name": "Amity University",
+      "ror": "https://ror.org/02exxtn84",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I119744171",
+      "name": "Higher Colleges of Technology",
+      "ror": "https://ror.org/00qmy9z88",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I91044093",
+      "name": "Zayed University",
+      "ror": "https://ror.org/03snqfa66",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I120250893",
+      "name": "New York University Abu Dhabi",
+      "ror": "https://ror.org/00e5k0821",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I182000528",
+      "name": "Ajman University",
+      "ror": "https://ror.org/01j1rma10",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4405259941",
+      "name": "University of Khorfakkan",
+      "ror": "https://ror.org/02yvzq394",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I882627180",
+      "name": "Ras al-Khaimah Medical and Health Sciences University",
+      "ror": "https://ror.org/02qrax274",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I2799426268",
+      "name": "Environment Agency Abu Dhabi",
+      "ror": "https://ror.org/00p2bx870",
+      "type": "archive",
+      "works": 7
+    },
+    {
+      "id": "I4388891800",
+      "name": "Liwa University",
+      "ror": "https://ror.org/00r6fph53",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I132806614",
+      "name": "University of Dubai",
+      "ror": "https://ror.org/05h0z7c09",
+      "type": "education",
+      "works": 5
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5083123823",
+      "name": "Thies Thiemann",
+      "works": 26
+    },
+    {
+      "id": "A5028517088",
+      "name": "Shadi Wajih Hasan",
+      "works": 17
+    },
+    {
+      "id": "A5112618288",
+      "name": "Rana Zeeshan Habib",
+      "works": 15
+    },
+    {
+      "id": "A5089956822",
+      "name": "Md Maruf Mortula",
+      "works": 13
+    },
+    {
+      "id": "A5068970722",
+      "name": "FAWZI A. BANAT",
+      "works": 12
+    },
+    {
+      "id": "A5029953386",
+      "name": "Ludovic Francis Dumée",
+      "works": 11
+    },
+    {
+      "id": "A5025146028",
+      "name": "Labeeb Ali",
+      "works": 8
+    },
+    {
+      "id": "A5089916818",
+      "name": "Mohammednoor Altarawneh",
+      "works": 8
+    },
+    {
+      "id": "A5109202680",
+      "name": "Ruwaya Al Kendi",
+      "works": 8
+    },
+    {
+      "id": "A5047902084",
+      "name": "Pau Loke Show",
+      "works": 7
+    },
+    {
+      "id": "A5057995239",
+      "name": "Abdel‐Hamid I. Mourad",
+      "works": 7
+    },
+    {
+      "id": "A5064563822",
+      "name": "Mariam Ouda",
+      "works": 7
+    },
+    {
+      "id": "A5030101517",
+      "name": "Evan K. Paleologos",
+      "works": 6
+    },
+    {
+      "id": "A5048731707",
+      "name": "Mohamed Shafi Kuttiyathil",
+      "works": 6
+    },
+    {
+      "id": "A5069849469",
+      "name": "Imane Belyamani",
+      "works": 6
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 78
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 40
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 36
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 36
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 33
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 28
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 26
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 24
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 19
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 15
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in United Arab Emirates.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in United Arab Emirates.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in United Arab Emirates.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in United Arab Emirates.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from United Arab Emirates beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in United Arab Emirates.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows United Arab Emirates can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

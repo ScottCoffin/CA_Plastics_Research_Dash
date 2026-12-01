@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "slovenia",
+  "name": "Slovenia",
+  "iso": "SI",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 465,
+    "first_year": 1998,
+    "last_complete_year": 2025,
+    "works_with_pmid": 177
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 33,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 51,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 57,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 104,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 103,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 308
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 13
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 12
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 8
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 7
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 7
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 5
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 4
+    },
+    {
+      "id": "T10880",
+      "name": "Environmental Sustainability in Business",
+      "count": 4
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 4
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I153976015",
+      "name": "University of Ljubljana",
+      "ror": "https://ror.org/05njb9z20",
+      "type": "education",
+      "works": 240
+    },
+    {
+      "id": "I4210140619",
+      "name": "National Institute of Biology",
+      "ror": "https://ror.org/03s5t0r17",
+      "type": "facility",
+      "works": 59
+    },
+    {
+      "id": "I37696226",
+      "name": "University of Maribor",
+      "ror": "https://ror.org/01d5jce07",
+      "type": "education",
+      "works": 56
+    },
+    {
+      "id": "I4210152560",
+      "name": "National Institute of Chemistry",
+      "ror": "https://ror.org/050mac570",
+      "type": "facility",
+      "works": 56
+    },
+    {
+      "id": "I4210113529",
+      "name": "Jožef Stefan International Postgraduate School",
+      "ror": "https://ror.org/01hdkb925",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I3006985408",
+      "name": "Jožef Stefan Institute",
+      "ror": "https://ror.org/05060sz93",
+      "type": "facility",
+      "works": 36
+    },
+    {
+      "id": "I192455894",
+      "name": "University of Nova Gorica",
+      "ror": "https://ror.org/00mw0tw28",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I4210086064",
+      "name": "Institute for Water of the Republic of Slovenia",
+      "ror": "https://ror.org/00exes624",
+      "type": "facility",
+      "works": 26
+    },
+    {
+      "id": "I4210135823",
+      "name": "Slovenian National Building and Civil Engineering Institute",
+      "ror": "https://ror.org/03xry4v27",
+      "type": "facility",
+      "works": 25
+    },
+    {
+      "id": "I4210091278",
+      "name": "Faculty of Polymer Technology",
+      "ror": "https://ror.org/0198m6535",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I118905719",
+      "name": "University of Primorska",
+      "ror": "https://ror.org/05xefg082",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4210115143",
+      "name": "Institute of Metals and Technology",
+      "ror": "https://ror.org/01h8mzz32",
+      "type": "facility",
+      "works": 8
+    },
+    {
+      "id": "I1306099058",
+      "name": "Geological Survey of Slovenia",
+      "ror": "https://ror.org/05aw7p057",
+      "type": "facility",
+      "works": 7
+    },
+    {
+      "id": "I4210121693",
+      "name": "College of Environmental Protection",
+      "ror": "https://ror.org/02kqed404",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I2801323708",
+      "name": "Ljubljana University Medical Centre",
+      "ror": "https://ror.org/01nr6fy72",
+      "type": "healthcare",
+      "works": 3
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5066336265",
+      "name": "Gabriela Kalčíková",
+      "works": 78
+    },
+    {
+      "id": "A5086458138",
+      "name": "Anita Jemec Kokalj",
+      "works": 48
+    },
+    {
+      "id": "A5059852860",
+      "name": "Damjana Drobne",
+      "works": 41
+    },
+    {
+      "id": "A5011927684",
+      "name": "Ula Rozman",
+      "works": 24
+    },
+    {
+      "id": "A5012809131",
+      "name": "Andraž Dolar",
+      "works": 23
+    },
+    {
+      "id": "A5002019453",
+      "name": "Oliver Bajt",
+      "works": 21
+    },
+    {
+      "id": "A5000124052",
+      "name": "Manca Kovač Viršek",
+      "works": 19
+    },
+    {
+      "id": "A5090891028",
+      "name": "Andrej Kržan",
+      "works": 19
+    },
+    {
+      "id": "A5032643948",
+      "name": "Tina Skalar",
+      "works": 15
+    },
+    {
+      "id": "A5067733051",
+      "name": "Vaibhav Budhiraja",
+      "works": 15
+    },
+    {
+      "id": "A5068681665",
+      "name": "Andreja Žgajnar Gotvajn",
+      "works": 14
+    },
+    {
+      "id": "A5078631648",
+      "name": "Branka Mušič",
+      "works": 13
+    },
+    {
+      "id": "A5046964085",
+      "name": "Annamaria Vujanović",
+      "works": 12
+    },
+    {
+      "id": "A5049572529",
+      "name": "Andrijana Sever Škapin",
+      "works": 12
+    },
+    {
+      "id": "A5090734159",
+      "name": "Lidija Čuček",
+      "works": 12
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 60
+    },
+    {
+      "iso": "CZ",
+      "name": "Czechia",
+      "works": 59
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 47
+    },
+    {
+      "iso": "HR",
+      "name": "Croatia",
+      "works": 37
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 34
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 29
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 28
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 26
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 25
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 24
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Slovenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Slovenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Slovenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Slovenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Slovenia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Slovenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Slovenia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

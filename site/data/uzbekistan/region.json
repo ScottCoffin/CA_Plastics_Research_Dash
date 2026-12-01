@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "uzbekistan",
+  "name": "Uzbekistan",
+  "iso": "UZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 105,
+    "first_year": 2017,
+    "last_complete_year": 2025,
+    "works_with_pmid": 11
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 50,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 30
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 8
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 5
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 4
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 4
+    },
+    {
+      "id": "T10324",
+      "name": "Microbial bioremediation and biosurfactants",
+      "count": 3
+    },
+    {
+      "id": "T12095",
+      "name": "Vehicle emissions and performance",
+      "count": 3
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 3
+    },
+    {
+      "id": "T10075",
+      "name": "Atmospheric chemistry and aerosols",
+      "count": 2
+    },
+    {
+      "id": "T10190",
+      "name": "Air Quality and Health Impacts",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I1300976906",
+      "name": "Andijan State University",
+      "ror": "https://ror.org/00bad4666",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I14916453",
+      "name": "Urgench State University",
+      "ror": "https://ror.org/0593kfr97",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I47151758",
+      "name": "National University of Uzbekistan",
+      "ror": "https://ror.org/011647w73",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I1302269238",
+      "name": "Academy of Sciences Republic of Uzbekistan",
+      "ror": "https://ror.org/01xgfaw76",
+      "type": "government",
+      "works": 7
+    },
+    {
+      "id": "I4210136103",
+      "name": "Tashkent Chemical-Technological Institute",
+      "ror": "https://ror.org/045qcpw44",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I1299170990",
+      "name": "Samarkand State University named after Sharof Rashidov",
+      "ror": "https://ror.org/02b6gy972",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4210138851",
+      "name": "Jizzakh Polytechnic Institute",
+      "ror": "https://ror.org/03zjy9626",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4387155254",
+      "name": "New Uzbekistan University",
+      "ror": "https://ror.org/035v3tr79",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4405254457",
+      "name": "Termez University of Economics and Service",
+      "ror": "https://ror.org/01tts0094",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4405267534",
+      "name": "Tashkent State Medical University",
+      "ror": "https://ror.org/035cgyb19",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I126419327",
+      "name": "Tashkent State Transport University",
+      "ror": "https://ror.org/00jxr5c40",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I1330688353",
+      "name": "Tashkent State Agrarian University",
+      "ror": "https://ror.org/05gr4mx33",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I3020809043",
+      "name": "Tashkent State Technical University named after Islam Karimov",
+      "ror": "https://ror.org/01bmg2a15",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210098011",
+      "name": "Bukhara State Medical Institute named after Abu Ali ibn Sino",
+      "ror": "https://ror.org/00swkht58",
+      "type": "healthcare",
+      "works": 4
+    },
+    {
+      "id": "I4210164592",
+      "name": "Tashkent Medical Academy",
+      "ror": "https://ror.org/05sgw3s08",
+      "type": "education",
+      "works": 4
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5021344931",
+      "name": "Аlijon Karimovich Khusanov",
+      "works": 5
+    },
+    {
+      "id": "A5067739668",
+      "name": "Kamola Karimova",
+      "works": 4
+    },
+    {
+      "id": "A5094068012",
+      "name": "Sherzodbek Tashbaev",
+      "works": 4
+    },
+    {
+      "id": "A5014935448",
+      "name": "Mukhammadyusuf Juraev",
+      "works": 3
+    },
+    {
+      "id": "A5026491539",
+      "name": "Sherzod Shukhratovich Abdullaev",
+      "works": 3
+    },
+    {
+      "id": "A5118892521",
+      "name": "Dilyorbek D. Karimjonov",
+      "works": 3
+    },
+    {
+      "id": "A5135617608",
+      "name": "ILYOSBEK BOZORBOY O’G’LI ISAKOV",
+      "works": 3
+    },
+    {
+      "id": "A5003953871",
+      "name": "Mansur A. Yuldashov",
+      "works": 2
+    },
+    {
+      "id": "A5005174605",
+      "name": "Аtakhanov Abdumutolib Abdupatto Ugli",
+      "works": 2
+    },
+    {
+      "id": "A5007660885",
+      "name": "Soyib Ortikovich Narziev",
+      "works": 2
+    },
+    {
+      "id": "A5035252951",
+      "name": "Sirojiddin M. Namozov",
+      "works": 2
+    },
+    {
+      "id": "A5038174272",
+      "name": "Yusufjon Gafforov",
+      "works": 2
+    },
+    {
+      "id": "A5041948728",
+      "name": "Abdulaziz Shermukhamedov",
+      "works": 2
+    },
+    {
+      "id": "A5044275181",
+      "name": "Khaydar Ergashovich Yunusov",
+      "works": 2
+    },
+    {
+      "id": "A5044469548",
+      "name": "Dilfuza Jabborova",
+      "works": 2
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 17
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 15
+    },
+    {
+      "iso": "IQ",
+      "name": "Iraq",
+      "works": 10
+    },
+    {
+      "iso": "RU",
+      "name": "Russia",
+      "works": 10
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 8
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 8
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 6
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 4
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 4
+    },
+    {
+      "iso": "AZ",
+      "name": "Azerbaijan",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Uzbekistan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Uzbekistan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Uzbekistan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Uzbekistan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Uzbekistan beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Uzbekistan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Uzbekistan can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

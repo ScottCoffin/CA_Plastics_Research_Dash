@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "switzerland",
+  "name": "Switzerland",
+  "iso": "CH",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1101,
+    "first_year": 1985,
+    "last_complete_year": 2025,
+    "works_with_pmid": 503
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 46,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 78,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 87,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 127,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 133,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 140,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 159,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 178,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 534
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 72
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 34
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 27
+    },
+    {
+      "id": "T10405",
+      "name": "Advanced Polymer Synthesis and Characterization",
+      "count": 23
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 20
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 15
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 12
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 9
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 9
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I35440088",
+      "name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "type": "education",
+      "works": 317
+    },
+    {
+      "id": "I71824836",
+      "name": "Empa",
+      "ror": "https://ror.org/02x681a42",
+      "type": "facility",
+      "works": 142
+    },
+    {
+      "id": "I5124864",
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "ror": "https://ror.org/02s376052",
+      "type": "education",
+      "works": 111
+    },
+    {
+      "id": "I63664421",
+      "name": "Swiss Federal Institute of Aquatic Science and Technology",
+      "ror": "https://ror.org/00pc48d59",
+      "type": "facility",
+      "works": 110
+    },
+    {
+      "id": "I114457229",
+      "name": "University of Geneva",
+      "ror": "https://ror.org/01swzsf04",
+      "type": "education",
+      "works": 76
+    },
+    {
+      "id": "I118564535",
+      "name": "University of Bern",
+      "ror": "https://ror.org/02k7v4d05",
+      "type": "education",
+      "works": 74
+    },
+    {
+      "id": "I202697423",
+      "name": "University of Zurich",
+      "ror": "https://ror.org/02crff812",
+      "type": "education",
+      "works": 66
+    },
+    {
+      "id": "I1850255",
+      "name": "University of Basel",
+      "ror": "https://ror.org/02s6k3f65",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I2802229908",
+      "name": "Paul Scherrer Institute",
+      "ror": "https://ror.org/03eh3y714",
+      "type": "facility",
+      "works": 37
+    },
+    {
+      "id": "I154338468",
+      "name": "University of Fribourg",
+      "ror": "https://ror.org/022fs9h90",
+      "type": "education",
+      "works": 35
+    },
+    {
+      "id": "I4387153152",
+      "name": "Food Packaging Forum Foundation",
+      "ror": "https://ror.org/05s6t3255",
+      "type": "nonprofit",
+      "works": 31
+    },
+    {
+      "id": "I97565354",
+      "name": "University of Lausanne",
+      "ror": "https://ror.org/019whta54",
+      "type": "education",
+      "works": 31
+    },
+    {
+      "id": "I2800262456",
+      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research",
+      "ror": "https://ror.org/04bs5yc70",
+      "type": "facility",
+      "works": 27
+    },
+    {
+      "id": "I4210110454",
+      "name": "Adolphe Merkle Institute",
+      "ror": "https://ror.org/01yx62742",
+      "type": "facility",
+      "works": 27
+    },
+    {
+      "id": "I1299204452",
+      "name": "Oeschger Centre for Climate Change Research",
+      "ror": "https://ror.org/0329s8h62",
+      "type": "facility",
+      "works": 26
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5012865656",
+      "name": "Denise M. Mitrano",
+      "works": 75
+    },
+    {
+      "id": "A5042798563",
+      "name": "Bernd Nowack",
+      "works": 44
+    },
+    {
+      "id": "A5067466628",
+      "name": "Athina Anastasaki",
+      "works": 35
+    },
+    {
+      "id": "A5008960831",
+      "name": "Rälf Kaegi",
+      "works": 26
+    },
+    {
+      "id": "A5047522640",
+      "name": "Montserrat Filella",
+      "works": 24
+    },
+    {
+      "id": "A5014217268",
+      "name": "Serge Stoll",
+      "works": 23
+    },
+    {
+      "id": "A5033457189",
+      "name": "Patricia Burkhardt‐Holm",
+      "works": 23
+    },
+    {
+      "id": "A5051317603",
+      "name": "Charlotte Laufkötter",
+      "works": 22
+    },
+    {
+      "id": "A5011770025",
+      "name": "Nghia Phuoc Truong",
+      "works": 20
+    },
+    {
+      "id": "A5047447448",
+      "name": "Jane Muncke",
+      "works": 20
+    },
+    {
+      "id": "A5090058503",
+      "name": "Zhanyun Wang",
+      "works": 19
+    },
+    {
+      "id": "A5042942011",
+      "name": "Florian Breider",
+      "works": 16
+    },
+    {
+      "id": "A5045867674",
+      "name": "Birgit Geueke",
+      "works": 16
+    },
+    {
+      "id": "A5067881495",
+      "name": "Alke Petri‐Fink",
+      "works": 15
+    },
+    {
+      "id": "A5085869019",
+      "name": "Barbara Rothen‐Rutishauser",
+      "works": 15
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 173
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 170
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 137
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 112
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 96
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 91
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 88
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 83
+    },
+    {
+      "iso": "SE",
+      "name": "Sweden",
+      "works": 64
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 63
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Switzerland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Switzerland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Switzerland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Switzerland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Switzerland beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Switzerland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Switzerland can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}
