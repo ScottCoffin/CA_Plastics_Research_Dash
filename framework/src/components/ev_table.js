@@ -7,6 +7,7 @@ import {loadJson, pageUrl, regionSlug, siteRoot} from "./atlas.js";
 import {workTypeLabel} from "./shared/labels.js";
 import {
   DEFAULT_DIRS,
+  SORT_KEYS,
   authorIdsByName,
   addedLabel,
   authorLineHtml,
@@ -183,7 +184,7 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
     + `<label class="ev-check"><input type="checkbox" data-role="oa"> Open access only</label>`
     + `<button type="button" class="ev-chip" data-role="new" aria-pressed="false"`
     + ` title="Works added to the map in the last 14 days">New (0)</button>`
-    + `<label class="ev-field"><span>Sort by</span><select data-role="sort">${sortOptions}</select></label>`
+    + `<label class="ev-field"><span>Sort by</span><select data-role="sort" autocomplete="off">${sortOptions}</select></label>`
     + `<button type="button" class="ev-btn" data-role="dir">Descending</button>`
     + `<button type="button" class="ev-btn" data-role="csv">Download CSV</button>`
     + `</div>`
@@ -416,18 +417,19 @@ export function mountWorksTable(
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  // Typing and the table's own controls end any announcement.
-  el.tools.addEventListener("input", () => {
+  // Typing and the table's own filter controls end any announcement. These are bound per control: a
+  // toolbar-wide "input" listener also fires for the sort <select>, re-renders before the sort state is
+  // updated, and snaps the select back to the old sort (EV-TABLE sort bug).
+  const filterChanged = () => {
     state.note = "";
     resetAndRender();
-  });
-  el.tools.addEventListener("change", () => {
-    state.note = "";
-    resetAndRender();
-  });
+  };
+  el.q.addEventListener("input", filterChanged);
+  el.min.addEventListener("input", filterChanged);
+  el.oa.addEventListener("change", filterChanged);
   el.sort.addEventListener("change", () => {
     state.note = "";
-    state.sortKey = el.sort.value;
+    state.sortKey = SORT_KEYS.includes(el.sort.value) ? el.sort.value : "pub_date";
     state.sortDir = DEFAULT_DIRS[state.sortKey];
     resetAndRender();
   });

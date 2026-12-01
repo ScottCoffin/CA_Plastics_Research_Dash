@@ -88,18 +88,37 @@ def test_view_selection_is_visible_without_focus_or_colour() -> None:
 
 def test_css_softens_only_unselected_cell_fills_and_rings_selected_ones() -> None:
     text = re.sub(r"/\*.*?\*/", "", CSS.read_text(encoding="utf-8"), flags=re.DOTALL)
+    assert "background: var(--ev-heatmap-fill); color: var(--ev-heatmap-ink);" in text
+    assert ".ev-heatmap-table button.ev-heatmap-cell:not(.ev-sort):not(.ev-tag)" in text
     assert (
-        ":is(#ev-heatmap, .ev-heatmap) .ev-heatmap-cell { "
-        "background: var(--ev-heatmap-fill); color: var(--ev-heatmap-ink); }"
-    ) in text
-    assert (
-        ":is(#ev-heatmap, .ev-heatmap).ev-heatmap-selecting .ev-heatmap-cell"
-        ':not(:disabled):not([aria-pressed="true"])'
+        ":is(#ev-heatmap, .ev-heatmap).ev-heatmap-selecting .ev-heatmap-table "
+        'button.ev-heatmap-cell:not(:disabled):not([aria-pressed="true"])'
     ) in text
     assert "background: var(--ev-heatmap-soft-fill); color: var(--pv-ink);" in text
     assert "opacity: 0.45" not in text
     assert "inset 0 0 0 2px var(--pv-ink)" in text
     assert ".ev-heatmap-colbtn" in text
+
+
+def test_css_table_rules_outrank_components_button_rules() -> None:
+    # components.css paints #observablehq-main #evidence-root button at (2,2,1) and its hover and
+    # :disabled at (2,3,1). Every table-button rule must carry two ids (the doubled :is() pair).
+    text = re.sub(r"/\*.*?\*/", "", CSS.read_text(encoding="utf-8"), flags=re.DOTALL)
+    prefix = ":is(#ev-heatmap, .ev-heatmap):is(#ev-heatmap, .ev-heatmap)"
+    table_selectors = re.findall(r"([^{}]*button[^{}]*)\{", text)
+    assert table_selectors
+    for block in table_selectors:
+        for selector in block.split(",\n"):
+            selector = selector.strip()
+            if "ev-heatmap-table" in selector:
+                assert selector.startswith(prefix), selector
+
+
+def test_css_has_no_hex_literals_and_compact_headers() -> None:
+    text = re.sub(r"/\*.*?\*/", "", CSS.read_text(encoding="utf-8"), flags=re.DOTALL)
+    assert not re.search(r"#[0-9a-fA-F]{3,6}(?![\w-])", text)
+    assert "min-width: 5.5rem" not in text
+    assert "min-width: 4.5rem" not in text
 
 
 def test_view_imports_are_local_only() -> None:

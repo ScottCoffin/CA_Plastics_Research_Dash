@@ -6,6 +6,7 @@ import "./shared/topics.js";
 import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
+import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
 import {loadJson, regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
@@ -351,12 +352,14 @@ async function openDrawer(authorId) {
     }
     if (request !== state.drawerRequest) return;
     const detail = loadedDetail ?? {};
+    const openPhotos = await loadAuthorPhotos();
+    if (request !== state.drawerRequest) return;
     const author = {...summary, ...(detail.author || {})};
     const works = detail.works || [];
     $("drawer-title").textContent = author.name || "Researcher";
     $("drawer-issue-link").href = profileCorrectionUrl(author.name, author.author_id || authorId);
     const currentRegion = regionSlug();
-    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: detail.profile, expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: currentRegion, regionName: regionName(currentRegion)});
+    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: withOpenPhoto(detail.profile, openPhotos[authorId]), expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: currentRegion, regionName: regionName(currentRegion)});
     applyDrawerComponents($("drawer-content"));
     const setAbstracts = (open) => $("drawer-content").querySelectorAll("details.work-abstract").forEach((node) => { node.open = open; });
     const expandButton = $("abstracts-expand");

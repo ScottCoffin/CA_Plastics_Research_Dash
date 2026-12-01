@@ -24,10 +24,11 @@
 .ev-table-root .ev-status { margin: 0.25rem 0 0.5rem; color: var(--pv-ink-2); font-size: 0.9rem; }
 .ev-table-root .ev-hint { margin: 0 0 0.6rem; color: var(--pv-ink-2); font-size: 0.9rem; }
 .ev-table-root .ev-table-scroll { position: relative; overflow-x: auto; border: 1px solid var(--pv-line); border-radius: 0; }
-.ev-table-root table.ev-works { width: 100%; min-width: 52rem; border-collapse: collapse; background: var(--pv-paper); }
+/* Framework's default sheet caps tables at 640px; the works table must fill its panel. */
+.ev-table-root table.ev-works { width: 100%; max-width: none; min-width: 52rem; border-collapse: collapse; background: var(--pv-paper); }
 .ev-table-root caption { caption-side: top; text-align: left; padding: 0.5rem 0.75rem; font-weight: 600; color: var(--pv-ink); }
 .ev-table-root th, .ev-table-root td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--pv-line); }
-.ev-table-root th { background: var(--pv-ground); font-size: 0.85rem; color: var(--pv-ink); white-space: nowrap; }
+.ev-table-root th { background: var(--pv-ground); font-size: 0.85rem; color: var(--pv-ink); }
 .ev-table-root .ev-sort { font: inherit; font-weight: 700; min-height: 24px; padding: 0; border: 0; background: none; color: var(--pv-ink); cursor: pointer; }
 .ev-table-root th[aria-sort="ascending"] .ev-sort::after { content: " \25B2"; }
 .ev-table-root th[aria-sort="descending"] .ev-sort::after { content: " \25BC"; }
@@ -64,6 +65,15 @@
 .ev-table-root .ev-chip[aria-pressed="true"] { background: var(--pv-slate); border-color: var(--pv-slate); color: var(--pv-paper); }
 /* Full-width table: the title column gets room to read (owner 2026-11-12). */
 .ev-table-root td:has(> .ev-title) { min-width: 22rem; }
+/* EV-TABLE-FIX (owner 2026-12-01): the table fills the panel on desktop. Title takes the largest share; Journal
+   and Topics get a floor so they do not wrap into many lines; Links is the last column (7 columns with the
+   2-yr metric, 6 without) and each link stays on one line. The scroll wrapper handles phone widths. */
+.ev-table-root table.ev-works th:nth-child(2),
+.ev-table-root table.ev-works td:nth-child(2) { width: 42%; }
+.ev-table-root table.ev-works td:nth-child(3) { min-width: 10rem; }
+.ev-table-root table.ev-works th.num { white-space: normal; }
+.ev-table-root table.ev-works td:last-child { white-space: nowrap; }
+.ev-table-root .ev-links a { white-space: nowrap; }
 /* Heatmap selection feedback stays a removable filter chip; selection and clear behavior live in
  * evidence.js and are unchanged here. */
 .ev-table-root.ev-table-selection {

@@ -539,6 +539,10 @@ Purpose: one combined eligibility file the sign-up, invite and ambassadors pages
 AT-4 serving bundle (bit-set facets, title search, institution tiers, abstract-free
 Parquet). See `docs/SITE_DATA.md` and `docs/AT_4_VERIFICATION.md`. CC BY-NC 4.0.
 
+### `site/data/global/author_photos.json`
+
+Schema `author-photos-v1`: `{schema_version, generated_at, source, authors: {<OpenAlex author ID>: {thumb_url, source_url, credit, license, license_url}}}`. Built by `scripts/build_author_photos.py` (30-day cache in ignored `data/interim/author_photos/`; `--offline`, `--check`). An author is matched by OpenAlex ID (Wikidata P10283) or ORCID (P496); the Wikidata item must be a person (P31 Q5) with exactly one image (P18). Only Wikimedia Commons files under CC0, public domain, CC BY or CC BY-SA are kept. `thumb_url` is a Commons thumbnail (250 px) on `upload.wikimedia.org`, `source_url` the Commons file page, `credit` the artist with HTML stripped. The front end loads the file once (`components/author_photos.js`) and uses it only when an author has no owner-approved photo.
+
 ## Files not listed
 
 Files in `site/` outside `site/data/` and `site/feed.xml` (for example `index.html`,

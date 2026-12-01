@@ -1,5 +1,6 @@
 // GX-4: fetch one public GX-3 author shard and render its profile with the shared expert drawer.
 import {drawerContentHtml} from "./experts_model.js";
+import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
 import "./shared/topics.js";
 import "./shared/expert_page.js";
 
@@ -88,7 +89,7 @@ function countryNames(codes) {
   return [...new Set((Array.isArray(codes) ? codes : []).map(text).filter((code) => /^[A-Z]{2}$/.test(code) && code !== "ZZ").map((code) => regionNames.of(code)))].sort((a, b) => a.localeCompare(b));
 }
 
-export function renderGlobalAuthor(record, authorId) {
+export function renderGlobalAuthor(record, authorId, openPhotos = {}) {
   const author = {...record.author, author_id: record.author.author_id || authorId};
   const works = record.works;
   const affiliations = [...(author.affiliation_history || []), ...(author.primary_affiliations || [])];
@@ -110,7 +111,7 @@ export function renderGlobalAuthor(record, authorId) {
   const countries = countryNames(author.countries);
   const extra = author.profile || {};
   const photo = author.photo || {};
-  const profile = {
+  const baseProfile = {
     bio: extra.biography || "",
     links: extra.links || [],
     keywords: extra.keywords || [],
@@ -118,6 +119,7 @@ export function renderGlobalAuthor(record, authorId) {
     datasets: author.datasets || [],
     funders: author.funders || [],
   };
+  const profile = withOpenPhoto(baseProfile, openPhotos[author.author_id]);
   const detail = drawerContentHtml({
     author, works, authorId: author.author_id, profile, expertsById: new Map(),
     institutionsById, histogramSvg: window.AtlasExpert.citationHistogramSvg,
@@ -138,9 +140,9 @@ export function mountGlobalAuthor(root = document.querySelector("#global-author"
   }
   const query = () => {
     state.innerHTML = '<p class="ga-state" role="status">Loading author profile…</p>';
-    loadGlobalAuthor(id, {baseUrl: resolveGlobalAuthorBase(location.search)}).then((result) => {
+    Promise.all([loadGlobalAuthor(id, {baseUrl: resolveGlobalAuthorBase(location.search)}), loadAuthorPhotos()]).then(([result, openPhotos]) => {
       if (result.status === "found") {
-        state.innerHTML = renderGlobalAuthor(result.record, id);
+        state.innerHTML = renderGlobalAuthor(result.record, id, openPhotos);
         state.querySelector("#abstracts-expand")?.addEventListener("click", () => state.querySelectorAll(".work-abstract").forEach((node) => { node.open = true; }));
         state.querySelector("#abstracts-collapse")?.addEventListener("click", () => state.querySelectorAll(".work-abstract").forEach((node) => { node.open = false; }));
       } else if (result.status === "not-found") {

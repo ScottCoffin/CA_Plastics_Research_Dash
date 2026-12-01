@@ -116,3 +116,41 @@ def test_css_has_no_media_queries_or_external_urls() -> None:
     assert "@media" not in text
     assert "url(" not in text
     assert "@import" not in text
+
+
+def test_toolbar_inputs_do_not_rerender_the_sort_select() -> None:
+    # EV-TABLE sort bug: a toolbar-wide "input" listener fired for the sort <select> before
+    # its change handler ran, so the select snapped back to the old sort. Each control has
+    # its own listener.
+    text = VIEW.read_text(encoding="utf-8")
+    assert 'tools.addEventListener("input"' not in text
+    assert 'tools.addEventListener("change"' not in text
+    assert 'el.q.addEventListener("input", filterChanged);' in text
+    assert 'el.min.addEventListener("input", filterChanged);' in text
+    assert 'el.oa.addEventListener("change", filterChanged);' in text
+    assert 'el.sort.addEventListener("change"' in text
+    assert 'data-role="sort" autocomplete="off"' in text
+
+
+def test_default_sort_is_published_descending() -> None:
+    text = VIEW.read_text(encoding="utf-8")
+    model = MODEL.read_text(encoding="utf-8")
+    assert 'sortKey: "pub_date",' in text
+    assert "sortDir: DEFAULT_DIRS.pub_date," in text
+    assert 'pub_date: "desc"' in model
+
+
+def test_css_keeps_links_on_one_line_and_gives_title_the_most_room() -> None:
+    text = _strip_comments(CSS.read_text(encoding="utf-8"))
+    assert re.search(r"td:last-child\s*\{\s*white-space:\s*nowrap;", text)
+    assert re.search(r"\.ev-links a\s*\{\s*white-space:\s*nowrap;", text)
+    assert re.search(r"nth-child\(2\)\s*\{\s*width:\s*42%;", text)
+    assert re.search(r"td:nth-child\(3\)\s*\{\s*min-width:\s*10rem;", text)
+    assert re.search(r"th\.num\s*\{\s*white-space:\s*normal;", text)
+
+
+def test_works_table_is_not_capped_by_the_framework_default_sheet() -> None:
+    # Framework's default sheet caps tables at 640px, which left the table narrower than its panel
+    # (owner 2026-12-01, Mexico evidence page).
+    css = (ROOT / "framework" / "src" / "components" / "ev_table.css").read_text(encoding="utf-8")
+    assert "table.ev-works { width: 100%; max-width: none;" in css

@@ -474,9 +474,14 @@ export function profileHtml(profile, name = "") {
   const thumb = safeHttpUrl(photo.thumb_url);
   if (thumb) {
     const source = safeHttpUrl(photo.source_url);
+    const licenceUrl = safeHttpUrl(photo.license_url);
     const credit = photo.credit ? `Photo: ${escapeHtml(photo.credit)}` : "Photo";
-    const licence = source ? `<a href="${escapeHtml(source)}" target="_blank" rel="noreferrer">${escapeHtml(photo.license || "Licence")}</a>` : escapeHtml(photo.license || "");
-    parts.push(`<figure class="drawer-photo"><img src="${escapeHtml(thumb)}" alt="Photo of ${escapeHtml(name || "researcher")}" loading="lazy" width="96"><figcaption>${credit}${licence ? ` · ${licence}` : ""}</figcaption></figure>`);
+    const licenceLabel = escapeHtml(photo.license || "Licence");
+    const licenceHref = licenceUrl || source;
+    const licence = licenceHref ? `<a href="${escapeHtml(licenceHref)}" target="_blank" rel="noreferrer">${licenceLabel}</a>` : escapeHtml(photo.license || "");
+    const filePage = licenceUrl && source ? `<a href="${escapeHtml(source)}" target="_blank" rel="noreferrer">Source</a>` : "";
+    const caption = [credit, licence, filePage].filter(Boolean).join(" · ");
+    parts.push(`<figure class="drawer-photo"><img src="${escapeHtml(thumb)}" alt="Photo of ${escapeHtml(name || "researcher")}" loading="lazy" referrerpolicy="no-referrer" width="96"><figcaption>${caption}</figcaption></figure>`);
   }
   const bio = String(profile.bio || "").trim();
   if (bio) parts.push(`<p class="drawer-bio">${escapeHtml(bio)}<span class="detail-meta"> (from ORCID)</span></p>`);
