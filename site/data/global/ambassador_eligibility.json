@@ -16235,6 +16235,731 @@
         }
       ]
     },
+    "ghana": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I138690464",
+          "name": "University of Ghana",
+          "type": "education"
+        },
+        {
+          "id": "I28046988",
+          "name": "Kwame Nkrumah University of Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "KNUST"
+          ]
+        },
+        {
+          "id": "I133771110",
+          "name": "University of Cape Coast",
+          "type": "education",
+          "acronyms": [
+            "UCC"
+          ]
+        },
+        {
+          "id": "I4210137126",
+          "name": "Council for Scientific and Industrial Research",
+          "type": "facility",
+          "acronyms": [
+            "CSIR"
+          ]
+        },
+        {
+          "id": "I27031042",
+          "name": "University of Mines and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I37622773",
+          "name": "Ghana Atomic Energy Commission",
+          "type": "nonprofit",
+          "acronyms": [
+            "GAEC"
+          ]
+        },
+        {
+          "id": "I4210131222",
+          "name": "Takoradi Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I291863076",
+          "name": "University of Energy and Natural Resources",
+          "type": "education"
+        },
+        {
+          "id": "I83291730",
+          "name": "University for Development Studies",
+          "type": "education"
+        },
+        {
+          "id": "I145876445",
+          "name": "University of Education, Winneba",
+          "type": "education"
+        },
+        {
+          "id": "I254651091",
+          "name": "University of Health and Allied Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I2803198",
+          "name": "Ho Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I2801516365",
+          "name": "Kumasi Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I3132438211",
+          "name": "Regional Maritime University",
+          "type": "education"
+        },
+        {
+          "id": "I4387154669",
+          "name": "University of Skills Training and Entrepreneurial Development",
+          "type": "education",
+          "acronyms": [
+            "USTED"
+          ]
+        },
+        {
+          "id": "I4405286177",
+          "name": "CSIR - Institute of Industrial Research",
+          "type": "government"
+        },
+        {
+          "id": "I182185646",
+          "name": "Environmental Protection Agency",
+          "type": "government",
+          "acronyms": [
+            "EPA"
+          ]
+        },
+        {
+          "id": "I4387153767",
+          "name": "University of Environment and Sustainable Development",
+          "type": "education"
+        },
+        {
+          "id": "I4387153927",
+          "name": "University of Technology and Applied Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210117796",
+          "name": "Ashesi University",
+          "type": "education"
+        },
+        {
+          "id": "I4399598459",
+          "name": "Bolgatanga Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I206509152",
+          "name": "Cape Coast Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I4210157515",
+          "name": "Ghana Meteorological Agency",
+          "type": "government"
+        },
+        {
+          "id": "I4210091910",
+          "name": "Noguchi Memorial Institute for Medical Research",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4399657938",
+          "name": "Simon Diedong Dombo University of Business and Integrated Development Studies",
+          "type": "education"
+        },
+        {
+          "id": "I7589121",
+          "name": "University of Professional Studies",
+          "type": "education"
+        }
+      ]
+    },
+    "gibraltar": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4401200390",
+          "name": "University of Gibraltar",
+          "type": "education"
+        }
+      ]
+    },
+    "greece": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I21370196",
+          "name": "Aristotle University of Thessaloniki",
+          "type": "education"
+        },
+        {
+          "id": "I174458059",
+          "name": "National Technical University of Athens",
+          "type": "education",
+          "acronyms": [
+            "NTUA"
+          ]
+        },
+        {
+          "id": "I174878644",
+          "name": "University of Patras",
+          "type": "education"
+        },
+        {
+          "id": "I4210131924",
+          "name": "Hellenic Centre for Marine Research",
+          "type": "facility",
+          "acronyms": [
+            "HCMR"
+          ]
+        },
+        {
+          "id": "I200777214",
+          "name": "National and Kapodistrian University of Athens",
+          "type": "education"
+        },
+        {
+          "id": "I98805295",
+          "name": "University of the Aegean",
+          "type": "education"
+        },
+        {
+          "id": "I109954829",
+          "name": "Agricultural University of Athens",
+          "type": "education",
+          "acronyms": [
+            "AUA"
+          ]
+        },
+        {
+          "id": "I194019607",
+          "name": "University of Ioannina",
+          "type": "education"
+        },
+        {
+          "id": "I145722265",
+          "name": "University of Thessaly",
+          "type": "education"
+        },
+        {
+          "id": "I142617266",
+          "name": "University of Crete",
+          "type": "education"
+        },
+        {
+          "id": "I55741626",
+          "name": "Technical University of Crete",
+          "type": "education",
+          "acronyms": [
+            "TUC"
+          ]
+        },
+        {
+          "id": "I147962203",
+          "name": "Democritus University of Thrace",
+          "type": "education",
+          "acronyms": [
+            "DUTH"
+          ]
+        },
+        {
+          "id": "I183898223",
+          "name": "International Hellenic University",
+          "type": "education",
+          "acronyms": [
+            "IHU"
+          ]
+        },
+        {
+          "id": "I28710699",
+          "name": "Hellenic Mediterranean University",
+          "type": "education"
+        },
+        {
+          "id": "I4210094138",
+          "name": "University of West Attica",
+          "type": "education",
+          "acronyms": [
+            "UNIWA"
+          ]
+        },
+        {
+          "id": "I8901234",
+          "name": "Foundation for Research and Technology Hellas",
+          "type": "facility",
+          "acronyms": [
+            "FORTH"
+          ]
+        },
+        {
+          "id": "I4210134249",
+          "name": "Centre for Research and Technology Hellas",
+          "type": "facility",
+          "acronyms": [
+            "CERTH"
+          ]
+        },
+        {
+          "id": "I4210092128",
+          "name": "Mediterranean Information Office for Environment Culture and Sustainable Development",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I231025917",
+          "name": "Hellenic Open University",
+          "type": "education"
+        },
+        {
+          "id": "I187792471",
+          "name": "Ionian University",
+          "type": "education"
+        },
+        {
+          "id": "I4210127348",
+          "name": "FORTH Institute of Electronic Structure and Laser",
+          "type": "facility"
+        },
+        {
+          "id": "I89506807",
+          "name": "University of Western Macedonia",
+          "type": "education",
+          "acronyms": [
+            "UOWM"
+          ]
+        },
+        {
+          "id": "I203474044",
+          "name": "National Centre of Scientific Research \"Demokritos\"",
+          "type": "facility"
+        },
+        {
+          "id": "I4210127711",
+          "name": "National Hellenic Research Foundation",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4405257300",
+          "name": "Hellenic Agricultural Organization - DIMITRA",
+          "type": "government"
+        },
+        {
+          "id": "I73142707",
+          "name": "Athens University of Economics and Business",
+          "type": "education",
+          "acronyms": [
+            "AUEB"
+          ]
+        },
+        {
+          "id": "I4210123829",
+          "name": "FORTH Institute of Chemical Engineering Sciences",
+          "type": "facility"
+        },
+        {
+          "id": "I32762134",
+          "name": "Harokopio University of Athens",
+          "type": "education"
+        },
+        {
+          "id": "I154757721",
+          "name": "University of Piraeus",
+          "type": "education"
+        },
+        {
+          "id": "I158716096",
+          "name": "University of Peloponnese",
+          "type": "education"
+        },
+        {
+          "id": "I4210156054",
+          "name": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+          "type": "facility"
+        },
+        {
+          "id": "I4210093649",
+          "name": "Information Technologies Institute",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4405260454",
+          "name": "iSea",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I24897511",
+          "name": "Hellenic Military Academy",
+          "type": "education"
+        },
+        {
+          "id": "I4210122450",
+          "name": "Benaki Phytopathological Institute",
+          "type": "facility"
+        },
+        {
+          "id": "I4210121753",
+          "name": "Dimitra",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4392021221",
+          "name": "General Chemical State Laboratory",
+          "type": "government",
+          "acronyms": [
+            "GCSL"
+          ]
+        },
+        {
+          "id": "I4387155569",
+          "name": "Institute of Nanoscience and Nanotechnology",
+          "type": "facility"
+        },
+        {
+          "id": "I4387155365",
+          "name": "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety",
+          "type": "facility"
+        },
+        {
+          "id": "I4210118731",
+          "name": "National Observatory of Athens",
+          "type": "facility"
+        },
+        {
+          "id": "I177144353",
+          "name": "Panteion University",
+          "type": "education"
+        }
+      ]
+    },
+    "greenland": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210136404",
+          "name": "Grønlands Naturinstitut",
+          "type": "facility"
+        }
+      ]
+    },
+    "grenada": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I133879957",
+          "name": "St. George's University",
+          "type": "education"
+        }
+      ]
+    },
+    "guadeloupe": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I52585520",
+          "name": "Université des Antilles",
+          "type": "education"
+        }
+      ]
+    },
+    "guam": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I80276326",
+          "name": "University of Guam",
+          "type": "education"
+        }
+      ]
+    },
+    "guatemala": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I156341307",
+          "name": "Universidad de San Carlos de Guatemala",
+          "type": "education"
+        },
+        {
+          "id": "I91044043",
+          "name": "Universidad del Valle de Guatemala",
+          "type": "education"
+        }
+      ]
+    },
+    "guinea": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "guinea-bissau": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "guyana": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I93364004",
+          "name": "University of Guyana",
+          "type": "education"
+        }
+      ]
+    },
+    "haiti": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "honduras": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I3131337692",
+          "name": "Central American Technological University",
+          "type": "education"
+        },
+        {
+          "id": "I169009895",
+          "name": "National Autonomous University of Honduras",
+          "type": "education"
+        }
+      ]
+    },
+    "hong-kong": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I168719708",
+          "name": "City University of Hong Kong",
+          "type": "education"
+        },
+        {
+          "id": "I14243506",
+          "name": "Hong Kong Polytechnic University",
+          "type": "education"
+        },
+        {
+          "id": "I889458895",
+          "name": "University of Hong Kong",
+          "type": "education"
+        },
+        {
+          "id": "I4391768037",
+          "name": "State Key Laboratory of Marine Pollution",
+          "type": "facility",
+          "acronyms": [
+            "SKLMP"
+          ]
+        },
+        {
+          "id": "I200769079",
+          "name": "Hong Kong University of Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4210086892",
+          "name": "Education University of Hong Kong",
+          "type": "education"
+        },
+        {
+          "id": "I141568987",
+          "name": "Hong Kong Baptist University",
+          "type": "education",
+          "acronyms": [
+            "HKBU"
+          ]
+        },
+        {
+          "id": "I177725633",
+          "name": "Chinese University of Hong Kong",
+          "type": "education"
+        },
+        {
+          "id": "I4405271094",
+          "name": "State Key Laboratory of Environmental and Biological Analysis",
+          "type": "facility"
+        },
+        {
+          "id": "I8679417",
+          "name": "Hong Kong Metropolitan University",
+          "type": "education"
+        },
+        {
+          "id": "I4400573269",
+          "name": "Technological and Higher Education Institute of Hong Kong",
+          "type": "education"
+        },
+        {
+          "id": "I2800550174",
+          "name": "Government of Hong Kong",
+          "type": "government"
+        },
+        {
+          "id": "I4210153806",
+          "name": "Innovation and Technology Commission",
+          "type": "government"
+        }
+      ]
+    },
+    "hungary": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I29770179",
+          "name": "Budapest University of Technology and Economics",
+          "type": "education"
+        },
+        {
+          "id": "I1290523313",
+          "name": "Magyar Agrár- és Élettudományi Egyetem",
+          "type": "education"
+        },
+        {
+          "id": "I227486990",
+          "name": "University of Szeged",
+          "type": "education"
+        },
+        {
+          "id": "I132735039",
+          "name": "University of Debrecen",
+          "type": "education"
+        },
+        {
+          "id": "I106118109",
+          "name": "Eötvös Loránd University",
+          "type": "education",
+          "acronyms": [
+            "ELTE"
+          ]
+        },
+        {
+          "id": "I140275651",
+          "name": "University of Pannonia",
+          "type": "education"
+        },
+        {
+          "id": "I20230540",
+          "name": "University of Miskolc",
+          "type": "education"
+        },
+        {
+          "id": "I83579964",
+          "name": "Széchenyi István University",
+          "type": "education"
+        },
+        {
+          "id": "I4210134135",
+          "name": "HUN-REN Centre for Ecological Research",
+          "type": "facility"
+        },
+        {
+          "id": "I7597260",
+          "name": "Hungarian Academy of Sciences",
+          "type": "government"
+        },
+        {
+          "id": "I103356709",
+          "name": "Obuda University",
+          "type": "education"
+        },
+        {
+          "id": "I79741316",
+          "name": "University of Pécs",
+          "type": "education"
+        },
+        {
+          "id": "I80251312",
+          "name": "HUN-REN Research Centre for Natural Sciences",
+          "type": "facility"
+        },
+        {
+          "id": "I4210096417",
+          "name": "Institute of Materials and Environmental Chemistry",
+          "type": "facility"
+        },
+        {
+          "id": "I4210125010",
+          "name": "Institute of Aquatic Ecology",
+          "type": "facility"
+        },
+        {
+          "id": "I101202996",
+          "name": "Semmelweis University",
+          "type": "education"
+        },
+        {
+          "id": "I4210117141",
+          "name": "University of Kaposvár",
+          "type": "education"
+        },
+        {
+          "id": "I120832542",
+          "name": "Eszterhazy Karoly Catholic University",
+          "type": "education"
+        },
+        {
+          "id": "I4210121644",
+          "name": "HUN-REN Balaton Limnological Research Institute",
+          "type": "facility"
+        },
+        {
+          "id": "I4210142209",
+          "name": "John von Neumann University",
+          "type": "education"
+        },
+        {
+          "id": "I4210145592",
+          "name": "Bűnügyi Szakértői és Kutatóintézet",
+          "type": "government"
+        },
+        {
+          "id": "I2800351701",
+          "name": "HUN-REN Szegedi Biológiai Kutatóközpont",
+          "type": "facility"
+        },
+        {
+          "id": "I4210107617",
+          "name": "Institute for Solid State Physics and Optics",
+          "type": "facility"
+        },
+        {
+          "id": "I4210122500",
+          "name": "Institute of Biophysics",
+          "type": "facility"
+        },
+        {
+          "id": "I163245316",
+          "name": "Corvinus University of Budapest",
+          "type": "education"
+        },
+        {
+          "id": "I4210126225",
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "type": "facility"
+        },
+        {
+          "id": "I85686399",
+          "name": "University of Sopron",
+          "type": "education"
+        },
+        {
+          "id": "I4210136554",
+          "name": "University of Veterinary Medicine",
+          "type": "education"
+        }
+      ]
+    },
     "iceland": {
       "trusted_email_suffixes": [],
       "institutions": [
@@ -16266,6 +16991,4744 @@
         {
           "id": "I123185442",
           "name": "Reykjavík University",
+          "type": "education"
+        }
+      ]
+    },
+    "indonesia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4387154144",
+          "name": "National Research and Innovation Agency",
+          "type": "government",
+          "acronyms": [
+            "BRIN"
+          ]
+        },
+        {
+          "id": "I11855966",
+          "name": "Diponegoro University",
+          "type": "education",
+          "acronyms": [
+            "UNDIP"
+          ]
+        },
+        {
+          "id": "I98301867",
+          "name": "Hasanuddin University",
+          "type": "education"
+        },
+        {
+          "id": "I29617571",
+          "name": "University of Indonesia",
+          "type": "education",
+          "acronyms": [
+            "UI"
+          ]
+        },
+        {
+          "id": "I177055848",
+          "name": "University of Brawijaya",
+          "type": "education"
+        },
+        {
+          "id": "I205133468",
+          "name": "Universitas Airlangga",
+          "type": "education"
+        },
+        {
+          "id": "I21881038",
+          "name": "IPB University",
+          "type": "education"
+        },
+        {
+          "id": "I134635517",
+          "name": "Bandung Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I119896790",
+          "name": "Universitas Sebelas Maret",
+          "type": "education",
+          "acronyms": [
+            "UNS"
+          ]
+        },
+        {
+          "id": "I165230279",
+          "name": "Universitas Gadjah Mada",
+          "type": "education",
+          "acronyms": [
+            "UGM"
+          ]
+        },
+        {
+          "id": "I166843116",
+          "name": "Institut Teknologi Sepuluh Nopember",
+          "type": "education",
+          "acronyms": [
+            "ITS"
+          ]
+        },
+        {
+          "id": "I91819753",
+          "name": "Padjadjaran University",
+          "type": "education"
+        },
+        {
+          "id": "I126826664",
+          "name": "Udayana University",
+          "type": "education",
+          "acronyms": [
+            "UNUD"
+          ]
+        },
+        {
+          "id": "I254887060",
+          "name": "Universitas Sumatera Utara",
+          "type": "education"
+        },
+        {
+          "id": "I187494767",
+          "name": "Universitas Syiah Kuala",
+          "type": "education"
+        },
+        {
+          "id": "I92961808",
+          "name": "Riau University",
+          "type": "education"
+        },
+        {
+          "id": "I168180000",
+          "name": "University of Mataram",
+          "type": "education"
+        },
+        {
+          "id": "I55892964",
+          "name": "Andalas University",
+          "type": "education"
+        },
+        {
+          "id": "I3129486149",
+          "name": "Universitas Jember",
+          "type": "education"
+        },
+        {
+          "id": "I245308123",
+          "name": "Universitas Negeri Padang",
+          "type": "education",
+          "acronyms": [
+            "UNP"
+          ]
+        },
+        {
+          "id": "I19128659",
+          "name": "Indonesian Institute of Sciences",
+          "type": "facility",
+          "acronyms": [
+            "LIPI"
+          ]
+        },
+        {
+          "id": "I271888150",
+          "name": "Sriwijaya University",
+          "type": "education"
+        },
+        {
+          "id": "I102893293",
+          "name": "State University of Malang",
+          "type": "education"
+        },
+        {
+          "id": "I3130997290",
+          "name": "University of Pembangunan Nasional Veteran Jawa Timur",
+          "type": "education"
+        },
+        {
+          "id": "I47689905",
+          "name": "Mulawarman University",
+          "type": "education"
+        },
+        {
+          "id": "I3133421993",
+          "name": "State University of Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I12833781",
+          "name": "Lampung University",
+          "type": "education"
+        },
+        {
+          "id": "I148158369",
+          "name": "State University of Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4210105059",
+          "name": "Universitas Muhammadiyah Malang",
+          "type": "education"
+        },
+        {
+          "id": "I35304288",
+          "name": "Universitas Halu Oleo",
+          "type": "education"
+        },
+        {
+          "id": "I130218214",
+          "name": "Indonesia University of Education",
+          "type": "education"
+        },
+        {
+          "id": "I4210106086",
+          "name": "Universitas Maritim Raja Ali Haji",
+          "type": "education"
+        },
+        {
+          "id": "I203089679",
+          "name": "State University of Medan",
+          "type": "education"
+        },
+        {
+          "id": "I4210086941",
+          "name": "Ministry of Marine Affairs and Fisheries",
+          "type": "government",
+          "acronyms": [
+            "MMAF"
+          ]
+        },
+        {
+          "id": "I166073570",
+          "name": "Binus University",
+          "type": "education"
+        },
+        {
+          "id": "I23758234",
+          "name": "Universitas Negeri Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210120396",
+          "name": "Sumatera Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4387153834",
+          "name": "Universitas Pertamina",
+          "type": "education"
+        },
+        {
+          "id": "I55214057",
+          "name": "Sam Ratulangi University",
+          "type": "education",
+          "acronyms": [
+            "UNSRAT"
+          ]
+        },
+        {
+          "id": "I4210103052",
+          "name": "Universitas Islam Madura",
+          "type": "education"
+        },
+        {
+          "id": "I3130588412",
+          "name": "Sultan Ageng Tirtayasa University",
+          "type": "education"
+        },
+        {
+          "id": "I12176630",
+          "name": "Tanjungpura University",
+          "type": "education"
+        },
+        {
+          "id": "I862893732",
+          "name": "Telkom University",
+          "type": "education"
+        },
+        {
+          "id": "I3020190299",
+          "name": "Universitas Islam Negeri Maulana Malik Ibrahim",
+          "type": "education"
+        },
+        {
+          "id": "I42264441",
+          "name": "Lambung Mangkurat University",
+          "type": "education"
+        },
+        {
+          "id": "I261079859",
+          "name": "Jenderal Soedirman University",
+          "type": "education"
+        },
+        {
+          "id": "I3131389504",
+          "name": "Muhammadiyah University of Surakarta",
+          "type": "education"
+        },
+        {
+          "id": "I3130850664",
+          "name": "Malikussaleh University",
+          "type": "education"
+        },
+        {
+          "id": "I2608206482",
+          "name": "Universitas Ahmad Dahlan",
+          "type": "education"
+        },
+        {
+          "id": "I226567900",
+          "name": "Muhammadiyah University of Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4429535",
+          "name": "State University of Makassar",
+          "type": "education"
+        },
+        {
+          "id": "I35427347",
+          "name": "Universitas Islam Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I3133131564",
+          "name": "Universitas Pattimura",
+          "type": "education"
+        },
+        {
+          "id": "I4210137904",
+          "name": "Universitas Islam Negeri Sumatera Utara",
+          "type": "education"
+        },
+        {
+          "id": "I315861787",
+          "name": "University of Nusa Cendana",
+          "type": "education"
+        },
+        {
+          "id": "I177671886",
+          "name": "Mercu Buana University",
+          "type": "education"
+        },
+        {
+          "id": "I4210153860",
+          "name": "State University of Gorontalo",
+          "type": "education"
+        },
+        {
+          "id": "I181085462",
+          "name": "Sunan Kalijaga State Islamic University Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I140942544",
+          "name": "Tadulako University",
+          "type": "education"
+        },
+        {
+          "id": "I4210127958",
+          "name": "Universitas Dian Nuswantoro",
+          "type": "education"
+        },
+        {
+          "id": "I4210109760",
+          "name": "Universitas Teuku Umar",
+          "type": "education"
+        },
+        {
+          "id": "I3132710747",
+          "name": "Universitas Trunodjoyo Madura",
+          "type": "education"
+        },
+        {
+          "id": "I47755478",
+          "name": "University of Bengkulu",
+          "type": "education"
+        },
+        {
+          "id": "I4210096913",
+          "name": "University of Singaperbangsa Karawang",
+          "type": "education"
+        },
+        {
+          "id": "I4405261658",
+          "name": "Politeknik Negeri Malang",
+          "type": "education"
+        },
+        {
+          "id": "I1102219",
+          "name": "Tarumanagara University",
+          "type": "education"
+        },
+        {
+          "id": "I147439693",
+          "name": "Soegijapranata Catholic University",
+          "type": "education"
+        },
+        {
+          "id": "I127859547",
+          "name": "Yogyakarta State University",
+          "type": "education"
+        },
+        {
+          "id": "I4210112051",
+          "name": "Indonesia Defense University",
+          "type": "education"
+        },
+        {
+          "id": "I4210112611",
+          "name": "Universitas Serambi Mekkah",
+          "type": "education"
+        },
+        {
+          "id": "I147791725",
+          "name": "Universitas Jambi",
+          "type": "education"
+        },
+        {
+          "id": "I4210090649",
+          "name": "UIN Sunan Ampel Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I2785107011",
+          "name": "University of Bangka Belitung",
+          "type": "education"
+        },
+        {
+          "id": "I4210139804",
+          "name": "Universitas Tidar",
+          "type": "education"
+        },
+        {
+          "id": "I193621155",
+          "name": "Indonesia Open University",
+          "type": "education"
+        },
+        {
+          "id": "I4210113440",
+          "name": "Institut Teknologi Kalimantan",
+          "type": "education",
+          "acronyms": [
+            "ITK"
+          ]
+        },
+        {
+          "id": "I4391012587",
+          "name": "Politeknik Negeri Sriwijaya",
+          "type": "education"
+        },
+        {
+          "id": "I2799392579",
+          "name": "Jakarta State Polytechnic",
+          "type": "education"
+        },
+        {
+          "id": "I3130536011",
+          "name": "Khairun University",
+          "type": "education"
+        },
+        {
+          "id": "I4210157248",
+          "name": "Universitas Hang Tuah",
+          "type": "education"
+        },
+        {
+          "id": "I147337026",
+          "name": "Universitas Trisakti",
+          "type": "education"
+        },
+        {
+          "id": "I4210101654",
+          "name": "Universitas Islam Negeri Ar-Raniry",
+          "type": "education"
+        },
+        {
+          "id": "I4210100705",
+          "name": "Universitas Muhammadiyah Sidoarjo",
+          "type": "education"
+        },
+        {
+          "id": "I4210156102",
+          "name": "Universitas Pembangunan Nasional Veteran Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4210116576",
+          "name": "Universitas Muslim Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210087129",
+          "name": "University of Muhammadiyah Mataram",
+          "type": "education"
+        },
+        {
+          "id": "I3129799171",
+          "name": "Cenderawasih University",
+          "type": "education"
+        },
+        {
+          "id": "I4210146579",
+          "name": "Institut Teknologi Adhi Tama Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405254668",
+          "name": "Politeknik Negeri Lhokseumawe",
+          "type": "education"
+        },
+        {
+          "id": "I153562115",
+          "name": "Syarif Hidayatullah State Islamic University Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I1325598122",
+          "name": "Universitas Katolik Widya Mandala Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I186765156",
+          "name": "Universitas Papua",
+          "type": "education"
+        },
+        {
+          "id": "I4210158908",
+          "name": "Universitas Pembangunan Nasional Veteran Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I3131189940",
+          "name": "University of National Education",
+          "type": "education"
+        },
+        {
+          "id": "I4210124507",
+          "name": "Universitas Islam Negeri Raden Intan Lampung",
+          "type": "education"
+        },
+        {
+          "id": "I3132096736",
+          "name": "Warmadewa University",
+          "type": "education"
+        },
+        {
+          "id": "I4405259419",
+          "name": "Politeknik Perkapalan Negeri Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210107902",
+          "name": "Sunan Gunung Djati State Islamic University Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4210092172",
+          "name": "Walisongo State Islamic University",
+          "type": "education"
+        },
+        {
+          "id": "I102669525",
+          "name": "Pelita Harapan University",
+          "type": "education"
+        },
+        {
+          "id": "I190243414",
+          "name": "President University",
+          "type": "education"
+        },
+        {
+          "id": "I4387155854",
+          "name": "Universitas Nahdlatul Ulama Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210123023",
+          "name": "Universitas Muhammadiyah Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I161010349",
+          "name": "Atma Jaya Catholic University of Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210093825",
+          "name": "Universitas Bhayangkara Jakarta Raya",
+          "type": "education"
+        },
+        {
+          "id": "I4210088594",
+          "name": "Universitas Bung Hatta",
+          "type": "education"
+        },
+        {
+          "id": "I4405255305",
+          "name": "Universitas Islam Negeri Alauddin Makassar",
+          "type": "education"
+        },
+        {
+          "id": "I102555177",
+          "name": "Universitas Kristen Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210139646",
+          "name": "Universitas Muhammadiyah Sumatera Utara",
+          "type": "education"
+        },
+        {
+          "id": "I4387930225",
+          "name": "Universitas PGRI Adi Buana Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210156875",
+          "name": "Universitas Sahid Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4210146508",
+          "name": "Medan Area University",
+          "type": "education"
+        },
+        {
+          "id": "I4210096893",
+          "name": "North Sumatra Islamic University",
+          "type": "education"
+        },
+        {
+          "id": "I4210096641",
+          "name": "Universitas Esa Unggul",
+          "type": "education"
+        },
+        {
+          "id": "I4210090582",
+          "name": "Universitas Muhammadiyah Parepare",
+          "type": "education"
+        },
+        {
+          "id": "I4396570573",
+          "name": "Universitas Nahdlatul Ulama Sidoarjo",
+          "type": "education"
+        },
+        {
+          "id": "I4210157166",
+          "name": "Universitas Pamulang",
+          "type": "education"
+        },
+        {
+          "id": "I4210144564",
+          "name": "Universitas Sulawesi Barat",
+          "type": "education"
+        },
+        {
+          "id": "I4210150439",
+          "name": "Bandung Islamic University",
+          "type": "education"
+        },
+        {
+          "id": "I4210135589",
+          "name": "Kementerian Kesehatan Republik Indonesia",
+          "type": "government"
+        },
+        {
+          "id": "I70054679",
+          "name": "Pakuan University",
+          "type": "education"
+        },
+        {
+          "id": "I4210113684",
+          "name": "Universitas Ciputra",
+          "type": "education"
+        },
+        {
+          "id": "I3131162304",
+          "name": "Manado State University",
+          "type": "education"
+        },
+        {
+          "id": "I146087005",
+          "name": "Maranatha Christian University",
+          "type": "education"
+        },
+        {
+          "id": "I4210122635",
+          "name": "Universitas 17 Agustus 1945 Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210088277",
+          "name": "Universitas Abulyatama",
+          "type": "education"
+        },
+        {
+          "id": "I4210124786",
+          "name": "Universitas Lancang Kuning",
+          "type": "education"
+        },
+        {
+          "id": "I4210113907",
+          "name": "Universitas Muhammadiyah Prof Dr Hamka",
+          "type": "education"
+        },
+        {
+          "id": "I4210142362",
+          "name": "Universitas Muhammadiyah Riau",
+          "type": "education"
+        },
+        {
+          "id": "I4210111884",
+          "name": "Universitas PGRI Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4210149231",
+          "name": "University of Sarjanawiyata Tamansiswa",
+          "type": "education"
+        },
+        {
+          "id": "I4210125886",
+          "name": "Al-Azhar University",
+          "type": "education"
+        },
+        {
+          "id": "I4210105989",
+          "name": "Islamic University of Riau",
+          "type": "education"
+        },
+        {
+          "id": "I4405274559",
+          "name": "Politeknik ATK Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4399657962",
+          "name": "Politeknik Negeri Jember",
+          "type": "education"
+        },
+        {
+          "id": "I3129979466",
+          "name": "Samudra University",
+          "type": "education"
+        },
+        {
+          "id": "I4210113804",
+          "name": "Universitas Bosowa",
+          "type": "education"
+        },
+        {
+          "id": "I3132561136",
+          "name": "Universitas Indraprasta PGRI",
+          "type": "education"
+        },
+        {
+          "id": "I4210120051",
+          "name": "Universitas Internasional Semen Indonesia",
+          "type": "education",
+          "acronyms": [
+            "UISI"
+          ]
+        },
+        {
+          "id": "I4401200382",
+          "name": "Universitas Muhammadiyah Kalimantan Timur",
+          "type": "education"
+        },
+        {
+          "id": "I4405261358",
+          "name": "Universitas Syedza Saintika",
+          "type": "education"
+        },
+        {
+          "id": "I4404532933",
+          "name": "Universitas Teknologi Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4210141858",
+          "name": "Universitas Wiraraja",
+          "type": "education"
+        },
+        {
+          "id": "I102347383",
+          "name": "University of Palangka Raya",
+          "type": "education"
+        },
+        {
+          "id": "I4400008984",
+          "name": "Politeknik Negeri Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4405276118",
+          "name": "Politeknik Pertanian Negeri Payakumbuh",
+          "type": "education"
+        },
+        {
+          "id": "I157219812",
+          "name": "Satya Wacana Christian University",
+          "type": "education"
+        },
+        {
+          "id": "I4405279387",
+          "name": "Universitas Bina Bangsa",
+          "type": "education"
+        },
+        {
+          "id": "I4210157237",
+          "name": "Universitas Fajar",
+          "type": "education"
+        },
+        {
+          "id": "I4210121060",
+          "name": "Universitas Muhamadiyah Sorong",
+          "type": "education"
+        },
+        {
+          "id": "I4210159771",
+          "name": "Universitas Muhammadiyah Palembang",
+          "type": "education"
+        },
+        {
+          "id": "I4210090826",
+          "name": "Universitas Pendidikan Ganesha",
+          "type": "education"
+        },
+        {
+          "id": "I4405261011",
+          "name": "Universitas Riau Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4405273653",
+          "name": "Universitas Teknologi Sumbawa",
+          "type": "education"
+        },
+        {
+          "id": "I4210101197",
+          "name": "Universitas Tribhuwana Tunggadewi",
+          "type": "education"
+        },
+        {
+          "id": "I16413167",
+          "name": "University of Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I205458487",
+          "name": "Bakrie University",
+          "type": "education"
+        },
+        {
+          "id": "I4210112511",
+          "name": "Institut Teknologi Nasional Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4404532884",
+          "name": "Nusa Putra University",
+          "type": "education"
+        },
+        {
+          "id": "I137666373",
+          "name": "Parahyangan Catholic University",
+          "type": "education"
+        },
+        {
+          "id": "I4210163543",
+          "name": "Politeknik Kesehatan Kemenkes Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4405263534",
+          "name": "Politeknik Negeri Pontianak",
+          "type": "education"
+        },
+        {
+          "id": "I3132488046",
+          "name": "Serang Raya University",
+          "type": "education"
+        },
+        {
+          "id": "I4210157038",
+          "name": "Siliwangi University",
+          "type": "education"
+        },
+        {
+          "id": "I3132714249",
+          "name": "Universitas Borneo Tarakan",
+          "type": "education"
+        },
+        {
+          "id": "I4210161641",
+          "name": "Universitas Islam Lamongan",
+          "type": "education"
+        },
+        {
+          "id": "I4210105403",
+          "name": "Universitas Muhammadiyah Tangerang",
+          "type": "education"
+        },
+        {
+          "id": "I4210122158",
+          "name": "Universitas Sembilanbelas November Kolaka",
+          "type": "education"
+        },
+        {
+          "id": "I3133415027",
+          "name": "University of Bunda Mulia",
+          "type": "education"
+        },
+        {
+          "id": "I4210161095",
+          "name": "Badan Pengkajian dan Penerapan Teknologi",
+          "type": "government"
+        },
+        {
+          "id": "I4210117486",
+          "name": "Institut Teknologi Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210131867",
+          "name": "Muhammadiyah University Purwokerto",
+          "type": "education"
+        },
+        {
+          "id": "I3129280579",
+          "name": "Pancasila University",
+          "type": "education"
+        },
+        {
+          "id": "I4405254158",
+          "name": "Politeknik Manufaktur Negeri Bangka Belitung",
+          "type": "education"
+        },
+        {
+          "id": "I4405262943",
+          "name": "Politeknik Negeri Bali",
+          "type": "education"
+        },
+        {
+          "id": "I4405263210",
+          "name": "Politeknik Negeri Media Kreatif",
+          "type": "education"
+        },
+        {
+          "id": "I4387153022",
+          "name": "Politeknik Negeri Ujung Pandang",
+          "type": "education"
+        },
+        {
+          "id": "I4400008912",
+          "name": "UIN Raden Mas Said Surakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405260208",
+          "name": "Universitas Al-Azhar Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4387152157",
+          "name": "Universitas Dhyana Pura",
+          "type": "education"
+        },
+        {
+          "id": "I4210150554",
+          "name": "Universitas Dr. Soetomo",
+          "type": "education"
+        },
+        {
+          "id": "I4210098426",
+          "name": "Universitas Ibn Khaldun Bogor",
+          "type": "education",
+          "acronyms": [
+            "UIKA"
+          ]
+        },
+        {
+          "id": "I4387156017",
+          "name": "Universitas Islam Nahdlatul Ulama Jepara",
+          "type": "education"
+        },
+        {
+          "id": "I4405256419",
+          "name": "Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember",
+          "type": "education"
+        },
+        {
+          "id": "I4210103357",
+          "name": "Universitas Islam Negeri Sultan Syarif Kasim Riau",
+          "type": "education"
+        },
+        {
+          "id": "I4210126557",
+          "name": "Universitas Muhammadiyah Buton",
+          "type": "education"
+        },
+        {
+          "id": "I4210159629",
+          "name": "Universitas Pasundan",
+          "type": "education"
+        },
+        {
+          "id": "I4405273970",
+          "name": "Institut Teknologi dan Bisnis Maritim Balik Diwa",
+          "type": "education"
+        },
+        {
+          "id": "I4405274788",
+          "name": "Politeknik ATI Padang",
+          "type": "education"
+        },
+        {
+          "id": "I4402554087",
+          "name": "Politeknik Negeri Batam",
+          "type": "education"
+        },
+        {
+          "id": "I4405274936",
+          "name": "Politeknik Negeri Manado",
+          "type": "education"
+        },
+        {
+          "id": "I4405276578",
+          "name": "Politeknik Negeri Padang",
+          "type": "education"
+        },
+        {
+          "id": "I4394709097",
+          "name": "Politeknik Negeri Samarinda",
+          "type": "education"
+        },
+        {
+          "id": "I4210108557",
+          "name": "Sultan Agung Islamic University",
+          "type": "education"
+        },
+        {
+          "id": "I4405253754",
+          "name": "Universitas Bina Sarana Informatika",
+          "type": "education"
+        },
+        {
+          "id": "I4210094250",
+          "name": "Universitas Dehasen Bengkulu",
+          "type": "education"
+        },
+        {
+          "id": "I4401200288",
+          "name": "Universitas Gorontalo",
+          "type": "education"
+        },
+        {
+          "id": "I4210160095",
+          "name": "Universitas Islam Malang",
+          "type": "education"
+        },
+        {
+          "id": "I4405257675",
+          "name": "Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi",
+          "type": "education"
+        },
+        {
+          "id": "I4210119108",
+          "name": "Universitas Jenderal Achmad Yani",
+          "type": "education"
+        },
+        {
+          "id": "I4210164440",
+          "name": "Universitas Merdeka Madiun",
+          "type": "education"
+        },
+        {
+          "id": "I4405267957",
+          "name": "Universitas Muhammadiyah Palopo",
+          "type": "education"
+        },
+        {
+          "id": "I4210158925",
+          "name": "Universitas Muhammadiyah Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210129322",
+          "name": "Universitas Muslim Nusantara Al Washliyah",
+          "type": "education"
+        },
+        {
+          "id": "I4392738161",
+          "name": "Universitas Pelita Bangsa",
+          "type": "education"
+        },
+        {
+          "id": "I4387155291",
+          "name": "Universitas PGRI Palembang",
+          "type": "education"
+        },
+        {
+          "id": "I4210107675",
+          "name": "Universitas Swadaya Gunung Jati",
+          "type": "education"
+        },
+        {
+          "id": "I4210090435",
+          "name": "Universitas Yudharta Pasuruan",
+          "type": "education"
+        },
+        {
+          "id": "I4210161260",
+          "name": "WWF-Indonesia",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210087516",
+          "name": "Gunadarma University",
+          "type": "education"
+        },
+        {
+          "id": "I4387156363",
+          "name": "Institut Agama Kristen Negeri Manado",
+          "type": "education"
+        },
+        {
+          "id": "I4405252984",
+          "name": "Institut Teknologi Batam",
+          "type": "education"
+        },
+        {
+          "id": "I3132802412",
+          "name": "Muhammadiyah University of Makassar",
+          "type": "education"
+        },
+        {
+          "id": "I65490261",
+          "name": "Nasional University",
+          "type": "education"
+        },
+        {
+          "id": "I4210162377",
+          "name": "National Institute of Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "ISTN"
+          ]
+        },
+        {
+          "id": "I4405276434",
+          "name": "Politeknik Jambi",
+          "type": "education"
+        },
+        {
+          "id": "I4403928313",
+          "name": "Poltekkes Kemenkes Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405261341",
+          "name": "Research Organization for Nuclear Energy",
+          "type": "government"
+        },
+        {
+          "id": "I184925374",
+          "name": "Sanata Dharma University",
+          "type": "education"
+        },
+        {
+          "id": "I4210137223",
+          "name": "Universitas 17 Agustus 1945 Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4210161043",
+          "name": "Universitas Abdurahman Saleh Situbondo",
+          "type": "education"
+        },
+        {
+          "id": "I4210145783",
+          "name": "Universitas Budi Luhur",
+          "type": "education"
+        },
+        {
+          "id": "I4210113623",
+          "name": "Universitas Flores",
+          "type": "education"
+        },
+        {
+          "id": "I4405260600",
+          "name": "Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan",
+          "type": "education"
+        },
+        {
+          "id": "I4405274176",
+          "name": "Universitas Islam Negeri Madura",
+          "type": "education"
+        },
+        {
+          "id": "I4210157299",
+          "name": "Universitas Islam Negeri Palangka Raya",
+          "type": "education"
+        },
+        {
+          "id": "I4391767885",
+          "name": "Universitas Islam Negeri Raden Fatah Palembang",
+          "type": "education"
+        },
+        {
+          "id": "I4210135348",
+          "name": "Universitas Jayabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405287706",
+          "name": "Universitas Mohammad Husni Thamrin",
+          "type": "education"
+        },
+        {
+          "id": "I4405257424",
+          "name": "Universitas Muhammadiyah Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4210092405",
+          "name": "Universitas Muhammadiyah Gresik",
+          "type": "education"
+        },
+        {
+          "id": "I4405263095",
+          "name": "Universitas Muhammadiyah Lamongan",
+          "type": "education"
+        },
+        {
+          "id": "I4405282865",
+          "name": "Universitas Nahdlatul Ulama Pasuruan",
+          "type": "education"
+        },
+        {
+          "id": "I4401726992",
+          "name": "Universitas Nahdlatul Ulama Purwokerto",
+          "type": "education"
+        },
+        {
+          "id": "I4210119397",
+          "name": "Universitas Ngurah Rai",
+          "type": "education"
+        },
+        {
+          "id": "I4405254630",
+          "name": "Universitas Nias",
+          "type": "education"
+        },
+        {
+          "id": "I4210164876",
+          "name": "Universitas Pancasakti Tegal",
+          "type": "education"
+        },
+        {
+          "id": "I4405273021",
+          "name": "Universitas Pembangunan Jaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405276684",
+          "name": "Universitas PGRI Argopuro Jember",
+          "type": "education"
+        },
+        {
+          "id": "I3132423142",
+          "name": "Artha Wacana Christian University",
+          "type": "education"
+        },
+        {
+          "id": "I4210120044",
+          "name": "Darul Ulum Islamic University",
+          "type": "education"
+        },
+        {
+          "id": "I4210148775",
+          "name": "De La Salle Catholic University",
+          "type": "education"
+        },
+        {
+          "id": "I4405275153",
+          "name": "IKIP Siliwangi",
+          "type": "education"
+        },
+        {
+          "id": "I4210111398",
+          "name": "Institut Seni Indonesia Denpasar",
+          "type": "education"
+        },
+        {
+          "id": "I4210127772",
+          "name": "International University of Batam",
+          "type": "education"
+        },
+        {
+          "id": "I4210117859",
+          "name": "Muhammadiyah University of Ponorogo",
+          "type": "education"
+        },
+        {
+          "id": "I3133096382",
+          "name": "Multimedia Nusantara University",
+          "type": "education"
+        },
+        {
+          "id": "I4405259181",
+          "name": "Organisasi Riset Hayati dan Lingkungan",
+          "type": "government"
+        },
+        {
+          "id": "I114202661",
+          "name": "Petra Christian University",
+          "type": "education"
+        },
+        {
+          "id": "I4405265429",
+          "name": "Politeknik AKA Bogor",
+          "type": "education"
+        },
+        {
+          "id": "I4405274106",
+          "name": "Politeknik ATI Makassar",
+          "type": "education"
+        },
+        {
+          "id": "I4405258243",
+          "name": "Politeknik Negeri Medan",
+          "type": "education"
+        },
+        {
+          "id": "I4388891846",
+          "name": "Politeknik Negeri Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4405273743",
+          "name": "Poltekkes Kemenkes Tanjungpinang",
+          "type": "education"
+        },
+        {
+          "id": "I4405274872",
+          "name": "Sekolah Tinggi Teknologi Angkatan Laut",
+          "type": "education"
+        },
+        {
+          "id": "I4210115694",
+          "name": "Universitas AKPRIND Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210125664",
+          "name": "Universitas Batanghari",
+          "type": "education"
+        },
+        {
+          "id": "I4210132229",
+          "name": "Universitas Bhayangkara Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210138249",
+          "name": "Universitas Bojonegoro",
+          "type": "education"
+        },
+        {
+          "id": "I4210145831",
+          "name": "Universitas Cokroaminoto Palopo",
+          "type": "education"
+        },
+        {
+          "id": "I4405275496",
+          "name": "Universitas Dharma Andalas",
+          "type": "education"
+        },
+        {
+          "id": "I4210124760",
+          "name": "Universitas Dian Nusantara",
+          "type": "education"
+        },
+        {
+          "id": "I4405258964",
+          "name": "Universitas Hamzanwadi",
+          "type": "education"
+        },
+        {
+          "id": "I4210104490",
+          "name": "Universitas Islam Jember",
+          "type": "education"
+        },
+        {
+          "id": "I4210144356",
+          "name": "Universitas Islam Kalimantan Muhammad Arsyad Al Banjary",
+          "type": "education"
+        },
+        {
+          "id": "I4405255979",
+          "name": "Universitas Islam Negeri Kiai Ageng Muhammad Besari Ponorogo",
+          "type": "education"
+        },
+        {
+          "id": "I4405262931",
+          "name": "Universitas Islam Negeri Siber Syekh Nurjati Cirebon",
+          "type": "education"
+        },
+        {
+          "id": "I4210139501",
+          "name": "Universitas Islam Syekh Yusuf",
+          "type": "education"
+        },
+        {
+          "id": "I4210148622",
+          "name": "Universitas Kadiri",
+          "type": "education"
+        },
+        {
+          "id": "I4210117444",
+          "name": "Universitas Komputer Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210101559",
+          "name": "Universitas Kuningan",
+          "type": "education"
+        },
+        {
+          "id": "I4210145429",
+          "name": "Universitas Langlangbuana",
+          "type": "education"
+        },
+        {
+          "id": "I4210086930",
+          "name": "Universitas Malahayati",
+          "type": "education"
+        },
+        {
+          "id": "I4210109415",
+          "name": "Universitas Muhammadiyah Aceh",
+          "type": "education"
+        },
+        {
+          "id": "I4403928432",
+          "name": "Universitas Muhammadiyah Banjarmasin",
+          "type": "education"
+        },
+        {
+          "id": "I4210157819",
+          "name": "Universitas Paramadina",
+          "type": "education"
+        },
+        {
+          "id": "I4210109103",
+          "name": "Universitas PGRI Madiun",
+          "type": "education"
+        },
+        {
+          "id": "I4390039334",
+          "name": "Universitas PGRI Mahadewa Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4210100020",
+          "name": "Universitas Sains Al-Qur'an",
+          "type": "education"
+        },
+        {
+          "id": "I4210141869",
+          "name": "Universitas Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4210147600",
+          "name": "Universitas Teknologi Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405263354",
+          "name": "Universitas Triatma Mulya",
+          "type": "education"
+        },
+        {
+          "id": "I2801281511",
+          "name": "University of HKBP Nommensen",
+          "type": "education"
+        },
+        {
+          "id": "I4405259888",
+          "name": "Badan Pengawas Obat dan Makanan",
+          "type": "government"
+        },
+        {
+          "id": "I4405273672",
+          "name": "Institut Agama Islam Negeri Bone",
+          "type": "education"
+        },
+        {
+          "id": "I4210155147",
+          "name": "Institut Seni Indonesia Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405259041",
+          "name": "LSPR Institute of Communication and Business",
+          "type": "education"
+        },
+        {
+          "id": "I4405270708",
+          "name": "Ministry of Environment and Forestry, Republic of Indonesia",
+          "type": "government"
+        },
+        {
+          "id": "I4405272158",
+          "name": "Ministry of Industry of the Republic of Indonesia",
+          "type": "government"
+        },
+        {
+          "id": "I3132172362",
+          "name": "Musamus Merauke University",
+          "type": "education"
+        },
+        {
+          "id": "I4210158665",
+          "name": "National Nuclear Energy Agency of Indonesia",
+          "type": "facility"
+        },
+        {
+          "id": "I4405261335",
+          "name": "Politeknik Negeri Banyuwangi",
+          "type": "education"
+        },
+        {
+          "id": "I4405273800",
+          "name": "Politeknik Negeri Subang",
+          "type": "education"
+        },
+        {
+          "id": "I4387154371",
+          "name": "Politeknik Negeri Tanah Laut",
+          "type": "education"
+        },
+        {
+          "id": "I4405263099",
+          "name": "Politeknik Pariwisata Bali",
+          "type": "education"
+        },
+        {
+          "id": "I4405258691",
+          "name": "Poltekkes Kemenkes Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4405275098",
+          "name": "Poltekkes Kemenkes Banjarmasin",
+          "type": "education"
+        },
+        {
+          "id": "I4405275436",
+          "name": "Poltekkes Kemenkes Medan",
+          "type": "education"
+        },
+        {
+          "id": "I4405275364",
+          "name": "Poltekkes Kemenkes Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4210165309",
+          "name": "Sampoerna University",
+          "type": "education"
+        },
+        {
+          "id": "I4405258909",
+          "name": "Sekolah Tinggi Ilmu Ekonomi Eka Prasetya",
+          "type": "education"
+        },
+        {
+          "id": "I4405276028",
+          "name": "Sekolah Tinggi Ilmu Ekonomi Indonesia Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405273563",
+          "name": "Sekolah Tinggi Perikanan dan Kelautan Palu",
+          "type": "education"
+        },
+        {
+          "id": "I4405275499",
+          "name": "Sekolah Tinggi Teknologi Migas",
+          "type": "education"
+        },
+        {
+          "id": "I4405265971",
+          "name": "Universal University",
+          "type": "education"
+        },
+        {
+          "id": "I4210097553",
+          "name": "Universitas 17 Agustus 1945 Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4210106955",
+          "name": "Universitas Almuslim",
+          "type": "education"
+        },
+        {
+          "id": "I4405276045",
+          "name": "Universitas Andi Djemma",
+          "type": "education"
+        },
+        {
+          "id": "I4210113646",
+          "name": "Universitas Bina Darma",
+          "type": "education"
+        },
+        {
+          "id": "I4210111749",
+          "name": "Universitas Djuanda",
+          "type": "education"
+        },
+        {
+          "id": "I4405276619",
+          "name": "Universitas dr. Soebandi",
+          "type": "education"
+        },
+        {
+          "id": "I4392021210",
+          "name": "Universitas Harapan Medan",
+          "type": "education"
+        },
+        {
+          "id": "I4387152218",
+          "name": "Universitas Hasyim Asy'ari",
+          "type": "education"
+        },
+        {
+          "id": "I4210123215",
+          "name": "Universitas Ibrahimy",
+          "type": "education"
+        },
+        {
+          "id": "I4405274455",
+          "name": "Universitas Insan Budi Utomo",
+          "type": "education"
+        },
+        {
+          "id": "I4389425411",
+          "name": "Universitas Islam Negeri Jurai Siwo Lampung",
+          "type": "education"
+        },
+        {
+          "id": "I4405268537",
+          "name": "Universitas Islam Negeri Mataram",
+          "type": "education"
+        },
+        {
+          "id": "I4405253599",
+          "name": "Universitas Islam Negeri Sultan Maulana Hasanuddin Banten",
+          "type": "education"
+        },
+        {
+          "id": "I4210150796",
+          "name": "Universitas Islam Negeri Sunan Kudus",
+          "type": "education"
+        },
+        {
+          "id": "I4210164558",
+          "name": "Universitas Katolik Darma Cendika",
+          "type": "education"
+        },
+        {
+          "id": "I4405273193",
+          "name": "Universitas Katolik Indonesia Santu Paulus Ruteng",
+          "type": "education"
+        },
+        {
+          "id": "I4210127002",
+          "name": "Universitas Katolik Widya Mandira",
+          "type": "education"
+        },
+        {
+          "id": "I4405276384",
+          "name": "Universitas KH. A. Wahab Hasbullah",
+          "type": "education"
+        },
+        {
+          "id": "I4405274034",
+          "name": "Universitas KH. Mukhtar Syafaat",
+          "type": "education"
+        },
+        {
+          "id": "I4405256698",
+          "name": "Universitas Maarif Hasyim Latif",
+          "type": "education"
+        },
+        {
+          "id": "I4210146629",
+          "name": "Universitas Mercu Buana Yogyakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405288516",
+          "name": "Universitas Muhammadiyah Bangka Belitung",
+          "type": "education"
+        },
+        {
+          "id": "I4210087922",
+          "name": "Universitas Muhammadiyah Bengkulu",
+          "type": "education"
+        },
+        {
+          "id": "I4210086301",
+          "name": "Universitas Muhammadiyah Luwuk Banggai",
+          "type": "education"
+        },
+        {
+          "id": "I3130508606",
+          "name": "Universitas Muhammadiyah Magelang",
+          "type": "education"
+        },
+        {
+          "id": "I4210123077",
+          "name": "Universitas Muhammadiyah Sukabumi",
+          "type": "education"
+        },
+        {
+          "id": "I4210091008",
+          "name": "Universitas Nahdlatul Ulama Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4405276245",
+          "name": "Universitas Nahdlatul Ulama Sunan Giri",
+          "type": "education"
+        },
+        {
+          "id": "I4210147496",
+          "name": "Universitas Pgri Banyuwangi",
+          "type": "education"
+        },
+        {
+          "id": "I4405276598",
+          "name": "Universitas PGRI Ronggolawe",
+          "type": "education"
+        },
+        {
+          "id": "I4400573250",
+          "name": "Universitas Prasetiya Mulya",
+          "type": "education"
+        },
+        {
+          "id": "I4210094654",
+          "name": "Universitas Prima Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4405258094",
+          "name": "Universitas Satya Terra Bhinneka",
+          "type": "education"
+        },
+        {
+          "id": "I4210162839",
+          "name": "Universitas Tulungagung",
+          "type": "education"
+        },
+        {
+          "id": "I4210167078",
+          "name": "Universitas Widyatama",
+          "type": "education"
+        },
+        {
+          "id": "I2800024422",
+          "name": "Universitas Wijaya Putra",
+          "type": "education"
+        },
+        {
+          "id": "I4210100000",
+          "name": "Universitas Wiralodra",
+          "type": "education"
+        },
+        {
+          "id": "I4210123543",
+          "name": "University of Darussalam Gontor",
+          "type": "education"
+        },
+        {
+          "id": "I4210144933",
+          "name": "Badan Pusat Statistik",
+          "type": "government"
+        },
+        {
+          "id": "I4405272460",
+          "name": "Economic Research Institute for ASEAN and East Asia",
+          "type": "government"
+        },
+        {
+          "id": "I4394709102",
+          "name": "IAIN Syekh Nurjati Cirebon",
+          "type": "education"
+        },
+        {
+          "id": "I4405276447",
+          "name": "IKIP PGRI Bojonegoro",
+          "type": "education"
+        },
+        {
+          "id": "I4210101058",
+          "name": "Indonesian Oil Palm Research Institute",
+          "type": "facility"
+        },
+        {
+          "id": "I4405274174",
+          "name": "Institut Agama Hindu Negeri Mpu Kuturan",
+          "type": "education"
+        },
+        {
+          "id": "I4405259643",
+          "name": "Institut Agama Islam Negeri Kerinci",
+          "type": "education"
+        },
+        {
+          "id": "I4405259220",
+          "name": "Institut Agama Islam Negeri Langsa",
+          "type": "education"
+        },
+        {
+          "id": "I4405274601",
+          "name": "Institut Agama Islam Ngawi",
+          "type": "education"
+        },
+        {
+          "id": "I4210159459",
+          "name": "Institut Bisnis dan Teknologi Pelita Indonesia",
+          "type": "education"
+        },
+        {
+          "id": "I4405260883",
+          "name": "Institut Ilmu Al-Quran (IIQ) Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4210092489",
+          "name": "Institut Ilmu Kesehatan Bhakti Wiyata",
+          "type": "education"
+        },
+        {
+          "id": "I4405256758",
+          "name": "Institut Pendidikan Indonesia Garut",
+          "type": "education"
+        },
+        {
+          "id": "I4210102604",
+          "name": "Institut Pertanian Stiper",
+          "type": "education"
+        },
+        {
+          "id": "I4210103127",
+          "name": "Institut Teknologi Nasional Malang",
+          "type": "education"
+        },
+        {
+          "id": "I4387153183",
+          "name": "Institut Teknologi PLN",
+          "type": "education"
+        },
+        {
+          "id": "I4387155996",
+          "name": "Institut Teknologi Telkom Purwokerto",
+          "type": "education"
+        },
+        {
+          "id": "I4210088835",
+          "name": "Muhammadiyah University of North Maluku",
+          "type": "education"
+        },
+        {
+          "id": "I4210166730",
+          "name": "Muria Kudus University",
+          "type": "education"
+        },
+        {
+          "id": "I4405275519",
+          "name": "Politeknik Astra",
+          "type": "education"
+        },
+        {
+          "id": "I4387153613",
+          "name": "Politeknik Elektronika Negeri Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405273996",
+          "name": "Politeknik Ilmu Pelayaran Semarang",
+          "type": "education"
+        },
+        {
+          "id": "I4405273531",
+          "name": "Politeknik Indonusa Surakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405274659",
+          "name": "Politeknik Kesehatan Kementerian Kesehatan Palembang",
+          "type": "education"
+        },
+        {
+          "id": "I4405255218",
+          "name": "Politeknik Negeri Cilacap",
+          "type": "education"
+        },
+        {
+          "id": "I4405256614",
+          "name": "Politeknik Negeri Indramayu",
+          "type": "education"
+        },
+        {
+          "id": "I4405259993",
+          "name": "Politeknik Negeri Kupang",
+          "type": "education"
+        },
+        {
+          "id": "I4405276404",
+          "name": "Politeknik Negeri Nusa Utara",
+          "type": "education"
+        },
+        {
+          "id": "I4405275136",
+          "name": "Politeknik Negeri Sambas",
+          "type": "education"
+        },
+        {
+          "id": "I4405275855",
+          "name": "Politeknik Pelayaran Barombong",
+          "type": "education"
+        },
+        {
+          "id": "I4405273890",
+          "name": "Politeknik Pertanian Negeri Pangkajene Kepulauan",
+          "type": "education"
+        },
+        {
+          "id": "I4392738060",
+          "name": "Politeknik STMI Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405275403",
+          "name": "Politeknik STTT Bandung",
+          "type": "education"
+        },
+        {
+          "id": "I4405275415",
+          "name": "Politeknik Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4405259141",
+          "name": "PPM School of Management",
+          "type": "education"
+        },
+        {
+          "id": "I4405274204",
+          "name": "Sekolah Tinggi Ilmu Administrasi Amuntai",
+          "type": "education"
+        },
+        {
+          "id": "I4405274112",
+          "name": "UIN Syekh Wasil Kediri",
+          "type": "education"
+        },
+        {
+          "id": "I4210158289",
+          "name": "Universitas 45 Surabaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210146248",
+          "name": "Universitas Balikpapan",
+          "type": "education"
+        },
+        {
+          "id": "I4210139437",
+          "name": "Universitas Bangun Nusantara",
+          "type": "education"
+        },
+        {
+          "id": "I4405258196",
+          "name": "Universitas Bhakti Kencana",
+          "type": "education"
+        },
+        {
+          "id": "I4405275386",
+          "name": "Universitas Billfath",
+          "type": "education"
+        },
+        {
+          "id": "I4405255078",
+          "name": "Universitas Buana Perjuangan Karawang",
+          "type": "education"
+        },
+        {
+          "id": "I4405266341",
+          "name": "Universitas Bumigora",
+          "type": "education"
+        },
+        {
+          "id": "I4405259982",
+          "name": "Universitas Duta Bangsa",
+          "type": "education"
+        },
+        {
+          "id": "I4210105487",
+          "name": "Universitas Indo Global Mandiri",
+          "type": "education"
+        },
+        {
+          "id": "I4210149797",
+          "name": "Universitas Islam Balitar",
+          "type": "education"
+        },
+        {
+          "id": "I4210155133",
+          "name": "Universitas Islam Jakarta",
+          "type": "education"
+        },
+        {
+          "id": "I4405252959",
+          "name": "Universitas Islam Negeri Fatmawati Sukarno Bengkulu",
+          "type": "education"
+        },
+        {
+          "id": "I4394709093",
+          "name": "Universitas Islam Negeri Sayyid Ali Rahmatullah Tulungagung",
+          "type": "education"
+        },
+        {
+          "id": "I4210121338",
+          "name": "Universitas Jabal Ghafur",
+          "type": "education"
+        },
+        {
+          "id": "I4405273867",
+          "name": "Universitas Kaltara",
+          "type": "education"
+        },
+        {
+          "id": "I4210143643",
+          "name": "Universitas Krisnadwipayana",
+          "type": "education"
+        },
+        {
+          "id": "I4405275942",
+          "name": "Universitas Ma'arif Lampung",
+          "type": "education"
+        },
+        {
+          "id": "I4210108175",
+          "name": "Universitas Merdeka Malang",
+          "type": "education"
+        },
+        {
+          "id": "I4210134830",
+          "name": "Universitas Mpu Tantular",
+          "type": "education"
+        },
+        {
+          "id": "I4210133793",
+          "name": "Universitas Muhammadiyah Cirebon",
+          "type": "education"
+        },
+        {
+          "id": "I4210108816",
+          "name": "Universitas Muhammadiyah Jember",
+          "type": "education"
+        },
+        {
+          "id": "I4405273879",
+          "name": "Universitas Muhammadiyah Kudus",
+          "type": "education"
+        },
+        {
+          "id": "I4210133755",
+          "name": "Universitas Muhammadiyah Kupang",
+          "type": "education"
+        },
+        {
+          "id": "I4405274159",
+          "name": "Universitas Muhammadiyah Pekajangan Pekalongan",
+          "type": "education"
+        },
+        {
+          "id": "I4210151769",
+          "name": "Universitas Muhammadiyah Pontianak",
+          "type": "education"
+        },
+        {
+          "id": "I4405261561",
+          "name": "Universitas Nahdlatul Ulama Al Ghazali Cilacap",
+          "type": "education"
+        },
+        {
+          "id": "I4405275079",
+          "name": "Universitas Nahdlatul Ulama Nusa Tenggara Barat",
+          "type": "education"
+        },
+        {
+          "id": "I4210135673",
+          "name": "Universitas Nahdlatul Wathan Mataram",
+          "type": "education"
+        },
+        {
+          "id": "I4405262604",
+          "name": "Universitas Nurul Jadid",
+          "type": "education"
+        },
+        {
+          "id": "I4210134727",
+          "name": "Universitas Nusa Nipa Maumere",
+          "type": "education"
+        },
+        {
+          "id": "I4389425257",
+          "name": "Universitas Nusantara PGRI Kediri",
+          "type": "education"
+        },
+        {
+          "id": "I4210116728",
+          "name": "Universitas Patria Artha",
+          "type": "education"
+        },
+        {
+          "id": "I4405274214",
+          "name": "Universitas Primagraha",
+          "type": "education"
+        },
+        {
+          "id": "I4210097652",
+          "name": "Universitas Prof. Dr. Hazairin SH.",
+          "type": "education"
+        },
+        {
+          "id": "I3020390545",
+          "name": "Universitas Putra Indonesia \"YPTK\"",
+          "type": "education"
+        },
+        {
+          "id": "I4210144738",
+          "name": "Universitas Sangga Buana YPKP",
+          "type": "education"
+        },
+        {
+          "id": "I4210092953",
+          "name": "Universitas Sunan Giri",
+          "type": "education"
+        },
+        {
+          "id": "I4405274612",
+          "name": "Universitas Tangerang Raya",
+          "type": "education"
+        },
+        {
+          "id": "I4405274837",
+          "name": "Universitas Tribuana Kalabahi",
+          "type": "education"
+        },
+        {
+          "id": "I4210133041",
+          "name": "Universitas Tridinanti Palembang",
+          "type": "education"
+        },
+        {
+          "id": "I4210156561",
+          "name": "Universitas Wahid Hasyim",
+          "type": "education"
+        }
+      ]
+    },
+    "iran": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I23946033",
+          "name": "University of Tehran",
+          "type": "education"
+        },
+        {
+          "id": "I166459259",
+          "name": "Shiraz University",
+          "type": "education"
+        },
+        {
+          "id": "I52623189",
+          "name": "Bushehr University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I70640408",
+          "name": "Tehran University of Medical Sciences",
+          "type": "education",
+          "acronyms": [
+            "TUMS"
+          ]
+        },
+        {
+          "id": "I119939603",
+          "name": "Ahvaz Jundishapur University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I110525433",
+          "name": "Islamic Azad University",
+          "type": "education"
+        },
+        {
+          "id": "I48379061",
+          "name": "Shahid Beheshti University",
+          "type": "education",
+          "acronyms": [
+            "SBU"
+          ]
+        },
+        {
+          "id": "I1516879",
+          "name": "Tarbiat Modares University",
+          "type": "education"
+        },
+        {
+          "id": "I4210141426",
+          "name": "Agricultural Research & Education Organization",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I58048189",
+          "name": "Shahid Beheshti University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I39642139",
+          "name": "Kermanshah University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4405268996",
+          "name": "Iranian Fisheries Research Organization",
+          "type": "government",
+          "acronyms": [
+            "IFRO"
+          ]
+        },
+        {
+          "id": "I67009956",
+          "name": "Iran University of Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "IUST"
+          ]
+        },
+        {
+          "id": "I114982161",
+          "name": "Isfahan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I158248296",
+          "name": "Amirkabir University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I165560825",
+          "name": "Mashhad University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I67388046",
+          "name": "Gorgan University of Agricultural Sciences and Natural Resources",
+          "type": "education"
+        },
+        {
+          "id": "I161106909",
+          "name": "Iran University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I877176835",
+          "name": "University of Guilan",
+          "type": "education"
+        },
+        {
+          "id": "I2800358194",
+          "name": "Iranian National Institute for Oceanography and Atmospheric Science",
+          "type": "facility",
+          "acronyms": [
+            "INIOAS"
+          ]
+        },
+        {
+          "id": "I194604659",
+          "name": "Shiraz University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I163205636",
+          "name": "Tabriz University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I38476204",
+          "name": "Urmia University",
+          "type": "education"
+        },
+        {
+          "id": "I170013655",
+          "name": "Isfahan University of Technology",
+          "type": "education",
+          "acronyms": [
+            "IUT"
+          ]
+        },
+        {
+          "id": "I155419210",
+          "name": "Islamic Azad University, Science and Research Branch",
+          "type": "education"
+        },
+        {
+          "id": "I90767664",
+          "name": "Persian Gulf University",
+          "type": "education"
+        },
+        {
+          "id": "I4210088809",
+          "name": "University of Hormozgan",
+          "type": "education"
+        },
+        {
+          "id": "I4871159",
+          "name": "University of Mazandaran",
+          "type": "education"
+        },
+        {
+          "id": "I4405272793",
+          "name": "Behbahan Khatam Alanbia University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I67080706",
+          "name": "Alzahra University",
+          "type": "education"
+        },
+        {
+          "id": "I2799282979",
+          "name": "Islamic Azad University, Isfahan",
+          "type": "education"
+        },
+        {
+          "id": "I86958956",
+          "name": "Ferdowsi University of Mashhad",
+          "type": "education"
+        },
+        {
+          "id": "I4210133472",
+          "name": "Zahedan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I235686326",
+          "name": "Kerman University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I115566878",
+          "name": "Shahid Bahonar University of Kerman",
+          "type": "education"
+        },
+        {
+          "id": "I4210134932",
+          "name": "Gonbad Kavous University",
+          "type": "education"
+        },
+        {
+          "id": "I4210103810",
+          "name": "Iran Polymer and Petrochemical Institute",
+          "type": "education",
+          "acronyms": [
+            "IPPI"
+          ]
+        },
+        {
+          "id": "I133529467",
+          "name": "Sharif University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I112312016",
+          "name": "Hamedan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I41832843",
+          "name": "University of Tabriz",
+          "type": "education"
+        },
+        {
+          "id": "I4210128112",
+          "name": "Yasuj University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I33103891",
+          "name": "Ardabil University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I61554058",
+          "name": "Qom University of Medical Science and Health Services",
+          "type": "education"
+        },
+        {
+          "id": "I39268498",
+          "name": "University of Isfahan",
+          "type": "education"
+        },
+        {
+          "id": "I80543232",
+          "name": "K. N. Toosi University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I167694869",
+          "name": "Bu-Ali Sina University",
+          "type": "education"
+        },
+        {
+          "id": "I223669574",
+          "name": "Shahid Sadoughi University of Medical Sciences and Health Services",
+          "type": "education"
+        },
+        {
+          "id": "I181744264",
+          "name": "Kharazmi University",
+          "type": "education"
+        },
+        {
+          "id": "I88085062",
+          "name": "Mazandaran University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I97626857",
+          "name": "University of Birjand",
+          "type": "education"
+        },
+        {
+          "id": "I4403928352",
+          "name": "Institute for Environmental Research",
+          "type": "facility",
+          "acronyms": [
+            "IER"
+          ]
+        },
+        {
+          "id": "I1280764379",
+          "name": "University of Jiroft",
+          "type": "education"
+        },
+        {
+          "id": "I4210139126",
+          "name": "University of Science and Technology of Mazandaran",
+          "type": "education"
+        },
+        {
+          "id": "I99861883",
+          "name": "University of Zanjan",
+          "type": "education"
+        },
+        {
+          "id": "I35510649",
+          "name": "Arak University",
+          "type": "education"
+        },
+        {
+          "id": "I4210161235",
+          "name": "Fasa University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I3122832768",
+          "name": "Kurdistan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4387153077",
+          "name": "Alborz University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4391767979",
+          "name": "Urmia University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I3121641575",
+          "name": "Yasouj University",
+          "type": "education"
+        },
+        {
+          "id": "I84248293",
+          "name": "Babol Noshirvani University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I95990688",
+          "name": "Birjand University of Medical Sciences",
+          "type": "education",
+          "acronyms": [
+            "BUMS"
+          ]
+        },
+        {
+          "id": "I2802500176",
+          "name": "Iranian Research Organization for Science and Technology",
+          "type": "facility",
+          "acronyms": [
+            "IROST"
+          ]
+        },
+        {
+          "id": "I33162209",
+          "name": "Islamic Azad University, Lahijan Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4210110574",
+          "name": "Ministry of Health and Medical Education",
+          "type": "government"
+        },
+        {
+          "id": "I107853901",
+          "name": "Sahand University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I928334797",
+          "name": "Semnan University",
+          "type": "education"
+        },
+        {
+          "id": "I127908078",
+          "name": "Shahrekord University",
+          "type": "education"
+        },
+        {
+          "id": "I105818395",
+          "name": "University of Kashan",
+          "type": "education"
+        },
+        {
+          "id": "I112450260",
+          "name": "Zabol University",
+          "type": "education"
+        },
+        {
+          "id": "I2802694670",
+          "name": "Academic Center for Education, Culture and Research",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4392738095",
+          "name": "Ardakan University",
+          "type": "education"
+        },
+        {
+          "id": "I4403928299",
+          "name": "Center for Solid Waste Research",
+          "type": "facility",
+          "acronyms": [
+            "CSWR"
+          ]
+        },
+        {
+          "id": "I4210113791",
+          "name": "Chemistry and Chemical Engineering Research Center of Iran",
+          "type": "facility"
+        },
+        {
+          "id": "I41775361",
+          "name": "Islamic Azad University Central Tehran Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4210139445",
+          "name": "Khorramshahr University of Marine Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I3017965041",
+          "name": "Medical University of Ilam",
+          "type": "education"
+        },
+        {
+          "id": "I1187138",
+          "name": "Razi University",
+          "type": "education"
+        },
+        {
+          "id": "I119025939",
+          "name": "Shahed University",
+          "type": "education"
+        },
+        {
+          "id": "I3124704065",
+          "name": "University of Kurdistan",
+          "type": "education"
+        },
+        {
+          "id": "I72341708",
+          "name": "University of Mohaghegh Ardabili",
+          "type": "education"
+        },
+        {
+          "id": "I116768543",
+          "name": "Zanjan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210145257",
+          "name": "Agricultural Biotechnology Research Institute of Iran",
+          "type": "facility",
+          "acronyms": [
+            "ABRII"
+          ]
+        },
+        {
+          "id": "I4210096424",
+          "name": "Chabahar Maritime University",
+          "type": "education"
+        },
+        {
+          "id": "I4400600978",
+          "name": "Fasa University",
+          "type": "education"
+        },
+        {
+          "id": "I204331812",
+          "name": "Guilan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210128695",
+          "name": "Hormozgan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210145678",
+          "name": "Institute for Color Science and Technology",
+          "type": "facility"
+        },
+        {
+          "id": "I2800744764",
+          "name": "Islamic Azad University Medical Branch of Tehran",
+          "type": "education"
+        },
+        {
+          "id": "I4403386473",
+          "name": "Islamic Azad University, West Tehran Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4405281540",
+          "name": "Jiroft University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I3121602497",
+          "name": "Lorestan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4405272741",
+          "name": "Neyshabur University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I184896493",
+          "name": "Sari Agricultural Sciences and Natural Resources University",
+          "type": "education"
+        },
+        {
+          "id": "I4210154083",
+          "name": "Semnan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4405259703",
+          "name": "Torbat Jam Faculty of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210116604",
+          "name": "Ilam University",
+          "type": "education"
+        },
+        {
+          "id": "I4210147666",
+          "name": "Islamic Azad University, Ahvaz Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4210159640",
+          "name": "Islamic Azad University, Damghan Branch",
+          "type": "education"
+        },
+        {
+          "id": "I3123046734",
+          "name": "Lorestan University",
+          "type": "education"
+        },
+        {
+          "id": "I64532579",
+          "name": "Qazvin University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I196051555",
+          "name": "Shahid Chamran University of Ahvaz",
+          "type": "education"
+        },
+        {
+          "id": "I143318147",
+          "name": "University of Maragheh",
+          "type": "education"
+        },
+        {
+          "id": "I198873322",
+          "name": "Golestan University",
+          "type": "education"
+        },
+        {
+          "id": "I4210127922",
+          "name": "Golestan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I69425150",
+          "name": "Imam Khomeini International University",
+          "type": "education"
+        },
+        {
+          "id": "I4210161716",
+          "name": "Islamic Azad University Ardabil",
+          "type": "education"
+        },
+        {
+          "id": "I4210110333",
+          "name": "Islamic Azad University Bandar Abbas",
+          "type": "education"
+        },
+        {
+          "id": "I4210149299",
+          "name": "Islamic Azad University Tonekabon",
+          "type": "education"
+        },
+        {
+          "id": "I4210159272",
+          "name": "Islamic Azad University, Yazd",
+          "type": "education"
+        },
+        {
+          "id": "I198876898",
+          "name": "Kashan University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I78323350",
+          "name": "Malek Ashtar University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4405268483",
+          "name": "Research Institute of Petroleum Industry",
+          "type": "government",
+          "acronyms": [
+            "RIPI"
+          ]
+        },
+        {
+          "id": "I4210105474",
+          "name": "Universal Scientific Education and Research Network",
+          "type": "nonprofit",
+          "acronyms": [
+            "USERN"
+          ]
+        },
+        {
+          "id": "I1312987727",
+          "name": "University of Neyshabur",
+          "type": "education"
+        },
+        {
+          "id": "I184468904",
+          "name": "University of Qom",
+          "type": "education"
+        },
+        {
+          "id": "I176861719",
+          "name": "University of Shahrood",
+          "type": "education"
+        },
+        {
+          "id": "I310735636",
+          "name": "Zabol University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4400573309",
+          "name": "Agricultural Sciences and Natural Resources University of Khuzestan",
+          "type": "education"
+        },
+        {
+          "id": "I4210125640",
+          "name": "Amol University of Special Modern Technologies",
+          "type": "education",
+          "acronyms": [
+            "AUSMT"
+          ]
+        },
+        {
+          "id": "I120514687",
+          "name": "Baqiyatallah University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210132591",
+          "name": "Biofuel Research Team",
+          "type": "facility"
+        },
+        {
+          "id": "I4403928201",
+          "name": "Center for Air Pollution Research",
+          "type": "facility",
+          "acronyms": [
+            "CAPR"
+          ]
+        },
+        {
+          "id": "I4403928310",
+          "name": "Center for Water Quality Research",
+          "type": "facility",
+          "acronyms": [
+            "CWQR"
+          ]
+        },
+        {
+          "id": "I64728393",
+          "name": "Farhangian University",
+          "type": "education"
+        },
+        {
+          "id": "I183067279",
+          "name": "Islamic Azad University North Tehran Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4210118335",
+          "name": "Islamic Azad University of Chalous",
+          "type": "education"
+        },
+        {
+          "id": "I91138267",
+          "name": "Islamic Azad University of Shiraz",
+          "type": "education"
+        },
+        {
+          "id": "I4210098966",
+          "name": "Islamic Azad University Rasht Branch",
+          "type": "education"
+        },
+        {
+          "id": "I2801503745",
+          "name": "Islamic Azad University Sanandaj Branch",
+          "type": "education"
+        },
+        {
+          "id": "I136830121",
+          "name": "Islamic Azad University South Tehran Branch",
+          "type": "education"
+        },
+        {
+          "id": "I4210155764",
+          "name": "Islamic Azad University, Dezful Branch",
+          "type": "education"
+        },
+        {
+          "id": "I204588832",
+          "name": "Islamic Azad University, Karaj",
+          "type": "education"
+        },
+        {
+          "id": "I2800262513",
+          "name": "Jahrom University",
+          "type": "education"
+        },
+        {
+          "id": "I4405273411",
+          "name": "Khalkhal University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210137727",
+          "name": "National Institute of Genetic Engineering and Biotechnology",
+          "type": "facility"
+        },
+        {
+          "id": "I55547365",
+          "name": "Payame Noor University",
+          "type": "education",
+          "acronyms": [
+            "PNU"
+          ]
+        },
+        {
+          "id": "I170350485",
+          "name": "Shahrekord University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210089766",
+          "name": "Technical and Vocational University",
+          "type": "education",
+          "acronyms": [
+            "TVU"
+          ]
+        },
+        {
+          "id": "I1300409581",
+          "name": "University of Bonab",
+          "type": "education"
+        }
+      ]
+    },
+    "iraq": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I171256487",
+          "name": "University of Technology - Iraq",
+          "type": "education"
+        },
+        {
+          "id": "I135120706",
+          "name": "University of Baghdad",
+          "type": "education"
+        },
+        {
+          "id": "I12150220",
+          "name": "University of Mosul",
+          "type": "education"
+        },
+        {
+          "id": "I126633494",
+          "name": "University of Basrah",
+          "type": "education"
+        },
+        {
+          "id": "I4405259362",
+          "name": "Islamic University of Najaf",
+          "type": "education"
+        },
+        {
+          "id": "I64952554",
+          "name": "University of Sulaimani",
+          "type": "education"
+        },
+        {
+          "id": "I4387154453",
+          "name": "Al-Ayen Iraqi University",
+          "type": "education",
+          "acronyms": [
+            "AUIQ"
+          ]
+        },
+        {
+          "id": "I27768575",
+          "name": "University of Anbar",
+          "type": "education"
+        },
+        {
+          "id": "I47229656",
+          "name": "University of Kufa",
+          "type": "education"
+        },
+        {
+          "id": "I15873915",
+          "name": "Mustansiriyah University",
+          "type": "education"
+        },
+        {
+          "id": "I4210126504",
+          "name": "University of Al-Qadisiyah",
+          "type": "education"
+        },
+        {
+          "id": "I3132684365",
+          "name": "University of Halabja",
+          "type": "education"
+        },
+        {
+          "id": "I4210142005",
+          "name": "University of Kerbala",
+          "type": "education"
+        },
+        {
+          "id": "I56409017",
+          "name": "Nahrain University",
+          "type": "education"
+        },
+        {
+          "id": "I36162470",
+          "name": "University of Zakho",
+          "type": "education"
+        },
+        {
+          "id": "I4400573189",
+          "name": "Al-Mustaqbal University",
+          "type": "education"
+        },
+        {
+          "id": "I166455938",
+          "name": "University of Babylon",
+          "type": "education"
+        },
+        {
+          "id": "I4210115078",
+          "name": "Middle Technical University",
+          "type": "education",
+          "acronyms": [
+            "MTU"
+          ]
+        },
+        {
+          "id": "I78277041",
+          "name": "University of Diyala",
+          "type": "education"
+        },
+        {
+          "id": "I501048437",
+          "name": "Al-Muthanna University",
+          "type": "education"
+        },
+        {
+          "id": "I4405260009",
+          "name": "Scientific Research Commission",
+          "type": "government"
+        },
+        {
+          "id": "I32706565",
+          "name": "Soran University",
+          "type": "education"
+        },
+        {
+          "id": "I4405256416",
+          "name": "Al-Qasim Green University",
+          "type": "education"
+        },
+        {
+          "id": "I3131779051",
+          "name": "Iraqi University",
+          "type": "education"
+        },
+        {
+          "id": "I4405257924",
+          "name": "Ministry of Education",
+          "type": "government"
+        },
+        {
+          "id": "I4210155527",
+          "name": "Al-Furat Al-Awsat Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I4210143651",
+          "name": "Northern Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I908820301",
+          "name": "Tishk International University",
+          "type": "education"
+        },
+        {
+          "id": "I6033180",
+          "name": "University of Duhok",
+          "type": "education"
+        },
+        {
+          "id": "I2917686045",
+          "name": "University of Fallujah",
+          "type": "education"
+        },
+        {
+          "id": "I102254642",
+          "name": "University of Kirkuk",
+          "type": "education"
+        },
+        {
+          "id": "I4210128808",
+          "name": "University of Samarra",
+          "type": "education"
+        },
+        {
+          "id": "I4392738253",
+          "name": "Charmo University",
+          "type": "education"
+        },
+        {
+          "id": "I4388482718",
+          "name": "Cihan University Sulaimaniya",
+          "type": "education"
+        },
+        {
+          "id": "I4405253865",
+          "name": "Erbil Polytechnic University",
+          "type": "education"
+        },
+        {
+          "id": "I2802007472",
+          "name": "Kurdistan Regional Government",
+          "type": "government"
+        },
+        {
+          "id": "I4210128557",
+          "name": "Ministry of Higher Education and Scientific Research",
+          "type": "government"
+        },
+        {
+          "id": "I4387153056",
+          "name": "University of Garmian",
+          "type": "education"
+        },
+        {
+          "id": "I35906937",
+          "name": "University of Misan",
+          "type": "education"
+        },
+        {
+          "id": "I4405254421",
+          "name": "National University of Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I3133014862",
+          "name": "Sulaimani Polytechnic University",
+          "type": "education"
+        },
+        {
+          "id": "I202735123",
+          "name": "Thi Qar University",
+          "type": "education"
+        },
+        {
+          "id": "I3132703562",
+          "name": "University of Raparin",
+          "type": "education"
+        },
+        {
+          "id": "I72539421",
+          "name": "University of Tikrit",
+          "type": "education"
+        },
+        {
+          "id": "I4392021143",
+          "name": "University of Warith Al-Anbiyaa",
+          "type": "education"
+        },
+        {
+          "id": "I39498419",
+          "name": "University of Wasit",
+          "type": "education"
+        },
+        {
+          "id": "I4401200352",
+          "name": "Al-Farahidi University",
+          "type": "education"
+        },
+        {
+          "id": "I4210124331",
+          "name": "Duhok Polytechnic University",
+          "type": "education"
+        },
+        {
+          "id": "I4896460",
+          "name": "Koya University",
+          "type": "education"
+        },
+        {
+          "id": "I4210146391",
+          "name": "Nawroz University",
+          "type": "education"
+        },
+        {
+          "id": "I46208956",
+          "name": "Salahaddin University-Erbil",
+          "type": "education"
+        },
+        {
+          "id": "I4405264678",
+          "name": "University of Al-Ameed",
+          "type": "education"
+        },
+        {
+          "id": "I3131981612",
+          "name": "Al Mansour University College",
+          "type": "education"
+        },
+        {
+          "id": "I4405254227",
+          "name": "Al-Esraa University",
+          "type": "education"
+        },
+        {
+          "id": "I4210090457",
+          "name": "Al-Nisour University",
+          "type": "education"
+        },
+        {
+          "id": "I1337553409",
+          "name": "American University of Iraq Sulaimani",
+          "type": "education"
+        },
+        {
+          "id": "I4401041618",
+          "name": "Imam Ja’afar Al-Sadiq University",
+          "type": "education"
+        },
+        {
+          "id": "I2801278263",
+          "name": "Komar University of Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4387156470",
+          "name": "Mazaya University College",
+          "type": "education"
+        },
+        {
+          "id": "I4210145266",
+          "name": "Southern Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I2800838116",
+          "name": "University of Al Maarif",
+          "type": "education"
+        }
+      ]
+    },
+    "ireland": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I100930933",
+          "name": "University College Dublin",
+          "type": "education",
+          "acronyms": [
+            "UCD"
+          ]
+        },
+        {
+          "id": "I205274468",
+          "name": "Trinity College Dublin",
+          "type": "education"
+        },
+        {
+          "id": "I27577105",
+          "name": "University College Cork",
+          "type": "education",
+          "acronyms": [
+            "UCC"
+          ]
+        },
+        {
+          "id": "I188760350",
+          "name": "Ollscoil na Gaillimhe – University of Galway",
+          "type": "education"
+        },
+        {
+          "id": "I63871047",
+          "name": "Galway-Mayo Institute of Technology",
+          "type": "education",
+          "acronyms": [
+            "GMIT"
+          ]
+        },
+        {
+          "id": "I42934936",
+          "name": "Dublin City University",
+          "type": "education"
+        },
+        {
+          "id": "I4210112033",
+          "name": "Advanced Materials and BioEngineering Research",
+          "type": "facility",
+          "acronyms": [
+            "AMBER"
+          ]
+        },
+        {
+          "id": "I4387152698",
+          "name": "Atlantic Technological University",
+          "type": "education",
+          "acronyms": [
+            "ATU"
+          ]
+        },
+        {
+          "id": "I4387152804",
+          "name": "Technological University of the Shannon: Midlands Midwest",
+          "type": "education",
+          "acronyms": [
+            "TUS"
+          ]
+        },
+        {
+          "id": "I4210144925",
+          "name": "Technological University Dublin",
+          "type": "education"
+        },
+        {
+          "id": "I230495080",
+          "name": "University of Limerick",
+          "type": "education"
+        },
+        {
+          "id": "I4210155205",
+          "name": "Marine Institute",
+          "type": "government",
+          "acronyms": [
+            "MI"
+          ]
+        },
+        {
+          "id": "I151939572",
+          "name": "Athlone Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4405272103",
+          "name": "SFI Research Centre for Energy, Climate and Marine",
+          "type": "facility"
+        },
+        {
+          "id": "I181231927",
+          "name": "National University of Ireland",
+          "type": "education"
+        },
+        {
+          "id": "I141766778",
+          "name": "Teagasc - The Irish Agriculture and Food Development Authority",
+          "type": "facility"
+        },
+        {
+          "id": "I4405290992",
+          "name": "Ashtown Food Research Centre",
+          "type": "facility"
+        },
+        {
+          "id": "I4405287929",
+          "name": "Moorepark Food Research Centre",
+          "type": "facility"
+        },
+        {
+          "id": "I4387156359",
+          "name": "South East Technological University",
+          "type": "education",
+          "acronyms": [
+            "SETU"
+          ]
+        },
+        {
+          "id": "I4210100923",
+          "name": "Munster Technological University",
+          "type": "facility"
+        },
+        {
+          "id": "I94876832",
+          "name": "Dundalk Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I142762351",
+          "name": "Royal College of Surgeons in Ireland",
+          "type": "education"
+        },
+        {
+          "id": "I4210123295",
+          "name": "I-Form Advanced Manufacturing Research Centre",
+          "type": "facility"
+        },
+        {
+          "id": "I70277191",
+          "name": "Institute of Technology Carlow",
+          "type": "government"
+        },
+        {
+          "id": "I168346926",
+          "name": "Science Foundation Ireland",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4405269133",
+          "name": "Synthesis and Solid State Pharmaceutical Centre",
+          "type": "facility"
+        },
+        {
+          "id": "I55513165",
+          "name": "Tyndall National Institute",
+          "type": "facility"
+        },
+        {
+          "id": "I4387154713",
+          "name": "Cork Institute of Technology",
+          "type": "facility"
+        },
+        {
+          "id": "I4210120019",
+          "name": "Department of Housing, Local Government and Heritage",
+          "type": "government"
+        },
+        {
+          "id": "I4387153685",
+          "name": "Dublin Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I82288201",
+          "name": "Institute of Technology Sligo",
+          "type": "education"
+        },
+        {
+          "id": "I157286207",
+          "name": "National University of Ireland, Maynooth",
+          "type": "education"
+        },
+        {
+          "id": "I4396570649",
+          "name": "Research Ireland Centre for Applied Geosciences",
+          "type": "facility"
+        },
+        {
+          "id": "I4210095504",
+          "name": "Shannon Applied Biotechnology Centre",
+          "type": "facility"
+        }
+      ]
+    },
+    "israel": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I174306211",
+          "name": "Technion – Israel Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I91203450",
+          "name": "University of Haifa",
+          "type": "education"
+        },
+        {
+          "id": "I124227911",
+          "name": "Ben-Gurion University of the Negev",
+          "type": "education"
+        },
+        {
+          "id": "I16391192",
+          "name": "Tel Aviv University",
+          "type": "education"
+        },
+        {
+          "id": "I197251160",
+          "name": "Hebrew University of Jerusalem",
+          "type": "education"
+        },
+        {
+          "id": "I53964585",
+          "name": "Weizmann Institute of Science",
+          "type": "education"
+        },
+        {
+          "id": "I4210154993",
+          "name": "Israel Oceanographic and Limnological Research",
+          "type": "facility"
+        },
+        {
+          "id": "I376102",
+          "name": "Agricultural Research Organization",
+          "type": "government",
+          "acronyms": [
+            "ARO"
+          ]
+        },
+        {
+          "id": "I13955877",
+          "name": "Bar-Ilan University",
+          "type": "education"
+        },
+        {
+          "id": "I52170813",
+          "name": "Ariel University",
+          "type": "education"
+        },
+        {
+          "id": "I2802112877",
+          "name": "Ruppin Academic Center",
+          "type": "education"
+        },
+        {
+          "id": "I231622532",
+          "name": "Braude College of Engineering Karmiel",
+          "type": "education"
+        },
+        {
+          "id": "I4210102368",
+          "name": "Interuniversity Institute for Marine Sciences in Eilat",
+          "type": "education"
+        },
+        {
+          "id": "I192238737",
+          "name": "Jerusalem College of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4210108418",
+          "name": "Ministry of Environmental Protection",
+          "type": "government"
+        }
+      ]
+    },
+    "italy": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210155236",
+          "name": "National Research Council",
+          "type": "nonprofit",
+          "acronyms": [
+            "CNR"
+          ]
+        },
+        {
+          "id": "I71267560",
+          "name": "University of Naples Federico II",
+          "type": "education"
+        },
+        {
+          "id": "I861853513",
+          "name": "Sapienza University of Rome",
+          "type": "education"
+        },
+        {
+          "id": "I9360294",
+          "name": "University of Bologna",
+          "type": "education",
+          "acronyms": [
+            "BO"
+          ]
+        },
+        {
+          "id": "I900890020",
+          "name": "University of Palermo",
+          "type": "education",
+          "acronyms": [
+            "UNIPA"
+          ]
+        },
+        {
+          "id": "I2802779139",
+          "name": "Stazione Zoologica Anton Dohrn",
+          "type": "facility",
+          "acronyms": [
+            "SZN"
+          ]
+        },
+        {
+          "id": "I112862951",
+          "name": "University of Messina",
+          "type": "education"
+        },
+        {
+          "id": "I108290504",
+          "name": "University of Pisa",
+          "type": "education"
+        },
+        {
+          "id": "I102064193",
+          "name": "University of Siena",
+          "type": "education"
+        },
+        {
+          "id": "I45084792",
+          "name": "University of Florence",
+          "type": "education"
+        },
+        {
+          "id": "I4210116113",
+          "name": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
+          "type": "government",
+          "acronyms": [
+            "ISPRA"
+          ]
+        },
+        {
+          "id": "I189158943",
+          "name": "University of Milan",
+          "type": "education"
+        },
+        {
+          "id": "I138689650",
+          "name": "University of Padua",
+          "type": "education"
+        },
+        {
+          "id": "I4210155898",
+          "name": "National Interuniversity Consortium of Materials Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "INSTM"
+          ]
+        },
+        {
+          "id": "I93860229",
+          "name": "Politecnico di Milano",
+          "type": "education",
+          "acronyms": [
+            "POLIMI"
+          ]
+        },
+        {
+          "id": "I122534668",
+          "name": "Marche Polytechnic University",
+          "type": "education",
+          "acronyms": [
+            "UNIVPM"
+          ]
+        },
+        {
+          "id": "I177477856",
+          "name": "Politecnico di Torino",
+          "type": "education",
+          "acronyms": [
+            "POLITO"
+          ]
+        },
+        {
+          "id": "I55143463",
+          "name": "University of Turin",
+          "type": "education"
+        },
+        {
+          "id": "I119003972",
+          "name": "Roma Tre University",
+          "type": "education"
+        },
+        {
+          "id": "I83816512",
+          "name": "University of Genoa",
+          "type": "education",
+          "acronyms": [
+            "UNIGE"
+          ]
+        },
+        {
+          "id": "I131729948",
+          "name": "University of Salerno",
+          "type": "education"
+        },
+        {
+          "id": "I4210114340",
+          "name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+          "type": "facility"
+        },
+        {
+          "id": "I5561750",
+          "name": "University of Bari Aldo Moro",
+          "type": "education"
+        },
+        {
+          "id": "I39063666",
+          "name": "University of Catania",
+          "type": "education"
+        },
+        {
+          "id": "I4210161588",
+          "name": "Institute of Polymers, Composites and Biomaterials",
+          "type": "facility"
+        },
+        {
+          "id": "I4210118689",
+          "name": "Joint Research Centre",
+          "type": "government",
+          "acronyms": [
+            "JRC"
+          ]
+        },
+        {
+          "id": "I66752286",
+          "name": "University of Milano-Bicocca",
+          "type": "education"
+        },
+        {
+          "id": "I197809005",
+          "name": "University of Campania \"Luigi Vanvitelli\"",
+          "type": "education"
+        },
+        {
+          "id": "I183638586",
+          "name": "Parthenope University of Naples",
+          "type": "education"
+        },
+        {
+          "id": "I122346577",
+          "name": "University of Modena and Reggio Emilia",
+          "type": "education",
+          "acronyms": [
+            "UNIMORE"
+          ]
+        },
+        {
+          "id": "I4210118596",
+          "name": "Water Research Institute",
+          "type": "facility",
+          "acronyms": [
+            "IRSA"
+          ]
+        },
+        {
+          "id": "I110120368",
+          "name": "National Agency for New Technologies, Energy and Sustainable Economic Development",
+          "type": "government"
+        },
+        {
+          "id": "I142444530",
+          "name": "University of Trieste",
+          "type": "education"
+        },
+        {
+          "id": "I116067653",
+          "name": "University of Rome Tor Vergata",
+          "type": "education"
+        },
+        {
+          "id": "I149461666",
+          "name": "Ca' Foscari University of Venice",
+          "type": "education"
+        },
+        {
+          "id": "I142910587",
+          "name": "University of Salento",
+          "type": "education"
+        },
+        {
+          "id": "I138938424",
+          "name": "Università degli Studi della Tuscia",
+          "type": "education"
+        },
+        {
+          "id": "I201324441",
+          "name": "University of Ferrara",
+          "type": "education"
+        },
+        {
+          "id": "I115752224",
+          "name": "University of Insubria",
+          "type": "education"
+        },
+        {
+          "id": "I124601658",
+          "name": "University of Parma",
+          "type": "education"
+        },
+        {
+          "id": "I4210164369",
+          "name": "National Institute of Oceanography and Applied Geophysics",
+          "type": "facility",
+          "acronyms": [
+            "OGS"
+          ]
+        },
+        {
+          "id": "I172446870",
+          "name": "University of Cagliari",
+          "type": "education"
+        },
+        {
+          "id": "I27483092",
+          "name": "University of Perugia",
+          "type": "education",
+          "acronyms": [
+            "UNIPG"
+          ]
+        },
+        {
+          "id": "I193223587",
+          "name": "University of Trento",
+          "type": "education"
+        },
+        {
+          "id": "I30771326",
+          "name": "Italian Institute of Technology",
+          "type": "facility"
+        },
+        {
+          "id": "I25217355",
+          "name": "University of Pavia",
+          "type": "education"
+        },
+        {
+          "id": "I4210098328",
+          "name": "Consorzio Interuniversitario per lo Sviluppo dei Sistemi a Grande Interfase",
+          "type": "facility",
+          "acronyms": [
+            "CSGI"
+          ]
+        },
+        {
+          "id": "I129627893",
+          "name": "University of Molise",
+          "type": "education"
+        },
+        {
+          "id": "I4405257554",
+          "name": "Istituto di Scienze Polari",
+          "type": "nonprofit",
+          "acronyms": [
+            "ISP"
+          ]
+        },
+        {
+          "id": "I103320735",
+          "name": "Università Cattolica del Sacro Cuore",
+          "type": "education"
+        },
+        {
+          "id": "I4210166196",
+          "name": "Istituto Zooprofilattico Sperimentale del Piemonte Liguria e Valle d'Aosta",
+          "type": "government"
+        },
+        {
+          "id": "I79940851",
+          "name": "University of Brescia",
+          "type": "education"
+        },
+        {
+          "id": "I45204951",
+          "name": "University of Calabria",
+          "type": "education"
+        },
+        {
+          "id": "I59725666",
+          "name": "University of Reggio Calabria",
+          "type": "education"
+        },
+        {
+          "id": "I112859197",
+          "name": "Università di Camerino",
+          "type": "education"
+        },
+        {
+          "id": "I4387154131",
+          "name": "ENEA Casaccia Research Centre",
+          "type": "government"
+        },
+        {
+          "id": "I27897274",
+          "name": "Istituto Superiore di Sanità",
+          "type": "government",
+          "acronyms": [
+            "ISS"
+          ]
+        },
+        {
+          "id": "I68618741",
+          "name": "Polytechnic University of Bari",
+          "type": "education"
+        },
+        {
+          "id": "I171543936",
+          "name": "Free University of Bozen-Bolzano",
+          "type": "education"
+        },
+        {
+          "id": "I20272500",
+          "name": "University of Basilicata",
+          "type": "education"
+        },
+        {
+          "id": "I39387349",
+          "name": "University of Chieti-Pescara",
+          "type": "education"
+        },
+        {
+          "id": "I26415053",
+          "name": "University of L'Aquila",
+          "type": "education"
+        },
+        {
+          "id": "I4210111827",
+          "name": "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I106296451",
+          "name": "University of Foggia",
+          "type": "education"
+        },
+        {
+          "id": "I4210125105",
+          "name": "Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria",
+          "type": "government",
+          "acronyms": [
+            "CREA"
+          ]
+        },
+        {
+          "id": "I29078338",
+          "name": "Istituto Nazionale di Geofisica e Vulcanologia",
+          "type": "facility",
+          "acronyms": [
+            "INGV"
+          ]
+        },
+        {
+          "id": "I4210099501",
+          "name": "International Atomic Energy Agency",
+          "type": "government",
+          "acronyms": [
+            "IAEA"
+          ]
+        },
+        {
+          "id": "I4210091512",
+          "name": "Institute of Applied Science and Intelligent Systems",
+          "type": "facility"
+        },
+        {
+          "id": "I246010334",
+          "name": "Università degli Studi di Enna Kore",
+          "type": "education"
+        },
+        {
+          "id": "I159650629",
+          "name": "University of Sassari",
+          "type": "education"
+        },
+        {
+          "id": "I129043915",
+          "name": "University of Udine",
+          "type": "education"
+        },
+        {
+          "id": "I2800920820",
+          "name": "Istituto Universitario di Studi Superiori di Pavia",
+          "type": "education"
+        },
+        {
+          "id": "I124326101",
+          "name": "University of Teramo",
+          "type": "education"
+        },
+        {
+          "id": "I4405253368",
+          "name": "Consiglio Nazionale delle Ricerche - Istituto di Ricerca sugli Ecosistemi Terrestri",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210154694",
+          "name": "Institute for Chemical and Physical Processes",
+          "type": "facility"
+        },
+        {
+          "id": "I155125353",
+          "name": "Università Campus Bio-Medico",
+          "type": "education"
+        },
+        {
+          "id": "I123338534",
+          "name": "Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+          "type": "education"
+        },
+        {
+          "id": "I1320745970",
+          "name": "Food and Agriculture Organization of the United Nations",
+          "type": "government",
+          "acronyms": [
+            "FAO"
+          ]
+        },
+        {
+          "id": "I119439378",
+          "name": "University of Verona",
+          "type": "education"
+        },
+        {
+          "id": "I4210115073",
+          "name": "Institute for the Chemistry of OrganoMetallic Compounds",
+          "type": "facility"
+        },
+        {
+          "id": "I4210088381",
+          "name": "Institute for Coastal Marine Environment",
+          "type": "facility"
+        },
+        {
+          "id": "I4210136559",
+          "name": "Istituto Nazionale di Ricerca Metrologica",
+          "type": "facility"
+        },
+        {
+          "id": "I16337185",
+          "name": "University of Sannio",
+          "type": "education"
+        },
+        {
+          "id": "I4210144814",
+          "name": "Istituto Zooprofilattico Sperimentale dell'Abruzzo e del Molise G. Caporale",
+          "type": "facility"
+        },
+        {
+          "id": "I4210095444",
+          "name": "Saint Camillus International University of Health and Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4399598443",
+          "name": "Institute of Intelligent Industrial Systems and Technologies for Advanced Manufacturing",
+          "type": "facility"
+        },
+        {
+          "id": "I162290304",
+          "name": "Scuola Superiore Sant'Anna",
+          "type": "education"
+        },
+        {
+          "id": "I190397597",
+          "name": "University of Urbino",
+          "type": "education"
+        },
+        {
+          "id": "I2802561039",
+          "name": "Elettra-Sincrotrone Trieste S.C.p.A.",
+          "type": "facility"
+        },
+        {
+          "id": "I4387156168",
+          "name": "Institute for Agricultural and Forest Systems in the Mediterranean",
+          "type": "government"
+        },
+        {
+          "id": "I4210158892",
+          "name": "Institute of Atmospheric Pollution Research",
+          "type": "facility",
+          "acronyms": [
+            "IIA"
+          ]
+        },
+        {
+          "id": "I4210096172",
+          "name": "Institute of Environmental Geology and Geoengineering",
+          "type": "facility"
+        },
+        {
+          "id": "I4210106076",
+          "name": "Istituto di Fisiologia Clinica",
+          "type": "facility"
+        },
+        {
+          "id": "I4210090796",
+          "name": "Istituto Zooprofilattico Sperimentale Della Sicilia",
+          "type": "facility"
+        },
+        {
+          "id": "I4210161349",
+          "name": "Istituto Zooprofilattico Sperimentale del Mezzogiorno",
+          "type": "facility"
+        },
+        {
+          "id": "I4405261809",
+          "name": "Istituto per la BioEconomia",
+          "type": "facility"
+        },
+        {
+          "id": "I4210150891",
+          "name": "Istituto Zooprofilattico Sperimentale delle Regioni Lazio e Toscana",
+          "type": "facility"
+        },
+        {
+          "id": "I36443711",
+          "name": "Magna Graecia University",
+          "type": "education"
+        },
+        {
+          "id": "I1310212576",
+          "name": "European Food Safety Authority",
+          "type": "government",
+          "acronyms": [
+            "EFSA"
+          ]
+        },
+        {
+          "id": "I4210165120",
+          "name": "Institute for Microelectronics and Microsystems",
+          "type": "facility",
+          "acronyms": [
+            "IMM"
+          ]
+        },
+        {
+          "id": "I19630809",
+          "name": "Mario Negri Institute for Pharmacological Research",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210164317",
+          "name": "Institute on Membrane Technology",
+          "type": "facility"
+        },
+        {
+          "id": "I4210091015",
+          "name": "Istituto di Nanotecnologia",
+          "type": "facility"
+        },
+        {
+          "id": "I42775652",
+          "name": "Link Campus University",
+          "type": "education"
+        },
+        {
+          "id": "I4210166808",
+          "name": "Institute of Crystallography",
+          "type": "facility"
+        },
+        {
+          "id": "I4210119350",
+          "name": "Istituto Nazionale per l'Assicurazione Contro gli Infortuni sul Lavoro",
+          "type": "facility"
+        },
+        {
+          "id": "I11039511",
+          "name": "University of Bergamo",
+          "type": "education"
+        },
+        {
+          "id": "I4210108930",
+          "name": "CIMA Research Foundation",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4387154317",
+          "name": "ENEA Portici Research Centre",
+          "type": "government"
+        },
+        {
+          "id": "I4210096500",
+          "name": "Institute of Atmospheric Sciences and Climate",
+          "type": "facility"
+        },
+        {
+          "id": "I4210099513",
+          "name": "Institute of Geosciences and Earth Resources",
+          "type": "facility"
+        },
+        {
+          "id": "I4403928382",
+          "name": "Istituto di Scienze e Tecnologie Chimiche \"Giulio Natta\"",
+          "type": "facility"
+        },
+        {
+          "id": "I4210130841",
+          "name": "Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche",
+          "type": "facility"
+        },
+        {
+          "id": "I292310028",
+          "name": "San Raffaele University of Rome",
+          "type": "education"
+        },
+        {
+          "id": "I200418177",
+          "name": "Tethys Research Institute",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210108634",
+          "name": "Institute of Biosciences and Bioresources",
+          "type": "facility",
+          "acronyms": [
+            "IBBR"
+          ]
+        },
+        {
+          "id": "I4210131270",
+          "name": "Institute of Sciences of Food Production",
+          "type": "facility"
+        },
+        {
+          "id": "I4210092323",
+          "name": "Nello Carrara Institute of Applied Physics",
+          "type": "facility"
+        },
+        {
+          "id": "I167322064",
+          "name": "Università degli Studi eCampus",
+          "type": "education"
+        },
+        {
+          "id": "I4405253462",
+          "name": "Agenzia Regionale per la Prevenzione e la Protezione dell'Ambiente Puglia",
+          "type": "facility"
+        },
+        {
+          "id": "I4210117916",
+          "name": "Agenzia Regionale Prevenzione e Ambiente della Regione Emilia-Romagna",
+          "type": "government"
+        },
+        {
+          "id": "I4210125463",
+          "name": "Consorzio per il Centro Interuniversitario di Biologia Marina ed Ecologia Applicata G. Bacci",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210117864",
+          "name": "European Center for Nanostructured Polymers",
+          "type": "nonprofit",
+          "acronyms": [
+            "ECNP"
+          ]
+        },
+        {
+          "id": "I4210139381",
+          "name": "Fondazione Centro Marino Internazionale",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210122945",
+          "name": "Institute of Organic Synthesis and Photoreactivity",
+          "type": "facility"
+        },
+        {
+          "id": "I160013858",
+          "name": "Istituto Nazionale di Fisica Nucleare",
+          "type": "government"
+        },
+        {
+          "id": "I4210142660",
+          "name": "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali di Frascati",
+          "type": "facility"
+        },
+        {
+          "id": "I4210137156",
+          "name": "Istituto Zooprofilattico Sperimentale della Sardegna",
+          "type": "facility"
+        },
+        {
+          "id": "I4210125310",
+          "name": "Pegaso University",
+          "type": "education"
+        },
+        {
+          "id": "I31762744",
+          "name": "University of Gastronomic Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I11986463",
+          "name": "Università Iuav di Venezia",
+          "type": "education"
+        },
+        {
+          "id": "I2801626668",
+          "name": "AREA Science Park",
+          "type": "facility"
+        },
+        {
+          "id": "I4210150908",
+          "name": "Center for Sustainable Future Technologies",
+          "type": "facility"
+        },
+        {
+          "id": "I4387154753",
+          "name": "INGV Sezione di Bologna",
+          "type": "facility"
+        },
+        {
+          "id": "I4387152783",
+          "name": "Institute for Biological Systems",
+          "type": "government",
+          "acronyms": [
+            "ISB"
+          ]
+        },
+        {
+          "id": "I4210108546",
+          "name": "Institute for Macromolecular Studies",
+          "type": "facility"
+        },
+        {
+          "id": "I4210108183",
+          "name": "Institute of Science, Technology and Sustainability for Ceramics",
+          "type": "facility"
+        },
+        {
+          "id": "I4210134310",
+          "name": "Istituto di Fotonica e Nanotecnologie",
+          "type": "facility"
+        },
+        {
+          "id": "I4210162772",
+          "name": "Istituto Euro Mediterraneo di Scienza e Tecnologia",
+          "type": "education"
+        },
+        {
+          "id": "I4210095193",
+          "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Lecce",
+          "type": "facility"
+        },
+        {
+          "id": "I56441308",
+          "name": "Libera Università Internazionale degli Studi Sociali Guido Carli",
+          "type": "education"
+        },
+        {
+          "id": "I4210120496",
+          "name": "National Institute of Optics",
+          "type": "facility"
+        },
+        {
+          "id": "I4210124295",
+          "name": "University Niccolò Cusano",
+          "type": "education"
+        },
+        {
+          "id": "I4210132340",
+          "name": "Agenzia Regionale per la Protezione dell'ambiente ligure",
+          "type": "government",
+          "acronyms": [
+            "ARPAL"
+          ]
+        },
+        {
+          "id": "I4210110429",
+          "name": "Azienda Sanitaria Locale Viterbo",
+          "type": "government"
+        },
+        {
+          "id": "I4210144939",
+          "name": "Consorzio Interuniversitario Risonanze Magnetiche di Metallo Proteine",
+          "type": "education"
+        },
+        {
+          "id": "I4387155993",
+          "name": "INGV Sezione di Roma 2",
+          "type": "facility"
+        },
+        {
+          "id": "I4210096308",
+          "name": "Institute of Materials for Electronics and Magnetism",
+          "type": "facility"
+        },
+        {
+          "id": "I4210097224",
+          "name": "Institute of Nanostructured Materials",
+          "type": "facility"
+        },
+        {
+          "id": "I4405256913",
+          "name": "Laboratorio di Monitoraggio e Modellistica Ambientale per lo sviluppo sostenibile",
+          "type": "facility"
+        },
+        {
+          "id": "I154387261",
+          "name": "Vita-Salute San Raffaele University",
+          "type": "education"
+        },
+        {
+          "id": "I4210103238",
+          "name": "WWF Italia",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4405254607",
+          "name": "Agenzia Regionale per la Protezione dell'Ambiente della Calabria",
+          "type": "facility"
+        },
+        {
+          "id": "I4396570645",
+          "name": "Azienda Socio Sanitaria Territoriale Bergamo Est",
+          "type": "government"
+        },
+        {
+          "id": "I4387154227",
+          "name": "ENEA Brindisi Research Centre",
+          "type": "government"
+        },
+        {
+          "id": "I2277624104",
+          "name": "Fondazione Bruno Kessler",
+          "type": "facility"
+        },
+        {
+          "id": "I4387152104",
+          "name": "INGV Sezione Irpinia",
+          "type": "facility"
+        },
+        {
+          "id": "I4210130743",
+          "name": "Institute for Biomedical Research and Innovation",
+          "type": "facility"
+        },
+        {
+          "id": "I4210114374",
+          "name": "Institute of Structure of Matter",
+          "type": "facility"
+        },
+        {
+          "id": "I4210091292",
+          "name": "Istituto di Biologia e Biotecnologia Agraria",
+          "type": "facility"
+        },
+        {
+          "id": "I4210133672",
+          "name": "Istituto di Farmacologia Traslazionale",
+          "type": "facility"
+        },
+        {
+          "id": "I4210149499",
+          "name": "Istituto di Ricerche Chimiche e Biochimiche G. Ronzoni",
+          "type": "education"
+        },
+        {
+          "id": "I4405290676",
+          "name": "Istituto di Scienze e Tecnologie per l'Energia e la Mobilità Sostenibili",
+          "type": "facility"
+        },
+        {
+          "id": "I4210163054",
+          "name": "Istituto di Studi sul Mediterraneo (CNR - ISMed)",
+          "type": "facility"
+        },
+        {
+          "id": "I4210101608",
+          "name": "Istituto Officina dei Materiali",
+          "type": "facility"
+        },
+        {
+          "id": "I4210144761",
+          "name": "Istituto Zooprofilattico Sperimentale della Puglia e della Basilicata",
+          "type": "facility"
+        },
+        {
+          "id": "I4210109975",
+          "name": "Provincia Autonoma di Trento",
+          "type": "government"
+        },
+        {
+          "id": "I12323705",
+          "name": "The Abdus Salam International Centre for Theoretical Physics (ICTP)",
+          "type": "facility"
+        },
+        {
+          "id": "I186995768",
+          "name": "Università degli studi di Cassino e del Lazio Meridionale",
+          "type": "education"
+        },
+        {
+          "id": "I4405253499",
+          "name": "Agenzia Regionale per la Protezione dell'Ambiente Sicilia",
+          "type": "facility"
+        },
+        {
+          "id": "I4210111210",
+          "name": "Construction Technologies Institute",
+          "type": "facility"
+        },
+        {
+          "id": "I4387155088",
+          "name": "ENEA Trisaia Research Centre",
+          "type": "government"
+        },
+        {
+          "id": "I210167222",
+          "name": "Foro Italico University of Rome",
+          "type": "education"
+        },
+        {
+          "id": "I3005160176",
+          "name": "Institute for High Performance Computing and Networking",
+          "type": "facility",
+          "acronyms": [
+            "ICAR"
+          ]
+        },
+        {
+          "id": "I4210136297",
+          "name": "Institute for International Legal Studies",
+          "type": "facility"
+        },
+        {
+          "id": "I4210089156",
+          "name": "Institute for Sustainable Plant Protection",
+          "type": "facility",
+          "acronyms": [
+            "IPSP"
+          ]
+        },
+        {
+          "id": "I4210137074",
+          "name": "Institute of Biostructure and Bioimaging",
+          "type": "facility"
+        },
+        {
+          "id": "I4210109673",
+          "name": "Institute of Condensed Matter Chemistry and Technologies for Energy",
+          "type": "facility"
+        },
+        {
+          "id": "I4210113975",
+          "name": "Institute of Ecosystem Study",
+          "type": "facility"
+        },
+        {
+          "id": "I4210133906",
+          "name": "Institute of Marine Engineering",
+          "type": "education",
+          "acronyms": [
+            "INM"
+          ]
+        },
+        {
+          "id": "I4210095629",
+          "name": "Institute of Molecular Bioimaging and Physiology",
+          "type": "facility",
+          "acronyms": [
+            "IBFM"
+          ]
+        },
+        {
+          "id": "I4210147106",
+          "name": "Istituto di Chimica Biomolecolare",
+          "type": "facility"
+        },
+        {
+          "id": "I128649747",
+          "name": "Libera Università Maria SS. Assunta",
+          "type": "education"
+        },
+        {
+          "id": "I4210117642",
+          "name": "Ministry of the Environment and Protection of Land and Sea",
+          "type": "government"
+        },
+        {
+          "id": "I157210198",
+          "name": "Scuola Normale Superiore",
+          "type": "education"
+        },
+        {
+          "id": "I4210155399",
+          "name": "UniNettuno University",
+          "type": "education"
+        },
+        {
+          "id": "I55133342",
+          "name": "University of Macerata",
+          "type": "education"
+        }
+      ]
+    },
+    "jamaica": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210129319",
+          "name": "University of the West Indies",
+          "type": "education"
+        }
+      ]
+    },
+    "jersey": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "jordan": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I114972647",
+          "name": "University of Jordan",
+          "type": "education"
+        },
+        {
+          "id": "I156983542",
+          "name": "Jordan University of Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I104941359",
+          "name": "Al-Ahliyya Amman University",
+          "type": "education"
+        },
+        {
+          "id": "I157392197",
+          "name": "Hashemite University",
+          "type": "education"
+        },
+        {
+          "id": "I33926330",
+          "name": "Al-Balqa Applied University",
+          "type": "education"
+        },
+        {
+          "id": "I85507684",
+          "name": "Yarmouk University",
+          "type": "education"
+        },
+        {
+          "id": "I164218144",
+          "name": "Royal Scientific Society",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I146367977",
+          "name": "Applied Science Private University",
+          "type": "education"
+        },
+        {
+          "id": "I91633459",
+          "name": "Middle East University",
+          "type": "education"
+        },
+        {
+          "id": "I153687341",
+          "name": "Zarqa University",
+          "type": "education"
+        },
+        {
+          "id": "I27570832",
+          "name": "Jadara University",
+          "type": "education"
+        },
+        {
+          "id": "I48714440",
+          "name": "Jerash University",
+          "type": "education"
+        },
+        {
+          "id": "I21173400",
+          "name": "Mutah University",
+          "type": "education"
+        },
+        {
+          "id": "I114432678",
+          "name": "Tafila Technical University",
+          "type": "education"
+        }
+      ]
+    },
+    "kazakhstan": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I185571130",
+          "name": "Al-Farabi Kazakh National University",
+          "type": "education"
+        },
+        {
+          "id": "I204275683",
+          "name": "Satbayev University",
+          "type": "education"
+        },
+        {
+          "id": "I60559429",
+          "name": "Nazarbayev University",
+          "type": "education"
+        },
+        {
+          "id": "I10232997",
+          "name": "L. N. Gumilyov Eurasian National University",
+          "type": "education"
+        },
+        {
+          "id": "I4210119570",
+          "name": "Kokshetau State University",
+          "type": "education"
+        },
+        {
+          "id": "I4210124329",
+          "name": "S.Seifullin Kazakh Agro Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I4210128817",
+          "name": "Kazakh National Agrarian Research University",
+          "type": "education"
+        },
+        {
+          "id": "I4210101819",
+          "name": "M. Kh Dulati Taraz State University",
+          "type": "education"
+        },
+        {
+          "id": "I4210141757",
+          "name": "Astana Medical University",
+          "type": "education"
+        },
+        {
+          "id": "I4387153288",
+          "name": "Dulaty University",
+          "type": "education"
+        },
+        {
+          "id": "I191378831",
+          "name": "Kazakh National Medical University",
+          "type": "education"
+        },
+        {
+          "id": "I921103022",
+          "name": "Manash Kozybayev North Kazakhstan University",
+          "type": "education"
+        },
+        {
+          "id": "I4210130920",
+          "name": "West Kazakhstan Marat Ospanov State Medical University",
+          "type": "education"
+        },
+        {
+          "id": "I4210159258",
+          "name": "Shakarim University",
+          "type": "education"
+        },
+        {
+          "id": "I4210151108",
+          "name": "M.Auezov South Kazakhstan State University",
+          "type": "education"
+        },
+        {
+          "id": "I4210091087",
+          "name": "Yessenov University",
+          "type": "education"
+        },
+        {
+          "id": "I2801707353",
+          "name": "Ahmet Yesevi University",
+          "type": "education"
+        },
+        {
+          "id": "I4210096915",
+          "name": "Sarsen Amanzholov East Kazakhstan University",
           "type": "education"
         }
       ]
@@ -16409,6 +21872,72 @@
         }
       ]
     },
+    "kosovo": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I78768387",
+          "name": "University of Prishtina",
+          "type": "education"
+        }
+      ]
+    },
+    "kuwait": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I2801549625",
+          "name": "Kuwait Institute for Scientific Research",
+          "type": "government",
+          "acronyms": [
+            "KISR"
+          ]
+        },
+        {
+          "id": "I36721946",
+          "name": "Kuwait University",
+          "type": "education"
+        },
+        {
+          "id": "I179311214",
+          "name": "Gulf University for Science & Technology",
+          "type": "education"
+        },
+        {
+          "id": "I2803079837",
+          "name": "American University of the Middle East",
+          "type": "education"
+        },
+        {
+          "id": "I67042835",
+          "name": "Australian University, Kuwait",
+          "type": "education"
+        },
+        {
+          "id": "I4400573285",
+          "name": "College of Technological Studies",
+          "type": "education",
+          "acronyms": [
+            "CTS"
+          ]
+        }
+      ]
+    },
+    "kyrgyzstan": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210156544",
+          "name": "Kyrgyz-Türkish Manas Üniversity",
+          "type": "education"
+        },
+        {
+          "id": "I186862513",
+          "name": "Osh State University",
+          "type": "education"
+        }
+      ]
+    },
     "laos": {
       "trusted_email_suffixes": [],
       "institutions": [
@@ -16429,6 +21958,1554 @@
           "acronyms": [
             "MONRE"
           ]
+        }
+      ]
+    },
+    "latvia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I201787326",
+          "name": "Riga Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I91123046",
+          "name": "University of Latvia",
+          "type": "education",
+          "acronyms": [
+            "UL"
+          ]
+        },
+        {
+          "id": "I4210119855",
+          "name": "Latvian Institute of Aquatic Ecology",
+          "type": "facility"
+        },
+        {
+          "id": "I4210115056",
+          "name": "Latvian State Institute of Wood Chemistry",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I116152951",
+          "name": "Latvia University of Life Sciences and Technologies",
+          "type": "education"
+        },
+        {
+          "id": "I194245171",
+          "name": "Daugavpils University",
+          "type": "education"
+        },
+        {
+          "id": "I4210102248",
+          "name": "Latvijas Organiskās Sintēzes Institūts",
+          "type": "facility"
+        },
+        {
+          "id": "I4210088510",
+          "name": "Institute of Food Safety, Animal Health and Environment “BIOR”",
+          "type": "facility"
+        },
+        {
+          "id": "I4210095284",
+          "name": "Latvian Maritime Academy",
+          "type": "education"
+        },
+        {
+          "id": "I4210107026",
+          "name": "University of Liepāja",
+          "type": "education"
+        }
+      ]
+    },
+    "lebanon": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I56306041",
+          "name": "Lebanese American University",
+          "type": "education"
+        },
+        {
+          "id": "I98635879",
+          "name": "American University of Beirut",
+          "type": "education"
+        },
+        {
+          "id": "I168913471",
+          "name": "University of Balamand",
+          "type": "education"
+        },
+        {
+          "id": "I160368002",
+          "name": "Lebanese University",
+          "type": "education"
+        },
+        {
+          "id": "I4210097719",
+          "name": "National Council for Scientific Research",
+          "type": "government"
+        },
+        {
+          "id": "I60770847",
+          "name": "Notre Dame University – Louaize",
+          "type": "education"
+        },
+        {
+          "id": "I36314861",
+          "name": "Beirut Arab University",
+          "type": "education"
+        },
+        {
+          "id": "I911468752",
+          "name": "Lebanese International University",
+          "type": "education"
+        },
+        {
+          "id": "I184679254",
+          "name": "Saint Joseph University",
+          "type": "education"
+        }
+      ]
+    },
+    "lesotho": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "liberia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I149743910",
+          "name": "University of Liberia",
+          "type": "education"
+        }
+      ]
+    },
+    "libya": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I3130915990",
+          "name": "University of Zawia",
+          "type": "education"
+        },
+        {
+          "id": "I299799659",
+          "name": "Omar Al-Mukhtar University",
+          "type": "education"
+        },
+        {
+          "id": "I4405253411",
+          "name": "University of Ajdabiya",
+          "type": "education"
+        },
+        {
+          "id": "I31439502",
+          "name": "University of Benghazi",
+          "type": "education"
+        },
+        {
+          "id": "I4405253782",
+          "name": "Bani-Waleed University",
+          "type": "education"
+        },
+        {
+          "id": "I4405286248",
+          "name": "Libyan Authority for Scientific Research",
+          "type": "government"
+        },
+        {
+          "id": "I4401200284",
+          "name": "Tobruk University",
+          "type": "education"
+        }
+      ]
+    },
+    "lithuania": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I337868014",
+          "name": "Klaipėda University",
+          "type": "education"
+        },
+        {
+          "id": "I172574986",
+          "name": "Kaunas University of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I167420956",
+          "name": "Vilnius Gediminas Technical University",
+          "type": "education"
+        },
+        {
+          "id": "I4210087412",
+          "name": "Center for Physical Sciences and Technology",
+          "type": "facility",
+          "acronyms": [
+            "FTMC"
+          ]
+        },
+        {
+          "id": "I173212132",
+          "name": "Vilnius University",
+          "type": "education"
+        },
+        {
+          "id": "I4210127143",
+          "name": "Lithuanian Energy Institute",
+          "type": "nonprofit",
+          "acronyms": [
+            "LEI"
+          ]
+        },
+        {
+          "id": "I188730046",
+          "name": "Vytautas Magnus University",
+          "type": "education"
+        },
+        {
+          "id": "I4210133736",
+          "name": "State Scientific Research Institute Nature Research Centre",
+          "type": "government",
+          "acronyms": [
+            "NRC"
+          ]
+        },
+        {
+          "id": "I4210154491",
+          "name": "Lithuanian Research Centre for Agriculture and Forestry",
+          "type": "facility",
+          "acronyms": [
+            "LAMMC"
+          ]
+        },
+        {
+          "id": "I131736796",
+          "name": "Lithuanian University of Health Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4210105707",
+          "name": "Klaipėdos valstybinė kolegija / Higher Education Institution",
+          "type": "education"
+        },
+        {
+          "id": "I146583814",
+          "name": "Mykolas Romeris University",
+          "type": "education"
+        },
+        {
+          "id": "I4210102467",
+          "name": "State Research Institute Centre for Innovative Medicine",
+          "type": "facility"
+        }
+      ]
+    },
+    "luxembourg": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210112527",
+          "name": "Luxembourg Institute of Science and Technology",
+          "type": "nonprofit",
+          "acronyms": [
+            "LIST"
+          ]
+        },
+        {
+          "id": "I186903577",
+          "name": "University of Luxembourg",
+          "type": "education"
+        }
+      ]
+    },
+    "macao": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I111950717",
+          "name": "Macau University of Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "MUST"
+          ]
+        },
+        {
+          "id": "I204512498",
+          "name": "University of Macau",
+          "type": "education"
+        },
+        {
+          "id": "I4405263143",
+          "name": "National Observation and Research Station of Coastal Ecological Environments in Macao",
+          "type": "facility"
+        },
+        {
+          "id": "I4405271953",
+          "name": "State Key Laboratory of Lunar and Planetary Sciences",
+          "type": "facility"
+        }
+      ]
+    },
+    "macedonia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I76245029",
+          "name": "Ss. Cyril and Methodius University in Skopje",
+          "type": "education"
+        },
+        {
+          "id": "I4210161475",
+          "name": "Goce Delcev University",
+          "type": "education"
+        }
+      ]
+    },
+    "madagascar": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I137724175",
+          "name": "University of Antananarivo",
+          "type": "education"
+        },
+        {
+          "id": "I3132291312",
+          "name": "University of Toliara",
+          "type": "education"
+        },
+        {
+          "id": "I4210133373",
+          "name": "Institut Pasteur de Madagascar",
+          "type": "nonprofit"
+        }
+      ]
+    },
+    "malawi": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I2800088668",
+          "name": "Malawi University of Science and Technology",
+          "type": "education",
+          "acronyms": [
+            "MUST"
+          ]
+        },
+        {
+          "id": "I4210101907",
+          "name": "Lilongwe University of Agriculture and Natural Resources",
+          "type": "education",
+          "acronyms": [
+            "LUANAR"
+          ]
+        },
+        {
+          "id": "I157591606",
+          "name": "University of Malawi",
+          "type": "education"
+        },
+        {
+          "id": "I4403928428",
+          "name": "Kamuzu University of Health Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I4388482734",
+          "name": "Malawi University of Business and Applied Sciences",
+          "type": "education",
+          "acronyms": [
+            "MUBAS"
+          ]
+        }
+      ]
+    },
+    "malaysia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I139322472",
+          "name": "Universiti Sains Malaysia",
+          "type": "education",
+          "acronyms": [
+            "USM"
+          ]
+        },
+        {
+          "id": "I130343225",
+          "name": "Universiti Putra Malaysia",
+          "type": "education",
+          "acronyms": [
+            "UPM"
+          ]
+        },
+        {
+          "id": "I82724352",
+          "name": "Universiti Teknologi MARA",
+          "type": "education"
+        },
+        {
+          "id": "I4576418",
+          "name": "University of Technology Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I157696592",
+          "name": "Universiti Malaysia Terengganu",
+          "type": "education",
+          "acronyms": [
+            "UMT"
+          ]
+        },
+        {
+          "id": "I885383172",
+          "name": "National University of Malaysia",
+          "type": "education",
+          "acronyms": [
+            "UKM"
+          ]
+        },
+        {
+          "id": "I4210138650",
+          "name": "Universiti Teknologi MARA System",
+          "type": "education"
+        },
+        {
+          "id": "I33849332",
+          "name": "University of Malaya",
+          "type": "education",
+          "acronyms": [
+            "UM"
+          ]
+        },
+        {
+          "id": "I102913810",
+          "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+          "type": "education",
+          "acronyms": [
+            "UMPSA"
+          ]
+        },
+        {
+          "id": "I161371597",
+          "name": "Universiti of Malaysia Sabah",
+          "type": "education"
+        },
+        {
+          "id": "I65079550",
+          "name": "Universiti Malaysia Perlis",
+          "type": "education"
+        },
+        {
+          "id": "I930072361",
+          "name": "Tun Hussein Onn University of Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I4164984",
+          "name": "International Islamic University Malaysia",
+          "type": "education",
+          "acronyms": [
+            "IIUM"
+          ]
+        },
+        {
+          "id": "I203899302",
+          "name": "Universiti Teknologi Petronas",
+          "type": "education",
+          "acronyms": [
+            "UTP"
+          ]
+        },
+        {
+          "id": "I84339108",
+          "name": "Sunway University",
+          "type": "education"
+        },
+        {
+          "id": "I41461413",
+          "name": "Universiti Malaysia Sarawak",
+          "type": "education",
+          "acronyms": [
+            "UNIMAS"
+          ]
+        },
+        {
+          "id": "I931681460",
+          "name": "Universiti Tunku Abdul Rahman",
+          "type": "education",
+          "acronyms": [
+            "UTAR"
+          ]
+        },
+        {
+          "id": "I55285296",
+          "name": "UCSI University",
+          "type": "education"
+        },
+        {
+          "id": "I158949172",
+          "name": "Curtin University Sarawak",
+          "type": "education"
+        },
+        {
+          "id": "I11662577",
+          "name": "Monash University Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I155043079",
+          "name": "University of Nottingham Malaysia Campus",
+          "type": "education"
+        },
+        {
+          "id": "I12649496",
+          "name": "INTI International University",
+          "type": "education"
+        },
+        {
+          "id": "I51569856",
+          "name": "Sultan Zainal Abidin University",
+          "type": "education"
+        },
+        {
+          "id": "I226432",
+          "name": "Universiti Malaysia Kelantan",
+          "type": "education"
+        },
+        {
+          "id": "I4210134189",
+          "name": "Xiamen University Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I32589535",
+          "name": "Universiti Teknikal Malaysia Melaka",
+          "type": "education"
+        },
+        {
+          "id": "I1336834208",
+          "name": "Management and Science University",
+          "type": "education",
+          "acronyms": [
+            "MSU"
+          ]
+        },
+        {
+          "id": "I4405280465",
+          "name": "Institut Oseanografi dan Sekitaran",
+          "type": "education"
+        },
+        {
+          "id": "I79156528",
+          "name": "Universiti Tenaga Nasional",
+          "type": "education",
+          "acronyms": [
+            "UNITEN"
+          ]
+        },
+        {
+          "id": "I4405256456",
+          "name": "Universiti Tunku Abdul Rahman Sungai Long Campus",
+          "type": "education"
+        },
+        {
+          "id": "I96413208",
+          "name": "Swinburne University of Technology Sarawak Campus",
+          "type": "education",
+          "acronyms": [
+            "SUTS"
+          ]
+        },
+        {
+          "id": "I55141112",
+          "name": "National Defence University of Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I4528857",
+          "name": "University of Kuala Lumpur",
+          "type": "education"
+        },
+        {
+          "id": "I4405276962",
+          "name": "Centre for Biofuel and Biochemical Research",
+          "type": "facility"
+        },
+        {
+          "id": "I4405276964",
+          "name": "Institut Marin Borneo",
+          "type": "facility"
+        },
+        {
+          "id": "I112982808",
+          "name": "Universiti Sains Islam Malaysia",
+          "type": "education",
+          "acronyms": [
+            "USIM"
+          ]
+        },
+        {
+          "id": "I927443849",
+          "name": "Tunku Abdul Rahman University of Management and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4210143550",
+          "name": "Taylor's University",
+          "type": "education"
+        },
+        {
+          "id": "I4210114742",
+          "name": "National Institutes of Biotechnology Malaysia",
+          "type": "government",
+          "acronyms": [
+            "NIBM"
+          ]
+        },
+        {
+          "id": "I2801844716",
+          "name": "Malaysian Nuclear Agency",
+          "type": "facility"
+        },
+        {
+          "id": "I94625822",
+          "name": "Universiti Utara Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I4405261512",
+          "name": "Fisheries Research Institute",
+          "type": "facility",
+          "acronyms": [
+            "FRI"
+          ]
+        },
+        {
+          "id": "I1322209998",
+          "name": "Malaysian Palm Oil Board",
+          "type": "government",
+          "acronyms": [
+            "MPOB"
+          ]
+        },
+        {
+          "id": "I173029219",
+          "name": "Multimedia University",
+          "type": "education"
+        },
+        {
+          "id": "I143923087",
+          "name": "Sultan Idris Education University",
+          "type": "education"
+        },
+        {
+          "id": "I62370553",
+          "name": "IMU University",
+          "type": "education"
+        },
+        {
+          "id": "I4210148521",
+          "name": "Quest International University Perak",
+          "type": "education"
+        },
+        {
+          "id": "I188524465",
+          "name": "University of Selangor",
+          "type": "education"
+        },
+        {
+          "id": "I181397559",
+          "name": "Asia Pacific University of Technology & Innovation",
+          "type": "education",
+          "acronyms": [
+            "APU"
+          ]
+        },
+        {
+          "id": "I1292896151",
+          "name": "Forest Research Institute Malaysia",
+          "type": "government"
+        },
+        {
+          "id": "I4210102358",
+          "name": "Mahsa University",
+          "type": "education"
+        },
+        {
+          "id": "I75881417",
+          "name": "WorldFish",
+          "type": "nonprofit"
+        },
+        {
+          "id": "I4210125267",
+          "name": "Kuala Lumpur University of Science & Technology",
+          "type": "education"
+        },
+        {
+          "id": "I72600253",
+          "name": "Malaysian Agricultural Research and Development Institute",
+          "type": "government",
+          "acronyms": [
+            "MARDI"
+          ]
+        },
+        {
+          "id": "I4405269076",
+          "name": "National Water Research Institute of Malaysia",
+          "type": "government",
+          "acronyms": [
+            "NAHRIM"
+          ]
+        },
+        {
+          "id": "I902764099",
+          "name": "SEGi University",
+          "type": "education"
+        },
+        {
+          "id": "I2802910988",
+          "name": "University of Cyberjaya",
+          "type": "education"
+        },
+        {
+          "id": "I4210127799",
+          "name": "Biofuel Research Team",
+          "type": "facility"
+        },
+        {
+          "id": "I105292261",
+          "name": "Ministry of Health",
+          "type": "government"
+        },
+        {
+          "id": "I128643598",
+          "name": "TATI University College",
+          "type": "education"
+        },
+        {
+          "id": "I4210085930",
+          "name": "Heriot-Watt University Malaysia",
+          "type": "education"
+        },
+        {
+          "id": "I4405277905",
+          "name": "Kolej Kemahiran Tinggi MARA Balik Pulau",
+          "type": "education"
+        },
+        {
+          "id": "I134138859",
+          "name": "Ministry of Science, Technology and Innovation",
+          "type": "government"
+        },
+        {
+          "id": "I4210143074",
+          "name": "National Space Agency",
+          "type": "government"
+        },
+        {
+          "id": "I40798026",
+          "name": "Nilai University",
+          "type": "education"
+        },
+        {
+          "id": "I2800519366",
+          "name": "Ungku Omar Polytechnic",
+          "type": "education"
+        },
+        {
+          "id": "I4210105034",
+          "name": "Universiti Islam Melaka",
+          "type": "education"
+        },
+        {
+          "id": "I37445192",
+          "name": "University of Wollongong Malaysia",
+          "type": "education"
+        }
+      ]
+    },
+    "maldives": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210120379",
+          "name": "Marine Research Centre",
+          "type": "government"
+        },
+        {
+          "id": "I4210091240",
+          "name": "Maldives National University",
+          "type": "education"
+        }
+      ]
+    },
+    "mali": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210112095",
+          "name": "Université des Sciences, des Techniques et des Technologies de Bamako",
+          "type": "education"
+        }
+      ]
+    },
+    "malta": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I197854408",
+          "name": "University of Malta",
+          "type": "education"
+        }
+      ]
+    },
+    "mauritania": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I90527594",
+          "name": "Université de Nouakchott",
+          "type": "education"
+        }
+      ]
+    },
+    "mauritius": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I69072986",
+          "name": "University of Mauritius",
+          "type": "education"
+        },
+        {
+          "id": "I91216915",
+          "name": "Mauritian Wildlife Foundation",
+          "type": "nonprofit"
+        }
+      ]
+    },
+    "mayotte": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "mexico": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I8961855",
+          "name": "Universidad Nacional Autónoma de México",
+          "type": "education",
+          "acronyms": [
+            "IIUNAM",
+            "UNAM"
+          ]
+        },
+        {
+          "id": "I59361560",
+          "name": "Instituto Politécnico Nacional",
+          "type": "education",
+          "acronyms": [
+            "IPN"
+          ]
+        },
+        {
+          "id": "I98461037",
+          "name": "Tecnológico de Monterrey",
+          "type": "education"
+        },
+        {
+          "id": "I68368234",
+          "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+          "type": "facility",
+          "acronyms": [
+            "CINVESTAV"
+          ]
+        },
+        {
+          "id": "I4210090124",
+          "name": "Tecnológico Nacional de México",
+          "type": "government"
+        },
+        {
+          "id": "I4405269384",
+          "name": "Instituto de Ciencias del Mar y Limnología",
+          "type": "facility"
+        },
+        {
+          "id": "I200362191",
+          "name": "Universidad Autónoma Metropolitana",
+          "type": "education",
+          "acronyms": [
+            "UAM"
+          ]
+        },
+        {
+          "id": "I4210165284",
+          "name": "El Colegio de la Frontera Sur",
+          "type": "facility",
+          "acronyms": [
+            "ECOSUR"
+          ]
+        },
+        {
+          "id": "I4210163111",
+          "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+          "type": "government"
+        },
+        {
+          "id": "I193181351",
+          "name": "Universidad de Guadalajara",
+          "type": "education"
+        },
+        {
+          "id": "I173664879",
+          "name": "Universidad Autónoma de Baja California",
+          "type": "education",
+          "acronyms": [
+            "UABC"
+          ]
+        },
+        {
+          "id": "I169046204",
+          "name": "Universidad Autónoma de Nuevo León",
+          "type": "education",
+          "acronyms": [
+            "UANL"
+          ]
+        },
+        {
+          "id": "I129858807",
+          "name": "Universidad de Guanajuato",
+          "type": "education"
+        },
+        {
+          "id": "I196375840",
+          "name": "Universidad Autónoma de Sinaloa",
+          "type": "education"
+        },
+        {
+          "id": "I196664497",
+          "name": "Autonomous University of San Luis Potosí",
+          "type": "education"
+        },
+        {
+          "id": "I4403928400",
+          "name": "Centro Mexicano para la Producción más Limpia",
+          "type": "education",
+          "acronyms": [
+            "CMPL"
+          ]
+        },
+        {
+          "id": "I4405252903",
+          "name": "Instituto de Geología",
+          "type": "facility"
+        },
+        {
+          "id": "I4405269410",
+          "name": "Centro de Investigación en Química Aplicada",
+          "type": "facility",
+          "acronyms": [
+            "CIQA"
+          ]
+        },
+        {
+          "id": "I2802634152",
+          "name": "Autonomous University of Campeche",
+          "type": "education"
+        },
+        {
+          "id": "I4210100172",
+          "name": "Centro de Investigación en Alimentación y Desarrollo",
+          "type": "government"
+        },
+        {
+          "id": "I4210138439",
+          "name": "Centro de Investigación en Materiales Avanzados",
+          "type": "facility",
+          "acronyms": [
+            "CIMAV"
+          ]
+        },
+        {
+          "id": "I179647637",
+          "name": "Universidad Autónoma del Estado de México",
+          "type": "education"
+        },
+        {
+          "id": "I4405260580",
+          "name": "Centro de Investigación Científica de Yucatán, A.C",
+          "type": "education"
+        },
+        {
+          "id": "I4210154133",
+          "name": "Instituto de Ecología",
+          "type": "facility",
+          "acronyms": [
+            "INECOL"
+          ]
+        },
+        {
+          "id": "I104854061",
+          "name": "Universidad Autónoma del Estado de Hidalgo",
+          "type": "education"
+        },
+        {
+          "id": "I4210146858",
+          "name": "Instituto Tecnológico de Veracruz",
+          "type": "education"
+        },
+        {
+          "id": "I4061448",
+          "name": "Universidad de Sonora",
+          "type": "education"
+        },
+        {
+          "id": "I4405284955",
+          "name": "Universidad Nacional Autónoma de México, Facultad de Estudios Superiores Iztacala",
+          "type": "education"
+        },
+        {
+          "id": "I194672558",
+          "name": "Universidad Autónoma de Coahuila",
+          "type": "education"
+        },
+        {
+          "id": "I721619",
+          "name": "Benemérita Universidad Autónoma de Puebla",
+          "type": "education"
+        },
+        {
+          "id": "I4387153756",
+          "name": "Instituto Tecnológico de Boca del Río",
+          "type": "education"
+        },
+        {
+          "id": "I147280213",
+          "name": "Universidad Veracruzana",
+          "type": "education"
+        },
+        {
+          "id": "I157492648",
+          "name": "Autonomous University of Queretaro",
+          "type": "education"
+        },
+        {
+          "id": "I4210165487",
+          "name": "Instituto Tecnológico de Toluca",
+          "type": "education"
+        },
+        {
+          "id": "I93173995",
+          "name": "Universidad Juárez Autónoma de Tabasco",
+          "type": "education",
+          "acronyms": [
+            "UJAT"
+          ]
+        },
+        {
+          "id": "I4405257263",
+          "name": "Instituto de Ingeniería",
+          "type": "facility"
+        },
+        {
+          "id": "I4210097969",
+          "name": "Universidad Autónoma de Baja California Sur",
+          "type": "education",
+          "acronyms": [
+            "UABCS"
+          ]
+        },
+        {
+          "id": "I142652706",
+          "name": "Autonomous University of Chihuahua",
+          "type": "education"
+        },
+        {
+          "id": "I916541031",
+          "name": "Universidad de Colima",
+          "type": "education"
+        },
+        {
+          "id": "I4387154847",
+          "name": "Centro de Investigaciones Biológicas del Noroeste S.C.",
+          "type": "facility"
+        },
+        {
+          "id": "I4388891832",
+          "name": "Centro de Innovación Aplicada en Tecnologías Competitivas",
+          "type": "facility",
+          "acronyms": [
+            "CIATEC"
+          ]
+        },
+        {
+          "id": "I2799391333",
+          "name": "Centro de Investigaciones en Optica",
+          "type": "facility"
+        },
+        {
+          "id": "I4210097172",
+          "name": "Colegio de Postgraduados",
+          "type": "education"
+        },
+        {
+          "id": "I4405256261",
+          "name": "Instituto de Ciencias de la Atmósfera y Cambio Climático",
+          "type": "facility"
+        },
+        {
+          "id": "I3130105584",
+          "name": "Universidad Autónoma de Guerrero",
+          "type": "education"
+        },
+        {
+          "id": "I884181516",
+          "name": "Universidad Autónoma del Estado de Morelos",
+          "type": "education"
+        },
+        {
+          "id": "I4401727011",
+          "name": "Instituto Tecnologico Superior de Misantla",
+          "type": "education"
+        },
+        {
+          "id": "I52957644",
+          "name": "Mexican Institute of Petroleum",
+          "type": "government",
+          "acronyms": [
+            "IMP"
+          ]
+        },
+        {
+          "id": "I114756412",
+          "name": "Universidad Autónoma de Ciudad Juárez",
+          "type": "education",
+          "acronyms": [
+            "UACJ"
+          ]
+        },
+        {
+          "id": "I2800400464",
+          "name": "Universidad Autónoma de Nayarit",
+          "type": "education"
+        },
+        {
+          "id": "I4210095594",
+          "name": "Universidad Autónoma de Occidente",
+          "type": "education"
+        },
+        {
+          "id": "I69181431",
+          "name": "Universidad de las Américas Puebla",
+          "type": "education"
+        },
+        {
+          "id": "I4210098721",
+          "name": "Universidad del Papaloapan",
+          "type": "education"
+        },
+        {
+          "id": "I141467249",
+          "name": "Universidad Popular Autónoma del Estado de Puebla",
+          "type": "education"
+        },
+        {
+          "id": "I190103667",
+          "name": "Autonomous University of Aguascalientes",
+          "type": "education"
+        },
+        {
+          "id": "I23878562",
+          "name": "Autonomous University of Yucatán",
+          "type": "education"
+        },
+        {
+          "id": "I4387153549",
+          "name": "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco",
+          "type": "government"
+        },
+        {
+          "id": "I4405269066",
+          "name": "Instituto de Investigaciones Biomédicas, Universidad Nacional Autónoma de México",
+          "type": "facility"
+        },
+        {
+          "id": "I36020712",
+          "name": "Sonora Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4403386673",
+          "name": "Universidad Politécnica de Sinaloa",
+          "type": "education"
+        },
+        {
+          "id": "I64663401",
+          "name": "Centro de Investigación Científica y de Educación Superior de Ensenada",
+          "type": "facility"
+        },
+        {
+          "id": "I4387155914",
+          "name": "CIATEQ",
+          "type": "facility"
+        },
+        {
+          "id": "I4210097900",
+          "name": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "facility"
+        },
+        {
+          "id": "I4400573279",
+          "name": "Instituto Tecnológico de Aguascalientes",
+          "type": "education"
+        },
+        {
+          "id": "I47400469",
+          "name": "Universidad Autónoma de Zacatecas \"Francisco García Salinas\"",
+          "type": "education"
+        },
+        {
+          "id": "I4210146735",
+          "name": "Universidad Autónoma Indígena de México",
+          "type": "education"
+        },
+        {
+          "id": "I4210166843",
+          "name": "Universidad del Ejército y Fuerza Aérea",
+          "type": "education"
+        },
+        {
+          "id": "I173755004",
+          "name": "Universidad Michoacana de San Nicolás de Hidalgo",
+          "type": "education"
+        },
+        {
+          "id": "I4210086193",
+          "name": "Instituto Nacional de Investigaciones Forestales Agrícolas y Pecuarias",
+          "type": "facility"
+        },
+        {
+          "id": "I4388482702",
+          "name": "Secretaría de la Defensa Nacional",
+          "type": "government"
+        },
+        {
+          "id": "I4210113355",
+          "name": "Universidad Anáhuac",
+          "type": "education"
+        },
+        {
+          "id": "I70546738",
+          "name": "Universidad Autónoma Agraria Antonio Narro",
+          "type": "education"
+        },
+        {
+          "id": "I4210139291",
+          "name": "Universidad de León",
+          "type": "education"
+        },
+        {
+          "id": "I4210093905",
+          "name": "Universidad del Mar",
+          "type": "education"
+        },
+        {
+          "id": "I4387154160",
+          "name": "Universidad Estatal de Sonora",
+          "type": "education"
+        },
+        {
+          "id": "I4401726993",
+          "name": "Universidad Tecnológica de Querétaro",
+          "type": "education"
+        },
+        {
+          "id": "I65481309",
+          "name": "Autonomous University of Tamaulipas",
+          "type": "education"
+        },
+        {
+          "id": "I4210117848",
+          "name": "Center for Engineering and Industrial Development",
+          "type": "facility"
+        },
+        {
+          "id": "I4210138757",
+          "name": "Center of Research and Technologic Development in Electrochemistry",
+          "type": "facility"
+        },
+        {
+          "id": "I2801171336",
+          "name": "Durango Institute of Technology",
+          "type": "education"
+        },
+        {
+          "id": "I4405258436",
+          "name": "Facultad de Estudios Superiores Cuautitlán",
+          "type": "education"
+        },
+        {
+          "id": "I4389425301",
+          "name": "Instituto Nacional de Pesca y Acuacultura",
+          "type": "government"
+        },
+        {
+          "id": "I4210128723",
+          "name": "Instituto Nacional de Salud Pública",
+          "type": "government"
+        },
+        {
+          "id": "I177400693",
+          "name": "Instituto Tecnológico de Ciudad Madero",
+          "type": "education"
+        },
+        {
+          "id": "I4210118730",
+          "name": "Instituto Tecnológico de Tijuana",
+          "type": "education"
+        },
+        {
+          "id": "I4403386583",
+          "name": "Instituto Tecnológico de Zacatepec",
+          "type": "education"
+        },
+        {
+          "id": "I39824353",
+          "name": "National Institute of Astrophysics, Optics and Electronics",
+          "type": "facility"
+        },
+        {
+          "id": "I122296185",
+          "name": "Universidad Autónoma de Tlaxcala",
+          "type": "education"
+        },
+        {
+          "id": "I3132087064",
+          "name": "Universidad Autónoma del Carmen",
+          "type": "education",
+          "acronyms": [
+            "UNACAR"
+          ]
+        },
+        {
+          "id": "I86613570",
+          "name": "Universidad Panamericana",
+          "type": "education"
+        },
+        {
+          "id": "I3132751762",
+          "name": "Villahermosa Institute of Technology",
+          "type": "education"
+        }
+      ]
+    },
+    "micronesia": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
+    "moldova": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I177823932",
+          "name": "Technical University of Moldova",
+          "type": "education"
+        },
+        {
+          "id": "I29920723",
+          "name": "Moldova State University",
+          "type": "education"
+        },
+        {
+          "id": "I4210155529",
+          "name": "Institute of Chemistry",
+          "type": "facility"
+        }
+      ]
+    },
+    "monaco": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I4210144557",
+          "name": "Scientific Centre of Monaco",
+          "type": "facility"
+        }
+      ]
+    },
+    "mongolia": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I64222039",
+          "name": "National University of Mongolia",
+          "type": "education"
+        },
+        {
+          "id": "I4210093101",
+          "name": "Mongolian National University of Medical Sciences",
+          "type": "education"
+        },
+        {
+          "id": "I144917393",
+          "name": "Mongolian University of Science and Technology",
+          "type": "education"
+        },
+        {
+          "id": "I134987099",
+          "name": "Mongolian Academy of Sciences",
+          "type": "government"
+        }
+      ]
+    },
+    "montenegro": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I5936373",
+          "name": "University of Montenegro",
+          "type": "education"
+        }
+      ]
+    },
+    "morocco": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I240042149",
+          "name": "Abdelmalek Essaâdi University",
+          "type": "education"
+        },
+        {
+          "id": "I4210088687",
+          "name": "Université Ibn Zohr",
+          "type": "education"
+        },
+        {
+          "id": "I4210131560",
+          "name": "Université Mohammed VI Polytechnique",
+          "type": "education"
+        },
+        {
+          "id": "I99297268",
+          "name": "University of Hassan II Casablanca",
+          "type": "education"
+        },
+        {
+          "id": "I4210089144",
+          "name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
+          "type": "government"
+        },
+        {
+          "id": "I126477371",
+          "name": "Mohammed V University",
+          "type": "education"
+        },
+        {
+          "id": "I119856527",
+          "name": "Cadi Ayyad University",
+          "type": "education",
+          "acronyms": [
+            "UCA"
+          ]
+        },
+        {
+          "id": "I3121676899",
+          "name": "Université Ibn-Tofail",
+          "type": "education"
+        },
+        {
+          "id": "I4210108110",
+          "name": "Mohamed I University",
+          "type": "education"
+        },
+        {
+          "id": "I81605866",
+          "name": "Sidi Mohamed Ben Abdellah University",
+          "type": "education",
+          "acronyms": [
+            "USMBA"
+          ]
+        },
+        {
+          "id": "I4210164065",
+          "name": "Université Hassan II Mohammedia",
+          "type": "education"
+        },
+        {
+          "id": "I4210094767",
+          "name": "Instituts Supérieurs des Professions Infirmières et Techniques de Santé",
+          "type": "education"
+        },
+        {
+          "id": "I4210153608",
+          "name": "Université Moulay Ismail de Meknes",
+          "type": "education"
+        },
+        {
+          "id": "I4210125507",
+          "name": "Chouaib Doukkali University",
+          "type": "education"
+        },
+        {
+          "id": "I127336678",
+          "name": "Ecole Mohammadia d'Ingénieurs",
+          "type": "education"
+        },
+        {
+          "id": "I4210135377",
+          "name": "Hassan II Academy of Science and Technology",
+          "type": "government"
+        },
+        {
+          "id": "I4210094396",
+          "name": "National Centre for Nuclear Energy, Science and Technology",
+          "type": "facility"
+        },
+        {
+          "id": "I4210119856",
+          "name": "Université Sultan Moulay Slimane",
+          "type": "education"
+        },
+        {
+          "id": "I4210139255",
+          "name": "Euro-Mediterranean University of Fes",
+          "type": "education"
+        },
+        {
+          "id": "I4210155111",
+          "name": "National School of Mineral Industry",
+          "type": "education"
+        },
+        {
+          "id": "I1314251682",
+          "name": "Institut National de la Recherche Agronomique",
+          "type": "facility",
+          "acronyms": [
+            "INRA"
+          ]
+        }
+      ]
+    },
+    "mozambique": {
+      "trusted_email_suffixes": [],
+      "institutions": [
+        {
+          "id": "I16904388",
+          "name": "Eduardo Mondlane University",
+          "type": "education"
+        },
+        {
+          "id": "I4405283463",
+          "name": "Universidade Rovuma",
+          "type": "education"
         }
       ]
     },

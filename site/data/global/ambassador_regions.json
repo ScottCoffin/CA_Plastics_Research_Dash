@@ -774,12 +774,287 @@
     },
     {
       "country_codes": [
+        "GH"
+      ],
+      "eligible_institutions": 26,
+      "name": "Ghana",
+      "page": "./ghana/",
+      "slug": "ghana",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GI"
+      ],
+      "eligible_institutions": 1,
+      "name": "Gibraltar",
+      "page": "./gibraltar/",
+      "slug": "gibraltar",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GR"
+      ],
+      "eligible_institutions": 41,
+      "name": "Greece",
+      "page": "./greece/",
+      "slug": "greece",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GL"
+      ],
+      "eligible_institutions": 1,
+      "name": "Greenland",
+      "page": "./greenland/",
+      "slug": "greenland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GD"
+      ],
+      "eligible_institutions": 1,
+      "name": "Grenada",
+      "page": "./grenada/",
+      "slug": "grenada",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GP"
+      ],
+      "eligible_institutions": 1,
+      "name": "Guadeloupe",
+      "page": "./guadeloupe/",
+      "slug": "guadeloupe",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GU"
+      ],
+      "eligible_institutions": 1,
+      "name": "Guam",
+      "page": "./guam/",
+      "slug": "guam",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GT"
+      ],
+      "eligible_institutions": 2,
+      "name": "Guatemala",
+      "page": "./guatemala/",
+      "slug": "guatemala",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GN"
+      ],
+      "eligible_institutions": 0,
+      "name": "Guinea",
+      "page": "./guinea/",
+      "slug": "guinea",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GW"
+      ],
+      "eligible_institutions": 0,
+      "name": "Guinea-Bissau",
+      "page": "./guinea-bissau/",
+      "slug": "guinea-bissau",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GY"
+      ],
+      "eligible_institutions": 1,
+      "name": "Guyana",
+      "page": "./guyana/",
+      "slug": "guyana",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "HT"
+      ],
+      "eligible_institutions": 0,
+      "name": "Haiti",
+      "page": "./haiti/",
+      "slug": "haiti",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "HN"
+      ],
+      "eligible_institutions": 2,
+      "name": "Honduras",
+      "page": "./honduras/",
+      "slug": "honduras",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "HK"
+      ],
+      "eligible_institutions": 13,
+      "name": "Hong Kong",
+      "page": "./hong-kong/",
+      "slug": "hong-kong",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "HU"
+      ],
+      "eligible_institutions": 28,
+      "name": "Hungary",
+      "page": "./hungary/",
+      "slug": "hungary",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "IS"
       ],
       "eligible_institutions": 6,
       "name": "Iceland",
       "page": "./iceland/",
       "slug": "iceland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ID"
+      ],
+      "eligible_institutions": 421,
+      "name": "Indonesia",
+      "page": "./indonesia/",
+      "slug": "indonesia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IR"
+      ],
+      "eligible_institutions": 140,
+      "name": "Iran",
+      "page": "./iran/",
+      "slug": "iran",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IQ"
+      ],
+      "eligible_institutions": 61,
+      "name": "Iraq",
+      "page": "./iraq/",
+      "slug": "iraq",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IE"
+      ],
+      "eligible_institutions": 34,
+      "name": "Ireland",
+      "page": "./ireland/",
+      "slug": "ireland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IL"
+      ],
+      "eligible_institutions": 15,
+      "name": "Israel",
+      "page": "./israel/",
+      "slug": "israel",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IT"
+      ],
+      "eligible_institutions": 187,
+      "name": "Italy",
+      "page": "./italy/",
+      "slug": "italy",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "JM"
+      ],
+      "eligible_institutions": 1,
+      "name": "Jamaica",
+      "page": "./jamaica/",
+      "slug": "jamaica",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "JE"
+      ],
+      "eligible_institutions": 0,
+      "name": "Jersey",
+      "page": "./jersey/",
+      "slug": "jersey",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "JO"
+      ],
+      "eligible_institutions": 14,
+      "name": "Jordan",
+      "page": "./jordan/",
+      "slug": "jordan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KZ"
+      ],
+      "eligible_institutions": 18,
+      "name": "Kazakhstan",
+      "page": "./kazakhstan/",
+      "slug": "kazakhstan",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
@@ -796,12 +1071,331 @@
     },
     {
       "country_codes": [
+        "XK"
+      ],
+      "eligible_institutions": 1,
+      "name": "Kosovo",
+      "page": "./kosovo/",
+      "slug": "kosovo",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KW"
+      ],
+      "eligible_institutions": 6,
+      "name": "Kuwait",
+      "page": "./kuwait/",
+      "slug": "kuwait",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KG"
+      ],
+      "eligible_institutions": 2,
+      "name": "Kyrgyzstan",
+      "page": "./kyrgyzstan/",
+      "slug": "kyrgyzstan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "LA"
       ],
       "eligible_institutions": 3,
       "name": "Laos",
       "page": "./laos/",
       "slug": "laos",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LV"
+      ],
+      "eligible_institutions": 10,
+      "name": "Latvia",
+      "page": "./latvia/",
+      "slug": "latvia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LB"
+      ],
+      "eligible_institutions": 9,
+      "name": "Lebanon",
+      "page": "./lebanon/",
+      "slug": "lebanon",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LS"
+      ],
+      "eligible_institutions": 0,
+      "name": "Lesotho",
+      "page": "./lesotho/",
+      "slug": "lesotho",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LR"
+      ],
+      "eligible_institutions": 1,
+      "name": "Liberia",
+      "page": "./liberia/",
+      "slug": "liberia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LY"
+      ],
+      "eligible_institutions": 7,
+      "name": "Libya",
+      "page": "./libya/",
+      "slug": "libya",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LT"
+      ],
+      "eligible_institutions": 13,
+      "name": "Lithuania",
+      "page": "./lithuania/",
+      "slug": "lithuania",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LU"
+      ],
+      "eligible_institutions": 2,
+      "name": "Luxembourg",
+      "page": "./luxembourg/",
+      "slug": "luxembourg",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MO"
+      ],
+      "eligible_institutions": 4,
+      "name": "Macao",
+      "page": "./macao/",
+      "slug": "macao",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MK"
+      ],
+      "eligible_institutions": 2,
+      "name": "Macedonia",
+      "page": "./macedonia/",
+      "slug": "macedonia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MG"
+      ],
+      "eligible_institutions": 3,
+      "name": "Madagascar",
+      "page": "./madagascar/",
+      "slug": "madagascar",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MW"
+      ],
+      "eligible_institutions": 5,
+      "name": "Malawi",
+      "page": "./malawi/",
+      "slug": "malawi",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MY"
+      ],
+      "eligible_institutions": 68,
+      "name": "Malaysia",
+      "page": "./malaysia/",
+      "slug": "malaysia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MV"
+      ],
+      "eligible_institutions": 2,
+      "name": "Maldives",
+      "page": "./maldives/",
+      "slug": "maldives",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ML"
+      ],
+      "eligible_institutions": 1,
+      "name": "Mali",
+      "page": "./mali/",
+      "slug": "mali",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MT"
+      ],
+      "eligible_institutions": 1,
+      "name": "Malta",
+      "page": "./malta/",
+      "slug": "malta",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MR"
+      ],
+      "eligible_institutions": 1,
+      "name": "Mauritania",
+      "page": "./mauritania/",
+      "slug": "mauritania",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MU"
+      ],
+      "eligible_institutions": 2,
+      "name": "Mauritius",
+      "page": "./mauritius/",
+      "slug": "mauritius",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "YT"
+      ],
+      "eligible_institutions": 0,
+      "name": "Mayotte",
+      "page": "./mayotte/",
+      "slug": "mayotte",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MX"
+      ],
+      "eligible_institutions": 91,
+      "name": "Mexico",
+      "page": "./mexico/",
+      "slug": "mexico",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "FM"
+      ],
+      "eligible_institutions": 0,
+      "name": "Micronesia",
+      "page": "./micronesia/",
+      "slug": "micronesia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MD"
+      ],
+      "eligible_institutions": 3,
+      "name": "Moldova",
+      "page": "./moldova/",
+      "slug": "moldova",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MC"
+      ],
+      "eligible_institutions": 1,
+      "name": "Monaco",
+      "page": "./monaco/",
+      "slug": "monaco",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MN"
+      ],
+      "eligible_institutions": 4,
+      "name": "Mongolia",
+      "page": "./mongolia/",
+      "slug": "mongolia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ME"
+      ],
+      "eligible_institutions": 1,
+      "name": "Montenegro",
+      "page": "./montenegro/",
+      "slug": "montenegro",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MA"
+      ],
+      "eligible_institutions": 21,
+      "name": "Morocco",
+      "page": "./morocco/",
+      "slug": "morocco",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "MZ"
+      ],
+      "eligible_institutions": 2,
+      "name": "Mozambique",
+      "page": "./mozambique/",
+      "slug": "mozambique",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
