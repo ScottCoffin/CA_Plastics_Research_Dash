@@ -31,46 +31,68 @@ SITE_DATA = ROOT / "site" / "data"
 OUTPUT_PATH = SITE_DATA / "global" / "author_photos.json"
 CACHE_DIR = ROOT / "data" / "interim" / "author_photos"
 CACHE_TTL_S = 30 * 86400
+AUTHOR_RECORDS = ROOT / "data" / "processed" / "global" / "author_records.parquet"
 SCHEMA = "author-photos-v1"
 _OA_RE = re.compile(r"^A\d+$")
 _COMMONS_HOST = "https://upload.wikimedia.org/"
 
 BULK_QUERY = (
-    "SELECT ?oa ?item ?image WHERE { ?item wdt:P10283 ?oa ; wdt:P31 wd:Q5 ; wdt:P18 ?image . }"
+    "SELECT ?oa ?item ?itemLabel ?image WHERE { "
+    "?item wdt:P10283 ?oa ; wdt:P31 wd:Q5 ; wdt:P18 ?image . "
+    # One label per person (language fallback list); all-language labels would multiply rows.
+    'SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,es,fr,de,pt,it,nl". } }'
 )
 
 
 def orcid_query(orcids: list[str]) -> str:
     values = " ".join(f'"{o}"' for o in orcids)
     return (
-        "SELECT ?orcid ?item ?image WHERE { "
+        "SELECT ?orcid ?item ?itemLabel ?image WHERE { "
         f"VALUES ?orcid {{{values}}} ?item wdt:P496 ?orcid ; wdt:P31 wd:Q5 . "
-        "OPTIONAL { ?item wdt:P18 ?image } }"
+        "OPTIONAL { ?item wdt:P18 ?image } "
+        'SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,es,fr,de,pt,it,nl". } }'
     )
 
 
-def known_authors(site_data: Path = SITE_DATA) -> tuple[set[str], dict[str, str]]:
-    """Return (all author IDs with a built profile, bare ORCID by author ID)."""
+def known_authors(
+    site_data: Path = SITE_DATA,
+) -> tuple[set[str], dict[str, str], dict[str, set[str]]]:
+    """Return author IDs, ORCIDs, and known display names."""
     ids: set[str] = set()
     orcids: dict[str, str] = {}
+    names: dict[str, set[str]] = {}
     for path in site_data.glob("*/authors/A*.json"):
         author_id = path.stem
         if not _OA_RE.match(author_id):
             continue
         ids.add(author_id)
         try:
-            orcid = json.loads(path.read_bytes()).get("author", {}).get("orcid")
+            author = json.loads(path.read_bytes()).get("author", {})
+            orcid = author.get("orcid")
+            name = author.get("name")
         except (OSError, ValueError):
             continue
+        if isinstance(name, str) and name.strip():
+            names.setdefault(author_id, set()).add(name.strip())
         bare = wp.normalize_orcid(orcid)
         if bare:
             orcids[author_id] = bare
-    parquet = ROOT / "data" / "processed" / "global" / "author_records.parquet"
+    parquet = AUTHOR_RECORDS
     if parquet.exists():
         import pyarrow.parquet as pq
 
-        ids.update(pq.read_table(parquet, columns=["author_id"]).column(0).to_pylist())
-    return ids, orcids
+        available = set(pq.read_schema(parquet).names)
+        columns = ["author_id", *(["name"] if "name" in available else [])]
+        table = pq.read_table(parquet, columns=columns)
+        author_names = (
+            table.column("name").to_pylist() if "name" in available else [None] * table.num_rows
+        )
+        for author_id, name in zip(table.column("author_id").to_pylist(), author_names):
+            if author_id:
+                ids.add(author_id)
+                if isinstance(name, str) and name.strip():
+                    names.setdefault(author_id, set()).add(name.strip())
+    return ids, orcids, names
 
 
 def cached(kind: str, key: str, send: Any, *, offline: bool, refresh: bool) -> dict[str, Any]:
@@ -87,9 +109,9 @@ def cached(kind: str, key: str, send: Any, *, offline: bool, refresh: bool) -> d
     return payload
 
 
-def parse_matches(payload: dict[str, Any], key: str) -> dict[str, dict[str, set[str]]]:
-    """Group bindings: key value -> {qid: set(image file names)}."""
-    out: dict[str, dict[str, set[str]]] = {}
+def parse_matches(payload: dict[str, Any], key: str) -> dict[str, dict[str, dict[str, set[str]]]]:
+    """Group bindings by lookup key and item, retaining images and name variants."""
+    out: dict[str, dict[str, dict[str, set[str]]]] = {}
     for b in payload.get("results", {}).get("bindings", []):
         value = b.get(key, {}).get("value")
         if key == "orcid":
@@ -97,18 +119,22 @@ def parse_matches(payload: dict[str, Any], key: str) -> dict[str, dict[str, set[
         item = b.get("item", {}).get("value", "").rsplit("/", 1)[-1]
         if not value or not item:
             continue
-        images = out.setdefault(value, {}).setdefault(item, set())
+        entry = out.setdefault(value, {}).setdefault(item, {"images": set(), "names": set()})
         name = wp.image_file_from_url(b.get("image", {}).get("value"))
         if name:
-            images.add(name)
+            entry["images"].add(name)
+        for field in ("itemLabel",):
+            label = b.get(field, {}).get("value")
+            if label:
+                entry["names"].add(label)
     return out
 
 
-def pick_image(items: dict[str, set[str]]) -> str | None:
+def pick_image(items: dict[str, dict[str, set[str]]]) -> str | None:
     """One person item with exactly one image, else None (ambiguous or no image)."""
     if len(items) != 1:
         return None
-    images = next(iter(items.values()))
+    images = next(iter(items.values()))["images"]
     return next(iter(images)) if len(images) == 1 else None
 
 
@@ -146,7 +172,7 @@ def make_entry(meta: dict[str, Any]) -> tuple[dict[str, str] | None, str]:
 
 
 def build(*, offline: bool, refresh: bool) -> tuple[dict[str, Any], dict[str, int]]:
-    ids, orcids = known_authors()
+    ids, orcids, display_names = known_authors()
     stats = {
         "ids_known": len(ids),
         "orcids_queried": 0,
@@ -167,9 +193,12 @@ def build(*, offline: bool, refresh: bool) -> tuple[dict[str, Any], dict[str, in
         if author_id not in ids:
             continue
         name = pick_image(items)
-        if name:
+        match = next(iter(items.values())) if len(items) == 1 else None
+        if name and match and _names_agree(display_names.get(author_id), match["names"]):
             chosen[author_id] = name
             stats["matched_by_openalex_id"] += 1
+        elif name:
+            skip("name_mismatch" if display_names.get(author_id) else "name_unknown")
         else:
             skip("ambiguous_or_multiple_images")
     by_orcid: dict[str, list[str]] = {}
@@ -189,7 +218,11 @@ def build(*, offline: bool, refresh: bool) -> tuple[dict[str, Any], dict[str, in
                 if len(items) > 1 or any(len(v) > 1 for v in items.values()):
                     skip("ambiguous_or_multiple_images")
                 continue
+            match = next(iter(items.values()))
             for author_id in by_orcid.get(orcid, []):
+                if not _names_agree(display_names.get(author_id), match["names"]):
+                    skip("name_mismatch" if display_names.get(author_id) else "name_unknown")
+                    continue
                 chosen[author_id] = name
                 stats["matched_by_orcid"] += 1
     commons: dict[str, dict[str, Any]] = {}
@@ -223,6 +256,10 @@ def build(*, offline: bool, refresh: bool) -> tuple[dict[str, Any], dict[str, in
         "authors": authors,
     }
     return doc, stats
+
+
+def _names_agree(author_names: set[str] | None, wikidata_names: set[str]) -> bool:
+    return bool(author_names) and any(wp.names_agree(name, wikidata_names) for name in author_names)
 
 
 def check(path: Path = OUTPUT_PATH) -> list[str]:

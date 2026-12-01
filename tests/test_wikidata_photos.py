@@ -207,6 +207,25 @@ def test_is_usable_requires_open_licence_name_match_and_thumb() -> None:
 
 
 @pytest.mark.parametrize(
+    ("openalex", "wikidata_names", "expected"),
+    [
+        ("Anna Muller", ["Anna Müller"], True),
+        ("Anna van der Berg", ["Jan van der Berg"], True),
+        ("Anna Smith-Jones", ["J. Jones"], True),
+        ("Berg, J.", ["Jan Berg"], True),
+        ("Smith John", ["John Smith"], True),
+        ("A. Smith", ["Alex Smith"], True),
+        ("A. Smith", ["Alex Jones"], False),
+        ("", ["Someone"], False),
+        ("Jane Smith", [], False),
+        ("Jane Smith", ["Jane Jones"], False),
+    ],
+)
+def test_names_agree(openalex: str, wikidata_names: list[str], expected: bool) -> None:
+    assert wp.names_agree(openalex, wikidata_names) is expected
+
+
+@pytest.mark.parametrize(
     ("atlas", "label", "expected"),
     [
         ("Jose Nunez", "José Núñez", True),
@@ -295,3 +314,8 @@ def test_limit_caps_distinct_orcids(tmp_path: Path, monkeypatch: pytest.MonkeyPa
     assert len(seen) == 1
     assert [r["author_id"] for r in rows] == ["A1", "A3"]
     assert all(r["wikidata_qid"] is None and r["usable"] is False for r in rows)
+
+
+def test_names_agree_particles_alone_never_match():
+    assert wp.names_agree("Anna van der Berg", ["Anna van der Berg"])
+    assert not wp.names_agree("Anna van der Berg", ["Ludwig van Beethoven"])

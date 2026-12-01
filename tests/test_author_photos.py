@@ -20,6 +20,7 @@ _spec.loader.exec_module(bap)
 
 def _binding(key: str, value: str, item: str, image: str | None) -> dict:
     b = {key: {"value": value}, "item": {"value": f"http://www.wikidata.org/entity/{item}"}}
+    b["itemLabel"] = {"value": item}
     if image:
         b["image"] = {"value": f"http://commons.wikimedia.org/wiki/Special:FilePath/{image}"}
     return b
@@ -41,6 +42,22 @@ def test_pick_image_requires_one_item_and_one_image() -> None:
     assert bap.pick_image(matches["https://openalex.org/A1"]) == "One.jpg"
     assert bap.pick_image(matches["https://openalex.org/A2"]) is None
     assert bap.pick_image(matches["https://openalex.org/A3"]) is None
+
+
+def test_parse_matches_keeps_item_label() -> None:
+    payload = {
+        "results": {
+            "bindings": [
+                {
+                    "oa": {"value": "https://openalex.org/A1"},
+                    "item": {"value": "http://www.wikidata.org/entity/Q1"},
+                    "itemLabel": {"value": "Jane Smith"},
+                }
+            ]
+        }
+    }
+    parsed = bap.parse_matches(payload, "oa")
+    assert parsed["https://openalex.org/A1"]["Q1"]["names"] == {"Jane Smith"}
 
 
 def test_make_entry_keeps_open_licences_only() -> None:
@@ -71,6 +88,56 @@ def test_make_entry_keeps_open_licences_only() -> None:
 def test_orcid_query_is_batched_values_for_people() -> None:
     query = bap.orcid_query(["0000-0001-2345-6789"])
     assert '"0000-0001-2345-6789"' in query and "wdt:P31 wd:Q5" in query
+    assert "?itemLabel" in query and "wikibase:label" in query and "rdfs:label" not in query
+
+
+def test_known_authors_reads_author_display_name(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr(bap, "AUTHOR_RECORDS", tmp_path / "missing.parquet")
+    author_file = tmp_path / "north" / "authors"
+    author_file.mkdir(parents=True)
+    (author_file / "A123.json").write_text(
+        json.dumps({"author": {"name": "Jane Smith", "orcid": "0000-0001-2345-6789"}}),
+        encoding="utf-8",
+    )
+    ids, orcids, names = bap.known_authors(tmp_path)
+    assert ids == {"A123"}
+    assert orcids == {"A123": "0000-0001-2345-6789"}
+    assert names == {"A123": {"Jane Smith"}}
+
+
+def test_build_rejects_mismatched_and_unknown_names(monkeypatch) -> None:
+    monkeypatch.setattr(
+        bap,
+        "known_authors",
+        lambda: ({"A1", "A2"}, {}, {"A1": {"Jane Smith"}}),
+    )
+    payload = {
+        "results": {
+            "bindings": [
+                {
+                    "oa": {"value": "https://openalex.org/A1"},
+                    "item": {"value": "http://www.wikidata.org/entity/Q1"},
+                    "itemLabel": {"value": "Jane Jones"},
+                    "image": {
+                        "value": "http://commons.wikimedia.org/wiki/Special:FilePath/jane.jpg"
+                    },
+                },
+                {
+                    "oa": {"value": "https://openalex.org/A2"},
+                    "item": {"value": "http://www.wikidata.org/entity/Q2"},
+                    "itemLabel": {"value": "John Smith"},
+                    "image": {
+                        "value": "http://commons.wikimedia.org/wiki/Special:FilePath/john.jpg"
+                    },
+                },
+            ]
+        }
+    }
+    monkeypatch.setattr(bap, "cached", lambda *_args, **_kwargs: payload)
+    doc, stats = bap.build(offline=True, refresh=False)
+    assert doc["authors"] == {}
+    assert stats["skipped_name_mismatch"] == 1
+    assert stats["skipped_name_unknown"] == 1
 
 
 def test_committed_file_is_valid() -> None:

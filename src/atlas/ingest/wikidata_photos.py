@@ -172,6 +172,67 @@ def name_match(atlas_name: str | None, wikidata_label: str | None) -> bool:
     return family_a in tokens_b or family_b in tokens_a
 
 
+def _name_tokens(name: str) -> list[str]:
+    folded = unicodedata.normalize("NFKD", name)
+    folded = "".join(ch for ch in folded if not unicodedata.combining(ch)).casefold()
+    return _TOKEN_RE.findall(folded)
+
+
+def names_agree(openalex_name: str | None, wikidata_names: Iterable[str]) -> bool:
+    """Check whether an OpenAlex surname part appears in a Wikidata name.
+
+    A comma marks family-name-first form, so every token before it is treated
+    as part of the surname. Otherwise, the final token is the surname; splitting
+    punctuation first also handles hyphenated surnames. Given names and initials
+    do not affect the comparison.
+    """
+    if not openalex_name or not openalex_name.strip():
+        return False
+    particles = {
+        "al",
+        "da",
+        "de",
+        "del",
+        "den",
+        "der",
+        "di",
+        "du",
+        "la",
+        "le",
+        "ter",
+        "ten",
+        "van",
+        "von",
+    }
+
+    def surname_tokens(name: str) -> set[str]:
+        if "," in name:
+            tokens = _name_tokens(name.split(",", 1)[0])
+        else:
+            words = name.strip().split()
+            tokens = _name_tokens(words[-1]) if words else []
+            prior = _name_tokens(" ".join(words[:-1])) if len(words) > 1 else []
+            while prior and prior[-1] in particles:
+                tokens.insert(0, prior.pop())
+        return {token for token in tokens if len(token) > 1}
+
+    family_tokens = surname_tokens(openalex_name)
+    # Particles (van, de, ...) alone must never count as a surname match.
+    surname_parts = {token for token in family_tokens if len(token) > 1} - particles
+    if not surname_parts:
+        return False
+    for name in wikidata_names:
+        if name:
+            wikidata_tokens = _name_tokens(name)
+            if "," not in openalex_name and "," not in name:
+                openalex_first = set(_name_tokens(openalex_name.strip().split()[0]))
+                if openalex_first.intersection(surname_tokens(name) - particles):
+                    return True
+            if surname_parts.intersection(wikidata_tokens):
+                return True
+    return False
+
+
 def parse_sparql_response(payload: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
     """Group SPARQL bindings by ORCID, then by Wikidata item.
 
