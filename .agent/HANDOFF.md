@@ -1,36 +1,30 @@
-# Handoff — 2026-12-01 — Every country live (208 regions); research updates built, closed; evidence page fixes live
+# Handoff — 2026-12-01 — Research updates in pilot mode; author photos name-checked
 
-## Done this session (pushed unless noted; hosted CI green unless noted)
+## Done this session (pushed; hosted CI to confirm)
 
-- H77 done: `alerts_weekly.yml` rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` row `ready`, feed `complete`.
-- ALERTS-GLOBAL slice 4 (a2a338935): `/updates`, `/updates/{confirm,manage,unsubscribe}` (Haiku; Sonnet privacy review), Worker purge job in the 03:17 cron (Sonnet), constants in `components/api_config.js`; data notice says the project is unfunded community service (owner). Entry points behind `UPDATES_OPEN = false` (`components/updates_entry.js`, in 1f9c06076). Evidence: `docs/ALERTS_GLOBAL_S1_VERIFICATION.md` "Slice 4". Worker NOT redeployed yet (purge goes live with the next Worker deploy).
-- EXPLORE-REGION-LINKS (e85073260). EV-CALLOUT-FIX (91a650872): the In development notice was one word per line. EV-FILTER-FIX (40adaa28d) and 554811355: journal rows no longer overlap; Journal, Work type, Sector show top 3 + Show more; header Regions menus filled from regions.json (`components/regions_pop.js`, no more "2 regions").
-- 765620ed6: heatmap cells coloured by relative magnitude (fill rules outrank `components.css`) and fit 1280/1440 without side-scroll; works table no longer capped at 640px, Sort by select works, newest first; open-licence author photos for 359 authors (`site/data/global/author_photos.json`).
-- GP-SCALE-2 stage 4 (1f9c06076, 53a3d466b): the last 76 countries incl. US/India/UK/Germany/Japan; 208 regions; batch 205 min; Git budget 278.7 MB / 1 GB; R2 publish 66,749 PUTs (see State).
+- Owner H78 steps 1-2 done (Resend tracking off and plan checked; data notice wording approved). Owner rule saved: recurring processes must not need a local machine (memory `no-local-machine-for-recurring-jobs`).
+- ALERTS-LAUNCH (bf8110ec5): Codex Sol built the reader cap (80, atomic reservation, pause, `GET /alerts/status`), pilot mode (`ALERTS_OPEN = "pilot"`, HMAC allowlist; outsiders get the normal answer with no row or mail), Turnstile hostname/action checks, and a Svix-verified Resend webhook (hard bounce/complaint -> withdraw + 90-day keyed suppression + daily counts, migration 0003). Sol pre-deploy review held the deploy; one Sol fix round: mail via `waitUntil`, pilot check at confirm and send, preview tokens in POST bodies (old GET 410), design mail ceilings (20 + 80/day, 2,400/month), webhook pre-auth size limits. Codex Luna: cohort harness (80 readers, 77 sent once, max 39 D1 statements/tick) and the `watchdog.yml` job `alerts-feed` (reruns a missed feed, opens an issue).
+- AUTHOR-PHOTOS-2 (2b77fdac9): surname check (Codex Luna; lead reduced SPARQL to one label per person and excluded particles). Online rerun: 405 photos, 6 mismatches rejected.
 
 ## State of the repo
 
-- Gate on b3415705d: 4,393 passed, Worker 332, build OK; everything through 8b234192a pushed, CI and Pages deploy green.
-- Stage 4 live 2026-12-01 14:45: R2 `--remote` dry run 0 PUTs; live smoke United States, India, Germany, Western Sahara (overview, evidence, authors at 1440/390, 24 loads) clean; header Regions menu reads 208 regions. Evidence fixes verified live on Mexico and California (heatmap fills, no side-scroll at 1440, table fills panel, newest first, Sort by works, top-3 filters).
-- Worker `8880ea68` deployed 2026-12-01 from main (H70): 208 regions (live `/auth/start` bad-region check lists 208), alerts purge in the 03:17 cron, alerts still closed (`alerts_not_open`), secrets intact. Ambassadors open for all 208 regions (b3415705d).
-- R2 publisher gained `--workers N` (86a278e8c) and a Windows-safe counter write (8b234192a); stage 4 needed three resumes (two "could not read or update publish data" stops, fixed by the retry). Use `--workers 8`.
-- `framework/dist-*` build folders and `scratch/` previews are ignored.
+- Gate on bf8110ec5: 4,409 passed, Worker 373, build OK, links/scaffolds/ruff/public text OK. Pushed.
+- Live: EU D1 migrations 0001-0003; 0 readers. Worker 4b5e507b (pilot; ambassadors unchanged, 208 regions). Live smoke: status `{open:true, paused:false}`, unsigned webhook 401, old GET preview 410.
+- Missing secrets (owner H78 step 3a/3b): ALERTS_PILOT_KEY, ALERTS_PILOT_ALLOWLIST, RESEND_WEBHOOK_SECRET. Until set, pilot enrols nobody and the webhook answers 401.
+- `UPDATES_OPEN` stays false (site entry points hidden).
 
 ## Next tasks (suggested order)
 
-1. ALERTS-LAUNCH (Codex Sol): 80-reader cap and pause, pilot allowlist mode, Turnstile hostname/action check, Resend bounce/complaint webhook, cohort CPU/D1 measurement; deploy in pilot mode; hand owner H78.
-2. AUTHOR-PHOTOS-2 (Codex Luna + Haiku for the network rerun): name sanity check, rerun, commit.
-3. EM-SCOPE-3 parameterised routes and continent/world scopes; EM-SCOPE-1 detail on demand; GX-6 finish.
+1. When the owner gives the test address: generate ALERTS_PILOT_KEY, hash with `worker/scripts/alerts_pilot_hash.mjs` (address on stdin), `wrangler secret put` both; after the test send, read real CPU per tick from Cloudflare Workers metrics into docs/ALERTS_GLOBAL_S1_VERIFICATION.md.
+2. ALERTS-HARDEN (Codex Sol) before `ALERTS_OPEN = "true"`.
+3. GLOBAL-CLOUD-REFRESH design (owner rule: no local machine for recurring work); EM-SCOPE-3; EM-SCOPE-1; GX-6.
 
 ## Gotchas
 
 - Push races the daily ingest bot: fetch and merge `origin/main` before pushing.
-- Publish R2 data before pushing pages that read it (`publish_region_r2.py --all --remote`, then `--apply`).
-- With every country a region, tests that assumed "US/DE has no region" changed (groups admission, alerts fixture, Explore runtime).
-- `index.md` (landing) must not contain `${` (Framework interpolation test).
-- `build_author_photos.py` takes ~40 min cold; `--offline` fails when the author universe changed.
+- Codex worktrees need `npm ci` in `worker/` before a dispatch (sandbox is offline); atlas5/6/8/9 hold this session's work.
+- `build_author_photos.py` takes ~40 min cold and the SPARQL cache key changed this session.
 
 ## Needs owner input
 
-- H78 (research updates launch steps; step 1 can be done now). Existing: H39, H28, H42; optional H58; H64 deferred.
-- Owner confirmed 2026-12-01: privacy notice controller wording "created and run by Scott Coffin" plus the unfunded community service sentence.
+- H78 step 3 (address for the pilot allowlist, Resend webhook secret, then the test send). Existing: H39, H28, H42; optional H58; H64 deferred.

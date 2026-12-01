@@ -20,11 +20,15 @@ Last updated: 2026-12-01.
 
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
-1. Now, in the Resend dashboard (Domains > plastiverse.live): confirm open tracking and click tracking are OFF, and that your plan covers about 80 emails a week. Skim the Resend and Cloudflare data processing agreements (links in `docs/ALERTS_GLOBAL_DESIGN.md` section 6). Tell the agent "H78 step 1 done" or what you found.
-2. Read the data notice on the sign-up page (open https://plastiverse.live/updates, select "How we handle your data"). Tell the agent any wording to change.
-3. After the agent finishes ALERTS-LAUNCH it deploys pilot mode and asks you to sign up at /updates with your own address and confirm. The next Monday digest (or a manual trigger) comes only to you. Check: the message shows "signed-by plastiverse.live" (DKIM), Gmail offers "Unsubscribe" at the top (one-click headers), the plain-text part reads well, and there are no tracking links. Tell the agent "test send OK" or what is wrong.
+Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
+1. (Done) Now, in the Resend dashboard (Domains > plastiverse.live): confirm open tracking and click tracking are OFF, and that your plan covers about 80 emails a week. Skim the Resend and Cloudflare data processing agreements (links in `docs/ALERTS_GLOBAL_DESIGN.md` section 6). Tell the agent "H78 step 1 done" or what you found.
+2. (Done) Read the data notice on the sign-up page (open https://plastiverse.live/updates, select "How we handle your data"). Tell the agent any wording to change.
+3. Pilot mode is live (Worker 4b5e507b, 2026-12-01). Before the test send:
+   a. Tell the agent which address you will test with (only its keyed hash goes to Cloudflare), or set it yourself: in Git Bash from the repo, run `cd worker && ALERTS_PILOT_KEY=<a long random string> node scripts/alerts_pilot_hash.mjs` and type the address, then `npx wrangler secret put ALERTS_PILOT_KEY` (same string) and `npx wrangler secret put ALERTS_PILOT_ALLOWLIST` (the printed hash).
+   b. In Resend > Webhooks > Add endpoint: URL `https://api.plastiverse.live/alerts/webhook/resend`, events `email.bounced` and `email.complained`. Copy the signing secret (starts `whsec_`), then run `cd worker && npx wrangler secret put RESEND_WEBHOOK_SECRET` and paste it.
+   c. Then sign up at /updates with your own address and confirm. The next Monday digest (or a manual trigger) comes only to you. Check: the message shows "signed-by plastiverse.live" (DKIM), Gmail offers "Unsubscribe" at the top (one-click headers), the plain-text part reads well, and there are no tracking links. Tell the agent "test send OK" or what is wrong.
 4. California switchover: the agent drafts a short note for your Buttondown readers asking them to sign up again at /updates; you send it, then close Buttondown.
-5. Say "open updates" to open sign-ups to 80 readers.
+5. Say "open updates" to open sign-ups to 80 readers (the agent first finishes ALERTS-HARDEN, the remaining pre-opening privacy fixes).
 
 ### H31 is done (2026-11-17): the owner revoked the exposed OpenAI key; the new key is only in the ignored `.env`.
 

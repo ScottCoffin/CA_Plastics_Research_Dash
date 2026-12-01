@@ -342,3 +342,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-01 | EV-HEATMAP-FIX | Haiku (main repo) | Heatmap fill specificity and fit | Accepted as delivered | 1 run |
 | 2026-12-01 | EV-TABLE-FIX | Haiku (main repo) | Sort select, column widths | Accepted; lead removed the 640px table cap | 1 run |
 | 2026-12-01 | AUTHOR-PHOTOS | Sonnet (main repo, network) | Open-licence Commons photos | Accepted; name check left for AUTHOR-PHOTOS-2 | 1 run |
+| 2026-12-01 | ALERTS-LAUNCH a-d | Codex Sol (atlas5) | Cap/pause, pilot allowlist, Turnstile checks, Resend webhook | Sol review held the deploy (5 fixed now, rest to ALERTS-HARDEN); one Sol fix round accepted | 2 runs + 1 review |
+| 2026-12-01 | ALERTS-LAUNCH e | Codex Luna (atlas6) | 80-reader cohort D1 measurement | Accepted as delivered (max 39 statements/tick) | 1 run |
+| 2026-12-01 | ALERTS-LAUNCH watchdog | Codex Luna (atlas8) | Cloud rerun + issue for a missed weekly feed | Accepted as delivered | 1 run |
+| 2026-12-01 | AUTHOR-PHOTOS-2 | Codex Luna (atlas9) | Surname sanity check | Accepted; lead cut the SPARQL to one label (row blow-up) and excluded particles; online rerun by the lead in background | 1 run |

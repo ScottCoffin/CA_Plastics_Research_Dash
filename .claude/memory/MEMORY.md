@@ -13,3 +13,4 @@
 - [Every country at $0](every-country-at-zero-cost.md) — all countries incl. ultra-small get every feature; templates not hard-coded lists; hosting stays $0
 - [Evidence map framing](evidence-map-framing.md) — site is a living evidence map with scopes, not an atlas; never remove the landing story map
 - [Install what is needed](install-what-is-needed.md) — owner pre-authorized installing packages/tools for quality; pin versions, record them
+- [No local machine for recurring jobs](no-local-machine-for-recurring-jobs.md) — scheduled processes run in GitHub Actions / Worker cron with a cloud watchdog, never on the owner PC

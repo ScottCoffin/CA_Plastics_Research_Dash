@@ -193,8 +193,11 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
 - Research updates (ALERTS-GLOBAL): `alerts_weekly.yml` (Mon 13:17 UTC) runs `fetch_alert_week.py` then
   `upload_alert_week.py` to `api.plastiverse.live/alerts/feed/*` (Bearer `ALERTS_UPLOAD_SECRET`). EU D1
   `plastiverse-alerts` (binding `ALERTS_DB`) uses its own `worker/migrations_alerts/` (apply with
-  `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0002 applied). Every subscriber route answers 503
-  until `[vars] ALERTS_OPEN = "true"`; the */15 send cron also checks it. The 03:17 cron also runs `alerts_purge.ts`
+  `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0003 applied). Subscriber routes answer 503 unless
+  `[vars] ALERTS_OPEN` is "true" or "pilot" (since 2026-12-01, Worker 4b5e507b: pilot enrols/confirms/sends only to the HMAC
+  allowlist in secrets ALERTS_PILOT_KEY/ALERTS_PILOT_ALLOWLIST); the */15 send cron checks the same. Cap/pause/mail ceilings are
+  `[vars]` (80 readers; 20 + 80 mails/day; 2,400 digests/month); Resend webhook `/alerts/webhook/resend` (secret RESEND_WEBHOOK_SECRET).
+  `watchdog.yml` job `alerts-feed` reruns a missed weekly feed and opens an issue (no local machine needed; owner rule). The 03:17 cron also runs `alerts_purge.ts`
   (always, when ALERTS_DB is bound). Site pages `/updates`, `/updates/{confirm,manage,unsubscribe}` (`components/updates*.js`,
   constants in `components/api_config.js`); entry points render only when `UPDATES_OPEN` in `components/updates_entry.js` is
   true: flip it with ALERTS_OPEN, never before.
