@@ -334,3 +334,11 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-30 | ALERTS-GLOBAL slice 2 | Sonnet (atlas2) | Worker subscriptions/privacy | Accepted; lead moved the migration to its own folder, let manage links unsubscribe | 1 run |
 | 2026-12-01 | ALERTS-GLOBAL slice 3 | Sonnet (atlas4) | Worker upload, matching, sending | Accepted; lead cut the per-tick batch from 5 to 3 (D1 50-query limit), applied migration 0002 | 1 run |
 | 2026-12-01 | ALERTS-GLOBAL slice 3 | Haiku (atlas3) | Python uploader + workflow step | Accepted as delivered | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 4a | Haiku (main repo) | /updates pages | Accepted; Sonnet privacy fixes, lead added the header stylesheet | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 4b | Sonnet (main repo) | Worker purge job | Accepted as delivered | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 4a review | Sonnet (main repo) | Privacy review, data notice, shared header, api_config.js | Accepted; lead fixed a California import path | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 4c | Haiku (main repo) | Entry points behind UPDATES_OPEN | Accepted; committed with stage 4 routes | 1 run |
+| 2026-12-01 | EXPLORE-REGION-LINKS | Haiku (main repo) | Explore country tabs link to region pages | Accepted; lead kept the California box for the US | 1 run |
+| 2026-12-01 | EV-HEATMAP-FIX | Haiku (main repo) | Heatmap fill specificity and fit | Accepted as delivered | 1 run |
+| 2026-12-01 | EV-TABLE-FIX | Haiku (main repo) | Sort select, column widths | Accepted; lead removed the 640px table cap | 1 run |
+| 2026-12-01 | AUTHOR-PHOTOS | Sonnet (main repo, network) | Open-licence Commons photos | Accepted; name check left for AUTHOR-PHOTOS-2 | 1 run |

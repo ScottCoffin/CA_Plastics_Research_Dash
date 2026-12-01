@@ -18,12 +18,13 @@ Last updated: 2026-12-01.
 
 ## Do now
 
-### H77. Re-set the research-update upload secret on both sides (2 minutes)
-The weekly test run on 2026-12-01 found the GitHub secret `ALERTS_UPLOAD_SECRET` exists but is empty, so the week was built (421 works) but not uploaded. A Worker secret cannot be read back, so make one new value and put it in both places:
-1. In Git Bash: `py -3.14 -c "import secrets;print(secrets.token_urlsafe(32))"` and copy the output.
-2. GitHub: repo Settings > Secrets and variables > Actions > `ALERTS_UPLOAD_SECRET` > Update, paste, save.
-3. Cloudflare dashboard: Workers & Pages > `plastiverse-ambassadors` > Settings > Variables and Secrets > `ALERTS_UPLOAD_SECRET` > Edit, paste, Deploy.
-4. Tell the agent **"H77 done"**. The agent reruns the weekly workflow to confirm the upload (about 53 OpenAlex credits; nothing is emailed while updates are closed).
+### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
+The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
+1. Now, in the Resend dashboard (Domains > plastiverse.live): confirm open tracking and click tracking are OFF, and that your plan covers about 80 emails a week. Skim the Resend and Cloudflare data processing agreements (links in `docs/ALERTS_GLOBAL_DESIGN.md` section 6). Tell the agent "H78 step 1 done" or what you found.
+2. Read the data notice on the sign-up page (open https://plastiverse.live/updates, select "How we handle your data"). Tell the agent any wording to change.
+3. After the agent finishes ALERTS-LAUNCH it deploys pilot mode and asks you to sign up at /updates with your own address and confirm. The next Monday digest (or a manual trigger) comes only to you. Check: the message shows "signed-by plastiverse.live" (DKIM), Gmail offers "Unsubscribe" at the top (one-click headers), the plain-text part reads well, and there are no tracking links. Tell the agent "test send OK" or what is wrong.
+4. California switchover: the agent drafts a short note for your Buttondown readers asking them to sign up again at /updates; you send it, then close Buttondown.
+5. Say "open updates" to open sign-ups to 80 readers.
 
 ### H31 is done (2026-11-17): the owner revoked the exposed OpenAI key; the new key is only in the ignored `.env`.
 
@@ -254,6 +255,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H77 (2026-12-01): owner re-set `ALERTS_UPLOAD_SECRET` on GitHub and the Worker. Rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` shows it `ready`, feed `complete`. Nothing is emailed while updates are closed.
 - H76 (2026-12-01): owner created the EU D1 `plastiverse-alerts` (213c9816-470b-456d-a75d-429bba3ff3c7) and set `ALERTS_HASH_KEY` and `ALERTS_UPLOAD_SECRET` (Worker, via the dashboard after the CLI refused) plus the GitHub secret `ALERTS_UPLOAD_SECRET`; the lead bound the database (own migrations folder), applied the alerts migration and kept `/alerts/*` closed with `ALERTS_OPEN = "false"`.
 - H69 (2026-11-30): owner approved the revised Get updates design (prototype `.impeccable/sketches/alerts.html`, `docs/ALERTS_GLOBAL_DESIGN.md`) including the recommended defaults for section 10 items 8 (journal screen off by default, optional 1.0 citedness suggestion, unknown values kept) and 9 (abstracts up to 80 words / 1,200 bytes with Read more). ALERTS-GLOBAL build is eligible per section 9.
 - H75 (2026-11-29): owner approved the scope-shell prototype with conditions: every scope keeps California's interconnectivity (authors and institutions link to full profiles, work tags clickable), the Authors page keeps the full California design (filters, sorting, tags, drawer), fix the evidence-table year overflow. EM-SCOPE-3 phase 1 started.

@@ -88,3 +88,20 @@ tokens and old deliveries.
 - `alerts_weekly.yml` dispatched (run 46600201945): fetch `complete`, 421 works for 2026-11-23..29, 53 credits.
   The upload step found the GitHub secret `ALERTS_UPLOAD_SECRET` empty and skipped with a notice, as designed;
   owner task H77 re-sets the value on both sides, then the run is repeated to prove the upload.
+
+## Slice 4: site pages, purge and entry points (2026-12-01)
+
+- H77 done: rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); the EU D1 row is
+  `state = ready`, `feed_status = complete`.
+- Pages `/updates`, `/updates/confirm`, `/updates/manage`, `/updates/unsubscribe` (`components/updates.js`,
+  `updates_model.js`, `updates.css`, constants in `api_config.js`). Chromium walk at 1440/390 against a mocked API:
+  prefill `?place=KE&place=norway&topic=…&author=A123` shown in the summary; a hostile `?place=<img …>` is dropped;
+  tokens leave the address bar; confirm/manage only GET on load and unsubscribe sends nothing until the click;
+  no page overflow. A 503 `alerts_not_open` shows "Research updates open soon" and keeps every choice.
+- Data notice ("How we handle your data") names the controller, says the project is unfunded community service,
+  lists data held, processors, retention (48 h / 30 d / 28 d / 90 d keyed suppression) and rights.
+- Purge (`worker/src/alerts_purge.ts`, 03:17 cron, 13 statements in one batch): Worker tests 332 passed.
+- Entry points render nothing while `UPDATES_OPEN = false` (`components/updates_entry.js`).
+
+Still open before opening: ALERTS-LAUNCH (80-reader cap and pause, pilot allowlist mode, Turnstile
+hostname/action, Resend bounce/complaint webhook, cohort CPU/D1 measurement), then owner H78.

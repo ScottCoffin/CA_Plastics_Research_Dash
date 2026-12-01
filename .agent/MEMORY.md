@@ -79,6 +79,8 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
 - GP-GROUPS (2026-11-27): `scripts/build_groups.py` also emits `site/data/global/groups/scopes.json` from published roster/curation and Explore country metadata. Scoped group IDs, coverage, tree, flows and graph use the existing builders. `/groups` keeps `scope` in its URL alongside roster/tree/network filters. California membership requires explicit `US-CA` place evidence. Precision is reported at world scope from the shared review sample.
 - GRP-NAME-FIX (2026-11-26): optional group_tag name_correction follows the existing review/export path. The form and export omit names for non-organisation removals; the export also clears that ID's earlier correction. Group IDs are stable.
 - BFFP-REFRESH (2026-11-26): Sunday 08:43 UTC in bffp_roster_weekly.yml. build_groups_roster.py --fetch --incremental preserves published IDs and record dates while adding admitted organisations. Approved corrections and removals take precedence. A no-change refresh leaves public bytes stable. GitHub commits only checked group JSON. Hosted run 45917107414 passed and found no changed data.
+- GP-SCALE-2 complete 2026-12-01: all 208 regions (every country) have region pages; R2 tier via `publish_region_r2.py --all [--remote|--apply]`. Header Regions menus are filled by `components/regions_pop.js` from regions.json (never hard-code a region count). Open-licence author photos: `scripts/build_author_photos.py` -> `site/data/global/author_photos.json`, `components/author_photos.js` fills empty photo slots only.
+- Evidence page CSS: `design/components.css` paints `#evidence-root button` at specificity (2,2,1); heatmap fill rules use a doubled `:is(#ev-heatmap,.ev-heatmap)` prefix to win. Facet lists over 4 options (not topics) show their top 3 + Show more.
 - ADR-EVIDENCE-MAP-SCOPES-2026-11-29: the product is a living systematic evidence map and bibliometrics dashboard; regions are scopes on one template (`docs/EVIDENCE_MAP_IA.md`, D1-D7 accepted). Never remove the landing story map (`components/landing_story.js`). Hold the five largest remaining countries until EM-SCOPE-1 (data diet) lands.
 
 ## Verified API facts
@@ -192,7 +194,10 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
   `upload_alert_week.py` to `api.plastiverse.live/alerts/feed/*` (Bearer `ALERTS_UPLOAD_SECRET`). EU D1
   `plastiverse-alerts` (binding `ALERTS_DB`) uses its own `worker/migrations_alerts/` (apply with
   `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0002 applied). Every subscriber route answers 503
-  until `[vars] ALERTS_OPEN = "true"`; the */15 send cron also checks it.
+  until `[vars] ALERTS_OPEN = "true"`; the */15 send cron also checks it. The 03:17 cron also runs `alerts_purge.ts`
+  (always, when ALERTS_DB is bound). Site pages `/updates`, `/updates/{confirm,manage,unsubscribe}` (`components/updates*.js`,
+  constants in `components/api_config.js`); entry points render only when `UPDATES_OPEN` in `components/updates_entry.js` is
+  true: flip it with ALERTS_OPEN, never before.
 - `.github/workflows/ci.yml` runs lint, tests, and the build on pushes, pull
   requests, and manual dispatches.
 - The ambassador export workflow rebuilds the public group files when approved tags or affiliations change. Use `scripts/build_groups_roster.py --apply-curation` to apply approved removals without a raw roster cache, then `scripts/build_groups.py`. See `docs/AMBASSADOR_EXPORT.md`.

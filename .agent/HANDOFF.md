@@ -1,33 +1,36 @@
-# Handoff — 2026-12-01 — Stage 3 live (132 regions), research updates slices 1-3 deployed closed
+# Handoff — 2026-12-01 — Every country live (208 regions); research updates built, closed; evidence page fixes live
 
-## Done this session (all pushed; hosted CI green unless noted)
+## Done this session (pushed unless noted; hosted CI green unless noted)
 
-- GP-SCALE-2 stage 3 live: 54 more countries (Ghana..Mozambique, incl. Indonesia, Italy, Malaysia, Mexico) in `ee434b72e`; 132 region pages. R2 publish 22,066 PUTs, no errors. `add_registry_countries.py --skip` holds the five largest (United States, India, Japan, Germany, United Kingdom) for stage 4. Checks: GP-1, region links (1,443 pages / 105,278 links), band smoke, axe 59 routes, all clean; live Chromium smoke of Indonesia/Mexico/Gibraltar (6 pages x 1440/390, 36 loads) clean against plastiverse.live + data.plastiverse.live.
-- Worker `ece04102` deployed from `ee434b72e` (H70). Ambassadors open for all 132 regions (`7c3fc6c37`, `worker/deployed_regions.json`). Secrets intact after the deploy.
-- ALERTS-GLOBAL (H69 approved) slices 1-3: weekly feed (`fetch_alert_week.py`, `alerts_weekly.yml` Mon 13:17 UTC), Worker subscriptions/privacy (`worker/src/alerts.ts`), upload API + matching + idempotent send cron (`alerts_feed.ts`, `alerts_send.ts`, `upload_alert_week.py`). EU D1 `plastiverse-alerts` bound with its own `worker/migrations_alerts/` (0001-0002 applied remote). Closed: every subscriber route answers 503 until `ALERTS_OPEN = "true"` (live-checked); feed routes need the bearer (401 live-checked). Evidence: `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
-- Workflow dispatch 2026-12-01 (run 46600201945): fetch complete, 421 works, 53 credits; upload skipped because the GitHub secret `ALERTS_UPLOAD_SECRET` is empty (H77).
+- H77 done: `alerts_weekly.yml` rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` row `ready`, feed `complete`.
+- ALERTS-GLOBAL slice 4 (a2a338935): `/updates`, `/updates/{confirm,manage,unsubscribe}` (Haiku; Sonnet privacy review), Worker purge job in the 03:17 cron (Sonnet), constants in `components/api_config.js`; data notice says the project is unfunded community service (owner). Entry points behind `UPDATES_OPEN = false` (`components/updates_entry.js`, in 1f9c06076). Evidence: `docs/ALERTS_GLOBAL_S1_VERIFICATION.md` "Slice 4". Worker NOT redeployed yet (purge goes live with the next Worker deploy).
+- EXPLORE-REGION-LINKS (e85073260). EV-CALLOUT-FIX (91a650872): the In development notice was one word per line. EV-FILTER-FIX (40adaa28d) and 554811355: journal rows no longer overlap; Journal, Work type, Sector show top 3 + Show more; header Regions menus filled from regions.json (`components/regions_pop.js`, no more "2 regions").
+- 765620ed6: heatmap cells coloured by relative magnitude (fill rules outrank `components.css`) and fit 1280/1440 without side-scroll; works table no longer capped at 640px, Sort by select works, newest first; open-licence author photos for 359 authors (`site/data/global/author_photos.json`).
+- GP-SCALE-2 stage 4 (1f9c06076, 53a3d466b): the last 76 countries incl. US/India/UK/Germany/Japan; 208 regions; batch 205 min; Git budget 278.7 MB / 1 GB; R2 publish 66,749 PUTs (see State).
 
 ## State of the repo
 
-- Main clean after this seal. Gate on `540cec32a`: 4,337 passed, Worker 322, build OK; CI green on `ee434b72e`.
-- Worktrees `C:\codexws\atlas` and `atlas2` hold stale, already-integrated slice 1-2 copies (hard reset was refused by the permission classifier; reset them with `git -C C:/codexws/atlasN checkout -B codex-ws main` and clean by hand, or ignore). `atlas3`/`atlas4` were used for slice 3 and are integrated.
-- Codex credits return Dec 1 2026 17:00: then Codex Luna/Sol again (memory `route-workers-by-runtime`).
+- Gate on b3415705d: 4,393 passed, Worker 332, build OK; everything through 8b234192a pushed, CI and Pages deploy green.
+- Stage 4 live 2026-12-01 14:45: R2 `--remote` dry run 0 PUTs; live smoke United States, India, Germany, Western Sahara (overview, evidence, authors at 1440/390, 24 loads) clean; header Regions menu reads 208 regions. Evidence fixes verified live on Mexico and California (heatmap fills, no side-scroll at 1440, table fills panel, newest first, Sort by works, top-3 filters).
+- Worker `8880ea68` deployed 2026-12-01 from main (H70): 208 regions (live `/auth/start` bad-region check lists 208), alerts purge in the 03:17 cron, alerts still closed (`alerts_not_open`), secrets intact. Ambassadors open for all 208 regions (b3415705d).
+- R2 publisher gained `--workers N` (86a278e8c) and a Windows-safe counter write (8b234192a); stage 4 needed three resumes (two "could not read or update publish data" stops, fixed by the retry). Use `--workers 8`.
+- `framework/dist-*` build folders and `scratch/` previews are ignored.
 
 ## Next tasks (suggested order)
 
-1. H77 then rerun `gh workflow run alerts_weekly.yml`; confirm the upload published (`wrangler d1 execute ALERTS_DB --remote --command "SELECT week_start,status FROM alert_weeks"`). Week 2026-11-23 will then be "ready"; sending stays off.
-2. ALERTS-GLOBAL slice 4: site pages `/updates`, `/updates/confirm`, `/updates/manage`, `/updates/unsubscribe` from `.impeccable/sketches/alerts.html` (design section 9), entry points (main page, region pages, California subscribe links), Turnstile on subscribe; purge job for expired tokens/pending sign-ups/old deliveries; then an owner-only test send (DKIM, one-click unsubscribe headers, plain text) and a cohort D1/CPU measurement before `ALERTS_OPEN = "true"` (owner go/no-go).
-3. EXPLORE-REGION-LINKS (size S): Explore's country tabs still show the old preview notice instead of linking to the live region pages.
-4. GP-SCALE-2 stage 4: 76 countries incl. the held five (check sizes; US/India likely need R2 views and the data diet). Same recipe as stage 3.
-5. EM-SCOPE-3 next: parameterised routes and continent/world scopes. EM-SCOPE-1 evidence detail on demand; GX-6 finish.
+1. ALERTS-LAUNCH (Codex Sol): 80-reader cap and pause, pilot allowlist mode, Turnstile hostname/action check, Resend bounce/complaint webhook, cohort CPU/D1 measurement; deploy in pilot mode; hand owner H78.
+2. AUTHOR-PHOTOS-2 (Codex Luna + Haiku for the network rerun): name sanity check, rerun, commit.
+3. EM-SCOPE-3 parameterised routes and continent/world scopes; EM-SCOPE-1 detail on demand; GX-6 finish.
 
 ## Gotchas
 
 - Push races the daily ingest bot: fetch and merge `origin/main` before pushing.
-- `smoke_region_bands.py --live-r2` from a local origin fails on CORS (R2 allows only https://plastiverse.live); smoke the live site instead.
-- `wrangler deploy` warns it overrides the remote config; dashboard-set secrets survive (checked with `wrangler secret list`).
-- Alerts migrations: `wrangler d1 migrations apply ALERTS_DB --remote` (never `DB`).
+- Publish R2 data before pushing pages that read it (`publish_region_r2.py --all --remote`, then `--apply`).
+- With every country a region, tests that assumed "US/DE has no region" changed (groups admission, alerts fixture, Explore runtime).
+- `index.md` (landing) must not contain `${` (Framework interpolation test).
+- `build_author_photos.py` takes ~40 min cold; `--offline` fails when the author universe changed.
 
 ## Needs owner input
 
-- H77 (re-set the upload secret on both sides). Existing: H39, H28, H42, optional H58; H64 deferred.
+- H78 (research updates launch steps; step 1 can be done now). Existing: H39, H28, H42; optional H58; H64 deferred.
+- Owner confirmed 2026-12-01: privacy notice controller wording "created and run by Scott Coffin" plus the unfunded community service sentence.
