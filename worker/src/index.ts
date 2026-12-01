@@ -1,5 +1,6 @@
 import { handleAlerts } from "./alerts";
 import { handleAlertsFeed } from "./alerts_feed";
+import { runAlertsPurge } from "./alerts_purge";
 import { runAlertSends } from "./alerts_send";
 import { type Ctx, handleMe, handleSignout, handleStart, handleVerify } from "./auth";
 import { runCleanup } from "./cleanup";
@@ -187,6 +188,14 @@ export default {
     }
     const counts = await runCleanup(env.DB, Date.now());
     console.log("cleanup", JSON.stringify(counts));
+    // Privacy purge runs whenever the alerts database is bound, even while ALERTS_OPEN is "false".
+    if (env.ALERTS_DB) {
+      try {
+        console.log("alerts purge", JSON.stringify(await runAlertsPurge(env.ALERTS_DB, Date.now())));
+      } catch (err) {
+        console.error("alerts purge error", err instanceof Error ? err.name : "unknown");
+      }
+    }
     const reminders = await runReminders(env, Date.now(), liveFetch);
     console.log("reminders", JSON.stringify(reminders));
   },

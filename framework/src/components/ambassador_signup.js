@@ -6,12 +6,10 @@
 import {globalDataUrl} from "./atlas.js";
 import {ATLAS_REGIONS} from "./region_registry.js";
 import {activeRegions, deepLinkFrom, mountWorkspace} from "./ambassador_workspace.js";
+import {API_BASE, TURNSTILE_SITE_KEY, TURNSTILE_SCRIPT} from "./api_config.js";
 
-/** The one API base. Every Worker call goes through apiUrl() and api() below. */
-export const API_BASE = "https://api.plastiverse.live";
-/** Turnstile site key (public). While it is PENDING-OWNER no Turnstile script loads and email is disabled. */
-export const TURNSTILE_SITE_KEY = "0x4AAAAAAGSpAKBkj-_OosMX";
-export const TURNSTILE_SCRIPT = "https://challenges.cloudflare.com/turnstile/v0/api.js";
+// The three constants live in api_config.js (shared with updates.js); re-exported so existing importers keep working.
+export {API_BASE, TURNSTILE_SITE_KEY, TURNSTILE_SCRIPT};
 /** Contribution terms version. Must match worker/src/signup.ts TERMS_VERSION. */
 export const TERMS_VERSION = "v1";
 export const STEP_COUNT = 4;

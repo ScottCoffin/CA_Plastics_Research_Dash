@@ -59,8 +59,13 @@ def test_orcid_links_point_at_the_worker_start_route() -> None:
 
 def test_single_api_constant_and_every_fetch_is_credentialed() -> None:
     text = _text(MODULE)
-    assert text.count(f"https://{API_HOST}") == 1, "the API base is one constant"
-    assert re.search(r'export const API_BASE = "https://api\.plastiverse\.live";', text)
+    # The constants moved to api_config.js and are re-exported.
+    config = _text(COMPONENTS / "api_config.js")
+    assert text.count(f"https://{API_HOST}") == 0 and config.count(f"https://{API_HOST}") == 1, (
+        "the API base is one constant"
+    )
+    assert re.search(r'export const API_BASE = "https://api\.plastiverse\.live";', config)
+    assert re.search(r"export \{API_BASE, TURNSTILE_SITE_KEY, TURNSTILE_SCRIPT\};", text)
     fetches = re.findall(r"\bfetch\(([A-Za-z]+)\(", text)
     # Worker calls go through api(); the only other fetches are two same-origin site files (the
     # offered-regions index, GP-SCALE-4, and the combined eligibility file, GP-SCALE-5), without
@@ -97,7 +102,7 @@ def test_no_email_or_session_is_kept_in_the_browser_or_url() -> None:
 def test_turnstile_loads_only_on_the_email_step() -> None:
     text = _text(MODULE)
     script = "https://challenges.cloudflare.com/turnstile/v0/api.js"
-    assert text.count(script) == 1
+    assert _text(COMPONENTS / "api_config.js").count(script) == 1 and text.count(script) == 0
     assert script not in _text(PAGE)
     # mountTurnstile is called from stepEmail only, and stepEmail is reached only via renderStep(4).
     step_email = re.search(r"async function stepEmail\(\) \{(.*?)\n\}\n", text, re.S)
@@ -106,7 +111,10 @@ def test_turnstile_loads_only_on_the_email_step() -> None:
     assert len(_module_calls("loadTurnstile")) == 1  # called only by mountTurnstile
     assert "renderStep(4)" in text and text.count("return stepEmail()") == 1
     # The key is public and set; the PENDING fallback stays in code.
-    assert re.search(r'export const TURNSTILE_SITE_KEY = "0x[A-Za-z0-9_-]+";', text)
+    assert re.search(
+        r'export const TURNSTILE_SITE_KEY = "0x[A-Za-z0-9_-]+";',
+        _text(COMPONENTS / "api_config.js"),
+    )
     assert 'PENDING = "PENDING-OWNER"' in text
     assert "Email confirmation opens soon." in text
 

@@ -74,6 +74,11 @@ GLOBAL_PAGES = (
     "glossary.md",
     "groups.md",
     "author.md",
+    # ALERTS-GLOBAL slice 4a: research updates (sign-up, confirm, manage, unsubscribe).
+    "updates.md",
+    "updates/confirm.md",
+    "updates/manage.md",
+    "updates/unsubscribe.md",
 )
 
 
