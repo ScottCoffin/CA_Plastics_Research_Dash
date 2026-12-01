@@ -5,6 +5,9 @@ export interface MailLinks {
   settingsUrl: string;
   /** One-click unsubscribe from reminders (GET shows a confirmation page, POST turns reminders off). */
   unsubscribeUrl: string;
+  /** Link texts for mail that is not about reminders (defaults keep the ambassador wording). */
+  settingsLabel?: string;
+  unsubscribeLabel?: string;
 }
 
 export interface RenderedMail {
@@ -96,7 +99,7 @@ export function brandedHtml({ preheader, heading, bodyHtml, button, nextSteps, l
     ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 0;background-color:#C5EADF;border-radius:6px"><tr><td style="padding:16px 18px;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5"><strong style="font-size:16px">What's next</strong><br>${escapeHtml(nextSteps)}</td></tr></table>`
     : "";
   const safeFooter = links
-    ? `<tr><td style="padding:20px 28px 24px;color:#436487;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.6"><a href="${escapeHtml(links.settingsUrl)}" style="color:#436487;text-decoration:underline">Notification settings</a><br><a href="${escapeHtml(links.unsubscribeUrl)}" style="color:#436487;text-decoration:underline">Unsubscribe from reminders</a></td></tr>`
+    ? `<tr><td style="padding:20px 28px 24px;color:#436487;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.6"><a href="${escapeHtml(links.settingsUrl)}" style="color:#436487;text-decoration:underline">${escapeHtml(links.settingsLabel ?? "Notification settings")}</a><br><a href="${escapeHtml(links.unsubscribeUrl)}" style="color:#436487;text-decoration:underline">${escapeHtml(links.unsubscribeLabel ?? "Unsubscribe from reminders")}</a></td></tr>`
     : "";
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(heading)}</title></head><body style="margin:0;padding:0;background-color:#FFF8DF;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif"><span style="display:none;mso-hide:all;font-size:1px;line-height:1px;max-height:0;max-width:0;overflow:hidden;opacity:0;color:transparent">${escapeHtml(preheader)}</span><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFF8DF"><tr><td align="center" style="padding:28px 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px"><tr><td bgcolor="#17263D" style="padding:18px 24px;background-color:#17263D;color:#FFFFFF"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle" style="padding-right:12px"><img src="https://plastiverse.live/assets/apple-touch-icon.png" width="48" height="48" alt="Plastiverse Live" style="display:block;width:48px;height:48px;border:0"></td><td valign="middle" style="color:#FFFFFF;font-family:'Helvetica Neue',Arial,sans-serif;font-size:20px;font-weight:bold">Plastiverse Live</td></tr></table></td></tr><tr><td style="padding:28px;background-color:#FFFFFF;color:#17263D"><h1 style="margin:0 0 20px;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:25px;line-height:1.25">${escapeHtml(heading)}</h1>${bodyHtml}${safeButton}${safeNextSteps}</td></tr>${safeFooter}</table></td></tr></table></body></html>`;
 }

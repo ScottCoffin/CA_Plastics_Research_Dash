@@ -332,3 +332,5 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-29 | Wording slices 2-6 | Haiku x3 (atlas3/4/5) | Evidence-map wording | Accepted; lead fixed site title and region-name ratchet | 3 runs |
 | 2026-11-30 | ALERTS-GLOBAL slice 1 | Haiku (atlas) | Weekly alert feed | Accepted; lead defaulted the California registry map, tagged planned regions, added a credit print | 1 run |
 | 2026-11-30 | ALERTS-GLOBAL slice 2 | Sonnet (atlas2) | Worker subscriptions/privacy | Accepted; lead moved the migration to its own folder, let manage links unsubscribe | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 3 | Sonnet (atlas4) | Worker upload, matching, sending | Accepted; lead cut the per-tick batch from 5 to 3 (D1 50-query limit), applied migration 0002 | 1 run |
+| 2026-12-01 | ALERTS-GLOBAL slice 3 | Haiku (atlas3) | Python uploader + workflow step | Accepted as delivered | 1 run |

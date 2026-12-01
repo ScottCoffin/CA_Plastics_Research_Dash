@@ -29,6 +29,11 @@ export interface Env {
   ALERTS_MAIL_DAILY_CEILING?: string;
   /** "true" opens /alerts/*; anything else (or unset) answers 503 alerts_not_open even with ALERTS_DB bound. */
   ALERTS_OPEN?: string;
+  /** Bearer secret for the weekly feed upload (POST /alerts/feed/*). Unset means every upload answers 401. */
+  ALERTS_UPLOAD_SECRET?: string;
+  /** Daily and monthly ceilings for digest send attempts (defaults 90 and 2700). */
+  ALERTS_SEND_DAILY_CEILING?: string;
+  ALERTS_SEND_MONTHLY_CEILING?: string;
 }
 
 /** Fail closed: a missing secret is a server error, never a silent fallback. */

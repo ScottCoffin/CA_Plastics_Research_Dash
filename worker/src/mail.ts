@@ -9,10 +9,21 @@ export interface OutgoingMail {
   html?: string;
   /** Optional extra headers, e.g. RFC 8058 List-Unsubscribe on non-essential mail. */
   headers?: Record<string, string>;
+  /** Provider idempotency key: a repeat within the provider window never sends twice. */
+  idempotencyKey?: string;
+}
+
+/** A provider answer with a non-success status (as opposed to a network failure, whose outcome is uncertain). */
+export class MailHttpError extends Error {
+  constructor(readonly status: number) {
+    super(`resend responded ${status}`);
+    this.name = "MailHttpError";
+  }
 }
 
 export interface EmailSender {
-  send(mail: OutgoingMail): Promise<void>;
+  /** Resolves with the provider message ID when it gives one. */
+  send(mail: OutgoingMail): Promise<string | void>;
 }
 
 /** Production sender: Resend HTTP API (free tier, plastiverse.live sender with SPF/DKIM). */
@@ -23,10 +34,14 @@ export class ResendSender implements EmailSender {
     private readonly fetchImpl: typeof fetch = (...args) => fetch(...args),
   ) {}
 
-  async send(mail: OutgoingMail): Promise<void> {
+  async send(mail: OutgoingMail): Promise<string | void> {
     const response = await this.fetchImpl("https://api.resend.com/emails", {
       method: "POST",
-      headers: { Authorization: `Bearer ${this.apiKey}`, "Content-Type": "application/json" },
+      headers: {
+        Authorization: `Bearer ${this.apiKey}`,
+        "Content-Type": "application/json",
+        ...(mail.idempotencyKey !== undefined ? { "Idempotency-Key": mail.idempotencyKey } : {}),
+      },
       body: JSON.stringify({
         from: this.from,
         to: [mail.to],
@@ -36,7 +51,13 @@ export class ResendSender implements EmailSender {
         ...(mail.headers !== undefined ? { headers: mail.headers } : {}),
       }),
     });
-    if (!response.ok) throw new Error(`resend responded ${response.status}`);
+    if (!response.ok) throw new MailHttpError(response.status);
+    try {
+      const body = (await response.json()) as { id?: unknown };
+      if (typeof body.id === "string") return body.id;
+    } catch {
+      // The provider accepted the message; a missing ID body is not a failure.
+    }
   }
 }
 

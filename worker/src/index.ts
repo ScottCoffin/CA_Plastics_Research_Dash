@@ -1,4 +1,6 @@
 import { handleAlerts } from "./alerts";
+import { handleAlertsFeed } from "./alerts_feed";
+import { runAlertSends } from "./alerts_send";
 import { type Ctx, handleMe, handleSignout, handleStart, handleVerify } from "./auth";
 import { runCleanup } from "./cleanup";
 import { handleCoauthors } from "./coauthors";
@@ -63,6 +65,12 @@ export async function handle(
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
     if (url.pathname.startsWith("/alerts/")) {
+      // The weekly feed upload answers behind its own bearer secret whenever the database is bound, so the pipeline can be
+      // tested before launch. It never depends on ALERTS_OPEN.
+      if (url.pathname.startsWith("/alerts/feed/")) {
+        if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
+        return withCors(await handleAlertsFeed(request, url, env, env.ALERTS_DB, ctx.now));
+      }
       // Alerts live in their own database. Without the binding, or until ALERTS_OPEN is "true", every route is closed.
       if (env.ALERTS_DB === undefined || env.ALERTS_OPEN !== "true") return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
       const res = await handleAlerts(request, url, env, env.ALERTS_DB, ctx);
@@ -168,10 +176,15 @@ export default {
     return handle(request, env);
   },
   /**
+   * The every-15-minutes cron: one batch of weekly research-update sends (only while ALERTS_OPEN is "true"). Counts only in the log.
    * Cron "17 3 * * *": expired sign-up state and stale pending sign-ups (cleanup), then the fortnightly reminder pass.
    * Logs counts only.
    */
-  async scheduled(_controller: ScheduledController, env: Env): Promise<void> {
+  async scheduled(controller: ScheduledController, env: Env): Promise<void> {
+    if (controller.cron === "*/15 * * * *") {
+      console.log("alerts sends", JSON.stringify(await runAlertSends(env, Date.now())));
+      return;
+    }
     const counts = await runCleanup(env.DB, Date.now());
     console.log("cleanup", JSON.stringify(counts));
     const reminders = await runReminders(env, Date.now(), liveFetch);

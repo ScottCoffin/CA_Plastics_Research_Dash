@@ -54,3 +54,28 @@ ADR-ALERTS-GLOBAL-DESIGN-2026-11-30).
 Deferred to slice 3 or launch: the 80-reader cap and intake reserve, a purge job for stale pending sign-ups and
 expired tokens, the site pages `/updates/confirm` and `/updates/manage`, Resend webhook suppression, the
 Turnstile hostname/action check, and a cookie session for settings instead of rotating single-use links.
+
+## Slice 3: upload, matching and sending (2026-12-01)
+
+- Python: `src/atlas/alerts/upload.py` and `scripts/upload_alert_week.py` validate the file (schema, count,
+  checksum), post works then sources in chunks of 200 to `/alerts/feed/chunk` and publish with
+  `/alerts/feed/publish` (Bearer `ALERTS_UPLOAD_SECRET`; retries only 429/5xx; the secret never appears in
+  messages). `alerts_weekly.yml` uploads after keeping the artifact. Tests: 61 passed with the feed tests.
+- Worker: `src/alerts_feed.ts` (constant-time bearer check; idempotent staged chunks per build, kind and number;
+  publish validates every chunk and count, then writes works, match keys and the journal snapshot in one batch;
+  a ready week is immutable; partial or exhausted weeks are marked failed and send nothing),
+  `src/alerts_send.ts` (cron every 15 minutes from Monday 14:00 UTC, only while `ALERTS_OPEN` is "true";
+  3 readers per tick, about 30 D1 queries; unique subscriber/week claim with a lease; frozen payload; Resend
+  idempotency key `alerts-<week>-<subscriber>`; daily 90 and monthly 2,700 send ceilings; retries for 24 hours),
+  `src/alerts_places.ts` (ISO country to continent). Migration `migrations_alerts/0002_alerts_feed_send.sql`
+  applied to the EU database on 2026-12-01.
+- Matching follows design section 2: in one rule a work needs all selected topics and any selected place ("all
+  topics" also admits untagged works); follows qualify on their own; excluded journals drop a work; a citedness
+  minimum drops it only when the metric is known and lower (equal passes, unknown stays). Newest first, work ID
+  tie-break, up to 10 works with excerpts and Read more links, per-place counts with an overlap note.
+- Worker tests: 322 passed; typecheck clean.
+
+Still open before opening (`ALERTS_OPEN = "true"`): slice 4 site pages (`/updates`, `/updates/confirm`,
+`/updates/manage`, `/updates/unsubscribe`) and entry points; an owner-only test send (DKIM, one-click headers,
+plain text); Resend plan and privacy check; D1/CPU measurement with a full cohort; a purge job for expired
+tokens and old deliveries.

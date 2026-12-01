@@ -60,3 +60,11 @@ jobs:
           path: alerts_week.json
           if-no-files-found: error
           retention-days: 30
+
+      # Posts the week to the Worker. Without ALERTS_UPLOAD_SECRET the script prints a notice and succeeds.
+      - name: Upload the alert week to the Worker
+        if: steps.secret.outputs.ready == 'true'
+        env:
+          ALERTS_UPLOAD_SECRET: ${{ secrets.ALERTS_UPLOAD_SECRET }}
+          ALERTS_API_BASE: https://api.plastiverse.live
+        run: python scripts/upload_alert_week.py --file alerts_week.json
