@@ -335,22 +335,27 @@ function installBrowser({search, responses}) {
   return {requests, urlCalls};
 }
 
-check("confirm page: token leaves the address bar, one GET on load, one POST after the click", async () => {
+check("confirm page: token leaves the address bar, previews on load and confirms after the click", async () => {
   const {requests, urlCalls} = installBrowser({
     search: `?token=${TOKEN}`,
-    responses: {"GET /alerts/confirm": [200, {ok: true, valid: true}], "POST /alerts/confirm": [200, {ok: true, state: "active"}]},
+    responses: {"POST /alerts/confirm/preview": [200, {ok: true, valid: true}], "POST /alerts/confirm": [200, {ok: true, state: "active"}]},
   });
   const root = makeEl();
   await mountConfirm(root);
   assert.deepEqual(urlCalls, ["/updates/x"], "token removed with replaceState");
   assert.equal(location.search, "");
   assert.equal(requests.length, 1);
-  assert.equal(requests[0].method, "GET");
-  assert.ok(requests.every((r) => r.credentials === "omit" && r.referrerPolicy === "no-referrer"));
+  assert.equal(new URL(requests[0].url).pathname, "/alerts/confirm/preview");
   await root.querySelector("[data-action]").querySelector("[data-confirm]").click();
-  const posts = requests.filter((r) => r.method === "POST");
-  assert.equal(posts.length, 1);
-  assert.deepEqual(JSON.parse(posts[0].body), {token: TOKEN});
+  assert.equal(requests.length, 2);
+  assert.equal(new URL(requests[1].url).pathname, "/alerts/confirm");
+  for (const request of requests) {
+    assert.equal(request.method, "POST");
+    assert.equal(new URL(request.url).search, "");
+    assert.deepEqual(JSON.parse(request.body), {token: TOKEN});
+    assert.equal(request.credentials, "omit");
+    assert.equal(request.referrerPolicy, "no-referrer");
+  }
   assert.ok(!JSON.stringify(root).includes(TOKEN), "token is not written into the page");
 });
 
@@ -379,11 +384,11 @@ check("a malformed or missing token is stripped too and sends nothing", async ()
   }
 });
 
-check("manage page: token stripped, only GETs on load, a refused link never says whether an address exists", async () => {
+check("manage page: token stripped, settings preview posts it in the body, refused links do not identify readers", async () => {
   const {requests, urlCalls} = installBrowser({
     search: `?token=${TOKEN}`,
     responses: {
-      "GET /alerts/settings": [400, {ok: false, error: "invalid_token"}],
+      "POST /alerts/settings/preview": [400, {ok: false, error: "invalid_token"}],
       "GET /data/global/countries.json": [200, {countries: []}],
       "GET /data/global/regions.json": [200, {regions: []}],
     },
@@ -391,7 +396,11 @@ check("manage page: token stripped, only GETs on load, a refused link never says
   const root = makeEl();
   await mountManage(root);
   assert.equal(urlCalls.length, 1);
-  assert.ok(requests.every((r) => r.method === "GET"));
+  const posts = requests.filter((r) => r.method === "POST");
+  assert.equal(posts.length, 1);
+  assert.equal(new URL(posts[0].url).pathname, "/alerts/settings/preview");
+  assert.equal(new URL(posts[0].url).search, "");
+  assert.deepEqual(JSON.parse(posts[0].body), {token: TOKEN});
   const text = root.querySelector('[data-status="page"]').textContent;
   assert.match(text, /expired or was already used/);
   assert.ok(!/subscribed|no such|not found|unknown address/i.test(text));

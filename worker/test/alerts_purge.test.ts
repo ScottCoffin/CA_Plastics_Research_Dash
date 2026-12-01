@@ -161,6 +161,16 @@ describe("alerts purge", () => {
     expect(Object.values(again).every((v) => v === 0)).toBe(true);
   });
 
+  it("erases aggregate webhook counts from UTC days older than 90 days", async () => {
+    const day = Math.floor(NOW / DAY) * DAY;
+    for (const from of [91, 90, 1]) {
+      await db().prepare("INSERT INTO alert_webhook_counts (day, kind, count) VALUES (?1, 'complaint', 2)").bind(day - from * DAY).run();
+    }
+    expect((await runAlertsPurge(db(), NOW)).webhook_counts).toBe(1);
+    expect((await db().prepare("SELECT day FROM alert_webhook_counts ORDER BY day").all()).results)
+      .toEqual([{ day: day - 90 * DAY }, { day: day - DAY }]);
+  });
+
   it("uses a constant number of statements regardless of row count", async () => {
     const measure = async (): Promise<number> => {
       let statements = 0;

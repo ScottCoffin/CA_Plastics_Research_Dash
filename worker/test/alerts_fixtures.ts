@@ -8,6 +8,7 @@ export const DAY = 24 * 60 * 60 * 1000;
 export const HOUR = 60 * 60 * 1000;
 
 export const ALERTS_TABLES = [
+  "alert_webhook_counts",
   "alert_staged_chunks",
   "alert_deliveries",
   "alert_week_sources",
@@ -31,6 +32,42 @@ export const ALERTS_TABLES = [
 export async function clearAlerts(): Promise<void> {
   for (const table of ALERTS_TABLES) await env.ALERTS_DB.prepare(`DELETE FROM ${table}`).run();
   await env.DB.prepare("DELETE FROM outbox").run();
+}
+
+/** Extend the shared offline Siteverify fake with the fields required by the alerts forms. */
+export function mockAlertsTurnstile(): void {
+  const baseFetch = globalThis.fetch;
+  globalThis.fetch = async (input, init) => {
+    const response = await baseFetch(input, init);
+    if (input !== "https://challenges.cloudflare.com/turnstile/v0/siteverify") return response;
+    const token = (init?.body as FormData).get("response");
+    return Response.json({
+      ...await response.json<Record<string, unknown>>(),
+      hostname: "plastiverse.live",
+      action: token === "recover-token" ? "alerts_recover" : "alerts_subscribe",
+    });
+  };
+}
+
+export function alertRequest(path: string, body?: unknown, overrides: Partial<Env> = {}, now = Date.now()): Promise<Response> {
+  return handle(new Request(`${SITE}${path}`, body === undefined ? {} : {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.50" },
+    body: JSON.stringify(body),
+  }), { ...env, ...overrides }, now);
+}
+
+export function signupBody(email: string): Record<string, unknown> {
+  return { email, consent: true, turnstileToken: "signup-token", rules: [{ topics: "all", places: ["world"] }] };
+}
+
+export async function rowCount(table: string, db: D1Database = env.ALERTS_DB): Promise<number> {
+  return (await db.prepare(`SELECT COUNT(*) AS n FROM ${table}`).first<{ n: number }>())?.n ?? 0;
+}
+
+export async function outboxToken(email: string): Promise<string | null> {
+  const body = await env.DB.prepare("SELECT body FROM outbox WHERE to_address = ?1 ORDER BY id DESC LIMIT 1").bind(email).first<string>("body");
+  return body?.match(/token=([A-Za-z0-9_-]{43})/)?.[1] ?? null;
 }
 
 export function upload(path: string, body: unknown, token: string | null = SECRET, e: Env = env as unknown as Env): Promise<Response> {

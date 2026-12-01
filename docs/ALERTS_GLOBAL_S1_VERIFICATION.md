@@ -105,3 +105,33 @@ tokens and old deliveries.
 
 Still open before opening: ALERTS-LAUNCH (80-reader cap and pause, pilot allowlist mode, Turnstile
 hostname/action, Resend bounce/complaint webhook, cohort CPU/D1 measurement), then owner H78.
+
+## Cohort measurement (80 readers, local D1)
+
+Measured with the Worker Vitest workerd runtime, a deterministic 450-work week and a capturing sender.
+
+| Measure | Result |
+| --- | ---: |
+| Synthetic readers / matching readers | 80 / 77 (3 skipped) |
+| Work-bearing ticks (plus empty completion probe) | 27 (+1) |
+| D1 statements per invocation, max / mean | 39 / 36.64 |
+| D1 batch calls per invocation, max / mean | 3 / 2.75 |
+| Readers sent | 77, exactly once; replay sent 0 |
+| Largest HTML / text digest | 8,183 / 2,419 bytes |
+| Coarse summed wall time | 8,162 ms |
+
+Every measured invocation stayed below 50 D1 statements. Real CPU per tick must be read from Cloudflare Workers metrics during the pilot, because workerd tests cannot measure CPU.
+
+## ALERTS-LAUNCH: launch gates and pilot mode (2026-12-01)
+
+Built by Codex Sol (Worker) and Codex Luna (cohort harness, feed watchdog); Sol pre-deploy review, then one Sol fix round.
+
+- Reader cap: `ALERTS_READER_CAP` (80) counts active readers plus unexpired pending sign-ups; the spot is reserved in the same statement as the pending insert. At the cap, or with `ALERTS_SIGNUPS_PAUSED = "true"`, new sign-ups get 503 `signups_paused` and `/updates` says sign-ups are full; settings, recovery and unsubscribe stay open. `GET /alerts/status` gives `{open, paused}` and no counts.
+- Mail budget: 20 confirmation/recovery mails a day (`ALERTS_MAIL_DAILY_CEILING`) of which the last 10 are kept for recovery (`ALERTS_INTAKE_RESERVE`), plus 80 digests a day and 2,400 a month: 100 a day in total, Resend's free limit.
+- Pilot: `ALERTS_OPEN = "pilot"` enrols, confirms and sends only to addresses whose HMAC (secret `ALERTS_PILOT_KEY`) is in secret `ALERTS_PILOT_ALLOWLIST` (`worker/scripts/alerts_pilot_hash.mjs`, address on stdin). Everyone else gets the normal "check your inbox" answer with no row, no mail and no quota use. Mail goes out through `waitUntil`, so the answer never waits for Resend.
+- Turnstile: sign-up must carry action `alerts_subscribe`, recovery `alerts_recover`, and hostname `plastiverse.live` (`ALERTS_TURNSTILE_HOSTNAMES`).
+- Tokens: confirm and settings previews POST the token in the body; the old GET previews answer 410.
+- Resend webhook `POST /alerts/webhook/resend`: Svix signature (secret `RESEND_WEBHOOK_SECRET`, 5-minute window, at most 5 signatures, 64 KiB body cap before verification). A hard bounce or complaint for a current reader withdraws the reader, keeps a 90-day keyed suppression, and adds to a daily count (`alert_webhook_counts`, migration 0003, purged after 90 days).
+- Cloud watchdog: `watchdog.yml` job `alerts-feed` reruns `alerts_weekly.yml` when the last success is older than 7 days and 6 hours (or the last run failed more than 20 hours ago), and opens or comments on the issue "Research updates: weekly feed needs attention". No step needs a local machine.
+- Tests: Worker 373 passed (cohort included); focused pytest 157 passed.
+- Deferred to ALERTS-HARDEN (before `ALERTS_OPEN = "true"`): uniform answers in every address state, webhook `email_id`/`svix-id` correlation, a conditional check right before each send, an HttpOnly settings session, one shared mail budget, and a watchdog that also catches a skipped upload.

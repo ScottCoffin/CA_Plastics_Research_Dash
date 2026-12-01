@@ -14,6 +14,7 @@ const RETRY_WINDOW_MS = DAY_MS;
 export const COUNTER_RETENTION_MS = 2 * DAY_MS;
 /** Provider-cycle (monthly) quota rows span up to about a month, so they are kept much longer than day rows. */
 export const MONTHLY_QUOTA_RETENTION_MS = 90 * DAY_MS;
+export const SUPPRESSION_RETENTION_MS = 90 * DAY_MS;
 
 export interface AlertsPurgeCounts {
   pending_subscribers: number;
@@ -27,10 +28,11 @@ export interface AlertsPurgeCounts {
   suppressions: number;
   rate_windows: number;
   quota: number;
+  webhook_counts: number;
 }
 
 /**
- * Privacy purge for the alerts database (cron "17 3 * * *"). One D1 batch of a CONSTANT number of statements (13),
+ * Privacy purge for the alerts database (cron "17 3 * * *"). One D1 batch of a constant number of statements (14),
  * whatever the row counts. Runs even while ALERTS_OPEN is not "true": purging is privacy, not sending.
  * Active subscribers, their preferences and their rules are never touched. Returns counts only: no addresses, hashes or tokens.
  * Children of a pending subscriber (tokens, rules, deliveries ...) go with it through ON DELETE CASCADE.
@@ -75,6 +77,8 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
         "DELETE FROM alert_quota WHERE (kind IN ('mail_day', 'send_day') AND updated_at < ?1) OR (kind IN ('mail_month', 'send_month') AND updated_at < ?2)",
       )
       .bind(counterCutoff, monthlyCutoff),
+    db.prepare("DELETE FROM alert_webhook_counts WHERE day < ?1")
+      .bind(Math.floor((now - SUPPRESSION_RETENTION_MS) / DAY_MS) * DAY_MS),
   ]);
   const n = (i: number): number => results[i].meta.changes ?? 0;
   return {
@@ -89,5 +93,6 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
     suppressions: n(10),
     rate_windows: n(11),
     quota: n(12),
+    webhook_counts: n(13),
   };
 }

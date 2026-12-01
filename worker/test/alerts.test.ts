@@ -1,9 +1,10 @@
-import { SELF, env } from "cloudflare:test";
+import { SELF, createExecutionContext, env, waitOnExecutionContext } from "cloudflare:test";
 import { beforeEach, describe, expect, it } from "vitest";
-import { issueAlertToken, LIMITS } from "../src/alerts";
+import { issueAlertToken, LIMITS, reserveMailQuota } from "../src/alerts";
 import { keyedHash } from "../src/crypto";
 import type { Env } from "../src/env";
-import { handle } from "../src/index";
+import worker, { handle } from "../src/index";
+import { mockAlertsTurnstile } from "./alerts_fixtures";
 import { SITE } from "./helpers";
 
 const ALERTS_TABLES = [
@@ -39,16 +40,24 @@ const CHILD_TABLES = [
 
 beforeEach(async () => {
   for (const table of ALERTS_TABLES) await env.ALERTS_DB.prepare(`DELETE FROM ${table}`).run();
+  mockAlertsTurnstile();
 });
 
 const RULE = { topics: ["t-microplastics", "t-exposure"], places: ["KE", "NO"] };
 
-function post(path: string, body: unknown, ip = "203.0.113.1"): Promise<Response> {
-  return SELF.fetch(`${SITE}${path}`, {
+function postRequest(path: string, body: unknown, ip = "203.0.113.1"): Request {
+  return new Request(`${SITE}${path}`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "CF-Connecting-IP": ip },
     body: JSON.stringify(body),
   });
+}
+
+async function post(path: string, body: unknown, ip?: string): Promise<Response> {
+  const ctx = createExecutionContext();
+  const response = await worker.fetch(postRequest(path, body, ip), env, ctx);
+  await waitOnExecutionContext(ctx);
+  return response;
 }
 
 function subscribe(email: string, extra: Record<string, unknown> = {}, ip?: string): Promise<Response> {
@@ -99,7 +108,7 @@ async function activate(email: string, extra: Record<string, unknown> = {}, ip?:
 }
 
 async function manageToken(email: string, ip = "203.0.113.9"): Promise<string> {
-  const res = await post("/alerts/recover", { email, turnstileToken: "good-token" }, ip);
+  const res = await post("/alerts/recover", { email, turnstileToken: "recover-token" }, ip);
   expect(res.status).toBe(200);
   const token = await mailedToken(email);
   expect(token).not.toBeNull();
@@ -149,7 +158,7 @@ describe("alerts: opt-in flow", () => {
 
     // Recovery mails a manage link; settings read, then replace atomically and bump the revision.
     const manage = await manageToken(email);
-    const read = await SELF.fetch(`${SITE}/alerts/settings?token=${manage}`);
+    const read = await post("/alerts/settings/preview", { token: manage });
     expect(read.status).toBe(200);
     const readBody = (await read.json()) as { preferences: { rules: unknown[]; follows: { authors: string[] }; journal: { minCitedness: number } } };
     expect(readBody.preferences.rules).toHaveLength(1);
@@ -173,7 +182,7 @@ describe("alerts: opt-in flow", () => {
 
     // The old manage link is spent; the rotated one works.
     expect((await post("/alerts/settings", { token: manage, rules: [RULE] })).status).toBe(400);
-    expect((await SELF.fetch(`${SITE}/alerts/settings?token=${savedBody.token}`)).status).toBe(200);
+    expect((await post("/alerts/settings/preview", { token: savedBody.token })).status).toBe(200);
 
     // One-click unsubscribe (RFC 8058 form body, token in the query) erases everything.
     const id = (await env.ALERTS_DB.prepare("SELECT id FROM alert_subscribers").first<{ id: string }>())!.id;
@@ -251,25 +260,41 @@ describe("alerts: tokens", () => {
     expect((await post("/alerts/confirm", { token })).status).toBe(400);
   });
 
-  it("changes nothing on a scanner GET", async () => {
+  it("previews from the body, retires legacy GETs and changes nothing on previews or scanner GETs", async () => {
     await subscribe("scan@example.org");
     const token = (await mailedToken("scan@example.org"))!;
     const before = await snapshot();
-    const preview = await SELF.fetch(`${SITE}/alerts/confirm?token=${token}`);
+    const preview = await post("/alerts/confirm/preview", { token });
     expect(preview.status).toBe(200);
     expect(await preview.json()).toMatchObject({ ok: true, valid: true });
-    await SELF.fetch(`${SITE}/alerts/settings?token=${token}`);
+    for (const path of ["/alerts/confirm", "/alerts/settings"]) {
+      expect((await SELF.fetch(`${SITE}${path}?token=${token}`)).status).toBe(410);
+      expect((await SELF.fetch(`${SITE}${path}/preview?token=${token}`)).status).toBe(405);
+    }
+    expect(await (await post(`/alerts/confirm/preview?token=${token}`, {})).json()).toMatchObject({ valid: false });
+    expect((await post(`/alerts/confirm?token=${token}`, {})).status).toBe(400);
     await SELF.fetch(`${SITE}/alerts/unsubscribe?token=${token}`);
     expect(await snapshot()).toBe(before);
     const row = await env.ALERTS_DB.prepare("SELECT state FROM alert_subscribers").first<{ state: string }>();
     expect(row?.state).toBe("pending");
   });
 
+  it("uses only body tokens for settings previews and saves", async () => {
+    const email = "settings@example.org";
+    await activate(email);
+    const token = await manageToken(email);
+    const before = await snapshot();
+    expect((await post(`/alerts/settings/preview?token=${token}`, {})).status).toBe(400);
+    expect((await post(`/alerts/settings?token=${token}`, { rules: [RULE] })).status).toBe(400);
+    expect((await post("/alerts/settings/preview", { token })).status).toBe(200);
+    expect(await snapshot()).toBe(before);
+  });
+
   it("answers recovery the same for known and unknown addresses", async () => {
     await activate("known@example.org");
     const mails = await mailCount();
-    const known = await post("/alerts/recover", { email: "known@example.org", turnstileToken: "good-token" }, "198.51.100.1");
-    const unknown = await post("/alerts/recover", { email: "nobody@example.org", turnstileToken: "good-token" }, "198.51.100.2");
+    const known = await post("/alerts/recover", { email: "known@example.org", turnstileToken: "recover-token" }, "198.51.100.1");
+    const unknown = await post("/alerts/recover", { email: "nobody@example.org", turnstileToken: "recover-token" }, "198.51.100.2");
     expect(known.status).toBe(200);
     expect(await known.text()).toBe(await unknown.text());
     expect(await mailCount()).toBe(mails + 1);
@@ -277,9 +302,67 @@ describe("alerts: tokens", () => {
   });
 });
 
+describe("alerts: background mail", () => {
+  it.each(["subscribe", "recover"])("returns from %s before calling Resend, with quota already reserved", async (action) => {
+    const email = "invite@example.org";
+    if (action === "recover") await activate(email);
+    const path = `/alerts/${action}`;
+    const status = action === "subscribe" ? "check_inbox" : "check_inbox_if_subscribed";
+    const body = (address: string) => action === "subscribe"
+      ? { email: address, consent: true, turnstileToken: "good-token", rules: [RULE] }
+      : { email: address, turnstileToken: "recover-token" };
+    const config = {
+      ...env, MAIL_MODE: "resend", RESEND_API_KEY: "test-resend", ALERTS_OPEN: "pilot",
+      ALERTS_PILOT_ALLOWLIST: "2a8a2240933ffdc514add64860ddfff4014ad2c077431e32d5ff402b158256ab",
+    };
+    const initialUsed = await env.ALERTS_DB.prepare("SELECT used FROM alert_quota").first<number>("used") ?? 0;
+    let markStarted!: () => void;
+    const started = new Promise<void>((resolve) => { markStarted = resolve; });
+    let finishSend!: (response: Response) => void;
+    const provider = new Promise<Response>((resolve) => { finishSend = resolve; });
+    const previousFetch = globalThis.fetch;
+    const sends: string[][] = [];
+    globalThis.fetch = async (input, init) => {
+      if (input !== "https://api.resend.com/emails") return previousFetch(input, init);
+      sends.push(JSON.parse(String(init?.body)).to);
+      markStarted();
+      return provider;
+    };
+    const eligibleCtx = createExecutionContext();
+    const otherCtx = createExecutionContext();
+    const eligible = worker.fetch(postRequest(path, body(email)), config, eligibleCtx);
+    try {
+      const first = await Promise.race([eligible, started]);
+      expect(first).toBeInstanceOf(Response);
+      expect(sends).toEqual([]);
+      expect(await env.ALERTS_DB.prepare("SELECT used FROM alert_quota").first("used")).toBe(initialUsed + 1);
+      const other = await worker.fetch(postRequest(path, body("unknown@example.org")), config, otherCtx);
+      for (const response of [await eligible, other]) {
+        expect(response.status).toBe(200);
+        expect(await response.json()).toEqual({ ok: true, status });
+      }
+    } finally {
+      finishSend(Response.json({ id: "test-provider-id" }));
+      await eligible;
+      await waitOnExecutionContext(eligibleCtx);
+      await waitOnExecutionContext(otherCtx);
+      globalThis.fetch = previousFetch;
+    }
+    expect(sends).toEqual([[email]]);
+  });
+});
+
 describe("alerts: quota, rate limits and suppression", () => {
+  it("defaults to 20 transactional mails per day and reopens the next day", async () => {
+    const config = { ...env, ALERTS_MAIL_DAILY_CEILING: undefined };
+    const now = Date.UTC(2026, 11, 1);
+    const results = await Promise.all(Array.from({ length: 21 }, () => reserveMailQuota(config, env.ALERTS_DB, now)));
+    expect(results.filter(Boolean)).toHaveLength(20);
+    expect(await reserveMailQuota(config, env.ALERTS_DB, now + 86400000)).toBe(true);
+  });
+
   it("refuses new mail once the daily quota ceiling is reached", async () => {
-    const small = { ...env, ALERTS_MAIL_DAILY_CEILING: "2" } as unknown as Env;
+    const small = { ...env, ALERTS_MAIL_DAILY_CEILING: "2", ALERTS_INTAKE_RESERVE: "0" } as unknown as Env;
     const call = (email: string, ip: string): Promise<Response> =>
       handle(
         new Request(`${SITE}/alerts/subscribe`, {
@@ -323,7 +406,7 @@ describe("alerts: quota, rate limits and suppression", () => {
     expect(await res.json()).toEqual({ ok: true, status: "check_inbox" });
     expect(await mailCount()).toBe(0);
     expect(await count("alert_subscribers")).toBe(0);
-    const rec = await post("/alerts/recover", { email, turnstileToken: "good-token" }, "198.51.100.7");
+    const rec = await post("/alerts/recover", { email, turnstileToken: "recover-token" }, "198.51.100.7");
     expect(rec.status).toBe(200);
     expect(await mailCount()).toBe(0);
   });
@@ -427,7 +510,7 @@ describe("alerts: limits", () => {
     expect(res.status).toBe(400);
     expect(await count("alert_rules")).toBe(1);
     // The rejected save does not burn the link.
-    expect((await SELF.fetch(`${SITE}/alerts/settings?token=${manage}`)).status).toBe(200);
+    expect((await post("/alerts/settings/preview", { token: manage })).status).toBe(200);
   });
 });
 
@@ -437,9 +520,11 @@ describe("alerts: closed without ALERTS_DB", () => {
     for (const [method, path] of [
       ["POST", "/alerts/subscribe"],
       ["GET", "/alerts/confirm?token=x"],
+      ["POST", "/alerts/confirm/preview"],
       ["POST", "/alerts/confirm"],
       ["POST", "/alerts/recover"],
       ["GET", "/alerts/settings?token=x"],
+      ["POST", "/alerts/settings/preview"],
       ["POST", "/alerts/settings"],
       ["POST", "/alerts/unsubscribe"],
       ["GET", "/alerts/anything"],

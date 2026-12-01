@@ -394,6 +394,26 @@ describe("sending", () => {
     expect(await quota("send_day")).toBe(2);
   });
 
+  it("defaults to 80 daily and 2400 monthly digest attempts", async () => {
+    await seedWeek();
+    for (let i = 0; i < 2; i++) await seedSubscriber([{ topics: "all", places: ["world"] }]);
+    const sender = new FakeSender();
+    const config = E({ ALERTS_SEND_DAILY_CEILING: undefined, ALERTS_SEND_MONTHLY_CEILING: undefined });
+    const date = new Date(T);
+    const month = date.getUTCFullYear() * 12 + date.getUTCMonth();
+    await db().prepare("INSERT INTO alert_quota (kind, period, used, updated_at) VALUES ('send_day', ?1, 79, ?3), ('send_month', ?2, 2399, ?3)")
+      .bind(Math.floor(T / DAY), month, T).run();
+
+    expect(await runAlertSends(config, T, sender)).toMatchObject({ sent: 1, ceilingReached: true });
+    expect(await quota("send_day")).toBe(80);
+    expect(await quota("send_month")).toBe(2400);
+    await db().prepare("UPDATE alert_quota SET used = 2399 WHERE kind = 'send_month'").run();
+    expect(await runAlertSends(config, T, sender)).toMatchObject({ sent: 0, ceilingReached: true });
+    expect(await quota("send_day")).toBe(80);
+    expect(await quota("send_month")).toBe(2399);
+    expect(sender.calls).toHaveLength(1);
+  });
+
   it("sends at most three readers per tick", async () => {
     await seedWeek();
     for (let i = 0; i < 7; i++) await seedSubscriber([{ topics: "all", places: ["world"] }]);

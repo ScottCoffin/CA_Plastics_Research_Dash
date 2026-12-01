@@ -1,11 +1,12 @@
-import { handleAlerts } from "./alerts";
+import { handleAlerts, handleAlertsStatus } from "./alerts";
 import { handleAlertsFeed } from "./alerts_feed";
 import { runAlertsPurge } from "./alerts_purge";
 import { runAlertSends } from "./alerts_send";
+import { handleResendWebhook } from "./alerts_webhook";
 import { type Ctx, handleMe, handleSignout, handleStart, handleVerify } from "./auth";
 import { runCleanup } from "./cleanup";
 import { handleCoauthors } from "./coauthors";
-import type { Env } from "./env";
+import { alertsAreOpen, type Env } from "./env";
 import { handleExport } from "./export";
 import { handleCreateInvitation, handleInvite } from "./invitations";
 import { json } from "./http";
@@ -48,6 +49,7 @@ export async function handle(
   env: Env,
   now: number = Date.now(),
   fetchImpl: Fetch = liveFetch,
+  executionCtx?: ExecutionContext,
 ): Promise<Response> {
   const url = new URL(request.url);
   const origin = request.headers.get("Origin");
@@ -66,15 +68,22 @@ export async function handle(
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
     if (url.pathname.startsWith("/alerts/")) {
+      if (url.pathname === "/alerts/status") {
+        return request.method === "GET" ? withCors(await handleAlertsStatus(env, now)) : methodNotAllowed();
+      }
+      if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
       // The weekly feed upload answers behind its own bearer secret whenever the database is bound, so the pipeline can be
       // tested before launch. It never depends on ALERTS_OPEN.
       if (url.pathname.startsWith("/alerts/feed/")) {
-        if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
         return withCors(await handleAlertsFeed(request, url, env, env.ALERTS_DB, ctx.now));
       }
-      // Alerts live in their own database. Without the binding, or until ALERTS_OPEN is "true", every route is closed.
-      if (env.ALERTS_DB === undefined || env.ALERTS_OPEN !== "true") return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
-      const res = await handleAlerts(request, url, env, env.ALERTS_DB, ctx);
+      if (url.pathname === "/alerts/webhook/resend") {
+        return request.method === "POST"
+          ? withCors(await handleResendWebhook(request, env, env.ALERTS_DB, now))
+          : methodNotAllowed();
+      }
+      if (!alertsAreOpen(env)) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
+      const res = await handleAlerts(request, url, env, env.ALERTS_DB, ctx, executionCtx);
       return withCors(res ?? json({ ok: false, error: "not_found" }, 404));
     }
     switch (url.pathname) {
@@ -173,11 +182,11 @@ export async function handle(
 }
 
 export default {
-  fetch(request: Request, env: Env): Promise<Response> {
-    return handle(request, env);
+  fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+    return handle(request, env, undefined, undefined, ctx);
   },
   /**
-   * The every-15-minutes cron: one batch of weekly research-update sends (only while ALERTS_OPEN is "true"). Counts only in the log.
+   * The every-15-minutes cron: one batch of weekly research-update sends while reader routes are open. Counts only in the log.
    * Cron "17 3 * * *": expired sign-up state and stale pending sign-ups (cleanup), then the fortnightly reminder pass.
    * Logs counts only.
    */

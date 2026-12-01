@@ -1,7 +1,8 @@
 import type { Preferences } from "./alerts";
 import { issueAlertToken } from "./alerts";
+import { isPilotReader } from "./alerts_pilot";
 import { normalizePlace, placeLabel } from "./alerts_places";
-import type { Env } from "./env";
+import { alertsAreOpen, type Env } from "./env";
 import { chooseSender, type EmailSender, MailHttpError } from "./mail";
 import { brandedHtml, escapeHtml, listUnsubscribeHeaders } from "./templates";
 
@@ -23,8 +24,8 @@ const RETRY_BACKOFF_MS = 10 * 60 * 1000;
 const MAX_ATTEMPTS = 8;
 const UNSUBSCRIBE_TTL_MS = 400 * DAY_MS;
 const MANAGE_TTL_MS = 7 * DAY_MS;
-const DEFAULT_DAILY_CEILING = 90;
-const DEFAULT_MONTHLY_CEILING = 2700;
+const DEFAULT_DAILY_CEILING = 80;
+const DEFAULT_MONTHLY_CEILING = 2400;
 const encoder = new TextEncoder();
 
 // ---- matching (pure) ----
@@ -518,14 +519,14 @@ async function deliverOne(
 }
 
 /**
- * One cron tick (every 15 minutes). Sends only while ALERTS_OPEN is "true". Picks the latest ready week, then at most
- * five due active readers who confirmed before that week's processing start (Monday 13:00 UTC after the week).
+ * One cron tick (every 15 minutes) when reader routes are open. Picks the latest ready week, then at most
+ * three eligible active readers who confirmed before that week's processing start (Monday 13:00 UTC after the week).
  * `sender` is injectable for tests; production uses the configured mail sender.
  */
 export async function runAlertSends(env: Env, now: number, sender?: EmailSender): Promise<SendSummary> {
   const summary: SendSummary = { open: false, week: null, due: 0, sent: 0, skipped: 0, failed: 0, released: 0, ceilingReached: false, overdue: 0 };
   const db = env.ALERTS_DB;
-  if (db === undefined || env.ALERTS_OPEN !== "true") return summary;
+  if (db === undefined || !alertsAreOpen(env)) return summary;
   summary.open = true;
 
   const week = await db
@@ -538,21 +539,31 @@ export async function runAlertSends(env: Env, now: number, sender?: EmailSender)
   // Sends begin Monday 14:00 UTC and stop before the next window opens (bounded replay).
   if (now < processingStart + HOUR_MS || now >= processingStart + 7 * DAY_MS + HOUR_MS) return summary;
 
+  const pilot = env.ALERTS_OPEN === "pilot";
   const due = await db
     .prepare(
-      "SELECT s.id AS id, s.preference_revision AS revision FROM alert_subscribers s " +
+      "SELECT s.id AS id, s.preference_revision AS revision, s.email AS email FROM alert_subscribers s " +
         "LEFT JOIN alert_deliveries d ON d.subscriber_id = s.id AND d.week_start = ?1 " +
         "WHERE s.state = 'active' AND s.consented_at <= ?2 AND (d.subscriber_id IS NULL OR d.state = 'pending' " +
         "OR (d.state = 'failed' AND d.first_attempt_at > ?3 AND d.last_attempt_at <= ?4 AND d.attempts < ?5) " +
         "OR (d.state = 'claimed' AND d.claim_expires_at < ?6 AND (d.first_attempt_at IS NULL OR d.first_attempt_at > ?3))) " +
         "ORDER BY s.id LIMIT ?7",
     )
-    .bind(weekStart, processingStart, now - RETRY_WINDOW_MS, now - RETRY_BACKOFF_MS, MAX_ATTEMPTS, now, BATCH_SIZE)
-    .all<{ id: string; revision: number }>();
-  summary.due = due.results.length;
+    .bind(weekStart, processingStart, now - RETRY_WINDOW_MS, now - RETRY_BACKOFF_MS, MAX_ATTEMPTS, now, pilot ? -1 : BATCH_SIZE)
+    .all<{ id: string; revision: number; email: string }>();
+  let batch = due.results;
+  if (pilot) {
+    // Filter the whole due cohort before taking the batch so excluded readers cannot block the queue.
+    batch = [];
+    for (const sub of due.results) {
+      if (await isPilotReader(env, sub.email)) batch.push(sub);
+      if (batch.length === BATCH_SIZE) break;
+    }
+  }
+  summary.due = batch.length;
 
   const mailer = sender ?? chooseSender(env);
-  for (const sub of due.results) {
+  for (const sub of batch) {
     let step: Step;
     try {
       step = await deliverOne(env, db, mailer, weekStart, sub, now);

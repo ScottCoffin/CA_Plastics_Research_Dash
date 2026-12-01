@@ -8,6 +8,7 @@ export async function verifyTurnstile(
   secret: string | undefined,
   token: string,
   remoteIp: string | null,
+  expectations?: { hostnames?: string[]; action?: string },
 ): Promise<boolean> {
   if (!secret || !token) return false;
   const form = new FormData();
@@ -17,8 +18,12 @@ export async function verifyTurnstile(
   try {
     const response = await fetch(SITEVERIFY, { method: "POST", body: form });
     if (!response.ok) return false;
-    const data = (await response.json()) as { success?: unknown };
-    return data.success === true;
+    const data = (await response.json()) as { success?: unknown; hostname?: unknown; action?: unknown };
+    const hostnames = expectations?.hostnames;
+    const action = expectations?.action;
+    return data.success === true
+      && (hostnames === undefined || (typeof data.hostname === "string" && hostnames.includes(data.hostname)))
+      && (action === undefined || data.action === action);
   } catch {
     return false;
   }

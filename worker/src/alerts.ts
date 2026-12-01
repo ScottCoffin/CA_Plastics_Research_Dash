@@ -1,6 +1,8 @@
 import type { Ctx } from "./auth";
+import { isPilotReader } from "./alerts_pilot";
+import { PENDING_RETENTION_MS, SUPPRESSION_RETENTION_MS } from "./alerts_purge";
 import { keyedHash, randomHex, randomToken, sha256Hex } from "./crypto";
-import { requireSecret, type Env } from "./env";
+import { alertsAreOpen, requireSecret, type Env } from "./env";
 import { json } from "./http";
 import { chooseSender } from "./mail";
 import { transactionalMailHtml } from "./templates";
@@ -8,7 +10,7 @@ import { verifyTurnstile } from "./turnstile";
 
 /**
  * ALERTS-GLOBAL slice 2: subscriptions and privacy (docs/ALERTS_GLOBAL_DESIGN.md sections 2, 5, 6).
- * Everything here talks to the dedicated ALERTS_DB. When that binding is absent every /alerts/* route answers 503.
+ * Everything here talks to the dedicated ALERTS_DB.
  * Emails are never logged. Tokens are random, stored only as SHA-256 hashes, with purpose and expiry.
  */
 
@@ -22,10 +24,10 @@ export const LIMITS = {
 } as const;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
-const CONFIRM_TTL_MS = 48 * HOUR_MS;
 const MANAGE_TTL_MS = HOUR_MS;
-const SUPPRESSION_TTL_MS = 90 * DAY_MS;
-const DEFAULT_DAILY_CEILING = 90;
+const DEFAULT_DAILY_CEILING = 20;
+const DEFAULT_READER_CAP = 80;
+const DEFAULT_INTAKE_RESERVE = 10;
 /** Hard D1 limit: confirmation and recovery requests per address per UTC day. */
 const ADDRESS_PER_DAY = 2;
 /** Coarse client limit: attempts per hour per daily keyed client hash. */
@@ -142,38 +144,28 @@ export function parsePreferences(input: { rules?: unknown; follows?: unknown; jo
   return { ok: true, prefs: { rules, follows, journal: { excludeSources: uniqueSources, minCitedness } } };
 }
 
-/** Statements that write one subscriber's choices (callers delete the old ones first when replacing). */
+/** Insert each kind of preference in one query, including when every choice is used. */
 function writePreferences(db: D1Database, subscriberId: string, prefs: Preferences): D1PreparedStatement[] {
-  const out: D1PreparedStatement[] = [];
-  prefs.rules.forEach((rule, position) => {
-    const ruleId = randomHex(16);
-    out.push(
-      db
-        .prepare("INSERT INTO alert_rules (id, subscriber_id, position, all_topics) VALUES (?1, ?2, ?3, ?4)")
-        .bind(ruleId, subscriberId, position, rule.allTopics ? 1 : 0),
-    );
-    for (const topic of rule.topics) {
-      out.push(db.prepare("INSERT INTO alert_rule_topics (rule_id, topic_id) VALUES (?1, ?2)").bind(ruleId, topic));
-    }
-    for (const place of rule.places) {
-      out.push(db.prepare("INSERT INTO alert_rule_places (rule_id, place_key) VALUES (?1, ?2)").bind(ruleId, place));
-    }
-  });
-  for (const id of prefs.follows.authors) {
-    out.push(db.prepare("INSERT INTO alert_follows (subscriber_id, kind, entity_id) VALUES (?1, 'author', ?2)").bind(subscriberId, id));
-  }
-  for (const id of prefs.follows.institutions) {
-    out.push(db.prepare("INSERT INTO alert_follows (subscriber_id, kind, entity_id) VALUES (?1, 'institution', ?2)").bind(subscriberId, id));
-  }
-  out.push(
-    db
-      .prepare("INSERT INTO alert_journal_filters (subscriber_id, min_two_yr_mean_citedness) VALUES (?1, ?2)")
-      .bind(subscriberId, prefs.journal.minCitedness),
-  );
-  for (const source of prefs.journal.excludeSources) {
-    out.push(db.prepare("INSERT INTO alert_journal_exclusions (subscriber_id, source_id) VALUES (?1, ?2)").bind(subscriberId, source));
-  }
-  return out;
+  const insert = (table: string, columns: string[], rows: (string | number | null)[][]): D1PreparedStatement => {
+    const fields = columns.map((_, index) => `json_extract(value, '$[${index}]')`);
+    return db.prepare(
+      `INSERT INTO ${table} (${columns.join(", ")}) SELECT ${fields.join(", ")} FROM json_each(?1) ` +
+        "WHERE EXISTS (SELECT 1 FROM alert_subscribers WHERE id = ?2)",
+    ).bind(JSON.stringify(rows), subscriberId);
+  };
+  const rules = prefs.rules.map((rule, position) => ({ ...rule, position, id: randomHex(16) }));
+  return [
+    insert("alert_rules", ["id", "subscriber_id", "position", "all_topics"],
+      rules.map((rule) => [rule.id, subscriberId, rule.position, rule.allTopics ? 1 : 0])),
+    insert("alert_rule_topics", ["rule_id", "topic_id"], rules.flatMap((rule) => rule.topics.map((topic) => [rule.id, topic]))),
+    insert("alert_rule_places", ["rule_id", "place_key"], rules.flatMap((rule) => rule.places.map((place) => [rule.id, place]))),
+    insert("alert_follows", ["subscriber_id", "kind", "entity_id"], [
+      ...prefs.follows.authors.map((id) => [subscriberId, "author", id]),
+      ...prefs.follows.institutions.map((id) => [subscriberId, "institution", id]),
+    ]),
+    insert("alert_journal_filters", ["subscriber_id", "min_two_yr_mean_citedness"], [[subscriberId, prefs.journal.minCitedness]]),
+    insert("alert_journal_exclusions", ["subscriber_id", "source_id"], prefs.journal.excludeSources.map((id) => [subscriberId, id])),
+  ];
 }
 
 async function readPreferences(db: D1Database, subscriberId: string): Promise<Preferences> {
@@ -226,18 +218,32 @@ export async function issueAlertToken(
   return { token, statement };
 }
 
-/** Atomically reserves one confirmation or recovery mail in today's quota. False once the ceiling is reached. */
+function nonnegativeInteger(value: string | undefined, fallback: number): number {
+  const trimmed = value?.trim() ?? "";
+  const parsed = Number(trimmed);
+  return /^\d+$/.test(trimmed) && Number.isSafeInteger(parsed) ? parsed : fallback;
+}
+
+function readerCap(env: Env): number {
+  return nonnegativeInteger(env.ALERTS_READER_CAP, DEFAULT_READER_CAP);
+}
+
+function dailyMailCeiling(env: Env): number {
+  const ceiling = Number.parseInt(env.ALERTS_MAIL_DAILY_CEILING ?? "", 10);
+  return Number.isFinite(ceiling) ? ceiling : DEFAULT_DAILY_CEILING;
+}
+
+function mailQuotaReservation(db: D1Database, now: number, ceiling: number, tokenHash: string | null): D1PreparedStatement {
+  return db.prepare(
+    "INSERT INTO alert_quota (kind, period, used, updated_at) SELECT 'mail_day', ?1, 1, ?2 " +
+      "WHERE ?3 > 0 AND (?4 IS NULL OR EXISTS (SELECT 1 FROM alert_tokens WHERE token_hash = ?4)) " +
+      "ON CONFLICT (kind, period) DO UPDATE SET used = used + 1, updated_at = ?2 WHERE used < ?3 RETURNING used",
+  ).bind(Math.floor(now / DAY_MS), now, ceiling, tokenHash);
+}
+
+/** Atomically reserves one recovery mail, which can use the full daily quota. */
 export async function reserveMailQuota(env: Env, db: D1Database, now: number): Promise<boolean> {
-  const parsed = Number.parseInt(env.ALERTS_MAIL_DAILY_CEILING ?? "", 10);
-  const ceiling = Number.isFinite(parsed) ? parsed : DEFAULT_DAILY_CEILING;
-  if (ceiling < 1) return false;
-  const row = await db
-    .prepare(
-      "INSERT INTO alert_quota (kind, period, used, updated_at) VALUES ('mail_day', ?1, 1, ?2) " +
-        "ON CONFLICT (kind, period) DO UPDATE SET used = used + 1, updated_at = ?2 WHERE used < ?3 RETURNING used",
-    )
-    .bind(Math.floor(now / DAY_MS), now, ceiling)
-    .first<{ used: number }>();
+  const row = await mailQuotaReservation(db, now, dailyMailCeiling(env), null).first<{ used: number }>();
   return row !== null;
 }
 
@@ -286,6 +292,12 @@ async function sendMail(env: Env, to: string, subject: string, text: string, hea
   }
 }
 
+async function dispatchMail(executionCtx: ExecutionContext | undefined, send: () => Promise<void>): Promise<void> {
+  if (executionCtx === undefined) return send();
+  // Start the provider call in a later task so it cannot delay the response.
+  executionCtx.waitUntil(scheduler.wait(0).then(send));
+}
+
 async function readBody(request: Request): Promise<Record<string, unknown> | null> {
   try {
     const body = (await request.json()) as unknown;
@@ -295,103 +307,144 @@ async function readBody(request: Request): Promise<Record<string, unknown> | nul
   }
 }
 
-function emailOf(body: Record<string, unknown>): string | null {
-  const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+export function normalizeAlertEmail(value: unknown): string | null {
+  const email = typeof value === "string" ? value.trim().toLowerCase() : "";
   return email && email.length <= 254 && EMAIL_RE.test(email) ? email : null;
 }
 
-async function botCheck(env: Env, request: Request, body: Record<string, unknown>): Promise<boolean> {
+async function botCheck(env: Env, request: Request, body: Record<string, unknown>, action: string): Promise<boolean> {
   const token = typeof body.turnstileToken === "string" ? body.turnstileToken.slice(0, 2048) : "";
-  return verifyTurnstile(env.TURNSTILE_SECRET, token, request.headers.get("CF-Connecting-IP"));
+  const hostnames = (env.ALERTS_TURNSTILE_HOSTNAMES ?? "plastiverse.live").split(",").map((host) => host.trim()).filter(Boolean);
+  return verifyTurnstile(env.TURNSTILE_SECRET, token, request.headers.get("CF-Connecting-IP"), { hostnames, action });
 }
 
 // ---- handlers ----
 
 const ACCEPTED = { ok: true, status: "check_inbox" } as const;
+const SIGNUPS_PAUSED = { ok: false, error: "signups_paused" } as const;
+const OCCUPIES_SPOT = "state = 'active' OR (state = 'pending' AND created_at > ?1)";
 
-export async function handleSubscribe(request: Request, env: Env, db: D1Database, ctx: Ctx): Promise<Response> {
+export async function handleAlertsStatus(env: Env, now: number): Promise<Response> {
+  const db = env.ALERTS_DB;
+  if (db === undefined || !alertsAreOpen(env)) return reply({ ok: true, open: false, paused: false });
+  if (env.ALERTS_SIGNUPS_PAUSED === "true") return reply({ ok: true, open: true, paused: true });
+  const row = await db.prepare(`SELECT COUNT(*) >= ?2 AS full FROM alert_subscribers WHERE ${OCCUPIES_SPOT}`)
+    .bind(now - PENDING_RETENTION_MS, readerCap(env)).first<{ full: number }>();
+  return reply({ ok: true, open: true, paused: row?.full === 1 });
+}
+
+/** A failed attempt commits neither a new enrollment nor a mail reservation. A pending retry keeps its original choices. */
+async function reserveSignup(
+  env: Env, db: D1Database, now: number, emailHash: string, email: string, prefs: Preferences,
+): Promise<{ token: string } | "paused" | "busy" | "duplicate"> {
+  const id = randomHex(16);
+  const token = randomToken(32);
+  const tokenHash = await sha256Hex(token);
+  const intakeCeiling = dailyMailCeiling(env) - nonnegativeInteger(env.ALERTS_INTAKE_RESERVE, DEFAULT_INTAKE_RESERVE);
+  const cutoff = now - PENDING_RETENTION_MS;
+  // Leaving out the candidate ID lets the same check be used before and after its insert.
+  const gate = `SELECT CASE
+    WHEN (SELECT COUNT(*) FROM alert_subscribers WHERE (${OCCUPIES_SPOT}) AND id <> ?3) >= ?2 THEN 'paused'
+    WHEN EXISTS (SELECT 1 FROM alert_subscribers WHERE email_hash = ?4 AND state = 'active')
+      OR EXISTS (SELECT 1 FROM alert_suppressions WHERE address_hash = ?4 AND reason IN ('hard_bounce', 'complaint') AND expires_at > ?5)
+      THEN 'duplicate'
+    WHEN COALESCE((SELECT used FROM alert_quota WHERE kind = 'mail_day' AND period = ?6), 0) >= ?7 THEN 'busy'
+    ELSE 'ready' END`;
+  const bindings = [cutoff, readerCap(env), id, emailHash, now, Math.floor(now / DAY_MS), intakeCeiling] as const;
+  const [, , issued, declined] = await db.batch([
+    // Expire old holds in the same batch so they cannot be confirmed after their slots are reused.
+    db.prepare("DELETE FROM alert_subscribers WHERE state = 'pending' AND created_at <= ?1").bind(cutoff),
+    db.prepare(
+      "INSERT INTO alert_subscribers (id, email_hash, email, state, preference_revision, created_at, updated_at) " +
+        `SELECT ?3, ?4, ?8, 'pending', 1, ?5, ?5 WHERE (${gate}) = 'ready' ON CONFLICT (email_hash) DO NOTHING`,
+    ).bind(...bindings, email),
+    db.prepare(
+      "INSERT INTO alert_tokens (token_hash, subscriber_id, purpose, created_at, expires_at) " +
+        "SELECT ?8, s.id, 'confirm', ?5, s.created_at + ?9 FROM alert_subscribers s " +
+        `WHERE s.email_hash = ?4 AND s.state = 'pending' AND (s.id = ?3 OR (${gate}) = 'ready')`,
+    ).bind(...bindings, tokenHash, PENDING_RETENTION_MS),
+    db.prepare(`SELECT (${gate}) AS state WHERE NOT EXISTS (SELECT 1 FROM alert_tokens WHERE token_hash = ?8)`)
+      .bind(...bindings, tokenHash),
+    mailQuotaReservation(db, now, intakeCeiling, tokenHash),
+    ...writePreferences(db, id, prefs),
+  ]);
+  if (issued.meta.changes === 1) return { token };
+  const state = (declined.results[0] as { state: string } | undefined)?.state;
+  return state === "paused" || state === "busy" ? state : "duplicate";
+}
+
+export async function handleSubscribe(request: Request, env: Env, db: D1Database, ctx: Ctx, executionCtx?: ExecutionContext): Promise<Response> {
   const body = await readBody(request);
   if (body === null) return bad("invalid_request");
-  const email = emailOf(body);
+  const email = normalizeAlertEmail(body.email);
   if (email === null) return bad("invalid_email");
   if (body.consent !== true) return bad("consent_required");
   const parsed = parsePreferences(body as { rules?: unknown; follows?: unknown; journal?: unknown });
   if (!parsed.ok) return bad(parsed.error);
-  if (!(await botCheck(env, request, body))) return reply({ ok: false, error: "bot_check_failed" }, 403);
+  if (!(await botCheck(env, request, body, "alerts_subscribe"))) return reply({ ok: false, error: "bot_check_failed" }, 403);
+  const pilot = env.ALERTS_OPEN === "pilot";
+  if (pilot && !(await isPilotReader(env, email))) return reply(ACCEPTED);
+  if (env.ALERTS_SIGNUPS_PAUSED === "true") {
+    // Keep pilot membership private even when no enrollments can be accepted.
+    return pilot ? reply(ACCEPTED) : reply(SIGNUPS_PAUSED, 503);
+  }
 
   const key = requireSecret(env.ALERTS_HASH_KEY, "ALERTS_HASH_KEY");
   const emailHash = await keyedHash(key, "alerts-email", email);
   if (!(await withinAlertLimits(db, key, emailHash, request.headers.get("CF-Connecting-IP"), ctx.now))) {
-    return reply({ ok: false, error: "rate_limited" }, 429);
+    return pilot ? reply(ACCEPTED) : reply({ ok: false, error: "rate_limited" }, 429);
   }
-  // Suppressed addresses get no mail and the same answer.
-  if (await isBlocked(db, emailHash, ctx.now)) return reply(ACCEPTED);
-
-  const id = randomHex(16);
-  const inserted = await db
-    .prepare(
-      "INSERT INTO alert_subscribers (id, email_hash, email, state, preference_revision, created_at, updated_at) " +
-        "VALUES (?1, ?2, ?3, 'pending', 1, ?4, ?4) ON CONFLICT (email_hash) DO NOTHING",
-    )
-    .bind(id, emailHash, email, ctx.now)
-    .run();
-
-  let subscriberId = id;
-  let isNew = inserted.meta.changes === 1;
-  if (!isNew) {
-    // Existing address: never change its choices or reveal its state. A pending one gets a fresh confirmation link.
-    const existing = await db
-      .prepare("SELECT id, state FROM alert_subscribers WHERE email_hash = ?1")
-      .bind(emailHash)
-      .first<{ id: string; state: string }>();
-    if (existing === null || existing.state !== "pending") return reply(ACCEPTED);
-    subscriberId = existing.id;
-  }
-
-  if (!(await reserveMailQuota(env, db, ctx.now))) {
-    if (isNew) await db.prepare("DELETE FROM alert_subscribers WHERE id = ?1").bind(id).run();
+  const reserved = await reserveSignup(env, db, ctx.now, emailHash, email, parsed.prefs);
+  if (typeof reserved === "string") {
+    if (pilot || reserved === "duplicate") return reply(ACCEPTED);
+    if (reserved === "paused") return reply(SIGNUPS_PAUSED, 503);
     return reply({ ok: false, error: "alerts_busy" }, 503);
   }
-  const { token, statement } = await issueAlertToken(db, subscriberId, "confirm", ctx.now, CONFIRM_TTL_MS);
-  const statements = isNew ? [...writePreferences(db, id, parsed.prefs), statement] : [statement];
-  await db.batch(statements);
 
-  const link = `${env.SITE_ORIGIN}/updates/confirm?token=${token}`;
+  const link = `${env.SITE_ORIGIN}/updates/confirm?token=${reserved.token}`;
   const text =
-    "Confirm that you want weekly research updates from Plastiverse Live (valid 48 hours, one use):\n\n" +
+    "Confirm that you want weekly research updates from Plastiverse Live within 48 hours of signing up. Use this link once:\n\n" +
     `${link}\n\nNothing is sent until you confirm. If you did not ask for this, ignore this message.`;
-  await sendMail(env, email, "Confirm your Plastiverse research updates", text, "Confirm your updates", "Confirm updates", link);
+  await dispatchMail(executionCtx, () => sendMail(env, email, "Confirm your Plastiverse research updates", text, "Confirm your updates", "Confirm updates", link));
   return reply(ACCEPTED);
 }
 
-function tokenFrom(url: URL, body: Record<string, unknown> | null): string | null {
-  const raw = url.searchParams.get("token") ?? (body && typeof body.token === "string" ? body.token : null);
-  return raw !== null && TOKEN_RE.test(raw) ? raw : null;
+function validToken(raw: unknown): string | null {
+  return typeof raw === "string" && TOKEN_RE.test(raw) ? raw : null;
 }
 
-/** GET /alerts/confirm?token=: read-only so link scanners cannot opt anyone in. Changes nothing. */
-export async function handleConfirmPreview(url: URL, db: D1Database, ctx: Ctx): Promise<Response> {
-  const token = tokenFrom(url, null);
-  let valid = false;
-  if (token !== null) {
-    const row = await db
-      .prepare("SELECT 1 AS x FROM alert_tokens WHERE token_hash = ?1 AND purpose = 'confirm' AND consumed_at IS NULL AND expires_at > ?2")
-      .bind(await sha256Hex(token), ctx.now)
-      .first();
-    valid = row !== null;
-  }
+async function confirmableEmail(db: D1Database, hash: string, now: number): Promise<string | null> {
+  return db.prepare(
+    "SELECT s.email AS email FROM alert_tokens t JOIN alert_subscribers s ON s.id = t.subscriber_id " +
+      "WHERE t.token_hash = ?1 AND t.purpose = 'confirm' AND t.consumed_at IS NULL AND t.expires_at > ?2 " +
+      "AND (s.state = 'active' OR s.created_at > ?3)",
+  ).bind(hash, now, now - PENDING_RETENTION_MS).first<string>("email");
+}
+
+/** POST /alerts/confirm/preview reads the link without spending it. */
+export async function handleConfirmPreview(request: Request, env: Env, db: D1Database, ctx: Ctx): Promise<Response> {
+  const token = validToken((await readBody(request))?.token);
+  const email = token === null ? null : await confirmableEmail(db, await sha256Hex(token), ctx.now);
+  const valid = email !== null && (env.ALERTS_OPEN !== "pilot" || await isPilotReader(env, email));
   return reply({ ok: true, valid, action: "post_to_confirm" });
 }
 
-export async function handleConfirm(request: Request, url: URL, db: D1Database, ctx: Ctx): Promise<Response> {
-  const token = tokenFrom(url, await readBody(request));
+export async function handleConfirm(request: Request, env: Env, db: D1Database, ctx: Ctx): Promise<Response> {
+  const token = validToken((await readBody(request))?.token);
   if (token === null) return bad("invalid_token");
   const hash = await sha256Hex(token);
+  if (env.ALERTS_OPEN === "pilot") {
+    const email = await confirmableEmail(db, hash, ctx.now);
+    if (email === null || !(await isPilotReader(env, email))) return bad("invalid_token");
+  }
   const owner = "(SELECT subscriber_id FROM alert_tokens WHERE token_hash = ?2 AND purpose = 'confirm' AND consumed_at = ?1)";
   const results = await db.batch([
     db
-      .prepare("UPDATE alert_tokens SET consumed_at = ?1 WHERE token_hash = ?2 AND purpose = 'confirm' AND consumed_at IS NULL AND expires_at > ?1")
-      .bind(ctx.now, hash),
+      .prepare(
+        "UPDATE alert_tokens SET consumed_at = ?1 WHERE token_hash = ?2 AND purpose = 'confirm' AND consumed_at IS NULL AND expires_at > ?1 " +
+          "AND EXISTS (SELECT 1 FROM alert_subscribers WHERE id = subscriber_id AND (state = 'active' OR created_at > ?3))",
+      )
+      .bind(ctx.now, hash, ctx.now - PENDING_RETENTION_MS),
     db
       .prepare(`UPDATE alert_subscribers SET state = 'active', consent_version = ?3, consented_at = ?1, updated_at = ?1 WHERE state = 'pending' AND id = ${owner}`)
       .bind(ctx.now, hash, CONSENT_VERSION),
@@ -404,18 +457,19 @@ export async function handleConfirm(request: Request, url: URL, db: D1Database, 
   return reply({ ok: true, state: "active" });
 }
 
-export async function handleRecover(request: Request, env: Env, db: D1Database, ctx: Ctx): Promise<Response> {
+export async function handleRecover(request: Request, env: Env, db: D1Database, ctx: Ctx, executionCtx?: ExecutionContext): Promise<Response> {
   const body = await readBody(request);
   if (body === null) return bad("invalid_request");
-  const email = emailOf(body);
+  const email = normalizeAlertEmail(body.email);
   if (email === null) return bad("invalid_email");
-  if (!(await botCheck(env, request, body))) return reply({ ok: false, error: "bot_check_failed" }, 403);
+  if (!(await botCheck(env, request, body, "alerts_recover"))) return reply({ ok: false, error: "bot_check_failed" }, 403);
   const key = requireSecret(env.ALERTS_HASH_KEY, "ALERTS_HASH_KEY");
   const emailHash = await keyedHash(key, "alerts-email", email);
-  if (!(await withinAlertLimits(db, key, emailHash, request.headers.get("CF-Connecting-IP"), ctx.now))) {
-    return reply({ ok: false, error: "rate_limited" }, 429);
-  }
   const accepted = { ok: true, status: "check_inbox_if_subscribed" };
+  if (!(await withinAlertLimits(db, key, emailHash, request.headers.get("CF-Connecting-IP"), ctx.now))) {
+    // Pilot sign-up only uses rate windows for invited addresses. Keep recovery from exposing that difference.
+    return env.ALERTS_OPEN === "pilot" ? reply(accepted) : reply({ ok: false, error: "rate_limited" }, 429);
+  }
   if (await isBlocked(db, emailHash, ctx.now)) return reply(accepted);
   const sub = await db
     .prepare("SELECT id FROM alert_subscribers WHERE email_hash = ?1 AND state = 'active'")
@@ -427,7 +481,7 @@ export async function handleRecover(request: Request, env: Env, db: D1Database, 
   await statement.run();
   const link = `${env.SITE_ORIGIN}/updates/manage?token=${token}`;
   const text = `Manage your Plastiverse research updates (valid 1 hour):\n\n${link}\n\nIf you did not ask for this, ignore this message.`;
-  await sendMail(env, email, "Manage your Plastiverse research updates", text, "Manage your updates", "Manage updates", link);
+  await dispatchMail(executionCtx, () => sendMail(env, email, "Manage your Plastiverse research updates", text, "Manage your updates", "Manage updates", link));
   return reply(accepted);
 }
 
@@ -443,9 +497,9 @@ async function manageSubscriber(db: D1Database, token: string, now: number): Pro
   return row === null ? null : { hash, subscriberId: row.id };
 }
 
-/** GET /alerts/settings?token=: read-only; does not consume the token. */
-export async function handleGetSettings(url: URL, db: D1Database, ctx: Ctx): Promise<Response> {
-  const token = tokenFrom(url, null);
+/** POST /alerts/settings/preview reads the current choices without spending the token. */
+export async function handleGetSettings(request: Request, db: D1Database, ctx: Ctx): Promise<Response> {
+  const token = validToken((await readBody(request))?.token);
   const found = token === null ? null : await manageSubscriber(db, token, ctx.now);
   if (found === null) return bad("invalid_token");
   const rev = await db
@@ -456,10 +510,10 @@ export async function handleGetSettings(url: URL, db: D1Database, ctx: Ctx): Pro
 }
 
 /** POST /alerts/settings: consumes the manage token, replaces every choice atomically, returns a fresh token. */
-export async function handleSetSettings(request: Request, url: URL, db: D1Database, ctx: Ctx): Promise<Response> {
+export async function handleSetSettings(request: Request, db: D1Database, ctx: Ctx): Promise<Response> {
   const body = await readBody(request);
   if (body === null) return bad("invalid_request");
-  const token = tokenFrom(url, body);
+  const token = validToken(body.token);
   if (token === null) return bad("invalid_token");
   const parsed = parsePreferences(body as { rules?: unknown; follows?: unknown; journal?: unknown });
   if (!parsed.ok) return bad(parsed.error);
@@ -497,7 +551,7 @@ export function handleUnsubscribePreview(): Response {
 export async function handleUnsubscribe(request: Request, url: URL, db: D1Database, ctx: Ctx): Promise<Response> {
   const contentType = request.headers.get("Content-Type") ?? "";
   const body = contentType.includes("json") ? await readBody(request) : null;
-  const token = tokenFrom(url, body);
+  const token = validToken(url.searchParams.get("token") ?? body?.token);
   if (token === null) return bad("invalid_token");
   const row = await db
     .prepare(
@@ -516,7 +570,7 @@ export async function handleUnsubscribe(request: Request, url: URL, db: D1Databa
             "ON CONFLICT (address_hash) DO UPDATE SET created_at = excluded.created_at, expires_at = excluded.expires_at " +
             "WHERE alert_suppressions.reason = 'unsubscribe'",
         )
-        .bind(row.email_hash, ctx.now, ctx.now + SUPPRESSION_TTL_MS),
+        .bind(row.email_hash, ctx.now, ctx.now + SUPPRESSION_RETENTION_MS),
       db.prepare("DELETE FROM alert_subscribers WHERE id = ?1").bind(row.id),
     ]);
   }
@@ -524,20 +578,25 @@ export async function handleUnsubscribe(request: Request, url: URL, db: D1Databa
 }
 
 /** Routes /alerts/*. The caller has already checked the ALERTS_DB guard. Returns null for unknown paths. */
-export async function handleAlerts(request: Request, url: URL, env: Env, db: D1Database, ctx: Ctx): Promise<Response | null> {
+export async function handleAlerts(request: Request, url: URL, env: Env, db: D1Database, ctx: Ctx, executionCtx?: ExecutionContext): Promise<Response | null> {
   const method = request.method;
   const notAllowed = (): Response => reply({ ok: false, error: "method_not_allowed" }, 405);
+  const gone = (): Response => reply({ ok: false, error: "gone" }, 410);
   switch (url.pathname) {
     case "/alerts/subscribe":
-      return method === "POST" ? handleSubscribe(request, env, db, ctx) : notAllowed();
+      return method === "POST" ? handleSubscribe(request, env, db, ctx, executionCtx) : notAllowed();
+    case "/alerts/confirm/preview":
+      return method === "POST" ? handleConfirmPreview(request, env, db, ctx) : notAllowed();
     case "/alerts/confirm":
-      if (method === "GET") return handleConfirmPreview(url, db, ctx);
-      return method === "POST" ? handleConfirm(request, url, db, ctx) : notAllowed();
+      if (method === "GET") return gone();
+      return method === "POST" ? handleConfirm(request, env, db, ctx) : notAllowed();
     case "/alerts/recover":
-      return method === "POST" ? handleRecover(request, env, db, ctx) : notAllowed();
+      return method === "POST" ? handleRecover(request, env, db, ctx, executionCtx) : notAllowed();
+    case "/alerts/settings/preview":
+      return method === "POST" ? handleGetSettings(request, db, ctx) : notAllowed();
     case "/alerts/settings":
-      if (method === "GET") return handleGetSettings(url, db, ctx);
-      return method === "POST" ? handleSetSettings(request, url, db, ctx) : notAllowed();
+      if (method === "GET") return gone();
+      return method === "POST" ? handleSetSettings(request, db, ctx) : notAllowed();
     case "/alerts/unsubscribe":
       if (method === "GET") return handleUnsubscribePreview();
       return method === "POST" ? handleUnsubscribe(request, url, db, ctx) : notAllowed();

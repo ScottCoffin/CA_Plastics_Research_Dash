@@ -2,7 +2,7 @@
 
 Checks the pure model against the Node runtime test, keeps the copied catalogues in step with the
 worker and site/assets/topics.js, and guards page rules a browser run cannot see: meta tags, no
-third-party resources on the token pages, POST only on a button press, no hex colours.
+third-party resources on the token pages, state changes only on a button press, no hex colours.
 """
 
 from __future__ import annotations
@@ -88,12 +88,12 @@ def test_turnstile_is_used_only_in_sign_up_and_recover() -> None:
     assert "mountTurnstile(" in manage
 
 
-def test_confirm_posts_only_from_the_button_handler() -> None:
+def test_confirmation_requires_the_button_handler() -> None:
     confirm = _block(_text(VIEW), "export async function mountConfirm", "// ---- /updates/manage")
     click_at = confirm.index('addEventListener("click"')
     post_at = confirm.index('"/alerts/confirm", {method: "POST"')
-    assert post_at > click_at
-    assert confirm.count('"POST"') == 1 and confirm.count("/alerts/confirm?token=") == 1
+    preview_at = confirm.index('"/alerts/confirm/preview", {method: "POST", body: {token}}')
+    assert preview_at < click_at < post_at
 
 
 def test_unsubscribe_posts_only_from_the_button_handler() -> None:
@@ -105,15 +105,16 @@ def test_api_contract_paths_are_used() -> None:
     text = _text(VIEW)
     for path in (
         '"/alerts/subscribe"',
-        "/alerts/confirm?token=",
+        '"/alerts/confirm/preview"',
         '"/alerts/confirm"',
         '"/alerts/recover"',
-        "/alerts/settings?token=",
+        '"/alerts/settings/preview"',
         '"/alerts/settings"',
         '"/alerts/unsubscribe"',
     ):
         assert path in text, path
     assert 'credentials: "omit"' in text
+    assert not re.search(r"/alerts/[\w/]+\?", text)
 
 
 def test_model_limits_match_worker() -> None:

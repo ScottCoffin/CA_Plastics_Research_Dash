@@ -59,10 +59,11 @@ function loadTurnstile() {
 }
 
 // Renders the widget in host and returns its id. onToken receives the token, or "" when it expires.
-async function mountTurnstile(host, onToken) {
+async function mountTurnstile(host, action, onToken) {
   await loadTurnstile();
   return window.turnstile.render(host, {
     sitekey: TURNSTILE_SITE_KEY,
+    action,
     callback: (token) => onToken(token),
     "expired-callback": () => onToken(""),
     "error-callback": () => onToken(""),
@@ -370,6 +371,7 @@ function signupMarkup() {
   </div>
   <p class="upd-review" data-review-sentence></p>
   <form class="upd-subscribe" data-subscribe novalidate>
+    <p class="upd-status" data-signups-paused role="status"></p>
     <div class="upd-emailrow">
       <label class="upd-label" for="upd-email">Email address</label>
       <input class="upd-input" id="upd-email" name="email" type="email" autocomplete="email" placeholder="you@example.org" required aria-describedby="upd-email-hint">
@@ -383,7 +385,7 @@ function signupMarkup() {
   </form>
   <div class="upd-panel" data-success tabindex="-1" hidden>
     <h3>Check your inbox and confirm your email.</h3>
-    <p>Weekly updates start once you use the link in that email. The link works for 48 hours.</p>
+    <p>Use the link within 48 hours of signing up to start receiving weekly updates.</p>
   </div>
 </section>`;
 }
@@ -424,12 +426,17 @@ export async function mountSignup(root) {
 function bindSignupForm(root, choices) {
   const form = root.querySelector("[data-subscribe]");
   const send = root.querySelector("[data-send]");
+  const pauseNotice = root.querySelector("[data-signups-paused]");
+  const pausedMessage = "Sign-ups are full for now. The site and its feeds are still available.";
   const formStatus = (text) => {
     root.querySelector('[data-status="form"]').textContent = text;
   };
+  alertsApi("/alerts/status").then((result) => {
+    if (result.ok && result.data.paused && !send.disabled) pauseNotice.textContent = pausedMessage;
+  });
   let token = "";
   let widgetId = null;
-  mountTurnstile(root.querySelector("[data-turnstile]"), (value) => {
+  mountTurnstile(root.querySelector("[data-turnstile]"), "alerts_subscribe", (value) => {
     token = value;
   })
     .then((id) => {
@@ -452,6 +459,7 @@ function bindSignupForm(root, choices) {
       return;
     }
     send.disabled = true;
+    pauseNotice.textContent = "";
     formStatus("Sending the confirmation email.");
     const result = await alertsApi("/alerts/subscribe", {
       method: "POST",
@@ -466,6 +474,11 @@ function bindSignupForm(root, choices) {
       const success = root.querySelector("[data-success]");
       success.hidden = false;
       success.focus();
+      return;
+    }
+    if (result.error === "signups_paused") {
+      formStatus("");
+      pauseNotice.textContent = pausedMessage;
       return;
     }
     formStatus(M.isNotOpen(result)
@@ -495,7 +508,7 @@ export async function mountConfirm(root) {
     status("This link is not valid. Open the confirmation link from your email again, or request a fresh link.");
     return;
   }
-  const preview = await alertsApi(`/alerts/confirm?token=${encodeURIComponent(token)}`);
+  const preview = await alertsApi("/alerts/confirm/preview", {method: "POST", body: {token}});
   if (M.isNotOpen(preview)) {
     status("Research updates open soon. Your confirmation link will work once updates open.");
     return;
@@ -576,7 +589,7 @@ export async function mountManage(root) {
     recover.hidden = false;
     if (message) recover.querySelector('[data-status="recover"]').textContent = message;
     if (!recoverWidget) {
-      recoverWidget = mountTurnstile(recover.querySelector("[data-turnstile]"), (value) => {
+      recoverWidget = mountTurnstile(recover.querySelector("[data-turnstile]"), "alerts_recover", (value) => {
         recoverToken = value;
       })
         .then((id) => {
@@ -622,7 +635,7 @@ export async function mountManage(root) {
 
   const [catalog, settings] = await Promise.all([
     loadPlaceCatalog().catch(() => null),
-    alertsApi(`/alerts/settings?token=${encodeURIComponent(token)}`),
+    alertsApi("/alerts/settings/preview", {method: "POST", body: {token}}),
   ]);
   if (!catalog) {
     pageStatus("The place list could not load. Reload this page to try again.");

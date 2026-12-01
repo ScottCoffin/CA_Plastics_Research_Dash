@@ -23,6 +23,8 @@ export default defineConfig(async () => {
             ALERTS_OPEN: "true",
             ALERTS_UPLOAD_SECRET: "test-upload-secret-0123456789abcdef",
             ALERTS_HASH_KEY: "test-alerts-hash-key-0123456789abcdef",
+            ALERTS_PILOT_KEY: "test-alerts-pilot-key-0123456789abcdef",
+            RESEND_WEBHOOK_SECRET: "whsec_MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
             MAIL_MODE: "outbox",
             TURNSTILE_SECRET: "test-turnstile-secret",
             SESSION_SIGNING_KEY: "test-session-signing-key-0123456789abcdef",

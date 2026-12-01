@@ -110,6 +110,46 @@ client values; the tests cover the flow with a fake ORCID.
 Outbound calls (ORCID token, ORCID employments, OpenAlex) go through `src/outbound.ts`; `handle()` takes the fetch as
 an argument, and the production default is the global `fetch`.
 
+## Research updates launch
+
+The dedicated `ALERTS_DB` binding uses `migrations_alerts/`. Before an approved pilot deploy, apply its
+migrations with `npx wrangler d1 migrations apply ALERTS_DB --remote`, including `0003_alerts_launch.sql`.
+Keep the checked-in `ALERTS_OPEN = "false"`. Set these values for the pilot deployment:
+
+| Worker var | Pilot value |
+| --- | --- |
+| `ALERTS_OPEN` | `pilot` restricts enrolment, confirmation and digest delivery to allowlisted addresses. Set `true` when ready for public enrolment. |
+| `ALERTS_SIGNUPS_PAUSED` | `false`. Set `true` to stop new sign-ups while leaving reader access and sends available. |
+| `ALERTS_READER_CAP` | `80`, the default. Active readers and pending sign-ups younger than 48 hours each hold a spot. |
+| `ALERTS_INTAKE_RESERVE` | `10`, the default. Signup confirmation attempts stop this far below the daily transactional mail ceiling. |
+| `ALERTS_MAIL_DAILY_CEILING` | `20`, the default for confirmation and recovery mail combined. Recovery can use the full allowance. |
+| `ALERTS_TURNSTILE_HOSTNAMES` | `plastiverse.live`, the default. Comma-separate any additional exact hostnames. |
+| `ALERTS_SEND_DAILY_CEILING`, `ALERTS_SEND_MONTHLY_CEILING` | `80` and `2400` by default for digest attempts. |
+
+Set Worker secrets `ALERTS_PILOT_KEY` (an independent random key), `ALERTS_PILOT_ALLOWLIST` (comma-separated
+lowercase hex hashes) and `RESEND_WEBHOOK_SECRET` (the Resend endpoint signing secret, including `whsec_`).
+To generate each pilot hash, set `ALERTS_PILOT_KEY` in the local process environment and run
+`node scripts/alerts_pilot_hash.mjs` with one address supplied on stdin. The script prints only the hash on success.
+Verify the existing Worker secrets `ALERTS_HASH_KEY` (keep its current key for address lookups),
+`ALERTS_UPLOAD_SECRET` (must match the weekly workflow), `TURNSTILE_SECRET` (for the widget used on the site),
+and `RESEND_API_KEY`. Keep `MAIL_MODE = "resend"` for actual delivery. Enable Resend's
+`email.bounced` and `email.complained` events for `https://api.plastiverse.live/alerts/webhook/resend`.
+
+| Public request | Response |
+| --- | --- |
+| `GET /alerts/status` | 200 `{ok:true, open, paused}`. `open` is true in public and pilot mode with D1 bound. `paused` is true when open and either full or manually paused. |
+| Public sign-up at the cap or during a manual pause | 503 `{ok:false,error:"signups_paused"}`. Confirmation, settings, recovery and unsubscribe still work. |
+| Public sign-up with only the mail reserve left | 503 `{ok:false,error:"alerts_busy"}`. |
+| Valid sign-up in pilot mode | 200 `{ok:true,status:"check_inbox"}`. Only allowlisted addresses can enrol, subject to the same limits. Both pilot secrets must be present for enrolment. |
+| Closed reader routes | 503 `{ok:false,error:"alerts_not_open"}`. The status check is public; feed and webhook routes use their own authentication. |
+| Signup or recovery with failed Turnstile validation | 403 `{ok:false,error:"bot_check_failed"}`. Required actions are `alerts_subscribe` and `alerts_recover`, respectively. |
+| `POST /alerts/confirm/preview` and `POST /alerts/settings/preview` | Read-only previews with `{token}` in the JSON body. Legacy GET previews return 410 when alerts are open. |
+| `POST /alerts/webhook/resend` with D1 bound | 413 for bodies above 64 KiB. 400 for missing or invalid `Content-Length`, header values above 1 KiB, more than five signature entries, or invalid signed JSON. 401 for failed Svix authentication. 200 `{ok:true}` for other signed deliveries, including ignored events and unknown recipients. |
+
+Permanent bounces and complaints withdraw matching readers and leave a keyed suppression for 90 days.
+Owners can read aggregate withdrawals from `alert_webhook_counts` in `ALERTS_DB`. Its three columns are
+`day` (UTC midnight in Unix milliseconds), `kind` and `count`. The nightly purge removes days older than 90 days.
+
 ## Deploy (owner-approved only)
 
 Do not run these without the owner's explicit approval for each step:
