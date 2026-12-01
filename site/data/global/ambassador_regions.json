@@ -774,6 +774,17 @@
     },
     {
       "country_codes": [
+        "DE"
+      ],
+      "eligible_institutions": 268,
+      "name": "Germany",
+      "page": "./germany/",
+      "slug": "germany",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "GH"
       ],
       "eligible_institutions": 26,
@@ -950,6 +961,17 @@
     },
     {
       "country_codes": [
+        "IN"
+      ],
+      "eligible_institutions": 868,
+      "name": "India",
+      "page": "./india/",
+      "slug": "india",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "ID"
       ],
       "eligible_institutions": 421,
@@ -1022,6 +1044,17 @@
       "name": "Jamaica",
       "page": "./jamaica/",
       "slug": "jamaica",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "JP"
+      ],
+      "eligible_institutions": 271,
+      "name": "Japan",
+      "page": "./japan/",
+      "slug": "japan",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
@@ -1401,12 +1434,144 @@
     },
     {
       "country_codes": [
+        "MM"
+      ],
+      "eligible_institutions": 1,
+      "name": "Myanmar",
+      "page": "./myanmar/",
+      "slug": "myanmar",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NA"
+      ],
+      "eligible_institutions": 2,
+      "name": "Namibia",
+      "page": "./namibia/",
+      "slug": "namibia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NP"
+      ],
+      "eligible_institutions": 11,
+      "name": "Nepal",
+      "page": "./nepal/",
+      "slug": "nepal",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NL"
+      ],
+      "eligible_institutions": 45,
+      "name": "Netherlands",
+      "page": "./netherlands/",
+      "slug": "netherlands",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NC"
+      ],
+      "eligible_institutions": 3,
+      "name": "New Caledonia",
+      "page": "./new-caledonia/",
+      "slug": "new-caledonia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NZ"
+      ],
+      "eligible_institutions": 24,
+      "name": "New Zealand",
+      "page": "./new-zealand/",
+      "slug": "new-zealand",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NI"
+      ],
+      "eligible_institutions": 3,
+      "name": "Nicaragua",
+      "page": "./nicaragua/",
+      "slug": "nicaragua",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NE"
+      ],
+      "eligible_institutions": 0,
+      "name": "Niger",
+      "page": "./niger/",
+      "slug": "niger",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "NG"
+      ],
+      "eligible_institutions": 147,
+      "name": "Nigeria",
+      "page": "./nigeria/",
+      "slug": "nigeria",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KP"
+      ],
+      "eligible_institutions": 1,
+      "name": "North Korea",
+      "page": "./north-korea/",
+      "slug": "north-korea",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "NO"
       ],
       "eligible_institutions": 43,
       "name": "Norway",
       "page": "./norway/",
       "slug": "norway",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "OM"
+      ],
+      "eligible_institutions": 12,
+      "name": "Oman",
+      "page": "./oman/",
+      "slug": "oman",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PK"
+      ],
+      "eligible_institutions": 124,
+      "name": "Pakistan",
+      "page": "./pakistan/",
+      "slug": "pakistan",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
@@ -1423,12 +1588,320 @@
     },
     {
       "country_codes": [
+        "PS"
+      ],
+      "eligible_institutions": 4,
+      "name": "Palestine",
+      "page": "./palestine/",
+      "slug": "palestine",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PA"
+      ],
+      "eligible_institutions": 4,
+      "name": "Panama",
+      "page": "./panama/",
+      "slug": "panama",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PG"
+      ],
+      "eligible_institutions": 0,
+      "name": "Papua New Guinea",
+      "page": "./papua-new-guinea/",
+      "slug": "papua-new-guinea",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PY"
+      ],
+      "eligible_institutions": 1,
+      "name": "Paraguay",
+      "page": "./paraguay/",
+      "slug": "paraguay",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PE"
+      ],
+      "eligible_institutions": 34,
+      "name": "Peru",
+      "page": "./peru/",
+      "slug": "peru",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PH"
+      ],
+      "eligible_institutions": 81,
+      "name": "Philippines",
+      "page": "./philippines/",
+      "slug": "philippines",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PL"
+      ],
+      "eligible_institutions": 107,
+      "name": "Poland",
+      "page": "./poland/",
+      "slug": "poland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PT"
+      ],
+      "eligible_institutions": 117,
+      "name": "Portugal",
+      "page": "./portugal/",
+      "slug": "portugal",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PR"
+      ],
+      "eligible_institutions": 4,
+      "name": "Puerto Rico",
+      "page": "./puerto-rico/",
+      "slug": "puerto-rico",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "QA"
+      ],
+      "eligible_institutions": 7,
+      "name": "Qatar",
+      "page": "./qatar/",
+      "slug": "qatar",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "RE"
+      ],
+      "eligible_institutions": 2,
+      "name": "Réunion",
+      "page": "./reunion/",
+      "slug": "reunion",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "RO"
+      ],
+      "eligible_institutions": 47,
+      "name": "Romania",
+      "page": "./romania/",
+      "slug": "romania",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "RU"
+      ],
+      "eligible_institutions": 150,
+      "name": "Russia",
+      "page": "./russia/",
+      "slug": "russia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "RW"
+      ],
+      "eligible_institutions": 3,
+      "name": "Rwanda",
+      "page": "./rwanda/",
+      "slug": "rwanda",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KN"
+      ],
+      "eligible_institutions": 0,
+      "name": "Saint Kitts and Nevis",
+      "page": "./saint-kitts-and-nevis/",
+      "slug": "saint-kitts-and-nevis",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LC"
+      ],
+      "eligible_institutions": 0,
+      "name": "Saint Lucia",
+      "page": "./saint-lucia/",
+      "slug": "saint-lucia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "WS"
+      ],
+      "eligible_institutions": 0,
+      "name": "Samoa",
+      "page": "./samoa/",
+      "slug": "samoa",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ST"
+      ],
+      "eligible_institutions": 0,
+      "name": "São Tomé and Principe",
+      "page": "./sao-tome-and-principe/",
+      "slug": "sao-tome-and-principe",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SA"
+      ],
+      "eligible_institutions": 38,
+      "name": "Saudi Arabia",
+      "page": "./saudi-arabia/",
+      "slug": "saudi-arabia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SN"
+      ],
+      "eligible_institutions": 3,
+      "name": "Senegal",
+      "page": "./senegal/",
+      "slug": "senegal",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "RS"
+      ],
+      "eligible_institutions": 22,
+      "name": "Serbia",
+      "page": "./serbia/",
+      "slug": "serbia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "SC"
       ],
       "eligible_institutions": 2,
       "name": "Seychelles",
       "page": "./seychelles/",
       "slug": "seychelles",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SL"
+      ],
+      "eligible_institutions": 2,
+      "name": "Sierra Leone",
+      "page": "./sierra-leone/",
+      "slug": "sierra-leone",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SG"
+      ],
+      "eligible_institutions": 33,
+      "name": "Singapore",
+      "page": "./singapore/",
+      "slug": "singapore",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SK"
+      ],
+      "eligible_institutions": 16,
+      "name": "Slovakia",
+      "page": "./slovakia/",
+      "slug": "slovakia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SI"
+      ],
+      "eligible_institutions": 18,
+      "name": "Slovenia",
+      "page": "./slovenia/",
+      "slug": "slovenia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SO"
+      ],
+      "eligible_institutions": 1,
+      "name": "Somalia",
+      "page": "./somalia/",
+      "slug": "somalia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ZA"
+      ],
+      "eligible_institutions": 39,
+      "name": "South Africa",
+      "page": "./south-africa/",
+      "slug": "south-africa",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KR"
+      ],
+      "eligible_institutions": 149,
+      "name": "South Korea",
+      "page": "./south-korea/",
+      "slug": "south-korea",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
@@ -1445,12 +1918,375 @@
     },
     {
       "country_codes": [
+        "ES"
+      ],
+      "eligible_institutions": 215,
+      "name": "Spain",
+      "page": "./spain/",
+      "slug": "spain",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LK"
+      ],
+      "eligible_institutions": 20,
+      "name": "Sri Lanka",
+      "page": "./sri-lanka/",
+      "slug": "sri-lanka",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SD"
+      ],
+      "eligible_institutions": 4,
+      "name": "Sudan",
+      "page": "./sudan/",
+      "slug": "sudan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SR"
+      ],
+      "eligible_institutions": 0,
+      "name": "Suriname",
+      "page": "./suriname/",
+      "slug": "suriname",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SJ"
+      ],
+      "eligible_institutions": 1,
+      "name": "Svalbard and Jan Mayen",
+      "page": "./svalbard-and-jan-mayen/",
+      "slug": "svalbard-and-jan-mayen",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SE"
+      ],
+      "eligible_institutions": 40,
+      "name": "Sweden",
+      "page": "./sweden/",
+      "slug": "sweden",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "CH"
+      ],
+      "eligible_institutions": 60,
+      "name": "Switzerland",
+      "page": "./switzerland/",
+      "slug": "switzerland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SY"
+      ],
+      "eligible_institutions": 2,
+      "name": "Syria",
+      "page": "./syria/",
+      "slug": "syria",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TW"
+      ],
+      "eligible_institutions": 61,
+      "name": "Taiwan",
+      "page": "./taiwan/",
+      "slug": "taiwan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TJ"
+      ],
+      "eligible_institutions": 0,
+      "name": "Tajikistan",
+      "page": "./tajikistan/",
+      "slug": "tajikistan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TZ"
+      ],
+      "eligible_institutions": 10,
+      "name": "Tanzania",
+      "page": "./tanzania/",
+      "slug": "tanzania",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "TH"
       ],
       "eligible_institutions": 83,
       "name": "Thailand",
       "page": "./thailand/",
       "slug": "thailand",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TL"
+      ],
+      "eligible_institutions": 1,
+      "name": "Timor-Leste",
+      "page": "./timor-leste/",
+      "slug": "timor-leste",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TG"
+      ],
+      "eligible_institutions": 1,
+      "name": "Togo",
+      "page": "./togo/",
+      "slug": "togo",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TT"
+      ],
+      "eligible_institutions": 1,
+      "name": "Trinidad and Tobago",
+      "page": "./trinidad-and-tobago/",
+      "slug": "trinidad-and-tobago",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TN"
+      ],
+      "eligible_institutions": 25,
+      "name": "Tunisia",
+      "page": "./tunisia/",
+      "slug": "tunisia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TR"
+      ],
+      "eligible_institutions": 143,
+      "name": "Türkiye",
+      "page": "./turkiye/",
+      "slug": "turkiye",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TM"
+      ],
+      "eligible_institutions": 0,
+      "name": "Turkmenistan",
+      "page": "./turkmenistan/",
+      "slug": "turkmenistan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TC"
+      ],
+      "eligible_institutions": 0,
+      "name": "Turks and Caicos Islands",
+      "page": "./turks-and-caicos-islands/",
+      "slug": "turks-and-caicos-islands",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "VI"
+      ],
+      "eligible_institutions": 1,
+      "name": "U.S. Virgin Islands",
+      "page": "./u-s-virgin-islands/",
+      "slug": "u-s-virgin-islands",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "UG"
+      ],
+      "eligible_institutions": 8,
+      "name": "Uganda",
+      "page": "./uganda/",
+      "slug": "uganda",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "UA"
+      ],
+      "eligible_institutions": 57,
+      "name": "Ukraine",
+      "page": "./ukraine/",
+      "slug": "ukraine",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "AE"
+      ],
+      "eligible_institutions": 27,
+      "name": "United Arab Emirates",
+      "page": "./united-arab-emirates/",
+      "slug": "united-arab-emirates",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "GB"
+      ],
+      "eligible_institutions": 176,
+      "name": "United Kingdom",
+      "page": "./united-kingdom/",
+      "slug": "united-kingdom",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "US"
+      ],
+      "eligible_institutions": 735,
+      "name": "United States",
+      "page": "./united-states/",
+      "slug": "united-states",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "UY"
+      ],
+      "eligible_institutions": 5,
+      "name": "Uruguay",
+      "page": "./uruguay/",
+      "slug": "uruguay",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "UZ"
+      ],
+      "eligible_institutions": 25,
+      "name": "Uzbekistan",
+      "page": "./uzbekistan/",
+      "slug": "uzbekistan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "VU"
+      ],
+      "eligible_institutions": 1,
+      "name": "Vanuatu",
+      "page": "./vanuatu/",
+      "slug": "vanuatu",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "VE"
+      ],
+      "eligible_institutions": 8,
+      "name": "Venezuela",
+      "page": "./venezuela/",
+      "slug": "venezuela",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "VN"
+      ],
+      "eligible_institutions": 88,
+      "name": "Vietnam",
+      "page": "./vietnam/",
+      "slug": "vietnam",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "EH"
+      ],
+      "eligible_institutions": 0,
+      "name": "Western Sahara",
+      "page": "./western-sahara/",
+      "slug": "western-sahara",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "YE"
+      ],
+      "eligible_institutions": 5,
+      "name": "Yemen",
+      "page": "./yemen/",
+      "slug": "yemen",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ZM"
+      ],
+      "eligible_institutions": 2,
+      "name": "Zambia",
+      "page": "./zambia/",
+      "slug": "zambia",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "ZW"
+      ],
+      "eligible_institutions": 7,
+      "name": "Zimbabwe",
+      "page": "./zimbabwe/",
+      "slug": "zimbabwe",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     }

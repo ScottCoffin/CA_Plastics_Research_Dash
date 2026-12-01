@@ -165,16 +165,17 @@ const us = rows.find((r) => r.kind === "country" && r.iso === "US");
 assert.equal(regionForPlace(californiaAdmin, regions)?.slug, "california");
 assert.equal(regionForPlace(oakland, regions)?.slug, "california", "a city takes its state's region");
 assert.equal(regionForPlace(bergen, regions)?.slug, "norway");
-assert.equal(regionForPlace(texas, regions), null, "another state is not California");
-assert.equal(regionForPlace(us, regions), null, "the whole country is not the state region");
+assert.equal(regionForPlace(texas, regions)?.slug, "united-states", "another state takes the country region, never California");
+assert.equal(regionForPlace(us, regions)?.slug, "united-states", "the whole country is its own region, not the state region");
 assert.equal(regionForPlace(palau, regions)?.slug, "palau", "a zero-institution country is still open");
 const openCodes = new Set(regions.flatMap((r) => r.country_codes));
-const closed = rows.find((r) => r.kind === "country" && !openCodes.has(r.iso));
-assert.ok(closed, "some country has no region page yet");
+// Since stage 4 every country has a region page, so use a code no region carries.
+const closed = {kind: "country", iso: "ZZ", name: "Nowhere"};
+assert.ok(!openCodes.has(closed.iso));
 assert.equal(regionForPlace(closed, regions), null, "a country without a region page is not open");
 assert.equal(regionForPlace(null, regions), null);
 assert.equal(countryRegion("NO", regions)?.slug, "norway");
-assert.equal(countryRegion("US", regions), null, "the US is open only through California");
+assert.equal(countryRegion("US", regions)?.slug, "united-states", "the US has its own country region since stage 4");
 assert.equal(bySlug.california.subdivision_names[0], "California");
 
 // ---- island states: the 120 km minimum box, other places 300 km -------------------------------
