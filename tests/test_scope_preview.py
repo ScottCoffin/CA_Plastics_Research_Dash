@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from scripts.build_scope_preview import REPO, _add_noindex, stage_preview
+from scripts.build_scope_preview import FRAMEWORK, REPO, _add_noindex, stage_preview
 
 
 def write_json(path: Path, value: object) -> None:
@@ -77,7 +77,9 @@ def test_stages_selected_country_and_aggregate_payloads(tmp_path: Path) -> None:
     assert (out / "src" / "[scope]" / "index.md").is_file()
     assert (out / "src" / "style.css").is_file()
     assert (out / "src" / "design" / "tokens.css").is_file()
-    assert (out / "src" / ".observablehq" / "cache").is_dir()
+    # The Framework data-loader cache is gitignored: copied only when this checkout has one.
+    cache = FRAMEWORK / "src" / ".observablehq" / "cache"
+    assert (out / "src" / ".observablehq" / "cache").is_dir() == cache.is_dir()
 
 
 def test_refuses_output_outside_repository_scratch(tmp_path: Path) -> None:
