@@ -277,7 +277,7 @@ def test_stylesheet_is_scoped_and_uses_tokens_only() -> None:
 
 
 def test_explore_links_regions_from_the_registry_and_postbuild_describes_them() -> None:
-    # Owner 2026-12-02 (global site): Explore links every listed region, no hard-coded Norway/California.
+    # Owner 2026-12-02 (global site): Explore links every listed region; no Norway/California list.
     explore = EXPLORE.read_text(encoding="utf-8")
     assert "REGION_BY_ISO" in explore and "regionPageUrl" in explore
     assert 'href: "./norway/"' not in explore and "in preparation" not in explore
