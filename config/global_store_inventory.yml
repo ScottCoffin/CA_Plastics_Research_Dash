@@ -1,0 +1,45 @@
+# Private seed inputs for the global builders. Keep this list limited to ignored local inputs;
+# do not add rebuilt outputs, credentials, data/private, or .env. To add an input, confirm a
+# builder's default path, add one entry with its kind, requiredness, archive group, and a short why.
+schema: global-store-inventory.v1
+entries:
+  - path: data/raw/openalex_global/pages
+    kind: raw
+    required: true
+    archive: openalex-raw
+    why: Compressed OpenAlex pages are the source corpus for partitioning and global graph builders.
+  - path: data/raw/openalex_global/state.json
+    kind: state
+    required: true
+    archive: openalex-state
+    why: Cursor state resumes the global fetch at its last completed page.
+  - path: data/raw/openalex_global/estimate.json
+    kind: state
+    required: true
+    archive: openalex-state
+    why: The query estimate is required before the global fetch can page.
+  - path: data/interim/region_author_metrics.json
+    kind: metrics
+    required: false
+    archive: author-metrics
+    why: Cached career metrics enrich non-California regional author exports.
+  - path: data/interim/global_author_metrics.json
+    kind: metrics
+    required: false
+    archive: author-metrics
+    why: Cached OpenAlex career metrics enrich global author records.
+  - path: data/interim/global_enrichment
+    kind: cache
+    required: false
+    archive: author-enrichment
+    why: Cached author enrichment feeds build_global_author_shards.py (GX-3 author pages on R2).
+  - path: data/interim/ambassador_domains
+    kind: cache
+    required: true
+    archive: ambassador-domains
+    why: Cached institution domains let ambassador exports rebuild offline.
+  - path: data/interim/embeddings/global_works_bge_small.npz
+    kind: model
+    required: true
+    archive: graph-embeddings
+    why: Cached BGE-small vectors rebuild the global works graph without model inference.

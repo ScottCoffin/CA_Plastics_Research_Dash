@@ -48,9 +48,18 @@ class Credentials:
     bucket: str
 
 
-def load_credentials(dotenv: Path) -> Credentials:
+def load_credentials(
+    dotenv: Path,
+    *,
+    env_keys: tuple[str, str, str, str] = ENV_KEYS,
+    env_aliases: Mapping[str, str] | None = None,
+) -> Credentials:
     """Read only the requested R2 variables, with environment values taking precedence."""
-    values = {key: os.environ.get(key, "").strip() for key in ENV_KEYS}
+    aliases = env_aliases or {}
+    values = {
+        key: os.environ.get(key, "").strip() or os.environ.get(aliases.get(key, ""), "").strip()
+        for key in env_keys
+    }
     missing = {key for key, value in values.items() if not value}
     if missing:
         try:
@@ -62,22 +71,25 @@ def load_credentials(dotenv: Path) -> Credentials:
         for line in lines:
             key, sep, value = line.strip().removeprefix("export ").partition("=")
             key, value = key.strip(), value.strip()
-            if sep and key in missing:
+            target = (
+                key
+                if key in missing
+                else next((primary for primary in missing if aliases.get(primary) == key), None)
+            )
+            if sep and target:
                 if len(value) >= 2 and value[0] in "\"'" and value[0] == value[-1]:
                     value = value[1:-1]
-                values[key] = value
+                values[target] = value
     if not all(values.values()):
-        raise PublishError(
-            "Set R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_BUCKET."
-        )
-    for key in ("R2_ACCOUNT_ID", "R2_BUCKET"):
+        raise PublishError(f"Set {', '.join(env_keys)}.")
+    for key in (env_keys[0], env_keys[3]):
         if not re.fullmatch(r"[a-z0-9-]+", values[key]):
             raise PublishError(
                 "R2 account ID and bucket must contain lowercase letters, digits or hyphens."
             )
-    if not re.fullmatch(r"[A-Za-z0-9_-]+", values["R2_ACCESS_KEY_ID"]):
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", values[env_keys[1]]):
         raise PublishError("Invalid R2 access key format.")
-    return Credentials(*(values[key] for key in ENV_KEYS))
+    return Credentials(*(values[key] for key in env_keys))
 
 
 def utc_now() -> datetime:
@@ -159,7 +171,8 @@ class R2Client:
         body: bytes = b"",
         *,
         before_put: Callable[[], None] | None = None,
-    ) -> bytes | None:
+        extra_headers: Mapping[str, str] | None = None,
+    ) -> bytes | dict[str, str] | None:
         url = self._base_url + quote(key, safe="/")
         headers = {}
         if method == "PUT":
@@ -168,6 +181,7 @@ class R2Client:
                 "content-type": CONTENT_TYPES.get(Path(key).suffix, "application/octet-stream"),
                 "cache-control": f"public, max-age={ttl}",
             }
+            headers.update(extra_headers or {})
         for attempt in range(4):
             signed = sign_headers(
                 method,
@@ -184,11 +198,15 @@ class R2Client:
                 before_put()
             try:
                 with self._open(request, timeout=60) as response:
-                    return response.read() if method == "GET" else b""
+                    if method == "GET":
+                        return response.read()
+                    if method == "HEAD":
+                        return {name.lower(): value for name, value in response.headers.items()}
+                    return b""
             except HTTPError as exc:
                 status = exc.code
                 exc.close()
-                if method == "GET" and status == 404:
+                if method in {"GET", "HEAD"} and status == 404:
                     return None
                 if attempt == 3 or (status != 429 and not 500 <= status <= 599):
                     raise PublishError(f"R2 {method} failed with HTTP {status}.") from None
@@ -203,8 +221,25 @@ class R2Client:
     def get_manifest(self) -> bytes | None:
         return self._request("GET", MANIFEST_KEY)
 
-    def put(self, key: str, body: bytes, before_put: Callable[[], None]) -> None:
-        self._request("PUT", key, body, before_put=before_put)
+    def get(self, key: str) -> bytes | None:
+        """Fetch an object by key; missing objects return None."""
+        return self._request("GET", key)
+
+    def head(self, key: str) -> dict[str, str] | None:
+        """Read object metadata by key; missing objects return None."""
+        result = self._request("HEAD", key)
+        return result if isinstance(result, dict) else None
+
+    def put(
+        self,
+        key: str,
+        body: bytes,
+        before_put: Callable[[], None],
+        *,
+        metadata: Mapping[str, str] | None = None,
+    ) -> None:
+        extra = {f"x-amz-meta-{name.lower()}": value for name, value in (metadata or {}).items()}
+        self._request("PUT", key, body, before_put=before_put, extra_headers=extra)
 
 
 @dataclass(frozen=True)

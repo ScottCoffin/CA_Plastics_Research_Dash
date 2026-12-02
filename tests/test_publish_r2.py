@@ -49,6 +49,8 @@ def _transport(monkeypatch, responses):
             raise result
         if isinstance(result, int):
             raise HTTPError(request.full_url, result, VALUES[2], {}, io.BytesIO(VALUES[2].encode()))
+        if hasattr(result, "headers"):
+            return result
         return io.BytesIO(result)
 
     monkeypatch.setattr(r2, "build_opener", lambda *args: SimpleNamespace(open=open_request))
@@ -83,6 +85,34 @@ def test_transport_failure_stops_after_four_attempts(tmp_path, monkeypatch):
             folder, tmp_path / "counter.json", client=_client(), apply=True, clock=lambda: NOW
         )
     assert [request.method for request in requests] == ["GET", "PUT", "PUT", "PUT", "PUT"]
+
+
+def test_get_by_key_returns_object_or_none(monkeypatch):
+    requests = _transport(monkeypatch, [b"archive", 404])
+    client = _client()
+    assert client.get("seed/day/archive.tar.gz") == b"archive"
+    assert client.get("seed/day/missing.tar.gz") is None
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("GET", "seed/day/archive.tar.gz"),
+        ("GET", "seed/day/missing.tar.gz"),
+    ]
+
+
+def test_head_by_key_returns_metadata_or_none(monkeypatch):
+    class Response(io.BytesIO):
+        headers = {"Content-Length": "7", "X-Amz-Meta-Sha256": "digest"}
+
+    requests = _transport(monkeypatch, [Response(b""), 404])
+    client = _client()
+    assert client.head("seed/day/archive.tar.gz") == {
+        "content-length": "7",
+        "x-amz-meta-sha256": "digest",
+    }
+    assert client.head("seed/day/missing.tar.gz") is None
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("HEAD", "seed/day/archive.tar.gz"),
+        ("HEAD", "seed/day/missing.tar.gz"),
+    ]
 
 
 def _client(sleeps=None):

@@ -1,0 +1,125 @@
+name: Global refresh dry run
+
+on:
+  workflow_dispatch:
+    inputs:
+      phases:
+        description: "Optional comma-separated phase list"
+        required: false
+        type: string
+      repeat_export:
+        description: "Optional region slug to export again for timestamp churn measurement"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: global-refresh
+  cancel-in-progress: false
+
+jobs:
+  dryrun:
+    name: Restore and measure global builders
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            requirements/lock.txt
+
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost
+
+      - name: Install builders and ML dependencies
+        # CPU-only torch (same version as the owner PC build); the default Linux wheel pulls GBs of CUDA.
+        run: |
+          python -m pip install "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -c requirements/lock.txt -e ".[dev,ml]"
+
+      - name: Run global dry-run harness
+        id: dryrun
+        env:
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          PHASES: ${{ inputs.phases }}
+          REPEAT_EXPORT: ${{ inputs.repeat_export }}
+        run: |
+          set -euo pipefail
+          args=(--report dryrun_report.json)
+          if [[ -n "$PHASES" ]]; then args+=(--phases "$PHASES"); fi
+          if [[ -n "$REPEAT_EXPORT" ]]; then args+=(--repeat-export "$REPEAT_EXPORT"); fi
+          python scripts/global_dryrun.py "${args[@]}"
+
+      - name: Compare rebuilt site data with the committed PC release
+        if: always()
+        run: |
+          mkdir -p dryrun_logs
+          {
+            echo "changed tracked files: $(git diff --name-only -- site/data | wc -l)"
+            echo "new untracked files: $(git ls-files --others --exclude-standard -- site/data | wc -l)"
+            git diff --shortstat -- site/data
+            git diff --name-only -- site/data | cut -d/ -f3 | sort | uniq -c | sort -rn | head -40
+          } > dryrun_logs/compare.log 2>&1
+          { echo '### Rebuilt vs committed site/data'; echo '```'; head -45 dryrun_logs/compare.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Write job summary
+        if: always()
+        env:
+          DRYRUN_OUTCOME: ${{ steps.dryrun.outcome }}
+        run: |
+          if [[ -f dryrun_report.json ]]; then
+            python - <<'PY'
+          import json
+          from pathlib import Path
+
+          report = json.loads(Path("dryrun_report.json").read_text())
+          lines = [
+              "## Global refresh dry run",
+              "",
+              f"- Status: **{report.get('exit_code', 'unknown')}** ({__import__('os').environ.get('DRYRUN_OUTCOME', 'unknown')})",
+              f"- Commit: `{report.get('commit') or 'unknown'}`",
+              f"- Elapsed: {report.get('totals', {}).get('seconds', 0)} seconds",
+              f"- Peak RSS: {report.get('totals', {}).get('max_rss_kb') or 'unavailable'} KB",
+              f"- Planned PUTs: {report.get('totals', {}).get('planned_puts') if report.get('totals', {}).get('planned_puts') is not None else 'unavailable'}",
+              "",
+              "| Phase | Exit | Seconds | Output bytes | Files |",
+              "| --- | ---: | ---: | ---: | ---: |",
+          ]
+          for phase in report.get("phases", []):
+              out = phase.get("output", {}).get("after", {})
+              lines.append(f"| {phase['name']} | {phase['exit_code']} | {phase['seconds']} | {out.get('bytes', 0)} | {out.get('files', 0)} |")
+          with open(__import__('os').environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("\n".join(lines) + "\n")
+          PY
+          else
+            echo "## Global refresh dry run" >> "$GITHUB_STEP_SUMMARY"
+            echo "Harness did not produce a report (step outcome: ${DRYRUN_OUTCOME})." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload dry-run report and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: global-refresh-dryrun-${{ github.run_id }}
+          path: |
+            dryrun_report.json
+            dryrun_logs/*.log
+          if-no-files-found: warn
+          retention-days: 30

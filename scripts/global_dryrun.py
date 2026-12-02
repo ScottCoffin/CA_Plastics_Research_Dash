@@ -1,0 +1,423 @@
+#!/usr/bin/env python3
+"""Measure the global restore and build pipeline without publishing any data."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+from collections.abc import Callable, Sequence
+from dataclasses import dataclass
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+PHASE_ORDER = (
+    "restore",
+    "partition",
+    "countries",
+    "region_pages",
+    "regions",
+    "graphs",
+    "works_graph",
+    "graph_exports",
+    "checks",
+    "publish_plan",
+    "churn",
+)
+DEFAULT_PHASES = PHASE_ORDER[:-1]
+TIME_RE = re.compile(r"Maximum resident set size \(kbytes\):\s*(\d+)")
+ELAPSED_RE = re.compile(r"Elapsed \(wall clock\) time \(h:mm:ss or m:ss\):\s*(\S+)")
+
+
+@dataclass(frozen=True)
+class Phase:
+    name: str
+    commands: tuple[tuple[str, ...], ...]
+    outputs: tuple[Path, ...]
+
+
+def parse_time_v(text: str) -> tuple[int | None, float | None]:
+    """Extract GNU time -v maximum RSS (KB) and elapsed wall seconds."""
+    rss_match = TIME_RE.search(text)
+    elapsed_match = ELAPSED_RE.search(text)
+    elapsed = parse_elapsed(elapsed_match.group(1)) if elapsed_match else None
+    return (int(rss_match.group(1)) if rss_match else None, elapsed)
+
+
+def parse_elapsed(value: str) -> float | None:
+    try:
+        parts = [float(part) for part in value.split(":")]
+    except ValueError:
+        return None
+    if len(parts) == 3:
+        return parts[0] * 3600 + parts[1] * 60 + parts[2]
+    if len(parts) == 2:
+        return parts[0] * 60 + parts[1]
+    return None
+
+
+def _registry_slugs() -> list[str]:
+    from atlas.regions.atlas import atlas_regions
+
+    return [region.slug for region in atlas_regions(ROOT) if region.slug != "california"]
+
+
+def _batches(values: Sequence[str], size: int = 25) -> list[tuple[str, ...]]:
+    return [tuple(values[index : index + size]) for index in range(0, len(values), size)]
+
+
+def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
+    """Build commands from the checked-in registry and each builder's CLI."""
+    py = sys.executable
+    slugs = _registry_slugs()
+    if repeat_export and repeat_export not in slugs:
+        raise ValueError(
+            f"--repeat-export must name a registry export (excluding california): {repeat_export}"
+        )
+    region_batches = tuple(
+        (py, "scripts/build_region_batch.py", *sum((["--region", slug] for slug in batch), []))
+        for batch in _batches(slugs)
+    )
+    checks = (
+        (py, "scripts/partition_global.py", "--check"),
+        (py, "scripts/build_tier_b.py", "--check"),
+        (py, "scripts/build_region_pages.py", "--check"),
+        (py, "scripts/build_global_graphs.py", "--check"),
+        (py, "scripts/build_global_works_graph.py", "--check"),
+        (py, "scripts/build_graph_exports.py", "--check"),
+    )
+    plan = {
+        "restore": Phase(
+            "restore",
+            ((py, "scripts/global_store_r2.py", "restore", "--dest", ".", "--prefix", "latest"),),
+            (Path("data/raw"), Path("data/interim")),
+        ),
+        "partition": Phase(
+            "partition", ((py, "scripts/partition_global.py"),), (Path("data/processed/global"),)
+        ),
+        "countries": Phase(
+            "countries",
+            ((py, "scripts/build_tier_b.py"),),
+            (Path("site/data/global/countries.json"),),
+        ),
+        "region_pages": Phase(
+            "region_pages", ((py, "scripts/build_region_pages.py"),), (Path("site/data"),)
+        ),
+        "regions": Phase("regions", region_batches, (Path("site/data"),)),
+        "graphs": Phase(
+            "graphs", ((py, "scripts/build_global_graphs.py"),), (Path("site/data/global/graphs"),)
+        ),
+        "works_graph": Phase(
+            "works_graph",
+            ((py, "scripts/build_global_works_graph.py"),),
+            (
+                Path("site/data/global/graphs"),
+                Path("data/interim/embeddings/global_works_bge_small.npz"),
+            ),
+        ),
+        "graph_exports": Phase(
+            "graph_exports",
+            ((py, "scripts/build_graph_exports.py"),),
+            (Path("site/data/global/graphs"),),
+        ),
+        "checks": Phase(
+            "checks", checks, (Path("site/data/global"), Path("data/processed/global"))
+        ),
+        "publish_plan": Phase(
+            "publish_plan",
+            ((py, "scripts/publish_region_r2.py", "--all", "--remote"),),
+            (Path("site/data"),),
+        ),
+    }
+    if repeat_export:
+        plan["churn"] = Phase(
+            "churn",
+            ((py, "scripts/build_region_export.py", "--region", repeat_export),),
+            (Path(f"site/data/{repeat_export}"),),
+        )
+    return plan
+
+
+def parse_phase_selection(
+    phases: str | None, skip: str | None, *, repeat_export: str | None = None
+) -> list[str]:
+    available = build_phase_plan(repeat_export)
+    requested = _parse_names(phases, "--phases") if phases else list(DEFAULT_PHASES)
+    if phases is None and repeat_export:
+        requested.append("churn")
+    skipped = set(_parse_names(skip, "--skip")) if skip else set()
+    unknown = (set(requested) | skipped) - set(available)
+    if unknown:
+        raise ValueError(f"unknown phase(s): {', '.join(sorted(unknown))}")
+    selected = [name for name in PHASE_ORDER if name in requested and name not in skipped]
+    return selected
+
+
+def _parse_names(value: str, label: str) -> list[str]:
+    names = [name.strip() for name in value.split(",") if name.strip()]
+    if not names:
+        raise ValueError(f"{label} must contain at least one phase")
+    if len(names) != len(set(names)):
+        raise ValueError(f"{label} contains duplicate phases")
+    return names
+
+
+def _safe_command(command: Sequence[str]) -> None:
+    if any("--apply" in argument for argument in command):
+        raise ValueError("refusing to run an argv containing --apply")
+
+
+def _time_command(command: Sequence[str]) -> tuple[list[str], bool]:
+    time_path = Path("/usr/bin/time")
+    if time_path.is_file():
+        return [str(time_path), "-v", *command], True
+    return list(command), False
+
+
+def _run_subprocess(command: Sequence[str], **kwargs: Any) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(command, **kwargs, check=False, text=True, capture_output=True)
+
+
+def _disk_usage(path: Path) -> dict[str, int]:
+    usage = shutil.disk_usage(path)
+    return {"total_bytes": usage.total, "used_bytes": usage.used, "free_bytes": usage.free}
+
+
+def _measure_outputs(paths: Sequence[Path]) -> dict[str, Any]:
+    total_bytes = 0
+    file_count = 0
+    measured: dict[str, dict[str, int]] = {}
+    for path in paths:
+        target = ROOT / path
+        files = [target] if target.is_file() else list(target.rglob("*")) if target.is_dir() else []
+        files = [item for item in files if item.is_file()]
+        size = sum(item.stat().st_size for item in files)
+        measured[path.as_posix()] = {"bytes": size, "files": len(files)}
+        total_bytes += size
+        file_count += len(files)
+    return {"bytes": total_bytes, "files": file_count, "paths": measured}
+
+
+def _file_hashes(paths: Sequence[Path]) -> dict[str, str]:
+    hashes: dict[str, str] = {}
+    for path in paths:
+        target = ROOT / path
+        files = [target] if target.is_file() else list(target.rglob("*")) if target.is_dir() else []
+        for item in files:
+            if item.is_file():
+                hashes[item.relative_to(ROOT).as_posix()] = hashlib.sha256(
+                    item.read_bytes()
+                ).hexdigest()
+    return hashes
+
+
+def _write_log(
+    log_dir: Path,
+    phase: str,
+    phase_index: int,
+    command_index: int,
+    command: Sequence[str],
+    stdout: str,
+    stderr: str,
+) -> Path:
+    log_dir.mkdir(parents=True, exist_ok=True)
+    path = log_dir / f"{phase_index:02d}-{phase}-{command_index:02d}.log"
+    with path.open("w", encoding="utf-8") as handle:
+        handle.write("$ " + " ".join(command) + "\n\n")
+        handle.write("[stdout]\n" + stdout + "\n[stderr]\n" + stderr)
+    return path
+
+
+def _planned_puts(output: str) -> int | None:
+    matches = re.findall(r"(?:Dry run: )?(\d[\d,]*) PUTs across", output)
+    return int(matches[-1].replace(",", "")) if matches else None
+
+
+def run_phase(
+    phase: Phase,
+    *,
+    runner: Callable[..., subprocess.CompletedProcess[str]] = _run_subprocess,
+    log_dir: Path,
+    phase_index: int,
+) -> dict[str, Any]:
+    before_disk = _disk_usage(ROOT)
+    before_out = _measure_outputs(phase.outputs)
+    before_hashes = _file_hashes(phase.outputs) if phase.name == "churn" else {}
+    started = time.perf_counter()
+    max_rss_kb: int | None = None
+    elapsed_from_time: float | None = None
+    commands_report: list[dict[str, Any]] = []
+    output_chunks: list[str] = []
+    log_files: list[str] = []
+    return_code = 0
+    for command_index, original in enumerate(phase.commands, start=1):
+        _safe_command(original)
+        wrapped, timed = _time_command(original)
+        try:
+            completed = runner(wrapped, cwd=ROOT, check=False, text=True, capture_output=True)
+        except OSError as error:
+            completed = subprocess.CompletedProcess(wrapped, 127, "", str(error))
+        stdout = completed.stdout or ""
+        stderr = completed.stderr or ""
+        rss, elapsed = parse_time_v(stderr)
+        if rss is not None:
+            max_rss_kb = max(max_rss_kb or 0, rss)
+        if elapsed is not None:
+            elapsed_from_time = (elapsed_from_time or 0) + elapsed
+        _write_log(
+            log_dir,
+            phase.name,
+            phase_index,
+            command_index,
+            original,
+            stdout,
+            stderr,
+        )
+        log_files.append(f"{phase_index:02d}-{phase.name}-{command_index:02d}.log")
+        output_chunks.extend((stdout, stderr))
+        command_status = int(completed.returncode)
+        commands_report.append(
+            {"argv": list(original), "exit_code": command_status, "timed": timed}
+        )
+        if command_status:
+            return_code = command_status
+            break
+    duration = time.perf_counter() - started
+    after_disk = _disk_usage(ROOT)
+    after_out = _measure_outputs(phase.outputs)
+    after_hashes = _file_hashes(phase.outputs) if phase.name == "churn" else {}
+    combined_output = "\n".join(output_chunks)
+    return {
+        "name": phase.name,
+        "exit_code": return_code,
+        "seconds": round(elapsed_from_time if elapsed_from_time is not None else duration, 3),
+        "max_rss_kb": max_rss_kb,
+        "disk": {"before": before_disk, "after": after_disk},
+        "output": {"before": before_out, "after": after_out},
+        "churn": {
+            "changed_files": sum(
+                before_hashes.get(path) != after_hashes.get(path)
+                for path in before_hashes.keys() | after_hashes.keys()
+            )
+        }
+        if phase.name == "churn"
+        else None,
+        "commands": commands_report,
+        "planned_puts": _planned_puts(combined_output) if phase.name == "publish_plan" else None,
+        "log_files": log_files,
+    }
+
+
+def execute(
+    selected: Sequence[str],
+    *,
+    report_path: Path,
+    log_dir: Path,
+    runner: Callable[..., subprocess.CompletedProcess[str]] = _run_subprocess,
+    phase_plan: dict[str, Phase] | None = None,
+) -> dict[str, Any]:
+    plan = phase_plan or build_phase_plan()
+    results: list[dict[str, Any]] = []
+    for index, name in enumerate(selected, start=1):
+        result = run_phase(plan[name], runner=runner, log_dir=log_dir, phase_index=index)
+        results.append(result)
+        if result["exit_code"]:
+            break
+    total_seconds = round(sum(phase["seconds"] for phase in results), 3)
+    report = {
+        "schema": "global-dryrun.v1",
+        "commit": _git_commit(),
+        "runner": {
+            "os": os.name,
+            "platform": sys.platform,
+            "python": sys.version.split()[0],
+            "github_runner_os": os.environ.get("RUNNER_OS"),
+            "github_runner_arch": os.environ.get("RUNNER_ARCH"),
+            "github_run_id": os.environ.get("GITHUB_RUN_ID"),
+            "recorded_at_utc": datetime.now(UTC).isoformat(),
+        },
+        "selected_phases": list(selected),
+        "phases": results,
+        "totals": {
+            "seconds": total_seconds,
+            "max_rss_kb": max((phase["max_rss_kb"] or 0 for phase in results), default=0) or None,
+            "output_bytes": sum(phase["output"]["after"]["bytes"] for phase in results),
+            "output_files": sum(phase["output"]["after"]["files"] for phase in results),
+            "planned_puts": next(
+                (phase["planned_puts"] for phase in results if phase["planned_puts"] is not None),
+                None,
+            ),
+        },
+        "skipped_checks": [
+            {
+                "check": "check_region_links.py",
+                "reason": "requires an assembled Framework site; not built in this dry-run harness",
+            }
+        ],
+        "exit_code": next((phase["exit_code"] for phase in results if phase["exit_code"]), 0),
+    }
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    return report
+
+
+def _git_commit() -> str | None:
+    try:
+        result = subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, check=True, text=True, capture_output=True
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return result.stdout.strip()
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--phases", help="comma-separated phase names")
+    parser.add_argument("--skip", help="comma-separated phase names to skip")
+    parser.add_argument("--report", type=Path, default=Path("dryrun_report.json"))
+    parser.add_argument(
+        "--repeat-export", metavar="SLUG", help="rerun one region export and measure byte churn"
+    )
+    parser.add_argument(
+        "--dry-run", action="store_true", help="print the command plan without running it"
+    )
+    args = parser.parse_args(argv)
+    try:
+        phase_plan = build_phase_plan(args.repeat_export)
+        selected = parse_phase_selection(args.phases, args.skip, repeat_export=args.repeat_export)
+    except (ValueError, OSError) as error:
+        parser.error(str(error))
+    if args.dry_run:
+        print(
+            json.dumps(
+                {
+                    name: [list(command) for command in phase_plan[name].commands]
+                    for name in selected
+                },
+                indent=2,
+            )
+        )
+        return 0
+    report = execute(
+        selected,
+        report_path=args.report,
+        log_dir=Path("dryrun_logs"),
+        phase_plan=phase_plan,
+    )
+    print(f"Dry run finished with exit code {report['exit_code']}; report: {args.report}")
+    return int(report["exit_code"])
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

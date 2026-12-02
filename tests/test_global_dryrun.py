@@ -1,0 +1,107 @@
+from __future__ import annotations
+
+import json
+import subprocess
+from pathlib import Path
+from unittest.mock import patch
+
+import pytest
+import yaml
+
+from scripts import global_dryrun as dryrun
+
+
+@pytest.fixture
+def tiny_plan() -> dict[str, dryrun.Phase]:
+    return {
+        "first": dryrun.Phase("first", (("python", "first.py"),), (Path("missing-first"),)),
+        "second": dryrun.Phase("second", (("python", "second.py"),), (Path("missing-second"),)),
+    }
+
+
+def test_default_and_explicit_phase_plan() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway", "belgium"]):
+        assert dryrun.parse_phase_selection(None, None) == list(dryrun.DEFAULT_PHASES)
+        assert dryrun.parse_phase_selection("graphs,partition", None) == ["partition", "graphs"]
+        assert dryrun.parse_phase_selection("graphs,partition", "graphs") == ["partition"]
+        assert dryrun.parse_phase_selection(None, None, repeat_export="norway")[-1] == "churn"
+        plan = dryrun.build_phase_plan()
+    assert len(plan["regions"].commands) == 1
+    assert "--region" in plan["regions"].commands[0]
+    assert "california" not in plan["regions"].commands[0]
+
+
+def test_region_batches_are_capped_at_25() -> None:
+    slugs = [f"region-{index}" for index in range(26)]
+    with patch.object(dryrun, "_registry_slugs", return_value=slugs):
+        commands = dryrun.build_phase_plan()["regions"].commands
+    assert len(commands) == 2
+    assert commands[0].count("--region") == 25
+    assert commands[1].count("--region") == 1
+
+
+def test_apply_refusal() -> None:
+    with pytest.raises(ValueError, match="--apply"):
+        dryrun._safe_command(["python", "publisher.py", "--apply"])
+
+
+def test_time_v_parsing() -> None:
+    sample = """\
+Command being timed: "python build.py"
+Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.50
+Maximum resident set size (kbytes): 123456
+"""
+    assert dryrun.parse_time_v(sample) == (123456, 62.5)
+
+
+def test_report_schema_with_fake_runner(tmp_path: Path, tiny_plan: dict[str, dryrun.Phase]) -> None:
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        return subprocess.CompletedProcess(command, 0, "PASS\n", "")
+
+    report = dryrun.execute(
+        ["first"],
+        report_path=tmp_path / "report.json",
+        log_dir=tmp_path / "logs",
+        runner=fake_runner,
+        phase_plan=tiny_plan,
+    )
+    saved = json.loads((tmp_path / "report.json").read_text(encoding="utf-8"))
+    assert report["schema"] == "global-dryrun.v1"
+    assert saved["schema"] == "global-dryrun.v1"
+    assert saved["phases"][0]["commands"][0]["exit_code"] == 0
+    assert saved["phases"][0]["disk"]["before"]["free_bytes"] >= 0
+    assert saved["totals"]["seconds"] >= 0
+    assert (tmp_path / "logs" / "01-first-01.log").is_file()
+
+
+def test_stops_at_first_failure(tmp_path: Path, tiny_plan: dict[str, dryrun.Phase]) -> None:
+    seen: list[list[str]] = []
+
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        seen.append(command)
+        code = 7 if "first.py" in command else 0
+        return subprocess.CompletedProcess(command, code, "", "failed" if code else "")
+
+    report = dryrun.execute(
+        ["first", "second"],
+        report_path=tmp_path / "report.json",
+        log_dir=tmp_path / "logs",
+        runner=fake_runner,
+        phase_plan=tiny_plan,
+    )
+    assert len(seen) == 1
+    assert report["exit_code"] == 7
+    assert [phase["name"] for phase in report["phases"]] == ["first"]
+
+
+def test_workflow_is_dispatch_only_and_read_only() -> None:
+    workflow_path = Path(__file__).parents[1] / ".github/workflows/global_refresh_dryrun.yml"
+    raw = workflow_path.read_text(encoding="utf-8")
+    workflow = yaml.load(raw, Loader=yaml.BaseLoader)
+    assert set(workflow["on"]) == {"workflow_dispatch"}
+    assert workflow["permissions"] == {"contents": "read"}
+    assert "--apply" not in raw
+    assert "OPENALEX_API_KEY" not in raw
+    assert "OPENALEX_API_KEY_ALT" not in raw
+    assert "actions/checkout@v7" in raw
+    assert "actions/upload-artifact@v4" in raw
