@@ -346,3 +346,9 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-01 | ALERTS-LAUNCH e | Codex Luna (atlas6) | 80-reader cohort D1 measurement | Accepted as delivered (max 39 statements/tick) | 1 run |
 | 2026-12-01 | ALERTS-LAUNCH watchdog | Codex Luna (atlas8) | Cloud rerun + issue for a missed weekly feed | Accepted as delivered | 1 run |
 | 2026-12-01 | AUTHOR-PHOTOS-2 | Codex Luna (atlas9) | Surname sanity check | Accepted; lead cut the SPARQL to one label (row blow-up) and excluded particles; online rerun by the lead in background | 1 run |
+| 2026-12-01 | ALERTS-HARDEN a-e | Codex Sol (atlas5) | Worker hardening | Sol pre-deploy review HOLD (5 blockers, 5 should-fix); one Sol fix round; Sol re-review DEPLOY; accepted | 2 runs + 2 reviews |
+| 2026-12-01 | ALERTS-HARDEN f | Codex Luna (atlas8) | Watchdog requires a ready week | Accepted; lead fixed the immediate-issue case for runs without the artifact | 1 run |
+| 2026-12-01 | GLOBAL-CLOUD-REFRESH design | Codex Sol (atlas6) | $0 cloud refresh proposal | Accepted; owner approved all defaults | 1 run |
+| 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 store | Codex Luna (atlas6) | Inventory, pack/upload/restore, R2 GET/HEAD | Accepted; lead added global_enrichment to the inventory | 1 run |
+| 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 dry run | Codex Luna (atlas8) | Dry-run harness + dispatch workflow | Accepted; lead pinned CPU torch, added parity compare, fixed summary overwrite | 1 run |
+| 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 probe | Codex Luna (atlas9) | OpenAlex delta probe | Accepted; lead ran it live (31 credits) | 1 run |

@@ -1024,3 +1024,14 @@ Status: accepted by the lead (2026-11-30, ALERTS-GLOBAL slice 2).
 - Voluntary unsubscribe erases the subscriber and keeps a 90-day keyed-hash record that does not block a fresh double opt-in; hard bounces and complaints block mail. A live settings (manage) link can also unsubscribe.
 - Settings use rotating single-use manage links (1 hour) until a cookie session and CSRF design exist.
 - Region tags in the weekly feed come from every non-retired registry region; California uses the committed institution registry.
+
+## ADR-GLOBAL-CLOUD-REFRESH-2026-12-02
+
+Status: accepted by the owner (2026-12-02: "accept all defaults"; answers written into section 6 of `docs/GLOBAL_CLOUD_REFRESH_DESIGN.md`).
+
+- Build path B (weekly delta pull in GitHub Actions, rebuild changed regions plus shared outputs), with A (full rebuild from the restored store) as the parity and recovery reference. C (slim derivative) only after measurements show a need.
+- Raw snapshots, fetch state and build inputs live in a separate private R2 bucket (`plastiverse-global-private`, no public access, own bucket-scoped token `GLOBAL_R2_*`); the public bucket and Pages hosting split stay as they are.
+- Update window: 30-day publication-date overlap, rotating historical and ID checks, 2,000 credits/week cap, never `from_updated_date`/`from_created_date`; at least 2,000 credits of daily headroom stay for other work.
+- The existing Actions watchdog alone at first; a Worker cron heartbeat only if independent detection is needed.
+- Releases pause at the R2 guardrails (800k Class A, 8M Class B, projected 9.5 GB-month) with an issue.
+- Slice 1 (cloud dry run, one-time private seed upload from the owner PC, up to 200 probe credits) is approved; slices 2-4 follow as separate checkpoints. Recurring PC runs retire only after two healthy cloud deployments.

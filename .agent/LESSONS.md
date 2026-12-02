@@ -442,3 +442,6 @@ until it reports.
 
 ## Tests run on Linux CI: never call the py launcher (2026-11-26)
 A new test shelled out to `py -3.14`, which passed every Windows gate and failed hosted CI (`FileNotFoundError: 'py'`). Tests use `sys.executable` and `shutil.which("node")`; say so in every worker brief that adds tests.
+
+## Owner editors rewrite markdown in place (2026-12-02)
+The owner's editor (visual markdown mode) re-saved `.agent/TODO.md` and `docs/GLOBAL_CLOUD_REFRESH_DESIGN.md` with escaped `$ ~ < >`, rewrapped lines and table dashes, sometimes adding real answers. Before committing a dirty owner file, compare words with escapes stripped (`scratch/wordcmp.py`-style) to separate reformat from content; commit owner content, and stage agent edits onto the HEAD blob (`git hash-object -w` + `git update-index --cacheinfo`) when the reformat should stay uncommitted.

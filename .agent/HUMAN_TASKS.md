@@ -10,9 +10,9 @@ review app (one case per screen, one-click decisions saved at once), not a
 spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit.
 
 All commands run from the repository folder in Git Bash:
-`cd ~/R_new/CA_Plastics_Research_Dash`
+`cd ~/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-01.
+Last updated: 2026-12-02.
 
 ---
 
@@ -23,12 +23,26 @@ The `/updates` pages, the cleanup job and the entry points are built but switche
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
 1. (Done) Now, in the Resend dashboard (Domains > plastiverse.live): confirm open tracking and click tracking are OFF, and that your plan covers about 80 emails a week. Skim the Resend and Cloudflare data processing agreements (links in `docs/ALERTS_GLOBAL_DESIGN.md` section 6). Tell the agent "H78 step 1 done" or what you found.
 2. (Done) Read the data notice on the sign-up page (open https://plastiverse.live/updates, select "How we handle your data"). Tell the agent any wording to change.
-3. Pilot mode is live (Worker 4b5e507b, 2026-12-01). Before the test send:
-   a. Tell the agent which address you will test with (only its keyed hash goes to Cloudflare), or set it yourself: in Git Bash from the repo, run `cd worker && ALERTS_PILOT_KEY=<a long random string> node scripts/alerts_pilot_hash.mjs` and type the address, then `npx wrangler secret put ALERTS_PILOT_KEY` (same string) and `npx wrangler secret put ALERTS_PILOT_ALLOWLIST` (the printed hash).
-   b. In Resend > Webhooks > Add endpoint: URL `https://api.plastiverse.live/alerts/webhook/resend`, events `email.bounced` and `email.complained`. Copy the signing secret (starts `whsec_`), then run `cd worker && npx wrangler secret put RESEND_WEBHOOK_SECRET` and paste it.
-   c. Then sign up at /updates with your own address and confirm. The next Monday digest (or a manual trigger) comes only to you. Check: the message shows "signed-by plastiverse.live" (DKIM), Gmail offers "Unsubscribe" at the top (one-click headers), the plain-text part reads well, and there are no tracking links. Tell the agent "test send OK" or what is wrong.
-4. California switchover: the agent drafts a short note for your Buttondown readers asking them to sign up again at /updates; you send it, then close Buttondown.
-5. Say "open updates" to open sign-ups to 80 readers (the agent first finishes ALERTS-HARDEN, the remaining pre-opening privacy fixes).
+3. Pilot mode is live (Worker 4b5e507b, 2026-12-01). It only lets in addresses on a private list, and the list is empty, so nobody can sign up yet. Three parts, about 10 minutes. **Do 3a-3c before Monday 7 Dec, 13:00 UTC (05:00 Pacific).** The Monday digest goes only to readers confirmed before that time.
+   a. (Done 2026-12-02) Test address on the pilot list (secrets ALERTS_PILOT_KEY and ALERTS_PILOT_ALLOWLIST). Tip: in your own terminals start every wrangler command with `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID` (a token there blocks wrangler).
+   b. (Done 2026-12-02) Resend webhook for bounces and complaints connected (secret RESEND_WEBHOOK_SECRET).
+   c. **Sign up as the only reader.** Open https://plastiverse.live/updates. Pick a topic and a place that get new papers every week, for example Microplastics x World. Enter your test address, complete the security check and select Send. Within a minute a "Confirm" mail should arrive. Check it:
+      - In Gmail: the "from" address is @plastiverse.live. Open the small arrow under the sender: "signed-by" says plastiverse.live (DKIM works).
+      - Select the confirm button. The /updates/confirm page opens; select Confirm. Then use the "Manage" link in that mail or on the page to change one setting and save it.
+      - Mon 7 Dec after 14:00 UTC (06:00 Pacific): the first digest arrives. Check: Gmail shows "Unsubscribe" next to the sender (one-click headers); in ⋮ > Show original, the plain-text part reads well; links go straight to plastiverse.live or doi.org and not through a tracking domain. Test the Unsubscribe link last.
+      Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
+4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
+5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+
+### H79. Make the private storage box for the weekly global refresh (about 10 minutes)
+You approved the cloud refresh design (GLOBAL-CLOUD-REFRESH). Its first step copies the global data that today only lives on this PC into a private Cloudflare R2 bucket, so GitHub can rebuild the 207 country pages every week without your computer. The agent cannot create R2 buckets or keys (its Cloudflare login has no R2 permission), so:
+1. Cloudflare dashboard > R2 Object Storage > Create bucket. Name `plastiverse-global-private`, location Automatic, storage class Standard. After it is made, open its Settings: leave Public access (r2.dev) **disabled** and add **no** custom domain.
+2. R2 Object Storage > Manage API tokens (top right) > Create API token. Name `global-refresh`, permission **Object Read & Write**, "Apply to specific buckets only" = `plastiverse-global-private`, TTL forever. Select Create. Keep the page open: it shows the Access Key ID and Secret Access Key once.
+3. Add them to the repo's ignored `.env` file (open it in a text editor, add three lines, save):
+   `GLOBAL_R2_ACCESS_KEY_ID=...`, `GLOBAL_R2_SECRET_ACCESS_KEY=...`, `GLOBAL_R2_BUCKET=plastiverse-global-private`
+4. Add the same three to GitHub. In Git Bash from the repo run each line and paste the value when asked:
+   `gh secret set GLOBAL_R2_ACCESS_KEY_ID`, `gh secret set GLOBAL_R2_SECRET_ACCESS_KEY`, `gh secret set GLOBAL_R2_BUCKET`
+5. Tell the agent "H79 done". The agent then uploads the one-time seed from this PC (already packed: 511 MB in 8 files, 9 R2 writes), runs the cloud dry run in GitHub Actions and reports the measured minutes, credits and R2 use.
 
 ### H31 is done (2026-11-17): the owner revoked the exposed OpenAI key; the new key is only in the ignored `.env`.
 

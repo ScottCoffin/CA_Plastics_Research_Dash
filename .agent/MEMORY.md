@@ -193,14 +193,17 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
 - Research updates (ALERTS-GLOBAL): `alerts_weekly.yml` (Mon 13:17 UTC) runs `fetch_alert_week.py` then
   `upload_alert_week.py` to `api.plastiverse.live/alerts/feed/*` (Bearer `ALERTS_UPLOAD_SECRET`). EU D1
   `plastiverse-alerts` (binding `ALERTS_DB`) uses its own `worker/migrations_alerts/` (apply with
-  `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0003 applied). Subscriber routes answer 503 unless
-  `[vars] ALERTS_OPEN` is "true" or "pilot" (since 2026-12-01, Worker 4b5e507b: pilot enrols/confirms/sends only to the HMAC
+  `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0004 applied). Subscriber routes answer 503 unless
+  `[vars] ALERTS_OPEN` is "true" or "pilot" (pilot since 2026-12-01; ALERTS-HARDEN Worker c41fbc9b since 2026-12-02: pilot enrols/confirms/sends only to the HMAC
   allowlist in secrets ALERTS_PILOT_KEY/ALERTS_PILOT_ALLOWLIST); the */15 send cron checks the same. Cap/pause/mail ceilings are
   `[vars]` (80 readers; 20 + 80 mails/day; 2,400 digests/month); Resend webhook `/alerts/webhook/resend` (secret RESEND_WEBHOOK_SECRET).
   `watchdog.yml` job `alerts-feed` reruns a missed weekly feed and opens an issue (no local machine needed; owner rule). The 03:17 cron also runs `alerts_purge.ts`
   (always, when ALERTS_DB is bound). Site pages `/updates`, `/updates/{confirm,manage,unsubscribe}` (`components/updates*.js`,
   constants in `components/api_config.js`); entry points render only when `UPDATES_OPEN` in `components/updates_entry.js` is
   true: flip it with ALERTS_OPEN, never before.
+- ALERTS-HARDEN (2026-12-02): one Resend budget for alerts AND ambassador mail in ALERTS_DB `alert_quota` (`worker/src/mail_budget.ts`: 100/day, 3,000/month; 20/600 kept for transactional, 5/150 for `/auth/start`); every Resend call reserves first. Mail links carry tokens in the URL fragment (`#token=`; pages still accept `?token=`); settings use a 30-minute `__Host-` cookie + `X-Alerts-CSRF` header (Origin must be https://plastiverse.live). Sign-up/recovery reply uniformly, address work runs in `waitUntil`; `/alerts/status` `paused` is the manual flag only. The feed watchdog needs the `alerts-feed-status` artifact (`scripts/alerts_feed_health.py`). Right after `wrangler deploy`, edge colos can serve the old version for ~1 minute: re-run smoke checks before judging.
+- GLOBAL-CLOUD-REFRESH (ADR-GLOBAL-CLOUD-REFRESH-2026-12-02): private inputs listed in `config/global_store_inventory.yml`; `scripts/global_store_r2.py inventory|pack|upload|restore|verify` (private bucket `GLOBAL_R2_*`, falls back to `R2_ACCOUNT_ID`); dispatch-only `global_refresh_dryrun.yml` runs `scripts/global_dryrun.py` (never `--apply`). OpenAlex probe 2026-12-02: `ids.openalex` lists cost 1 credit per 100 IDs, `/works/<id>` singletons 0 credits, 30-day window ~1,843 hits.
+- Owner terminals export CLOUDFLARE_API_TOKEN/ACCOUNT_ID that block wrangler: owner-facing wrangler commands start with `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID`. The agent's OAuth login has Workers/D1 write but no R2 scope (R2 buckets/tokens are owner dashboard steps).
 - `.github/workflows/ci.yml` runs lint, tests, and the build on pushes, pull
   requests, and manual dispatches.
 - The ambassador export workflow rebuilds the public group files when approved tags or affiliations change. Use `scripts/build_groups_roster.py --apply-curation` to apply approved removals without a raw roster cache, then `scripts/build_groups.py`. See `docs/AMBASSADOR_EXPORT.md`.
