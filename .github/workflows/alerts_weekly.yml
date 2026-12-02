@@ -59,7 +59,7 @@ jobs:
 
       - name: Upload the alert week
         if: steps.secret.outputs.ready == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: alerts-week
           path: alerts_week.json
@@ -83,7 +83,7 @@ jobs:
 
       - name: Save feed upload status
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: alerts-feed-status
           path: alerts-feed-status.json
