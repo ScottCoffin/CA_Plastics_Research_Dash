@@ -35,6 +35,11 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Record skipped feed status
+        if: steps.secret.outputs.ready != 'true'
+        run: |
+          printf '%s\n' '{"schema":"alerts-feed-status.v1","uploaded":false,"week_start":null,"works":null,"reason":"no_openalex_secret"}' > alerts-feed-status.json
+
       - name: Set up Python
         if: steps.secret.outputs.ready == 'true'
         uses: actions/setup-python@v7
@@ -67,4 +72,20 @@ jobs:
         env:
           ALERTS_UPLOAD_SECRET: ${{ secrets.ALERTS_UPLOAD_SECRET }}
           ALERTS_API_BASE: https://api.plastiverse.live
-        run: python scripts/upload_alert_week.py --file alerts_week.json
+        run: python scripts/upload_alert_week.py --file alerts_week.json --status-out alerts-feed-status.json
+
+      - name: Record feed status if fetch or upload did not reach the uploader
+        if: always() && steps.secret.outputs.ready == 'true'
+        run: |
+          if [[ ! -f alerts-feed-status.json ]]; then
+            printf '%s\n' '{"schema":"alerts-feed-status.v1","uploaded":false,"week_start":null,"works":null,"reason":"fetch_or_upload_not_run"}' > alerts-feed-status.json
+          fi
+
+      - name: Save feed upload status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: alerts-feed-status
+          path: alerts-feed-status.json
+          if-no-files-found: error
+          retention-days: 35

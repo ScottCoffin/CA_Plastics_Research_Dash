@@ -67,6 +67,9 @@ jobs:
       contents: read
       issues: write
     steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
       - name: Check and recover the weekly feed
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
@@ -80,77 +83,26 @@ jobs:
             --workflow "$workflow" \
             --branch "$DEFAULT_BRANCH" \
             --limit 100 \
-            --json createdAt,status,conclusion,url)"
-          latest_run="$(jq '.[0] // {}' <<<"$runs")"
-          latest_success="$(jq '[.[] | select(.conclusion == "success")][0] // {}' <<<"$runs")"
-          latest_status="$(jq -r '.status // "missing"' <<<"$latest_run")"
-          latest_conclusion="$(jq -r '.conclusion // ""' <<<"$latest_run")"
-          latest_created_at="$(jq -r '.createdAt // ""' <<<"$latest_run")"
-          success_created_at="$(jq -r '.createdAt // ""' <<<"$latest_success")"
-          latest_url="$(jq -r '.url // ""' <<<"$latest_run")"
+            --json databaseId,createdAt,status,conclusion,url)"
+          artifact_root="$(mktemp -d)"
+          while IFS= read -r run_id; do
+            [[ -n "$run_id" ]] || continue
+            mkdir -p "$artifact_root/$run_id"
+            gh -R "$REPOSITORY" run download "$run_id" -n alerts-feed-status \
+              -D "$artifact_root/$run_id" >/dev/null 2>&1 || true
+          done < <(jq -r '.[] | select(.conclusion == "success") | .databaseId' <<<"$runs")
 
-          if [[ "$latest_status" == "in_progress" || "$latest_status" == "queued" ]]; then
-            echo "$workflow is already $latest_status on $DEFAULT_BRANCH; no dispatch needed."
+          decision="$(python3 scripts/alerts_feed_health.py --artifact-root "$artifact_root" <<<"$runs")"
+          dispatch_needed="$(jq -r '.dispatch' <<<"$decision")"
+          needs_attention="$(jq -r '.issue' <<<"$decision")"
+          latest_run="$(jq -c '.latest_run' <<<"$decision")"
+          latest_conclusion="$(jq -r '.latest_run.conclusion // ""' <<<"$decision")"
+          latest_created_at="$(jq -r '.latest_run.createdAt // ""' <<<"$decision")"
+          latest_url="$(jq -r '.latest_run.url // ""' <<<"$decision")"
+
+          if [[ "$(jq -r '.reason' <<<"$decision")" == "run_in_progress" ]]; then
+            echo "$workflow is already running on $DEFAULT_BRANCH; no dispatch needed."
             exit 0
-          fi
-
-          age_hours() {
-            local created_at="$1"
-            CREATED_AT="$created_at" python3 - <<'PY'
-          import os
-          from datetime import datetime, timezone
-
-          created = datetime.fromisoformat(os.environ["CREATED_AT"].replace("Z", "+00:00"))
-          print((datetime.now(timezone.utc) - created).total_seconds() / 3600)
-          PY
-          }
-
-          dispatch_needed=false
-          stale_success=false
-          feed_stale_9_days=false
-          latest_age_hours=""
-          if [[ -z "$success_created_at" ]]; then
-            stale_success=true
-            feed_stale_9_days=true
-            dispatch_needed=true
-            echo "$workflow has no successful run on $DEFAULT_BRANCH."
-          else
-            success_age_hours="$(age_hours "$success_created_at")"
-            if python3 - "$success_age_hours" "$((7 * 24 + 6))" <<'PY'
-          import sys
-
-          raise SystemExit(0 if float(sys.argv[1]) > int(sys.argv[2]) else 1)
-          PY
-            then
-              stale_success=true
-              dispatch_needed=true
-              echo "The latest successful $workflow run is more than 7 days and 6 hours old (${success_age_hours}h)."
-            fi
-            if python3 - "$success_age_hours" "$((9 * 24))" <<'PY'
-          import sys
-
-          raise SystemExit(0 if float(sys.argv[1]) > int(sys.argv[2]) else 1)
-          PY
-            then
-              feed_stale_9_days=true
-            fi
-          fi
-
-          if [[ -n "$latest_created_at" ]]; then
-            latest_age_hours="$(age_hours "$latest_created_at")"
-          fi
-          if [[ "$latest_conclusion" == "failure" || "$latest_conclusion" == "cancelled" || "$latest_conclusion" == "timed_out" ]]; then
-            if [[ -n "$latest_age_hours" ]] && python3 - "$latest_age_hours" 20 <<'PY'
-          import sys
-
-          raise SystemExit(0 if float(sys.argv[1]) > int(sys.argv[2]) else 1)
-          PY
-            then
-              dispatch_needed=true
-              echo "The latest $workflow run concluded $latest_conclusion and no run was created in the last 20 hours."
-            else
-              echo "The latest $workflow run concluded $latest_conclusion, but a run was created in the last 20 hours."
-            fi
           fi
 
           if [[ "$dispatch_needed" == true ]]; then
@@ -158,12 +110,7 @@ jobs:
             dispatch_action="The watchdog dispatched a new run of $workflow on $DEFAULT_BRANCH."
             echo "$dispatch_action"
           else
-            dispatch_action="The watchdog did not dispatch a new run because the feed is within its recovery window."
-          fi
-
-          needs_attention=false
-          if [[ "$latest_conclusion" == "failure" || "$feed_stale_9_days" == true ]]; then
-            needs_attention=true
+            dispatch_action="The watchdog did not dispatch a new run because the feed is within its recovery window or dispatch cooldown."
           fi
 
           if [[ "$needs_attention" == true ]]; then

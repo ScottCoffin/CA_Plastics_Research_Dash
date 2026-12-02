@@ -6,6 +6,7 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[1]
 WATCHDOG_PATH = REPO / ".github" / "workflows" / "watchdog.yml"
+ALERTS_PATH = REPO / ".github" / "workflows" / "alerts_weekly.yml"
 
 
 def test_watchdog_monitors_weekly_alert_feed() -> None:
@@ -20,13 +21,27 @@ def test_watchdog_monitors_weekly_alert_feed() -> None:
         "contents": "read",
         "issues": "write",
     }
+    assert alerts_feed["steps"][0]["uses"] == "actions/checkout@v7"
 
     alerts_script = "\n".join(step.get("run", "") for step in alerts_feed["steps"])
-    assert 'workflow="alerts_weekly.yml"' in alerts_script
-    assert "7 * 24 + 6" in alerts_script
+    assert "scripts/alerts_feed_health.py" in alerts_script
+    assert "run download" in alerts_script
     assert "Research updates: weekly feed needs attention" in alerts_script
 
     pages_job = jobs["watchdog"]
     assert pages_job["name"] == "Recover a missed Pages build"
     pages_script = "\n".join(step.get("run", "") for step in pages_job["steps"])
     assert 'workflow="build_deploy.yml"' in pages_script
+
+
+def test_weekly_feed_always_uploads_status_artifact() -> None:
+    workflow_text = ALERTS_PATH.read_text(encoding="utf-8")
+    workflow = yaml.safe_load(workflow_text)
+    steps = workflow["jobs"]["feed"]["steps"]
+    artifact = next(
+        step for step in steps if step.get("with", {}).get("name") == "alerts-feed-status"
+    )
+    assert artifact["if"] == "always()"
+    assert artifact["uses"] == "actions/upload-artifact@v4"
+    assert artifact["with"]["retention-days"] == 35
+    assert "no_openalex_secret" in workflow_text

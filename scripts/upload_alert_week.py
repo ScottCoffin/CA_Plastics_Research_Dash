@@ -60,6 +60,21 @@ def plan_summary(payload: Mapping[str, Any], sequence: Sequence[Mapping[str, Any
     )
 
 
+def write_status(
+    path: Path | None, *, uploaded: bool, week_start: str | None, works: int | None, reason: str
+) -> None:
+    if path is None:
+        return
+    status = {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": uploaded,
+        "week_start": week_start,
+        "works": works,
+        "reason": reason,
+    }
+    path.write_text(json.dumps(status, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--file", required=True, type=Path, help="alerts-week-v1 JSON file")
@@ -69,6 +84,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Worker API base URL",
     )
     parser.add_argument("--dry-run", action="store_true", help="print the plan, post nothing")
+    parser.add_argument("--status-out", type=Path, help="write machine-readable upload status JSON")
     args = parser.parse_args(argv)
 
     try:
@@ -76,25 +92,55 @@ def main(argv: Sequence[str] | None = None) -> int:
         upload.validate_payload(payload)
     except (OSError, ValueError, KeyError, upload.UploadError) as error:
         print(f"error: {args.file} is not a valid alert week: {error}", file=sys.stderr)
+        write_status(
+            args.status_out, uploaded=False, week_start=None, works=None, reason="invalid_file"
+        )
         return 1
+
+    week_start = payload.get("week_start")
+    works = payload.get("count")
 
     if args.dry_run:
         print(plan_summary(payload, upload.plan_chunks(payload)))
+        write_status(
+            args.status_out, uploaded=False, week_start=week_start, works=works, reason="dry_run"
+        )
         return 0
 
     secret = os.environ.get("ALERTS_UPLOAD_SECRET", "")
     if not secret:
         print("::notice::ALERTS_UPLOAD_SECRET is not set; the alert week is not uploaded.")
+        write_status(
+            args.status_out,
+            uploaded=False,
+            week_start=week_start,
+            works=works,
+            reason="no_upload_secret",
+        )
         return 0
 
     try:
         sent = upload.upload(payload, args.base, secret, post=http_post)
     except upload.UploadError as error:
         print(f"error: upload failed: {error}", file=sys.stderr)
+        write_status(
+            args.status_out,
+            uploaded=False,
+            week_start=week_start,
+            works=works,
+            reason="upload_failed",
+        )
         return 1
     print(
         f"uploaded week {payload['week_start']}: {sent['chunks']} chunk(s), "
         f"{sent['works']} works, {sent['sources']} sources; published"
+    )
+    write_status(
+        args.status_out,
+        uploaded=True,
+        week_start=week_start,
+        works=sent["works"],
+        reason="uploaded",
     )
     return 0
 

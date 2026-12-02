@@ -300,3 +300,83 @@ def test_http_post_returns_error_status_instead_of_raising(monkeypatch):
 
     monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
     assert script.http_post(f"{BASE}/alerts/feed/publish", {}, {}) == (409, "")
+
+
+def _read_status(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_status_out_records_dry_run(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=2)), encoding="utf-8")
+    assert script.main(["--file", str(week), "--dry-run", "--status-out", str(status)]) == 0
+    assert _read_status(status) == {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": False,
+        "week_start": "2026-11-23",
+        "works": 2,
+        "reason": "dry_run",
+    }
+
+
+def test_status_out_records_missing_secret(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=1)), encoding="utf-8")
+    monkeypatch.delenv("ALERTS_UPLOAD_SECRET", raising=False)
+    assert script.main(["--file", str(week), "--status-out", str(status)]) == 0
+    assert _read_status(status)["reason"] == "no_upload_secret"
+    assert _read_status(status)["uploaded"] is False
+
+
+def test_status_out_records_successful_upload(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=4)), encoding="utf-8")
+    monkeypatch.setenv("ALERTS_UPLOAD_SECRET", SECRET)
+    monkeypatch.setattr(
+        script.upload, "upload", lambda *_args, **_kwargs: {"chunks": 1, "works": 4, "sources": 0}
+    )
+    assert script.main(["--file", str(week), "--status-out", str(status)]) == 0
+    assert _read_status(status) == {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": True,
+        "week_start": "2026-11-23",
+        "works": 4,
+        "reason": "uploaded",
+    }
+
+
+def test_status_out_records_invalid_file(tmp_path):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text("{}", encoding="utf-8")
+    assert script.main(["--file", str(week), "--status-out", str(status)]) == 1
+    assert _read_status(status) == {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": False,
+        "week_start": None,
+        "works": None,
+        "reason": "invalid_file",
+    }
+
+
+def test_status_out_records_failed_upload(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=1)), encoding="utf-8")
+    monkeypatch.setenv("ALERTS_UPLOAD_SECRET", SECRET)
+
+    def fail_upload(*_args, **_kwargs):
+        raise upload.UploadError("HTTP 503 after retries")
+
+    monkeypatch.setattr(script.upload, "upload", fail_upload)
+    assert script.main(["--file", str(week), "--status-out", str(status)]) == 1
+    assert _read_status(status) == {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": False,
+        "week_start": "2026-11-23",
+        "works": 1,
+        "reason": "upload_failed",
+    }
