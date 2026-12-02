@@ -166,3 +166,11 @@ def test_title_sort_does_not_reenter_itself() -> None:
     text = VIEW.read_text(encoding="utf-8")
     assert "ensureAllDetails(() => applySort(key))" in text
     assert "ensureAllDetails(() => setSort(" not in text
+
+
+def test_detail_merge_keeps_core_fields_and_settles_lookups() -> None:
+    # A detail file from another build may only supply title, authors, doi and oa_url.
+    text = VIEW.read_text(encoding="utf-8")
+    assert 'const DETAIL_FIELDS = ["title", "authors", "doi", "oa_url"];' in text
+    assert "for (const key of DETAIL_FIELDS)" in text
+    assert "items.some((row) => !detail.isSettled(row.work_id))" in text

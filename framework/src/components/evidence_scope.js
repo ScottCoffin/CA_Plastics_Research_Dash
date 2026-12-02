@@ -114,6 +114,8 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
   // Byline name -> author_id from the shards' author_ids, filled as shards arrive (the table's link map).
   const authorIds = new Map();
   const missing = new Set();
+  // Works whose shard lookup has finished (found, filled from the full file, or missing): never asked again.
+  const settled = new Set();
   const shards = new Map();
   let allPromise = null;
   const loadShard = (page) => {
@@ -155,6 +157,7 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
         absent = absent.filter((id) => !details.has(id) && !full.has(id));
       }
       for (const id of absent) missing.add(id);
+      for (const id of ids || []) if (rankOf && rankOf.has(id)) settled.add(id);
       return ids.map((id) => details.get(id) || full.get(id)).filter(Boolean);
     },
     get(id) { return details.get(id) || full.get(id); },
@@ -162,6 +165,8 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
     isMissing(id) { return missing.has(id); },
     // True once the work's shard row (with its author links) is loaded.
     hasShardRow(id) { return details.has(id); },
+    // True once a shard lookup for the work has finished, whatever it found.
+    isSettled(id) { return settled.has(id); },
     loadAll() {
       if (!loadAllUrl) return Promise.reject(new Error("works_detail.json URL is not configured"));
       if (!allPromise) {

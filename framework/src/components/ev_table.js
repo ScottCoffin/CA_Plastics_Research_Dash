@@ -133,6 +133,9 @@ function authorHref(authorId) {
 
 // Resolves to the name -> author_id map from the region index. A name shared by two different authors is left
 // out. A failed index load leaves the names unlinked and the table still loads.
+// The fields a region scope's detail shards and works_detail.json supply; the core owns the rest.
+const DETAIL_FIELDS = ["title", "authors", "doi", "oa_url"];
+
 function authorIdsReady() {
   return loadJson("index.json", {optional: true})
     .then((payload) => authorIdsByName(payload && payload.authors))
@@ -351,9 +354,14 @@ export function mountWorksTable(
     return Boolean(detail && !detail.get(row.work_id) && !detail.isMissing(row.work_id));
   }
 
+  // Only the fields the detail files own are merged; every other field stays the core's, so a detail
+  // file from another build cannot change counts, dates or tags the filters and heatmap use.
   function mergedRow(row) {
     const extra = detail && detail.get(row.work_id);
-    return extra ? normaliseRows([{...row, ...extra}])[0] || row : row;
+    if (!extra) return row;
+    const owned = {};
+    for (const key of DETAIL_FIELDS) if (extra[key] !== undefined) owned[key] = extra[key];
+    return normaliseRows([{...row, ...owned}])[0] || row;
   }
 
   function render() {
@@ -386,7 +394,7 @@ export function mountWorksTable(
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
     syncNewChip();
-    if (detail && items.some((row) => !detail.hasShardRow(row.work_id) && !detail.isMissing(row.work_id))) {
+    if (detail && items.some((row) => !detail.isSettled(row.work_id))) {
       detail.need(items.map((row) => row.work_id)).then(() => {
         if (version === renderVersion) render();
       }).catch(() => {

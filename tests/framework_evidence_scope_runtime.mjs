@@ -102,6 +102,9 @@ try {
   await skew.need(["W1", "WX"]);
   assert.ok(skew.get("W1"), "the shard row is kept");
   assert.equal(skew.isMissing("WX"), true);
+  assert.equal(skew.isSettled("WX"), true, "a finished lookup is never repeated by the table");
+  assert.equal(skew.isSettled("W1"), true);
+  assert.equal(skew.isSettled("W2"), false);
   assert.equal(skew.isMissing("W1"), false);
   assert.equal(requests.slice(beforeSkew).filter((path) => path === "works_detail.json").length, 1);
   await skew.need(["WX"]);
