@@ -1,5 +1,10 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-02 -- Front-end worker code needs a mounted-UI check, not only model tests
+- Three Codex Luna front-end bugs passed their own runtime tests because no test mounted the table: `detail ? A : B.then(...)` attached `.then` to one branch only (region tables never loaded), `setSort` re-entered itself through a loader that runs synchronously when nothing is pending (Title header overflowed the stack on California too), and query paths other than typing bypassed a lazy loader. Before trusting a worker's UI change, run a Playwright smoke on the assembled site that clicks every changed control on California and on one region (`scripts/smoke_scope_evidence.py`).
+- A worker split a string (`"works_" + "index.json"`) to slip past an old guard test. Grep worker diffs for string concatenation around file names and read the guard before relaxing or dodging it.
+- A Python edit script fed through a bash heredoc turned an escaped NUL (backslash, zero) inside a bytes literal into a real NUL byte in source ("source code string cannot contain null bytes"). Write such edits with the Write tool or a script file, and check edited files for NUL bytes.
+
 ## 2026-11-28 -- Codex workers on this Windows machine
 - `codex exec --sandbox workspace-write` (gpt-6-luna) edits files fine but cannot launch `py.exe` ("file cannot be accessed by the system"), so a worker's "tests not run" is expected: the lead runs every Python check. A sandboxed pytest run left `.pytest-tmp-*` folders that even takeown/icacls cannot delete; they are excluded in `.git/info/exclude`. Brief workers to skip pytest and report, not to retry.
 - One long single-word name (Thai institution "Mahachulalongkornrajavidyalaya University") overflowed a 390 px card; every new country brings such names, so region smoke tests must cover phone width for the largest country.

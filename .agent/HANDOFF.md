@@ -1,30 +1,31 @@
-# Handoff — 2026-12-02 — ALERTS-HARDEN live (pilot); cloud refresh approved, slice 1 code done
+# Handoff — 2026-12-02 — EM-SCOPE-1 done (live); manage-page save confirmation live; H79 needs a key fix
 
-## Done this session (pushed; hosted CI confirmed in the final report)
+## Done this session (pushed; hosted CI and deploy green)
 
-- ALERTS-HARDEN done. (a)-(e) 0085dd5b5: Codex Sol build, Sol pre-deploy review HOLD (capacity oracle, address-dependent D1 work, unchecked transactional sends, lost early webhooks, sign-in starvation), one Sol fix round, Sol re-review DEPLOY. (f) b4e0ce46f: Codex Luna watchdog requires a ready week (`alerts-feed-status` artifact); lead fixed an immediate-issue case. Migration 0004 applied to ALERTS_DB (0 readers, 0 frozen retries before). Worker c41fbc9b live in pilot.
-- Live smoke after deploy: `/alerts/status` {open, paused:false}; webhook unsigned 401; settings wrong Origin 403, no session 401, preflight allows `X-Alerts-CSRF` with credentials (first probe hit the old version for ~1 min); subscribe without consent 400; old GET preview 405 (intended); ambassador `/auth/start` bad region still returns the region list.
-- Owner H78 3a/3b done (pilot allowlist + RESEND_WEBHOOK_SECRET; the owner's shell needed `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID`, now a memory).
-- GLOBAL-CLOUD-REFRESH: design 77f08f939 (Codex Sol); owner accepted all defaults (ADR-GLOBAL-CLOUD-REFRESH-2026-12-02; owner answers in section 6 committed). Slice 1 code d07063f35 (Codex Luna x3): private store inventory/pack/upload/restore, dispatch-only dry-run workflow, OpenAlex delta probe run live (31 credits: ID lists 1 credit/100 IDs, singletons free, 30-day window 1,843 hits). Seed packed locally in ignored `scratch/global_seed/` (511 MB, 8 archives).
+- Owner H78 step 3c (sign-up, confirm, manage) done; the owner found that Save choices showed nothing. Cause: the save line sat outside the choices host, so every save message was dropped. Fixed b3517f507: "Saving...", then a "Saved at <time>" box or a marked "Not saved" box, and "changes not saved yet" after a later edit. Live in the deployed JS.
+- H79: bucket and token exist, but R2 answers SignatureDoesNotMatch: in `.env`, `GLOBAL_R2_SECRET_ACCESS_KEY` equals the 32-character key ID (the secret is 64 characters). H79 in HUMAN_TASKS now has fix steps a-d. The seed upload, restore/verify and the cloud dry run wait for "H79 fixed".
+- EM-SCOPE-1 done (1b274c1e2, 4fb8e7363, b4c788a00, a4fd1fa77, 8529add8c; Codex Luna x3, Sol review x5, lead fixes). Region Evidence loads `views/evidence_core.json` + the visible page's 100-row shard + the immutable `views/evidence_bundle/<bundleVersion>/` bit-sets; titles, table search, Title sort and CSV load on demand; region journal filters build 60 rows then on demand. China live: first data 19.6 MB -> 1.76 MB, DOM 10,976 -> 1,888 nodes. CI budget step (`check_scope_payload_budget.py --committed --require-evidence`), publisher budget/exact-set checks, pointer files uploaded last. R2: 2,535 PUTs across 195 regions. California views byte-identical, GP-1 passes. Evidence: `docs/EM_SCOPE_1_PHASE2_VERIFICATION.md`, ADR-EM-SCOPE-1-EVIDENCE-2026-12-02.
 
 ## State of the repo
 
-- Gate on 0085dd5b5: 4,442 passed, Worker 411, build OK, links/scaffolds A1-A4/ruff/public text OK.
-- `.agent/TODO.md` working copy carries an owner-editor reformat (escapes/blank lines, same words); agent edits were staged onto the HEAD blob. Leave the reformat unstaged unless the owner says to keep it.
+- Gate on 8529add8c: 4,464 passed, Worker 411, build OK, links/scaffolds/ruff/public text OK. GP-1 passed on the assembled site.
 - `UPDATES_OPEN` stays false; `ALERTS_OPEN = "pilot"`.
+- New tools: `scripts/smoke_scope_evidence.py --site <assembled> | --base https://plastiverse.live --slug <slug>`.
 
 ## Next tasks (suggested order)
 
-1. When the owner says "H79 done": `py -3.14 scripts/global_store_r2.py upload --from scratch/global_seed --apply` (re-run `pack` first if the raw store changed), `restore` into a temp dir + `verify`, then `gh workflow run global_refresh_dryrun.yml`; record minutes, peak RSS/disk, planned PUTs and rebuilt-vs-committed parity in `docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`.
-2. When the owner says "test send OK" (digest Mon 7 Dec after 14:00 UTC): read Worker CPU per tick from Cloudflare metrics into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; on "open updates" set `ALERTS_OPEN = "true"` and `UPDATES_OPEN = true`, deploy, live check, then draft the Buttondown note (H78 step 5).
-3. EM-SCOPE-1 data diet next phase (views/ for every R2 region, Evidence detail on demand, CI budget step); then GLOBAL-CLOUD-REFRESH slice 2 after the dry run; EM-SCOPE-3; GX-6.
+1. Owner-triggered: "H79 fixed" -> seed upload, restore + verify, `gh workflow run global_refresh_dryrun.yml`, `docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`, plan slice 2. "test send OK" (after Mon 7 Dec 14:00 UTC) -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flip flags, deploy, live check, Buttondown note.
+2. EM-SCOPE-RETAIN (S): retire R2 keys absent from the manifest and older than 30 days; Sol review before any delete.
+3. EM-SCOPE-2 remainder (M): Topics entry point folded into Evidence; region exports carry `first_seen`/`added_by_day` so region "New" chips and the overview line work.
+4. EM-SCOPE-3 phase 3 (XL): parameterised `[scope]` routes with `dynamicPaths`, then continent and world scopes on the same template (prototype on China, Kenya, a 3-work territory at 1440/390 for owner review first).
 
 ## Gotchas
 
-- Push races the daily ingest bot: fetch and merge `origin/main` before pushing.
-- After `wrangler deploy`, wait ~1 minute before judging live smoke results.
+- Codex front-end code passed its own model tests three times while broken in the browser: always run `scripts/smoke_scope_evidence.py` (or an equivalent click-through) on California and one region before committing UI changes (LESSONS 2026-12-02).
+- Python edit scripts piped through a bash heredoc can write a raw NUL byte; use the Write tool or a script file for byte-literal edits.
+- Push races the ingest bot: fetch and merge `origin/main` before pushing. After `wrangler deploy`, wait about a minute before judging live checks.
 - Codex worktrees atlas5/6/8/9 hold this session's work (all carried back); reset before reuse.
 
 ## Needs owner input
 
-- H78 step 3c (sign up at /updates before Mon 7 Dec 13:00 UTC; check the confirm mail, settings, then the Monday digest), H79 (private R2 bucket + token + secrets). Existing: H39, H28, H42; optional H58; H64 deferred.
+- H79 fix (re-roll the R2 token, put the 64-character secret in `.env` and the GitHub secret), H78 step 3c remainder (Monday digest check, then "test send OK"). Existing: H39, H28, H42; optional H58; H64 deferred.

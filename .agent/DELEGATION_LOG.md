@@ -352,3 +352,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 store | Codex Luna (atlas6) | Inventory, pack/upload/restore, R2 GET/HEAD | Accepted; lead added global_enrichment to the inventory | 1 run |
 | 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 dry run | Codex Luna (atlas8) | Dry-run harness + dispatch workflow | Accepted; lead pinned CPU torch, added parity compare, fixed summary overwrite | 1 run |
 | 2026-12-02 | GLOBAL-CLOUD-REFRESH s1 probe | Codex Luna (atlas9) | OpenAlex delta probe | Accepted; lead ran it live (31 credits) | 1 run |
+| 2026-12-02 | EM-SCOPE-1 p2 builder | Codex Luna (atlas5) | Evidence core + detail shards, publish validation | Accepted; lead added generation/bundleVersion, author_ids, exact-set checks | 1 run |
+| 2026-12-02 | EM-SCOPE-1 p2 front end | Codex Luna (atlas6) | Region Evidence loads core + shards on demand | Accepted with lead fixes (ternary precedence, sort recursion, lazy title paths, author links, guard dodge) | 1 run |
+| 2026-12-02 | EM-SCOPE-1 p2 budget | Codex Luna (atlas8) | scope_budget library, CLI modes, CI step | Accepted; lead fixed views/views paths | 1 run |
+| 2026-12-02 | EM-SCOPE-1 p2 review | Codex Sol (atlas9) | Pre-publish review x3 | HOLD, HOLD (all fixed by lead), see verification doc | 3 runs |

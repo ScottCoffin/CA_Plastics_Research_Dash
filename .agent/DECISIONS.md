@@ -1035,3 +1035,14 @@ Status: accepted by the owner (2026-12-02: "accept all defaults"; answers writte
 - The existing Actions watchdog alone at first; a Worker cron heartbeat only if independent detection is needed.
 - Releases pause at the R2 guardrails (800k Class A, 8M Class B, projected 9.5 GB-month) with an issue.
 - Slice 1 (cloud dry run, one-time private seed upload from the owner PC, up to 200 probe credits) is approved; slices 2-4 follow as separate checkpoints. Recurring PC runs retire only after two healthy cloud deployments.
+
+## ADR-EM-SCOPE-1-EVIDENCE-2026-12-02
+
+Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29, `docs/EVIDENCE_MAP_IA.md` section 6); Codex Sol reviewed five rounds before the R2 publish.
+
+- Region Evidence first data = `views/evidence_core.json` (columns in bit-set order) + the visible page's 100-row detail shard + the bit-sets from `views/evidence_bundle/<bundleVersion>/`. Titles, table search, Title sort and CSV load their files only when used.
+- Positional files (bit-sets, titles) get an immutable per-build folder named by their hash, because R2 overwrites keys in place and a 5-minute-old core must never meet another build's bit-sets. Shards and `works_detail.json` are keyed by work id, so they keep fixed names; the table merges only title, authors, doi and oa_url from them.
+- Pointer files (summaries, the core, index.json, the manifest) get a 300 s cache TTL and upload after everything they name.
+- Budget: first data per view at most 2 MB raw and 500 KB gzip (gzip stands in for brotli), measured per file. CI checks committed scopes; the R2 publisher checks every scope it uploads.
+- California keeps its existing Evidence path and data unchanged (GP-1).
+- Residual accepted: for up to five minutes after a refresh, a byline from the newer `works_detail.json` can disagree with the cached core's author count. Old R2 keys are retained until EM-SCOPE-RETAIN adds a 30-day retirement step.
