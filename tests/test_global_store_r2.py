@@ -5,10 +5,12 @@ import hashlib
 import io
 import json
 import tarfile
+from contextlib import contextmanager
 
 import pytest
 import yaml
 
+from atlas.publish import r2
 from scripts import global_store_r2 as store
 
 
@@ -160,3 +162,37 @@ def test_inventory_check_fails_for_missing_required_input(tmp_path, capsys):
         == 1
     )
     assert "required paths missing: 1" in capsys.readouterr().out
+
+
+def test_upload_budget_is_locked_and_charges_each_put_attempt(fixture_tree, tmp_path, monkeypatch):
+    root, entries = fixture_tree
+    packed = tmp_path / "packed"
+    store.pack(root, packed, entries)
+    state = {"locked": False}
+
+    @contextmanager
+    def lock(_counter):
+        assert not state["locked"]
+        state["locked"] = True
+        try:
+            yield
+        finally:
+            state["locked"] = False
+
+    monkeypatch.setattr(r2, "_publish_lock", lock)
+
+    class RetryingR2(FakeR2):
+        def put(self, key, body, before_put, *, metadata=None):
+            assert state["locked"]
+            before_put()  # First attempt fails after charge.
+            before_put()  # Retry is charged too.
+            super().put(key, body, lambda: None, metadata=metadata)
+
+    counter = tmp_path / "counter.json"
+    client = RetryingR2()
+    planned, _, written = store.upload(
+        packed, "seed/retry", client, apply=True, counter_path=counter
+    )
+    assert written == planned == 4
+    assert sum(json.loads(counter.read_text(encoding="utf-8")).values()) == 8
+    assert not state["locked"]

@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
+from datetime import UTC
 from functools import partial
 from pathlib import Path
 
@@ -32,11 +34,44 @@ from atlas.publish.r2 import (  # noqa: E402
     R2Client,
     load_credentials,
     publish_many,
+    utc_now,
 )
 from atlas.publish.region_r2 import build_manifest, parse_manifest  # noqa: E402
+from atlas.publish.region_retire import (  # noqa: E402
+    RetirePlan,
+    apply_retirement,
+    prepare_retirement,
+)
 from atlas.regions.atlas import REGISTRY_RELPATH, atlas_regions  # noqa: E402
 from atlas.regions.hosting import PILOTS  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
+
+
+def _retire_days(value: str) -> int:
+    match = re.fullmatch(r"([0-9]+)d", value)
+    if match is None or int(match.group(1)) < 7:
+        raise argparse.ArgumentTypeError(
+            "retirement age must be an integer day count of at least 7d"
+        )
+    return int(match.group(1))
+
+
+def _preflight_remote_retirement(budget, publish_puts: int, plans: list[RetirePlan]) -> None:
+    writes = publish_puts + sum(len(plan.deletes) for plan in plans)
+    writes += sum(plan.ledger_changed for plan in plans)
+    try:
+        budget.preflight(writes)
+    except PublishError as exc:
+        raise PublishError(f"Remote preflight stop: plan cannot finish: {exc}") from None
+
+
+def _check_max_deletes(plans: list[RetirePlan], maximum: int) -> int:
+    deletes = sum(len(plan.deletes) for plan in plans)
+    if deletes > maximum:
+        raise PublishError(
+            f"Retirement would exceed --max-deletes ({maximum:,}); all regions left untouched."
+        )
+    return deletes
 
 
 def _check_scope_views(folder: Path, slug: str) -> None:
@@ -108,12 +143,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--counter", type=Path, help="default: data/interim/r2_writes.json")
     parser.add_argument("--ceiling", type=int, default=DEFAULT_CEILING)
-    parser.add_argument("--max-writes", type=int, help="aggregate PUT attempt cap for this run")
+    parser.add_argument("--max-writes", type=int, help="aggregate Class A attempt cap for this run")
+    parser.add_argument("--retire-older-than", type=_retire_days, metavar="Nd")
+    parser.add_argument("--max-deletes", type=int, default=2000)
     parser.add_argument(
         "--workers", type=int, default=1, help="parallel PUT threads per region (default 1)"
     )
     parser.add_argument("--full-rewrite", action="store_true", help="republish all current objects")
     args = parser.parse_args(argv)
+    if args.retire_older_than is not None and not (args.apply or args.remote):
+        parser.error("--retire-older-than requires --apply or --remote.")
+    if args.max_deletes < 0:
+        parser.error("--max-deletes must be nonnegative.")
     if args.trial and (not args.region or len(args.region) != 1 or args.region[0] not in PILOTS):
         parser.error("--trial requires one committed country pilot via --region.")
     if not 0 <= args.ceiling <= DEFAULT_CEILING or (
@@ -190,11 +231,53 @@ def main(argv: list[str] | None = None) -> int:
             )
             names[folder] = slug
 
+        publish_plans: list[PublishPlan] = []
+
         def report(target: PublishTarget, plan: PublishPlan) -> None:
+            publish_plans.append(plan)
             print(f"{names[target.folder]}: {plan.write_count:,} PUTs, {plan.bytes:,} bytes")
 
         if not args.apply and not (args.remote or args.previous_manifests):
             print("Offline dry run: counting all files and manifests as new.")
+        now = utc_now
+        retirement: list[tuple[PublishTarget, RetirePlan]] = []
+
+        def retire(budget) -> None:
+            if args.retire_older_than is None:
+                return
+            for target in targets:
+                assert target.client is not None
+                plan = prepare_retirement(
+                    target.client,
+                    slug=names[target.folder],
+                    local_keys=set(target.manifest.objects),
+                    today=now().astimezone(UTC).date(),
+                    days=args.retire_older_than,
+                    budget=budget,
+                )
+                retirement.append((target, plan))
+            delete_count = _check_max_deletes([plan for _, plan in retirement], args.max_deletes)
+            ledger_puts = sum(plan.ledger_changed for _, plan in retirement)
+            if args.remote:
+                publish_puts = sum(plan.write_count for plan in publish_plans)
+                _preflight_remote_retirement(budget, publish_puts, [plan for _, plan in retirement])
+            else:
+                budget.preflight(delete_count + ledger_puts)
+                for target, plan in retirement:
+                    assert target.client is not None
+                    apply_retirement(target.client, plan, budget)
+            for target, plan in retirement:
+                slug = names[target.folder]
+                print(
+                    f"{slug}: retire {len(plan.deletes)} deletes, "
+                    f"{plan.tracked_count} orphans tracked, {len(plan.new)} new"
+                )
+                if args.remote:
+                    for key in plan.deletes:
+                        print(f"  would delete {key}")
+                    for key in plan.new:
+                        print(f"  would record {key}")
+
         plans = publish_many(
             targets,
             counter,
@@ -204,9 +287,11 @@ def main(argv: list[str] | None = None) -> int:
             max_writes=args.max_writes,
             report=report,
             workers=args.workers,
+            after_publish=retire if args.retire_older_than is not None else None,
         )
     except (PublishError, ValueError) as exc:
-        print(f"Publish stopped: {exc}", file=sys.stderr)
+        prefix = "" if str(exc).startswith("Remote preflight stop:") else "Publish stopped: "
+        print(f"{prefix}{exc}", file=sys.stderr)
         return 1
     except OSError:
         print("Publish stopped: could not read or update publish data.", file=sys.stderr)
@@ -215,6 +300,13 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"{action}: {sum(plan.write_count for plan in plans):,} PUTs across {len(plans)} regions."
     )
+    if args.retire_older_than is not None:
+        print(
+            f"Retirement total: {sum(len(plan.deletes) for _, plan in retirement):,} deletes, "
+            f"{sum(plan.tracked_count for _, plan in retirement):,} orphans tracked, "
+            f"{sum(len(plan.new) for _, plan in retirement):,} new across "
+            f"{len(retirement)} regions."
+        )
     return 0
 
 

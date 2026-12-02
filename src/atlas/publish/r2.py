@@ -19,8 +19,9 @@ from http.client import HTTPException
 from pathlib import Path
 from typing import Protocol
 from urllib.error import HTTPError
-from urllib.parse import quote, urlsplit
+from urllib.parse import parse_qsl, quote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+from xml.etree import ElementTree
 
 if os.name == "nt":
     import msvcrt
@@ -107,10 +108,10 @@ def sign_headers(
     headers: Mapping[str, str] | None = None,
     region: str = "auto",
 ) -> dict[str, str]:
-    """Sign an already URI-encoded S3 path with no query string."""
+    """Sign an already URI-encoded S3 path and optional query string."""
     parts = urlsplit(url)
-    if parts.query or parts.fragment:
-        raise ValueError("Signed S3 URLs must have no query or fragment.")
+    if parts.fragment:
+        raise ValueError("Signed S3 URLs must have no fragment.")
     stamp = now.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
     day = stamp[:8]
     payload_hash = sha256(body).hexdigest()
@@ -121,8 +122,13 @@ def sign_headers(
     names = sorted(signed)
     canonical_headers = "".join(f"{name}:{signed[name]}\n" for name in names)
     signed_names = ";".join(names)
+    encoded_query = sorted(
+        (quote(name, safe="-_.~"), quote(value, safe="-_.~"))
+        for name, value in parse_qsl(parts.query, keep_blank_values=True, strict_parsing=True)
+    )
+    query = "&".join(f"{name}={value}" for name, value in encoded_query)
     canonical = "\n".join(
-        (method, parts.path or "/", "", canonical_headers, signed_names, payload_hash)
+        (method, parts.path or "/", query, canonical_headers, signed_names, payload_hash)
     )
     scope = f"{day}/{region}/s3/aws4_request"
     to_sign = "\n".join(("AWS4-HMAC-SHA256", stamp, scope, sha256(canonical.encode()).hexdigest()))
@@ -164,6 +170,11 @@ class R2Client:
         if prefix and any(part in {"", ".", ".."} for part in prefix.split("/")):
             raise PublishError("Invalid R2 object prefix.")
         path = f"{credentials.bucket}/{prefix}/" if prefix else f"{credentials.bucket}/"
+        self._prefix = f"{prefix}/" if prefix else ""
+        self._bucket_url = (
+            f"https://{credentials.account_id}.r2.cloudflarestorage.com/"
+            f"{quote(credentials.bucket + '/', safe='/')}"
+        )
         self._base_url = (
             f"https://{credentials.account_id}.r2.cloudflarestorage.com/{quote(path, safe='/')}"
         )
@@ -180,9 +191,20 @@ class R2Client:
         body: bytes = b"",
         *,
         before_put: Callable[[], None] | None = None,
+        before_request: Callable[[], None] | None = None,
         extra_headers: Mapping[str, str] | None = None,
+        query: Mapping[str, str] | None = None,
+        bucket_listing: bool = False,
     ) -> bytes | dict[str, str] | None:
-        url = self._base_url + quote(key, safe="/")
+        query_string = ""
+        if query:
+            query_string = "&".join(
+                f"{quote(name, safe='-_.~')}={quote(value, safe='-_.~')}"
+                for name, value in sorted(query.items())
+            )
+        url = (self._bucket_url if bucket_listing else self._base_url) + quote(key, safe="/")
+        if query_string:
+            url += "?" + query_string
         headers = {}
         if method == "PUT":
             # Pointer files that name other objects expire sooner than the objects they point to.
@@ -204,8 +226,9 @@ class R2Client:
             )
             request = Request(url, body if method == "PUT" else None, signed, method=method)
             request.add_header("User-Agent", "Plastiverse-Atlas-R2/1.0")
-            if before_put is not None:
-                before_put()
+            charge = before_request or before_put
+            if charge is not None:
+                charge()
             try:
                 with self._open(request, timeout=60) as response:
                     if method == "GET":
@@ -218,6 +241,8 @@ class R2Client:
                 exc.close()
                 if method in {"GET", "HEAD"} and status == 404:
                     return None
+                if method == "DELETE" and status == 404:
+                    return b""
                 if attempt == 3 or (status != 429 and not 500 <= status <= 599):
                     raise PublishError(f"R2 {method} failed with HTTP {status}.") from None
             except (OSError, HTTPException):
@@ -250,6 +275,99 @@ class R2Client:
     ) -> None:
         extra = {f"x-amz-meta-{name.lower()}": value for name, value in (metadata or {}).items()}
         self._request("PUT", key, body, before_put=before_put, extra_headers=extra)
+
+    def list_keys(
+        self, prefix: str, before_request: Callable[[], None]
+    ) -> list[tuple[str, datetime]]:
+        return [
+            (key, modified) for key, modified, _ in self.list_keys_exact(prefix, before_request)
+        ]
+
+    def list_keys_exact(
+        self, prefix: str, before_request: Callable[[], None]
+    ) -> list[tuple[str, datetime, str]]:
+        """List objects beneath a client-relative prefix using S3 ListObjectsV2."""
+        if prefix.startswith("/") or any(part in {".", ".."} for part in prefix.split("/")):
+            raise PublishError("Invalid R2 listing prefix.")
+        results: list[tuple[str, datetime, str]] = []
+        token: str | None = None
+        seen_tokens: set[str] = set()
+        seen_keys: set[str] = set()
+        pages = 0
+        namespace = "http://s3.amazonaws.com/doc/2006-03-01/"
+        while True:
+            pages += 1
+            if pages > 1000:
+                raise PublishError("R2 listing exceeded the 1,000-page limit.")
+            if token is not None:
+                if token in seen_tokens:
+                    raise PublishError("R2 listing repeated a continuation token.")
+                seen_tokens.add(token)
+            query = {"list-type": "2", "prefix": self._prefix + prefix}
+            if token is not None:
+                query["continuation-token"] = token
+            raw = self._request(
+                "GET",
+                "",
+                before_request=before_request,
+                query=query,
+                bucket_listing=True,
+            )
+            if not isinstance(raw, bytes):
+                raise PublishError("R2 listing returned no response body.")
+            try:
+                root = ElementTree.fromstring(raw)
+                if root.tag != f"{{{namespace}}}ListBucketResult":
+                    raise ValueError
+                contents = root.findall(f"{{{namespace}}}Contents")
+                key_counts = root.findall(f"{{{namespace}}}KeyCount")
+                truncated_values = root.findall(f"{{{namespace}}}IsTruncated")
+                next_tokens = root.findall(f"{{{namespace}}}NextContinuationToken")
+                if len(key_counts) != 1 or len(truncated_values) != 1 or len(next_tokens) > 1:
+                    raise ValueError
+                if int(key_counts[0].text or "") != len(contents):
+                    raise ValueError
+                page_results = []
+                for item in contents:
+                    key = item.findtext(f"{{{namespace}}}Key")
+                    modified = item.findtext(f"{{{namespace}}}LastModified")
+                    if not key or modified is None or not key.startswith(self._prefix):
+                        raise ValueError
+                    relative = key[len(self._prefix) :]
+                    if not relative.startswith(prefix):
+                        raise ValueError
+                    timestamp = datetime.fromisoformat(modified.replace("Z", "+00:00"))
+                    if timestamp.tzinfo is None:
+                        raise ValueError
+                    if relative in seen_keys or any(
+                        existing == relative for existing, _, _ in page_results
+                    ):
+                        raise ValueError
+                    page_results.append((relative, timestamp.astimezone(UTC), modified))
+                truncated = truncated_values[0].text
+                next_token = next_tokens[0].text if next_tokens else None
+                if truncated == "true":
+                    if not next_token:
+                        raise ValueError
+                    if next_token in seen_tokens:
+                        raise ValueError
+                    seen_keys.update(key for key, _, _ in page_results)
+                    results.extend(page_results)
+                    token = next_token
+                    continue
+                if truncated != "false":
+                    raise ValueError
+                if next_token:
+                    raise ValueError
+                seen_keys.update(key for key, _, _ in page_results)
+                results.extend(page_results)
+            except (ElementTree.ParseError, ValueError, TypeError):
+                raise PublishError("Invalid R2 ListObjectsV2 response.") from None
+            return results
+
+    def delete(self, key: str, before_request: Callable[[], None]) -> None:
+        """Delete an object; an already absent key is considered retired."""
+        self._request("DELETE", key, before_request=before_request)
 
 
 @dataclass(frozen=True)
@@ -481,6 +599,7 @@ def publish_many(
     report: Callable[[PublishTarget, PublishPlan], None] = lambda target, plan: None,
     clock: Callable[[], datetime] = utc_now,
     workers: int = 1,
+    after_publish: Callable[[WriteBudget], None] | None = None,
 ) -> tuple[PublishPlan, ...]:
     """Preflight every target before any PUT and charge attempts to one shared counter.
 
@@ -491,12 +610,14 @@ def publish_many(
         raise ValueError("workers must be at least 1")
     if apply and any(target.client is None for target in targets):
         raise PublishError("R2 credentials are required for upload.")
-    with _publish_lock(counter) if apply else nullcontext():
+    with _publish_lock(counter) if apply or after_publish is not None else nullcontext():
         ready = [target.prepare(counter, full_rewrite) for target in targets]
         for target, (plan, _, _) in zip(targets, ready, strict=True):
             report(target, plan)
         budget = WriteBudget(counter, ceiling, max_writes, clock)
-        budget.preflight(sum(plan.write_count for plan, _, _ in ready))
+        # Remote retirement includes LIST charges and needs one combined preflight after planning.
+        if apply or after_publish is None:
+            budget.preflight(sum(plan.write_count for plan, _, _ in ready))
         if apply:
             for target, (plan, pending, marker) in zip(targets, ready, strict=True):
                 client = target.client
@@ -532,6 +653,8 @@ def publish_many(
                                 list(pool.map(put_shard, batch))
                     client.put(MANIFEST_KEY, target.manifest.body, budget.reserve_attempt)
                 pending.unlink(missing_ok=True)
+        if after_publish is not None:
+            after_publish(budget)
         return tuple(plan for plan, _, _ in ready)
 
 

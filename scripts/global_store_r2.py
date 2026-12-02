@@ -249,22 +249,21 @@ def upload(
     print(f"upload plan: {len(planned)} PUTs, {size} bytes, prefix {date_prefix}")
     if not apply:
         return len(planned), size, 0
-    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
 
-    budget = WriteBudget(
-        counter_path or ROOT / "data/interim/r2_writes.json", DEFAULT_CEILING, None
-    )
-    budget.preflight(len(planned))
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
     written = 0
-    for key, body in planned:
-        budget.reserve_attempt()
-        client.put(
-            key,
-            body,
-            lambda: None,
-            metadata={"sha256": hashlib.sha256(body).hexdigest()},
-        )
-        written += 1
+    with _publish_lock(counter):
+        budget = WriteBudget(counter, DEFAULT_CEILING, None)
+        budget.preflight(len(planned))
+        for key, body in planned:
+            client.put(
+                key,
+                body,
+                budget.reserve_attempt,
+                metadata={"sha256": hashlib.sha256(body).hexdigest()},
+            )
+            written += 1
     return len(planned), size, written
 
 
