@@ -112,7 +112,7 @@ def test_deterministic_pages_counts_and_publish_manifest(region: Path) -> None:
 
     authors = read("authors_summary.json")
     assert authors["count"] == AUTHOR_PAGE_SIZE + 2
-    assert authors["careerDataCount"] == AUTHOR_PAGE_SIZE + 2
+    assert "careerDataCount" not in authors
     assert authors["facetCounts"]["oa"] == {"oa": AUTHOR_PAGE_SIZE + 1, "closed": 1}
     assert authors["facetCounts"]["tag"]["matrix:air"] == AUTHOR_PAGE_SIZE + 1
     page = read("authors_pages/1.json")

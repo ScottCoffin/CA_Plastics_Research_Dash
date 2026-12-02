@@ -236,7 +236,9 @@ function showExperts(authors, count, total) {
   updatePager(state.page, size ?? count, count);
   const empty = !authors.length;
   const careerUnavailable = state.filters.early && regionSlug() !== "california" &&
-    !(state.scope ? state.scope.summary.careerDataCount > 0 :
+    // Paged scopes: the early facet count is the only career signal in the summary (no extra key, so
+    // views without career data stay byte-identical).
+    !(state.scope ? Number(state.scope.summary.facetCounts?.early?.["1"]) > 0 :
       state.data.index.authors.some((author) => typeof author.early_career === "boolean"));
   setStatePanel(empty ? careerUnavailable ? CAREER_NOT_LOADED_HTML : EMPTY_RESULTS_HTML : "");
   $("expert-list").hidden = empty;

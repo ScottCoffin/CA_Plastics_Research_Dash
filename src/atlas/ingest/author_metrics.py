@@ -74,7 +74,7 @@ def works_by_year(body: Mapping[str, Any]) -> dict[int, int]:
 
 
 def robust_first_year(counts: Mapping[int, int], *, window: int = 5) -> int | None:
-    """Skip isolated early misattributions using California's career-start rule."""
+    """Skip isolated early misattributions using the reference region's career-start rule."""
     years = sorted(year for year, count in counts.items() if count > 0)
     for year in years:
         if sum(counts.get(value, 0) for value in range(year, year + window + 1)) >= 2:
