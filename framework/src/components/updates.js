@@ -673,41 +673,62 @@ export async function mountManage(root) {
     const loaded = M.stateFromPreferences(settings.data.preferences);
     pageStatus("");
     manage.hidden = false;
-    const choices = mountChoices(manage.querySelector("[data-choices]"), {catalog, initial: loaded.state});
+    // The save line sits outside the choices host, so it has its own writer. kind "saved" shows the
+    // confirmation box; any later edit marks the choices as not saved yet.
+    const saveLine = manage.querySelector('[data-status="save"]');
+    const saveStatus = (text, kind = "") => {
+      saveLine.textContent = text;
+      if (kind) saveLine.dataset.kind = kind;
+      else delete saveLine.dataset.kind;
+    };
+    const choices = mountChoices(manage.querySelector("[data-choices]"), {
+      catalog,
+      initial: loaded.state,
+      onChange: () => {
+        if (saveLine.dataset.kind === "saved") saveStatus("You have changes that are not saved yet.");
+      },
+    });
     if (loaded.extraRules) {
-      choices.status("save", `Your saved choices have ${loaded.extraRules + 1} rules. This page shows the first one. Saving replaces all of them.`);
+      saveStatus(`Your saved choices have ${loaded.extraRules + 1} rules. This page shows the first one. Saving replaces all of them.`);
     }
 
     saveButton().addEventListener("click", async () => {
       const state = choices.get();
       const problem = M.choicesProblem(state);
       if (problem) {
-        choices.status("save", problem);
+        saveStatus(problem, "problem");
         return;
       }
       if (!csrfToken) {
         showRecover("Request a fresh link first. Your choices stay on this page.");
         return;
       }
+      const button = saveButton();
+      button.disabled = true;
+      button.textContent = "Saving...";
+      saveStatus("Saving your choices.");
       const result = await alertsApi("/alerts/settings", {
         method: "POST",
         body: M.buildSettingsPayload(state),
         csrfToken,
       });
+      button.textContent = "Save choices";
+      button.disabled = false;
       if (result.ok) {
-        choices.status("save", "Your choices are saved.");
+        const time = new Date().toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
+        saveStatus(`Saved at ${time}. Your next weekly update uses these choices.`, "saved");
         return;
       }
       if (M.isNotOpen(result)) {
-        choices.status("save", "Research updates open soon. Your choices are kept on this page.");
+        saveStatus("Research updates open soon. Your choices are kept on this page.", "problem");
         return;
       }
       if (result.error === "invalid_session" || result.error === "invalid_csrf") {
         sessionRefused(result);
-        choices.status("save", "Your choices are kept on this page. Request a fresh link to save them.");
+        saveStatus("Not saved. Your choices are kept on this page. Request a fresh link to save them.", "problem");
         return;
       }
-      choices.status("save", M.errorMessage(result.status, result.error));
+      saveStatus(`Not saved. ${M.errorMessage(result.status, result.error)}`, "problem");
     });
 
     root.querySelector("[data-stop]").addEventListener("click", async (event) => {

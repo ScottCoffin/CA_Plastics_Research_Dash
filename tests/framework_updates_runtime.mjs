@@ -302,7 +302,7 @@ function makeEl() {
   const children = new Map();
   const listeners = {};
   const el = {
-    textContent: "", innerHTML: "", disabled: false, hidden: false, listeners,
+    textContent: "", innerHTML: "", disabled: false, hidden: false, dataset: {}, listeners,
     querySelector(sel) {
       if (!children.has(sel)) children.set(sel, makeEl());
       return children.get(sel);
@@ -428,6 +428,12 @@ check("manage page: exchanges once, then uses the cookie and CSRF header for sav
   await root.querySelector("[data-open-settings]").click();
   assert.equal(root.querySelector("[data-manage]").hidden, false);
   await root.querySelector("[data-save]").click();
+  // The confirmation lands on the manage section's own save line, not inside the choices host.
+  const saveLine = root.querySelector("[data-manage]").querySelector('[data-status="save"]');
+  assert.match(saveLine.textContent, /^Saved at .+\. Your next weekly update uses these choices\.$/);
+  assert.equal(saveLine.dataset.kind, "saved");
+  assert.equal(root.querySelector("[data-save]").disabled, false);
+  assert.equal(root.querySelector("[data-save]").textContent, "Save choices");
   await root.querySelector("[data-save]").click();
   await root.querySelector("[data-stop]").click();
   const [exchange, ...writes] = requests.filter((request) => request.method === "POST");

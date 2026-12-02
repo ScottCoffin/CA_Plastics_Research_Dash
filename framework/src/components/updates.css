@@ -34,6 +34,8 @@ body:has(.upd) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); 
 .upd .upd-narrow { width: auto; max-width: 170px; }
 .upd .upd-status { min-height: 1em; margin: 6px 0 0; color: var(--pv-ink-2); font-size: 14px; }
 .upd .upd-status:empty { margin: 0; min-height: 0; }
+.upd .upd-status[data-kind="saved"] { margin: 12px 0 0; padding: 10px 14px; background: var(--pv-mint); border: 1px solid var(--pv-ink); border-left-width: 6px; color: var(--pv-ink); font-size: 16px; font-weight: 600; }
+.upd .upd-status[data-kind="problem"] { margin: 12px 0 0; padding: 10px 14px; border: 1px solid var(--pv-coral-ink); border-left-width: 6px; color: var(--pv-ink); font-size: 16px; }
 .upd .upd-text-button { min-height: 44px; padding: 4px 0; border: 0; background: transparent; text-decoration: underline; text-underline-offset: 3px; font-size: 14px; font-weight: 600; }
 .upd .upd-text-button:hover { color: var(--pv-coral-ink); }
 .upd .upd-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
