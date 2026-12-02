@@ -1,31 +1,31 @@
-# Handoff — 2026-12-02 — EM-SCOPE-1 done (live); manage-page save confirmation live; H79 needs a key fix
+# Handoff — 2026-12-02 (evening) — EM-SCOPE-RETAIN + EM-SCOPE-2 live; EM-SCOPE-3 prototype awaiting owner (H80); cloud refresh slice 1 measured
 
 ## Done this session (pushed; hosted CI and deploy green)
 
-- Owner H78 step 3c (sign-up, confirm, manage) done; the owner found that Save choices showed nothing. Cause: the save line sat outside the choices host, so every save message was dropped. Fixed b3517f507: "Saving...", then a "Saved at <time>" box or a marked "Not saved" box, and "changes not saved yet" after a later edit. Live in the deployed JS.
-- H79: bucket and token exist, but R2 answers SignatureDoesNotMatch: in `.env`, `GLOBAL_R2_SECRET_ACCESS_KEY` equals the 32-character key ID (the secret is 64 characters). H79 in HUMAN_TASKS now has fix steps a-d. The seed upload, restore/verify and the cloud dry run wait for "H79 fixed".
-- EM-SCOPE-1 done (1b274c1e2, 4fb8e7363, b4c788a00, a4fd1fa77, 8529add8c; Codex Luna x3, Sol review x5, lead fixes). Region Evidence loads `views/evidence_core.json` + the visible page's 100-row shard + the immutable `views/evidence_bundle/<bundleVersion>/` bit-sets; titles, table search, Title sort and CSV load on demand; region journal filters build 60 rows then on demand. China live: first data 19.6 MB -> 1.76 MB, DOM 10,976 -> 1,888 nodes. CI budget step (`check_scope_payload_budget.py --committed --require-evidence`), publisher budget/exact-set checks, pointer files uploaded last. R2: 2,535 PUTs across 195 regions. California views byte-identical, GP-1 passes. Evidence: `docs/EM_SCOPE_1_PHASE2_VERIFICATION.md`, ADR-EM-SCOPE-1-EVIDENCE-2026-12-02.
+- H79 fixed by the owner (+ step e, account ID secret). Seed uploaded to the private bucket (`seed/2026-12-02`, 8 objects, 511 MB, 48 s), restored and verified (42,764 members, ~2 min). First hosted dry run died in seconds (`check` passed twice to `subprocess.run`, fixed 55313e399); rerun 46883611521: all build phases pass in 5 h 23 m (regions 5.0 h of a 330-minute cap), peak RSS 1.58 GB, parity 1,510 files differ (counts only), publish_plan failed (no public `R2_*` secrets). `docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`; slice 2 design `docs/GLOBAL_CLOUD_REFRESH_S2_PLAN.md` (Codex Sol).
+- EM-SCOPE-RETAIN (d58c68b44): `publish_region_r2.py --retire-older-than 30d`, ledger-tracked orphans, pointer-first, manifest recheck, 24 h plan-age guard, locked Class A budget; Codex Luna x3 + Sol review x3. First live run: 195 regions, 0 orphans, 0 deletes. `docs/EM_SCOPE_RETAIN_VERIFICATION.md`. Single-writer rule.
+- EM-SCOPE-2 (b4719c335, c0730f9c7): Evidence views sub-tabs (Works and evidence | Topic trends), Topics out of the menus but built and in the sitemap; region `first_seen` from the earliest raw page, blank before 2026-11-26 (the backfill), region.json `added_by_day` ({} today). R2: 390 PUTs. Live on California, Kenya, Norway, China at 1440/390.
+- EM-SCOPE-3 phase 3 slices 1-2 (46531da9f + fixes 34f29f754, 7d56ed77b, 739e16878): plan `docs/EM_SCOPE_3_PHASE3_PLAN.md`; `build_scope_overviews.py` (World + 6 continents from partition rows, 13 s); local `[scope]` preview (`framework/preview/`, `build_scope_preview.py`, `check_scope_preview.py`) on China, Kenya, Grenada, Africa, World. Production: kind-aware overview copy and the works-per-year chart label fix (live China now shows 5,807, not ",807").
 
 ## State of the repo
 
-- Gate on 8529add8c: 4,464 passed, Worker 411, build OK, links/scaffolds/ruff/public text OK. GP-1 passed on the assembled site.
-- `UPDATES_OPEN` stays false; `ALERTS_OPEN = "pilot"`.
-- New tools: `scripts/smoke_scope_evidence.py --site <assembled> | --base https://plastiverse.live --slug <slug>`.
+- Gate on 739e16878: 4,514 passed, Worker 411, build OK, links/scaffolds/ruff/public text OK; hosted CI green.
+- `UPDATES_OPEN` false; `ALERTS_OPEN = "pilot"`.
+- Preview output and overviews live in ignored `scratch/scope-preview/` and `scratch/scope_overviews/` (rebuild: `build_scope_overviews.py --scope all --out scratch/scope_overviews`, then `build_scope_preview.py --data-root site/data --overviews scratch/scope_overviews --out scratch/scope-preview --scopes china,kenya,grenada,africa,world`).
 
 ## Next tasks (suggested order)
 
-1. Owner-triggered: "H79 fixed" -> seed upload, restore + verify, `gh workflow run global_refresh_dryrun.yml`, `docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`, plan slice 2. "test send OK" (after Mon 7 Dec 14:00 UTC) -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flip flags, deploy, live check, Buttondown note.
-2. EM-SCOPE-RETAIN (S): retire R2 keys absent from the manifest and older than 30 days; Sol review before any delete.
-3. EM-SCOPE-2 remainder (M): Topics entry point folded into Evidence; region exports carry `first_seen`/`added_by_day` so region "New" chips and the overview line work.
-4. EM-SCOPE-3 phase 3 (XL): parameterised `[scope]` routes with `dynamicPaths`, then continent and world scopes on the same template (prototype on China, Kenya, a 3-work territory at 1440/390 for owner review first).
+1. Owner-triggered: "H80: OK" (or changes) -> EM-SCOPE-3 slice 3 country route parity. "test send OK" -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flags, deploy, live check, Buttondown note.
+2. GLOBAL-CLOUD-REFRESH slice 2 shadow delta (3 Codex Luna workers per the S2 plan, Sol review), hosted runs: identical replay, weekly delta, cold recovery.
+3. EM-SCOPE-3 slice 4 (aggregate view payloads: World Evidence/Authors need shards) can start before H80 since it adds no routes.
 
 ## Gotchas
 
-- Codex front-end code passed its own model tests three times while broken in the browser: always run `scripts/smoke_scope_evidence.py` (or an equivalent click-through) on California and one region before committing UI changes (LESSONS 2026-12-02).
-- Python edit scripts piped through a bash heredoc can write a raw NUL byte; use the Write tool or a script file for byte-literal edits.
-- Push races the ingest bot: fetch and merge `origin/main` before pushing. After `wrangler deploy`, wait about a minute before judging live checks.
-- Codex worktrees atlas5/6/8/9 hold this session's work (all carried back); reset before reuse.
+- Codex fix-round briefs must restate the forbidden list (a worker edited `.agent/*` and tried to commit); carry back owned paths only.
+- Run the full gate before pushing worker work: focused tests missed 6+ failures this session. Hosted ruff rejects non-UTF-8 files that local ruff accepts.
+- R2-tier regions (China) only smoke against the live site; local servers have no clean URLs (`./topics` 404s locally; use `serve_framework_preview.py`).
+- Codex worktrees: atlas9 (retention), atlas10 (overviews), atlas11 (preview) are carried back; reset before reuse. atlas5/6 hold superseded drafts.
 
 ## Needs owner input
 
-- H79 fix (re-roll the R2 token, put the 64-character secret in `.env` and the GitHub secret), H78 step 3c remainder (Monday digest check, then "test send OK"). Existing: H39, H28, H42; optional H58; H64 deferred.
+- H80 (scope prototype review, ~15 min). H78 step 3c remainder (Monday digest check after Mon 7 Dec 14:00 UTC, then "test send OK"). Existing: H39, H28, H42; optional H58; H64 deferred.

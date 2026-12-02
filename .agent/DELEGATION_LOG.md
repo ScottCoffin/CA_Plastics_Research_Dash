@@ -356,3 +356,10 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-02 | EM-SCOPE-1 p2 front end | Codex Luna (atlas6) | Region Evidence loads core + shards on demand | Accepted with lead fixes (ternary precedence, sort recursion, lazy title paths, author links, guard dodge) | 1 run |
 | 2026-12-02 | EM-SCOPE-1 p2 budget | Codex Luna (atlas8) | scope_budget library, CLI modes, CI step | Accepted; lead fixed views/views paths | 1 run |
 | 2026-12-02 | EM-SCOPE-1 p2 review | Codex Sol (atlas9) | Pre-publish review x3 | HOLD, HOLD (all fixed by lead), see verification doc | 3 runs |
+| 2026-12-02 | EM-SCOPE-RETAIN | Codex Luna (atlas9) | R2 list/delete, ledger retirement, CLI | Accepted after 3 rounds + lead guards (plan age, summary names) | 3 runs |
+| 2026-12-02 | EM-SCOPE-RETAIN review | Codex Sol (read-only) | Data-safety review x3 | Ship after fixes x2, then residuals documented | 3 runs |
+| 2026-12-02 | EM-SCOPE-2 first_seen | Codex Luna (atlas10) | Region first_seen + added_by_day | Accepted; lead fixed empty fetched_utc crash | 1 run |
+| 2026-12-02 | EM-SCOPE-2 Topics fold | Codex Luna (atlas11) | Evidence views sub-tabs, menus, sitemap | Accepted; lead refreshed region_registry copy | 1 run |
+| 2026-12-02 | EM-SCOPE-3 plan | Codex Sol (read-only) | Phase 3 plan scout | Accepted as docs/EM_SCOPE_3_PHASE3_PLAN.md | 1 run |
+| 2026-12-02 | EM-SCOPE-3 slice 1 | Codex Luna (atlas10) | World/continent overview builder | Accepted | 1 run |
+| 2026-12-02 | EM-SCOPE-3 slice 2 | Codex Luna (atlas11) | Local [scope] preview + checker | Accepted after 1 fix round (chrome, copy, chart); worker edited .agent and tried to commit (discarded) | 2 runs |

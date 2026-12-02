@@ -44,24 +44,7 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
 4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
 
-### H79. Make the private storage box for the weekly global refresh (about 10 minutes)
-**One step left (2026-12-02):** the key works: the seed is uploaded (8 files, 511 MB) and restored and verified from R2. The cloud job also needs your Cloudflare account ID, which earlier steps left out:
-   e. In Git Bash from the repo: `gh secret set GLOBAL_R2_ACCOUNT_ID` and paste the account ID (the same value as `R2_ACCOUNT_ID` in `.env`; also shown on the Cloudflare dashboard's R2 overview page, right side, "Account ID"). Then tell the agent "H79e done"; it reruns the cloud dry run.
-
-**Done 2026-12-02 (owner): key fix a-d.** Old note: the bucket and token exist, but R2 refuses the key ("SignatureDoesNotMatch"). In `.env`, `GLOBAL_R2_SECRET_ACCESS_KEY` holds the same 32-character value as `GLOBAL_R2_ACCESS_KEY_ID`. The Secret Access Key is a different, 64-character value shown only once when the token is made. Fix (about 5 minutes):
-   a. Cloudflare > R2 Object Storage > Manage API tokens > `global-refresh` > Roll (or delete it and create it again with step 2 below). Copy the **Secret Access Key** (64 characters) and the Access Key ID.
-   b. In `.env`, set `GLOBAL_R2_SECRET_ACCESS_KEY=<the 64-character secret>` (and `GLOBAL_R2_ACCESS_KEY_ID` if it changed).
-   c. In Git Bash: `gh secret set GLOBAL_R2_SECRET_ACCESS_KEY` (paste the 64-character secret), and `gh secret set GLOBAL_R2_ACCESS_KEY_ID` if it changed.
-   d. Tell the agent "H79 fixed". The upload then takes about 10 minutes.
-
-You approved the cloud refresh design (GLOBAL-CLOUD-REFRESH). Its first step copies the global data that today only lives on this PC into a private Cloudflare R2 bucket, so GitHub can rebuild the 207 country pages every week without your computer. The agent cannot create R2 buckets or keys (its Cloudflare login has no R2 permission), so:
-1. Cloudflare dashboard > R2 Object Storage > Create bucket. Name `plastiverse-global-private`, location Automatic, storage class Standard. After it is made, open its Settings: leave Public access (r2.dev) **disabled** and add **no** custom domain.
-2. R2 Object Storage > Manage API tokens (top right) > Create API token. Name `global-refresh`, permission **Object Read & Write**, "Apply to specific buckets only" = `plastiverse-global-private`, TTL forever. Select Create. Keep the page open: it shows the Access Key ID and Secret Access Key once.
-3. Add them to the repo's ignored `.env` file (open it in a text editor, add three lines, save):
-   `GLOBAL_R2_ACCESS_KEY_ID=...`, `GLOBAL_R2_SECRET_ACCESS_KEY=...`, `GLOBAL_R2_BUCKET=plastiverse-global-private`
-4. Add the same three to GitHub. In Git Bash from the repo run each line and paste the value when asked:
-   `gh secret set GLOBAL_R2_ACCESS_KEY_ID`, `gh secret set GLOBAL_R2_SECRET_ACCESS_KEY`, `gh secret set GLOBAL_R2_BUCKET`
-5. Tell the agent "H79 done". The agent then uploads the one-time seed from this PC (already packed: 511 MB in 8 files, 9 R2 writes), runs the cloud dry run in GitHub Actions and reports the measured minutes, credits and R2 use.
+### H79 is done (2026-12-02): private bucket `plastiverse-global-private`, key fixed and `GLOBAL_R2_ACCOUNT_ID` added; the seed is uploaded and the first hosted dry run ran (`docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`).
 
 ### H31 is done (2026-11-17): the owner revoked the exposed OpenAI key; the new key is only in the ignored `.env`.
 

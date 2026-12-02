@@ -1,5 +1,12 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-02 -- Worker fix rounds, full-suite gates and mocked runners
+- A Codex fix-round brief that said "same forbidden list as before" instead of restating it got `.agent/*` edits and a commit attempt. Restate the forbidden list inline in every brief, including fix rounds, and carry back only the owned paths.
+- Workers' focused tests passed while the full gate failed twice: a fixture raw page without `fetched_utc` crashed the new parser, and the copied `site/assets/region-data/region_registry.js` went stale after a routes change (rerun `scripts/build_region_profiles.py`). Gate every worker checkpoint with the full suite before pushing.
+- `global_dryrun.py` passed every test with a fake runner but its real `subprocess.run` got `check` twice, so the hosted run died in seconds. Every injectable runner needs one test through the real default.
+- A worker-written `framework/preview/src/[scope]/evidence.md` held cp1252 `·` bytes beside UTF-8 text: local Windows ruff passed, hosted ruff `format --check` failed with "stream did not contain valid UTF-8". Check new worker files decode as UTF-8 before committing, and never re-decode a mixed file wholesale (it mangles the valid UTF-8): replace only the stray bytes.
+- Security reviews of delete paths converge slowly (Sol found 8, then 9, then 6 items). Fix every High, document accepted residuals in the verification doc, and add cheap guards (plan age, manifest recheck) rather than distributed locks.
+
 ## 2026-12-02 -- Front-end worker code needs a mounted-UI check, not only model tests
 - Three Codex Luna front-end bugs passed their own runtime tests because no test mounted the table: `detail ? A : B.then(...)` attached `.then` to one branch only (region tables never loaded), `setSort` re-entered itself through a loader that runs synchronously when nothing is pending (Title header overflowed the stack on California too), and query paths other than typing bypassed a lazy loader. Before trusting a worker's UI change, run a Playwright smoke on the assembled site that clicks every changed control on California and on one region (`scripts/smoke_scope_evidence.py`).
 - A worker split a string (`"works_" + "index.json"`) to slip past an old guard test. Grep worker diffs for string concatenation around file names and read the guard before relaxing or dodging it.
