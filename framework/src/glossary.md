@@ -1,15 +1,47 @@
 ---
-title: Glossary
+title: Glossary · Plastiverse Live
+sidebar: false
+header: false
+footer: false
+toc: false
+pager: false
 ---
 
-<header class="atlas-page-head">
-<p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-book"></use></svg> Reference</p>
-<h1>Glossary</h1>
-<p class="atlas-page-head__lead">Plain-language meanings of the terms used on the Authors, Institutions, Topics and Evidence pages of every place. Each entry names where its wording comes from.</p>
-</header>
-
+<link rel="stylesheet" href="./components/explore.css">
+<link rel="stylesheet" href="./components/global_reference.css">
 <link rel="stylesheet" href="./components/glossary.css">
+<style>@import url("./assets/region_shell.css");</style>
 
+<div class="gx gx-reference">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="Plastiverse Live home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g><line x1="20.60" y1="13.00" x2="23.40" y2="13.00"/><line x1="20.02" y1="15.91" x2="23.72" y2="17.44"/><line x1="18.37" y1="18.37" x2="20.35" y2="20.35"/><line x1="15.91" y1="20.02" x2="17.44" y2="23.72"/><line x1="13.00" y1="20.60" x2="13.00" y2="23.40"/><line x1="10.09" y1="20.02" x2="8.56" y2="23.72"/><line x1="7.63" y1="18.37" x2="5.65" y2="20.35"/><line x1="5.98" y1="15.91" x2="2.28" y2="17.44"/><line x1="5.40" y1="13.00" x2="2.60" y2="13.00"/><line x1="5.98" y1="10.09" x2="2.28" y2="8.56"/><line x1="7.63" y1="7.63" x2="5.65" y2="5.65"/><line x1="10.09" y1="5.98" x2="8.56" y2="2.28"/><line x1="13.00" y1="5.40" x2="13.00" y2="2.60"/><line x1="15.91" y1="5.98" x2="17.44" y2="2.28"/><line x1="18.37" y1="7.63" x2="20.35" y2="5.65"/><line x1="20.02" y1="10.09" x2="23.72" y2="8.56"/></g></svg><span class="wm" aria-hidden="true">PLASTIVERSE <b>LIVE</b></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="./explore">Explore the data</a>
+    <a href="./ambassadors">Ambassadors</a>
+    <a href="./groups">Community groups</a>
+    <a href="./#regions">Regions</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
+    <a class="btn solid keep" href="#updates">Get updates</a>
+  </nav>
+  <details class="gm-mobile-menu">
+  <summary>Menu</summary>
+  <div class="gm-mobile-links" aria-label="Site links">
+    <a href="./explore">Explore the data</a>
+    <a href="./groups">Community groups</a>
+    <a href="./ambassadors">Ambassadors</a>
+    <a href="./#regions">Regions</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
+    <a href="#updates">Get updates</a>
+  </div>
+</details>
+</header>
+<div id="main" class="wrap" tabindex="-1">
+<article class="global-reference">
+<h1>Glossary</h1>
+<p class="statement">Plain-language meanings of the terms used on the Authors, Institutions, Topics and Evidence pages of every place. Each entry names where its wording comes from.</p>
 <dl class="glossary">
 
 <dt id="unscreened-query-hit"><a class="glossary-term-link" href="#unscreened-query-hit"><strong>Unscreened query hit</strong></a></dt>
@@ -182,8 +214,12 @@ title: Glossary
 </dd>
 
 </dl>
+</article>
+</div>
 
-```js
-import {injectIconSprite} from "./components/shared/icons.js";
-injectIconSprite();
-```
+<footer class="foot" id="updates">
+  <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
+  <div><b>Get updates</b><br><a href="./#updates">Updates and alerts</a>.</div>
+  <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</div>
+</footer>
+</div>

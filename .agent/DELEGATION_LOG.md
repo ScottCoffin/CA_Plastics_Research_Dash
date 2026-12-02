@@ -363,3 +363,6 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-02 | EM-SCOPE-3 plan | Codex Sol (read-only) | Phase 3 plan scout | Accepted as docs/EM_SCOPE_3_PHASE3_PLAN.md | 1 run |
 | 2026-12-02 | EM-SCOPE-3 slice 1 | Codex Luna (atlas10) | World/continent overview builder | Accepted | 1 run |
 | 2026-12-02 | EM-SCOPE-3 slice 2 | Codex Luna (atlas11) | Local [scope] preview + checker | Accepted after 1 fix round (chrome, copy, chart); worker edited .agent and tried to commit (discarded) | 2 runs |
+| 2026-12-02 | GLOBAL-WORDING landing map | Codex Luna (atlas11) | Map country links, landing wording | Accepted | 1 run |
+| 2026-12-02 | GLOBAL-WORDING Explore | Codex Luna (atlas10) | Remove ATLAS status model from Explore | Accepted; lead fixed a stale test | 1 run |
+| 2026-12-02 | Owner fixes B5-1..4 | Codex Luna (atlas8-11, parallel) | Topic Show more + breadcrumbs; topics heatmap + metric notes; glossary shell; region career metrics | Accepted; lead added the region m-quotient sort option, Norway fetch + rebuild | 4 runs |

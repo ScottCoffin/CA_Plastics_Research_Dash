@@ -129,15 +129,13 @@ function buildFilterGroups(container, index) {
       fieldset.append(row);
       app.rows.push({facet: ui.key, label, row, input, count});
     }
-    // A long list (work type can have a dozen options) shows its largest options and a toggle, so the filter
-    // column does not leave a tall gap beside a short heatmap. Topics always show in full.
-    if (ui.key !== "topic" && labels.length > LONG_GROUP) addLongGroupToggle(fieldset, ui.key, fieldset);
+    // Long lists show their largest options and a toggle, so the filter column stays close to the heatmap.
+    if (labels.length > LONG_GROUP) addLongGroupToggle(fieldset, ui.key, fieldset);
     container.append(fieldset);
   }
 }
 
-// Lists longer than LONG_GROUP (work type, sector, journal; never topics) show their LONG_GROUP_SHOWN largest
-// options plus any ticked one, with a Show more toggle (owner 2026-12-01: top 3 for journal and work type).
+// Lists longer than LONG_GROUP show their LONG_GROUP_SHOWN largest options plus any ticked one, with a toggle.
 const LONG_GROUP = 4;
 const LONG_GROUP_SHOWN = 3;
 function addLongGroupToggle(fieldset, facet, rowParent) {

@@ -44,6 +44,7 @@ const FILTER_IDS = ["expert-search", "institution-type-filter", "institution-fil
 const OVERSCAN = 4;
 const LOADING_HTML = '<p class="expert-state-message"><span class="expert-spinner" aria-hidden="true"></span>Loading authors…</p>';
 const EMPTY_RESULTS_HTML = `<p class="expert-state-message">${EMPTY_MATCH_TEXT}</p><button id="expert-state-reset" class="atlas-btn atlas-btn--secondary" type="button">Reset filters</button>`;
+const CAREER_NOT_LOADED_HTML = '<p class="expert-state-message">Career start years are not loaded for this region yet.</p><button id="expert-state-reset" class="atlas-btn atlas-btn--secondary" type="button">Reset filters</button>';
 
 const state = {
   data: null,
@@ -151,8 +152,8 @@ function applyControls() {
 
 function readHash() {
   const {filters, author} = parseExpertHash(window.location.hash);
-  // EM-SCOPE-3: every scope uses the California Authors design and its URL state. Sorts that need data a
-  // region does not have (rising score, m-quotient) fall back to the plastics-citation default there.
+  // EM-SCOPE-3: every scope uses the California Authors design and its URL state. Rising needs
+  // citation history that region author exports do not carry.
   state.filters = regionSlug() === "california" || !REGION_UNSORTABLE.includes(filters.sort) ? filters : {...filters, sort: DEFAULT_SORT};
   state.pendingAuthor = author;
   state.page = parseExpertPage(window.location.hash);
@@ -234,7 +235,10 @@ function showExperts(authors, count, total) {
   $("expert-count").textContent = expertCountText(count, total) + range;
   updatePager(state.page, size ?? count, count);
   const empty = !authors.length;
-  setStatePanel(empty ? EMPTY_RESULTS_HTML : "");
+  const careerUnavailable = state.filters.early && regionSlug() !== "california" &&
+    !(state.scope ? state.scope.summary.careerDataCount > 0 :
+      state.data.index.authors.some((author) => typeof author.early_career === "boolean"));
+  setStatePanel(empty ? careerUnavailable ? CAREER_NOT_LOADED_HTML : EMPTY_RESULTS_HTML : "");
   $("expert-list").hidden = empty;
   $("expert-list").scrollTop = 0;
   $("expert-spacer").style.height = `${Math.max(authors.length * state.rowHeight, authors.length ? 1 : 0)}px`;
@@ -536,10 +540,10 @@ async function exportCsv() {
   }
 }
 
-// Region author lists (GP-2) have no California basis or current-affiliation data: hide those filters.
-const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter", "early-filter"];
-// Region exports carry no rising score or m-quotient, so those sorts are California-only.
-const REGION_UNSORTABLE = ["rising", "m_quotient"];
+// Region author lists have no California basis or current-affiliation data.
+const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter"];
+// Region exports carry no rising citation history.
+const REGION_UNSORTABLE = ["rising"];
 function hideRegionOnlyControls() {
   if (regionSlug() === "california") return;
   for (const id of REGION_ONLY_HIDDEN_FILTERS) {

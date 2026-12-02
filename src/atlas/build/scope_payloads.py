@@ -263,6 +263,7 @@ def _author_payload(
     }
     summary = {
         "defaultSort": "plastic_citations" if citations_first else "ca_works",
+        "careerDataCount": sum(isinstance(row.get("early_career"), bool) for row in authors),
         "facetCounts": counts,
         "top": [
             _pick(row, ("author_id", "name", "ca_works_count", "plastic_citations"))

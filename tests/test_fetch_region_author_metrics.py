@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date, timedelta
 from decimal import Decimal
 from urllib.parse import parse_qs, urlsplit
 
@@ -147,7 +148,14 @@ def test_cache_file_rejects_malformed_rows_and_round_trips(tmp_path):
                 "schema": fetcher.SCHEMA,
                 "fetched_at": "2026-11-28",
                 "authors": {
-                    "A001": {"h_index": 5, "cited_by_count": 12, "fetched_at": "2026-11-28"},
+                    "A001": {
+                        "h_index": 5,
+                        "cited_by_count": 12,
+                        "fetched_at": "2026-11-28",
+                        "first_pub_year": 2001,
+                        "works_by_year": {"2001": 2},
+                        "career_fetched_at": "2026-11-28",
+                    },
                     "bad": {"h_index": 2, "cited_by_count": 3, "fetched_at": "2026-11-28"},
                     "A002": {"h_index": 2, "cited_by_count": 3, "fetched_at": "no-date"},
                 },
@@ -157,5 +165,123 @@ def test_cache_file_rejects_malformed_rows_and_round_trips(tmp_path):
     )
     rows = fetcher.read_cache(path)
     assert list(rows) == ["A001"]
-    fetcher.write_cache(path, rows, "2026-11-28")
+    assert rows["A001"]["first_pub_year"] == 2001
+    assert rows["A001"]["works_by_year"] == {"2001": 2}
+    fetcher.write_cache(path, rows, "2026-11-28", schema=fetcher.SCHEMA)
     assert fetcher.read_cache(path) == rows
+
+
+def test_v1_cache_rows_are_read_without_career_data(tmp_path):
+    path = tmp_path / "legacy.json"
+    path.write_text(
+        json.dumps(
+            {
+                "schema": "region-author-metrics-v1",
+                "authors": {
+                    "A001": {
+                        "h_index": 5,
+                        "cited_by_count": 12,
+                        "fetched_at": "2026-11-28",
+                        "first_pub_year": 2000,
+                        "career_fetched_at": "2026-11-28",
+                    }
+                },
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert "first_pub_year" not in fetcher.read_cache(path)["A001"]
+
+
+def test_career_fetch_uses_robust_year_and_persists_progress():
+    logger = FakeLogger()
+    calls = []
+    saved = []
+
+    def request(url, *, logger):
+        calls.append(url)
+        logger.request_metrics.append({"credits": Decimal(1)})
+        return {
+            "group_by": [
+                {"key": "1980", "count": 1},
+                {"key": "2010", "count": 2},
+                {"key": "2014", "count": 1},
+            ]
+        }
+
+    cache, credits = fetcher.fetch_region_career_metrics(
+        ["A001"],
+        {"A001": {"h_index": 8, "cited_by_count": 40, "fetched_at": "2026-11-28"}},
+        config={"exclude_types": ["editorial"]},
+        request_json=request,
+        logger=logger,
+        budget=FakeBudget(),
+        fetched_at="2026-11-28",
+        save=lambda rows, stamp: saved.append((dict(rows), stamp)),
+    )
+    params = parse_qs(urlsplit(calls[0]).query)
+    assert params["group_by"] == ["publication_year"]
+    assert "type:!editorial" in params["filter"][0]
+    assert cache["A001"]["first_pub_year"] == 2010
+    assert cache["A001"]["works_by_year"] == {"1980": 1, "2010": 2, "2014": 1}
+    assert cache["A001"]["h_index"] == 8
+    assert credits == 1
+    assert saved[-1][0] == cache
+
+
+def test_career_fetch_respects_credit_cap_and_refreshes_after_180_days():
+    logger = FakeLogger()
+    today = date(2026, 11, 28)
+    stale = (today - timedelta(days=181)).isoformat()
+    cache = {
+        "A001": {"first_pub_year": 2000, "career_fetched_at": stale},
+        "A002": {
+            "first_pub_year": 2000,
+            "career_fetched_at": (today - timedelta(days=20)).isoformat(),
+        },
+    }
+    calls = []
+    with pytest.raises(fetcher.Stop, match="max-credits"):
+        fetcher.fetch_region_career_metrics(
+            ["A001", "A003"],
+            cache,
+            config={},
+            request_json=lambda url, *, logger: calls.append(url) or {},
+            logger=logger,
+            budget=FakeBudget(),
+            max_credits=Decimal(0),
+            fetched_at=today.isoformat(),
+        )
+    assert calls == []
+    # The stale row is refreshed, while fresh career data is not requested.
+    assert fetcher.fetch_region_career_metrics(
+        ["A002"],
+        cache,
+        config={},
+        request_json=lambda *_args, **_kwargs: pytest.fail("fresh row was requested"),
+        fetched_at=today.isoformat(),
+    ) == (cache, Decimal(0))
+
+
+def test_career_only_fetch_creates_a_readable_v2_cache_row(tmp_path):
+    logger = FakeLogger()
+
+    def request(*_args, **_kwargs):
+        logger.request_metrics.append({"credits": Decimal(1)})
+        return {"group_by": [{"key": "2020", "count": 1}]}
+
+    cache, _ = fetcher.fetch_region_career_metrics(
+        ["A009"],
+        {},
+        config={},
+        request_json=request,
+        logger=logger,
+        budget=FakeBudget(),
+        fetched_at="2026-11-28",
+    )
+    path = tmp_path / "cache.json"
+    fetcher.write_cache(path, cache, "2026-11-28", schema=fetcher.SCHEMA)
+    saved = fetcher.read_cache(path)["A009"]
+    assert saved["h_index"] is None
+    assert saved["first_pub_year"] == 2020
+    assert saved["career_fetched_at"] == "2026-11-28"

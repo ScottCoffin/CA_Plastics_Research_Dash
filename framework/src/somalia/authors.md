@@ -43,7 +43,7 @@ title: Authors
 </div>
 <div class="atlas-field">
 <label class="atlas-label" for="expert-sort">Sort by</label>
-<select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">Works in Somalia</option></select>
+<select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="m_quotient">m-quotient (h per career year)</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">Works in Somalia</option></select>
 </div>
 </div>
 <details id="expert-more-filters" class="atlas-filters__more">

@@ -231,7 +231,13 @@ def test_region_author_metrics_and_work_based_plastics_counts(tmp_path):
                 "schema": "region-author-metrics-v1",
                 "fetched_at": "2026-11-28",
                 "authors": {
-                    "A1": {"h_index": 8, "cited_by_count": 91, "fetched_at": "2026-11-28"},
+                    "A1": {
+                        "h_index": 8,
+                        "cited_by_count": 91,
+                        "fetched_at": "2026-11-28",
+                        "first_pub_year": 2000,
+                        "career_fetched_at": "2026-11-28",
+                    },
                 },
             }
         ),
@@ -243,12 +249,45 @@ def test_region_author_metrics_and_work_based_plastics_counts(tmp_path):
     assert indexed["A1"]["cited_by_count"] == 91
     assert indexed["A1"]["plastic_works_count"] == 2
     assert indexed["A1"]["plastic_citations"] == 6
+    assert indexed["A1"]["first_pub_year"] is None
+    assert indexed["A1"]["early_career"] is None
     assert indexed["A1"]["m_quotient"] is None
     assert indexed["A1"]["rising_pct"] is None
     file_author = export.author_files["A1"]["author"]
     assert file_author["h_index"] == 8 and file_author["cited_by_count"] == 91
     assert file_author["plastic_works_count"] == 2 and file_author["plastic_citations"] == 6
     assert file_author["citations_by_year"] == []
+
+
+def test_region_career_metrics_drive_first_publication_and_early_career(tmp_path):
+    metrics_path = tmp_path / "region_author_metrics.json"
+    metrics_path.write_text(
+        json.dumps(
+            {
+                "schema": "region-author-metrics-v2",
+                "fetched_at": "2026-11-28",
+                "authors": {
+                    "A1": {
+                        "h_index": 8,
+                        "cited_by_count": 91,
+                        "fetched_at": "2026-11-28",
+                        "first_pub_year": 2016,
+                        "works_by_year": {"1980": 1, "2016": 2},
+                        "career_fetched_at": "2026-11-28",
+                    }
+                },
+            }
+        ),
+        encoding="utf-8",
+    )
+    export = _export(metrics_path=metrics_path)
+    indexed = {author["author_id"]: author for author in export.index["authors"]}
+    row = indexed["A1"]
+    assert row["first_year"] == 2020
+    assert row["first_pub_year"] == 2016
+    assert row["early_career"] is True
+    assert row["m_quotient"] == rx.expert_metrics.m_quotient(8, 2016, rx.datetime.now(rx.UTC).year)
+    assert export.author_files["A1"]["author"]["first_year"] == 2020
 
 
 def test_region_author_plastic_citations_ignore_null_work_counts(tmp_path):
@@ -265,6 +304,10 @@ def test_missing_metrics_cache_keeps_null_career_values_and_validates(tmp_path):
     indexed = {author["author_id"]: author for author in export.index["authors"]}
     assert indexed["A1"]["h_index"] is None
     assert indexed["A1"]["cited_by_count"] is None
+    assert indexed["A1"]["first_year"] == 2020
+    assert indexed["A1"]["first_pub_year"] is None
+    assert indexed["A1"]["early_career"] is None
+    assert indexed["A1"]["m_quotient"] is None
     out = tmp_path / "norway"
     rx.write_export(out, export)
     rx.write_bundle(out, export.index["generated_at"])

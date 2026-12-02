@@ -17,6 +17,7 @@ from atlas.util.cost import ApiCostLogger, OpenAlexUsageMetadataError
 BATCH = 100
 SCHEMA = "author-metrics-v1"
 LEGACY_SCHEMA = "region-author-metrics-v1"
+REGION_SCHEMA = "region-author-metrics-v2"
 AUTHOR_ID = re.compile(r"A\d+\Z")
 
 
@@ -55,6 +56,32 @@ def _short_author_id(value: object) -> str | None:
     return short if AUTHOR_ID.fullmatch(short) else None
 
 
+def works_by_year(body: Mapping[str, Any]) -> dict[int, int]:
+    """Return whole-record work counts from a ``group_by=publication_year`` response."""
+    out: dict[int, int] = {}
+    groups = body.get("group_by")
+    for group in groups if isinstance(groups, list) else []:
+        if not isinstance(group, Mapping):
+            continue
+        try:
+            year = int(str(group.get("key")))
+            count = int(group.get("count") or 0)
+        except (TypeError, ValueError):
+            continue
+        if count > 0:
+            out[year] = out.get(year, 0) + count
+    return out
+
+
+def robust_first_year(counts: Mapping[int, int], *, window: int = 5) -> int | None:
+    """Skip isolated early misattributions using California's career-start rule."""
+    years = sorted(year for year, count in counts.items() if count > 0)
+    for year in years:
+        if sum(counts.get(value, 0) for value in range(year, year + window + 1)) >= 2:
+            return year
+    return years[0] if years else None
+
+
 def read_cache(path: str | Path) -> dict[str, dict[str, Any]]:
     """Read valid shared or legacy region metric cache rows."""
     source = Path(path)
@@ -64,8 +91,13 @@ def read_cache(path: str | Path) -> dict[str, dict[str, Any]]:
         payload = json.loads(source.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}
-    if not isinstance(payload, Mapping) or payload.get("schema") not in {SCHEMA, LEGACY_SCHEMA}:
+    if not isinstance(payload, Mapping) or payload.get("schema") not in {
+        SCHEMA,
+        LEGACY_SCHEMA,
+        REGION_SCHEMA,
+    }:
         return {}
+    schema = payload.get("schema")
     rows = payload.get("authors")
     if not isinstance(rows, Mapping):
         return {}
@@ -80,11 +112,23 @@ def read_cache(path: str | Path) -> dict[str, dict[str, Any]]:
         fetched = row.get("fetched_at")
         if not isinstance(fetched, str) or not _valid_date(fetched):
             continue
-        cache[author_id] = {
+        normalized = {
             "h_index": _metric(row.get("h_index")),
             "cited_by_count": _metric(row.get("cited_by_count")),
             "fetched_at": fetched,
         }
+        career_fetched = row.get("career_fetched_at") if schema == REGION_SCHEMA else None
+        counts = row.get("works_by_year")
+        if isinstance(career_fetched, str) and _valid_date(career_fetched):
+            normalized["career_fetched_at"] = career_fetched
+            normalized["first_pub_year"] = _metric(row.get("first_pub_year"))
+            if isinstance(counts, Mapping):
+                normalized["works_by_year"] = {
+                    str(year): count
+                    for year, count in counts.items()
+                    if str(year).isdigit() and _metric(count) is not None
+                }
+        cache[author_id] = normalized
     return cache
 
 
@@ -173,6 +217,7 @@ def fetch_author_metrics(
                 stats = item.get("summary_stats")
                 stats = stats if isinstance(stats, Mapping) else {}
                 cache[author_id] = {
+                    **cache.get(author_id, {}),
                     "h_index": _metric(stats.get("h_index")),
                     "cited_by_count": _metric(item.get("cited_by_count")),
                     "fetched_at": stamp,

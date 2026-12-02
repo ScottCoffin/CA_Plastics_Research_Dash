@@ -58,6 +58,20 @@ def test_renderer_has_a_table_alternative_and_sets_text_only() -> None:
     assert "aria-sort" in source
 
 
+def test_share_heatmap_and_pair_definitions_are_present() -> None:
+    source = RENDERER.read_text(encoding="utf-8")
+    styles = STYLES.read_text(encoding="utf-8")
+    assert "tp-share-table" in source and "tp-partial" in source
+    assert "Share of the year's works" in source
+    assert "data-atlas-tip" in source
+    assert "independent; 1 means no association" in source
+    assert "from -1 to 1" in source
+    for token in ("--pv-wash", "--pv-mint", "--pv-slate-2", "--pv-slate"):
+        assert token in styles
+    assert ".tp-pair-table { width: 100%" in styles
+    assert "text-align: right; white-space: nowrap" in styles
+
+
 def test_rising_flag_and_accuracy_are_text_not_colour_only() -> None:
     source = RENDERER.read_text(encoding="utf-8")
     assert "Flagged as rising" in source and "Not flagged as rising" in source

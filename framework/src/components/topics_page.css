@@ -113,6 +113,52 @@
 .tp-table tbody tr:hover { background: var(--pv-wash); }
 .tp-table .tp-muted { color: var(--pv-ink-2); }
 
+.tp-share-scroll { width: 100%; }
+.tp-share-table { min-width: 760px; max-width: none; }
+.tp-share-table th[scope="row"] { min-width: 12rem; }
+.tp-share-table td {
+  min-width: 4.25rem;
+  background-color: var(--tp-share-fill, var(--pv-ground));
+  color: var(--tp-share-ink, var(--pv-ink));
+  text-align: center;
+  white-space: nowrap;
+}
+.tp-share-table td.tp-partial {
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 6px,
+    color-mix(in srgb, var(--pv-ink) 16%, transparent) 6px 8px
+  );
+}
+.tp-share-1 { --tp-share-fill: var(--pv-wash); --tp-share-ink: var(--pv-ink); }
+.tp-share-2 { --tp-share-fill: var(--pv-mint); --tp-share-ink: var(--pv-ink); }
+.tp-share-3 { --tp-share-fill: var(--pv-slate-2); --tp-share-ink: var(--pv-ink); }
+.tp-share-4 { --tp-share-fill: var(--pv-slate); --tp-share-ink: var(--pv-paper); }
+.tp-share-empty { --tp-share-fill: var(--pv-ground); --tp-share-ink: var(--pv-ink-2); }
+
+.tp-heat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 12px;
+  color: var(--pv-ink-2);
+  font-size: 13px;
+}
+.tp-heat-swatch {
+  width: 18px;
+  height: 14px;
+  border: 1px solid var(--pv-line);
+  background-color: var(--tp-share-fill);
+}
+.tp-heat-legend__low { margin-left: 6px; }
+
+.tp-pairs .tp-scroll { max-width: none; }
+#observablehq-main .tp-pairs .tp-pair-table { width: 100%; min-width: 58rem; max-width: none; }
+.tp-pair-table .tp-pair-name { min-width: 20rem; white-space: nowrap; }
+.tp-pair-table .tp-number { text-align: right; white-space: nowrap; }
+.tp-pair-definitions { max-width: none; }
+
 .tp-sort {
   padding: 0;
   border: 0;
@@ -136,6 +182,8 @@
   .tp-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .tp-panel { padding: 14px; }
   .tp-table { min-width: 680px; }
+  .tp-share-table { min-width: 760px; }
+  .tp-pair-table { min-width: 58rem; }
   .tp-table caption { position: sticky; left: 0; }
 }
 

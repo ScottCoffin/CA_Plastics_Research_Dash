@@ -4,6 +4,7 @@
 // by the page) sit beside a table with the same numbers.
 
 import "./shared/topics.js";
+import {initTooltips} from "./shared/tooltip.js";
 
 // Display names: the shared topic labels (Occurrence & monitoring, ...) when the payload carries only the id.
 export function displayLabel(id, fallback) {
@@ -36,6 +37,12 @@ function el(tag, attrs = {}, text = "") {
 
 function share(value) {
   return typeof value === "number" ? `${(value * 100).toFixed(1)}%` : "not available";
+}
+
+function shareRampClass(value) {
+  if (typeof value !== "number" || !Number.isFinite(value)) return "tp-share-empty";
+  const band = Math.min(3, Math.floor(Math.max(0, Math.min(1, value)) * 4));
+  return `tp-share-${band + 1}`;
 }
 
 function number(value, digits = 2) {
@@ -129,13 +136,25 @@ function renderShareTable(root, series) {
   const section = el("section", {class: "tp-block", "aria-labelledby": "topics-table"});
   section.append(el("h2", {id: "topics-table"}, "Table: share by year"));
   section.append(el("p", {}, "The same figures as the charts, as a table. Share is blank where the year has no plastic-related works."));
+  const legend = el("div", {class: "tp-heat-legend", "aria-label": "Share of the year's works, low to high"});
+  legend.append(el("span", {}, "Share of the year's works"));
+  legend.append(el("span", {class: "tp-heat-legend__low"}, "Low"));
+  for (let band = 1; band <= 4; band += 1) {
+    legend.append(el("span", {class: `tp-heat-swatch tp-share-${band}`, "aria-hidden": "true"}));
+  }
+  legend.append(el("span", {class: "tp-heat-legend__high"}, "High"));
+  legend.append(el("span", {class: "tp-muted"}, "Hatched cells are partial years."));
+  section.append(legend);
   const years = (series.plastic_related_by_year || []).map((row) => row.year);
   const yearSet = new Set();
   for (const tag of series.tags) for (const row of tag.by_year || []) yearSet.add(row.year);
   const allYears = [...yearSet].sort((a, b) => a - b);
-  const partial = new Set(series.tags.flatMap((tag) => (tag.by_year || []).filter((row) => row.partial).map((row) => row.year)));
-  const wrap = el("div", {class: "tp-scroll", tabindex: "0", role: "region", "aria-label": "Share by year table"});
-  const table = el("table", {class: "tp-table"});
+  const partial = new Set([
+    ...(series.plastic_related_by_year || []).filter((row) => row.partial).map((row) => row.year),
+    ...series.tags.flatMap((tag) => (tag.by_year || []).filter((row) => row.partial).map((row) => row.year)),
+  ]);
+  const wrap = el("div", {class: "tp-scroll tp-share-scroll", tabindex: "0", role: "region", "aria-label": "Share by year table"});
+  const table = el("table", {class: "tp-table tp-share-table"});
   table.append(el("caption", {}, "Share of plastic-related California works by topic and year"));
   const head = el("tr");
   head.append(el("th", {scope: "col"}, "Topic"));
@@ -148,7 +167,12 @@ function renderShareTable(root, series) {
     const row = el("tr");
     row.append(el("th", {scope: "row"}, tag.label));
     const byYear = new Map((tag.by_year || []).map((r) => [r.year, r]));
-    for (const year of allYears) row.append(el("td", {}, share(byYear.get(year)?.share)));
+    for (const year of allYears) {
+      const yearRow = byYear.get(year);
+      const className = [shareRampClass(yearRow?.share), partial.has(year) ? "tp-partial" : ""]
+        .filter(Boolean).join(" ");
+      row.append(el("td", {class: className}, share(yearRow?.share)));
+    }
     body.append(row);
   }
   table.append(body);
@@ -203,27 +227,36 @@ export function sortPairs(pairs, key, direction) {
 }
 
 function renderPairs(root, series) {
-  const section = el("section", {class: "tp-block", "aria-labelledby": "topics-pairs"});
+  const section = el("section", {class: "tp-block tp-pairs", "aria-labelledby": "topics-pairs"});
   section.append(el("h2", {id: "topics-pairs"}, "Topics that appear together"));
   const co = series.cooccurrence;
   section.append(el("p", {}, `Counts of works carrying both topics, in complete years (${co.window_years.from ?? "earliest"} to ${co.window_years.to}). Pairs with fewer than ${co.min_pair_n} shared works are shown greyed, labelled "insufficient data".`));
+  const metricDefinitions = [
+    ["Jaccard", "Share of works with either topic that have both."],
+    ["Lift", "How many times more often the pair occurs than if the topics were independent; 1 means no association."],
+    ["Phi", "Correlation between the two topics' presence, from -1 to 1."],
+  ];
+  section.append(el("p", {class: "tp-pair-definitions"}, metricDefinitions
+    .map(([name, definition]) => `${name}: ${definition}`).join(" ")));
   const columns = [
     ["label", "Pair"],
     ["n_ab", "Works with both"],
-    ["jaccard", "Jaccard"],
-    ["lift", "Lift"],
-    ["phi", "Phi"],
+    ["jaccard", "Jaccard", metricDefinitions[0][1]],
+    ["lift", "Lift", metricDefinitions[1][1]],
+    ["phi", "Phi", metricDefinitions[2][1]],
     ["status", "Status"],
   ];
   const wrap = el("div", {class: "tp-scroll", tabindex: "0", role: "region", "aria-label": "Topic co-occurrence table"});
-  const table = el("table", {class: "tp-table tp-sortable"});
+  const table = el("table", {class: "tp-table tp-sortable tp-pair-table"});
   table.append(el("caption", {}, "Topic pairs in complete years, all label sources"));
   const head = el("tr");
   const state = {key: "n_ab", direction: "desc"};
   const headers = {};
-  for (const [key, name] of columns) {
+  for (const [key, name, tip] of columns) {
     const th = el("th", {scope: "col", "data-key": key});
-    const button = el("button", {type: "button", class: "tp-sort"}, name);
+    const buttonAttrs = {type: "button", class: "tp-sort"};
+    if (tip) buttonAttrs["data-atlas-tip"] = tip;
+    const button = el("button", buttonAttrs, name);
     th.append(button);
     headers[key] = th;
     head.append(th);
@@ -250,11 +283,11 @@ function renderPairs(root, series) {
     for (const pair of sortPairs(pairs, state.key, state.direction)) {
       const insufficient = pair.status !== "sufficient";
       const row = el("tr", {class: insufficient ? "tp-muted" : ""});
-      row.append(el("th", {scope: "row"}, pair.label));
-      row.append(el("td", {}, String(pair.n_ab)));
-      row.append(el("td", {}, number(pair.jaccard)));
-      row.append(el("td", {}, number(pair.lift)));
-      row.append(el("td", {}, number(pair.phi)));
+      row.append(el("th", {scope: "row", class: "tp-pair-name"}, pair.label));
+      row.append(el("td", {class: "tp-number"}, String(pair.n_ab)));
+      row.append(el("td", {class: "tp-number"}, number(pair.jaccard)));
+      row.append(el("td", {class: "tp-number"}, number(pair.lift)));
+      row.append(el("td", {class: "tp-number"}, number(pair.phi)));
       row.append(el("td", {}, pairStatusText(pair.status)));
       body.append(row);
     }
@@ -303,6 +336,7 @@ export function renderTopics(root, rawSeries, bursts, {Plot = null} = {}) {
   renderTopicList(root, series, bursts);
   renderPairs(root, series);
   renderLens(root, series);
+  initTooltips(root);
   return root;
 }
 

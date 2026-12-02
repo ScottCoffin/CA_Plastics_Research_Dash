@@ -49,6 +49,7 @@ from typing import Any
 
 import pyarrow.parquet as pq
 
+from atlas.build import expert_metrics
 from atlas.build.export_site import _redact_contacts
 from atlas.build.global_graphs import (
     _abstract_text,
@@ -917,6 +918,11 @@ def _index_authors(
             if isinstance(value, int) and not isinstance(value, bool)
         )
         metrics = author_metrics.get(aid, {})
+        career_year = metrics.get("first_pub_year")
+        if not isinstance(career_year, int) or isinstance(career_year, bool):
+            career_year = None
+        h_index = metrics.get("h_index")
+        current_year = datetime.now(UTC).year
         authors.append(
             {
                 "author_id": aid,
@@ -925,14 +931,18 @@ def _index_authors(
                 "cited_by_count": metrics.get("cited_by_count"),
                 "current_in_ca": None,
                 "domain_tags": [],
-                "early_career": None,
-                "first_pub_year": first,
+                "early_career": (
+                    current_year - career_year <= expert_metrics.EARLY_CAREER_YEARS
+                    if career_year is not None
+                    else None
+                ),
+                "first_pub_year": career_year,
                 "first_year": first,
-                "h_index": metrics.get("h_index"),
+                "h_index": h_index,
                 "institution_ids": sorted(inst_ids.get(aid, set())),
                 "last_ca_year": None,
                 "last_year": max(ys) if ys else None,
-                "m_quotient": None,
+                "m_quotient": expert_metrics.m_quotient(h_index, career_year, current_year),
                 "name": names.get(aid, ""),
                 "orcid": orcid.get(aid),
                 "plastic_basis": None,
@@ -957,7 +967,10 @@ def _read_region_author_metrics(path: str | Path) -> dict[str, dict[str, Any]]:
         payload = json.loads(source.read_text(encoding="utf-8"))
     except (OSError, UnicodeDecodeError, json.JSONDecodeError):
         return {}
-    if not isinstance(payload, Mapping) or payload.get("schema") != "region-author-metrics-v1":
+    if not isinstance(payload, Mapping) or payload.get("schema") not in {
+        "region-author-metrics-v1",
+        "region-author-metrics-v2",
+    }:
         return {}
     authors = payload.get("authors")
     if not isinstance(authors, Mapping):
@@ -973,6 +986,18 @@ def _read_region_author_metrics(path: str | Path) -> dict[str, dict[str, Any]]:
                 ("cited_by_count", row.get("cited_by_count")),
             )
         }
+        career_year = (
+            row.get("first_pub_year")
+            if payload.get("schema") == "region-author-metrics-v2"
+            else None
+        )
+        career_date = row.get("career_fetched_at")
+        if (
+            isinstance(career_year, int)
+            and not isinstance(career_year, bool)
+            and isinstance(career_date, str)
+        ):
+            valid[author_id]["first_pub_year"] = career_year
     return valid
 
 

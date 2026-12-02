@@ -17,19 +17,29 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.ingest.author_metrics import (  # noqa: E402
     AUTHOR_ID,
+    REGION_SCHEMA,
     Stop,
+    _request_json,  # noqa: E402
     fetch_author_metrics,
     read_cache,
+    robust_first_year,
+    works_by_year,
     write_cache,
 )
-from atlas.ingest.author_metrics import LEGACY_SCHEMA as SCHEMA  # noqa: E402
-from atlas.ingest.openalex import load_openalex_key  # noqa: E402
+from atlas.ingest.openalex import (  # noqa: E402
+    OPENALEX_BASE,
+    OpenAlexRateLimitError,
+    load_openalex_key,
+)
+from atlas.query import load_query_config, type_filters  # noqa: E402
 from atlas.regions.atlas import atlas_regions  # noqa: E402
 from atlas.util.budget import daily_logged_usage, resolve_openalex_budget  # noqa: E402
-from atlas.util.cost import ApiCostLogger  # noqa: E402
+from atlas.util.cost import ApiCostLogger, OpenAlexUsageMetadataError  # noqa: E402
 
 OUTPUT = Path("data/interim/region_author_metrics.json")
 USAGE_LOG = Path("data/logs/api_usage.jsonl")
+CAREER_MAX_AGE_DAYS = 180
+SCHEMA = REGION_SCHEMA
 
 
 def region_author_ids(regions: list[str] | None = None) -> list[str]:
@@ -55,6 +65,91 @@ def region_author_ids(regions: list[str] | None = None) -> list[str]:
 fetch_region_metrics = fetch_author_metrics
 
 
+def _career_stale(row: dict, cutoff: date) -> bool:
+    if not row.get("first_pub_year"):
+        return True
+    fetched = row.get("career_fetched_at")
+    try:
+        return not isinstance(fetched, str) or date.fromisoformat(fetched) < cutoff
+    except ValueError:
+        return True
+
+
+def career_url(author_id: str, config: dict) -> str:
+    """Build the same whole-record publication-year grouping request as California."""
+    import urllib.parse
+
+    filters = [f"authorships.author.id:{author_id}", *type_filters(config)]
+    params = {"filter": ",".join(filters), "group_by": "publication_year"}
+    return f"{OPENALEX_BASE}/works?{urllib.parse.urlencode(params)}"
+
+
+def fetch_region_career_metrics(
+    author_ids: list[str],
+    cache: dict[str, dict],
+    *,
+    config: dict,
+    request_json=_request_json,
+    logger=None,
+    budget=None,
+    prior_cost: Decimal = Decimal(0),
+    prior_credits: Decimal = Decimal(0),
+    max_credits: Decimal | None = None,
+    fetched_at: str | None = None,
+    save=None,
+) -> tuple[dict[str, dict], Decimal]:
+    """Fetch stale career starts one author at a time, preserving progress on a stop."""
+    stamp = fetched_at or datetime.now(UTC).date().isoformat()
+    cutoff = date.fromisoformat(stamp) - timedelta(days=CAREER_MAX_AGE_DAYS)
+    pending = sorted(
+        author_id
+        for author_id in set(author_ids)
+        if author_id not in cache or _career_stale(cache[author_id], cutoff)
+    )
+    if not pending:
+        return cache, Decimal(0)
+    if logger is None or budget is None:
+        raise ValueError("career fetch requires a cost logger and an OpenAlex budget")
+
+    spent_cost = Decimal(0)
+    spent_credits = Decimal(0)
+    for position, author_id in enumerate(pending, 1):
+        if max_credits is not None and spent_credits + 1 > max_credits:
+            raise Stop("--max-credits limit reached before next career request")
+        error = budget.reserve_error(
+            cost_usd=prior_cost + spent_cost,
+            credits=prior_credits + spent_credits,
+        )
+        if error:
+            raise Stop(error)
+        before = len(logger.request_metrics)
+        try:
+            body = request_json(career_url(author_id, config), logger=logger)
+        except OpenAlexRateLimitError as exc:
+            raise Stop(f"rate limited ({exc})") from exc
+        except OpenAlexUsageMetadataError as exc:
+            raise Stop(f"OpenAlex request failed ({exc})") from exc
+        for record in logger.request_metrics[before:]:
+            credits = Decimal(str(record.get("credits") or 10))
+            spent_credits += credits
+            spent_cost += credits * budget.cost_per_credit_usd
+        counts = works_by_year(body if isinstance(body, dict) else {})
+        cache[author_id] = {
+            "h_index": None,
+            "cited_by_count": None,
+            "fetched_at": stamp,
+            **cache.get(author_id, {}),
+            "first_pub_year": robust_first_year(counts),
+            "works_by_year": {str(year): count for year, count in sorted(counts.items())},
+            "career_fetched_at": stamp,
+        }
+        if save is not None and position % 100 == 0:
+            save(cache, stamp)
+    if save is not None:
+        save(cache, stamp)
+    return cache, spent_credits
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUTPUT)
@@ -62,6 +157,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--region", action="append", help="region slug; repeat to select several")
     parser.add_argument("--offline", action="store_true", help="use the cache without requests")
     parser.add_argument("--max-credits", type=Decimal, help="maximum OpenAlex credits for this run")
+    parser.add_argument("--career", action="store_true", help="refresh robust career start years")
+    parser.add_argument("--config", type=Path, default=Path("config/queries.yml"))
     args = parser.parse_args(argv)
     if args.max_credits is not None and args.max_credits < 0:
         parser.error("--max-credits must be non-negative")
@@ -74,11 +171,41 @@ def main(argv: list[str] | None = None) -> int:
     stamp = datetime.now(UTC).date().isoformat()
 
     def save(rows, fetched):
-        write_cache(args.output, rows, fetched, schema=SCHEMA)
+        write_cache(args.output, rows, fetched, schema=REGION_SCHEMA)
 
     if args.offline:
-        write_cache(args.output, cache, stamp, schema=SCHEMA)
+        write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics offline: {len(cache)} cached authors; {len(ids)} requested")
+        return 0
+
+    if args.career:
+        load_openalex_key()
+        budget = resolve_openalex_budget()
+        prior_cost, prior_credits = daily_logged_usage(
+            args.usage_log, cost_per_credit_usd=budget.cost_per_credit_usd
+        )
+        started = datetime.now(UTC).isoformat(timespec="seconds")
+        config = load_query_config(args.config)
+        spent = Decimal(0)
+        status = "complete"
+        with ApiCostLogger(f"region-author-career-{started}", args.usage_log) as logger:
+            try:
+                cache, spent = fetch_region_career_metrics(
+                    ids,
+                    cache,
+                    config=config,
+                    logger=logger,
+                    budget=budget,
+                    prior_cost=prior_cost,
+                    prior_credits=prior_credits,
+                    max_credits=args.max_credits,
+                    fetched_at=stamp,
+                    save=save,
+                )
+            except Stop as exc:
+                status = f"deferred ({exc})"
+                save(cache, stamp)
+        print(f"region author metrics {status}: {len(cache)} cached authors; {spent} credits")
         return 0
 
     pending = [
@@ -88,7 +215,7 @@ def main(argv: list[str] | None = None) -> int:
         or date.fromisoformat(cache[author_id]["fetched_at"]) < date.today() - timedelta(days=30)
     ]
     if not pending:
-        write_cache(args.output, cache, stamp, schema=SCHEMA)
+        write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics complete: {len(cache)} cached authors; no refresh needed")
         return 0
     load_openalex_key()

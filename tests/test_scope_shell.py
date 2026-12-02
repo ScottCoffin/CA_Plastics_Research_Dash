@@ -58,12 +58,17 @@ assert.deepEqual(mod.matchScopes(all, "cote").map((r) => r.slug), ["cote-d-ivoir
 assert.deepEqual(mod.matchScopes(all, "ca").map((r) => r.slug), ["california"]);
 assert.equal(mod.matchScopes(all, "").length, 4);
 assert.equal(mod.matchScopes(all, "zzz").length, 0);
-assert.equal(mod.scopeHref("norway", "authors", "."), "./norway/authors");
-assert.equal(mod.scopeHref("norway", "topics", ".."), "../norway/evidence");
-assert.equal(mod.scopeHref("norway", "about", "."), "./norway/");
+const root = new URL("https://plastiverse.live/");
+assert.equal(mod.scopeHref("norway", "authors", root), "https://plastiverse.live/norway/authors");
+assert.equal(mod.scopeHref("norway", "topics", root), "https://plastiverse.live/norway/evidence");
+assert.equal(mod.scopeHref("norway", "about", root), "https://plastiverse.live/norway/");
 
-const crumbs = mod.crumbsHtml(kenya, "..");
-assert.ok(crumbs.includes('href="../explore">World</a>') && crumbs.includes('aria-current="page">Kenya'));
+const crumbs = mod.crumbsHtml(kenya, root);
+assert.ok(crumbs.includes('href="https://plastiverse.live/explore">World</a>'));
+assert.ok(crumbs.includes('href="https://plastiverse.live/explore#scope=cont:Africa">Africa</a>'));
+assert.ok(crumbs.includes('aria-current="page">Kenya'));
+const northAmerica = mod.crumbsHtml(ca, root);
+assert.ok(northAmerica.includes("#scope=cont:North%20America"));
 console.log("scope shell ok");
 """
 

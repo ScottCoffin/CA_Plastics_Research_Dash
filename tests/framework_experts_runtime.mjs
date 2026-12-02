@@ -69,6 +69,10 @@ assert.deepEqual(byId.get("A100").types, ["university"]);
 // Default sort: plastics citations descending, nulls last, ties broken by CA works (A100 has 2).
 assert.deepEqual(run({}), ["A100", "A300", "A400", "A200"]);
 assert.deepEqual(run({sort: "h_index"}), ["A200", "A100", "A300", "A400"]);
+assert.deepEqual([
+  {author_id: "A1", name: "Known", m_quotient: 0.5},
+  {author_id: "A2", name: "Unknown", m_quotient: null}
+].sort(expertComparator("m_quotient")).map((author) => author.author_id), ["A1", "A2"]);
 
 // Search: substring fallback, exact id, trimming and case, ranked ids.
 assert.deepEqual(run({search: "rochman"}), ["A100"]);

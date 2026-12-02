@@ -5,6 +5,8 @@
 - Workers' focused tests passed while the full gate failed twice: a fixture raw page without `fetched_utc` crashed the new parser, and the copied `site/assets/region-data/region_registry.js` went stale after a routes change (rerun `scripts/build_region_profiles.py`). Gate every worker checkpoint with the full suite before pushing.
 - `global_dryrun.py` passed every test with a fake runner but its real `subprocess.run` got `check` twice, so the hosted run died in seconds. Every injectable runner needs one test through the real default.
 - A worker-written `framework/preview/src/[scope]/evidence.md` held cp1252 `·` bytes beside UTF-8 text: local Windows ruff passed, hosted ruff `format --check` failed with "stream did not contain valid UTF-8". Check new worker files decode as UTF-8 before committing, and never re-decode a mixed file wholesale (it mangles the valid UTF-8): replace only the stray bytes.
+- A bash heredoc that wrote four worker briefs failed to parse (quote inside), and the chained launch line still ran with no brief files. Write briefs with the Write tool and launch workers in a separate call after checking the files exist.
+- `build_region_batch.py` output is one consistent set: reverting "timestamp-only" files after it (institutions.json) made `build_region_export.py --check` report stale. Keep the batch's files as written, or rerun the batch.
 - Security reviews of delete paths converge slowly (Sol found 8, then 9, then 6 items). Fix every High, document accepted residuals in the verification doc, and add cheap guards (plan age, manifest recheck) rather than distributed locks.
 
 ## 2026-12-02 -- Front-end worker code needs a mounted-UI check, not only model tests

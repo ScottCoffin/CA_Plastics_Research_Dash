@@ -64,7 +64,9 @@ def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
         page = page_path.read_text(encoding="utf-8")
         ids = re.findall(r'<dt id="([^"]+)">', page)
         links = re.findall(r'<a class="glossary-term-link" href="#([^"]+)">', page)
-        internal_links = re.findall(r'<a\b[^>]*href="#([^"]+)"', page)
+        definition_list = re.search(r'<dl class="glossary">.*?</dl>', page, re.DOTALL)
+        assert definition_list, scope
+        internal_links = re.findall(r'<a\b[^>]*href="#([^"]+)"', definition_list.group(0))
         author = re.search(r'<dt id="author">.*?</dt>\s*<dd>(.*?)</dd>', page, re.DOTALL)
 
         assert "components/glossary.css" in page, scope
@@ -74,6 +76,18 @@ def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
         assert author and "A person listed on one or more works in the corpus" in author.group(1), (
             scope
         )
+
+        if scope == "Global":
+            frontmatter = page.split("---", 2)[1]
+            for setting in ("sidebar", "header", "footer", "toc", "pager"):
+                assert f"{setting}: false" in frontmatter
+            assert "title: Glossary · Plastiverse Live" in frontmatter
+            assert '<div class="gx gx-reference">' in page
+            assert '<header class="top">' in page
+            assert '<footer class="foot" id="updates">' in page
+            assert '<article class="global-reference">' in page
+            assert "atlas-header" not in page
+            assert "atlas-page-head" not in page
 
         context_paths = list(page_path.parent.glob("*.md"))
         for context_path in context_paths:
@@ -88,6 +102,7 @@ def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
         assert f".atlas-skip-link{state}" in styles
     assert ".glossary dt:target" in styles
     assert "var(--pv-ground)" in styles
+    assert "scroll-margin-top: 5rem" in styles
     assert "grid-template-columns: minmax(12rem, 0.34fr) minmax(0, 1fr)" in styles
     assert "grid-template-columns: minmax(0, 1fr)" in styles
     assert "var(--atlas-radius-control)" not in styles

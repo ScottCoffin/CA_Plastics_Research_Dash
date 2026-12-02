@@ -67,16 +67,17 @@ export function scopeTabs(entry, view) {
 }
 
 // Where the switcher sends the reader: the same view in the other scope when it has one, else its Overview.
-export function scopeHref(slug, view, root = ".") {
+export function scopeHref(slug, view, root = siteRoot()) {
   const file = VIEW_TABS.find(([, , id]) => id === (VIEW_PARENT[view] || view))?.[1] || "";
-  return `${root}/${slug}/${file}`;
+  return new URL(`${slug}/${file}`, root).href;
 }
 
-export function crumbsHtml(entry, root = ".") {
+export function crumbsHtml(entry, root = siteRoot()) {
   if (entry.slug === "world") return `<li><span aria-current="page">${escapeHtml(entry.name)}</span></li>`;
+  const explore = new URL("explore", root).href;
   const continent = entry.continent && entry.continent !== "Other" && entry.continent !== entry.name
-    ? `<li><a href="${root}/explore">${escapeHtml(entry.continent)}</a></li>` : "";
-  return `<li><a href="${root}/explore">World</a></li>${continent}<li><span aria-current="page">${escapeHtml(entry.name)}</span></li>`;
+    ? `<li><a href="${explore}#scope=cont:${encodeURIComponent(entry.continent)}">${escapeHtml(entry.continent)}</a></li>` : "";
+  return `<li><a href="${explore}">World</a></li>${continent}<li><span aria-current="page">${escapeHtml(entry.name)}</span></li>`;
 }
 
 function tabsHtml(tabs, entry, view) {
@@ -135,7 +136,7 @@ function mountCombo(root, regions, current, view, base) {
     input.setAttribute("aria-activedescendant", opts[n].id);
     opts[n].scrollIntoView({block: "nearest"});
   };
-  const go = (slug) => { window.location.assign(new URL(scopeHref(slug, view, "."), base).href); };
+  const go = (slug) => { window.location.assign(scopeHref(slug, view, base)); };
   input.addEventListener("focus", () => { input.select(); open(""); });
   input.addEventListener("click", () => { if (list.hidden) open(""); });
   input.addEventListener("input", () => { build(input.value); list.hidden = false; input.setAttribute("aria-expanded", "true"); });
@@ -179,7 +180,7 @@ export async function mountScopeShell(el, slug = regionSlug()) {
   }
   const entry = regions.find((r) => r.slug === slug) || {slug, name: slug, continent: "Other", works: null};
   el.innerHTML = shellHtml(entry.name);
-  el.querySelector('[data-ss="crumbs"]').innerHTML = crumbsHtml(entry, ".");
+  el.querySelector('[data-ss="crumbs"]').innerHTML = crumbsHtml(entry, base);
   const tabs = scopeTabs(entry, view);
   el.querySelector('[data-ss="tabs"]').innerHTML = tabsHtml(tabs, entry, view);
   el.querySelector('[data-ss="evidence-views"]').innerHTML = tabs.length
