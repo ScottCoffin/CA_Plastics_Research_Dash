@@ -1,4 +1,4 @@
-# Handoff — 2026-12-02 (night) — GLOBAL-WORDING live; H80 answered (keep live design); EM-SCOPE-RETAIN + EM-SCOPE-2 live; cloud refresh slice 1 measured
+# Handoff — 2026-12-02 (late night) — owner fixes live (topics, breadcrumbs, glossary, region career metrics); GLOBAL-WORDING live; EM-SCOPE-RETAIN + EM-SCOPE-2 live
 
 ## Done this session (pushed; hosted CI and deploy green)
 
@@ -8,6 +8,7 @@
 - EM-SCOPE-3 phase 3 slices 1-2 (46531da9f + fixes 34f29f754, 7d56ed77b, 739e16878): plan `docs/EM_SCOPE_3_PHASE3_PLAN.md`; `build_scope_overviews.py` (World + 6 continents from partition rows, 13 s); local `[scope]` preview (`framework/preview/`, `build_scope_preview.py`, `check_scope_preview.py`) on China, Kenya, Grenada, Africa, World. Production: kind-aware overview copy and the works-per-year chart label fix (live China now shows 5,807, not ",807").
 
 - Owner H80 (ADR-GLOBAL-SITE-2026-12-02): keep the live country design (e.g. /brazil/); "We are global now." GLOBAL-WORDING (e6ddb3233, a49474ff0): landing map countries link to region pages (222, live click verified to /brazil/); no "live / in preparation / California first" text on the landing page, Regions menus, Explore or region pages. FUND-GLOBAL plan `docs/FUNDING_GLOBAL_PLAN.md` (lower priority).
+- Owner fixes batch (Codex Luna x4 parallel + lead): Evidence Topic facet top 3 + Show more; scope breadcrumbs link to /explore and /explore#scope=cont:<name> (were /<region>/explore 404s); Topics share-by-year heatmap, Jaccard/Lift/Phi notes, full-width pair table; global Glossary shell; `fetch_region_author_metrics.py --career` (cache v2) + region m_quotient/early_career + m-quotient sort on every region. Norway fetched (1,458 credits) and rebuilt: 389 of 1,458 early career. Other regions: REGION-CAREER.
 
 ## State of the repo
 
@@ -17,7 +18,7 @@
 
 ## Next tasks (suggested order)
 
-1. EM-SCOPE-3 slice 3 country route parity reproducing the live design. Owner-triggered: "test send OK" -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flags, deploy, live check, Buttondown note.
+1. REGION-CAREER (other regions' career years), then EM-SCOPE-3 slice 3 country route parity reproducing the live design. Owner-triggered: "test send OK" -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flags, deploy, live check, Buttondown note.
 2. GLOBAL-CLOUD-REFRESH slice 2 shadow delta (3 Codex Luna workers per the S2 plan, Sol review), hosted runs: identical replay, weekly delta, cold recovery.
 3. EM-SCOPE-3 slice 4 (aggregate view payloads: World Evidence/Authors need shards) can start before H80 since it adds no routes.
 
