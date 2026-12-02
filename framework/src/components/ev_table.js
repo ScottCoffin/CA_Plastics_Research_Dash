@@ -386,7 +386,7 @@ export function mountWorksTable(
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
     syncNewChip();
-    if (detail && items.some((row) => !detail.get(row.work_id) && !detail.isMissing(row.work_id))) {
+    if (detail && items.some((row) => !detail.hasShardRow(row.work_id) && !detail.isMissing(row.work_id))) {
       detail.need(items.map((row) => row.work_id)).then(() => {
         if (version === renderVersion) render();
       }).catch(() => {

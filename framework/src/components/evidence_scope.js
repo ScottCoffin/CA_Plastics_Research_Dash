@@ -1,8 +1,8 @@
 const CORE_SCHEMA = "evidence-core-v1";
 const DETAIL_SCHEMA = "evidence-detail-v1";
 const DEFAULT_PAGE_SIZE = 100;
-// The bundle's title list, loaded only when someone searches titles.
-export const TITLES_PATH = "bundle/works_index.json";
+// The core's immutable bundle folder: bit-sets and titles from the same build as the core.
+export const bundlePath = (version) => `views/evidence_bundle/${version}/`;
 
 async function fetchJson(url) {
   const response = await fetch(url);
@@ -10,15 +10,17 @@ async function fetchJson(url) {
   return response.json();
 }
 
+// Titles in bit-set order: evidence-titles-v1 ({titles}) from the core's bundle folder, or a
+// works_index.json ({work_ids, titles}), whose order is then checked against expectedWorkIds.
 export async function loadEvidenceTitles(url, expectedWorkIds) {
   const payload = await fetchJson(url);
-  if (!payload || !Array.isArray(payload.work_ids) || !Array.isArray(payload.titles)) {
-    throw new Error("invalid works_index.json payload");
+  if (!payload || !Array.isArray(payload.titles)) throw new Error("invalid titles payload");
+  if (expectedWorkIds && payload.titles.length !== expectedWorkIds.length) {
+    throw new Error("title count does not match the evidence bundle");
   }
-  if (payload.work_ids.length !== payload.titles.length) throw new Error("works_index.json title count does not match work ids");
-  if (expectedWorkIds && (payload.work_ids.length !== expectedWorkIds.length
-    || payload.work_ids.some((id, index) => id !== expectedWorkIds[index]))) {
-    throw new Error("works_index.json order does not match the evidence bundle");
+  if (Array.isArray(payload.work_ids) && expectedWorkIds
+    && payload.work_ids.some((id, index) => id !== expectedWorkIds[index])) {
+    throw new Error("title order does not match the evidence bundle");
   }
   return payload.titles;
 }
@@ -97,12 +99,18 @@ export async function loadEvidenceCore(url) {
   // generation changes whenever any detail shard changes; shard URLs carry it so a browser never mixes a
   // cached shard from an older build with a newer core.
   const generation = typeof core.generation === "string" ? core.generation : "";
-  const bundleVersion = typeof core.bundleVersion === "string" ? core.bundleVersion : "";
+  if (typeof core.bundleVersion !== "string" || !/^[0-9a-f]{16}$/.test(core.bundleVersion)) {
+    throw new Error("invalid evidence core bundleVersion");
+  }
+  const bundleVersion = core.bundleVersion;
   return {workIds: ids.slice(), years: years.slice(), rows, rankOf, pageCount, pageSize, generation, bundleVersion};
 }
 
 export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, pageSize = DEFAULT_PAGE_SIZE} = {}) {
+  // details: rows from shards (they carry author_ids); full: rows from works_detail.json, used only
+  // where no shard row is loaded yet, so a full load never stops visible rows fetching their shard.
   const details = new Map();
+  const full = new Map();
   // Byline name -> author_id from the shards' author_ids, filled as shards arrive (the table's link map).
   const authorIds = new Map();
   const missing = new Set();
@@ -144,21 +152,23 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
       let absent = (ids || []).filter((id) => rankOf && rankOf.has(id) && !details.has(id));
       if (absent.length && loadAllUrl) {
         await this.loadAll().catch(() => null);
-        absent = absent.filter((id) => !details.has(id));
+        absent = absent.filter((id) => !details.has(id) && !full.has(id));
       }
       for (const id of absent) missing.add(id);
-      return ids.map((id) => details.get(id)).filter(Boolean);
+      return ids.map((id) => details.get(id) || full.get(id)).filter(Boolean);
     },
-    get(id) { return details.get(id); },
+    get(id) { return details.get(id) || full.get(id); },
     authorIds,
     isMissing(id) { return missing.has(id); },
+    // True once the work's shard row (with its author links) is loaded.
+    hasShardRow(id) { return details.has(id); },
     loadAll() {
       if (!loadAllUrl) return Promise.reject(new Error("works_detail.json URL is not configured"));
       if (!allPromise) {
         allPromise = fetchJson(loadAllUrl).then((payload) => {
           const rows = Array.isArray(payload) ? payload : payload && Array.isArray(payload.works) ? payload.works : [];
-          for (const row of rows) if (row && typeof row.work_id === "string") details.set(row.work_id, row);
-          return details;
+          for (const row of rows) if (row && typeof row.work_id === "string") full.set(row.work_id, row);
+          return full;
         }).catch((error) => {
           allPromise = null;
           throw error;

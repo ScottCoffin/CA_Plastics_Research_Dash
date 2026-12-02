@@ -1,0 +1,125 @@
+"""Browser smoke for a scope's Evidence page (EM-SCOPE-1): first data, table, and every lazy path.
+
+Loads <base>/<slug>/evidence in headless Chromium and reports the first-load data requests and
+bytes, table rows, DOM size and author links, then checks paging, the Title sort, a title query from
+the URL hash and a search applied on blur. Exits 1 on a page error, an empty table, or (for region
+scopes) a heavy file (works_detail.json, works_index.json, index.json) on first load.
+
+Usage:
+    py -3.14 scripts/smoke_scope_evidence.py --site <assembled dir> --slug thailand
+    py -3.14 scripts/smoke_scope_evidence.py --base https://plastiverse.live --slug china
+Local folders are served on 127.0.0.1 with .html page URLs; live bases use clean URLs.
+"""
+
+from __future__ import annotations
+
+import argparse
+import functools
+import http.server
+import sys
+import threading
+from pathlib import Path
+
+HEAVY = ("works_detail.json", "works_index.json", "/index.json")
+
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args) -> None:
+        pass
+
+
+def serve(folder: Path) -> tuple[http.server.ThreadingHTTPServer, str]:
+    handler = functools.partial(QuietHandler, directory=str(folder))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    return server, f"http://127.0.0.1:{server.server_address[1]}"
+
+
+def data_path(url: str) -> str:
+    return url.split("?", 1)[0].split("/data/", 1)[-1].split("/regions/", 1)[-1]
+
+
+def run(base: str, slug: str, suffix: str) -> int:
+    from playwright.sync_api import sync_playwright
+
+    problems: list[str] = []
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        page = browser.new_page(viewport={"width": 1440, "height": 900})
+        errors: list[str] = []
+        loaded: list[tuple[str, int]] = []
+        page.on("pageerror", lambda error: errors.append(str(error)[:200]))
+
+        def on_response(response) -> None:
+            if ".json" in response.url or ".bin" in response.url:
+                try:
+                    size = len(response.body())
+                except Exception:  # noqa: BLE001 - a redirect or aborted body has no size
+                    size = 0
+                loaded.append((data_path(response.url), size))
+
+        page.on("response", on_response)
+        url = f"{base}/{slug}/evidence{suffix}"
+        page.goto(url, wait_until="networkidle")
+        page.wait_for_selector("#ev-table tbody tr td", timeout=60000)
+        page.wait_for_function(
+            "() => ![...document.querySelectorAll('#ev-table tbody tr')]"
+            ".some((row) => row.textContent.includes('Loading…'))",
+            timeout=60000,
+        )
+        first = list(loaded)
+        rows = page.locator("#ev-table tbody tr").count()
+        print(f"{slug}: {page.locator('#evidence-status').inner_text()}")
+        nodes = page.evaluate("document.querySelectorAll('*').length")
+        print(f"table rows {rows}, DOM nodes {nodes}")
+        print(f"author links {page.locator('#ev-table tbody a[href*=author]').count()}")
+        print(f"first-load data {sum(size for _, size in first):,} bytes:")
+        for path, size in first:
+            print(f"  {size:>10,}  {path}")
+        heavy = [path for path, _ in first if path.endswith(HEAVY) and "/views/" not in path]
+        if slug != "california" and heavy:
+            problems.append(f"heavy files on first load: {heavy}")
+        if rows == 0:
+            problems.append("empty table")
+        nxt = page.locator('#ev-table [data-role="next"]')
+        if nxt.count() and nxt.is_enabled():
+            nxt.click()
+            page.wait_for_timeout(1500)
+            print("next page:", page.locator("#ev-table tbody tr").first.inner_text()[:60])
+        page.locator('#ev-table button.ev-sort[data-sort="title"]').first.click()
+        page.wait_for_timeout(4000)
+        print("title sort:", page.locator("#ev-table tbody tr").first.inner_text()[:60])
+        page.goto(f"{url}#q=microplastic", wait_until="networkidle")
+        page.wait_for_selector("#ev-table tbody tr td", timeout=60000)
+        page.wait_for_timeout(2500)
+        print("hash query:", page.locator("#evidence-count").inner_text()[:70])
+        page.fill("#evidence-search", "polymer")
+        page.locator("#evidence-year-from").focus()
+        page.wait_for_timeout(2000)
+        print("blur search:", page.locator("#evidence-count").inner_text()[:70])
+        if errors:
+            problems.append(f"page errors: {errors}")
+        browser.close()
+    for problem in problems:
+        print("FAIL", problem)
+    return int(bool(problems))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    where = parser.add_mutually_exclusive_group(required=True)
+    where.add_argument("--site", type=Path, help="assembled deploy folder")
+    where.add_argument("--base", help="live base URL, e.g. https://plastiverse.live")
+    parser.add_argument("--slug", required=True)
+    args = parser.parse_args(argv)
+    if args.base:
+        return run(args.base.rstrip("/"), args.slug, "")
+    server, base = serve(args.site.resolve())
+    try:
+        return run(base, args.slug, ".html")
+    finally:
+        server.shutdown()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

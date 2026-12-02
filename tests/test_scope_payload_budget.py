@@ -25,7 +25,11 @@ def write_scope(folder: Path, *, evidence: bool = True) -> None:
     (folder / "bundle/facets.bin").write_bytes(b"\0")
     if evidence:
         (views / "evidence_detail").mkdir(parents=True, exist_ok=True)
-        (views / "evidence_core.json").write_bytes(b"{}")
+        (views / "evidence_core.json").write_bytes(b'{"bundleVersion":"0123456789abcdef"}')
+        bundle = views / "evidence_bundle/0123456789abcdef"
+        bundle.mkdir(parents=True, exist_ok=True)
+        (bundle / "facets.json").write_bytes(b"{}")
+        (bundle / "facets.bin").write_bytes(b"\0")
         (views / "evidence_detail/1.json").write_bytes(b"{}")
 
 

@@ -12,7 +12,7 @@ import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
 import {labelSummary} from "./ev_heatmap_model.js";
 import {mountWorksTable} from "./ev_table.js";
-import {TITLES_PATH, createDetailStore, loadEvidenceCore, loadEvidenceTitles} from "./evidence_scope.js";
+import {bundlePath, createDetailStore, loadEvidenceCore, loadEvidenceTitles} from "./evidence_scope.js";
 import {attachJournalMetrics, isMatrixTag, normaliseRows} from "./ev_table_model.js";
 import {
   JOURNAL_FACET,
@@ -67,6 +67,8 @@ const app = {
   detailStore: null,
   coreMode: false,
   titlesPromise: null,
+  // Region scopes: the core's bundle titles; the legacy path never reaches the lazy loader.
+  titlesPath: null,
   views: [],
   // Work ids that match the page filters, and the heatmap selection (null when nothing is selected).
   lastIds: [],
@@ -277,7 +279,7 @@ function titleBits(query) {
   if (app.index.hasTitles) return app.index.searchBits(query);
   if (!app.titlesPromise) {
     showStatus("Loading titles for search…");
-    app.titlesPromise = loadEvidenceTitles(evidenceUrl(TITLES_PATH), app.index.workIds)
+    app.titlesPromise = loadEvidenceTitles(evidenceUrl(app.titlesPath), app.index.workIds)
       .then((titles) => {
         app.index.setTitles(titles);
         showStatus(`Loaded ${formatCount(app.index.N)} works.`);
@@ -455,10 +457,10 @@ async function loadBundle() {
     if (isRegion()) {
       try {
         const core = await loadEvidenceCore(evidenceUrl("views/evidence_core.json"));
-        index = await window.AtlasFacets.BitmaskIndex.load(evidenceUrl("bundle/"), {
-          works: {work_ids: core.workIds, years: core.years, titles: null},
-          version: core.bundleVersion
+        index = await window.AtlasFacets.BitmaskIndex.load(evidenceUrl(bundlePath(core.bundleVersion)), {
+          works: {work_ids: core.workIds, years: core.years, titles: null}
         });
+        app.titlesPath = `${bundlePath(core.bundleVersion)}titles.json`;
         detail = core.rows;
         app.coreMode = true;
         app.detailStore = createDetailStore(

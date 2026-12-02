@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import gzip
+import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Literal
 
 from atlas.build.scope_payloads import SUMMARY_LIMIT, VIEWS
+from atlas.regions.scope import DEFAULT_REGION_SLUG
 
 RAW_LIMIT = 2_000_000
 # The IA target is 500 KB brotli; gzip level 9, mtime 0, per file, is the stricter stand-in
@@ -35,9 +37,14 @@ def first_data_paths(region_folder: Path, view: str, views_dir: Path | None = No
             views / f"{view}_index.json",
         ]
     if view == "evidence":
+        # The core names its immutable bundle folder; an unreadable core fails as a missing file.
+        try:
+            version = json.loads((views / "evidence_core.json").read_bytes())["bundleVersion"]
+        except (OSError, ValueError, KeyError, TypeError):
+            version = "missing"
         return [
-            region_folder / "bundle/facets.json",
-            region_folder / "bundle/facets.bin",
+            views / f"evidence_bundle/{version}/facets.json",
+            views / f"evidence_bundle/{version}/facets.bin",
             views / "evidence_core.json",
             views / "evidence_detail/1.json",
         ]
@@ -67,7 +74,7 @@ def check_region(
     for view in SCOPE_VIEWS:
         paths = first_data_paths(folder, view, views)
         if view == "evidence" and not (views / "evidence_core.json").is_file():
-            if require_evidence and slug != "california":
+            if require_evidence and slug != DEFAULT_REGION_SLUG:
                 results.append(BudgetResult(view, 0, 0, "fail", "missing evidence_core.json"))
             else:
                 results.append(BudgetResult(view, 0, 0, "legacy", "evidence view not built"))

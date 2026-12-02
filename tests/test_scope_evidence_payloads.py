@@ -44,7 +44,7 @@ def _region(folder: Path, works: list[dict], work_ids: list[str] | None = None) 
         folder / "bundle/works_index.json",
         {
             "schema": 1,
-            "titles": [],
+            "titles": [f"T {row['work_id']}" for row in works],
             "work_ids": work_ids or [row["work_id"] for row in works],
             "years": [],
         },
@@ -124,6 +124,10 @@ def test_evidence_core_and_shards_contract_and_determinism(tmp_path: Path) -> No
         EVIDENCE_CORE,
         f"{EVIDENCE_DETAIL_DIR}/1.json",
         f"{EVIDENCE_DETAIL_DIR}/2.json",
+        *(
+            f"evidence_bundle/{core['bundleVersion']}/{name}"
+            for name in ("facets.json", "facets.bin", "titles.json")
+        ),
     }
 
 
@@ -252,8 +256,26 @@ def test_shards_carry_author_ids_and_core_carries_bundle_version(tmp_path: Path)
     assert "author_ids" not in by_id["W2"]
     core = json.loads(files[Path(EVIDENCE_CORE)])
     version = core["bundleVersion"]
+    # This build's positional files sit in the core's immutable bundle folder.
+    bundle = {key.as_posix() for key in files if key.parts[0] == "evidence_bundle"}
+    assert bundle == {
+        f"evidence_bundle/{version}/{name}" for name in ("facets.json", "facets.bin", "titles.json")
+    }
+    titles = json.loads(files[Path(f"evidence_bundle/{version}/titles.json")])
+    assert titles == {"schema": "evidence-titles-v1", "titles": ["T W1", "T W2"]}
     (folder / "bundle/facets.bin").write_bytes(b"BMF1changed")
     assert (
         json.loads(build_scope_payloads(folder, "kenya")[Path(EVIDENCE_CORE)])["bundleVersion"]
         != version
     )
+
+
+def test_sync_drops_the_old_bundle_folder_locally(tmp_path: Path) -> None:
+    folder = _region(tmp_path / "kenya", [{"work_id": "W1"}])
+    output = folder / "views"
+    sync_scope_payloads(output, build_scope_payloads(folder, "kenya"), check=False)
+    old = {path.name for path in (output / "evidence_bundle").iterdir()}
+    (folder / "bundle/facets.bin").write_bytes(b"BMF1next")
+    sync_scope_payloads(output, build_scope_payloads(folder, "kenya"), check=False)
+    new = {path.name for path in (output / "evidence_bundle").iterdir()}
+    assert len(old) == len(new) == 1 and old != new

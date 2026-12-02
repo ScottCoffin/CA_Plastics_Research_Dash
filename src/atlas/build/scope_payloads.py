@@ -21,6 +21,10 @@ SCHEMA = 1
 VIEWS = ("authors", "institutions")
 EVIDENCE_CORE = "evidence_core.json"
 EVIDENCE_DETAIL_DIR = "evidence_detail"
+# Positional files (bit-sets, titles) live under an immutable per-build folder, so a core never
+# meets bit-sets or titles from another build even while R2 overwrites other keys in place.
+EVIDENCE_BUNDLE_DIR = "evidence_bundle"
+EVIDENCE_BUNDLE_FILES = ("facets.json", "facets.bin", "titles.json")
 DETAIL_PAGE_SIZE = 100
 SUMMARY_LIMIT = 150_000
 AUTHOR_PAGE_SIZE = 36
@@ -522,12 +526,22 @@ def _evidence_payloads(folder: Path, author_ids: dict[str, str]) -> dict[Path, b
     for key in sorted(files):
         digest.update(key.as_posix().encode() + b"\0" + files[key])
     core["generation"] = digest.hexdigest()[:16]
-    # The browser fetches the bundle bit-sets with this version, so a cached facets file from
-    # another build is never combined with this core.
+    # The bit-sets and titles are positional (bit i is work_id[i]), so this build's copies go to
+    # views/evidence_bundle/<bundleVersion>/ and the core names that folder.
+    titles = index.get("titles") or []
+    if len(titles) != len(work_ids):
+        raise ValueError("works_index.json titles do not match its work_ids")
+    bundle_files = {
+        "facets.json": (folder / "bundle/facets.json").read_bytes(),
+        "facets.bin": (folder / "bundle/facets.bin").read_bytes(),
+        "titles.json": _json({"schema": "evidence-titles-v1", "titles": titles}),
+    }
     bundle = hashlib.sha256()
-    for name in ("facets.json", "facets.bin"):
-        bundle.update(name.encode() + b"\0" + (folder / "bundle" / name).read_bytes())
+    for name in EVIDENCE_BUNDLE_FILES:
+        bundle.update(name.encode() + b"\0" + bundle_files[name])
     core["bundleVersion"] = bundle.hexdigest()[:16]
+    for name in EVIDENCE_BUNDLE_FILES:
+        files[Path(f"{EVIDENCE_BUNDLE_DIR}/{core['bundleVersion']}/{name}")] = bundle_files[name]
     files[Path(EVIDENCE_CORE)] = _json(core)
     return files
 
@@ -590,8 +604,11 @@ def expected_evidence_files(core: dict) -> set[str]:
     count = core.get("count")
     size = core.get("detailPageSize")
     pages = core.get("detailPages")
+    version = core.get("bundleVersion")
     if (
-        core.get("schema") != "evidence-core-v1"
+        type(version) is not str
+        or not re.fullmatch(r"[0-9a-f]{16}", version)
+        or core.get("schema") != "evidence-core-v1"
         or type(count) is not int
         or count < 0
         or type(size) is not int
@@ -600,7 +617,11 @@ def expected_evidence_files(core: dict) -> set[str]:
         or pages != max(1, (count + size - 1) // size)
     ):
         raise ValueError("Invalid evidence core")
-    return {EVIDENCE_CORE, *(f"{EVIDENCE_DETAIL_DIR}/{page}.json" for page in range(1, pages + 1))}
+    return {
+        EVIDENCE_CORE,
+        *(f"{EVIDENCE_DETAIL_DIR}/{page}.json" for page in range(1, pages + 1)),
+        *(f"{EVIDENCE_BUNDLE_DIR}/{version}/{name}" for name in EVIDENCE_BUNDLE_FILES),
+    }
 
 
 def sync_scope_payloads(folder: Path, files: dict[Path, bytes], *, check: bool) -> list[Path]:
@@ -615,6 +636,11 @@ def sync_scope_payloads(folder: Path, files: dict[Path, bytes], *, check: bool) 
         path.relative_to(folder)
         for path in (folder / EVIDENCE_DETAIL_DIR).glob("*.json")
         if re.fullmatch(r"[1-9][0-9]*\.json", path.name)
+    } - files.keys()
+    stale |= {
+        path.relative_to(folder)
+        for path in (folder / EVIDENCE_BUNDLE_DIR).glob("*/*")
+        if path.is_file()
     } - files.keys()
     if (folder / EVIDENCE_CORE).is_file() and Path(EVIDENCE_CORE) not in files:
         stale.add(Path(EVIDENCE_CORE))
@@ -639,4 +665,8 @@ def sync_scope_payloads(folder: Path, files: dict[Path, bytes], *, check: bool) 
     if not check:
         for key in stale:
             (folder / key).unlink(missing_ok=True)
+        # Old evidence bundle folders stay on R2 for readers holding an older core; locally they go.
+        for old in (folder / EVIDENCE_BUNDLE_DIR).glob("*"):
+            if old.is_dir() and not any(old.iterdir()):
+                old.rmdir()
     return changes + sorted(stale)

@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from atlas.build.region_export import validate_structure  # noqa: E402
 from atlas.build.scope_budget import check_region  # noqa: E402
 from atlas.build.scope_payloads import (  # noqa: E402
+    EVIDENCE_BUNDLE_DIR,
     EVIDENCE_CORE,
     EVIDENCE_DETAIL_DIR,
     VIEWS,
@@ -50,9 +51,11 @@ def _check_scope_views(folder: Path, slug: str) -> None:
         changes = sync_scope_payloads(folder / "views", files, check=True)
         # Snapshots from before the Evidence view have no evidence files at all; a partial
         # evidence namespace (shards without a core) is still reported.
-        evidence_dir = folder / "views" / EVIDENCE_DETAIL_DIR
-        if not (folder / "views" / EVIDENCE_CORE).is_file() and not (
-            evidence_dir.is_dir() and any(evidence_dir.iterdir())
+        evidence_dirs = [
+            folder / "views" / name for name in (EVIDENCE_DETAIL_DIR, EVIDENCE_BUNDLE_DIR)
+        ]
+        if not (folder / "views" / EVIDENCE_CORE).is_file() and not any(
+            path.is_dir() and any(path.iterdir()) for path in evidence_dirs
         ):
             changes = [
                 key
@@ -71,8 +74,8 @@ def _check_scope_views(folder: Path, slug: str) -> None:
 def _validate_evidence_snapshot(folder: Path, manifest, slug: str) -> None:
     """Refuse an R2 manifest that includes an incomplete evidence snapshot."""
     core_key = f"views/{EVIDENCE_CORE}"
-    shard_prefix = f"views/{EVIDENCE_DETAIL_DIR}/"
-    shard_keys = {key for key in manifest.objects if key.startswith(shard_prefix)}
+    prefixes = (f"views/{EVIDENCE_DETAIL_DIR}/", f"views/{EVIDENCE_BUNDLE_DIR}/")
+    shard_keys = {key for key in manifest.objects if key.startswith(prefixes)}
     if core_key not in manifest.objects:
         if shard_keys:
             raise PublishError(f"Evidence shards without a core for {slug}: {min(shard_keys)}.")

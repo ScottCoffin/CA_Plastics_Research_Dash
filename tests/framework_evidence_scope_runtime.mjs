@@ -9,7 +9,7 @@ const {BitmaskIndex} = require(fileURLToPath(new URL("../site/assets/facets.js",
 
 const ids = ["W1", "W2", "W3", "W4", "W5", "W6"];
 const core = {
-  schema: "evidence-core-v1", count: ids.length, detailPageSize: 2, detailPages: 3,
+  schema: "evidence-core-v1", count: ids.length, detailPageSize: 2, detailPages: 3, bundleVersion: "0123456789abcdef",
   lists: {journal: ["Journal"], type: ["article"], tag: ["topic", "matrix:water"], first_seen: []},
   work_id: ids, year: [2020, 2021, 2022, 2023, 2024, 2025],
   pub_date: [20200101, 20210101, 20220101, 20230101, 20240101, 20250101],
@@ -19,7 +19,7 @@ const core = {
 };
 const detailPages = new Map([1, 2, 3].map((page) => [page, {
   schema: "evidence-detail-v1", page,
-  rows: ids.slice((page - 1) * 2, page * 2).map((work_id) => ({work_id, title: `Title ${work_id}`}))
+  rows: ids.slice((page - 1) * 2, page * 2).map((work_id) => ({work_id, title: `Title ${work_id}`, authors: ["Ada"], author_ids: ["A1"]}))
 }]));
 const requests = [];
 let failPageTwo = true;
@@ -76,7 +76,21 @@ try {
   await Promise.all([detail.loadAll(), detail.loadAll()]);
   await detail.loadAll();
   assert.equal(requests.filter((path) => path === "works_detail.json").length, 1, "full details load once");
-  assert.equal(detail.get("W6").title, "Full W6");
+  assert.equal(detail.get("W6").title, "Title W6", "shard rows are kept after a full load");
+  // A full load does not stand in for a shard: the visible row still fetches its shard for author links.
+  const fresh = createDetailStore((page) => `views/evidence_detail/${page}.json`, {
+    loadAll: "works_detail.json", rankOf: loadedCore.rankOf, pageSize: loadedCore.pageSize
+  });
+  await fresh.loadAll();
+  assert.equal(fresh.get("W6").title, "Full W6");
+  assert.equal(fresh.hasShardRow("W6"), false);
+  assert.equal(fresh.authorIds.size, 0);
+  await fresh.need(["W6"]);
+  assert.equal(fresh.hasShardRow("W6"), true);
+  assert.equal(fresh.get("W6").title, "Title W6", "the shard row wins once loaded");
+  assert.equal(fresh.authorIds.get("Ada"), "A1");
+  // Titles from the core's bundle folder (no work_ids) are checked by count.
+  await assert.rejects(loadEvidenceTitles("bundle/works_index.json", ["W1"]), /count/);
 
   // A shard that lacks a requested work falls back to works_detail.json once, then marks the work missing
   // so the table stops asking (no render loop).
