@@ -12,8 +12,8 @@ import {
 } from "../src/alerts_send";
 import type { Env } from "../src/env";
 import { handle } from "../src/index";
-import { type EmailSender, MailHttpError, type OutgoingMail } from "../src/mail";
-import { clearAlerts, DAY, publishWeek, seedSubscriber, sendTime, weekMs, work } from "./alerts_fixtures";
+import { chooseSender, type EmailSender, MailHttpError, type OutgoingMail } from "../src/mail";
+import { alertRequest, clearAlerts, DAY, mockAlertsTurnstile, publishWeek, rowCount, seedSubscriber, sendTime, signupBody, weekMs, work } from "./alerts_fixtures";
 
 beforeEach(clearAlerts);
 
@@ -186,8 +186,8 @@ describe("renderDigest", () => {
       match: matchWorks(prefs({ rules }), works),
       weekStart: weekMs(WEEK),
       siteOrigin: "https://plastiverse.live",
-      settingsUrl: `https://plastiverse.live/updates/manage?token=${"a".repeat(43)}`,
-      unsubscribeUrl: `https://plastiverse.live/updates/unsubscribe?token=${"b".repeat(43)}`,
+      settingsUrl: `https://plastiverse.live/updates/manage#token=${"a".repeat(43)}`,
+      unsubscribeUrl: `https://plastiverse.live/updates/unsubscribe#token=${"b".repeat(43)}`,
     });
     const bytes = (s: string): number => new TextEncoder().encode(s).length;
     expect(out.shown.length).toBeLessThanOrEqual(DISPLAY_LIMIT);
@@ -284,8 +284,9 @@ describe("sending", () => {
     expect(mail.headers?.["List-Unsubscribe-Post"]).toBe("List-Unsubscribe=One-Click");
     const unsubUrl = mail.headers?.["List-Unsubscribe"]?.slice(1, -1) as string;
     expect(unsubUrl).toMatch(/^https:\/\/api\.plastiverse\.live\/alerts\/unsubscribe\?token=[A-Za-z0-9_-]{43}$/);
-    expect(mail.text).toMatch(/https:\/\/plastiverse\.live\/updates\/manage\?token=[A-Za-z0-9_-]{43}/);
-    expect(mail.html).toContain("/updates/manage?token=");
+    expect(mail.text).toMatch(/https:\/\/plastiverse\.live\/updates\/manage#token=[A-Za-z0-9_-]{43}/);
+    expect(mail.html).toContain("/updates/manage#token=");
+    expect(mail.text).toContain("/updates/unsubscribe#token=");
     expect((mail.html ?? "").match(/<img\b/g)).toHaveLength(1);
     expect(mail.html).not.toMatch(/utm_|pixel|track|<script|<style/i);
     expect(mail.text).not.toMatch(/utm_|track/i);
@@ -305,6 +306,9 @@ describe("sending", () => {
     const sender = new FakeSender(["http", "net", "ok"]);
     await runAlertSends(E(), T, sender);
     expect(await delivery(id)).toMatchObject({ state: "failed", outcome: "failed", attempts: 1 });
+    const payload = (await delivery(id))?.payload;
+    expect(payload).toMatch(/^v1\.[A-Za-z0-9_-]{16}\.[A-Za-z0-9_-]+$/);
+    expect(payload).not.toContain("https://");
     // Backoff: the next tick one minute later does not retry.
     expect((await runAlertSends(E(), T + 60 * 1000, sender)).due).toBe(0);
     await runAlertSends(E(), T + 15 * 60 * 1000, sender);
@@ -350,6 +354,99 @@ describe("sending", () => {
     await runAlertSends(E(), T, sender);
     expect(sender.delivered).toHaveLength(1);
     expect(await delivery(id)).toMatchObject({ state: "sent", preference_revision: 5 });
+  });
+
+  it.each(["withdrawal", "settings change"])("skips a send after a %s between freezing and provider authorization", async (race) => {
+    await seedWeek();
+    const id = await seedSubscriber([{ topics: "all", places: ["world"] }]);
+    const underlying = db();
+    let authorizationPrepared = false;
+    let intervened = false;
+    const racedDb = {
+      prepare(sql: string) {
+        if (sql.startsWith("UPDATE alert_deliveries SET attempts = attempts + 1")) authorizationPrepared = true;
+        return underlying.prepare(sql);
+      },
+      async batch(statements: D1PreparedStatement[]) {
+        if (authorizationPrepared && !intervened) {
+          expect(await delivery(id)).toMatchObject({ payload: expect.any(String), attempts: 0 });
+          if (race === "withdrawal") await underlying.prepare("DELETE FROM alert_subscribers WHERE id = ?1").bind(id).run();
+          else await underlying.prepare("UPDATE alert_subscribers SET preference_revision = 2 WHERE id = ?1").bind(id).run();
+          intervened = true;
+        }
+        return underlying.batch(statements);
+      },
+    } as unknown as D1Database;
+    const sender = new FakeSender();
+    expect(await runAlertSends(E({ ALERTS_DB: racedDb }), T, sender)).toMatchObject({ skipped: 1, sent: 0 });
+    expect(intervened).toBe(true);
+    expect(sender.calls).toHaveLength(0);
+    if (race === "withdrawal") expect(await delivery(id)).toBeNull();
+    else expect(await delivery(id)).toMatchObject({ state: "skipped", payload: null, attempts: 0 });
+  });
+
+  it.each(["day", "month"])("shares the provider %s budget and leaves the last slots for transactional mail", async (period) => {
+    mockAlertsTurnstile();
+    await seedWeek();
+    await seedSubscriber([{ topics: "all", places: ["world"] }]);
+    await seedSubscriber([{ topics: "all", places: ["world"] }]);
+    const date = new Date(T);
+    const day = Math.floor(T / DAY);
+    const month = date.getUTCFullYear() * 12 + date.getUTCMonth();
+    const key = `provider_${period}`;
+    const cutoff = period === "day" ? 80 : 2400;
+    await db().prepare("INSERT INTO alert_quota VALUES (?1, ?2, ?3, ?4)").bind(key, period === "day" ? day : month, cutoff - 1, T).run();
+    const sender = new FakeSender();
+    expect(await runAlertSends(E(), T, sender)).toMatchObject({ sent: 1, ceilingReached: true });
+    expect(await quota(key)).toBe(cutoff);
+    expect(await quota("send_month")).toBe(1);
+    expect(await quota("send_day")).toBe(1);
+    const otherKey = period === "day" ? "provider_month" : "provider_day";
+    expect(await quota(otherKey)).toBe(1);
+
+    const priorFetch = globalThis.fetch;
+    let calls = 0;
+    globalThis.fetch = async (input, init) => {
+      if (input !== "https://api.resend.com/emails") return priorFetch(input, init);
+      calls++;
+      return Response.json({ id: "ambassador-mail-id" });
+    };
+    try {
+      const config = E({ MAIL_MODE: "resend", RESEND_API_KEY: "fake" });
+      const mail = { to: "ambassador@example.org", subject: "Ambassador mail", text: "Fixture" };
+      await expect(chooseSender(config, "background", () => T).send(mail)).rejects.toThrow("provider mail budget unavailable");
+      expect(calls).toBe(0);
+      expect(await quota(otherKey)).toBe(1);
+      expect(await chooseSender(config, "transactional", () => T).send(mail)).toBe("ambassador-mail-id");
+      expect(calls).toBe(1);
+      expect(await rowCount("alert_mail_messages")).toBe(1); // Only the digest had an alerts enrollment.
+      expect((await alertRequest("/alerts/subscribe", signupBody("reader@example.org"), {}, T)).status).toBe(200);
+      expect(await rowCount("outbox", env.DB)).toBe(1);
+      expect(await quota(key)).toBe(cutoff + 2);
+      expect(await quota(otherKey)).toBe(3);
+
+      const absolute = period === "day" ? 100 : 3000;
+      await db().prepare("UPDATE alert_quota SET used = ?1 WHERE kind = ?2").bind(absolute, key).run();
+      await expect(chooseSender(config, "transactional", () => T).send(mail)).rejects.toThrow("provider mail budget unavailable");
+      expect(calls).toBe(1);
+      expect(await quota(otherKey)).toBe(3);
+    } finally {
+      globalThis.fetch = priorFetch;
+    }
+  });
+
+  it("uses the authorization day and month, including for provider-ID retention", async () => {
+    const week = "2026-11-23";
+    const final = Date.UTC(2026, 11, 1);
+    expect((await publishWeek(week, [work("W1")])).status).toBe(200);
+    const id = await seedSubscriber([{ topics: "all", places: ["world"] }]);
+    await db().prepare("INSERT INTO alert_quota VALUES ('provider_day', ?1, 100, ?2)").bind(final / DAY - 1, final - 1).run();
+    const sender = new FakeSender();
+    expect((await runAlertSends(E(), final - 1, sender, () => final)).sent).toBe(1);
+    expect(await db().prepare("SELECT used FROM alert_quota WHERE kind = 'provider_day' AND period = ?1")
+      .bind(final / DAY).first("used")).toBe(1);
+    expect(await db().prepare("SELECT period FROM alert_quota WHERE kind = 'provider_month'").first("period")).toBe(2026 * 12 + 11);
+    expect(await db().prepare("SELECT sent_at FROM alert_mail_messages WHERE subscriber_id = ?1").bind(id).first("sent_at")).toBe(final);
   });
 
   it("never double-sends when two ticks run at once", async () => {

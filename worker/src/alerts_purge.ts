@@ -29,10 +29,14 @@ export interface AlertsPurgeCounts {
   rate_windows: number;
   quota: number;
   webhook_counts: number;
+  webhook_replays: number;
+  mail_messages: number;
+  settings_sessions: number;
+  webhook_pending: number;
 }
 
 /**
- * Privacy purge for the alerts database (cron "17 3 * * *"). One D1 batch of a constant number of statements (14),
+ * Privacy purge for the alerts database (cron "17 3 * * *"). One D1 batch of a constant number of statements (18),
  * whatever the row counts. Runs even while ALERTS_OPEN is not "true": purging is privacy, not sending.
  * Active subscribers, their preferences and their rules are never touched. Returns counts only: no addresses, hashes or tokens.
  * Children of a pending subscriber (tokens, rules, deliveries ...) go with it through ON DELETE CASCADE.
@@ -58,7 +62,7 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
     db.prepare("SELECT COUNT(*) AS n FROM alert_subscribers WHERE state = 'pending' AND created_at < ?1").bind(pendingCutoff),
     db.prepare("DELETE FROM alert_subscribers WHERE state = 'pending' AND created_at < ?1").bind(pendingCutoff),
     db.prepare("DELETE FROM alert_tokens WHERE expires_at < ?1 OR (consumed_at IS NOT NULL AND consumed_at < ?2)").bind(now, consumedCutoff),
-    db.prepare("DELETE FROM alert_deliveries WHERE week_start < ?1").bind(deliveryCutoff),
+    db.prepare("DELETE FROM alert_deliveries WHERE COALESCE(sent_at, week_start) < ?1").bind(deliveryCutoff),
     // Feed children first, then the week (explicit, so nothing depends on cascade or on statement order inside D1).
     db
       .prepare(
@@ -74,11 +78,15 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
     db.prepare("DELETE FROM alert_rate_windows WHERE expires_at < ?1").bind(counterCutoff),
     db
       .prepare(
-        "DELETE FROM alert_quota WHERE (kind IN ('mail_day', 'send_day') AND updated_at < ?1) OR (kind IN ('mail_month', 'send_month') AND updated_at < ?2)",
+        "DELETE FROM alert_quota WHERE (kind IN ('mail_day', 'send_day', 'provider_day') AND updated_at < ?1) OR (kind IN ('mail_month', 'send_month', 'provider_month') AND updated_at < ?2)",
       )
       .bind(counterCutoff, monthlyCutoff),
     db.prepare("DELETE FROM alert_webhook_counts WHERE day < ?1")
       .bind(Math.floor((now - SUPPRESSION_RETENTION_MS) / DAY_MS) * DAY_MS),
+    db.prepare("DELETE FROM alert_webhook_replays WHERE expires_at <= ?1").bind(now),
+    db.prepare("DELETE FROM alert_mail_messages WHERE sent_at < ?1").bind(deliveryCutoff),
+    db.prepare("DELETE FROM alert_settings_sessions WHERE expires_at <= ?1").bind(now),
+    db.prepare("DELETE FROM alert_webhook_pending WHERE expires_at <= ?1").bind(now),
   ]);
   const n = (i: number): number => results[i].meta.changes ?? 0;
   return {
@@ -94,5 +102,9 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
     rate_windows: n(11),
     quota: n(12),
     webhook_counts: n(13),
+    webhook_replays: n(14),
+    mail_messages: n(15),
+    settings_sessions: n(16),
+    webhook_pending: n(17),
   };
 }

@@ -11,6 +11,12 @@ export interface Env {
   OWNER_ORCID: string;
   /** "resend" (production) or "outbox" (local dev and tests only). */
   MAIL_MODE?: string;
+  /** Shared Resend capacity that background mail leaves for transactional mail. */
+  MAIL_TRANSACTIONAL_DAILY_RESERVE?: string;
+  MAIL_TRANSACTIONAL_MONTHLY_RESERVE?: string;
+  /** Shared capacity available only to ambassador sign-in. */
+  MAIL_SIGNIN_DAILY_RESERVE?: string;
+  MAIL_SIGNIN_MONTHLY_RESERVE?: string;
   // Secrets (Worker secrets; never in wrangler.toml).
   RESEND_API_KEY?: string;
   TURNSTILE_SECRET?: string;

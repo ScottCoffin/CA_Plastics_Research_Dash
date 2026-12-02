@@ -1,11 +1,12 @@
-import { normalizeAlertEmail } from "./alerts";
-import { SUPPRESSION_RETENTION_MS } from "./alerts_purge";
-import { keyedHash } from "./crypto";
+import { DELIVERY_RETENTION_MS } from "./alerts_purge";
+import { keyedHash, randomHex } from "./crypto";
 import { requireSecret, type Env } from "./env";
 import { json } from "./http";
 
 const MAX_CLOCK_SKEW_MS = 5 * 60 * 1000;
 const DAY_MS = 24 * 60 * 60 * 1000;
+const REPLAY_RETENTION_MS = 7 * DAY_MS;
+const PENDING_EVENT_RETENTION_MS = 3 * DAY_MS;
 const MAX_BODY_BYTES = 64 * 1024;
 const MAX_HEADER_BYTES = 1024;
 const MAX_SIGNATURES = 5;
@@ -63,7 +64,7 @@ async function verifySignature(secret: string, id: string, timestamp: string, si
   return false;
 }
 
-type Event = { type?: unknown; data?: { to?: unknown; bounce?: { type?: unknown } } };
+type Event = { type?: unknown; data?: { email_id?: unknown; bounce?: { type?: unknown } } };
 
 function suppressionReason(event: Event | null): "hard_bounce" | "complaint" | null {
   if (event?.type === "email.complained") return "complaint";
@@ -72,6 +73,27 @@ function suppressionReason(event: Event | null): "hard_bounce" | "complaint" | n
     return "hard_bounce";
   }
   return null;
+}
+
+function providerHash(env: Env, id: string): Promise<string> {
+  return keyedHash(requireSecret(env.ALERTS_HASH_KEY, "ALERTS_HASH_KEY"), "alerts-resend-id", id);
+}
+
+/** Include both statements in the same batch as any delivery outcome update. */
+export async function alertMailMapping(
+  db: D1Database, env: Env, id: string, subscriberId: string, sentAt: number, now: number,
+): Promise<D1PreparedStatement[]> {
+  const hash = await providerHash(env, id);
+  return [
+    db.prepare(
+      "INSERT INTO alert_mail_messages (provider_hash, subscriber_id, sent_at) " +
+        "SELECT ?1, id, ?3 FROM alert_subscribers WHERE id = ?2 ON CONFLICT (provider_hash) DO NOTHING",
+    ).bind(hash, subscriberId, sentAt),
+    db.prepare(
+      "UPDATE alert_webhook_pending SET subscriber_id = ?2 WHERE provider_hash = ?1 AND expires_at > ?3 " +
+        "AND EXISTS (SELECT 1 FROM alert_mail_messages WHERE provider_hash = ?1 AND subscriber_id = ?2)",
+    ).bind(hash, subscriberId, now),
+  ];
 }
 
 export async function handleResendWebhook(request: Request, env: Env, db: D1Database, now: number): Promise<Response> {
@@ -109,30 +131,39 @@ export async function handleResendWebhook(request: Request, env: Env, db: D1Data
     return invalidRequest();
   }
   const reason = suppressionReason(event);
-  const recipients = event?.data?.to;
-  if (reason === null || !Array.isArray(recipients)) return json({ ok: true });
-  const emails = new Set(recipients.map(normalizeAlertEmail).filter((email) => email !== null));
-  if (emails.size === 0) return json({ ok: true });
-
-  const key = requireSecret(env.ALERTS_HASH_KEY, "ALERTS_HASH_KEY");
-  const hashes = JSON.stringify(await Promise.all([...emails].map((email) => keyedHash(key, "alerts-email", email))));
-  const known = "email_hash IN (SELECT value FROM json_each(?1))";
-  const day = Math.floor(now / DAY_MS) * DAY_MS;
+  const claimKey = randomHex(16);
+  const claim = db.prepare(
+    "INSERT INTO alert_webhook_replays (svix_id, claim_key, expires_at) VALUES (?1, ?2, ?3) ON CONFLICT (svix_id) DO NOTHING",
+  ).bind(id, claimKey, now + REPLAY_RETENTION_MS);
+  if (reason === null) {
+    await claim.run();
+    return json({ ok: true });
+  }
+  const emailId = event?.data?.email_id;
+  const providerId = typeof emailId === "string" && emailId.length > 0 && emailId.length <= MAX_HEADER_BYTES ? emailId : null;
+  const hash = providerId === null ? null : await providerHash(env, providerId);
+  const claimed = "EXISTS (SELECT 1 FROM alert_webhook_replays WHERE svix_id = ?1 AND claim_key = ?2)";
+  // The second arm covers delivery IDs written by Workers before this migration.
+  const enrollment = "(SELECT subscriber_id FROM alert_mail_messages WHERE provider_hash = ?3 AND sent_at >= ?5 " +
+    "UNION ALL SELECT subscriber_id FROM alert_deliveries WHERE provider_id = ?4 AND sent_at >= ?5 LIMIT 1)";
+  const binding = [id, claimKey, hash, providerId, now - DELIVERY_RETENTION_MS] as const;
   await db.batch([
-    // Count only matching enrollment rows, so a retry after their deletion adds nothing.
+    claim,
     db.prepare(
       "INSERT INTO alert_webhook_counts (day, kind, count) " +
-        `SELECT ?2, ?3, COUNT(*) FROM alert_subscribers WHERE ${known} HAVING COUNT(*) > 0 ` +
-        "ON CONFLICT (day, kind) DO UPDATE SET count = count + excluded.count",
-    ).bind(hashes, day, reason),
+        `SELECT ?6, 'unknown_email_id', 1 WHERE ${claimed} AND ${enrollment} IS NULL ` +
+        "ON CONFLICT (day, kind) DO UPDATE SET count = count + 1",
+    ).bind(...binding, Math.floor(now / DAY_MS) * DAY_MS),
     db.prepare(
-      "INSERT INTO alert_suppressions (address_hash, reason, created_at, expires_at) " +
-        `SELECT email_hash, ?2, ?3, ?4 FROM alert_subscribers WHERE ${known} ` +
-        "ON CONFLICT (address_hash) DO UPDATE SET reason = excluded.reason, " +
-        "created_at = excluded.created_at, expires_at = excluded.expires_at",
-    ).bind(hashes, reason, now, now + SUPPRESSION_RETENTION_MS),
-    // The same subscriber deletion as unsubscribe cascades through preferences, tokens and sends.
-    db.prepare(`DELETE FROM alert_subscribers WHERE ${known}`).bind(hashes),
+      "INSERT INTO alert_webhook_pending (provider_hash, kind, received_at, expires_at) " +
+        `SELECT ?3, ?4, ?5, ?6 WHERE ?3 IS NOT NULL AND ${claimed} ` +
+        "ON CONFLICT (provider_hash) DO UPDATE SET " +
+        "kind = CASE WHEN alert_webhook_pending.expires_at > excluded.received_at AND alert_webhook_pending.kind = 'complaint' " +
+        "THEN 'complaint' ELSE excluded.kind END, received_at = excluded.received_at, expires_at = excluded.expires_at",
+    ).bind(id, claimKey, hash, reason, now, now + PENDING_EVENT_RETENTION_MS),
+    db.prepare(
+      `UPDATE alert_webhook_pending SET subscriber_id = ${enrollment} WHERE provider_hash = ?3 AND ${claimed}`,
+    ).bind(...binding),
   ]);
   return json({ ok: true });
 }

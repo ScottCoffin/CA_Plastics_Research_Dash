@@ -1,5 +1,6 @@
 import type { Env } from "./env";
 import { requireSecret } from "./env";
+import { mailBudget, MailBudgetError, mailBudgetReservation } from "./mail_budget";
 
 export interface OutgoingMail {
   to: string;
@@ -73,7 +74,19 @@ export class OutboxSender implements EmailSender {
   }
 }
 
-export function chooseSender(env: Env): EmailSender {
+export function chooseSender(env: Env, kind: "signin" | "transactional" | "background" | "reserved" = "transactional", clock = Date.now): EmailSender {
   if (env.MAIL_MODE === "outbox") return new OutboxSender(env.DB);
-  return new ResendSender(requireSecret(env.RESEND_API_KEY, "RESEND_API_KEY"), env.MAIL_FROM);
+  const resend = new ResendSender(requireSecret(env.RESEND_API_KEY, "RESEND_API_KEY"), env.MAIL_FROM);
+  // Alerts reserve the shared and class budgets together in their own D1 write.
+  if (kind === "reserved") return resend;
+  return {
+    async send(mail) {
+      const db = env.ALERTS_DB;
+      const now = clock();
+      if (!db || !(await mailBudgetReservation(db, now, mailBudget(env, now, kind)).run()).meta.changes) {
+        throw new MailBudgetError();
+      }
+      return resend.send(mail);
+    },
+  };
 }

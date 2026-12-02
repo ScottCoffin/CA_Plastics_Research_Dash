@@ -319,12 +319,12 @@ export function buildSubscribePayload({state, email, turnstileToken}) {
   };
 }
 
-// POST /alerts/settings body. The token is the one the page holds now (it changes after each save).
-export function buildSettingsPayload({state, token}) {
-  return {token, rules: buildRules(state).rules, follows: buildFollows(state), journal: buildJournal(state)};
+// POST /alerts/settings body. The session cookie and CSRF header are sent separately.
+export function buildSettingsPayload(state) {
+  return {rules: buildRules(state).rules, follows: buildFollows(state), journal: buildJournal(state)};
 }
 
-// Loads GET /alerts/settings preferences into the one-rule state. A stored set with more rules
+// Loads settings preferences into the one-rule state. A stored set with more rules
 // keeps the first rule here; extraRules tells the page to warn that saving replaces them.
 export function stateFromPreferences(preferences) {
   const prefs = preferences && typeof preferences === "object" ? preferences : {};
@@ -404,6 +404,8 @@ export function errorMessage(status, error) {
     case "invalid_follows": return "One of the authors or institutions is not a valid OpenAlex ID.";
     case "invalid_journal": return "One of the excluded journals is not a valid OpenAlex source ID.";
     case "empty_preferences": return "Choose at least one place, or follow an author or institution.";
+    case "invalid_session":
+    case "invalid_csrf": return "Your settings session has expired. Request a fresh link.";
     case "invalid_token": return "This link has expired or was already used.";
     default:
       if (String(error || "").startsWith("too_many_")) return "Too many choices in one part. Remove some and try again.";

@@ -1,10 +1,11 @@
 import { SELF, createExecutionContext, env, waitOnExecutionContext } from "cloudflare:test";
 import { beforeEach, describe, expect, it } from "vitest";
-import { issueAlertToken, LIMITS, reserveMailQuota } from "../src/alerts";
+import { issueAlertToken, LIMITS } from "../src/alerts";
 import { keyedHash } from "../src/crypto";
 import type { Env } from "../src/env";
 import worker, { handle } from "../src/index";
-import { mockAlertsTurnstile } from "./alerts_fixtures";
+import { mailBudget, mailBudgetReservation } from "../src/mail_budget";
+import { mockAlertsTurnstile, settingsSessionHeaders } from "./alerts_fixtures";
 import { SITE } from "./helpers";
 
 const ALERTS_TABLES = [
@@ -36,6 +37,8 @@ const CHILD_TABLES = [
   "alert_journal_exclusions",
   "alert_tokens",
   "alert_deliveries",
+  "alert_settings_sessions",
+  "alert_mail_messages",
 ];
 
 beforeEach(async () => {
@@ -45,17 +48,17 @@ beforeEach(async () => {
 
 const RULE = { topics: ["t-microplastics", "t-exposure"], places: ["KE", "NO"] };
 
-function postRequest(path: string, body: unknown, ip = "203.0.113.1"): Request {
+function postRequest(path: string, body: unknown, ip = "203.0.113.1", headers = {}): Request {
   return new Request(`${SITE}${path}`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "CF-Connecting-IP": ip },
+    headers: { "Content-Type": "application/json", "CF-Connecting-IP": ip, Origin: SITE, ...headers },
     body: JSON.stringify(body),
   });
 }
 
-async function post(path: string, body: unknown, ip?: string): Promise<Response> {
+async function post(path: string, body: unknown, ip?: string, headers = {}): Promise<Response> {
   const ctx = createExecutionContext();
-  const response = await worker.fetch(postRequest(path, body, ip), env, ctx);
+  const response = await worker.fetch(postRequest(path, body, ip, headers), env, ctx);
   await waitOnExecutionContext(ctx);
   return response;
 }
@@ -160,29 +163,29 @@ describe("alerts: opt-in flow", () => {
     const manage = await manageToken(email);
     const read = await post("/alerts/settings/preview", { token: manage });
     expect(read.status).toBe(200);
+    const headers = await settingsSessionHeaders(read);
     const readBody = (await read.json()) as { preferences: { rules: unknown[]; follows: { authors: string[] }; journal: { minCitedness: number } } };
     expect(readBody.preferences.rules).toHaveLength(1);
     expect(readBody.preferences.follows.authors).toEqual(["A5001"]);
     expect(readBody.preferences.journal.minCitedness).toBe(1);
 
     const saved = await post("/alerts/settings", {
-      token: manage,
       rules: [{ topics: "all", places: ["world"] }],
       follows: { authors: [], institutions: [] },
       journal: { excludeSources: [], minCitedness: null },
-    });
+    }, undefined, headers);
     expect(saved.status).toBe(200);
-    const savedBody = (await saved.json()) as { preferenceRevision: number; token: string };
-    expect(savedBody.preferenceRevision).toBe(2);
+    expect(await saved.json()).toEqual({ ok: true, preferenceRevision: 2 });
     expect(await count("alert_follows")).toBe(0);
     expect(await count("alert_journal_exclusions")).toBe(0);
     const rule = await env.ALERTS_DB.prepare("SELECT all_topics FROM alert_rules").first<{ all_topics: number }>();
     expect(rule?.all_topics).toBe(1);
     expect(await count("alert_rule_topics")).toBe(0);
 
-    // The old manage link is spent; the rotated one works.
-    expect((await post("/alerts/settings", { token: manage, rules: [RULE] })).status).toBe(400);
-    expect((await post("/alerts/settings/preview", { token: savedBody.token })).status).toBe(200);
+    // The email link is spent; the settings session can save again.
+    expect((await post("/alerts/settings", { token: manage, rules: [RULE] })).status).toBe(401);
+    expect((await post("/alerts/settings/preview", { token: manage })).status).toBe(400);
+    expect((await post("/alerts/settings", { rules: [RULE] }, undefined, headers)).status).toBe(200);
 
     // One-click unsubscribe (RFC 8058 form body, token in the query) erases everything.
     const id = (await env.ALERTS_DB.prepare("SELECT id FROM alert_subscribers").first<{ id: string }>())!.id;
@@ -279,15 +282,15 @@ describe("alerts: tokens", () => {
     expect(row?.state).toBe("pending");
   });
 
-  it("uses only body tokens for settings previews and saves", async () => {
+  it("exchanges only body tokens and refuses token-only settings saves", async () => {
     const email = "settings@example.org";
     await activate(email);
     const token = await manageToken(email);
     const before = await snapshot();
     expect((await post(`/alerts/settings/preview?token=${token}`, {})).status).toBe(400);
-    expect((await post(`/alerts/settings?token=${token}`, { rules: [RULE] })).status).toBe(400);
-    expect((await post("/alerts/settings/preview", { token })).status).toBe(200);
+    expect((await post(`/alerts/settings?token=${token}`, { rules: [RULE] })).status).toBe(401);
     expect(await snapshot()).toBe(before);
+    expect((await post("/alerts/settings/preview", { token })).status).toBe(200);
   });
 
   it("answers recovery the same for known and unknown addresses", async () => {
@@ -303,7 +306,7 @@ describe("alerts: tokens", () => {
 });
 
 describe("alerts: background mail", () => {
-  it.each(["subscribe", "recover"])("returns from %s before calling Resend, with quota already reserved", async (action) => {
+  it.each(["subscribe", "recover"])("returns from %s before address work and reserves quota before calling Resend", async (action) => {
     const email = "invite@example.org";
     if (action === "recover") await activate(email);
     const path = `/alerts/${action}`;
@@ -335,6 +338,8 @@ describe("alerts: background mail", () => {
       const first = await Promise.race([eligible, started]);
       expect(first).toBeInstanceOf(Response);
       expect(sends).toEqual([]);
+      expect(await env.ALERTS_DB.prepare("SELECT used FROM alert_quota").first("used") ?? 0).toBe(initialUsed);
+      await started;
       expect(await env.ALERTS_DB.prepare("SELECT used FROM alert_quota").first("used")).toBe(initialUsed + 1);
       const other = await worker.fetch(postRequest(path, body("unknown@example.org")), config, otherCtx);
       for (const response of [await eligible, other]) {
@@ -349,6 +354,10 @@ describe("alerts: background mail", () => {
       globalThis.fetch = previousFetch;
     }
     expect(sends).toEqual([[email]]);
+    const message = await env.ALERTS_DB.prepare(
+      "SELECT s.email FROM alert_mail_messages m JOIN alert_subscribers s ON s.id = m.subscriber_id WHERE m.provider_hash = ?1",
+    ).bind(await keyedHash(env.ALERTS_HASH_KEY!, "alerts-resend-id", "test-provider-id")).first("email");
+    expect(message).toBe(email);
   });
 });
 
@@ -356,9 +365,11 @@ describe("alerts: quota, rate limits and suppression", () => {
   it("defaults to 20 transactional mails per day and reopens the next day", async () => {
     const config = { ...env, ALERTS_MAIL_DAILY_CEILING: undefined };
     const now = Date.UTC(2026, 11, 1);
-    const results = await Promise.all(Array.from({ length: 21 }, () => reserveMailQuota(config, env.ALERTS_DB, now)));
+    const reserve = async (at: number) =>
+      (await mailBudgetReservation(env.ALERTS_DB, at, mailBudget(config, at, "recovery")).run()).meta.changes > 0;
+    const results = await Promise.all(Array.from({ length: 21 }, () => reserve(now)));
     expect(results.filter(Boolean)).toHaveLength(20);
-    expect(await reserveMailQuota(config, env.ALERTS_DB, now + 86400000)).toBe(true);
+    expect(await reserve(now + 86400000)).toBe(true);
   });
 
   it("refuses new mail once the daily quota ceiling is reached", async () => {
@@ -375,8 +386,8 @@ describe("alerts: quota, rate limits and suppression", () => {
     expect((await call("q1@example.org", "192.0.2.1")).status).toBe(200);
     expect((await call("q2@example.org", "192.0.2.2")).status).toBe(200);
     const refused = await call("q3@example.org", "192.0.2.3");
-    expect(refused.status).toBe(503);
-    expect(await refused.json()).toMatchObject({ error: "alerts_busy" });
+    expect(refused.status).toBe(200);
+    expect(await refused.json()).toEqual({ ok: true, status: "check_inbox" });
     expect(await mailCount()).toBe(2);
     expect(await count("alert_subscribers")).toBe(2);
     const quota = await env.ALERTS_DB.prepare("SELECT used FROM alert_quota").first<{ used: number }>();
@@ -386,13 +397,14 @@ describe("alerts: quota, rate limits and suppression", () => {
   it("limits requests per address per day", async () => {
     expect((await subscribe("many@example.org", {}, "192.0.2.11")).status).toBe(200);
     expect((await subscribe("many@example.org", {}, "192.0.2.12")).status).toBe(200);
-    expect((await subscribe("many@example.org", {}, "192.0.2.13")).status).toBe(429);
+    expect((await subscribe("many@example.org", {}, "192.0.2.13")).status).toBe(200);
     expect(await mailCount()).toBe(2);
   });
 
   it("limits requests per client", async () => {
     for (let i = 0; i < 5; i++) expect((await subscribe(`c${i}@example.org`, {}, "192.0.2.50")).status).toBe(200);
-    expect((await subscribe("c9@example.org", {}, "192.0.2.50")).status).toBe(429);
+    expect((await subscribe("c9@example.org", {}, "192.0.2.50")).status).toBe(200);
+    expect(await mailCount()).toBe(5);
   });
 
   it("sends no mail to a suppressed address", async () => {
@@ -426,6 +438,10 @@ describe("alerts: erasure", () => {
     )
       .bind(id)
       .run();
+    const manage = await issueAlertToken(env.ALERTS_DB, id, "manage", Date.now(), 60_000);
+    await manage.statement.run();
+    expect((await post("/alerts/settings/preview", { token: manage.token })).status).toBe(200);
+    await env.ALERTS_DB.prepare("INSERT INTO alert_mail_messages VALUES ('test-id', ?1, 1)").bind(id).run();
     for (const table of CHILD_TABLES) expect(await count(table), table).toBeGreaterThan(0);
 
     const res = await post(`/alerts/unsubscribe?token=${unsub}`, {});
@@ -503,14 +519,13 @@ describe("alerts: limits", () => {
   it("enforces the same limits on settings saves and keeps the old choices", async () => {
     await activate("limits@example.org");
     const manage = await manageToken("limits@example.org");
+    const headers = await settingsSessionHeaders(await post("/alerts/settings/preview", { token: manage }));
     const res = await post("/alerts/settings", {
-      token: manage,
       rules: Array.from({ length: 6 }, (_, i) => rule(i)),
-    });
+    }, undefined, headers);
     expect(res.status).toBe(400);
     expect(await count("alert_rules")).toBe(1);
-    // The rejected save does not burn the link.
-    expect((await post("/alerts/settings/preview", { token: manage })).status).toBe(200);
+    expect((await post("/alerts/settings", { rules: [RULE] }, undefined, headers)).status).toBe(200);
   });
 });
 
@@ -529,7 +544,7 @@ describe("alerts: closed without ALERTS_DB", () => {
       ["POST", "/alerts/unsubscribe"],
       ["GET", "/alerts/anything"],
     ]) {
-      const res = await handle(new Request(`${SITE}${path}`, { method }), closed);
+      const res = await handle(new Request(`${SITE}${path}`, { method, headers: { Origin: SITE } }), closed);
       expect(res.status, path).toBe(503);
       expect(await res.json()).toMatchObject({ error: "alerts_not_open" });
     }

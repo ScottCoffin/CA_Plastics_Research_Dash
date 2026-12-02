@@ -437,7 +437,7 @@ export async function handleSignupEmail(request: Request, env: Env, ctx: Ctx): P
         ? ""
         : "Your institution proposal is then reviewed by a moderator. You get a sign-in link only after approval.\n\n") +
       "If you did not ask for this, ignore this message.";
-    await chooseSender(env).send({
+    await chooseSender(env, "transactional", ctx.clock).send({
       to: email,
       subject: "Confirm your Plastiverse ambassador sign-up",
       text,

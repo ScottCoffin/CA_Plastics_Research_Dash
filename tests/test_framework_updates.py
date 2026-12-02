@@ -113,7 +113,8 @@ def test_api_contract_paths_are_used() -> None:
         '"/alerts/unsubscribe"',
     ):
         assert path in text, path
-    assert 'credentials: "omit"' in text
+    assert 'credentials: settings ? "include" : "omit"' in text
+    assert '{"X-Alerts-CSRF": csrfToken}' in text
     assert not re.search(r"/alerts/[\w/]+\?", text)
 
 

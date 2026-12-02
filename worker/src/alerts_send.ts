@@ -1,9 +1,12 @@
 import type { Preferences } from "./alerts";
 import { issueAlertToken } from "./alerts";
+import { alertMailMapping } from "./alerts_webhook";
 import { isPilotReader } from "./alerts_pilot";
 import { normalizePlace, placeLabel } from "./alerts_places";
-import { alertsAreOpen, type Env } from "./env";
+import { b64url } from "./crypto";
+import { alertsAreOpen, requireSecret, type Env } from "./env";
 import { chooseSender, type EmailSender, MailHttpError } from "./mail";
+import { mailBudget, mailBudgetReservation } from "./mail_budget";
 import { brandedHtml, escapeHtml, listUnsubscribeHeaders } from "./templates";
 
 /**
@@ -16,7 +19,7 @@ const DAY_MS = 24 * HOUR_MS;
 export const DISPLAY_LIMIT = 10;
 export const HTML_BUDGET_BYTES = 80 * 1024;
 export const TEXT_BUDGET_BYTES = 20 * 1024;
-// About 9 D1 queries per reader plus tick overhead; 3 keeps a tick near 30 of the free plan's 50 per invocation.
+// Three readers per tick keeps D1 statements under the free plan limit of 50.
 const BATCH_SIZE = 3;
 const LEASE_MS = 5 * 60 * 1000;
 const RETRY_WINDOW_MS = DAY_MS;
@@ -24,8 +27,6 @@ const RETRY_BACKOFF_MS = 10 * 60 * 1000;
 const MAX_ATTEMPTS = 8;
 const UNSUBSCRIBE_TTL_MS = 400 * DAY_MS;
 const MANAGE_TTL_MS = 7 * DAY_MS;
-const DEFAULT_DAILY_CEILING = 80;
-const DEFAULT_MONTHLY_CEILING = 2400;
 const encoder = new TextEncoder();
 
 // ---- matching (pure) ----
@@ -251,7 +252,6 @@ export interface SendSummary {
 }
 
 interface DeliveryState {
-  state: string;
   attempts: number;
   payload: string | null;
   preference_revision: number;
@@ -267,35 +267,34 @@ interface FrozenMail {
   headers: Record<string, string>;
 }
 
-function ceilingOf(raw: string | undefined, fallback: number): number {
-  const parsed = Number.parseInt(raw ?? "", 10);
-  return Number.isFinite(parsed) ? parsed : fallback;
+async function retryKey(env: Env): Promise<CryptoKey> {
+  const secret = encoder.encode(requireSecret(env.ALERTS_HASH_KEY, "ALERTS_HASH_KEY"));
+  const material = await crypto.subtle.importKey("raw", secret, "HKDF", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({
+    name: "HKDF", hash: "SHA-256", salt: new Uint8Array(0),
+    info: encoder.encode("plastiverse:alerts:digest-retry:aes-gcm:v1"),
+  }, material, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
 }
 
-async function reserve(db: D1Database, kind: string, period: number, now: number, ceiling: number): Promise<boolean> {
-  if (ceiling < 1) return false;
-  const row = await db
-    .prepare(
-      "INSERT INTO alert_quota (kind, period, used, updated_at) VALUES (?1, ?2, 1, ?3) " +
-        "ON CONFLICT (kind, period) DO UPDATE SET used = used + 1, updated_at = ?3 WHERE used < ?4 RETURNING used",
-    )
-    .bind(kind, period, now, ceiling)
-    .first<{ used: number }>();
-  return row !== null;
+function decodeBase64url(value: string): Uint8Array<ArrayBuffer> {
+  return Uint8Array.from(atob(value.replace(/-/g, "+").replace(/_/g, "/")), (char) => char.charCodeAt(0));
 }
 
-/** Reserves one send attempt in both the UTC day and the UTC month atomically (no partial reservation survives). */
-async function reserveSend(env: Env, db: D1Database, now: number): Promise<boolean> {
-  const d = new Date(now);
-  const monthPeriod = d.getUTCFullYear() * 12 + d.getUTCMonth();
-  const monthly = await reserve(db, "send_month", monthPeriod, now, ceilingOf(env.ALERTS_SEND_MONTHLY_CEILING, DEFAULT_MONTHLY_CEILING));
-  if (!monthly) return false;
-  const daily = await reserve(db, "send_day", Math.floor(now / DAY_MS), now, ceilingOf(env.ALERTS_SEND_DAILY_CEILING, DEFAULT_DAILY_CEILING));
-  if (!daily) {
-    await db.prepare("UPDATE alert_quota SET used = used - 1 WHERE kind = 'send_month' AND period = ?1 AND used > 0").bind(monthPeriod).run();
-    return false;
-  }
-  return true;
+async function freezeMail(key: CryptoKey, mail: FrozenMail, context: Uint8Array<ArrayBuffer>): Promise<string> {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const sealed = await crypto.subtle.encrypt(
+    { name: "AES-GCM", iv, additionalData: context }, key, encoder.encode(JSON.stringify(mail)),
+  );
+  return `v1.${b64url(iv)}.${b64url(new Uint8Array(sealed))}`;
+}
+
+async function thawMail(key: CryptoKey, payload: string, context: Uint8Array<ArrayBuffer>): Promise<FrozenMail> {
+  const [version, iv, sealed] = payload.split(".");
+  if (version !== "v1" || !iv || !sealed) throw new Error("invalid retry payload");
+  const body = await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv: decodeBase64url(iv), additionalData: context }, key, decodeBase64url(sealed),
+  );
+  return JSON.parse(new TextDecoder().decode(body)) as FrozenMail;
 }
 
 async function loadPreferences(db: D1Database, subscriberId: string): Promise<Preferences> {
@@ -397,9 +396,11 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
   });
 }
 
+const OWNS_CLAIM = "subscriber_id = ?1 AND week_start = ?2 AND state = 'claimed' AND claim_expires_at = ?3";
+const ACTIVE_REVISION = "EXISTS (SELECT 1 FROM alert_subscribers WHERE id = ?1 AND state = 'active' AND preference_revision = ?4)";
 const CLAIM_RELEASE =
   "UPDATE alert_deliveries SET state = CASE WHEN attempts > 0 THEN 'failed' ELSE 'pending' END, claim_expires_at = NULL " +
-  "WHERE subscriber_id = ?1 AND week_start = ?2 AND state = 'claimed'";
+  `WHERE ${OWNS_CLAIM}`;
 
 type Step = "sent" | "failed" | "skipped" | "busy" | "released" | "ceiling";
 
@@ -407,45 +408,51 @@ async function deliverOne(
   env: Env,
   db: D1Database,
   sender: EmailSender,
+  encryptionKey: CryptoKey,
   weekStart: number,
   sub: { id: string; revision: number },
   now: number,
+  clock: () => number,
 ): Promise<Step> {
+  const lease = now + LEASE_MS;
   const claim = await db
     .prepare(
-      "INSERT INTO alert_deliveries (subscriber_id, week_start, state, claim_expires_at, preference_revision, work_ids) VALUES (?1, ?2, 'claimed', ?3, ?4, '[]') " +
+      "INSERT INTO alert_deliveries (subscriber_id, week_start, state, claim_expires_at, preference_revision, work_ids) SELECT id, ?2, 'claimed', ?3, ?4, '[]' FROM alert_subscribers WHERE id = ?1 AND state = 'active' " +
         "ON CONFLICT (subscriber_id, week_start) DO UPDATE SET state = 'claimed', claim_expires_at = ?3 WHERE " +
         "alert_deliveries.state = 'pending' " +
         "OR (alert_deliveries.state = 'failed' AND alert_deliveries.first_attempt_at > ?5 AND alert_deliveries.last_attempt_at <= ?6 AND alert_deliveries.attempts < ?7) " +
         "OR (alert_deliveries.state = 'claimed' AND alert_deliveries.claim_expires_at < ?8 AND (alert_deliveries.first_attempt_at IS NULL OR alert_deliveries.first_attempt_at > ?5))",
     )
-    .bind(sub.id, weekStart, now + LEASE_MS, sub.revision, now - RETRY_WINDOW_MS, now - RETRY_BACKOFF_MS, MAX_ATTEMPTS, now)
+    .bind(sub.id, weekStart, lease, sub.revision, now - RETRY_WINDOW_MS, now - RETRY_BACKOFF_MS, MAX_ATTEMPTS, now)
     .run();
   if (claim.meta.changes !== 1) return "busy";
 
   const row = await db
     .prepare(
-      "SELECT d.state AS state, d.attempts AS attempts, d.payload AS payload, d.preference_revision AS preference_revision, " +
+      "SELECT d.attempts AS attempts, d.payload AS payload, d.preference_revision AS preference_revision, " +
         "s.state AS sub_state, s.preference_revision AS sub_revision, s.email AS email " +
-        "FROM alert_deliveries d LEFT JOIN alert_subscribers s ON s.id = d.subscriber_id WHERE d.subscriber_id = ?1 AND d.week_start = ?2",
+        "FROM alert_deliveries d LEFT JOIN alert_subscribers s ON s.id = d.subscriber_id " +
+        "WHERE d.subscriber_id = ?1 AND d.week_start = ?2 AND d.state = 'claimed' AND d.claim_expires_at = ?3",
     )
-    .bind(sub.id, weekStart)
+    .bind(sub.id, weekStart, lease)
     .first<DeliveryState>();
   const skip = async (): Promise<Step> => {
     await db
-      .prepare("UPDATE alert_deliveries SET state = 'skipped', claim_expires_at = NULL, payload = NULL, work_ids = '[]' WHERE subscriber_id = ?1 AND week_start = ?2")
-      .bind(sub.id, weekStart)
+      .prepare(`UPDATE alert_deliveries SET state = 'skipped', claim_expires_at = NULL, payload = NULL, work_ids = '[]' WHERE ${OWNS_CLAIM}`)
+      .bind(sub.id, weekStart, lease)
       .run();
     return "skipped";
   };
   if (row === null || row.sub_state !== "active" || row.sub_revision === null || row.email === null) return skip();
 
+  const revision = row.sub_revision;
+  const context = new Uint8Array(encoder.encode(JSON.stringify([sub.id, weekStart, revision])));
   let mail: FrozenMail;
-  if (row.payload !== null && row.attempts > 0) {
-    // Retry of a frozen payload: stop when the reader changed their choices.
-    if (row.sub_revision !== row.preference_revision) return skip();
-    mail = JSON.parse(row.payload) as FrozenMail;
+  if (row.payload !== null && revision === row.preference_revision) {
+    mail = await thawMail(encryptionKey, row.payload, context);
   } else {
+    // A provider retry must use the same body. Never retry with stale choices.
+    if (row.attempts > 0) return skip();
     const prefs = await loadPreferences(db, sub.id);
     const match = matchWorks(prefs, await loadCandidates(db, weekStart, prefs));
     if (match.total === 0) return skip();
@@ -456,8 +463,8 @@ async function deliverOne(
       match,
       weekStart,
       siteOrigin: env.SITE_ORIGIN,
-      settingsUrl: `${env.SITE_ORIGIN}/updates/manage?token=${manage.token}`,
-      unsubscribeUrl: `${env.SITE_ORIGIN}/updates/unsubscribe?token=${unsub.token}`,
+      settingsUrl: `${env.SITE_ORIGIN}/updates/manage#token=${manage.token}`,
+      unsubscribeUrl: `${env.SITE_ORIGIN}/updates/unsubscribe#token=${unsub.token}`,
     });
     mail = {
       subject: digest.subject,
@@ -467,28 +474,31 @@ async function deliverOne(
     };
     const frozen = await db
       .prepare(
-        "UPDATE alert_deliveries SET payload = ?3, work_ids = ?4, preference_revision = ?5 WHERE subscriber_id = ?1 AND week_start = ?2 AND state = 'claimed' " +
-          "AND EXISTS (SELECT 1 FROM alert_subscribers WHERE id = ?1 AND state = 'active' AND preference_revision = ?5)",
+        `UPDATE alert_deliveries SET payload = ?5, work_ids = ?6, preference_revision = ?4 WHERE ${OWNS_CLAIM} AND ${ACTIVE_REVISION}`,
       )
-      .bind(sub.id, weekStart, JSON.stringify(mail), JSON.stringify(digest.shown), row.sub_revision)
+      .bind(sub.id, weekStart, lease, revision, await freezeMail(encryptionKey, mail, context), JSON.stringify(digest.shown))
       .run();
     if (frozen.meta.changes !== 1) {
-      await db.prepare(CLAIM_RELEASE).bind(sub.id, weekStart).run();
+      await db.prepare(CLAIM_RELEASE).bind(sub.id, weekStart, lease).run();
       return "released";
     }
   }
 
-  if (!(await reserveSend(env, db, now))) {
-    await db.prepare(CLAIM_RELEASE).bind(sub.id, weekStart).run();
+  const key = `alerts-${isoDate(weekStart)}-${sub.id}`;
+  const sentAt = clock();
+  const [budget, authorized] = await db.batch([
+    mailBudgetReservation(db, sentAt, mailBudget(env, sentAt, "digest")),
+    // changes() is the reservation's row count on this D1 transaction.
+    db.prepare(
+      "UPDATE alert_deliveries SET attempts = attempts + 1, last_attempt_at = ?5, first_attempt_at = COALESCE(first_attempt_at, ?5) " +
+        `WHERE changes() > 0 AND ${OWNS_CLAIM} AND preference_revision = ?4 AND ${ACTIVE_REVISION}`,
+    ).bind(sub.id, weekStart, lease, revision, sentAt),
+  ]);
+  if (!budget.meta.changes) {
+    await db.prepare(CLAIM_RELEASE).bind(sub.id, weekStart, lease).run();
     return "ceiling";
   }
-  await db
-    .prepare(
-      "UPDATE alert_deliveries SET attempts = attempts + 1, last_attempt_at = ?3, first_attempt_at = COALESCE(first_attempt_at, ?3) WHERE subscriber_id = ?1 AND week_start = ?2",
-    )
-    .bind(sub.id, weekStart, now)
-    .run();
-  const key = `alerts-${isoDate(weekStart)}-${sub.id}`;
+  if (authorized.meta.changes !== 1) return skip();
   try {
     const providerId = await sender.send({
       to: row.email,
@@ -498,12 +508,16 @@ async function deliverOne(
       headers: mail.headers,
       idempotencyKey: key,
     });
-    await db
-      .prepare(
-        "UPDATE alert_deliveries SET state = 'sent', outcome = 'accepted', sent_at = ?3, provider_id = ?4, claim_expires_at = NULL, payload = NULL WHERE subscriber_id = ?1 AND week_start = ?2",
-      )
-      .bind(sub.id, weekStart, now, typeof providerId === "string" ? providerId : null)
-      .run();
+    const accepted = db.prepare(
+      "UPDATE alert_deliveries SET state = 'sent', outcome = 'accepted', sent_at = ?4, provider_id = ?5, claim_expires_at = NULL, payload = NULL " +
+        `WHERE ${OWNS_CLAIM}`,
+    ).bind(sub.id, weekStart, lease, sentAt, typeof providerId === "string" ? providerId : null);
+    if (typeof providerId === "string") {
+      const mapping = await alertMailMapping(db, env, providerId, sub.id, sentAt, clock());
+      await db.batch([accepted, ...mapping]);
+    } else {
+      await accepted.run();
+    }
     return "sent";
   } catch (err) {
     // A provider refusal is "failed"; anything without a clear answer (network, timeout) is "uncertain". Both retry
@@ -511,8 +525,8 @@ async function deliverOne(
     const outcome = err instanceof MailHttpError ? "failed" : "uncertain";
     console.error("alerts digest send failed", err instanceof Error ? err.name : "unknown", outcome);
     await db
-      .prepare("UPDATE alert_deliveries SET state = 'failed', outcome = ?3, claim_expires_at = NULL WHERE subscriber_id = ?1 AND week_start = ?2")
-      .bind(sub.id, weekStart, outcome)
+      .prepare(`UPDATE alert_deliveries SET state = 'failed', outcome = ?4, claim_expires_at = NULL WHERE ${OWNS_CLAIM}`)
+      .bind(sub.id, weekStart, lease, outcome)
       .run();
     return "failed";
   }
@@ -523,7 +537,7 @@ async function deliverOne(
  * three eligible active readers who confirmed before that week's processing start (Monday 13:00 UTC after the week).
  * `sender` is injectable for tests; production uses the configured mail sender.
  */
-export async function runAlertSends(env: Env, now: number, sender?: EmailSender): Promise<SendSummary> {
+export async function runAlertSends(env: Env, now: number, sender?: EmailSender, clock = () => now): Promise<SendSummary> {
   const summary: SendSummary = { open: false, week: null, due: 0, sent: 0, skipped: 0, failed: 0, released: 0, ceilingReached: false, overdue: 0 };
   const db = env.ALERTS_DB;
   if (db === undefined || !alertsAreOpen(env)) return summary;
@@ -562,11 +576,12 @@ export async function runAlertSends(env: Env, now: number, sender?: EmailSender)
   }
   summary.due = batch.length;
 
-  const mailer = sender ?? chooseSender(env);
+  const mailer = sender ?? chooseSender(env, "reserved");
+  const encryptionKey = batch.length > 0 ? await retryKey(env) : null;
   for (const sub of batch) {
     let step: Step;
     try {
-      step = await deliverOne(env, db, mailer, weekStart, sub, now);
+      step = await deliverOne(env, db, mailer, encryptionKey!, weekStart, sub, now, clock);
     } catch (err) {
       console.error("alerts delivery error", err instanceof Error ? err.name : "unknown");
       continue;

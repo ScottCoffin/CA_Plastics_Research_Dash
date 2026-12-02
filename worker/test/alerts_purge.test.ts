@@ -171,6 +171,38 @@ describe("alerts purge", () => {
       .toEqual([{ day: day - 90 * DAY }, { day: day - DAY }]);
   });
 
+  it("purges expired sessions and webhook claims and ages out provider IDs", async () => {
+    await pending("p", NOW);
+    for (const [label, expiry, sent] of [["old", NOW, NOW - 31 * DAY], ["live", NOW + 1, NOW - 29 * DAY]] as const) {
+      await db().batch([
+        db().prepare("INSERT INTO alert_settings_sessions VALUES (?1, 'p', ?1, ?2)").bind(label, expiry),
+        db().prepare("INSERT INTO alert_webhook_replays VALUES (?1, ?1, ?2)").bind(label, expiry),
+        db().prepare("INSERT INTO alert_mail_messages VALUES (?1, 'p', ?2)").bind(label, sent),
+        db().prepare("INSERT INTO alert_webhook_pending (provider_hash, kind, received_at, expires_at) VALUES (?1, 'complaint', ?2, ?3)")
+          .bind(label, expiry - 3 * DAY, expiry),
+      ]);
+    }
+    expect(await runAlertsPurge(db(), NOW)).toMatchObject({ settings_sessions: 1, webhook_replays: 1, mail_messages: 1, webhook_pending: 1 });
+    for (const table of ["alert_settings_sessions", "alert_webhook_replays", "alert_mail_messages", "alert_webhook_pending"]) {
+      expect(await count(table)).toBe(1);
+    }
+  });
+
+  it("keeps digest correlation for 30 days from sending even when the feed week is older", async () => {
+    await pending("p", NOW);
+    const sent = NOW - 29 * DAY;
+    const weekStart = NOW - 37 * DAY;
+    await db().batch([
+      db().prepare("INSERT INTO alert_mail_messages VALUES ('hash', 'p', ?1)").bind(sent),
+      db().prepare(
+        "INSERT INTO alert_deliveries (subscriber_id, week_start, state, preference_revision, provider_id, sent_at) " +
+          "VALUES ('p', ?1, 'sent', 1, 'legacy', ?2)",
+      ).bind(weekStart, sent),
+    ]);
+    expect(await runAlertsPurge(db(), NOW)).toMatchObject({ deliveries: 0, mail_messages: 0 });
+    expect(await runAlertsPurge(db(), NOW + 2 * DAY)).toMatchObject({ deliveries: 1, mail_messages: 1 });
+  });
+
   it("uses a constant number of statements regardless of row count", async () => {
     const measure = async (): Promise<number> => {
       let statements = 0;

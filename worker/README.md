@@ -112,9 +112,32 @@ an argument, and the production default is the global `fetch`.
 
 ## Research updates launch
 
-The dedicated `ALERTS_DB` binding uses `migrations_alerts/`. Before an approved pilot deploy, apply its
-migrations with `npx wrangler d1 migrations apply ALERTS_DB --remote`, including `0003_alerts_launch.sql`.
-Keep the checked-in `ALERTS_OPEN = "false"`. Set these values for the pilot deployment:
+The dedicated `ALERTS_DB` binding uses `migrations_alerts/`. The lead owns the pilot cutover.
+
+1. Verify zero reader enrollments and zero frozen retry payloads. Drain old alert and ambassador sends and keep
+   the old sender quiescent through the usage snapshot and Worker switch.
+2. From `worker/`, apply `0004_alerts_harden.sql` with `npx.cmd wrangler d1 migrations apply ALERTS_DB --remote`.
+   It clears legacy frozen payloads and carries recorded alerts attempts into the shared counters.
+3. Verify this Resend account's quota resets against the Worker's UTC day and calendar month. Take the account
+   usage snapshot after draining old sends and reconcile usage from every sender on the account. Replace
+   `DAY_USAGE` and `MONTH_USAGE` in the SQL below with the provider's current counts and run it against remote
+   `ALERTS_DB`. The day key is the UTC Unix day index and the month key is `year * 12 + zero-based UTC month`.
+4. Run `npx.cmd wrangler deploy` with `ALERTS_OPEN = "pilot"` and the values below. Publish the updated
+   Pages bundle with `UPDATES_OPEN = false`. Use a fresh browser profile for the pilot smoke test and verify
+   the new bundle is served before issuing links to readers. An older cached bundle can submit the single-use
+   exchange without accepting its cookie. Smoke-test confirmation, settings save and withdrawal, and check
+   the received digest's browser links and RFC 8058 header.
+
+```sql
+INSERT INTO alert_quota (kind, period, used, updated_at) VALUES
+  ('provider_day', unixepoch() / 86400, DAY_USAGE, unixepoch() * 1000),
+  ('provider_month', CAST(strftime('%Y', 'now') AS INTEGER) * 12
+    + CAST(strftime('%m', 'now') AS INTEGER) - 1, MONTH_USAGE, unixepoch() * 1000)
+ON CONFLICT (kind, period) DO UPDATE SET
+  used = MAX(used, excluded.used), updated_at = excluded.updated_at;
+```
+
+Pilot deployment values follow.
 
 | Worker var | Pilot value |
 | --- | --- |
@@ -122,9 +145,11 @@ Keep the checked-in `ALERTS_OPEN = "false"`. Set these values for the pilot depl
 | `ALERTS_SIGNUPS_PAUSED` | `false`. Set `true` to stop new sign-ups while leaving reader access and sends available. |
 | `ALERTS_READER_CAP` | `80`, the default. Active readers and pending sign-ups younger than 48 hours each hold a spot. |
 | `ALERTS_INTAKE_RESERVE` | `10`, the default. Signup confirmation attempts stop this far below the daily transactional mail ceiling. |
-| `ALERTS_MAIL_DAILY_CEILING` | `20`, the default for confirmation and recovery mail combined. Recovery can use the full allowance. |
+| `ALERTS_MAIL_DAILY_CEILING` | `20`, the default for confirmation and recovery mail combined. Recovery can use the full class allowance subject to the shared reserve. |
 | `ALERTS_TURNSTILE_HOSTNAMES` | `plastiverse.live`, the default. Comma-separate any additional exact hostnames. |
 | `ALERTS_SEND_DAILY_CEILING`, `ALERTS_SEND_MONTHLY_CEILING` | `80` and `2400` by default for digest attempts. |
+| `MAIL_TRANSACTIONAL_DAILY_RESERVE`, `MAIL_TRANSACTIONAL_MONTHLY_RESERVE` | `20` and `600`. Digests, ambassador welcome mail and reminders yield this capacity to sign-in, confirmation and recovery. |
+| `MAIL_SIGNIN_DAILY_RESERVE`, `MAIL_SIGNIN_MONTHLY_RESERVE` | `5` and `150` of the shared allowance are available only to `/auth/start`. |
 
 Set Worker secrets `ALERTS_PILOT_KEY` (an independent random key), `ALERTS_PILOT_ALLOWLIST` (comma-separated
 lowercase hex hashes) and `RESEND_WEBHOOK_SECRET` (the Resend endpoint signing secret, including `whsec_`).
@@ -137,18 +162,30 @@ and `RESEND_API_KEY`. Keep `MAIL_MODE = "resend"` for actual delivery. Enable Re
 
 | Public request | Response |
 | --- | --- |
-| `GET /alerts/status` | 200 `{ok:true, open, paused}`. `open` is true in public and pilot mode with D1 bound. `paused` is true when open and either full or manually paused. |
-| Public sign-up at the cap or during a manual pause | 503 `{ok:false,error:"signups_paused"}`. Confirmation, settings, recovery and unsubscribe still work. |
-| Public sign-up with only the mail reserve left | 503 `{ok:false,error:"alerts_busy"}`. |
-| Valid sign-up in pilot mode | 200 `{ok:true,status:"check_inbox"}`. Only allowlisted addresses can enrol, subject to the same limits. Both pilot secrets must be present for enrolment. |
+| `GET /alerts/status` | 200 `{ok:true, open, paused}`. `open` is true in public and pilot mode with D1 bound. `paused` reflects the manual signup pause when open. Capacity stays private. |
+| Public sign-up during a manual pause | 503 `{ok:false,error:"signups_paused"}`. Confirmation, settings, recovery and unsubscribe still work. |
+| Valid sign-up, including pilot, at capacity or with either mail quota exhausted | 200 `{ok:true,status:"check_inbox"}`. Pilot enrolment requires both pilot secrets and an allowlisted address. |
+| Valid recovery, including with either mail quota exhausted | 200 `{ok:true,status:"check_inbox_if_subscribed"}`. Existing readers can recover during a signup pause or in pilot mode. |
 | Closed reader routes | 503 `{ok:false,error:"alerts_not_open"}`. The status check is public; feed and webhook routes use their own authentication. |
 | Signup or recovery with failed Turnstile validation | 403 `{ok:false,error:"bot_check_failed"}`. Required actions are `alerts_subscribe` and `alerts_recover`, respectively. |
-| `POST /alerts/confirm/preview` and `POST /alerts/settings/preview` | Read-only previews with `{token}` in the JSON body. Legacy GET previews return 410 when alerts are open. |
-| `POST /alerts/webhook/resend` with D1 bound | 413 for bodies above 64 KiB. 400 for missing or invalid `Content-Length`, header values above 1 KiB, more than five signature entries, or invalid signed JSON. 401 for failed Svix authentication. 200 `{ok:true}` for other signed deliveries, including ignored events and unknown recipients. |
+| `POST /alerts/confirm/preview` | Read-only preview with `{token}` in the JSON body. |
+| `POST /alerts/settings/preview` | Exchanges the email token in `{token}` once for a 30-minute `__Host-` HttpOnly cookie with `Path=/`, and returns choices and a CSRF token. |
+| `POST /alerts/settings` | Saves choices or handles `{action:"unsubscribe"}`. Only settings routes process that cookie. Both settings routes require Origin `https://plastiverse.live`. Saves and withdrawal require the cookie and `X-Alerts-CSRF`. |
+| `POST /alerts/webhook/resend` with D1 bound | 413 for bodies above 64 KiB. 400 for missing or invalid `Content-Length`, header values above 1 KiB, more than five signature entries, or invalid signed JSON. 401 for failed Svix authentication. 200 `{ok:true}` for other signed deliveries, including replays, ignored events and unknown provider message IDs. |
 
-Permanent bounces and complaints withdraw matching readers and leave a keyed suppression for 90 days.
-Owners can read aggregate withdrawals from `alert_webhook_counts` in `ALERTS_DB`. Its three columns are
-`day` (UTC midnight in Unix milliseconds), `kind` and `count`. The nightly purge removes days older than 90 days.
+Valid intake records a coarse client rate window before responding, with per-address work in `waitUntil`.
+The transactional authorization checks the live enrollment, expected state, token expiry and suppression and charges
+the daily and monthly counters before the provider call. Browser-facing confirm, manage and unsubscribe links place
+their token in a fragment. Existing site links with query tokens still work. The RFC 8058 endpoint uses a query token
+because the mail client must send it to the Worker. Keep full token-bearing URLs out of platform access logs.
+
+Permanent bounces and complaints withdraw the enrollment that owns the Resend `email_id` and leave a keyed
+suppression for 90 days. The first unmatched event increments the unknown tally for its Svix ID. The Worker
+holds the keyed message ID and event metadata for 72 hours so an early event can reconcile when the mapping
+commits. The nightly purge removes expired pending events and sessions, seven-day replay claims, and message
+mappings 30 days from sending. A separate nightly scan cursor carries due reminders beyond the three-candidate
+limit to later ticks. Delivery retries use AES-GCM with an HKDF-derived key from `ALERTS_HASH_KEY`. Keep that key
+stable while retries and provider-ID mappings are live.
 
 ## Deploy (owner-approved only)
 

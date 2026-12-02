@@ -195,10 +195,9 @@ check("subscribe payload has exactly the contract keys", () => {
   assert.deepEqual(body.journal, {excludeSources: [], minCitedness: 1});
 });
 
-check("settings payload carries the current token and no email", () => {
-  const body = buildSettingsPayload({state: {...emptyState(), places: ["NO"]}, token: TOKEN});
-  assert.deepEqual(Object.keys(body).sort(), ["follows", "journal", "rules", "token"]);
-  assert.equal(body.token, TOKEN);
+check("settings payload contains only preferences", () => {
+  const body = buildSettingsPayload({...emptyState(), places: ["NO"]});
+  assert.deepEqual(Object.keys(body).sort(), ["follows", "journal", "rules"]);
   assert.deepEqual(body.journal, {excludeSources: [], minCitedness: null});
 });
 
@@ -308,18 +307,19 @@ function makeEl() {
       if (!children.has(sel)) children.set(sel, makeEl());
       return children.get(sel);
     },
+    querySelectorAll() { return []; },
     addEventListener(type, fn) { listeners[type] = fn; },
     async click() { await listeners.click({currentTarget: el, target: el}); },
   };
   return el;
 }
 
-function installBrowser({search, responses}) {
+function installBrowser({search = "", hash = "", responses}) {
   const requests = [];
   const urlCalls = [];
-  const loc = {search, pathname: "/updates/x", hash: ""};
+  const loc = {search, pathname: "/updates/x", hash};
   globalThis.location = loc;
-  globalThis.history = {replaceState(_state, _title, url) { urlCalls.push(url); loc.search = ""; }};
+  globalThis.history = {replaceState(_state, _title, url) { urlCalls.push(url); loc.search = ""; loc.hash = new URL(url, "https://plastiverse.live").hash; }};
   const trap = () => { throw new Error("browser storage must not be used"); };
   Object.defineProperty(globalThis, "localStorage", {configurable: true, get: trap});
   Object.defineProperty(globalThis, "sessionStorage", {configurable: true, get: trap});
@@ -327,7 +327,7 @@ function installBrowser({search, responses}) {
   globalThis.window = {turnstile: {render: () => 1, reset() {}}};
   globalThis.fetch = async (url, options = {}) => {
     const method = options.method || "GET";
-    requests.push({url: String(url), method, body: options.body, credentials: options.credentials, referrerPolicy: options.referrerPolicy});
+    requests.push({url: String(url), method, body: options.body, headers: options.headers, fragment: loc.hash, credentials: options.credentials, referrerPolicy: options.referrerPolicy});
     const key = `${method} ${new URL(String(url)).pathname}`;
     const [status, data] = responses[key] || [404, {ok: false, error: "not_found"}];
     return {ok: status < 400, status, json: async () => data};
@@ -396,14 +396,77 @@ check("manage page: token stripped, settings preview posts it in the body, refus
   const root = makeEl();
   await mountManage(root);
   assert.equal(urlCalls.length, 1);
+  assert.equal(requests.length, 0);
+  await root.querySelector("[data-open-settings]").click();
   const posts = requests.filter((r) => r.method === "POST");
   assert.equal(posts.length, 1);
   assert.equal(new URL(posts[0].url).pathname, "/alerts/settings/preview");
   assert.equal(new URL(posts[0].url).search, "");
   assert.deepEqual(JSON.parse(posts[0].body), {token: TOKEN});
+  assert.equal(posts[0].credentials, "include");
   const text = root.querySelector('[data-status="page"]').textContent;
   assert.match(text, /expired or was already used/);
   assert.ok(!/subscribed|no such|not found|unknown address/i.test(text));
+});
+
+check("manage page: exchanges once, then uses the cookie and CSRF header for saves and withdrawal", async () => {
+  const csrfToken = "c".repeat(43);
+  const {requests} = installBrowser({
+    search: `?token=${TOKEN}`,
+    responses: {
+      "POST /alerts/settings/preview": [200, {
+        ok: true, csrfToken, preferences: {rules: [{allTopics: true, topics: [], places: ["world"]}]},
+      }],
+      "POST /alerts/settings": [200, {ok: true}],
+      "GET /data/global/countries.json": [200, {countries: []}],
+      "GET /data/global/regions.json": [200, {regions: []}],
+    },
+  });
+  const root = makeEl();
+  await mountManage(root);
+  assert.equal(requests.length, 0);
+  await root.querySelector("[data-open-settings]").click();
+  assert.equal(root.querySelector("[data-manage]").hidden, false);
+  await root.querySelector("[data-save]").click();
+  await root.querySelector("[data-save]").click();
+  await root.querySelector("[data-stop]").click();
+  const [exchange, ...writes] = requests.filter((request) => request.method === "POST");
+  assert.deepEqual(JSON.parse(exchange.body), {token: TOKEN});
+  assert.equal(exchange.headers["X-Alerts-CSRF"], undefined);
+  assert.equal(writes.length, 3);
+  for (const request of [exchange, ...writes]) assert.equal(request.credentials, "include");
+  for (const request of writes) {
+    assert.equal(new URL(request.url).pathname, "/alerts/settings");
+    assert.equal(request.headers["X-Alerts-CSRF"], csrfToken);
+    assert.equal(JSON.parse(request.body).token, undefined);
+  }
+  assert.deepEqual(JSON.parse(writes[2].body), {action: "unsubscribe"});
+  assert.equal(root.querySelector("[data-manage]").hidden, true);
+});
+
+check("all email pages strip fragment tokens before requesting anything and keep legacy link support", async () => {
+  for (const [mount, path, click] of [
+    [mountConfirm, "/alerts/confirm/preview", null],
+    [mountManage, "/alerts/settings/preview", (root) => root.querySelector("[data-open-settings]").click()],
+    [mountUnsubscribe, "/alerts/unsubscribe", (root) => root.querySelector("[data-action]").querySelector("[data-stop]").click()],
+  ]) {
+    const {requests, urlCalls} = installBrowser({
+      search: `?token=${"s".repeat(43)}`, hash: `#token=${TOKEN}`,
+      responses: {
+        [`POST ${path}`]: [200, {ok: true, valid: true}],
+        "GET /data/global/countries.json": [200, {countries: []}],
+        "GET /data/global/regions.json": [200, {regions: []}],
+      },
+    });
+    const root = makeEl();
+    await mount(root);
+    if (click) await click(root);
+    assert.deepEqual(urlCalls, ["/updates/x"]);
+    assert.equal(location.hash, "");
+    assert.ok(requests.every((request) => request.fragment === ""));
+    const post = requests.find((request) => new URL(request.url).pathname === path);
+    assert.deepEqual(JSON.parse(post.body), {token: TOKEN});
+  }
 });
 
 check("the shared header menu opens, closes on Escape and returns a cleanup", () => {

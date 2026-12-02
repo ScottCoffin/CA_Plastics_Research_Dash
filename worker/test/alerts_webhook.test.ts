@@ -1,10 +1,12 @@
 import { env } from "cloudflare:test";
 import { beforeEach, expect, it } from "vitest";
 import { issueAlertToken } from "../src/alerts";
+import { runAlertSends } from "../src/alerts_send";
+import { alertMailMapping } from "../src/alerts_webhook";
 import { keyedHash } from "../src/crypto";
 import type { Env } from "../src/env";
 import { handle } from "../src/index";
-import { alertRequest, clearAlerts, DAY, mockAlertsTurnstile, outboxToken, rowCount, signupBody } from "./alerts_fixtures";
+import { alertRequest, clearAlerts, DAY, mockAlertsTurnstile, outboxToken, publishWeek, rowCount, seedSubscriber, signupBody, work } from "./alerts_fixtures";
 import { SITE } from "./helpers";
 
 const NOW = Date.UTC(2026, 11, 1, 12);
@@ -18,8 +20,7 @@ beforeEach(async () => {
   mockAlertsTurnstile();
 });
 
-async function signedHeaders(body: string, timestamp = EPOCH): Promise<Headers> {
-  const id = "msg_test";
+async function signedHeaders(body: string, timestamp = EPOCH, id = "msg_test"): Promise<Headers> {
   const encode = new TextEncoder();
   const key = await crypto.subtle.importKey("raw", encode.encode(SIGNING_KEY), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   const sig = new Uint8Array(await crypto.subtle.sign("HMAC", key, encode.encode(`${id}.${timestamp}.${body}`)));
@@ -36,8 +37,8 @@ async function webhook(body: string, headers?: Headers, overrides: Partial<Env> 
     { ...env, ALERTS_OPEN: "false", ...overrides }, NOW);
 }
 
-function complaint(...to: string[]): string {
-  return JSON.stringify({ type: "email.complained", data: { to } });
+function complaint(emailId: string, ...to: string[]): string {
+  return JSON.stringify({ type: "email.complained", data: { email_id: emailId, to } });
 }
 
 const enroll = (email: string, body = signupBody(email)) => alertRequest("/alerts/subscribe", body, {}, NOW);
@@ -127,74 +128,161 @@ it("accepts exactly 64 KiB, five signature entries and a 1 KiB header", async ()
   expect((await webhook(body, headers)).status).toBe(200);
 });
 
-it("withdraws all known recipients of a permanent bounce, erases their children and counts each once", async () => {
+async function enrollmentId(email: string): Promise<string> {
+  return (await env.ALERTS_DB.prepare("SELECT id FROM alert_subscribers WHERE email = ?1").bind(email).first<string>("id"))!;
+}
+
+async function recordMail(providerId: string, email: string): Promise<void> {
+  await env.ALERTS_DB.batch(await alertMailMapping(env.ALERTS_DB, env, providerId, await enrollmentId(email), NOW, NOW));
+}
+
+it("withdraws the correlated enrollment, erases its children, and claims a replay only once", async () => {
   const active = "active@example.org";
-  const pending = "pending@example.org";
   const other = "keep@example.org";
   expect((await enroll(active, {
     ...signupBody(active), rules: [{ topics: ["t1"], places: ["world"] }],
     follows: { authors: ["A1"], institutions: ["I1"] }, journal: { excludeSources: ["S1"] },
   })).status).toBe(200);
-  const confirm = await outboxToken(active);
-  expect((await alertRequest("/alerts/confirm", { token: confirm }, {}, NOW)).status).toBe(200);
-  expect((await enroll(pending)).status).toBe(200);
+  expect((await alertRequest("/alerts/confirm", { token: await outboxToken(active) }, {}, NOW)).status).toBe(200);
   expect((await enroll(other)).status).toBe(200);
-  const id = (await env.ALERTS_DB.prepare("SELECT id FROM alert_subscribers WHERE email = ?1").bind(active).first<string>("id"))!;
+  const id = await enrollmentId(active);
   const unsub = await issueAlertToken(env.ALERTS_DB, id, "unsubscribe", NOW, DAY);
   await unsub.statement.run();
   await env.ALERTS_DB.prepare(
-    "INSERT INTO alert_deliveries (subscriber_id, week_start, state, preference_revision) VALUES (?1, 1, 'claimed', 1)",
-  ).bind(id).run();
+    "INSERT INTO alert_deliveries (subscriber_id, week_start, state, preference_revision, provider_id, sent_at) VALUES (?1, 1, 'sent', 1, 'digest-1', ?2)",
+  ).bind(id, NOW).run();
+  await recordMail("confirm-1", active);
 
   const body = JSON.stringify({
     type: "email.bounced",
-    data: { to: [" ACTIVE@EXAMPLE.ORG ", pending, active, "unknown@example.org"], bounce: { type: "Permanent", subType: "General" } },
+    data: { email_id: "digest-1", to: [other], bounce: { type: "Permanent", subType: "General" } },
   });
   const signed = await signedHeaders(body);
-  expect((await webhook(body, signed)).status).toBe(200);
-  expect((await webhook(body, signed)).status).toBe(200);
+  const responses = await Promise.all([webhook(body, signed), webhook(body, signed)]);
+  expect(responses.map((r) => r.status)).toEqual([200, 200]);
+  expect(await rowCount("alert_webhook_replays")).toBe(1);
   expect(await rowCount("alert_subscribers")).toBe(1);
   expect(await env.ALERTS_DB.prepare("SELECT email FROM alert_subscribers").first("email")).toBe(other);
   for (const table of ["alert_rules", "alert_rule_places", "alert_journal_filters", "alert_tokens"]) {
     expect(await rowCount(table), table).toBe(1);
   }
-  for (const table of ["alert_rule_topics", "alert_follows", "alert_journal_exclusions", "alert_deliveries"]) {
+  for (const table of ["alert_rule_topics", "alert_follows", "alert_journal_exclusions", "alert_deliveries", "alert_mail_messages"]) {
     expect(await rowCount(table), table).toBe(0);
   }
   const suppressed = await env.ALERTS_DB.prepare("SELECT * FROM alert_suppressions").all();
-  const hashes = await Promise.all([active, pending].map((email) => keyedHash(env.ALERTS_HASH_KEY!, "alerts-email", email)));
-  expect(suppressed.results).toEqual(expect.arrayContaining(hashes.map((address_hash) => ({
-    address_hash, reason: "hard_bounce", created_at: NOW, expires_at: NOW + 90 * DAY,
-  }))));
-  expect(suppressed.results).toHaveLength(2);
+  expect(suppressed.results).toEqual([{
+    address_hash: await keyedHash(env.ALERTS_HASH_KEY!, "alerts-email", active), reason: "hard_bounce",
+    created_at: NOW, expires_at: NOW + 90 * DAY,
+  }]);
   expect(await env.ALERTS_DB.prepare("SELECT * FROM alert_webhook_counts").all().then((res) => res.results))
-    .toEqual([{ day: NOW - DAY / 2, kind: "hard_bounce", count: 2 }]);
+    .toEqual([{ day: NOW - DAY / 2, kind: "hard_bounce", count: 1 }]);
   expect((await enroll(active)).status).toBe(200);
   expect(await rowCount("alert_subscribers")).toBe(1);
 });
 
-it("ignores soft bounces and unknown recipients, then aggregates complaints for known readers", async () => {
-  const first = "first@example.org";
-  const second = "second@example.org";
-  expect((await enroll(first)).status).toBe(200);
-  expect((await enroll(second)).status).toBe(200);
-  const soft = JSON.stringify({ type: "email.bounced", data: { to: [first], bounce: { type: "Transient" } } });
-  for (const ignored of [soft, complaint("unknown@example.org"), JSON.stringify({ type: "email.delivered", data: { to: [first] } })]) {
-    const response = await webhook(ignored);
+it("counts a stale email_id and ambassador mail as unknown even when their address has an active enrollment", async () => {
+  const email = "same@example.org";
+  await enroll(email);
+  await recordMail("old-confirm", email);
+  const oldId = await enrollmentId(email);
+  const unsub = await issueAlertToken(env.ALERTS_DB, oldId, "unsubscribe", NOW, DAY);
+  await unsub.statement.run();
+  expect((await alertRequest("/alerts/unsubscribe", { token: unsub.token }, {}, NOW)).status).toBe(200);
+  await enroll(email);
+  expect((await alertRequest("/alerts/confirm", { token: await outboxToken(email) }, {}, NOW)).status).toBe(200);
+  const newId = await enrollmentId(email);
+  expect(newId).not.toBe(oldId);
+
+  for (const providerId of ["old-confirm", "ambassador-sign-in"]) {
+    const body = complaint(providerId, email);
+    const headers = await signedHeaders(body, EPOCH, `msg_${providerId}`);
+    const response = await webhook(body, headers);
     expect(response.status).toBe(200);
     expect(await response.json()).toEqual({ ok: true });
+    expect(await enrollmentId(email)).toBe(newId);
   }
   expect(await rowCount("alert_suppressions")).toBe(0);
-  expect(await rowCount("alert_webhook_counts")).toBe(0);
-  expect(await rowCount("alert_subscribers")).toBe(2);
-  for (const email of [first, second]) expect((await webhook(complaint(email))).status).toBe(200);
-  expect(await rowCount("alert_subscribers")).toBe(0);
-  expect(await rowCount("alert_suppressions")).toBe(2);
-  expect(await env.ALERTS_DB.prepare("SELECT DISTINCT reason FROM alert_suppressions").first("reason")).toBe("complaint");
-  expect(await env.ALERTS_DB.prepare("SELECT count FROM alert_webhook_counts WHERE kind = 'complaint'").first("count")).toBe(2);
+  expect(await env.ALERTS_DB.prepare("SELECT count FROM alert_webhook_counts WHERE kind = 'unknown_email_id'").first("count")).toBe(2);
 });
 
-it("uses three statements regardless of the number of recipients", async () => {
+it("ignores soft bounces and counts a complaint for a correlated pending confirmation", async () => {
+  const email = "pending@example.org";
+  await enroll(email);
+  await recordMail("confirm-pending", email);
+  const soft = JSON.stringify({ type: "email.bounced", data: { email_id: "confirm-pending", bounce: { type: "Transient" } } });
+  expect((await webhook(soft)).status).toBe(200);
+  expect(await rowCount("alert_subscribers")).toBe(1);
+  expect(await rowCount("alert_webhook_counts")).toBe(0);
+  const body = complaint("confirm-pending");
+  expect((await webhook(body, await signedHeaders(body, EPOCH, "msg_complaint"))).status).toBe(200);
+  expect(await rowCount("alert_subscribers")).toBe(0);
+  expect(await env.ALERTS_DB.prepare("SELECT count FROM alert_webhook_counts WHERE kind = 'complaint'").first("count")).toBe(1);
+});
+
+it.each(["confirm", "digest"])("reconciles a signed complaint that beats the %s provider response", async (kind) => {
+  const providerId = `early-${kind}`;
+  const email = "reader@example.org";
+  const event = complaint(providerId, email);
+
+  const deliverEarly = async () => {
+    const headers = await signedHeaders(event);
+    expect((await webhook(event, headers)).status).toBe(200);
+    expect((await webhook(event, headers)).status).toBe(200);
+    expect(await rowCount("alert_subscribers")).toBe(1);
+    const pending = await env.ALERTS_DB.prepare("SELECT * FROM alert_webhook_pending").first();
+    expect(pending).toEqual({
+      provider_hash: await keyedHash(env.ALERTS_HASH_KEY!, "alerts-resend-id", providerId),
+      kind: "complaint", received_at: NOW, expires_at: NOW + 3 * DAY, subscriber_id: null,
+    });
+    return providerId;
+  };
+
+  if (kind === "confirm") {
+    // A transient mapping failure must retry the database write, not the provider call.
+    let mappingPrepared = false;
+    let mappingAttempts = 0;
+    const db = env.ALERTS_DB;
+    const flakyMappingDb = {
+      prepare(sql: string) {
+        if (sql.startsWith("INSERT INTO alert_mail_messages")) mappingPrepared = true;
+        return db.prepare(sql);
+      },
+      async batch(statements: D1PreparedStatement[]) {
+        if (mappingPrepared && ++mappingAttempts === 1) throw new Error("transient mapping failure");
+        return db.batch(statements);
+      },
+    } as unknown as D1Database;
+    const previousFetch = globalThis.fetch;
+    let sent = 0;
+    globalThis.fetch = async (input, init) => {
+      if (input !== "https://api.resend.com/emails") return previousFetch(input, init);
+      sent++;
+      return Response.json({ id: await deliverEarly() });
+    };
+    try {
+      expect((await alertRequest("/alerts/subscribe", signupBody(email), {
+        ALERTS_DB: flakyMappingDb, MAIL_MODE: "resend", RESEND_API_KEY: "test-resend",
+      }, NOW)).status).toBe(200);
+      expect(mappingAttempts).toBe(2);
+      expect(sent).toBe(1);
+    } finally {
+      globalThis.fetch = previousFetch;
+    }
+  } else {
+    await seedSubscriber([{ topics: "all", places: ["world"] }], { email });
+    expect((await publishWeek("2026-11-23", [work("W1")])).status).toBe(200);
+    expect((await runAlertSends(env, NOW, { send: deliverEarly })).sent).toBe(1);
+  }
+
+  expect(await rowCount("alert_webhook_pending")).toBe(0);
+  expect(await rowCount("alert_subscribers")).toBe(0);
+  expect(await env.ALERTS_DB.prepare("SELECT reason FROM alert_suppressions").first("reason")).toBe("complaint");
+  expect((await env.ALERTS_DB.prepare("SELECT kind, count FROM alert_webhook_counts ORDER BY kind").all()).results).toEqual([
+    { kind: "complaint", count: 1 }, { kind: "unknown_email_id", count: 1 },
+  ]);
+});
+
+it("uses four statements regardless of the number of recipients in the signed event", async () => {
   let statements = 0;
   const db = env.ALERTS_DB;
   const measured = {
@@ -207,7 +295,7 @@ it("uses three statements regardless of the number of recipients", async () => {
   for (const size of [1, 20]) {
     const recipients = Array.from({ length: size }, (_, i) => `user${i}@example.org`);
     statements = 0;
-    expect((await webhook(complaint(...recipients), undefined, { ALERTS_DB: measured })).status).toBe(200);
-    expect(statements).toBe(3);
+    expect((await webhook(complaint("unknown", ...recipients), undefined, { ALERTS_DB: measured })).status).toBe(200);
+    expect(statements).toBe(4);
   }
 });

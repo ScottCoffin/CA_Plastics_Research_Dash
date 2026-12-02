@@ -1,24 +1,28 @@
 // ALERTS-GLOBAL slice 4a: the research-updates pages (/updates, /updates/confirm, /updates/manage,
 // /updates/unsubscribe). Pure rules live in updates_model.js; this module draws the pages, calls the Worker
 // (API_BASE from api_config.js) and handles the Turnstile widget. Styles: updates.css.
-// Nothing is stored in the browser. The manage token is read from the URL once and then removed from the
-// address bar; after each save the new token is kept in memory only.
+// The manage link is removed from the address bar and exchanged for an HttpOnly cookie.
+// The CSRF token stays in page memory.
 import {API_BASE, TURNSTILE_SCRIPT, TURNSTILE_SITE_KEY} from "./api_config.js";
 import * as M from "./updates_model.js";
 import {fillRegionsPops} from "./regions_pop.js";
 
 export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 
-// One request helper for the Worker. Never sends cookies. Network failures come back as status 0.
-export async function alertsApi(path, {method = "GET", body} = {}) {
+// Only settings requests include the settings cookie. Network failures come back as status 0.
+export async function alertsApi(path, {method = "GET", body, csrfToken} = {}) {
+  const settings = path === "/alerts/settings" || path === "/alerts/settings/preview";
   let response;
   try {
     response = await fetch(`${API_BASE}${path}`, {
       method,
-      credentials: "omit",
+      credentials: settings ? "include" : "omit",
       cache: "no-store",
       referrerPolicy: "no-referrer",
-      headers: body === undefined ? {} : {"Content-Type": "application/json"},
+      headers: {
+        ...(body === undefined ? {} : {"Content-Type": "application/json"}),
+        ...(settings && csrfToken ? {"X-Alerts-CSRF": csrfToken} : {}),
+      },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
   } catch {
@@ -76,8 +80,12 @@ function resetTurnstile(widgetId) {
 
 // Reads the token and removes it from the address bar. Called once per page load.
 export function takeToken() {
-  const token = M.tokenFromSearch(location.search);
-  if (location.search) history.replaceState(null, "", location.pathname + location.hash);
+  const fragment = location.hash.slice(1);
+  const hasFragmentToken = new URLSearchParams(fragment).has("token");
+  const token = M.tokenFromSearch(hasFragmentToken ? fragment : location.search);
+  if (location.search || hasFragmentToken) {
+    history.replaceState(null, "", location.pathname + (hasFragmentToken ? "" : location.hash));
+  }
   return token;
 }
 
@@ -427,7 +435,7 @@ function bindSignupForm(root, choices) {
   const form = root.querySelector("[data-subscribe]");
   const send = root.querySelector("[data-send]");
   const pauseNotice = root.querySelector("[data-signups-paused]");
-  const pausedMessage = "Sign-ups are full for now. The site and its feeds are still available.";
+  const pausedMessage = "Sign-ups are paused for now. The site and its feeds are still available.";
   const formStatus = (text) => {
     root.querySelector('[data-status="form"]').textContent = text;
   };
@@ -560,8 +568,9 @@ const recoverMarkup = `
 
 export async function mountManage(root) {
   if (!root) return;
-  const token0 = takeToken();
-  root.innerHTML = `<p class="upd-status" data-status="page" role="status">Loading your choices.</p>
+  let token = takeToken();
+  root.innerHTML = `<p class="upd-status" data-status="page" role="status"></p>
+    <button class="upd-btn primary" type="button" data-open-settings hidden>Open settings</button>
     <section class="upd-section" data-manage hidden aria-labelledby="upd-manage-title">
       <h2 id="upd-manage-title">Your research alerts</h2>
       <div data-choices></div>
@@ -577,8 +586,7 @@ export async function mountManage(root) {
   const pageStatus = (text) => {
     root.querySelector('[data-status="page"]').textContent = text;
   };
-  let token = token0;
-  let choices = null;
+  let csrfToken = null;
   let recoverWidget = null;
   let recoverToken = "";
   let recoverWidgetId = null;
@@ -601,8 +609,8 @@ export async function mountManage(root) {
     }
   };
   const saveButton = () => root.querySelector("[data-save]");
-  const stopTokenRefused = (result) => {
-    token = null;
+  const sessionRefused = (result) => {
+    csrfToken = null;
     if (saveButton()) saveButton().disabled = true;
     showRecover(M.errorMessage(result.status, result.error));
   };
@@ -633,84 +641,94 @@ export async function mountManage(root) {
     return;
   }
 
-  const [catalog, settings] = await Promise.all([
-    loadPlaceCatalog().catch(() => null),
-    alertsApi("/alerts/settings/preview", {method: "POST", body: {token}}),
-  ]);
-  if (!catalog) {
-    pageStatus("The place list could not load. Reload this page to try again.");
-    return;
-  }
-  if (!settings.ok) {
-    if (M.isNotOpen(settings)) {
-      pageStatus("Research updates open soon. Your choices will appear here once updates open.");
+  const open = root.querySelector("[data-open-settings]");
+  open.hidden = false;
+  open.addEventListener("click", async () => {
+    open.disabled = true;
+    pageStatus("Loading your choices.");
+    const catalog = await loadPlaceCatalog().catch(() => null);
+    if (!catalog) {
+      pageStatus("The place list could not load. Try opening settings again.");
+      open.disabled = false;
       return;
     }
-    pageStatus(M.errorMessage(settings.status, settings.error));
-    if (M.isInvalidToken(settings) || settings.status === 400) {
-      token = null;
-      showRecover("");
+    const settings = await alertsApi("/alerts/settings/preview", {method: "POST", body: {token}});
+    if (!settings.ok) {
+      open.disabled = false;
+      if (M.isNotOpen(settings)) {
+        pageStatus("Research updates open soon. Your choices will appear here once updates open.");
+        return;
+      }
+      pageStatus(M.errorMessage(settings.status, settings.error));
+      if (M.isInvalidToken(settings) || settings.status === 400) {
+        token = null;
+        open.hidden = true;
+        showRecover("");
+      }
+      return;
     }
-    return;
-  }
-  const loaded = M.stateFromPreferences(settings.data.preferences);
-  pageStatus("");
-  manage.hidden = false;
-  choices = mountChoices(manage.querySelector("[data-choices]"), {catalog, initial: loaded.state});
-  if (loaded.extraRules) {
-    choices.status("save", `Your saved choices have ${loaded.extraRules + 1} rules. This page shows the first one. Saving replaces all of them.`);
-  }
+    token = null;
+    csrfToken = settings.data.csrfToken;
+    open.hidden = true;
+    const loaded = M.stateFromPreferences(settings.data.preferences);
+    pageStatus("");
+    manage.hidden = false;
+    const choices = mountChoices(manage.querySelector("[data-choices]"), {catalog, initial: loaded.state});
+    if (loaded.extraRules) {
+      choices.status("save", `Your saved choices have ${loaded.extraRules + 1} rules. This page shows the first one. Saving replaces all of them.`);
+    }
 
-  saveButton().addEventListener("click", async () => {
-    const state = choices.get();
-    const problem = M.choicesProblem(state);
-    if (problem) {
-      choices.status("save", problem);
-      return;
-    }
-    if (!token) {
-      showRecover("Request a fresh link first. Your choices stay on this page.");
-      return;
-    }
-    const result = await alertsApi("/alerts/settings", {
-      method: "POST",
-      body: M.buildSettingsPayload({state, token}),
+    saveButton().addEventListener("click", async () => {
+      const state = choices.get();
+      const problem = M.choicesProblem(state);
+      if (problem) {
+        choices.status("save", problem);
+        return;
+      }
+      if (!csrfToken) {
+        showRecover("Request a fresh link first. Your choices stay on this page.");
+        return;
+      }
+      const result = await alertsApi("/alerts/settings", {
+        method: "POST",
+        body: M.buildSettingsPayload(state),
+        csrfToken,
+      });
+      if (result.ok) {
+        choices.status("save", "Your choices are saved.");
+        return;
+      }
+      if (M.isNotOpen(result)) {
+        choices.status("save", "Research updates open soon. Your choices are kept on this page.");
+        return;
+      }
+      if (result.error === "invalid_session" || result.error === "invalid_csrf") {
+        sessionRefused(result);
+        choices.status("save", "Your choices are kept on this page. Request a fresh link to save them.");
+        return;
+      }
+      choices.status("save", M.errorMessage(result.status, result.error));
     });
-    if (result.ok) {
-      // The old token is used up; the new one stays in memory for the next save.
-      token = result.data.token;
-      choices.status("save", "Your choices are saved.");
-      return;
-    }
-    if (M.isNotOpen(result)) {
-      choices.status("save", "Research updates open soon. Your choices are kept on this page.");
-      return;
-    }
-    if (result.error === "invalid_token") {
-      stopTokenRefused(result);
-      choices.status("save", "Your choices are kept on this page. Request a fresh link to save them.");
-      return;
-    }
-    choices.status("save", M.errorMessage(result.status, result.error));
-  });
 
-  root.querySelector("[data-stop]").addEventListener("click", async (event) => {
-    if (!token) {
-      showRecover("Request a fresh link first.");
-      return;
-    }
-    const button = event.currentTarget;
-    button.disabled = true;
-    const result = await alertsApi("/alerts/unsubscribe", {method: "POST", body: {token}});
-    if (result.ok) {
-      manage.hidden = true;
-      recover.hidden = true;
-      pageStatus("Weekly updates are stopped. You will not get more research emails.");
-      return;
-    }
-    button.disabled = false;
-    if (result.error === "invalid_token") stopTokenRefused(result);
-    else pageStatus(M.errorMessage(result.status, result.error));
+    root.querySelector("[data-stop]").addEventListener("click", async (event) => {
+      if (!csrfToken) {
+        showRecover("Request a fresh link first.");
+        return;
+      }
+      const button = event.currentTarget;
+      button.disabled = true;
+      const result = await alertsApi("/alerts/settings", {method: "POST", body: {action: "unsubscribe"}, csrfToken});
+      if (result.ok) {
+        csrfToken = null;
+        manage.hidden = true;
+        recover.hidden = true;
+        pageStatus("Weekly updates are stopped. You will not get more research emails.");
+        return;
+      }
+      button.disabled = false;
+      if (result.error === "invalid_session" || result.error === "invalid_csrf") sessionRefused(result);
+      else pageStatus(M.errorMessage(result.status, result.error));
+    });
   });
 }
 

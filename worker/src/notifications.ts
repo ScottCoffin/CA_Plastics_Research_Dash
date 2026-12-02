@@ -73,7 +73,7 @@ export async function queueWelcome(env: Env, ambassadorId: string, now: number):
       workspaceUrl: env.WORKSPACE_URL,
       links,
     });
-    await chooseSender(env).send({
+    await chooseSender(env, "background").send({
       to: row.email,
       subject: mail.subject,
       text: mail.text,

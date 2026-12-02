@@ -9,6 +9,11 @@ export const HOUR = 60 * 60 * 1000;
 
 export const ALERTS_TABLES = [
   "alert_webhook_counts",
+  "alert_webhook_replays",
+  "alert_webhook_pending",
+  "reminder_scan_cursor",
+  "alert_mail_messages",
+  "alert_settings_sessions",
   "alert_staged_chunks",
   "alert_deliveries",
   "alert_week_sources",
@@ -49,12 +54,22 @@ export function mockAlertsTurnstile(): void {
   };
 }
 
-export function alertRequest(path: string, body?: unknown, overrides: Partial<Env> = {}, now = Date.now()): Promise<Response> {
+export async function settingsSessionHeaders(response: Response): Promise<Record<string, string>> {
+  const cookie = response.headers.get("Set-Cookie");
+  if (!cookie) throw new Error("settings cookie missing");
+  const { csrfToken } = await response.clone().json<{ csrfToken: string }>();
+  return { Cookie: cookie.split(";")[0], "X-Alerts-CSRF": csrfToken };
+}
+
+export function alertRequest(
+  path: string, body?: unknown, overrides: Partial<Env> = {}, now = Date.now(), headers: Record<string, string> = {},
+  executionCtx?: ExecutionContext, clock?: () => number,
+): Promise<Response> {
   return handle(new Request(`${SITE}${path}`, body === undefined ? {} : {
     method: "POST",
-    headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.50" },
+    headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.50", Origin: SITE, ...headers },
     body: JSON.stringify(body),
-  }), { ...env, ...overrides }, now);
+  }), { ...env, ...overrides }, now, undefined, executionCtx, clock);
 }
 
 export function signupBody(email: string): Record<string, unknown> {

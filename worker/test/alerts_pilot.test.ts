@@ -2,7 +2,7 @@ import { env } from "cloudflare:test";
 import { beforeEach, expect, it } from "vitest";
 import { runAlertSends } from "../src/alerts_send";
 import type { Env } from "../src/env";
-import { alertRequest, clearAlerts, mockAlertsTurnstile, outboxToken, publishWeek, rowCount, seedSubscriber, sendTime, signupBody, weekMs, work } from "./alerts_fixtures";
+import { alertRequest, clearAlerts, mockAlertsTurnstile, outboxToken, publishWeek, rowCount, seedSubscriber, sendTime, settingsSessionHeaders, signupBody, weekMs, work } from "./alerts_fixtures";
 
 // A fixed Node crypto vector over the normalized address, with no purpose prefix.
 const invite = "invite@example.org";
@@ -14,10 +14,10 @@ beforeEach(async () => {
   mockAlertsTurnstile();
 });
 
-it("enrols only matching hashes and gives outsiders the exact accepted answer with no writes", async () => {
+it("enrols only matching hashes and gives outsiders the exact accepted answer without creating an enrollment or charging mail", async () => {
   const pilot = { ALERTS_OPEN: "pilot", ALERTS_PILOT_KEY: key, ALERTS_PILOT_ALLOWLIST: `bad, ${hash}` };
   const outside = await alertRequest("/alerts/subscribe", signupBody("outside@example.org"), pilot);
-  for (const table of ["alert_subscribers", "alert_rate_windows", "alert_quota", "alert_tokens"]) expect(await rowCount(table)).toBe(0);
+  for (const table of ["alert_subscribers", "alert_quota", "alert_tokens"]) expect(await rowCount(table)).toBe(0);
   expect(await rowCount("outbox", env.DB)).toBe(0);
   const allowed = await alertRequest("/alerts/subscribe", signupBody(" INVITE@Example.Org "), pilot);
   expect(allowed.status).toBe(200);
@@ -35,7 +35,7 @@ it.each([
   const response = await alertRequest("/alerts/subscribe", signupBody(invite), { ALERTS_OPEN: "pilot", ...config });
   expect(response.status).toBe(200);
   expect(await response.json()).toEqual({ ok: true, status: "check_inbox" });
-  for (const table of ["alert_subscribers", "alert_rate_windows", "alert_quota", "alert_tokens"]) expect(await rowCount(table)).toBe(0);
+  for (const table of ["alert_subscribers", "alert_quota", "alert_tokens"]) expect(await rowCount(table)).toBe(0);
   expect(await rowCount("outbox", env.DB)).toBe(0);
 });
 
@@ -102,10 +102,10 @@ it("treats a non-invited confirmation like an unknown link while keeping setting
   expect((await alertRequest("/alerts/confirm", { token }, {}, now)).status).toBe(200);
   expect((await alertRequest("/alerts/recover", { email, turnstileToken: "recover-token" }, pilot, now)).status).toBe(200);
   const manage = await outboxToken(email);
-  expect((await alertRequest("/alerts/settings/preview", { token: manage }, pilot, now)).status).toBe(200);
-  const saved = await alertRequest("/alerts/settings", { token: manage, rules: [{ topics: "all", places: ["KE"] }] }, pilot, now);
+  const headers = await settingsSessionHeaders(await alertRequest("/alerts/settings/preview", { token: manage }, pilot, now));
+  const saved = await alertRequest("/alerts/settings", { rules: [{ topics: "all", places: ["KE"] }] }, pilot, now, headers);
   expect(saved.status).toBe(200);
-  expect((await alertRequest("/alerts/unsubscribe", { token: (await saved.json<{ token: string }>()).token }, pilot, now)).status).toBe(200);
+  expect((await alertRequest("/alerts/settings", { action: "unsubscribe" }, pilot, now, headers)).status).toBe(200);
   expect(await rowCount("alert_subscribers")).toBe(0);
 });
 

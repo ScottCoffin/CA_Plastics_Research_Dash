@@ -135,3 +135,59 @@ Built by Codex Sol (Worker) and Codex Luna (cohort harness, feed watchdog); Sol 
 - Cloud watchdog: `watchdog.yml` job `alerts-feed` reruns `alerts_weekly.yml` when the last success is older than 7 days and 6 hours (or the last run failed more than 20 hours ago), and opens or comments on the issue "Research updates: weekly feed needs attention". No step needs a local machine.
 - Tests: Worker 373 passed (cohort included); focused pytest 157 passed.
 - Deferred to ALERTS-HARDEN (before `ALERTS_OPEN = "true"`): uniform answers in every address state, webhook `email_id`/`svix-id` correlation, a conditional check right before each send, an HttpOnly settings session, one shared mail budget, and a watchdog that also catches a skipped upload.
+
+## ALERTS-HARDEN (2026-12-01)
+
+The pre-deploy fix round makes `/alerts/status.paused` a manual flag. Signup checks capacity privately
+and holds pending slots atomically. At capacity the Worker acknowledges the request without creating
+a token or sending mail. One coarse client rate-window write runs on the response path. Enrollment
+lookups and writes, per-address rate windows and mail authorization run through `waitUntil`.
+
+| Valid request and state | Signup | Recovery |
+| --- | --- | --- |
+| New, pending, active, withdrawn, suppressed, outside the pilot allowlist, rate-limited, full cap, or exhausted mail quota | 200 `{ok:true,status:"check_inbox"}` | 200 `{ok:true,status:"check_inbox_if_subscribed"}` |
+| Manual signup pause in public mode | 503 `{ok:false,error:"signups_paused"}` | 200 `{ok:true,status:"check_inbox_if_subscribed"}` |
+| Manual signup pause in pilot mode | 200 `{ok:true,status:"check_inbox"}` | 200 `{ok:true,status:"check_inbox_if_subscribed"}` |
+| Reader routes closed or alerts D1 absent | 503 `{ok:false,error:"alerts_not_open"}` | 503 `{ok:false,error:"alerts_not_open"}` |
+
+Validation and Turnstile responses follow the existing contract. The pilot allowlist gates new
+enrollment, confirmation and digest delivery. Active readers can recover during pilot or a pause.
+Immediately before Resend, the transactional batch claims a live, unspent token for the original
+enrollment in the expected state, checks suppression, and reserves mail budget. The digest batch
+checks the live enrollment and preference revision. A provider call already in flight can finish.
+
+A signed hard bounce or complaint is deduplicated by Svix ID. Unmatched events keep a keyed hash of
+the provider ID, reason and timestamps for 72 hours. They carry no address and cannot withdraw
+anyone until an alerts provider-ID mapping exists. Writing a mapping also reconciles a waiting event
+in the same D1 transaction. Mail mappings keep 30 days from send time, replay claims seven days, and
+suppressions 90 days. The next purge clears expired rows.
+
+Browser-facing confirm, manage and unsubscribe links carry `#token=`. The site removes it before
+issuing requests and still accepts existing query links. RFC 8058 sends its token as a query parameter
+on the API route. Worker application logs use classes and aggregate counts. The manage page exchanges
+its one-use token for a hashed session and a CSRF token after the reader clicks Open settings. The
+cookie uses the `__Host-` prefix and `Secure; HttpOnly; SameSite=Strict; Path=/; Max-Age=1800`.
+Only settings routes process it. Writes require Origin `https://plastiverse.live` and `X-Alerts-CSRF`.
+
+Frozen retries use AES-256-GCM with a random nonce and authenticated enrollment, week and revision.
+HKDF-SHA-256 derives the key from `ALERTS_HASH_KEY` with info `plastiverse:alerts:digest-retry:aes-gcm:v1`.
+Migration `0004_alerts_harden.sql` adds send claims, the session and webhook tables, and a reminder
+scan cursor. It clears legacy retry payloads and seeds the shared counters from recorded alerts attempts.
+
+The shared guard reserves UTC daily and calendar-month capacity at final authorization. The limits
+are 100/day and 3,000/month for all mail. Background mail yields 20/day and 600/month, including the
+last 5/day and 150/month dedicated to ambassador sign-in. Digests keep their 80/day and 2,400/month
+limits. Alerts transactional mail keeps its 20/day class cap and 10/day recovery reserve, subject
+to shared budget availability. The mixed-load test exercises real `/auth/start` delivery after 80 digest
+reservations and 10 attempts each at signup and recovery, plus exhaustion of the monthly non-sign-in limit.
+The nightly reminder tick caps the scan at three candidates and 48 D1 statements including cleanup,
+purge and the mail budget. A durable cursor carries the rest to later ticks.
+
+The lead owns rollout, including cached-bundle compatibility, live quota reset verification,
+the provider-usage snapshot and a pilot browser smoke test. See the Worker README for that sequence.
+
+The fix round passed 411 Worker tests across 27 files, 19 focused framework pytest tests, all 28
+framework runtime checks, TypeScript and `git diff --check`. The 80-reader cohort sent 77 digests
+exactly once, with 42 D1 statements at peak. An in-memory upgrade from migrations 0001 through 0003
+preserved usage and webhook counts, cleared a seeded plaintext retry, reconciled a seeded early
+event and passed the foreign-key check.

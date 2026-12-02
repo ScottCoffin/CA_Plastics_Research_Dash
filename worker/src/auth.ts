@@ -20,6 +20,7 @@ export const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,253}\.[^\s@]{2,}$/;
 
 export interface Ctx {
   now: number;
+  clock?: () => number;
   /** Outbound HTTP (ORCID, OpenAlex). Injected so tests can answer without the network. */
   fetch: Fetch;
 }
@@ -124,7 +125,7 @@ export async function handleStart(request: Request, env: Env, ctx: Ctx): Promise
       const text =
         `Sign in to the Plastiverse ambassador workspace (valid 30 minutes, one use):\n\n${link}\n\n` +
         "If you did not ask for this, ignore this message.";
-      await chooseSender(env).send({
+      await chooseSender(env, "signin", ctx.clock).send({
         to: email,
         subject: "Your Plastiverse ambassador sign-in link",
         text,

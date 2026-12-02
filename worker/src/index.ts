@@ -1,4 +1,4 @@
-import { handleAlerts, handleAlertsStatus } from "./alerts";
+import { ALERTS_CSRF_HEADER, ALERTS_SETTINGS_ORIGIN, handleAlerts, handleAlertsStatus } from "./alerts";
 import { handleAlertsFeed } from "./alerts_feed";
 import { runAlertsPurge } from "./alerts_purge";
 import { runAlertSends } from "./alerts_send";
@@ -28,12 +28,12 @@ import { handleCaseAnswer, handleCaseAnswers, handleMySubmissions, handleSubmit 
 
 const ALLOWED_METHODS = "GET, POST, OPTIONS";
 
-function corsHeaders(origin: string): Record<string, string> {
+function corsHeaders(origin: string, credentials: boolean, settings: boolean): Record<string, string> {
   return {
     "Access-Control-Allow-Origin": origin,
-    "Access-Control-Allow-Credentials": "true",
+    ...(credentials ? { "Access-Control-Allow-Credentials": "true" } : {}),
     "Access-Control-Allow-Methods": ALLOWED_METHODS,
-    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Allow-Headers": settings ? `Content-Type, ${ALERTS_CSRF_HEADER}` : "Content-Type",
     "Access-Control-Max-Age": "600",
     Vary: "Origin",
   };
@@ -47,29 +47,35 @@ function corsHeaders(origin: string): Record<string, string> {
 export async function handle(
   request: Request,
   env: Env,
-  now: number = Date.now(),
+  requestNow?: number,
   fetchImpl: Fetch = liveFetch,
   executionCtx?: ExecutionContext,
+  clock?: () => number,
 ): Promise<Response> {
   const url = new URL(request.url);
   const origin = request.headers.get("Origin");
   // The email confirmation form posts from the API itself. Other endpoints keep the site CORS policy.
   const verifyPost = url.pathname === "/auth/verify" && request.method === "POST";
-  const allowedOrigin = verifyPost ? new URL(env.PUBLIC_API_URL).origin : env.ALLOWED_ORIGIN;
-  if (origin !== null && origin !== allowedOrigin) return json({ ok: false, error: "origin_not_allowed" }, 403);
+  const alertsRoute = url.pathname.startsWith("/alerts/");
+  const settings = url.pathname === "/alerts/settings" || url.pathname === "/alerts/settings/preview";
+  const allowedOrigin = settings ? ALERTS_SETTINGS_ORIGIN : verifyPost ? new URL(env.PUBLIC_API_URL).origin : env.ALLOWED_ORIGIN;
+  const originRequired = settings && (request.method === "POST" || request.method === "OPTIONS");
+  if ((originRequired || origin !== null) && origin !== allowedOrigin) return json({ ok: false, error: "origin_not_allowed" }, 403);
   const withCors = (res: Response): Response => {
-    if (origin !== null) for (const [k, v] of Object.entries(corsHeaders(origin))) res.headers.set(k, v);
+    if (origin !== null) for (const [k, v] of Object.entries(corsHeaders(origin, !alertsRoute || settings, settings))) res.headers.set(k, v);
     return res;
   };
 
   if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
 
-  const ctx: Ctx = { now, fetch: fetchImpl };
+  const readClock = clock ?? (requestNow === undefined ? Date.now : () => requestNow);
+  const now = requestNow ?? readClock();
+  const ctx: Ctx = { now, clock: readClock, fetch: fetchImpl };
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
-    if (url.pathname.startsWith("/alerts/")) {
+    if (alertsRoute) {
       if (url.pathname === "/alerts/status") {
-        return request.method === "GET" ? withCors(await handleAlertsStatus(env, now)) : methodNotAllowed();
+        return request.method === "GET" ? withCors(handleAlertsStatus(env)) : methodNotAllowed();
       }
       if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
       // The weekly feed upload answers behind its own bearer secret whenever the database is bound, so the pipeline can be
@@ -192,7 +198,7 @@ export default {
    */
   async scheduled(controller: ScheduledController, env: Env): Promise<void> {
     if (controller.cron === "*/15 * * * *") {
-      console.log("alerts sends", JSON.stringify(await runAlertSends(env, Date.now())));
+      console.log("alerts sends", JSON.stringify(await runAlertSends(env, Date.now(), undefined, Date.now)));
       return;
     }
     const counts = await runCleanup(env.DB, Date.now());
@@ -205,7 +211,7 @@ export default {
         console.error("alerts purge error", err instanceof Error ? err.name : "unknown");
       }
     }
-    const reminders = await runReminders(env, Date.now(), liveFetch);
+    const reminders = await runReminders(env, Date.now(), liveFetch, Date.now);
     console.log("reminders", JSON.stringify(reminders));
   },
 } satisfies ExportedHandler<Env>;

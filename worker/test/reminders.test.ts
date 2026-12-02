@@ -1,5 +1,7 @@
 import { env } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
+import { runAlertsPurge } from "../src/alerts_purge";
+import { runCleanup } from "../src/cleanup";
 import type { Fetch } from "../src/outbound";
 import { runReminders } from "../src/reminders";
 import { SITE, seedAmbassador } from "./helpers";
@@ -162,4 +164,62 @@ describe("fortnightly reminder", () => {
     expect(missing).toMatchObject({ sent: 0, fetch_failed: 2 });
     expect(await outboxReminders()).toHaveLength(0);
   });
+
+  it("bounds cleanup, purge and worst-case reminder work and carries the remaining candidate forward", async () => {
+    const regions = ["norway", "california", "kenya", "japan"] as const;
+    const ids: string[] = [];
+    const files: Record<string, unknown> = {};
+    for (const [i, region] of regions.entries()) {
+      const { id } = await seedAmbassador({ region, email: `reader${i}@example.org`, created_at: NOW - (40 - i) * DAY });
+      ids.push(id);
+      files[`${SITE}/data/${region}/ambassador_cases.json`] = caseFile(2);
+      await env.DB.batch([
+        env.DB.prepare("UPDATE ambassadors SET region = ?1, reminders_unanswered = 3 WHERE id = ?2").bind(region, id),
+        env.DB.prepare(
+          "INSERT INTO case_answers (ambassador_id, region, case_id, answer, answered_at) VALUES (?1, ?2, ?3, 'agree', ?4)",
+        ).bind(id, region, caseId(1), NOW - DAY),
+      ]);
+    }
+
+    let statements = 0;
+    let batchSavings = 0;
+    const measured = (db: D1Database): D1Database => ({
+      prepare(sql: string) {
+        statements++;
+        return db.prepare(sql);
+      },
+      batch(statements: D1PreparedStatement[]) {
+        batchSavings += statements.length - 1;
+        return db.batch(statements);
+      },
+    }) as unknown as D1Database;
+    const fakeEnv = { ...env, DB: measured(env.DB), ALERTS_DB: measured(env.ALERTS_DB), MAIL_MODE: "resend", RESEND_API_KEY: "test-resend" };
+    const priorFetch = globalThis.fetch;
+    const recipients: string[] = [];
+    globalThis.fetch = async (input, init) => {
+      if (input !== "https://api.resend.com/emails") return priorFetch(input, init);
+      recipients.push(...JSON.parse(String(init?.body)).to);
+      return Response.json({ id: "test-reminder" });
+    };
+    try {
+      const tick = async (now: number) => {
+        statements = batchSavings = 0;
+        await runCleanup(fakeEnv.DB, now);
+        await runAlertsPurge(fakeEnv.ALERTS_DB, now);
+        const site = fakeSite(files);
+        const result = await runReminders(fakeEnv, now, site.fetchImpl);
+        expect(statements).toBeLessThanOrEqual(48);
+        expect(statements - batchSavings + site.urls.length + result.sent).toBeLessThanOrEqual(50);
+        return result;
+      };
+      expect(await tick(NOW)).toMatchObject({ scanned: 3, sent: 3 });
+      expect(statements).toBe(48);
+      expect((await ambassadorRow(ids[3])).last_reminder_at).toBeNull();
+      expect(await tick(NOW + DAY)).toMatchObject({ scanned: 1, sent: 1 });
+      expect(recipients).toEqual(regions.map((_, i) => `reader${i}@example.org`));
+    } finally {
+      globalThis.fetch = priorFetch;
+    }
+  });
+
 });
