@@ -35,7 +35,10 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
 
 ### H79. Make the private storage box for the weekly global refresh (about 10 minutes)
-**Fix needed (agent check 2026-12-02):** the bucket and token exist, but R2 refuses the key ("SignatureDoesNotMatch"). In `.env`, `GLOBAL_R2_SECRET_ACCESS_KEY` holds the same 32-character value as `GLOBAL_R2_ACCESS_KEY_ID`. The Secret Access Key is a different, 64-character value shown only once when the token is made. Fix (about 5 minutes):
+**One step left (2026-12-02):** the key works: the seed is uploaded (8 files, 511 MB) and restored and verified from R2. The cloud job also needs your Cloudflare account ID, which earlier steps left out:
+   e. In Git Bash from the repo: `gh secret set GLOBAL_R2_ACCOUNT_ID` and paste the account ID (the same value as `R2_ACCOUNT_ID` in `.env`; also shown on the Cloudflare dashboard's R2 overview page, right side, "Account ID"). Then tell the agent "H79e done"; it reruns the cloud dry run.
+
+**Done 2026-12-02 (owner): key fix a-d.** Old note: the bucket and token exist, but R2 refuses the key ("SignatureDoesNotMatch"). In `.env`, `GLOBAL_R2_SECRET_ACCESS_KEY` holds the same 32-character value as `GLOBAL_R2_ACCESS_KEY_ID`. The Secret Access Key is a different, 64-character value shown only once when the token is made. Fix (about 5 minutes):
    a. Cloudflare > R2 Object Storage > Manage API tokens > `global-refresh` > Roll (or delete it and create it again with step 2 below). Copy the **Secret Access Key** (64 characters) and the Access Key ID.
    b. In `.env`, set `GLOBAL_R2_SECRET_ACCESS_KEY=<the 64-character secret>` (and `GLOBAL_R2_ACCESS_KEY_ID` if it changed).
    c. In Git Bash: `gh secret set GLOBAL_R2_SECRET_ACCESS_KEY` (paste the 64-character secret), and `gh secret set GLOBAL_R2_ACCESS_KEY_ID` if it changed.

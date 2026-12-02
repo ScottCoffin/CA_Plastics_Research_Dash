@@ -74,6 +74,23 @@ def test_report_schema_with_fake_runner(tmp_path: Path, tiny_plan: dict[str, dry
     assert (tmp_path / "logs" / "01-first-01.log").is_file()
 
 
+def test_default_runner_runs_a_real_command(tmp_path: Path) -> None:
+    # Hosted run 46882594773 failed: run_phase passes check/text/capture_output and the
+    # default runner passed them again. Exercise the real subprocess path, not a fake.
+    import sys
+
+    plan = {"echo": dryrun.Phase("echo", ((sys.executable, "-c", "print('ok')"),), ())}
+    with patch.object(dryrun, "_safe_command", lambda command: None):
+        report = dryrun.execute(
+            ["echo"],
+            report_path=tmp_path / "report.json",
+            log_dir=tmp_path / "logs",
+            phase_plan=plan,
+        )
+    assert report["exit_code"] == 0
+    assert "ok" in (tmp_path / "logs" / "01-echo-01.log").read_text(encoding="utf-8")
+
+
 def test_stops_at_first_failure(tmp_path: Path, tiny_plan: dict[str, dryrun.Phase]) -> None:
     seen: list[list[str]] = []
 

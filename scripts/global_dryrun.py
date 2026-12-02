@@ -185,7 +185,8 @@ def _time_command(command: Sequence[str]) -> tuple[list[str], bool]:
 
 
 def _run_subprocess(command: Sequence[str], **kwargs: Any) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(command, **kwargs, check=False, text=True, capture_output=True)
+    options = {"check": False, "text": True, "capture_output": True, **kwargs}
+    return subprocess.run(command, **options)
 
 
 def _disk_usage(path: Path) -> dict[str, int]:
