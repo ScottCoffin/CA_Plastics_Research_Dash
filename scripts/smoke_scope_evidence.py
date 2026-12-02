@@ -59,6 +59,8 @@ def run(base: str, slug: str, suffix: str) -> int:
                 loaded.append((data_path(response.url), size))
 
         page.on("response", on_response)
+        page_urls: list[str] = []
+        page.on("request", lambda request: page_urls.append(request.url.split("?", 1)[0]))
         url = f"{base}/{slug}/evidence{suffix}"
         page.goto(url, wait_until="networkidle")
         page.wait_for_selector("#ev-table tbody tr td", timeout=60000)
@@ -81,6 +83,26 @@ def run(base: str, slug: str, suffix: str) -> int:
             problems.append(f"heavy files on first load: {heavy}")
         if rows == 0:
             problems.append("empty table")
+        journal_rows = page.locator(".ev-journal-list .ev-option").count()
+        print(f"journal rows built {journal_rows}")
+        core_url = next((r for r in page_urls if r.endswith("views/evidence_core.json")), None)
+        if core_url:
+            rare = page.evaluate(
+                "async (url) => (await (await fetch(url)).json()).lists.journal.at(-1)", core_url
+            )
+            page.fill(".ev-journal-search", rare)
+            page.wait_for_timeout(800)
+            option = page.locator(".ev-journal-list .ev-option", has_text=rare).first
+            if not option.count() or not option.is_visible():
+                problems.append(f"journal search did not show {rare!r}")
+            else:
+                option.locator("input").check()
+                page.wait_for_timeout(1500)
+                count = page.locator("#evidence-count").inner_text()[:60]
+                print(f"rare journal {rare[:40]!r}: {count}")
+                option.locator("input").uncheck()
+            page.fill(".ev-journal-search", "")
+            page.wait_for_timeout(800)
         nxt = page.locator('#ev-table [data-role="next"]')
         if nxt.count() and nxt.is_enabled():
             nxt.click()
@@ -106,6 +128,7 @@ def run(base: str, slug: str, suffix: str) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     where = parser.add_mutually_exclusive_group(required=True)
     where.add_argument("--site", type=Path, help="assembled deploy folder")

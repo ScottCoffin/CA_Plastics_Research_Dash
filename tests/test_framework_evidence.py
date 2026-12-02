@@ -164,3 +164,12 @@ def test_zero_count_filter_labels_remain_opaque_and_readable() -> None:
         "#evidence-root .ev-option.ev-zero .ev-option-name,\n"
         "#evidence-root .ev-option.ev-zero .ev-count { color: var(--pv-ink-2); }"
     ) in css
+
+
+def test_region_journal_rows_are_built_on_demand() -> None:
+    # EM-SCOPE-1: China lists about 2,300 journals; regions build the largest 60 rows up front.
+    source = (FW_SRC / "components" / "evidence.js").read_text(encoding="utf-8")
+    assert "const JOURNAL_INITIAL = 60;" in source
+    assert "isRegion() ? options.slice(0, JOURNAL_INITIAL) : options" in source
+    assert "ensureJournalRows((label) => ticked.has(label))" in source
+    assert "ensureJournalRows((label) => matchesJournalQuery(label, query))" in source

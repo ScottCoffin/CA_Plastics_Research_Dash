@@ -150,6 +150,8 @@ function addLongGroupToggle(fieldset, facet, rowParent) {
   toggle.setAttribute("aria-expanded", "false");
   toggle.addEventListener("click", () => {
     fieldset.dataset.collapsed = fieldset.dataset.collapsed === "true" ? "false" : "true";
+    // Show more on a region's journal list builds the remaining rows first.
+    if (facet === JOURNAL_FACET && fieldset.dataset.collapsed === "false" && ensureJournalRows(() => true)) render();
     applyLongGroup(app.longGroups.find((g) => g.fieldset === fieldset));
   });
   fieldset.append(toggle);
@@ -170,8 +172,10 @@ function applyLongGroup(group) {
     else r.row.hidden = collapsed && !shown.has(r);
   }
   const toggle = fieldset.querySelector("[data-role='group-toggle']");
-  toggle.hidden = Boolean(query) || rows.length <= LONG_GROUP_SHOWN;
-  toggle.textContent = collapsed ? `Show more (${formatCount(rows.length - LONG_GROUP_SHOWN)})` : "Show fewer";
+  // A region journal list counts every journal, built or not.
+  const total = facet === JOURNAL_FACET && app.journals ? app.journals.options.length : rows.length;
+  toggle.hidden = Boolean(query) || total <= LONG_GROUP_SHOWN;
+  toggle.textContent = collapsed ? `Show more (${formatCount(total - LONG_GROUP_SHOWN)})` : "Show fewer";
   toggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
 }
 
@@ -193,28 +197,51 @@ function buildJournalGroup(container, options) {
   list.className = "ev-journal-list";
   list.setAttribute("role", "group");
   list.setAttribute("aria-label", "Journals, most works first");
-  for (const {label, count} of options) {
-    const row = document.createElement("label");
-    row.className = "ev-option";
-    const input = document.createElement("input");
-    input.type = "checkbox";
-    input.value = label;
-    const name = document.createElement("span");
-    name.className = "ev-option-name";
-    name.textContent = label;
-    const countEl = document.createElement("span");
-    countEl.className = "ev-count";
-    countEl.textContent = formatCount(count);
-    row.append(input, name, countEl);
-    list.append(row);
-    app.rows.push({facet: JOURNAL_FACET, label, row, input, count: countEl});
-  }
+  // A region scope can list thousands of journals (China: about 2,300, 9,300 DOM nodes), so it builds the
+  // largest JOURNAL_INITIAL rows now and the rest only when a search, Show more or a shared link needs them.
+  // California builds every row, as before.
+  app.journals = {options, list, built: new Map()};
+  const initial = isRegion() ? options.slice(0, JOURNAL_INITIAL) : options;
+  for (const option of initial) buildJournalRow(option);
   fieldset.append(legend, search, list);
   // Like the other long lists, the journal list shows its 3 largest options (plus ticked ones) and a
   // Show more toggle, so the filter column stays short beside the heatmap (owner 2026-12-01).
   addLongGroupToggle(fieldset, JOURNAL_FACET, list);
   container.append(fieldset);
   search.addEventListener("input", filterJournalOptions);
+}
+
+const JOURNAL_INITIAL = 60;
+
+// Builds one journal option row, in most-works-first order among the rows already built.
+function buildJournalRow({label, count}) {
+  const {options, list, built} = app.journals;
+  if (built.has(label)) return;
+  const row = document.createElement("label");
+  row.className = "ev-option";
+  const input = document.createElement("input");
+  input.type = "checkbox";
+  input.value = label;
+  const name = document.createElement("span");
+  name.className = "ev-option-name";
+  name.textContent = label;
+  const countEl = document.createElement("span");
+  countEl.className = "ev-count";
+  countEl.textContent = formatCount(count);
+  row.append(input, name, countEl);
+  const position = options.findIndex((option) => option.label === label);
+  const next = options.slice(position + 1).find((option) => built.has(option.label));
+  list.insertBefore(row, next ? built.get(next.label) : null);
+  built.set(label, row);
+  app.rows.push({facet: JOURNAL_FACET, label, row, input, count: countEl});
+}
+
+// Builds the journal rows matching keep(label) that are not built yet; true when any row was added.
+function ensureJournalRows(keep) {
+  if (!app.journals) return false;
+  const before = app.journals.built.size;
+  for (const option of app.journals.options) if (keep(option.label)) buildJournalRow(option);
+  return app.journals.built.size > before;
 }
 
 // Writes the form's controls back into a state object; hidden facets keep their hash values.
@@ -237,6 +264,9 @@ function readControls() {
 }
 
 function syncControls() {
+  // A shared link can tick a journal whose row is not built yet.
+  const ticked = new Set(app.state.facets[JOURNAL_FACET] || []);
+  ensureJournalRows((label) => ticked.has(label));
   for (const row of app.rows) row.input.checked = (app.state.facets[row.facet] || []).includes(row.label);
   $("evidence-year-from").value = app.state.yearFrom ?? "";
   $("evidence-year-to").value = app.state.yearTo ?? "";
@@ -260,6 +290,9 @@ function attributeFilterBits({skipJournal = false} = {}) {
 
 // Shows the journal options that match the search text. A ticked journal always stays visible.
 function filterJournalOptions() {
+  const query = ($("evidence-groups").querySelector("[data-role='journal-search']")?.value ?? "").trim();
+  // New rows need their counts, which render() fills; render() also re-applies the long groups.
+  if (query && ensureJournalRows((label) => matchesJournalQuery(label, query))) render();
   for (const group of app.longGroups) if (group.facet === JOURNAL_FACET) applyLongGroup(group);
 }
 
