@@ -40,9 +40,8 @@ def test_zoom_controls_sit_inside_the_map_frame_and_are_labelled() -> None:
     js = EXPLORE_JS.read_text(encoding="utf-8")
     frame = js.index('<div class="mapbox" id="mapbox"')
     group = js.index('<div class="map-zoom" role="group" aria-label="Map zoom">')
-    # The group is inside the mapbox element: it comes after the frame opens and before the
-    # sibling strip that follows the frame.
-    assert frame < group < js.index('<div class="astrip">')
+    # The controls and hint stay inside the mapbox frame.
+    assert frame < group < js.index('<div class="map-hint"')
     for control, label in (
         ("zoom-in", "Zoom in"),
         ("zoom-out", "Zoom out"),
@@ -105,7 +104,8 @@ def test_wheel_is_gated_and_touch_scrolls_the_page() -> None:
     assert "touch-action: none" not in css
     assert "touch-action: pan-y" in css
     hint = js.index('<div class="map-hint" id="map-hint" aria-live="polite">')
-    assert js.index('<div class="mapbox" id="mapbox"') < hint < js.index('<div class="astrip">')
+    assert js.index('<div class="mapbox" id="mapbox"') < hint < js.index('<div class="legend">')
+    assert 'class="callout"' not in js and 'class="leaders"' not in js
     assert re.search(r"\.gx \.map-hint \{[^}]*pointer-events: none", css)
     # Focus and Escape drive the active state; a press outside deactivates it.
     for needle in (

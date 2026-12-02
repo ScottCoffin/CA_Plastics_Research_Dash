@@ -11,7 +11,7 @@
 - [Owner priorities](owner-priorities-2026-11-25.md) — 2026-11-28: California unfrozen, one harmonized style across the whole site; UXD-4..9 answered
 - [Ambassador forms under a minute](ambassador-forms-under-a-minute.md) — no codes, pickers by name, prefill, one evidence quote, tooltips, auto-advance
 - [Every country at $0](every-country-at-zero-cost.md) — all countries incl. ultra-small get every feature; templates not hard-coded lists; hosting stays $0
-- [Evidence map framing](evidence-map-framing.md) — site is a living evidence map with scopes, not an atlas; never remove the landing story map
+- [Evidence map framing](evidence-map-framing.md) — site is GLOBAL (not CA-only): evidence map with scopes, no region status wording, reuse the live region design; never remove the landing story map
 - [Install what is needed](install-what-is-needed.md) — owner pre-authorized installing packages/tools for quality; pin versions, record them
 - [No local machine for recurring jobs](no-local-machine-for-recurring-jobs.md) — scheduled processes run in GitHub Actions / Worker cron with a cloud watchdog, never on the owner PC
 - [Owner shell wrangler env](owner-shell-wrangler-env.md) — owner terminals export CLOUDFLARE_API_TOKEN; owner wrangler commands need `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID`

@@ -1046,3 +1046,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - Budget: first data per view at most 2 MB raw and 500 KB gzip (gzip stands in for brotli), measured per file. CI checks committed scopes; the R2 publisher checks every scope it uploads.
 - California keeps its existing Evidence path and data unchanged (GP-1).
 - Residual accepted: for up to five minutes after a refresh, a byline from the newer `works_detail.json` can disagree with the cached core's author count. Old R2 keys are retained until EM-SCOPE-RETAIN adds a 30-day retirement step.
+
+## ADR-GLOBAL-SITE-2026-12-02
+
+- Context: owner review of the EM-SCOPE-3 local preview (H80) found it inferior to the live country pages, because the preview built only 2 of 10 views and no global pages; the owner also found the landing map's countries were not clickable and that "California is live, Norway is in preparation" text remained.
+- Decision (owner): "This site has MOVED OUT of just California! We are global now." (1) Keep the live country region design (e.g. /brazil/) for every scope; no preview rebuild or design review; EM-SCOPE-3 slice 3 is a parity refactor and World/continent scopes reuse that design once their view data exists. (2) Remove region-by-region status wording sitewide and make every country on the landing map open its region page (GLOBAL-WORDING). (3) Federal funding calls and awards become part of the plan, lower priority (FUND-GLOBAL, docs/FUNDING_GLOBAL_PLAN.md).
+- Consequences: no "live/in preparation/first" region labels in any UI; funding and other data sources are planned nationally/globally, not CA-only; the `framework/preview/` tooling stays a developer aid only.

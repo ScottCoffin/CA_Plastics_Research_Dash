@@ -64,12 +64,10 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .opt[aria-current="true"] { font-weight: 600; }
 .gx .opt .n { font: 400 11px var(--pv-mono); color: var(--pv-ink-2); }
 .gx .opt small { display: block; font-size: 13px; color: var(--pv-ink-2); font-weight: 400; }
-.gx .opt.live { background: color-mix(in srgb, var(--pv-coral) 7%, var(--pv-paper)); }
-.gx .opt.live:hover { background: color-mix(in srgb, var(--pv-coral) 12%, var(--pv-paper)); }
 .gx .go { font-size: 14px; font-weight: 600; color: var(--pv-coral-ink); display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; }
 .gx .go.quiet { color: var(--pv-ink-2); }
 .gx .sw { width: 14px; height: 14px; display: inline-block; flex: none; }
-.gx .sw.live { background: var(--pv-coral); } .gx .sw.prep { border: 1.5px dashed var(--pv-coral-ink); } .gx .sw.ask { border: 1px solid var(--pv-ink-2); }
+.gx .sw.live { background: var(--pv-coral); } .gx .sw.ask { border: 1px solid var(--pv-ink-2); }
 .gx .pop-note { font-size: 13px; color: var(--pv-ink-2); padding: 10px 16px; border-top: 1px solid var(--pv-line); margin: 0; }
 
 /* Scope bar: the ladder */
@@ -84,10 +82,6 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .step.cur { font-weight: 600; }
 .gx .step.ghost { color: var(--pv-ink-2); }
 .gx .step .n { font: 400 11px var(--pv-mono); color: var(--pv-ink-2); font-weight: 400; }
-.gx .step.atlas { text-decoration: none; background: color-mix(in srgb, var(--pv-coral) 7%, var(--pv-paper)); border-color: color-mix(in srgb, var(--pv-coral) 40%, var(--pv-paper)); }
-.gx .step.atlas:hover { background: color-mix(in srgb, var(--pv-coral) 14%, var(--pv-paper)); }
-.gx .step.atlas .go { font-size: 13px; }
-.gx .step.prep { text-decoration: none; color: var(--pv-ink-2); }
 .gx .find { position: relative; width: 280px; flex: none; }
 .gx .find input { width: 100%; height: 36px; border: 1px solid var(--pv-line); background: var(--pv-ground); padding: 0 12px 0 34px; font: inherit; color: var(--pv-ink); }
 .gx .find input:focus { border-color: var(--pv-ink); outline: none; background: var(--pv-paper); }
@@ -137,8 +131,6 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .map .s0 { fill: var(--pv-wash); } .gx .map .s1 { fill: var(--pv-mint); } .gx .map .s2 { fill: var(--pv-slate-2); } .gx .map .s3 { fill: var(--pv-slate); } .gx .map .sx { fill: var(--pv-grid); }
 .gx .map .c.hov { fill: var(--pv-ink); }
 .gx .map.scoped .c.out { opacity: .22; }
-.gx .map .ca { fill: var(--pv-coral); pointer-events: none; }
-.gx .map .no { fill: none; stroke: var(--pv-coral-ink); stroke-width: 1.2; stroke-dasharray: 3 2.5; vector-effect: non-scaling-stroke; pointer-events: none; }
 /* Small countries (AMB-1): a dot per country that world-atlas draws too small; the dashed box is a zoomed place's minimum extent. */
 .gx .map .sm { cursor: pointer; transition: opacity .35s var(--ga-ease); }
 .gx .map .sm:focus-visible { outline: 2px solid var(--pv-ink); outline-offset: 2px; }
@@ -166,21 +158,6 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .legend .keys { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; font-size: 13px; color: var(--pv-ink-2); }
 .gx .legend .keys span { display: inline-flex; align-items: center; gap: 6px; }
 .gx .legend .credit { margin: 0; font-size: 12px; color: var(--pv-ink-2); flex-basis: 100%; }
-.gx .callout { position: absolute; z-index: 3; background: var(--pv-paper); border: 1px solid var(--pv-ink); padding: 7px 11px 8px; display: grid; gap: 1px; font-size: 13px; text-decoration: none; line-height: 1.3; width: max-content; max-width: 220px; transition: opacity .2s; }
-.gx .callout b { font-weight: 600; display: flex; align-items: center; gap: 8px; }
-.gx .callout small { color: var(--pv-ink-2); font-size: 13px; }
-.gx .callout .go { margin-top: 3px; font-size: 13px; }
-.gx .callout:hover .go { text-decoration: underline; }
-.gx .callout:hover { border-color: var(--pv-coral-ink); }
-.gx .callout.live { background: color-mix(in srgb, var(--pv-coral) 7%, var(--pv-paper)); }
-.gx .astrip { display: none; border-top: 1px solid var(--pv-line); }
-.gx .mapcard.narrow .astrip { display: block; }
-.gx .mapcard.narrow .callout, .gx .mapcard.narrow svg.leaders { display: none; }
-.gx .mapcard.compact .callout small { display: none; }
-.gx .callout.hide, .gx .leader.hide { opacity: 0; pointer-events: none; }
-.gx svg.leaders { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
-.gx .leader { stroke: var(--pv-ink); stroke-width: 1; transition: opacity .2s; }
-.gx .leader.prep { stroke: var(--pv-coral-ink); stroke-dasharray: 3 3; }
 .gx .maptip { position: absolute; z-index: 5; pointer-events: none; background: var(--pv-ink); color: var(--pv-paper); padding: 7px 10px; font-size: 13px; line-height: 1.35; white-space: nowrap; }
 .gx .maptip .m { font-size: 11px; color: var(--pv-mint); }
 .gx .maptip[hidden] { display: none; }
@@ -219,13 +196,7 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .bar { position: relative; height: 10px; background: var(--pv-slate-2); min-width: 2px; }
 .gx .bar i { position: absolute; inset: 0 auto 0 0; background: var(--pv-slate); }
 .gx .barcell { width: 28%; min-width: 140px; }
-.gx .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--pv-ink-2); margin-left: 4px; }
-.gx tr.atlas td { background: color-mix(in srgb, var(--pv-coral) 7%, var(--pv-paper)); height: 48px; }
-.gx tr.atlas:hover td { background: color-mix(in srgb, var(--pv-coral) 12%, var(--pv-paper)); }
-.gx .atlas-cell { display: flex; align-items: center; gap: 10px; padding-left: 22px; position: relative; }
-.gx .atlas-cell::before { content: ""; position: absolute; left: 6px; top: -24px; width: 10px; height: 31px; border-left: 1px solid var(--pv-ink-2); border-bottom: 1px solid var(--pv-ink-2); }
-.gx .atlas-cell b { font-weight: 600; }
-.gx .atlas-cell small { color: var(--pv-ink-2); font-size: 13px; }
+.gx .country-region-link { font-size: 12px; white-space: nowrap; }
 .gx .more { margin-top: 12px; }
 .gx .empty { padding: 28px 16px; text-align: left; color: var(--pv-ink-2); }
 .gx .empty b { color: var(--pv-ink); font-weight: 500; display: block; margin-bottom: 4px; }
@@ -243,9 +214,7 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .hb .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gx button.hb { width: 100%; border: 0; border-bottom: 1px solid var(--pv-line); background: none; text-align: left; cursor: pointer; padding: 0; }
 .gx button.hb:hover .nm { text-decoration: underline; }
-.gx .atlasbox { margin-top: 24px; border: 1px solid var(--pv-ink); background: color-mix(in srgb, var(--pv-coral) 7%, var(--pv-paper)); padding: 14px 16px; display: grid; grid-template-columns: 14px 1fr auto; gap: 12px; align-items: center; text-decoration: none; }
-.gx .atlasbox.prep { background: var(--pv-paper); }
-.gx .atlasbox b { font-weight: 600; display: block; } .gx .atlasbox small { color: var(--pv-ink-2); font-size: 13px; }
+.gx .region-page-box { margin-top: 24px; }
 .gx .notice { border: 1px solid var(--pv-line); background: var(--pv-paper); padding: 18px 20px; display: grid; gap: 10px; max-width: 760px; }
 .gx .notice p { margin: 0; color: var(--pv-ink-2); }
 .gx .notice b { color: var(--pv-ink); font-weight: 500; }
@@ -407,14 +376,11 @@ html:has(.gx-quality) { scroll-padding-top: 72px; }
   .gx .head { padding-top: 24px; }
   .gx .tabs { display: none; } /* phones pick a view from the menu button */
   .gx .col-cont, .gx .col-week, .gx .col-bar { display: none; }
-  .gx .callout { max-width: 168px; padding: 6px 9px; font-size: 13px; }
-  .gx .callout small { display: none; }
   .gx .map-tools { top: 8px; left: 8px; }
   .gx .works li { grid-template-columns: 1fr; } .gx .works .dt { grid-row: auto; grid-column: 1; padding: 0; }
 }
 @media (max-width: 860px) {
   .gx .map-tools { position: static; padding: 8px 8px 0; }
-  .gx .badge .bt, .gx .atlas-cell small { display: none; }
 }
 @media (max-width: 600px) {
   .gx .evt { min-width: 0; table-layout: auto; }

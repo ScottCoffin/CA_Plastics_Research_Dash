@@ -35,10 +35,8 @@ head: |
 </header>
 <div class="pop" id="regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
   <div class="pop-h">Region pages</div>
-  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live region page, daily build</small></span><span class="go">Open region page <svg class="i" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
-  <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
-  <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
-  <p class="pop-note">Every country already has an automatic profile here. A region page adds local researchers, monitoring, funding and policy.</p>
+  <a class="opt live" href="./explore"><i class="sw live"></i><span>Explore every country<small>region pages for every country with published plastics research</small></span><span class="go">Open</span></a>
+  <p class="pop-note">Every country with published plastics research has a region page. Local ambassadors add researchers, monitoring, funding and policy.</p>
 </div>
 <nav class="scope" aria-label="Scope">
   <div class="wrap">

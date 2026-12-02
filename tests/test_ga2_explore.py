@@ -128,8 +128,8 @@ def test_page_links_stay_site_relative_and_point_at_the_built_pages():
         "./ambassadors",
     ):
         assert target in page, target
-    assert 'href: "./california/"' in module
-    assert 'href: "./norway/"' in module  # REG-1: the Norway region page
+    assert "const ATLAS" not in module
+    assert 'REGION_BY_ISO.get("US-CA")' in module
 
 
 def test_module_fetches_explore_json_through_site_root_and_exports_mount():
@@ -227,7 +227,8 @@ def test_phone_menu_drawer_has_views_then_scope_then_atlases():
     assert 'aria-current="page"' in js
     assert "chooseView(b.dataset.view)" in js
     assert "panel.focus({preventScroll: true})" in js
-    assert js.index('row("world"') < js.index("Region pages")
+    assert js.index('row("world"') < js.index("site header's Regions menu")
+    assert 'class="lab">Region pages' not in js
 
 
 def test_tab_row_is_hidden_on_phones_and_kept_on_desktop():

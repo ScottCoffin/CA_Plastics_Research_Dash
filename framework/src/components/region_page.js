@@ -12,7 +12,6 @@ export const REGION_SCHEMA = "region-v1";
 export const SECTION_ORDER = ["funding", "monitoring", "policy", "research_networks", "local_terms", "geography"];
 export const PLACEHOLDER_BADGE = "To be confirmed by a local researcher";
 export const CONFIRMED_BADGE = "Confirmed by a local researcher";
-export const STATUS_LINE = "In preparation with local collaborators";
 const PARTIAL_NOTE = "Partial year: counts run to the date of the last fetch.";
 
 const list = (value) => (Array.isArray(value) ? value : []);
@@ -309,7 +308,6 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
   return `<section class="rg-hero" aria-labelledby="rg-title">` +
     `<p class="rg-eyebrow">${escapeHtml(extras.small ? "Small scope: one page" : "Evidence map")}${extras.continent ? ` · ${escapeHtml(extras.continent)}` : ""}</p>` +
     `<h1 id="rg-title">${escapeHtml(model.name)}</h1>` +
-    `<p class="rg-status"><span class="rg-pill">${STATUS_LINE}</span></p>` +
     (lead ? `<p class="rg-lede">${escapeHtml(lead)}</p>` : "") +
     addedLineHtml(model, today) +
     (aggregate ? "" : `<p><a class="rg-cta" href="${ambassadorsHref}">Help build this page</a></p>`) + `</section>` +

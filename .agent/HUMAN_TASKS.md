@@ -18,16 +18,6 @@ Last updated: 2026-12-02.
 
 ## Do now
 
-### H80. Review the continent and World scope prototype (EM-SCOPE-3, about 15 minutes)
-The agent built a local preview of the next site structure: one page template that serves any scope, shown on five real places: **World**, **Africa** (a continent), **China**, **Kenya** and **Grenada** (3 works, the one-page layout). Nothing on the live site changed. Plan: `docs/EM_SCOPE_3_PHASE3_PLAN.md`.
-1. Quick look (no setup): open the folder `scratch/scope-preview/shots/` and view the ten screenshots (`<scope>-1440.png` is a laptop screen, `<scope>-390.png` a phone).
-2. Click around (optional): in Git Bash from the repo run `py -3.14 scripts/serve_framework_preview.py --assembled scratch/scope-preview/deploy --port 8777`, then open http://127.0.0.1:8777/CA_Plastics_Research_Dash/world/ and use "Switch scope" to visit the other four. China and Kenya also have an Evidence tab. Press Ctrl+C in Git Bash when done.
-3. Reply in one line, for example **"H80: OK"**, or name what to change. Questions with the default the agent will use if you just say OK:
-   a. Continent pages count a paper once in every continent its authors' institutions are in (so continents add up to more than World). Default: yes.
-   b. World and continents show no "Help build this page" button and no ambassador section (ambassadors stay per country). Default: yes.
-   c. The yellow "In preparation with local collaborators" label also shows on World and Africa. Default: drop it for World and continents.
-   d. Next step after OK: switch the ~207 country pages to the one template (same URLs, checked page by page), then add Evidence, Authors and Institutions views for continents and World (World needs split data files to stay fast).
-
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
@@ -43,6 +33,8 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
       Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
 4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+
+### H80 is done (2026-12-02): owner reviewed the local scope preview: keep the live country design (e.g. /brazil/) for every scope; no preview rebuild. Also asked to fix the landing map links and remove region status wording sitewide (GLOBAL-WORDING) and to plan federal funding (FUND-GLOBAL).
 
 ### H79 is done (2026-12-02): private bucket `plastiverse-global-private`, key fixed and `GLOBAL_R2_ACCOUNT_ID` added; the seed is uploaded and the first hosted dry run ran (`docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`).
 

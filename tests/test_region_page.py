@@ -94,9 +94,10 @@ assert.deepEqual(
   {left: 56, right: 19},
 );
 
-// Full render: every section, the placeholder badge, the partial hatch and the scope note.
+// Full render: every section, the partial hatch and the scope note.
 const html = mod.renderRegion(model, "https://plastiverse.example/ambassadors");
-assert.ok(html.includes("In preparation with local collaborators"));
+// Owner 2026-12-02 (global site): no per-region status badge.
+assert.ok(!html.includes("In preparation with local collaborators"));
 assert.ok(html.includes("Help build this page"));
 assert.ok(html.includes("Figures are unscreened search hits from OpenAlex"));
 assert.ok(html.includes("author#author=A1"));
@@ -275,8 +276,11 @@ def test_stylesheet_is_scoped_and_uses_tokens_only() -> None:
             assert selector.startswith(("body:has(.rg)", ".rg", "#observablehq-main .rg")), selector
 
 
-def test_explore_links_norway_to_its_region_page_and_postbuild_describes_it() -> None:
-    assert 'href: "./norway/"' in EXPLORE.read_text(encoding="utf-8")
+def test_explore_links_regions_from_the_registry_and_postbuild_describes_them() -> None:
+    # Owner 2026-12-02 (global site): Explore links every listed region, no hard-coded Norway/California.
+    explore = EXPLORE.read_text(encoding="utf-8")
+    assert "REGION_BY_ISO" in explore and "regionPageUrl" in explore
+    assert 'href: "./norway/"' not in explore and "in preparation" not in explore
     text = POSTBUILD.read_text(encoding="utf-8")
     # GP-SCALE-1: every templated region's index description comes from region_registry.js.
     assert 'from "../src/components/region_registry.js"' in text

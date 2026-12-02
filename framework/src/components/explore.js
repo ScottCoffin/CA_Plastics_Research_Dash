@@ -38,8 +38,8 @@ export {
   minimumBox, nextActive, placeRows, searchPlaces, wheelFactor, wheelZooms, zoomView,
 } from "./world_map.js";
 
-// Listed regions (regions.json, schema regions-v1) keyed by ISO2. California's entry is "US-CA", so it never
-// matches the US country here and keeps its own panel.
+// Listed regions (regions.json, schema regions-v1) keyed by ISO. California's entry is "US-CA", so it has
+// a separate link from the United States country page.
 const REGIONS_SCHEMA = "regions-v1";
 export function regionsByIso(payload) {
   const byIso = new Map();
@@ -47,8 +47,6 @@ export function regionsByIso(payload) {
   for (const r of payload.regions) if (r?.iso && r.slug) byIso.set(r.iso, r);
   return byIso;
 }
-// The region pages a listed country links to: [label, route] in menu order (region_templates/routes.json).
-export const REGION_PAGE_LINKS = Object.freeze([["Overview", ""], ["Evidence", "evidence"], ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"]]);
 // A region page URL under the site root (siteRoot), never a hard-coded host.
 export function regionPageUrl(slug, route = "", root = siteRoot()) {
   const folder = String(slug).replace(/[^a-z0-9_-]/g, "");
@@ -96,11 +94,7 @@ export async function mountExplore(root) {
     return {name, list, works: list.reduce((s, c) => s + c.works, 0), week: list.reduce((s, c) => s + c.week, 0)};
   }).sort((a, b) => b.works - a.works);
   const contOf = (name) => CONTS.find((c) => c.name === name);
-  const ATLAS = {
-    US: {name: "California", status: "live", works: D.california.works, href: "./california/"},
-    NO: {name: "Norway", status: "prep", href: "./norway/"},
-  };
-  const PREVIEW = ["US", "CN", "NO"];
+  const PREVIEW = COUNTRIES.slice(0, 3).map((c) => c.iso);
   const NOW_Y = new Date().getFullYear();
   const years = Object.entries(D.trend_world).map(([y, n]) => [+y, n]).filter(([y]) => y <= NOW_Y);
   const lastYear = Math.max(...years.map((y) => y[0]));
@@ -195,12 +189,8 @@ export async function mountExplore(root) {
     const steps = ladderSteps(), last = steps.filter((s) => !s.ghost).length - 1;
     const ol = $("#ladder");
     ol.innerHTML = steps.map((s, i) => `<li><button type="button" class="step${s.ghost ? " ghost" : ""}${i === last ? " cur" : ""}" data-i="${i}" aria-haspopup="true" aria-expanded="false"${i === last ? ' aria-current="location"' : ""}>${esc(s.label)}${s.works ? ` <span class="n">${fmt(s.works)}</span>` : ""}${CHEV}</button></li>`).join("");
-    const at = scope.kind === "country" && ATLAS[scope.iso];
-    if (at) {
-      ol.insertAdjacentHTML("beforeend", at.status === "live"
-        ? `<li><a class="step atlas" href="${at.href}"><i class="sw live"></i>${at.name} <span class="n">${fmt(at.works)}</span><span class="go">Open region page ${ARROW}</span></a></li>`
-        : `<li><a class="step prep" href="${at.href}"><i class="sw prep"></i>${at.name} region page, in preparation</a></li>`);
-    }
+    const region = scope.kind === "country" && REGION_BY_ISO.get(scope.iso);
+    if (region) ol.insertAdjacentHTML("beforeend", `<li><a class="step region-link" href="${regionPageUrl(region.slug)}">Open the ${esc(region.name)} region page ${ARROW}</a></li>`);
     ol.querySelectorAll("button.step").forEach((b) => b.addEventListener("click", () => {
       if (openPop?.btn === b) return closePop();
       const s = steps[+b.dataset.i];
@@ -249,9 +239,7 @@ export async function mountExplore(root) {
       h += row("cont:" + c.name, c.name, c.works, 1, scope.kind === "cont" && scope.name === c.name);
       if (c.name === cont) for (const k of c.list.slice(0, 40)) h += row(k.iso, k.name, k.works, 2, scope.kind === "country" && scope.iso === k.iso);
     }
-    h += `<li class="lab">Region pages</li>
-    <li><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live region page, daily build</small></span><span class="go">Open ${ARROW}</span></a></li>
-    <li><a class="opt" href="${ATLAS.NO.href}"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a></li>`;
+    // The site header's Regions menu already lists every region page.
     $("#views").innerHTML = TABS.map(([id]) => `<li><button type="button" class="opt${id === tab ? " on" : ""}" data-view="${id}"${id === tab ? ' aria-current="page"' : ""}><span></span><span>${esc(viewLabel(id))}</span></button></li>`).join("");
     $("#vlad").innerHTML = h;
   }
@@ -323,20 +311,6 @@ export async function mountExplore(root) {
   const step = (w) => (w >= 3000 ? "s3" : w >= 300 ? "s2" : w >= 30 ? "s1" : w > 0 ? "s0" : "sx");
   const cellD = (cells) => cells.map(([c, r]) => `M${(c * G.u).toFixed(1)} ${(G.y0 + r * G.v).toFixed(1)}h${CELL.toFixed(2)}v${CELL.toFixed(2)}h-${CELL.toFixed(2)}z`).join("");
   const runsCells = (runs) => runs.flatMap(([c, r, n]) => Array.from({length: n}, (_, k) => [c + k, r]));
-  const caCells = D.california.cells;
-  const bboxCells = (cells) => cells.reduce((b, [c, r]) => [Math.min(b[0], c), Math.min(b[1], r), Math.max(b[2], c + 1), Math.max(b[3], r + 1)], [1e9, 1e9, -1e9, -1e9]);
-  // The dashed "in preparation" mark traces the region's own cells, so it stays on the pixel grid at every zoom.
-  function cellOutline(cells) {
-    const has = new Set(cells.map(([c, r]) => c + "," + r)), o = 0.1, segs = [];
-    const X = (c) => ((c - o) * G.u).toFixed(2), Y = (r) => (G.y0 + (r - o) * G.v).toFixed(2);
-    for (const [c, r] of cells) {
-      if (!has.has(c + "," + (r - 1))) segs.push(`M${X(c)} ${Y(r)}H${X(c + 1)}`);
-      if (!has.has(c + "," + (r + 1))) segs.push(`M${X(c)} ${Y(r + 1)}H${X(c + 1)}`);
-      if (!has.has(c - 1 + "," + r)) segs.push(`M${X(c)} ${Y(r)}V${Y(r + 1)}`);
-      if (!has.has(c + 1 + "," + r)) segs.push(`M${X(c + 1)} ${Y(r)}V${Y(r + 1)}`);
-    }
-    return segs.join("");
-  }
   let vb = FULL.slice(), vbAspect = ASPECT, mapEl = null, tween = 0;
   // Set on pointerdown and kept until the next one: a drag must not also count as a click on a country.
   const drag = {moved: false};
@@ -359,15 +333,12 @@ export async function mountExplore(root) {
   }
   function mapHTML() {
     const paths = D.countries.filter((c) => c.runs.length).map((c) => `<path class="c ${step(c.works)}" data-iso="${c.iso}" d="${cellD(runsCells(c.runs))}"/>`).join("");
-    const body = `${paths}<path class="ca" d="${cellD(caCells)}"/><path class="no" d="${cellOutline(runsCells(C.NO.runs))}"/><path class="pg" d="${BOUNDARY.pacific}"/><path class="bd" d="${BOUNDARY.disputed}"/>`;
+    const body = `${paths}<path class="pg" d="${BOUNDARY.pacific}"/><path class="bd" d="${BOUNDARY.disputed}"/>`;
     // Each pane repeats the country paths in its own svg; the viewBox clips it to its part of the raster.
     const pane = ([label, [x, y, w, h]]) => `<figure class="mp"><figcaption class="mcap">${label}</figcaption><div class="mp-box" style="aspect-ratio:${w} / ${h}"><svg class="map" viewBox="${x} ${y} ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${label}: plastics works by country.">${body}</svg></div></figure>`;
     return `<div class="mapcard"><div class="map-tools" id="map-tools"></div><div class="mapbox" id="mapbox" style="--ga-ar:${G.w} / ${(H + BAND).toFixed(1)}">
     <svg class="map" id="map" tabindex="0" viewBox="${vb.join(" ")}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map of plastics works by country. Every country is also listed in the table below. Small countries are buttons. Hold Ctrl and scroll, or click the map first, to zoom; drag to pan; with the map focused, plus and minus zoom, arrow keys pan and 0 resets.">${body}${markerSvg()}<rect class="extent" id="extent" x="0" y="0" width="0" height="0" style="display:none"/></svg>
     <div class="panes" id="panes">${PAIR.map(pane).join("")}</div>
-    <svg class="leaders" id="leaders" aria-hidden="true"></svg>
-    <a class="callout live" id="co-ca" href="${ATLAS.US.href}"><b><i class="sw live"></i>California</b><small>live region page · <span class="m">${fmt(D.california.works)}</span> works</small><span class="go">Open region page ${ARROW}</span></a>
-    <a class="callout" id="co-no" href="${ATLAS.NO.href}"><b><i class="sw prep"></i>Norway</b><span class="go quiet">Region page in preparation ${ARROW}</span></a>
     <div class="maptip" id="tip" hidden></div>
     <div class="map-zoom" role="group" aria-label="Map zoom">
       <button type="button" class="btn" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
@@ -376,7 +347,6 @@ export async function mountExplore(root) {
     </div>
     <div class="map-hint" id="map-hint" aria-live="polite"></div>
   </div>
-  <div class="astrip"><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live region page</small></span><span class="go">Open ${ARROW}</span></a><a class="opt" href="${ATLAS.NO.href}"><i class="sw prep"></i><span>Norway<small>region page in preparation</small></span><span class="go quiet">Help build it</span></a></div>
   <div class="legend"><div class="ramp">works per country <i style="background:var(--pv-wash)"></i><i style="background:var(--pv-mint)"></i><i style="background:var(--pv-slate-2)"></i><i style="background:var(--pv-slate)"></i> under 30 · 30–299 · 300–2,999 · 3,000+</div><p>Select a country to scope every view to it. Countries too small for this map are in the table.</p><p class="keys"><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-ink-2)" stroke-width="1" stroke-dasharray="4 3"/></svg>Disputed boundary, as drawn by Natural Earth</span><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-slate-2)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="0 3.2"/></svg>Pacific grouping</span></p><p class="credit">Boundaries: Natural Earth, including its disputed-area lines. Hold Ctrl and scroll to zoom (or click the map first); two fingers pan and pinch on touch; double-click to zoom in; with the map focused, + and &minus; zoom, arrow keys pan, 0 resets.</p></div></div>`;
   }
   function wireMap() {
@@ -425,7 +395,7 @@ export async function mountExplore(root) {
     const gestures = attachMapGestures(mapEl, {
       frame: FULL,
       view: () => vb,
-      apply: (next) => { vb = next; mapEl.setAttribute("viewBox", vb.join(" ")); sizeMarkers(); placeCallouts(); },
+      apply: (next) => { vb = next; mapEl.setAttribute("viewBox", vb.join(" ")); sizeMarkers(); },
       reset: () => paintMapScope(true),
       hint: $("#map-hint"),
       drag,
@@ -499,23 +469,21 @@ export async function mountExplore(root) {
     $("#map-up")?.addEventListener("click", () => go(scope.kind === "country" ? {kind: "cont", name: C[scope.iso].continent} : {kind: "world"}));
     cancelAnimationFrame(tween);
     // Pair mode shows fixed panes and leaves the desktop viewBox alone.
-    if (mode === "pair") { placeCallouts(); return; }
+    if (mode === "pair") return;
     const aspect = mode === "portrait" ? PORTRAIT : ASPECT;
     const to = targetBox(aspect), from = vbAspect === aspect ? vb.slice() : worldFrame(aspect);
     vbAspect = aspect;
-    if (!animate || reduced.matches) { vb = to.slice(); mapEl.setAttribute("viewBox", vb.join(" ")); sizeMarkers(); placeCallouts(); return; }
-    hideCallouts();
+    if (!animate || reduced.matches) { vb = to.slice(); mapEl.setAttribute("viewBox", vb.join(" ")); sizeMarkers(); return; }
     const t0 = performance.now(), dur = 450, ease = (t) => 1 - Math.pow(1 - t, 3);
     const frame = (now) => {
       const t = Math.min((now - t0) / dur, 1), k = ease(t);
       vb = from.map((v, i) => v + (to[i] - v) * k);
       mapEl.setAttribute("viewBox", vb.join(" "));
       sizeMarkers();
-      if (t < 1) tween = requestAnimationFrame(frame); else placeCallouts();
+      if (t < 1) tween = requestAnimationFrame(frame);
     };
     tween = requestAnimationFrame(frame);
   }
-  function hideCallouts() { root.querySelectorAll(".callout, .leader").forEach((el) => el.classList.add("hide")); }
   // Card width sets the layout: desktop; narrow with a world scope (two panes); narrow otherwise (one portrait map).
   function layoutMap() {
     const box = $("#mapbox"), card = box?.closest(".mapcard");
@@ -526,42 +494,6 @@ export async function mountExplore(root) {
     card.classList.toggle("pair", mode === "pair");
     card.classList.toggle("portrait", mode === "portrait");
     return mode;
-  }
-  function placeCallouts() {
-    const box = $("#mapbox"); if (!box) return;
-    if (layoutMap() !== "desktop") return;
-    const R = box.getBoundingClientRect(), W = R.width, Hh = R.height;
-    const px = (x) => ((x - vb[0]) / vb[2]) * W, py = (y) => ((y - vb[1]) / vb[3]) * Hh;
-    box.closest(".mapcard").classList.toggle("compact", W < 1100);
-    const L = $("#leaders"), lines = [], taken = [];
-    const hit = (a, b, m = 6) => a.x0 < b.x1 + m && a.x1 > b.x0 - m && a.y0 < b.y1 + m && a.y1 > b.y0 - m;
-    // Try each side in order; take the first box that stays inside the map and clears its anchor and the other label.
-    const place = (id, cells, order, cls, show) => {
-      const el = $(id); el.classList.toggle("hide", !show);
-      if (!show) return;
-      const [c0, r0, c1, r1] = bboxCells(cells);
-      const a = {x0: px(c0 * G.u), x1: px(c1 * G.u), y0: py(G.y0 + r0 * G.v), y1: py(G.y0 + r1 * G.v)};
-      const ax = (a.x0 + a.x1) / 2, ay = (a.y0 + a.y1) / 2, w = el.offsetWidth, h = el.offsetHeight, g = W < 1100 ? 14 : 32;
-      const at = {left: [a.x0 - g - w, ay - h / 2], right: [a.x1 + g, ay - h / 2], above: [ax - w / 2, a.y0 - g - h], below: [ax - w / 2, a.y1 + g],
-        "below-left": [a.x0 - g - w, a.y1 + g / 2], "above-left": [a.x0 - g - w, a.y0 - g / 2 - h], "below-right": [a.x1 + g, a.y1 + g / 2]};
-      let pick = null;
-      for (const k of order) {
-        const [x, y] = at[k], r = {x0: x, y0: y, x1: x + w, y1: y + h};
-        if (x >= 8 && y >= 8 && x + w <= W - 8 && y + h <= Hh - 8 && !hit(r, a) && !taken.some((t) => hit(r, t))) { pick = r; break; }
-      }
-      if (!pick) { const [x, y] = at[order[0]]; const cx = Math.max(8, Math.min(x, W - w - 8)), cy = Math.max(8, Math.min(y, Hh - h - 8)); pick = {x0: cx, y0: cy, x1: cx + w, y1: cy + h}; }
-      taken.push(pick);
-      el.style.left = pick.x0 + "px"; el.style.top = pick.y0 + "px";
-      const cl = (v, lo, hi) => Math.max(lo, Math.min(v, hi));
-      const bx = cl((pick.x0 + pick.x1) / 2, a.x0, a.x1), by = cl((pick.y0 + pick.y1) / 2, a.y0, a.y1);
-      const ex = cl(bx, pick.x0, pick.x1), ey = cl(by, pick.y0, pick.y1);
-      lines.push(`<line class="leader ${cls}" x1="${bx.toFixed(1)}" y1="${by.toFixed(1)}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}"/><circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="2.5" fill="${cls ? "var(--pv-coral-ink)" : "var(--pv-ink)"}"/>`);
-    };
-    const showCA = scope.kind === "world" || (scope.kind === "cont" && scope.name === "North America") || (scope.kind === "country" && scope.iso === "US");
-    const showNO = scope.kind === "world" || (scope.kind === "cont" && scope.name === "Europe") || (scope.kind === "country" && scope.iso === "NO");
-    place("#co-ca", caCells, ["left", "above-left", "below-left", "below", "right"], "", showCA);
-    place("#co-no", runsCells(C.NO.runs), ["above", "above-left", "left", "below-left", "right", "below"], "prep", showNO);
-    L.innerHTML = lines.join("");
   }
   addEventListener("resize", () => { if (attached() && tab === "countries" && mapEl) paintMapScope(false); });
 
@@ -583,11 +515,9 @@ export async function mountExplore(root) {
     rows.sort((a, b) => (val(a) < val(b) ? -1 : val(a) > val(b) ? 1 : 0) * st.sort.dir || b.works - a.works);
     const shown = st.all ? rows : rows.slice(0, 25), max = COUNTRIES[0].works;
     const body = shown.map((c) => {
-      const at = ATLAS[c.iso];
-      const badge = at?.status === "prep" ? `<span class="badge"><i class="sw prep"></i><span class="bt">region page in preparation</span></span>` : at ? `<span class="badge"><i class="sw live"></i><span class="bt">live region page below</span></span>` : "";
-      let h = `<tr class="row" data-iso="${c.iso}"><td class="rk">${c.rank}</td><td><button type="button" class="namebtn">${esc(c.name)}</button>${badge}</td><td class="cont col-cont">${esc(c.continent)}</td><td class="n">${fmt(c.works)}</td><td class="barcell col-bar"><div class="bar" style="width:${Math.max((c.works / max) * 100, 0.6)}%"><i style="width:${(c.recent5 / c.works) * 100}%"></i></div></td><td class="n col-share">${pct(c.recent5, c.works)}</td><td class="n col-week">${fmt(c.week)}</td></tr>`;
-      if (at?.status === "live") h += `<tr class="atlas"><td></td><td colspan="6"><div class="atlas-cell"><i class="sw live"></i><b>California</b><small>live region page · daily build · <span class="m">${fmt(at.works)}</span> works</small><a class="go" href="${at.href}">Open region page ${ARROW}</a></div></td></tr>`;
-      return h;
+      const region = REGION_BY_ISO.get(c.iso);
+      const link = region ? `<a class="country-region-link" href="${regionPageUrl(region.slug)}" aria-label="${esc(region.name)} region page">region page</a>` : "";
+      return `<tr class="row" data-iso="${c.iso}"><td class="rk">${c.rank}</td><td><button type="button" class="namebtn">${esc(c.name)}</button> ${link}</td><td class="cont col-cont">${esc(c.continent)}</td><td class="n">${fmt(c.works)}</td><td class="barcell col-bar"><div class="bar" style="width:${Math.max((c.works / max) * 100, 0.6)}%"><i style="width:${(c.recent5 / c.works) * 100}%"></i></div></td><td class="n col-share">${pct(c.recent5, c.works)}</td><td class="n col-week">${fmt(c.week)}</td></tr>`;
     }).join("");
     el.innerHTML = `<h2>${scope.kind === "cont" ? "Countries in " + esc(scope.name) : "Every country, ranked."}</h2>
     <p class="lede">Bars show all works; the darker part is the last five years. Select a country to open its profile.</p>
@@ -615,17 +545,22 @@ export async function mountExplore(root) {
       return link && i.iso ? `<button type="button" class="hb" data-iso="${i.iso}">${inner}</button>` : `<div class="hb">${inner}</div>`;
     }).join("");
   }
-  // A listed country (regions.json) links to its region pages; an unlisted country gets the rollout note.
+  // A country in the region registry links directly to its region page.
   function regionNotice(region) {
     const name = esc(region.name);
-    const links = REGION_PAGE_LINKS.map(([label, route]) => `<a class="btn" href="${regionPageUrl(region.slug, route)}">${label}</a>`).join("");
-    return `<div class="notice region-links"><p><b>Open the ${name} region page.</b> It has <span class="m">${fmt(region.works)}</span> works, <span class="m">${fmt(region.authors)}</span> authors and <span class="m">${fmt(region.institutions)}</span> institutions.</p><nav class="row2" aria-label="${name} region pages">${links}</nav></div>`;
+    return `<div class="notice region-links"><p><b>${name} has a region page.</b> Explore its authors, institutions, evidence and network.</p><a href="${regionPageUrl(region.slug)}">Open the ${name} region page ${ARROW}</a></div>`;
+  }
+  function regionProfile(region, california) {
+    if (!region) return "";
+    const name = esc(region.name);
+    const caLink = california ? `<p><a href="${regionPageUrl(california.slug)}">California region page ${ARROW}</a></p>` : "";
+    return `<div class="box region-page-box"><h3>Region page</h3><p class="lede">Authors, institutions, evidence and network for this country.</p><p><a href="${regionPageUrl(region.slug)}">Open the ${name} region page ${ARROW}</a></p>${caLink}</div>`;
   }
   function previewNotice(what) {
     if (scope.kind === "country") {
       const region = REGION_BY_ISO.get(scope.iso);
       if (region) return regionNotice(region);
-      return `<div class="notice"><p><b>${what} for ${esc(scopeName())} are not ready yet.</b> This country's page is coming with the rollout.</p></div>`;
+      return `<div class="notice"><p>${what} for ${esc(scopeName())} are listed in the site's region pages menu.</p></div>`;
     }
     return `<div class="notice"><p><b>${what} for ${esc(scopeName())} arrive with the global build.</b> This preview carries full profiles for three countries.</p><div class="row2">${PREVIEW.map((i) => `<button type="button" class="btn" data-go="${i}">${C[i].name}</button>`).join("")}</div></div>`;
   }
@@ -645,17 +580,9 @@ export async function mountExplore(root) {
   function overview(el) {
     if (countryFile === undefined) loadCountryFile().then(() => { if (el.isConnected && tab === "countries" && scope.kind === "country") overview(el); });
     const series = countryFile ? countrySeries(countryFile, scope.iso) : null;
-    const c = C[scope.iso], s = S[scope.iso], partners = partnersOf(scope.iso), at = ATLAS[scope.iso];
+    const c = C[scope.iso], s = S[scope.iso], partners = partnersOf(scope.iso);
     const region = REGION_BY_ISO.get(scope.iso);
-    // A listed region page replaces the "in preparation" box (Norway is listed). The United States shows its own
-    // region page and keeps the California box, since California is a live region inside it.
-    const liveBox = at?.status === "live"
-      ? `<a class="atlasbox" href="${at.href}"><i class="sw live"></i><span><b>California has a live region page.</b><small>Authors, institutions, monitoring, funding and policy, rebuilt daily · <span class="m">${fmt(at.works)}</span> works</small></span><span class="go">Open region page ${ARROW}</span></a>`
-      : "";
-    const prepBox = at && at.status !== "live" && !region
-      ? `<a class="atlasbox prep" href="${at.href}"><i class="sw prep"></i><span><b>A Norway region page is in preparation.</b><small>Local researchers check institutions, monitoring and policy before it goes live.</small></span><span class="go quiet">Help build it ${ARROW}</span></a>`
-      : "";
-    const atlas = (region ? regionNotice(region) : "") + liveBox + prepBox;
+    const california = scope.iso === "US" ? REGION_BY_ISO.get("US-CA") : null;
     // Yearly counts: the countries.json series when the country is in the file (the same series as the Trend
     // tab); otherwise the fixed-seed sample, labelled as a sample.
     const ovSeries = series ? [...series.rows, ...(series.partial ? [series.partial] : [])] : null;
@@ -669,8 +596,8 @@ export async function mountExplore(root) {
     <div class="box"><h3>Works per year</h3><p class="lede">${yearsLede}</p>${ovSeries?.length || ovSample ? `<div class="chart" id="ov-chart"></div>` : previewNotice("Yearly counts")}</div>
     <div class="box"><h3>Who they publish with</h3><p class="lede">Co-author countries on the same works. Select one to open it.</p>${partners ? hbars(partners, {link: true}) : previewNotice("Co-author countries")}</div>
     <div class="box"><h3>Most frequent topics</h3><p class="lede">OpenAlex primary topic of each work.</p>${s?.topics ? hbars(s.topics.slice(0, 8).map((t) => ({name: t.name, count: t.count}))) : previewNotice("Topics")}</div>
-    <div class="box"><h3>Where it sits</h3><p class="lede">Rank among ${COUNTRIES.length} countries by works.</p>${hbars(COUNTRIES.slice(Math.max(c.rank - 3, 0), c.rank + 2).map((k) => ({name: `${k.rank}. ${k.name}`, count: k.works, iso: k.iso === c.iso ? null : k.iso})), {link: true})}${atlas}</div>
-  </div><p class="src">${SRC}</p>`;
+    <div class="box"><h3>Where it sits</h3><p class="lede">Rank among ${COUNTRIES.length} countries by works.</p>${hbars(COUNTRIES.slice(Math.max(c.rank - 3, 0), c.rank + 2).map((k) => ({name: `${k.rank}. ${k.name}`, count: k.works, iso: k.iso === c.iso ? null : k.iso})), {link: true})}</div>
+  </div>${regionProfile(region, california)}<p class="src">${SRC}</p>`;
     if (ovSeries?.length) columns($("#ov-chart"), ovSeries, {h: 220, partial: ovPartial});
     else if (ovSample) columns($("#ov-chart"), Object.entries(ovSample).map(([y, n]) => [+y, n]).filter(([y]) => y >= 1990 && y <= lastYear), {h: 220});
     wireGo(el);
@@ -981,6 +908,5 @@ export async function mountExplore(root) {
   mountFind($("#find-mob"), "fm");
   readHash();
   renderAll();
-  document.fonts?.ready.then(() => placeCallouts());
   window.__explore = {go, setTab, get scope() { return scope; }};
 }

@@ -68,8 +68,6 @@
 /* Hero */
 .rg-eyebrow { font: 400 12px/1.4 var(--pv-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--pv-ink-2); margin: 0 0 10px; }
 .rg h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 400; letter-spacing: -.03em; line-height: 1.03; text-wrap: balance; }
-.rg-status { margin: 16px 0 0; }
-.rg-pill { display: inline-block; border: 1px solid var(--pv-ink); background: var(--pv-sun); padding: 4px 10px; font-size: 14px; }
 .rg-lede { font-size: clamp(16px, 1.3vw, 19px); line-height: 1.5; color: var(--pv-ink-2); margin: 16px 0 0; text-wrap: pretty; }
 .rg-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; margin-top: 20px; background: var(--pv-coral); color: var(--pv-ink);
   border: 1px solid var(--pv-ink); text-decoration: none; font-weight: 600; }

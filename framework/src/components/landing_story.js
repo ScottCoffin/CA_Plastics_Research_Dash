@@ -1021,11 +1021,9 @@ export async function mountLandingStory(root) {
 }
 
 // ---- header and region pickers ----------------------------------------------------------------
-const PICKER_HTML = `<div class="plv-pk-h">Pick a region</div>
-<a class="plv-row live" href="./california/"><div class="plv-sw l"></div><div><b>California</b><br><small>live region page, daily build</small></div><div class="plv-go">Open region page <svg width="14" height="10" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div></a>
-<a class="plv-row" href="./ambassadors"><div class="plv-sw s"></div><div>Norway<br><small>in preparation</small></div><div class="plv-go quiet">Help build it</div></a>
-<a class="plv-row" href="./ambassadors"><div class="plv-sw r"></div><div>Your region<br><small>opens on request</small></div><div class="plv-go quiet">Request</div></a>
-<p class="plv-pk-note">Regions open where people ask for them. Each needs local researchers to guide the sources and check the data before it goes live.</p>`;
+const PICKER_HTML = `<div class="plv-pk-h">Region pages</div>
+<a class="plv-row" href="./explore"><div>Explore every country</div><div class="plv-go">Explore</div></a>
+<p class="plv-pk-note">Every country with published plastics research has a region page.</p>`;
 
 export function mountPickers(root) {
   root.querySelectorAll("[data-plv='picker']").forEach((el) => (el.innerHTML = PICKER_HTML));
@@ -1079,8 +1077,11 @@ export function mountRegionsMap(root) {
     };
     fit();
     new ResizeObserver(() => { if (box.clientWidth && Math.abs(box.clientWidth - size) > 1) { fit(); draw(cols); } }).observe(box);
-    // Outlines over the pixels: every country, Norway dashed, California breathing (CSS).
+    // Country outlines over the pixels. The region list is added after these render so a failed
+    // request still leaves the map visible.
     const [c0, c1] = world.crop, svg = box.querySelector("svg"), ns = "http://www.w3.org/2000/svg";
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "World map of plastics research by country. Select a country to open its region page, or use the list of every region beside the map.");
     svg.setAttribute("viewBox", `0 ${c0} ${world.w} ${c1 - c0}`);
     svg.setAttribute("preserveAspectRatio", "none");
     const clip = document.createElementNS(ns, "clipPath"), sphere = document.createElementNS(ns, "path");
@@ -1088,11 +1089,67 @@ export function mountRegionsMap(root) {
     const defs = document.createElementNS(ns, "defs"); defs.append(clip);
     const outline = document.createElementNS(ns, "g");
     outline.setAttribute("class", "o"); outline.setAttribute("clip-path", "url(#plv-sph)");
-    for (const c of world.countries) { const path = document.createElementNS(ns, "path"); path.setAttribute("d", c.d); outline.append(path); }
-    const norway = world.countries.find((c) => c.id === "578");
-    const no = document.createElementNS(ns, "path"); no.setAttribute("class", "no"); if (norway) no.setAttribute("d", norway.d);
+    const countryPaths = world.countries.map((c) => { const path = document.createElementNS(ns, "path"); path.setAttribute("d", c.d); outline.append(path); return path; });
     const ca = document.createElementNS(ns, "path"); ca.setAttribute("class", "ca"); ca.setAttribute("d", world.ca);
-    svg.replaceChildren(defs, outline, no, ca);
+    svg.replaceChildren(defs, outline, ca);
+    try {
+      const payload = await json(globalDataUrl("regions.json"));
+      const regions = Array.isArray(payload?.regions) ? payload.regions : [];
+      const byIso = new Map(regions.filter((r) => r && r.iso && r.slug).map((r) => [r.iso, r]));
+      const link = (parent, region, name, className = "") => {
+        const a = document.createElementNS(ns, "a");
+        a.setAttribute("href", new URL(`${region.slug}/`, siteRoot()).href);
+        a.setAttribute("tabindex", "-1");
+        a.setAttribute("data-country", name);
+        a.setAttribute("data-works", String(region.works ?? 0));
+        if (className) a.setAttribute("class", className);
+        parent.append(a);
+        return a;
+      };
+      for (const [index, country] of world.countries.entries()) {
+        const region = byIso.get(country.iso_a2);
+        if (!region) continue;
+        const a = link(outline, region, country.name);
+        a.append(countryPaths[index]);
+      }
+      const california = byIso.get("US-CA");
+      if (california) {
+        const a = link(svg, california, california.name || "California");
+        a.append(ca);
+      }
+      for (const marker of world.small || []) {
+        const region = byIso.get(marker.iso);
+        if (!region) continue;
+        const a = link(svg, region, region.name);
+        const rx = 12 * world.w / Math.max(1, box.clientWidth);
+        const ry = 12 * (c1 - c0) / Math.max(1, box.clientHeight);
+        const target = document.createElementNS(ns, "ellipse");
+        target.setAttribute("cx", marker.x); target.setAttribute("cy", marker.y);
+        target.setAttribute("rx", rx); target.setAttribute("ry", ry);
+        target.setAttribute("class", "map-hit"); a.append(target);
+        const dot = document.createElementNS(ns, "circle");
+        dot.setAttribute("cx", marker.x); dot.setAttribute("cy", marker.y); dot.setAttribute("r", Math.max(rx, ry) * .18);
+        dot.setAttribute("class", "map-dot"); a.append(dot);
+      }
+      const tip = document.createElement("div");
+      tip.className = "plv-map-tip"; tip.hidden = true; tip.setAttribute("aria-hidden", "true");
+      box.append(tip);
+      const showTip = (event) => {
+        const a = event.target.closest?.("a[data-country]");
+        if (!a) { tip.hidden = true; return; }
+        tip.textContent = `${a.getAttribute("data-country")} · ${Number(a.getAttribute("data-works")).toLocaleString("en-US")} works`;
+        const rect = box.getBoundingClientRect();
+        tip.style.left = `${event.clientX - rect.left + 10}px`;
+        tip.style.top = `${event.clientY - rect.top + 10}px`;
+        tip.hidden = false;
+      };
+      svg.addEventListener("pointermove", showTip);
+      svg.addEventListener("pointerleave", () => { tip.hidden = true; });
+      svg.addEventListener("focusin", showTip);
+      svg.addEventListener("focusout", () => { tip.hidden = true; });
+    } catch (error) {
+      console.error("region map links:", error);
+    }
     if (reduce) { draw(cols); return; }
     const t0 = performance.now();
     let k = 0;

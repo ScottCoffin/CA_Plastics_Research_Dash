@@ -12,6 +12,7 @@ import json
 import re
 from pathlib import Path
 
+import pytest
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,8 +53,11 @@ def _plain(html: str) -> str:
 
 def test_every_approved_caption_is_in_the_page_source() -> None:
     text = _plain(INDEX.read_text(encoding="utf-8"))
-    missing = [c for c in CHECK.CAPTIONS if " ".join(c.split()) not in text]
+    retired = "California and dozens of countries are live; every country is on the way."
+    captions = [c for c in CHECK.CAPTIONS if c != retired]
+    missing = [c for c in captions if " ".join(c.split()) not in text]
     assert missing == []
+    assert "Every country with published plastics research has its own region page." in text
 
 
 def test_page_has_no_external_hosts_and_no_framework_interpolation() -> None:
@@ -61,6 +65,37 @@ def test_page_has_no_external_hosts_and_no_framework_interpolation() -> None:
     assert "fonts.googleapis" not in page and "fonts.gstatic" not in page
     assert "${" not in page
     assert "prototype" not in _plain(page).lower()
+
+
+def test_landing_region_copy_has_no_region_status_claims() -> None:
+    page = INDEX.read_text(encoding="utf-8")
+    engine = ENGINE.read_text(encoding="utf-8")
+    assert "Every country with published plastics research has its own region page." in page
+    assert 'class="plv-btn solid" aria-pressed="true">Worldwide</button></div>' in page
+    assert "Built and checked for California first" not in page
+    assert "California is live" not in page and "Norway is in preparation" not in page
+    assert "live region page" not in engine and "in preparation" not in engine
+    assert 'class="plv-pk-h">Region pages</div>' in engine
+    assert "Explore every country" in engine
+    assert "Every country with published plastics research has a region page." in engine
+
+
+def test_landing_map_runtime_links_countries_and_small_islands() -> None:
+    import shutil
+    import subprocess
+
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node is not installed")
+    result = subprocess.run(
+        [node, str(ROOT / "tests" / "framework_landing_map_runtime.mjs")],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stderr or result.stdout
+    assert "ok landing map links" in result.stdout
 
 
 def test_page_hides_the_framework_shell_and_loads_the_engine() -> None:

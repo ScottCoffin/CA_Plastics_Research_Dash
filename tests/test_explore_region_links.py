@@ -20,10 +20,15 @@ def test_module_reads_regions_json_optionally_through_global_data_url() -> None:
     assert "regionsByIso(regionsResponse?.ok" in js
 
 
-def test_listed_countries_get_region_links_and_unlisted_get_the_rollout_note() -> None:
+def test_listed_countries_get_a_plain_region_page_link() -> None:
     js = MODULE.read_text(encoding="utf-8")
-    assert "Open the ${name} region page." in js
-    assert "This country's page is coming with the rollout." in js
+    assert 'href="${regionPageUrl(region.slug)}"' in js
+    assert "Open the ${name} region page" in js
+    assert 'REGION_BY_ISO.get("US-CA")' in js
+    assert "California region page" in js
+    assert "Open the ${esc(region.name)} region page" in js
+    assert 'class="country-region-link"' in js
+    assert "regionProfile(region, california)" in js
     # The world and continent notice keeps its existing wording.
     assert "arrive with the global build" in js
 

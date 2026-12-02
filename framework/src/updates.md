@@ -46,11 +46,9 @@ head: |
 </details>
 </header>
 <div class="pop" id="upd-regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
-  <div class="pop-h">Regional views</div>
-  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live evidence map view, daily build</small></span><span class="go">Open view</span></a>
-  <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
-  <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
-  <p class="pop-note">Every country already has an automatic profile here. A regional view adds local researchers, monitoring, funding and policy.</p>
+  <div class="pop-h">Region pages</div>
+  <a class="opt live" href="./explore"><i class="sw live"></i><span>Explore every country<small>region pages for every country with published plastics research</small></span><span class="go">Open</span></a>
+  <p class="pop-note">Every country with published plastics research has a region page. Local ambassadors add researchers, monitoring, funding and policy.</p>
 </div>
 <div class="upd">
 <div id="main" tabindex="-1">
@@ -83,5 +81,8 @@ head: |
 ```js
 import {mountSignup, mountShellMenu} from "./components/updates.js";
 mountShellMenu();
+// The static menu is a fallback; the live list (count, search, every region page) replaces it.
+import {fillRegionsPops} from "./components/regions_pop.js";
+fillRegionsPops([document.getElementById("upd-regions-pop")]).catch((error) => console.error("regions menu:", error));
 mountSignup(document.querySelector("#updates-app")).catch((error) => console.error("updates sign-up:", error));
 ```
