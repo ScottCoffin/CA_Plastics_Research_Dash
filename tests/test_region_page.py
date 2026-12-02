@@ -48,6 +48,8 @@ assert.deepEqual(model.years.rows, [{year: 2024, count: 180}, {year: 2025, count
 assert.deepEqual(model.years.partial, {year: 2026, count: 96, partial: true});
 assert.equal(model.worksTotal, 1234);
 assert.equal(model.worksWithPmid, 567);
+assert.equal(model.kind, null);
+assert.equal(model.parent, null);
 
 // Wrong schema or missing name: no model, so the page shows the error state.
 assert.equal(mod.normalizeRegion({...payload, schema_version: "region-v0"}), null);
@@ -79,6 +81,18 @@ assert.equal(mod.barPercent(50, 200), 25);
 assert.equal(mod.barPercent(5, 0), 0);
 assert.match(mod.worksChartSvg(model.years, "Norway"), /rg-bar-partial/);
 assert.equal(mod.worksChartSvg({rows: [], partial: null}, "Norway").includes("<svg"), false);
+assert.deepEqual(
+  mod.worksChartMargins({rows: [{year: 2025, count: 1807}], partial: null}),
+  {left: 48, right: 19},
+);
+assert.deepEqual(
+  mod.worksChartMargins({rows: [{year: 2025, count: 7656}], partial: null}),
+  {left: 48, right: 19},
+);
+assert.deepEqual(
+  mod.worksChartMargins({rows: [{year: 2025, count: 10000}], partial: null}),
+  {left: 56, right: 19},
+);
 
 // Full render: every section, the placeholder badge, the partial hatch and the scope note.
 const html = mod.renderRegion(model, "https://plastiverse.example/ambassadors");
@@ -94,6 +108,45 @@ assert.ok(html.includes('id="research_networks"'));
 assert.ok(html.includes("No candidates listed yet."));
 assert.ok(html.includes("Partial year"));
 assert.ok(html.includes('aria-pressed="true"'));
+assert.ok(html.includes("Public author names from OpenAlex, ranked by works in this region."));
+assert.ok(html.includes("Partner countries"));
+
+// Aggregate wording follows region.json kind; country output above keeps its established wording.
+const continent = mod.normalizeRegion({
+  ...payload,
+  name: "Africa",
+  kind: "continent",
+  parent: "world",
+});
+assert.equal(continent.kind, "continent");
+assert.equal(continent.parent, "world");
+const africaHtml = mod.renderRegion(continent, "/ambassadors");
+const africaCopy = [
+  "A continent view of the global set of published plastics research.",
+  "Each count is an unscreened query hit: an OpenAlex work that matched the plastics search,",
+  "counted once for each continent where its authors' institutions are.",
+  "Nothing has been checked for relevance.",
+].join(" ");
+assert.ok(africaHtml.includes(`<p class="rg-lede">${atlas.escapeHtml(africaCopy)}</p>`));
+assert.ok(africaHtml.includes(`<dt>Coverage</dt><dd>${atlas.escapeHtml(africaCopy)}</dd>`));
+assert.ok(africaHtml.includes("Countries outside Africa most often on the same works."));
+assert.ok(africaHtml.includes("ranked by works in this scope."));
+assert.ok(!africaHtml.includes("Help build this page"));
+assert.ok(!africaHtml.includes("Local sections"));
+assert.ok(!africaHtml.includes("Help confirm this section"));
+assert.ok(africaHtml.includes("Known gaps"));
+const world = mod.normalizeRegion({...payload, name: "World", kind: "world", parent: null});
+const worldHtml = mod.renderRegion(world, "/ambassadors");
+const worldCopy = [
+  "The whole evidence map: every published plastics research work in the global set.",
+  "Each count is an unscreened query hit: an OpenAlex work that matched the plastics search.",
+  "Nothing has been checked for relevance.",
+].join(" ");
+assert.ok(worldHtml.includes(`<p class="rg-lede">${atlas.escapeHtml(worldCopy)}</p>`));
+assert.ok(worldHtml.includes(`<dt>Coverage</dt><dd>${atlas.escapeHtml(worldCopy)}</dd>`));
+assert.ok(worldHtml.includes('<h2 id="rg-part-h">Top countries</h2>'));
+assert.ok(worldHtml.includes("Countries with the most works."));
+assert.ok(!worldHtml.includes("Help build this page"));
 
 // GP-5: a listed institution links to its institution page only when the region export holds it.
 const listed = {...model, institutions: [

@@ -538,11 +538,15 @@ def _walk_strings(value: Any, path: str = "$") -> Iterable[tuple[str, str]]:
 
 
 def validate_payload(
-    payload: Mapping[str, Any], countries_payload: Mapping[str, Any] | None = None
+    payload: Mapping[str, Any],
+    countries_payload: Mapping[str, Any] | None = None,
+    *,
+    aggregate: bool = False,
 ) -> list[str]:
     """Schema, labels, placeholder rule, privacy and wording problems (empty list = pass)."""
     problems: list[str] = []
-    allowed_top_level = TOP_LEVEL_KEYS | {"added_by_day"}
+    aggregate_keys = {"kind", "parent", "countries"} if aggregate else set()
+    allowed_top_level = TOP_LEVEL_KEYS | {"added_by_day"} | aggregate_keys
     if not TOP_LEVEL_KEYS <= set(payload) or set(payload) - allowed_top_level:
         problems.append(f"top-level keys differ: {sorted(set(payload) ^ TOP_LEVEL_KEYS)}")
     if "added_by_day" in payload:

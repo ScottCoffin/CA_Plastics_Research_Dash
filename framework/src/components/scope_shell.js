@@ -42,19 +42,21 @@ export function isSmallScope(entry) {
 }
 
 // Topics remains a built route, grouped with Evidence in every scope.
-export function evidenceSubTabs(view) {
+export function evidenceSubTabs(view, views = null) {
   if (view !== "evidence" && view !== "topics") return [];
-  return [
+  const tabs = [
     {label: "Works and evidence", href: "./evidence", current: view === "evidence"},
     {label: "Topic trends", href: "./topics", current: view === "topics"},
   ];
+  return Array.isArray(views) ? tabs.filter((tab) => tab.current || views.includes("topics")) : tabs;
 }
 
 // The tab list for one scope: [{label, href, id, count, module, current}]. Small scopes get none (D2).
 export function scopeTabs(entry, view) {
   if (!entry || isSmallScope(entry)) return [];
   const current = VIEW_PARENT[view] || view;
-  const tabs = VIEW_TABS.map(([label, file, id]) => ({
+  const available = Array.isArray(entry.views) ? new Set(entry.views) : null;
+  const tabs = VIEW_TABS.filter(([, , id]) => !available || available.has(id)).map(([label, file, id]) => ({
     label, id, href: file ? `./${file}` : "./", module: false, current: id === current,
     count: id === "evidence" ? entry.works : id === "authors" ? entry.authors : id === "institutions" ? entry.institutions : null,
   }));
@@ -71,7 +73,8 @@ export function scopeHref(slug, view, root = ".") {
 }
 
 export function crumbsHtml(entry, root = ".") {
-  const continent = entry.continent && entry.continent !== "Other"
+  if (entry.slug === "world") return `<li><span aria-current="page">${escapeHtml(entry.name)}</span></li>`;
+  const continent = entry.continent && entry.continent !== "Other" && entry.continent !== entry.name
     ? `<li><a href="${root}/explore">${escapeHtml(entry.continent)}</a></li>` : "";
   return `<li><a href="${root}/explore">World</a></li>${continent}<li><span aria-current="page">${escapeHtml(entry.name)}</span></li>`;
 }
@@ -180,7 +183,7 @@ export async function mountScopeShell(el, slug = regionSlug()) {
   const tabs = scopeTabs(entry, view);
   el.querySelector('[data-ss="tabs"]').innerHTML = tabsHtml(tabs, entry, view);
   el.querySelector('[data-ss="evidence-views"]').innerHTML = tabs.length
-    ? evidenceSubTabsHtml(evidenceSubTabs(view)) : "";
+    ? evidenceSubTabsHtml(evidenceSubTabs(view, entry.views)) : "";
   if (regions.length) mountCombo(el, regions, entry, view, base);
   else el.querySelector(".ss-switch").hidden = true;
   return entry;

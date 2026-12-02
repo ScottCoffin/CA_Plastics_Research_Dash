@@ -1,4 +1,4 @@
-import {escapeHtml, regionDataUrl, regionHostingTier, regionSlug, siteRoot} from "./atlas.js";
+import {escapeHtml, regionDataUrl, regionFileUrl, regionHostingTier, regionSlug, siteRoot} from "./atlas.js";
 
 const VIEWS = new Set(["index", "authors", "institutions", "network", "topics", "evidence", "search"]);
 const countText = (value) => Number.isSafeInteger(Number(value)) && Number(value) >= 0
@@ -44,24 +44,25 @@ async function fetchJson(url) {
 }
 
 // Show the host even if the region data is unavailable.
-export async function mountRegionNote(el) {
+export async function mountRegionNote(el, scope = regionSlug()) {
   if (!el) return;
   const view = el.dataset.regionNote;
   if (!VIEWS.has(view)) return;
-  const slug = regionSlug();
+  const slug = scope;
+  const dataUrl = (path) => scope === regionSlug() ? regionDataUrl(path) : regionFileUrl(scope, path);
   const remote = regionHostingTier(slug) === "r2";
   const source = slug === "california" ? "" : `<p><small>${remote
     ? "Data files for this region are served from data.plastiverse.live"
     : "Data files for this region are served from this site"}.</small></p>`;
   el.innerHTML = source;
   try {
-    const baseUrl = regionDataUrl("region.json");
+    const baseUrl = dataUrl("region.json");
     const region = await fetchJson(baseUrl);
-    const network = view === "network" ? await fetchJson(regionDataUrl("network.json")) : null;
+    const network = view === "network" ? await fetchJson(dataUrl("network.json")) : null;
     // Only small regions need the author count, so large index files are never fetched for a note.
     const works = Number(region?.stats?.works_total);
     const authorCount = view === "authors" && works > 0 && works < 50
-      ? (await fetchJson(regionDataUrl("index.json")))?.authors?.length ?? null : null;
+      ? (await fetchJson(dataUrl("index.json")))?.authors?.length ?? null : null;
     const ambassadorsHref = new URL("ambassadors", siteRoot()).href;
     el.innerHTML = source + regionNoteMarkup(view, region, network, ambassadorsHref, authorCount);
   } catch {

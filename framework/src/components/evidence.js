@@ -6,7 +6,7 @@
 // Pure helpers live in evidence_model.js; this file owns the DOM.
 import "./shared/facets.js";
 import "./shared/topics.js";
-import {regionDataUrl, formatCount, loadJson, regionSlug} from "./atlas.js";
+import {regionDataUrl, regionFileUrl, formatCount, loadJson, regionSlug} from "./atlas.js";
 import {mountV3Flow} from "./v3_flow.js";
 import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
@@ -34,7 +34,9 @@ import {
 import {sectorLabel, workTypeLabel} from "./shared/labels.js";
 
 const $ = (id) => document.getElementById(id);
-const evidenceUrl = (path) => regionDataUrl(path);
+let explicitScope = null;
+const evidenceUrl = (path) => explicitScope ? regionFileUrl(explicitScope, path) : regionDataUrl(path);
+const loadEvidenceJson = (path, options = {}) => loadJson(path, {...options, url: evidenceUrl});
 
 // Facets shown as checkbox groups. Plastic relevance is not a choice here: the page always applies it.
 // The institution facet stays valid in the hash but has no UI.
@@ -51,7 +53,7 @@ const CONTROLLED = new Set([...FACET_UI.map((ui) => ui.key), JOURNAL_FACET]);
 // GP-8: a region page (any registry slug but California) lists the works of its region. Those works have no
 // relevance review, so they are listed as unscreened query hits (plastic_related null), and California-only
 // views and facets are left out.
-const isRegion = () => regionSlug() !== "california";
+const isRegion = () => (explicitScope || regionSlug()) !== "california";
 function listedWork(row) {
   return isRegion() ? row.plastic_related !== false : row.plastic_related === true;
 }
@@ -418,13 +420,13 @@ function applyTable() {
 function loadJournalMetrics() {
   // A region export has no journal metrics (no journal names in the partition), so it does not request the file.
   if (isRegion()) return Promise.resolve(null);
-  return loadJson("journal_metrics.json", {optional: true}).catch(() => null);
+  return loadEvidenceJson("journal_metrics.json", {optional: true}).catch(() => null);
 }
 
 let detailPromise = null;
 function loadDetail() {
   if (!detailPromise) {
-    detailPromise = loadJson("works_detail.json")
+    detailPromise = loadEvidenceJson("works_detail.json")
       .then((payload) => new Map(normaliseRows(payload).map((row) => [row.work_id, row])))
       .catch((error) => {
         detailPromise = null;
@@ -641,7 +643,8 @@ function wireChartViews() {
   }
 }
 
-export async function mountEvidence() {
+export async function mountEvidence(scope = null) {
+  explicitScope = scope;
   wireChartViews();
   // V-3 (EM-6) needs only the methods card export, so it renders independently of the bundle.
   // The pipeline flow is the California methods card; a region page has no flow section.

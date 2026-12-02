@@ -68,6 +68,8 @@ export function normalizeRegion(payload) {
     ? payload.what_this_is_and_is_not : {};
   return {
     name: publicText(payload.name),
+    kind: payload.kind === "world" || payload.kind === "continent" ? payload.kind : null,
+    parent: typeof payload.parent === "string" ? payload.parent : null,
     is: publicText(textOf(scope.is)),
     isNot: publicText(textOf(scope.is_not)),
     worksTotal: Number(stats.works_total) || 0,
@@ -88,6 +90,19 @@ export function normalizeRegion(payload) {
 // Bar widths are percentages of the largest count (0 to 100, rounded).
 export function barPercent(count, max) {
   return max > 0 ? Math.round((Math.max(0, count) / max) * 100) : 0;
+}
+
+// Keep axis labels inside the viewBox. The y-axis uses a monospaced face, so its widest label
+// can be measured from the formatted maximum; the last year needs half a label plus breathing room.
+export function worksChartMargins(series) {
+  const all = [...list(series?.rows), ...(series?.partial ? [series.partial] : [])];
+  const max = Math.max(1, ...all.map((d) => Number(d?.count) || 0));
+  const maxLabelWidth = formatCount(max).length * 7.2;
+  const yearLabelWidth = Math.max(4, ...all.map((d) => String(d?.year ?? "").length)) * 7.2;
+  return {
+    left: Math.ceil(maxLabelWidth + 12),
+    right: Math.ceil(yearLabelWidth / 2 + 4),
+  };
 }
 
 // ---- markup ----------------------------------------------------------------------------------
@@ -111,7 +126,8 @@ function tableHtml(caption, head, rows) {
 export function worksChartSvg(series, name) {
   const all = [...series.rows, ...(series.partial ? [series.partial] : [])];
   if (!all.length) return `<p class="rg-state">No yearly counts yet.</p>`;
-  const W = 360, H = 220, L = 36, R = 6, T = 12, B = 26;
+  const W = 360, H = 220, T = 12, B = 26;
+  const {left: L, right: R} = worksChartMargins(series);
   const plotW = W - L - R, plotH = H - T - B;
   const max = Math.max(1, ...all.map((d) => d.count));
   const slot = plotW / all.length;
@@ -124,7 +140,10 @@ export function worksChartSvg(series, name) {
     return `<rect class="rg-bar${d.partial ? " rg-bar-partial" : ""}" x="${x.toFixed(1)}" y="${(T + plotH - h).toFixed(1)}" ` +
       `width="${barW.toFixed(1)}" height="${h.toFixed(1)}"><title>${escapeHtml(title)}</title></rect>`;
   });
-  const labels = all.map((d, i) => (i % step === 0 || i === all.length - 1
+  // The last year is always labelled; a stepped label within a few slots of it would overlap it.
+  const lastIndex = all.length - 1;
+  const gap = Math.ceil(36 / slot);
+  const labels = all.map((d, i) => (i === lastIndex || (i % step === 0 && lastIndex - i >= gap)
     ? `<text class="rg-axis" x="${(L + i * slot + slot / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle">${d.year}</text>` : ""));
   const first = all[0].year, last = all[all.length - 1].year;
   return `<svg class="rg-chart" viewBox="0 0 ${W} ${H}" role="img" ` +
@@ -201,11 +220,17 @@ export function aboutPanelHtml(model, ambassadorsHref) {
     empty.length ? `<li>No local items yet for ${escapeHtml(empty.join(", "))}.</li>` : "",
     `<li>Names come from OpenAlex; some authors and institutions may be merged or split. <a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a>.</li>`,
   ].join("");
-  const local = sections.length
+  const aggregate = model.kind === "world" || model.kind === "continent";
+  const local = !aggregate && sections.length
     ? `<details class="rg-local-details"><summary>Local sections (${filled.length} with entries, ${sections.length - filled.length} to confirm)</summary><div class="rg-local" aria-label="Local sections">${sections.map((s) => sectionHtml(s, ambassadorsHref)).join("")}</div></details>` : "";
+  const coverage = model.kind === "continent"
+    ? `A continent view of the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, counted once for each continent where its authors' institutions are. Nothing has been checked for relevance.`
+    : model.kind === "world"
+      ? `The whole evidence map: every published plastics research work in the global set. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search. Nothing has been checked for relevance.`
+      : model.is || `Works with at least one author affiliated with an institution in ${model.name}.`;
   return `<section class="rg-block rg-about" id="about-data" aria-labelledby="rg-about-h"><h2 id="rg-about-h">About this place's data</h2><dl class="rg-kv">` +
-    `<div><dt>Coverage</dt><dd>${model.is ? escapeHtml(model.is) : `Works with at least one author affiliated with an institution in ${escapeHtml(model.name)}.`}${escapeHtml(years)} <a href="${METHODS_HREF}">How places are assigned</a>.</dd></div>` +
-    `<div><dt>Local partners and ambassadors</dt><dd>No ambassador or local partner is listed yet. <a href="${ambassadorsHref}">Help build this page</a> (about a minute).</dd></div>` +
+    `<div><dt>Coverage</dt><dd>${escapeHtml(coverage)}${aggregate ? "" : escapeHtml(years)}${aggregate ? "" : ` <a href="${METHODS_HREF}">How places are assigned</a>.`}</dd></div>` +
+    (aggregate ? "" : `<div><dt>Local partners and ambassadors</dt><dd>No ambassador or local partner is listed yet. <a href="${ambassadorsHref}">Help build this page</a> (about a minute).</dd></div>`) +
     `<div><dt>Known gaps</dt><dd><ul>${gaps}</ul></dd></div></dl>${local}` +
     `<p><b>Figures are unscreened search hits from OpenAlex.</b></p>` + (model.isNot ? `<p class="rg-note">${escapeHtml(model.isNot)}</p>` : "") + `</section>`;
 }
@@ -230,7 +255,13 @@ export function smallScopeHtml(model, works = [], authors = []) {
     (authorRows ? `<section class="rg-block" id="authors" aria-labelledby="rg-authors-h"><h2 id="rg-authors-h">Authors</h2><ol class="rg-list">${authorRows}</ol></section>` : "");
 }
 
-export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date(), extras = {}) {
+export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date(), extras = {}, scope = regionSlug()) {
+  const aggregate = model.kind === "world" || model.kind === "continent";
+  const lead = model.kind === "continent"
+    ? `A continent view of the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, counted once for each continent where its authors' institutions are. Nothing has been checked for relevance.`
+    : model.kind === "world"
+      ? `The whole evidence map: every published plastics research work in the global set. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search. Nothing has been checked for relevance.`
+      : model.is;
   const years = model.years;
   const lastYear = years.partial ? years.partial.year : model.lastCompleteYear;
   const yearRows = [...years.rows, ...(years.partial ? [years.partial] : [])];
@@ -244,7 +275,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     topics.map((t) => [publicText(t.name || t.id || ""), formatCount(t.count)]));
   // California's established empty-state output stays byte-for-byte unchanged; generated region
   // pages get the richer fetch-backed invitation from region_notes.js.
-  const emptyNote = model.worksTotal === 0 && regionSlug() === "california"
+  const emptyNote = model.worksTotal === 0 && scope === "california"
     ? `<p class="rg-state" role="status">No works for this region in the current search yet.</p>` : "";
   const instList = (institutions.length ? `<ol class="rg-list">` + institutions.map((i) => {
     const ror = safeUrl(i.ror);
@@ -279,9 +310,9 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     `<p class="rg-eyebrow">${escapeHtml(extras.small ? "Small scope: one page" : "Evidence map")}${extras.continent ? ` · ${escapeHtml(extras.continent)}` : ""}</p>` +
     `<h1 id="rg-title">${escapeHtml(model.name)}</h1>` +
     `<p class="rg-status"><span class="rg-pill">${STATUS_LINE}</span></p>` +
-    (model.is ? `<p class="rg-lede">${escapeHtml(model.is)}</p>` : "") +
+    (lead ? `<p class="rg-lede">${escapeHtml(lead)}</p>` : "") +
     addedLineHtml(model, today) +
-    `<p><a class="rg-cta" href="${ambassadorsHref}">Help build this page</a></p></section>` +
+    (aggregate ? "" : `<p><a class="rg-cta" href="${ambassadorsHref}">Help build this page</a></p>`) + `</section>` +
     emptyNote +
     `<section class="rg-stats" aria-label="Summary"><dl class="rg-stat-grid">` +
     `<div class="rg-stat"><dt>Works</dt><dd>${escapeHtml(formatCount(model.worksTotal))}</dd></div>` +
@@ -296,9 +327,9 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     `</section>` +
     `<section class="rg-block" aria-labelledby="rg-inst-h"><h2 id="rg-inst-h">Top institutions</h2>${instList}</section>` +
     (extras.small ? "" : `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top authors</h2>` +
-    `<p class="rg-note">Public author names from OpenAlex, ranked by works in this region. Each name links to the author's profile.</p>${authorList}${networkLink}</section>`) +
-    `<section class="rg-block" aria-labelledby="rg-part-h"><h2 id="rg-part-h">Partner countries</h2>` +
-    `<p class="rg-note">Countries most often on the same works.</p>${partnerList}</section>` +
+    `<p class="rg-note">Public author names from OpenAlex, ranked by works in this ${aggregate ? "scope" : "region"}. Each name links to the author's profile.</p>${authorList}${networkLink}</section>`) +
+    `<section class="rg-block" aria-labelledby="rg-part-h"><h2 id="rg-part-h">${model.kind === "world" ? "Top countries" : "Partner countries"}</h2>` +
+    `<p class="rg-note">${model.kind === "continent" ? `Countries outside ${escapeHtml(model.name)} most often on the same works.` : model.kind === "world" ? "Countries with the most works." : "Countries most often on the same works."}</p>${partnerList}</section>` +
     (extras.small ? smallScopeHtml(model, extras.small.works, extras.small.authors) : "") +
     aboutPanelHtml(model, ambassadorsHref);
 }
@@ -327,7 +358,7 @@ async function regionInstitutionIds(slug) {
   }
 }
 
-export async function mountRegion(root, slug) {
+export async function mountRegion(root, slug, {loadInstitutionIds = true} = {}) {
   root.innerHTML = LOADING;
   root.onclick = onToggle;
   let model = null;
@@ -342,7 +373,10 @@ export async function mountRegion(root, slug) {
     return;
   }
   const ambassadorsHref = new URL("ambassadors", siteRoot()).href;
-  const [knownIds, registry] = await Promise.all([regionInstitutionIds(slug), loadRegistry().catch(() => [])]);
+  const [knownIds, registry] = await Promise.all([
+    loadInstitutionIds ? regionInstitutionIds(slug) : Promise.resolve(null),
+    loadRegistry().catch(() => []),
+  ]);
   const entry = registry.find((r) => r.slug === slug) || null;
   const extras = {
     counts: {authors: entry?.authors ?? null, institutions: entry?.institutions ?? null},
@@ -359,7 +393,7 @@ export async function mountRegion(root, slug) {
     extras.small.authors = [...extras.small.authors, ...[...counts].map(([name, count]) => ({name, author_id: null, work_count: count}))];
     if (extras.small.authors.length) extras.counts.authors = extras.small.authors.length;
   }
-  root.innerHTML = renderRegion(model, ambassadorsHref, knownIds, new Date(), extras);
+  root.innerHTML = renderRegion(model, ambassadorsHref, knownIds, new Date(), extras, slug);
 }
 
 async function fetchOptional(slug, file) {

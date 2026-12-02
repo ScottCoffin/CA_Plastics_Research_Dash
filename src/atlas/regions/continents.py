@@ -26,9 +26,22 @@ _GROUPS = {
     "Oceania": ("AS AU CK FJ PF GU KI MH FM NR NC NZ NU NF MP PW PG PN WS SB TK TO TV VU WF"),
 }
 CONTINENT_BY_ISO = {code: name for name, codes in _GROUPS.items() for code in codes.split()}
+CONTINENT_SLUGS = {
+    "Africa": "africa",
+    "Asia": "asia",
+    "Europe": "europe",
+    "North America": "north-america",
+    "South America": "south-america",
+    "Oceania": "oceania",
+}
 
 
 def continent_for(iso: str | None) -> str:
     """Continent for an ISO code (``US-CA`` uses ``US``); ``Other`` when unknown."""
     code = (iso or "").split("-")[0].upper()
     return CONTINENT_BY_ISO.get(code, "Other")
+
+
+def continent_slug(name: str) -> str | None:
+    """Return the public scope slug for a mapped continent name."""
+    return CONTINENT_SLUGS.get(name)
