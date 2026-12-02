@@ -66,7 +66,7 @@ const scope = observable.params.scope;
 const registry = await loadRegistry();
 const entry = registry.find((region) => region.slug === scope);
 if (!entry) throw new Error(`Unknown preview scope: ${scope}`);
-document.title = `Evidence · ${entry.name} · Plastiverse Live`;
+document.title = `Evidence Â· ${entry.name} Â· Plastiverse Live`;
 document.querySelector(".atlas-page-head__lead").textContent = `Explore ${entry.name}-linked works with filters and a heatmap. Selections show matching publications below. Works found by the Atlas search; not yet reviewed for relevance.`;
 document.querySelector(".atlas-disclosure__body p").textContent = `Filter the ${entry.name} works found by the Atlas search by words in the title, year range, topic, sector, work type, open access, and journal. Works found by the Atlas search; not yet reviewed for relevance. The publication table can sort by journal and by citation count.`;
 mountRegionNote(document.querySelector('[data-region-note="evidence"]'), scope);
