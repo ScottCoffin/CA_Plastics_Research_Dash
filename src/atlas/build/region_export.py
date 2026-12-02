@@ -398,7 +398,11 @@ def read_raw_fields(raw_dir: str | Path, work_ids: AbstractSet[str]) -> dict[str
     headers, _, _ = _ordered_pages(raw_dir)
     for header, path in headers:
         fetched_utc = str(header.get("fetched_utc") or "")
-        fetched_at = datetime.fromisoformat(fetched_utc.replace("Z", "+00:00"))
+        try:
+            fetched_at = datetime.fromisoformat(fetched_utc.replace("Z", "+00:00"))
+        except ValueError:
+            # A page with no usable fetch time cannot prove a work is new: treat it as baseline.
+            fetched_at = datetime.min.replace(tzinfo=UTC)
         if fetched_at.tzinfo is None:
             fetched_at = fetched_at.replace(tzinfo=UTC)
         for record in _iter_works(path):

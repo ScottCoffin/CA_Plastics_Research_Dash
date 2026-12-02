@@ -218,7 +218,6 @@ export const REGION_ROUTES = Object.freeze([
   Object.freeze(["Authors", "authors"]),
   Object.freeze(["Institutions", "institutions"]),
   Object.freeze(["Network", "network"]),
-  Object.freeze(["Topics", "topics"]),
   Object.freeze(["Evidence", "evidence"]),
   Object.freeze(["Search", "search"]),
   Object.freeze(["About", "about"]),
