@@ -25,7 +25,19 @@ def _write(path: Path, value: dict) -> None:
 
 def _region(folder: Path, works: list[dict], work_ids: list[str] | None = None) -> Path:
     folder.mkdir(parents=True, exist_ok=True)
-    _write(folder / "index.json", {"authors": [], "works": []})
+    _write(
+        folder / "index.json",
+        {
+            "authors": [
+                {"author_id": "A1", "name": "A"},
+                {"author_id": "A2", "name": "Twin"},
+                {"author_id": "A3", "name": "Twin"},
+            ],
+            "works": [],
+        },
+    )
+    _write(folder / "bundle/facets.json", {"topic": []})
+    (folder / "bundle/facets.bin").write_bytes(b"BMF1")
     _write(folder / "institutions.json", {"institutions": []})
     _write(folder / "works_detail.json", {"works": works})
     _write(
@@ -224,3 +236,24 @@ def test_publish_refuses_orphan_and_unexpected_evidence_shards(tmp_path: Path) -
     # The freshness check no longer treats a core-less evidence namespace as a legacy snapshot.
     with pytest.raises(PublishError, match="Stale views for kenya"):
         publish_region_r2._check_scope_views(folder, "kenya")
+
+
+def test_shards_carry_author_ids_and_core_carries_bundle_version(tmp_path: Path) -> None:
+    works = [
+        {"work_id": "W1", "authors": ["A", "Twin", "Nobody"]},
+        {"work_id": "W2", "authors": ["B"]},
+    ]
+    folder = _region(tmp_path / "kenya", works)
+    files = build_scope_payloads(folder, "kenya")
+    rows = json.loads(files[Path(f"{EVIDENCE_DETAIL_DIR}/1.json")])["rows"]
+    by_id = {row["work_id"]: row for row in rows}
+    # A shared name links to nobody (as in the table); no profile names means no author_ids.
+    assert by_id["W1"]["author_ids"] == ["A1", None, None]
+    assert "author_ids" not in by_id["W2"]
+    core = json.loads(files[Path(EVIDENCE_CORE)])
+    version = core["bundleVersion"]
+    (folder / "bundle/facets.bin").write_bytes(b"BMF1changed")
+    assert (
+        json.loads(build_scope_payloads(folder, "kenya")[Path(EVIDENCE_CORE)])["bundleVersion"]
+        != version
+    )

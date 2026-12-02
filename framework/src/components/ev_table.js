@@ -133,13 +133,6 @@ function authorHref(authorId) {
 
 // Resolves to the name -> author_id map from the region index. A name shared by two different authors is left
 // out. A failed index load leaves the names unlinked and the table still loads.
-// Region scopes: [author_id, name, ...] rows from the Authors view search file.
-function scopeAuthorIds() {
-  return loadJson("views/authors_search.json", {optional: true})
-    .then((rows) => authorIdsByName((Array.isArray(rows) ? rows : []).map((row) => ({author_id: row[0], name: row[1]}))))
-    .catch(() => new Map());
-}
-
 function authorIdsReady() {
   return loadJson("index.json", {optional: true})
     .then((payload) => authorIdsByName(payload && payload.authors))
@@ -279,7 +272,12 @@ export function mountWorksTable(
   });
 
   const baseRows = () => (state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows);
-  const visibleRows = () => sortRows(filterRows(baseRows().map(mergedRow), filters(), today), state.sortKey, state.sortDir);
+  // A detail-store table sorts the core rows (no titles, so same-day ties fall to work id) until every
+  // title is loaded; rows then keep their places while their shards arrive. Display merges the details.
+  const visibleRows = () => {
+    const rows = detail && !allDetailsLoaded ? baseRows() : baseRows().map(mergedRow);
+    return sortRows(filterRows(rows, filters(), today), state.sortKey, state.sortDir);
+  };
   const ctx = {authorIds: state.authorIds, isOn: (key, label) => isFilterOn(key, label) === true};
 
   // The chip counts new works under every other filter, so it says how many a click would show.
@@ -424,8 +422,13 @@ export function mountWorksTable(
     render();
   }
 
+  // Title sort needs every title, so a detail-store table loads them first; applySort never re-enters.
   function setSort(key) {
-    if (key === "title") return ensureAllDetails(() => setSort(key));
+    if (key === "title") ensureAllDetails(() => applySort(key));
+    else applySort(key);
+  }
+
+  function applySort(key) {
     state.note = "";
     if (state.sortKey === key) {
       state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
@@ -530,21 +533,13 @@ export function mountWorksTable(
     el.status.textContent = "";
     render();
   };
-  // With a detail store (region scopes) the author links come from the small authors_search.json after
-  // the first render, so the region's large index.json is never needed.
-  const ready = Promise.all([resolveWorksRows(initialRows, loadJson), detail ? new Map() : authorIdsReady()])
+  // With a detail store (region scopes) the author links arrive inside the detail shards, so the region's
+  // large index.json is never needed; the store's map fills as shards load.
+  const ready = Promise.all([resolveWorksRows(initialRows, loadJson), detail ? detail.authorIds : authorIdsReady()])
     .then(([rows, authorIds]) => {
       state.authorIds = authorIds;
       ctx.authorIds = authorIds;
       setLoadedRows(rows);
-      if (detail) {
-        scopeAuthorIds().then((ids) => {
-          if (!ids.size) return;
-          state.authorIds = ids;
-          ctx.authorIds = ids;
-          render();
-        });
-      }
     })
     .catch(() => {
       el.status.textContent = "The works list is unavailable right now.";

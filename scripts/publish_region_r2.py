@@ -152,7 +152,9 @@ def main(argv: list[str] | None = None) -> int:
             manifest = build_manifest(folder, slug)
             _validate_evidence_snapshot(folder, manifest, slug)
             # EM-SCOPE-1: never publish a scope whose first data is over the payload budget.
-            if over := [r for r in check_region(folder, slug) if r.status == "fail"]:
+            # Exports from before the scope views have no views/ and keep their legacy pages.
+            budget = check_region(folder, slug) if (folder / "views").is_dir() else []
+            if over := [r for r in budget if r.status == "fail"]:
                 raise PublishError(
                     f"Over the payload budget for {slug}: {over[0].view} ({over[0].reason})."
                 )

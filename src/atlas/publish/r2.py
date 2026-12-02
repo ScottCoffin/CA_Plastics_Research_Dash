@@ -145,6 +145,12 @@ class _NoRedirect(HTTPRedirectHandler):
 SHORT_TTL_NAMES = frozenset({MANIFEST_KEY, "index.json", "evidence_core.json"})
 
 
+def _is_pointer(key: str) -> bool:
+    """Files that name other objects: uploaded after them and cached for less time."""
+    name = key.rsplit("/", 1)[-1]
+    return name in SHORT_TTL_NAMES or name.endswith("_summary.json")
+
+
 class R2Client:
     def __init__(
         self,
@@ -513,13 +519,17 @@ def publish_many(
                             )
                         target.client.put(key, body, charge)  # type: ignore[union-attr]
 
-                    if workers == 1:
-                        for key in plan.shards:
-                            put_shard(key)
-                    else:
-                        with ThreadPoolExecutor(max_workers=workers) as pool:
-                            # list() re-raises the first failure; the manifest is then not written.
-                            list(pool.map(put_shard, plan.shards))
+                    # Pointer files (summaries, the evidence core) go up only after every object
+                    # they name, so a reader never meets a pointer whose targets are missing.
+                    pointers = [key for key in plan.shards if _is_pointer(key)]
+                    for batch in ([k for k in plan.shards if not _is_pointer(k)], pointers):
+                        if workers == 1:
+                            for key in batch:
+                                put_shard(key)
+                        else:
+                            with ThreadPoolExecutor(max_workers=workers) as pool:
+                                # list() re-raises the first failure; nothing later is written.
+                                list(pool.map(put_shard, batch))
                     client.put(MANIFEST_KEY, target.manifest.body, budget.reserve_attempt)
                 pending.unlink(missing_ok=True)
         return tuple(plan for plan, _, _ in ready)

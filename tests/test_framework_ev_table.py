@@ -63,12 +63,11 @@ def test_view_reuses_supplied_normalized_rows_and_keeps_fetch_fallback() -> None
         model,
     )
     assert "resolveWorksRows," in view
-    # California reads author ids from index.json; region scopes use views/authors_search.json.
+    # California reads author ids from index.json; region scopes get them inside the detail shards.
     assert (
         "Promise.all([resolveWorksRows(initialRows, loadJson), "
-        "detail ? new Map() : authorIdsReady()])"
+        "detail ? detail.authorIds : authorIdsReady()])"
     ) in view
-    assert 'loadJson("views/authors_search.json", {optional: true})' in view
 
 
 def test_view_loads_payloads_lazily_and_imports_shared_helpers() -> None:
@@ -160,3 +159,10 @@ def test_works_table_is_not_capped_by_the_framework_default_sheet() -> None:
     # (owner 2026-12-01, Mexico evidence page).
     css = (ROOT / "framework" / "src" / "components" / "ev_table.css").read_text(encoding="utf-8")
     assert "table.ev-works { width: 100%; max-width: none;" in css
+
+
+def test_title_sort_does_not_reenter_itself() -> None:
+    # The detail loader calls applySort; calling setSort again recursed forever on the Title header.
+    text = VIEW.read_text(encoding="utf-8")
+    assert "ensureAllDetails(() => applySort(key))" in text
+    assert "ensureAllDetails(() => setSort(" not in text

@@ -270,10 +270,31 @@ function setState(next, {sync = false} = {}) {
   render();
 }
 
+// Region scopes load titles only when someone searches them. Every path that sets a query (typing, blur,
+// a shared link, the back button) comes through here; until the titles arrive the query is kept in the
+// state and the page shows every work, then redraws with the current query.
+function titleBits(query) {
+  if (app.index.hasTitles) return app.index.searchBits(query);
+  if (!app.titlesPromise) {
+    showStatus("Loading titles for search…");
+    app.titlesPromise = loadEvidenceTitles(evidenceUrl(TITLES_PATH), app.index.workIds)
+      .then((titles) => {
+        app.index.setTitles(titles);
+        showStatus(`Loaded ${formatCount(app.index.N)} works.`);
+        render();
+      })
+      .catch(() => {
+        app.titlesPromise = null;
+        showStatus("Could not load titles for search. Change the search to try again.");
+      });
+  }
+  return undefined;
+}
+
 function render() {
   // A region has no relevance review, so its works are not filtered by the plastic facet.
   const {sel, impossible} = selectionFor(app.state, app.yearLabels, {plastic: isRegion() ? null : undefined});
-  const text = app.state.q ? app.index.searchBits(app.state.q) : undefined;
+  const text = app.state.q ? titleBits(app.state.q) : undefined;
   // The journal and matrix filters are bit-sets over the bundle's works, so every count and list below respects them.
   const extra = andBits(text, attributeFilterBits());
   const result = impossible ? {total: 0, counts: {}} : app.index.counts(sel, extra);
@@ -387,20 +408,7 @@ function bindFilters() {
     // The journal search only hides options; it is not part of the filter state.
     if (event.target.dataset?.role === "journal-search") return;
     clearTimeout(timer);
-    timer = setTimeout(() => {
-      const next = readControls();
-      if (next.q.trim() && app.coreMode && !app.index.hasTitles) {
-        showStatus("Loading titles for search…");
-        if (!app.titlesPromise) {
-          app.titlesPromise = loadEvidenceTitles(evidenceUrl(TITLES_PATH), app.index.workIds)
-            .then((titles) => app.index.setTitles(titles))
-            .catch((error) => { app.titlesPromise = null; throw error; });
-        }
-        app.titlesPromise.then(() => {
-          if ($("evidence-search").value === next.q) setState(readControls());
-        }).catch(() => showStatus("Could not load titles for search."));
-      } else setState(next);
-    }, 150);
+    timer = setTimeout(() => setState(readControls()), 150);
   });
   $("evidence-reset").addEventListener("click", () => {
     const search = $("evidence-groups").querySelector("[data-role='journal-search']");
@@ -448,7 +456,8 @@ async function loadBundle() {
       try {
         const core = await loadEvidenceCore(evidenceUrl("views/evidence_core.json"));
         index = await window.AtlasFacets.BitmaskIndex.load(evidenceUrl("bundle/"), {
-          works: {work_ids: core.workIds, years: core.years, titles: null}
+          works: {work_ids: core.workIds, years: core.years, titles: null},
+          version: core.bundleVersion
         });
         detail = core.rows;
         app.coreMode = true;
@@ -497,14 +506,6 @@ async function loadBundle() {
   }
   app.detail = detail;
   app.state = sanitizeState(parseHash(location.hash), app.known);
-  if (app.coreMode && app.state.q && !index.hasTitles) {
-    showStatus("Loading titles for search…");
-    try {
-      index.setTitles(await loadEvidenceTitles(evidenceUrl(TITLES_PATH), index.workIds));
-    } catch {
-      app.state = {...app.state, q: ""};
-    }
-  }
   setState(app.state, {sync: true});
   showStatus(`Loaded ${formatCount(index.N)} works.`);
   await mountViews(index);

@@ -384,7 +384,20 @@ def _view_files(
     return files
 
 
-def _evidence_payloads(folder: Path) -> dict[Path, bytes]:
+def _author_ids_by_name(authors: Iterable[dict] | None) -> dict[str, str]:
+    """Name -> author_id for names that belong to exactly one author with a profile (as the table's
+    authorIdsByName does), so the Evidence table can link bylines without a lookup file."""
+    by_name: dict[str, str | None] = {}
+    for author in authors or ():
+        author_id, name = author.get("author_id"), author.get("name")
+        if not author_id or not name:
+            continue
+        prior = by_name.get(name, author_id)
+        by_name[name] = author_id if prior == author_id else None
+    return {name: author_id for name, author_id in by_name.items() if author_id}
+
+
+def _evidence_payloads(folder: Path, author_ids: dict[str, str]) -> dict[Path, bytes]:
     """Build compact evidence core arrays and rank-ordered detail shards."""
     works = json.loads((folder / "works_detail.json").read_bytes())["works"]
     index = json.loads((folder / "bundle/works_index.json").read_bytes())
@@ -496,6 +509,9 @@ def _evidence_payloads(folder: Path) -> dict[Path, bytes]:
                 value = source.get(key)
                 if value not in (None, "", []):
                     detail[key] = value
+            links = [author_ids.get(name) for name in detail.get("authors", ())]
+            if any(links):
+                detail["author_ids"] = links
             rows.append(detail)
         files[Path(f"{EVIDENCE_DETAIL_DIR}/{page + 1}.json")] = _json(
             {"schema": "evidence-detail-v1", "page": page + 1, "rows": rows}
@@ -506,6 +522,12 @@ def _evidence_payloads(folder: Path) -> dict[Path, bytes]:
     for key in sorted(files):
         digest.update(key.as_posix().encode() + b"\0" + files[key])
     core["generation"] = digest.hexdigest()[:16]
+    # The browser fetches the bundle bit-sets with this version, so a cached facets file from
+    # another build is never combined with this core.
+    bundle = hashlib.sha256()
+    for name in ("facets.json", "facets.bin"):
+        bundle.update(name.encode() + b"\0" + (folder / "bundle" / name).read_bytes())
+    core["bundleVersion"] = bundle.hexdigest()[:16]
     files[Path(EVIDENCE_CORE)] = _json(core)
     return files
 
@@ -539,7 +561,7 @@ def build_scope_payloads(folder: Path, slug: str) -> dict[Path, bytes]:
         and detail.is_file()
         and (folder / "bundle/works_index.json").is_file()
     ):
-        files.update(_evidence_payloads(folder))
+        files.update(_evidence_payloads(folder, _author_ids_by_name(index.get("authors"))))
     return files
 
 

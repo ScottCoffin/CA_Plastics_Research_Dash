@@ -81,10 +81,13 @@
       });
     }
 
+    // options.works: work ids and years supplied by the caller (works_index.json is then not fetched).
+    // options.version: appended as ?v= so the bit-sets match the build that supplied options.works.
     static async load(base, options = {}) {
+      const v = options.version ? `?v=${encodeURIComponent(options.version)}` : '';
       const [facets, buf, works] = await Promise.all([
-        fetchJson(`${base}facets.json`),
-        fetch(`${base}facets.bin`).then((r) => {
+        fetchJson(`${base}facets.json${v}`),
+        fetch(`${base}facets.bin${v}`).then((r) => {
           if (!r.ok) throw new Error(`fetch failed: ${base}facets.bin (${r.status})`);
           return r.arrayBuffer();
         }),

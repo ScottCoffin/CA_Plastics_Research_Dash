@@ -97,11 +97,14 @@ export async function loadEvidenceCore(url) {
   // generation changes whenever any detail shard changes; shard URLs carry it so a browser never mixes a
   // cached shard from an older build with a newer core.
   const generation = typeof core.generation === "string" ? core.generation : "";
-  return {workIds: ids.slice(), years: years.slice(), rows, rankOf, pageCount, pageSize, generation};
+  const bundleVersion = typeof core.bundleVersion === "string" ? core.bundleVersion : "";
+  return {workIds: ids.slice(), years: years.slice(), rows, rankOf, pageCount, pageSize, generation, bundleVersion};
 }
 
 export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, pageSize = DEFAULT_PAGE_SIZE} = {}) {
   const details = new Map();
+  // Byline name -> author_id from the shards' author_ids, filled as shards arrive (the table's link map).
+  const authorIds = new Map();
   const missing = new Set();
   const shards = new Map();
   let allPromise = null;
@@ -111,7 +114,15 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
       if (!payload || payload.schema !== DETAIL_SCHEMA || payload.page !== page || !Array.isArray(payload.rows)) {
         throw new Error(`invalid evidence detail page ${page}`);
       }
-      for (const row of payload.rows) if (row && typeof row.work_id === "string") details.set(row.work_id, row);
+      for (const row of payload.rows) {
+        if (!row || typeof row.work_id !== "string") continue;
+        details.set(row.work_id, row);
+        const names = Array.isArray(row.authors) ? row.authors : [];
+        const ids = Array.isArray(row.author_ids) ? row.author_ids : [];
+        names.forEach((name, i) => {
+          if (typeof name === "string" && typeof ids[i] === "string" && ids[i]) authorIds.set(name, ids[i]);
+        });
+      }
       return payload.rows;
     }).catch((error) => {
       shards.delete(page);
@@ -139,6 +150,7 @@ export function createDetailStore(urlForPage, {loadAll: loadAllUrl, rankOf, page
       return ids.map((id) => details.get(id)).filter(Boolean);
     },
     get(id) { return details.get(id); },
+    authorIds,
     isMissing(id) { return missing.has(id); },
     loadAll() {
       if (!loadAllUrl) return Promise.reject(new Error("works_detail.json URL is not configured"));
