@@ -40,6 +40,7 @@ from atlas.build.region_pages import (  # noqa: E402
     TOP_TOPICS,
     WHAT_THIS_IS,
     WHAT_THIS_IS_NOT,
+    added_by_day_from_detail,
     build_region_payload,
     build_sections,
     default_config,
@@ -132,6 +133,16 @@ def _load_config(path: Path, region: Region | None = None) -> dict[str, Any]:
 
 def _output_path(region: Region) -> Path:
     return ROOT / (region.site_data_dir or f"site/data/{region.slug}") / REGION_FILE
+
+
+def _added_by_day(region: Region) -> dict[str, int] | None:
+    """Read this region's evidence detail when the region exporter has produced it."""
+    folder = ROOT / (region.site_data_dir or f"site/data/{region.slug}")
+    detail_path = folder / "works_detail.json"
+    if not detail_path.is_file():
+        return None
+    detail = json.loads(detail_path.read_text(encoding="utf-8"))
+    return added_by_day_from_detail(detail)
 
 
 def _country_names() -> dict[str, str]:
@@ -279,6 +290,7 @@ def _render(region: Region, countries: dict, inputs: _Inputs) -> str:
             work_countries=inputs.work_countries,
             authorships=inputs.authorships,
             names=_country_names(),
+            added_by_day=_added_by_day(region),
         )
     return encode(payload)
 

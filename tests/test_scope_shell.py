@@ -32,6 +32,15 @@ assert.equal(mod.isSmallScope(tiny), true);
 assert.equal(mod.isSmallScope({works: 50}), false);
 assert.equal(mod.isSmallScope({works: null}), false);
 assert.deepEqual(mod.scopeTabs(tiny, "index"), []);
+assert.deepEqual(mod.evidenceSubTabs("authors"), []);
+assert.deepEqual(mod.evidenceSubTabs("evidence"), [
+  {label: "Works and evidence", href: "./evidence", current: true},
+  {label: "Topic trends", href: "./topics", current: false},
+]);
+assert.deepEqual(mod.evidenceSubTabs("topics"), [
+  {label: "Works and evidence", href: "./evidence", current: false},
+  {label: "Topic trends", href: "./topics", current: true},
+]);
 const tabs = mod.scopeTabs(kenya, "authors");
 assert.deepEqual(tabs.map((t) => t.label), ["Overview", "Evidence", "Authors", "Institutions", "Network"]);
 assert.deepEqual(tabs.filter((t) => t.current).map((t) => t.label), ["Authors"]);

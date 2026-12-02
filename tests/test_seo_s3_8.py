@@ -260,6 +260,7 @@ def test_sitemap_index_and_children(built) -> None:
     page_locs = [el.text for el in pages.iter(f"{SITEMAP_NS}loc")]
     assert f"{BASE}/" in page_locs
     assert f"{BASE}/california/evidence" in page_locs
+    assert f"{BASE}/california/topics" in page_locs
     assert f"{BASE}/california/about" in page_locs
     assert f"{BASE}/california/network" in page_locs
     assert f"{BASE}/explore" in page_locs

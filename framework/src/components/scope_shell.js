@@ -41,6 +41,15 @@ export function isSmallScope(entry) {
   return entry?.works != null && Number.isFinite(works) && works < SMALL_SCOPE_WORKS;
 }
 
+// Topics remains a built route, grouped with Evidence in every scope.
+export function evidenceSubTabs(view) {
+  if (view !== "evidence" && view !== "topics") return [];
+  return [
+    {label: "Works and evidence", href: "./evidence", current: view === "evidence"},
+    {label: "Topic trends", href: "./topics", current: view === "topics"},
+  ];
+}
+
 // The tab list for one scope: [{label, href, id, count, module, current}]. Small scopes get none (D2).
 export function scopeTabs(entry, view) {
   if (!entry || isSmallScope(entry)) return [];
@@ -80,6 +89,13 @@ function tabsHtml(tabs, entry, view) {
   }).join("") + `</ul>`;
 }
 
+function evidenceSubTabsHtml(tabs) {
+  if (!tabs.length) return "";
+  return `<nav class="ss-evidence-views" aria-label="Evidence views"><ul>${tabs.map((tab) =>
+    `<li><a href="${tab.href}"${tab.current ? ' aria-current="page"' : ""}>${escapeHtml(tab.label)}</a></li>`
+  ).join("")}</ul></nav>`;
+}
+
 function shellHtml(name) {
   return `<div class="ss-row">` +
     `<nav class="ss-crumbs" aria-label="Breadcrumb"><ol data-ss="crumbs"></ol></nav>` +
@@ -87,7 +103,8 @@ function shellHtml(name) {
     `<div class="ss-combo"><input id="ss-input" type="text" role="combobox" aria-expanded="false" aria-controls="ss-list" aria-autocomplete="list" aria-describedby="ss-hint" autocomplete="off" spellcheck="false" placeholder="Search places" value="${escapeHtml(name)}">` +
     `<ul id="ss-list" role="listbox" aria-label="Scopes" hidden></ul></div>` +
     `<p id="ss-hint" class="ss-sr">Type to filter scopes. Use the up and down arrows to move, Enter to open a scope, Escape to close.</p></div>` +
-    `</div><nav class="ss-tabs" aria-label="Views of ${escapeHtml(name)}" data-ss="tabs"></nav>`;
+    `</div><nav class="ss-tabs" aria-label="Views of ${escapeHtml(name)}" data-ss="tabs"></nav>` +
+    `<div data-ss="evidence-views"></div>`;
 }
 
 function mountCombo(root, regions, current, view, base) {
@@ -160,7 +177,10 @@ export async function mountScopeShell(el, slug = regionSlug()) {
   const entry = regions.find((r) => r.slug === slug) || {slug, name: slug, continent: "Other", works: null};
   el.innerHTML = shellHtml(entry.name);
   el.querySelector('[data-ss="crumbs"]').innerHTML = crumbsHtml(entry, ".");
-  el.querySelector('[data-ss="tabs"]').innerHTML = tabsHtml(scopeTabs(entry, view), entry, view);
+  const tabs = scopeTabs(entry, view);
+  el.querySelector('[data-ss="tabs"]').innerHTML = tabsHtml(tabs, entry, view);
+  el.querySelector('[data-ss="evidence-views"]').innerHTML = tabs.length
+    ? evidenceSubTabsHtml(evidenceSubTabs(view)) : "";
   if (regions.length) mountCombo(el, regions, entry, view, base);
   else el.querySelector(".ss-switch").hidden = true;
   return entry;

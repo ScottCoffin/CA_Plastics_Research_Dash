@@ -20,6 +20,7 @@ import json
 import re
 from collections import Counter
 from collections.abc import Iterable, Mapping, Sequence
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -450,6 +451,7 @@ def build_region_payload(
     work_countries: Mapping[str, frozenset[str]],
     authorships: Mapping[str, list[dict[str, Any]]],
     names: Mapping[str, str] | None = None,
+    added_by_day: Mapping[str, int] | None = None,
 ) -> dict[str, Any]:
     """Build a region-v1 payload, including an empty payload for an unlisted zero-work country."""
     entry = next((c for c in countries_payload.get("countries") or [] if c.get("iso") == iso), None)
@@ -469,7 +471,7 @@ def build_region_payload(
         {"id": t["id"], "name": t["name"], "count": t["count"]}
         for t in (entry.get("top_primary_topics") or [])[:TOP_TOPICS]
     ]
-    return {
+    payload = {
         "schema_version": SCHEMA_VERSION,
         "generated_at": countries_payload["generated_at"],
         "slug": slug,
@@ -487,6 +489,23 @@ def build_region_payload(
         "sections": build_sections(config, slug),
         "ambassadors": dict(AMBASSADORS),
     }
+    if added_by_day is not None:
+        payload["added_by_day"] = dict(sorted(added_by_day.items()))
+    return payload
+
+
+def added_by_day_from_detail(detail: Mapping[str, Any]) -> dict[str, int]:
+    """Count non-empty works_detail first_seen values by their UTC calendar day."""
+    counts: Counter[str] = Counter()
+    for row in detail.get("works") or []:
+        value = row.get("first_seen") if isinstance(row, Mapping) else None
+        if not isinstance(value, str) or not value.strip():
+            continue
+        fetched_at = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+        if fetched_at.tzinfo is None:
+            fetched_at = fetched_at.replace(tzinfo=UTC)
+        counts[fetched_at.astimezone(UTC).date().isoformat()] += 1
+    return dict(sorted(counts.items()))
 
 
 def encode(payload: Mapping[str, Any]) -> str:
@@ -523,8 +542,18 @@ def validate_payload(
 ) -> list[str]:
     """Schema, labels, placeholder rule, privacy and wording problems (empty list = pass)."""
     problems: list[str] = []
-    if set(payload) != TOP_LEVEL_KEYS:
+    allowed_top_level = TOP_LEVEL_KEYS | {"added_by_day"}
+    if not TOP_LEVEL_KEYS <= set(payload) or set(payload) - allowed_top_level:
         problems.append(f"top-level keys differ: {sorted(set(payload) ^ TOP_LEVEL_KEYS)}")
+    if "added_by_day" in payload:
+        values = payload["added_by_day"]
+        if not isinstance(values, Mapping) or any(
+            not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(day))
+            or not isinstance(count, int)
+            or count < 0
+            for day, count in values.items()
+        ):
+            problems.append("added_by_day must map UTC dates to non-negative counts")
     if payload.get("schema_version") != SCHEMA_VERSION:
         problems.append(f"schema_version is not {SCHEMA_VERSION}")
     if payload.get("screening_status") != SCREENING_STATUS:

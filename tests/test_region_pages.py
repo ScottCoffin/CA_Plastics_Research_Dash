@@ -8,6 +8,7 @@ import importlib.util
 import json
 from datetime import UTC, datetime
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Any
 
 import pytest
@@ -18,6 +19,7 @@ from atlas.build.region_pages import (
     SCHEMA_VERSION,
     SECTION_IDS,
     RegionConfigError,
+    added_by_day_from_detail,
     build_region_payload,
     default_config,
     encode,
@@ -217,6 +219,49 @@ def _build(synthetic, iso: str = "NO") -> dict[str, Any]:
         authorships=authorships,
         names={"SE": "Sweden"},
     )
+
+
+def test_added_by_day_counts_first_seen_on_utc_day_and_keeps_empty_result() -> None:
+    assert added_by_day_from_detail(
+        {
+            "works": [
+                {"first_seen": "2026-11-26T23:30:00-02:00"},
+                {"first_seen": "2026-11-27T01:30:00Z"},
+                {"first_seen": ""},
+            ]
+        }
+    ) == {"2026-11-27": 2}
+    assert added_by_day_from_detail({"works": []}) == {}
+
+
+def test_added_by_day_is_optional_but_present_when_detail_exists(synthetic) -> None:
+    assert "added_by_day" not in _build(synthetic)
+    _, rows = synthetic
+    payload = build_region_payload(
+        slug="norway",
+        name="Norway",
+        iso="NO",
+        config=_config(),
+        countries_payload=_countries_payload(),
+        work_countries=read_work_countries(rows),
+        authorships={},
+        added_by_day={},
+    )
+    assert payload["added_by_day"] == {}
+    assert validate_payload(payload) == []
+
+
+def test_page_builder_omits_added_by_day_without_detail_and_uses_empty_object(
+    tmp_path, monkeypatch
+):
+    script = _script()
+    monkeypatch.setattr(script, "ROOT", tmp_path)
+    region = SimpleNamespace(slug="synthetic", site_data_dir="site/data/synthetic")
+    assert script._added_by_day(region) is None
+    detail_path = tmp_path / "site" / "data" / "synthetic" / "works_detail.json"
+    detail_path.parent.mkdir(parents=True)
+    detail_path.write_text(json.dumps({"works": []}), encoding="utf-8")
+    assert script._added_by_day(region) == {}
 
 
 def test_payload_has_schema_labels_and_no_problems(synthetic) -> None:

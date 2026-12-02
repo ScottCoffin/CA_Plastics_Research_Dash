@@ -42,7 +42,8 @@ import json
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping, Sequence
 from collections.abc import Set as AbstractSet
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -78,6 +79,9 @@ DEFAULT_RAW_DIR = REPO_ROOT / "data" / "raw" / "openalex_global"
 # Optional career metrics for region authors (scripts/fetch_region_author_metrics.py; ignored).
 DEFAULT_AUTHOR_METRICS = REPO_ROOT / "data" / "interim" / "region_author_metrics.json"
 DEFAULT_CONFIG_DIR = REPO_ROOT / "config"
+# The initial global backfill established the living map; later fetches count as additions.
+GLOBAL_TRACKING_START_UTC = "2026-11-26T00:00:00+00:00"
+_GLOBAL_TRACKING_START = datetime.fromisoformat(GLOBAL_TRACKING_START_UTC)
 
 # OpenAlex institution ``type`` -> reference atlas_type. The nonprofit/NGO group matches the ROR
 # rule in atlas.ingest.institutions.classify_atlas_type. Anything absent (education, government,
@@ -289,7 +293,7 @@ AUTHORSHIP_COLUMNS = [
 
 @dataclass(frozen=True)
 class RawWorkFields:
-    """Inputs from a work's latest raw page: abstract (in memory only), topic names, OA fields."""
+    """Inputs from a work's latest raw page plus its earliest fetch time."""
 
     abstract: str | None = None
     topic_names: tuple[str, ...] = ()
@@ -297,6 +301,7 @@ class RawWorkFields:
     journal: str | None = None
     is_oa: bool = False
     oa_url: str | None = None
+    first_seen: str = ""
 
 
 @dataclass(frozen=True)
@@ -386,15 +391,26 @@ def _raw_fields(record: Mapping[str, Any]) -> RawWorkFields:
 
 
 def read_raw_fields(raw_dir: str | Path, work_ids: AbstractSet[str]) -> dict[str, RawWorkFields]:
-    """Labeller inputs for the given works from the raw pages; the latest page wins."""
+    """Read latest fields and earliest post-baseline fetch time for the wanted works."""
     wanted = set(work_ids)
     found: dict[str, RawWorkFields] = {}
+    earliest_by_work: dict[str, tuple[datetime, str]] = {}
     headers, _, _ = _ordered_pages(raw_dir)
-    for _, path in headers:
+    for header, path in headers:
+        fetched_utc = str(header.get("fetched_utc") or "")
+        fetched_at = datetime.fromisoformat(fetched_utc.replace("Z", "+00:00"))
+        if fetched_at.tzinfo is None:
+            fetched_at = fetched_at.replace(tzinfo=UTC)
         for record in _iter_works(path):
             work_id = _short_id(record.get("id"))
             if work_id in wanted:
                 found[work_id] = _raw_fields(record)
+                prior = earliest_by_work.get(work_id)
+                if prior is None or fetched_at < prior[0]:
+                    earliest_by_work[work_id] = (fetched_at, fetched_utc)
+    for work_id, (fetched_at, fetched_utc) in earliest_by_work.items():
+        first_seen = fetched_utc if fetched_at >= _GLOBAL_TRACKING_START else ""
+        found[work_id] = replace(found[work_id], first_seen=first_seen)
     return found
 
 
@@ -670,7 +686,14 @@ def build_region_export(
         if text:
             abstracts[w] = _redact_contacts(text)
     index_works = [{k: full_work[w][k] for k in sorted(INDEX_WORK_KEYS)} for w in sorted(full_work)]
-    detail_works = [_detail_row(full_work[w], w in abstracts) for w in sorted(full_work)]
+    detail_works = [
+        _detail_row(
+            full_work[w],
+            w in abstracts,
+            inputs.raw.get(w, RawWorkFields()).first_seen,
+        )
+        for w in sorted(full_work)
+    ]
     works_detail = {"schema_version": SCHEMA_VERSION, "works": detail_works}
     institutions_payload = {
         "generated_at": generated_at,
@@ -703,7 +726,9 @@ def build_region_export(
     )
 
 
-def _detail_row(work: Mapping[str, Any], has_abstract: bool) -> dict[str, Any]:
+def _detail_row(
+    work: Mapping[str, Any], has_abstract: bool, first_seen: str = ""
+) -> dict[str, Any]:
     """One evidence-table row. Region works are unscreened, so plastic_related is null."""
     names = [n for n in work.get("author_names", []) if n]
     return {
@@ -711,7 +736,7 @@ def _detail_row(work: Mapping[str, Any], has_abstract: bool) -> dict[str, Any]:
         "title": work.get("title") or "",
         "year": work.get("year"),
         "pub_date": work.get("pub_date") or "",
-        "first_seen": "",
+        "first_seen": first_seen,
         "doi": work.get("doi") or "",
         "journal": work.get("journal") or "",
         "type": work.get("type") or "",

@@ -34,7 +34,6 @@ const PAGE_GROUPS = [
   {name: "Data", pages: [
     {name: "Monitoring", path: "/california/monitoring"},
     {name: "Funding", path: "/california/funding"},
-    {name: "Topics", path: "/california/topics"},
     {name: "Evidence map", path: "/california/evidence"},
     {name: "Quality", path: "/california/quality"},
   ]},
@@ -158,7 +157,7 @@ function regionHeader({title, path}) {
   if (!shell) return atlasHeader({title, path});
   const {region, routeLinks, home, context, current} = shell;
   const links = globalTopLinks(region ? `./${region.path}/authors` : "./explore");
-  // The native disclosure keeps every page of the scope reachable (Topics, Search, About, Glossary...); on phones
+  // The native disclosure keeps every menu page of the scope reachable (Search, About, Glossary...); on phones
   // it also carries the global links the top bar hides.
   return `<div class="pv-region-header pv-shell-header">
   <a class="pv-region-brand" href="./" aria-label="Plastiverse Live home">${SUN_MARK}<span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
@@ -174,7 +173,7 @@ function regionFooter({path}) {
   if (!shell) return '<p class="atlas-footer__note">Created by <a href="https://scottcoff.in" target="_blank" rel="noreferrer">Scott Coffin</a>.</p>' +
     '<nav aria-label="Footer links"><ul class="atlas-footer__links">' +
     '<li><a href="./about">About</a></li><li><a href="./methods">Methods</a></li><li><a href="./california/glossary">Glossary</a></li>' +
-    '<li><a href="./california/quality">Quality</a></li><li><a href="./california/topics">Topics</a></li>' +
+    '<li><a href="./california/quality">Quality</a></li>' +
     '<li><a href="./about#how-to-cite">How to cite</a></li>' +
     '<li><a href="./#updates">Get California updates</a></li>' +
     '<li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li></ul></nav>';

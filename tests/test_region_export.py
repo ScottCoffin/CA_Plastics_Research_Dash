@@ -665,6 +665,69 @@ def test_read_raw_fields_keeps_the_latest_page_and_decodes_the_abstract(tmp_path
     }
 
 
+def test_read_raw_fields_keeps_earliest_post_baseline_time_and_latest_metadata(tmp_path):
+    raw_dir = tmp_path / "raw"
+    _write_raw_pages(
+        raw_dir,
+        [
+            {
+                "id": "https://openalex.org/W1",
+                "primary_location": {"source": {"display_name": "Baseline journal"}},
+                "open_access": {"is_oa": False},
+            },
+            {"id": "https://openalex.org/W2"},
+        ],
+        fetched="2026-11-25T23:59:59Z",
+    )
+    _write_raw_pages(
+        raw_dir,
+        [
+            {
+                "id": "https://openalex.org/W1",
+                "primary_location": {"source": {"display_name": "Latest journal"}},
+                "open_access": {"is_oa": True, "oa_url": "https://oa.example/latest"},
+            },
+            {"id": "https://openalex.org/W2"},
+            {"id": "https://openalex.org/W3"},
+        ],
+        fetched="2026-11-26T00:00:00+00:00",
+    )
+    _write_raw_pages(
+        raw_dir,
+        [
+            {
+                "id": "https://openalex.org/W1",
+                "primary_location": {"source": {"display_name": "Latest journal"}},
+                "open_access": {"is_oa": True, "oa_url": "https://oa.example/latest"},
+            }
+        ],
+        fetched="2026-11-27T12:30:00+00:00",
+    )
+
+    found = rx.read_raw_fields(raw_dir, {"W1", "W2", "W3"})
+    assert found["W1"].first_seen == ""  # baseline work is not marked as newly added
+    assert found["W1"].journal == "Latest journal"
+    assert found["W1"].is_oa is True
+    assert found["W1"].oa_url == "https://oa.example/latest"
+    assert found["W2"].first_seen == ""  # its earliest page is the backfill boundary's predecessor
+    assert found["W3"].first_seen == "2026-11-26T00:00:00+00:00"
+
+
+def test_post_baseline_first_seen_reaches_region_detail_rows():
+    raw = {
+        "W1": rx.RawWorkFields(
+            journal="Journal A",
+            is_oa=True,
+            oa_url="https://oa.example/a",
+            first_seen="2026-11-26T04:00:00+00:00",
+        )
+    }
+    export = rx.build_region_export("norway", "NO", _tag_inputs(raw), "2026-11-26T00:00:00+00:00")
+    detail = {row["work_id"]: row for row in export.works_detail["works"]}
+    assert detail["W1"]["first_seen"] == "2026-11-26T04:00:00+00:00"
+    assert detail["W2"]["first_seen"] == ""
+
+
 def test_works_detail_rows_match_the_evidence_table_shape(tmp_path):
     export = _export()
     detail = export.works_detail

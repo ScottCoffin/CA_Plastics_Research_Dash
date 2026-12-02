@@ -157,6 +157,8 @@ Row fields: `work_id`, `title`, `year`, `pub_date`, `first_seen` (date first ing
 `domain_tags`, `facet_tags`, `authors` (array of names, first 20), `author_count`,
 `has_abstract` (boolean). Written by `scripts/build_export_site.py`.
 
+For non-California region `works_detail.json`, `first_seen` is the earliest raw-page `fetched_utc`, blank when that earliest fetch predates the 2026-11-26 UTC global tracking baseline.
+
 ### `site/data/california/work_text/abstracts.json`
 
 Purpose: abstracts for the Evidence map table, loaded only when a reader expands one. Kept in a
@@ -520,6 +522,8 @@ Purpose: Tier B country aggregates from the global partition (PLAT-4b slice 3; d
 ### `site/data/norway/region.json`, `site/data/belgium/region.json`, `site/data/california/region.json`
 
 Purpose: region page payloads (REG-1, schema `region-v1`) for the Norway and Belgium region pages and, since 2026-11-26 (REG-CA), California, one file per region folder. California is the default region: its counts come from the `registry_regions` California block of `countries.json` (works matched by the California institution registry), `iso` is `US-CA`, top institutions are California registry institutions, and its local items come from repository sources (grants, monitoring, DTSC timeline, OPC, research networks), each `to_confirm` with a note naming the source. In `partner_countries`, `CA` is Canada. Written by `py -3.14 scripts/build_region_pages.py` (`--slug S` for one region; `--check` validates the committed files, checks that the counts equal `countries.json`, and fails when stale against the ignored partition, SKIP for the staleness check when it is absent). Every region in `regions/_registry.yml` with status `planned` or `active` and a `country_codes` predicate gets a file; the default region is skipped. Top-level keys: `schema_version`, `generated_at` (copied from `countries.json`), `slug`, `name`, `iso`, `status` (always `in_preparation`), `screening_status` (always `unscreened_query_hit`), `what_this_is_and_is_not` (`is`, `is_not`), `stats` (`works_total`, `first_year`, `last_complete_year`, `works_with_pmid`), `works_by_year` (`year`, `count`, `partial`; the same series as `countries.json` for the ISO code), `top_topics` (10: `id`, `name`, `count`), `top_institutions` (15: `id`, `name`, `ror`, `type`, `works`; institutions whose country is the ISO code), `top_researchers` (15: `id`, `name`, `works` only; authors with an authorship in the country; no ORCID, email or affiliation), `partner_countries` (10: `iso`, `name`, `works`; other countries on the same works), `sections` (six sections in page order: `funding`, `monitoring`, `policy`, `research_networks`, `local_terms`, `geography`; each has `status` `placeholder`, `draft` or `confirmed`, `summary`, `items` with `name`, `url`, `kind`, `status`, `note`, and `needs`), and `ambassadors` (`status`, `url`). Every local item starts as `to_confirm` (a placeholder, copied from `regions/<slug>/region.yml`). A work counts toward every country it touches. Counts are unscreened query hits, not a relevance-screened count. Licence: derived counts and public OpenAlex names.
+
+Region `region.json` may include `added_by_day` (UTC `YYYY-MM-DD` to counts) when `<slug>/works_detail.json` exists; it is `{}` when no row has a non-empty `first_seen`.
 
 ### `site/data/<slug>/ambassador_institutions.json`, `site/data/<slug>/ambassador_cases.json`
 

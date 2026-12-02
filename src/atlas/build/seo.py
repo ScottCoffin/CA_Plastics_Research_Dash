@@ -43,6 +43,7 @@ PAGE_PATHS = (
     f"{REGION_PATH}/monitoring",
     f"{REGION_PATH}/funding",
     f"{REGION_PATH}/evidence",
+    f"{REGION_PATH}/topics",
     f"{REGION_PATH}/policy",
     f"{REGION_PATH}/resources",
     f"{REGION_PATH}/glossary",

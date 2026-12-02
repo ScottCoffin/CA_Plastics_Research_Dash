@@ -75,14 +75,11 @@ def test_styles_are_scoped_and_add_no_hex_colours() -> None:
             assert line.strip().startswith(".tp"), line
 
 
-def test_navigation_places_topics_before_evidence_and_footer_links_it() -> None:
+def test_topics_stays_built_and_indexable_without_top_level_menu_links() -> None:
     config = CONFIG.read_text(encoding="utf-8")
     data_group = config[config.index('{name: "Data"') :]
     data_group = data_group[: data_group.index("]},")]
-    assert data_group.index('path: "/california/topics"') < data_group.index(
-        'path: "/california/evidence"'
-    )
-    assert 'path: "/california/topics"' in data_group
+    assert 'path: "/california/topics"' not in data_group
     footer = config.split("function regionFooter", 1)[1]
-    assert 'href="./california/topics"' in footer
+    assert 'href="./california/topics"' not in footer
     assert '"california/topics":' in POSTBUILD.read_text(encoding="utf-8")

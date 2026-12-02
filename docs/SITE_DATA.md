@@ -96,6 +96,8 @@ lists every region work as an unscreened query hit, omits the California-only tr
 and CA-led facet, and reads no `journal_metrics.json`. The build writes `bundle/` after the JSON
 files; `--check` requires `bundle/manifest.json`.
 
+Region detail `first_seen` preserves the earliest raw-page `fetched_utc`, except works first seen before the 2026-11-26 UTC global tracking baseline are blank; non-California `region.json` exposes counts by UTC day as `added_by_day` when `works_detail.json` exists.
+
 - Input: the ignored global partition (`data/processed/global`). Region works are
   `work_regions` rows of kind `country` with the region's ISO code; institutions are
   registry institutions with that `country_code` that appear on a region work.
