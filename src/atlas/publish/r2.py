@@ -142,6 +142,9 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
+SHORT_TTL_NAMES = frozenset({MANIFEST_KEY, "index.json", "evidence_core.json"})
+
+
 class R2Client:
     def __init__(
         self,
@@ -176,7 +179,8 @@ class R2Client:
         url = self._base_url + quote(key, safe="/")
         headers = {}
         if method == "PUT":
-            ttl = 300 if key.rsplit("/", 1)[-1] in {MANIFEST_KEY, "index.json"} else 3600
+            # Pointer files that name other objects expire sooner than the objects they point to.
+            ttl = 300 if key.rsplit("/", 1)[-1] in SHORT_TTL_NAMES else 3600
             headers = {
                 "content-type": CONTENT_TYPES.get(Path(key).suffix, "application/octet-stream"),
                 "cache-control": f"public, max-age={ttl}",

@@ -42,7 +42,7 @@
   }
 
   class BitmaskIndex {
-    constructor(facetsJson, arrayBuffer, worksIndexJson) {
+    constructor(facetsJson, arrayBuffer, worksIndexJson, works) {
       if (!littleEndianHost()) throw new Error('big-endian host not supported by this facet engine');
       const buf = toArrayBuffer(arrayBuffer);
       if (buf.byteLength < HEADER_BYTES) throw new Error('facets.bin is shorter than its header');
@@ -59,10 +59,14 @@
       }
       this.bits = new Uint32Array(buf, HEADER_BYTES, nsets * this.W);
 
-      const works = parseJson(worksIndexJson);
-      if (works.work_ids.length !== this.N) throw new Error('works_index.json does not match facets.bin');
-      this.workIds = works.work_ids;
-      this.titles = works.titles.map((t) => (t || '').toLowerCase());
+      const workData = parseJson(works || worksIndexJson);
+      if (!Array.isArray(workData.work_ids) || workData.work_ids.length !== this.N) {
+        throw new Error('works index does not match facets.bin');
+      }
+      this.workIds = workData.work_ids;
+      this.titles = null;
+      this.hasTitles = false;
+      if (Array.isArray(workData.titles)) this.setTitles(workData.titles);
 
       this.facets = parseJson(facetsJson);
       this.names = Object.keys(this.facets);
@@ -77,16 +81,27 @@
       });
     }
 
-    static async load(base) {
+    static async load(base, options = {}) {
       const [facets, buf, works] = await Promise.all([
         fetchJson(`${base}facets.json`),
         fetch(`${base}facets.bin`).then((r) => {
           if (!r.ok) throw new Error(`fetch failed: ${base}facets.bin (${r.status})`);
           return r.arrayBuffer();
         }),
-        fetchJson(`${base}works_index.json`),
+        options.works ? Promise.resolve(options.works) : fetchJson(`${base}works_index.json`),
       ]);
-      return new BitmaskIndex(facets, buf, works);
+      return new BitmaskIndex(facets, buf, works, options.works);
+    }
+
+    setTitles(titles) {
+      if (!Array.isArray(titles) || titles.length !== this.N) throw new Error('titles length must match facets.bin');
+      this.titles = titles.map((title) => String(title || '').toLowerCase());
+      this.hasTitles = true;
+      this._ranked = null;
+    }
+
+    _requireTitles() {
+      if (!this.hasTitles) throw new Error('titles are not loaded; load works_index.json before searching titles');
     }
 
     // sel: {facet: [label, ...]}. Returns the union bit-set per selected facet.
@@ -154,6 +169,7 @@
 
     // Bit-set of works whose lowercased title contains every whitespace-separated token.
     searchBits(query) {
+      this._requireTitles();
       const tokens = String(query == null ? '' : query).toLowerCase().split(/\s+/).filter(Boolean);
       const out = new Uint32Array(this.W);
       for (let i = 0; i < this.N; i++) {
@@ -174,6 +190,7 @@
     // global (vendored at site/assets/vendor/) when present; otherwise falls back to searchBits.
     // Returns the same bit-set format; ranking order is not kept in the bits.
     rankedSearchBits(query, opts) {
+      this._requireTitles();
       const text = String(query == null ? '' : query).trim();
       if (!text || typeof MiniSearch !== 'function') return this.searchBits(query);
       if (!this._ranked || this._ranked.ctor !== MiniSearch) {

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import math
 import re
@@ -18,6 +19,9 @@ from atlas.regions.scope import DEFAULT_REGION_SLUG
 
 SCHEMA = 1
 VIEWS = ("authors", "institutions")
+EVIDENCE_CORE = "evidence_core.json"
+EVIDENCE_DETAIL_DIR = "evidence_detail"
+DETAIL_PAGE_SIZE = 100
 SUMMARY_LIMIT = 150_000
 AUTHOR_PAGE_SIZE = 36
 INSTITUTION_PAGE_SIZE = 16
@@ -380,6 +384,132 @@ def _view_files(
     return files
 
 
+def _evidence_payloads(folder: Path) -> dict[Path, bytes]:
+    """Build compact evidence core arrays and rank-ordered detail shards."""
+    works = json.loads((folder / "works_detail.json").read_bytes())["works"]
+    index = json.loads((folder / "bundle/works_index.json").read_bytes())
+    work_ids = index["work_ids"]
+    detail_ids = [row["work_id"] for row in works]
+    if len(work_ids) != len(set(work_ids)) or len(detail_ids) != len(set(detail_ids)):
+        raise ValueError("works_detail.json and works_index.json contain duplicate work_ids")
+    if set(work_ids) != set(detail_ids):
+        raise ValueError("works_detail.json and works_index.json work_id sets differ")
+
+    by_id = {row["work_id"]: row for row in works}
+    ordered = [by_id[work_id] for work_id in work_ids]
+    journals = Counter(row.get("journal") for row in ordered if row.get("journal"))
+    journal_values = sorted(journals, key=lambda value: (-journals[value], _name_key(value)))
+    types = sorted({row["type"] for row in ordered if row.get("type")})
+    first_seen = sorted({row["first_seen"] for row in ordered if row.get("first_seen")})
+    tags = sorted(
+        {
+            tag
+            for row in ordered
+            for field in ("facet_tags", "domain_tags")
+            for tag in row.get(field) or ()
+        }
+    )
+    values = {
+        "journal": journal_values,
+        "type": types,
+        "tag": tags,
+        "first_seen": first_seen,
+    }
+    lookups = {
+        key: {value: pos for pos, value in enumerate(items)} for key, items in values.items()
+    }
+    rank_order = sorted(
+        range(len(ordered)),
+        key=lambda pos: (
+            ordered[pos].get("pub_date") in (None, ""),
+            -(
+                int(ordered[pos]["pub_date"].replace("-", ""))
+                if ordered[pos].get("pub_date")
+                else 0
+            ),
+            ordered[pos]["work_id"],
+        ),
+    )
+    ranks = [0] * len(ordered)
+    for rank, pos in enumerate(rank_order):
+        ranks[pos] = rank
+
+    def optional_index(field: str, row: dict) -> int:
+        value = row.get(field)
+        return lookups[field].get(value, -1) if value else -1
+
+    flags = []
+    for row in ordered:
+        flag = 0
+        if row.get("is_oa") is True:
+            flag |= 1
+        elif row.get("is_oa") is False:
+            flag |= 2
+        if row.get("has_abstract"):
+            flag |= 4
+        if row.get("ca_led"):
+            flag |= 8
+        if row.get("plastic_related") is True:
+            flag |= 16
+        elif row.get("plastic_related") is False:
+            flag |= 32
+        flags.append(flag)
+
+    count = len(ordered)
+    detail_pages = max(1, (count + DETAIL_PAGE_SIZE - 1) // DETAIL_PAGE_SIZE)
+    core = {
+        "schema": "evidence-core-v1",
+        "count": count,
+        "detailPageSize": DETAIL_PAGE_SIZE,
+        "detailPages": detail_pages,
+        "lists": values,
+        "work_id": work_ids,
+        "year": [
+            int(row["year"]) if row.get("year") not in (None, "") else None for row in ordered
+        ],
+        "pub_date": [
+            int(row["pub_date"].replace("-", "")) if row.get("pub_date") else None
+            for row in ordered
+        ],
+        "cited_by_count": [int(row.get("cited_by_count") or 0) for row in ordered],
+        "author_count": [int(row.get("author_count") or 0) for row in ordered],
+        "journal": [optional_index("journal", row) for row in ordered],
+        "type": [optional_index("type", row) for row in ordered],
+        "first_seen": [optional_index("first_seen", row) for row in ordered],
+        "flags": flags,
+        "facet_tags": [
+            sorted({lookups["tag"][tag] for tag in row.get("facet_tags") or ()}) for row in ordered
+        ],
+        "domain_tags": [
+            sorted({lookups["tag"][tag] for tag in row.get("domain_tags") or ()}) for row in ordered
+        ],
+        "rank": ranks,
+    }
+    files = {}
+    for page in range(detail_pages):
+        members = rank_order[page * DETAIL_PAGE_SIZE : (page + 1) * DETAIL_PAGE_SIZE]
+        rows = []
+        for pos in members:
+            source = ordered[pos]
+            detail = {"work_id": source["work_id"]}
+            for key in ("title", "authors", "doi", "oa_url"):
+                value = source.get(key)
+                if value not in (None, "", []):
+                    detail[key] = value
+            rows.append(detail)
+        files[Path(f"{EVIDENCE_DETAIL_DIR}/{page + 1}.json")] = _json(
+            {"schema": "evidence-detail-v1", "page": page + 1, "rows": rows}
+        )
+    # The front end appends the generation to shard URLs, so a cached shard from an older build is
+    # never mixed with a newer core.
+    digest = hashlib.sha256()
+    for key in sorted(files):
+        digest.update(key.as_posix().encode() + b"\0" + files[key])
+    core["generation"] = digest.hexdigest()[:16]
+    files[Path(EVIDENCE_CORE)] = _json(core)
+    return files
+
+
 def build_scope_payloads(folder: Path, slug: str) -> dict[Path, bytes]:
     """Return deterministic paths and bytes relative to the region's views directory."""
     index = json.loads((folder / "index.json").read_bytes())
@@ -399,11 +529,18 @@ def build_scope_payloads(folder: Path, slug: str) -> dict[Path, bytes]:
         index, institutions, oa_by_id, slug == DEFAULT_REGION_SLUG
     )
     inst_summary, inst_index, inst = _institution_payload(index, institutions)
-    return {
+    files = {
         Path("authors_search.json"): _json(search),
         **_view_files("authors", author_summary, author_index, authors, AUTHOR_PAGE_SIZE),
         **_view_files("institutions", inst_summary, inst_index, inst, INSTITUTION_PAGE_SIZE),
     }
+    if (
+        slug != DEFAULT_REGION_SLUG
+        and detail.is_file()
+        and (folder / "bundle/works_index.json").is_file()
+    ):
+        files.update(_evidence_payloads(folder))
+    return files
 
 
 def expected_scope_files(view: str, summary: dict) -> set[str]:
@@ -426,6 +563,24 @@ def expected_scope_files(view: str, summary: dict) -> set[str]:
     }
 
 
+def expected_evidence_files(core: dict) -> set[str]:
+    """Validate evidence core metadata and list its required relative paths."""
+    count = core.get("count")
+    size = core.get("detailPageSize")
+    pages = core.get("detailPages")
+    if (
+        core.get("schema") != "evidence-core-v1"
+        or type(count) is not int
+        or count < 0
+        or type(size) is not int
+        or size < 1
+        or type(pages) is not int
+        or pages != max(1, (count + size - 1) // size)
+    ):
+        raise ValueError("Invalid evidence core")
+    return {EVIDENCE_CORE, *(f"{EVIDENCE_DETAIL_DIR}/{page}.json" for page in range(1, pages + 1))}
+
+
 def sync_scope_payloads(folder: Path, files: dict[Path, bytes], *, check: bool) -> list[Path]:
     """Write changed files atomically, or report missing, changed and stale files."""
     stale = {
@@ -434,6 +589,13 @@ def sync_scope_payloads(folder: Path, files: dict[Path, bytes], *, check: bool) 
         for path in (folder / f"{view}_pages").glob("*.json")
         if re.fullmatch(r"[1-9][0-9]*\.json", path.name)
     } - files.keys()
+    stale |= {
+        path.relative_to(folder)
+        for path in (folder / EVIDENCE_DETAIL_DIR).glob("*.json")
+        if re.fullmatch(r"[1-9][0-9]*\.json", path.name)
+    } - files.keys()
+    if (folder / EVIDENCE_CORE).is_file() and Path(EVIDENCE_CORE) not in files:
+        stale.add(Path(EVIDENCE_CORE))
     changes = []
     # Publish pointers after rows and indexes have been written.
     for key in sorted(files, key=lambda path: (path.name.endswith("_summary.json"), path)):

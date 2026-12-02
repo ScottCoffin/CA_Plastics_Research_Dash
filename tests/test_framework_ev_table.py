@@ -40,7 +40,8 @@ def test_view_exports_mount_and_recent_callout() -> None:
         r"export\s+function\s+mountWorksTable\s*\(\s*container,"
         r"\s*\{\s*today\s*=\s*new Date\(\),\s*hint\s*=\s*DEFAULT_HINT,"
         r"\s*initialRows,\s*metricsColumn\s*=\s*false,\s*newOnly\s*=\s*false,"
-        r"\s*onNewChange\s*=\s*null,\s*onFilter\s*=\s*null,\s*isFilterOn\s*=\s*\(\)\s*=>\s*false\s*\}\s*=\s*\{\}\s*\)"
+        r"\s*onNewChange\s*=\s*null,\s*onFilter\s*=\s*null,\s*isFilterOn\s*=\s*\(\)\s*=>\s*false,"
+        r"\s*detail\s*=\s*null\s*\}\s*=\s*\{\}\s*\)"
     )
     assert re.search(mount, text)
     assert "renderRecentCallout" not in text
@@ -62,7 +63,12 @@ def test_view_reuses_supplied_normalized_rows_and_keeps_fetch_fallback() -> None
         model,
     )
     assert "resolveWorksRows," in view
-    assert "Promise.all([resolveWorksRows(initialRows, loadJson), authorIdsReady()])" in view
+    # California reads author ids from index.json; region scopes use views/authors_search.json.
+    assert (
+        "Promise.all([resolveWorksRows(initialRows, loadJson), "
+        "detail ? new Map() : authorIdsReady()])"
+    ) in view
+    assert 'loadJson("views/authors_search.json", {optional: true})' in view
 
 
 def test_view_loads_payloads_lazily_and_imports_shared_helpers() -> None:

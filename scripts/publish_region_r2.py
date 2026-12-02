@@ -12,9 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.build.region_export import validate_structure  # noqa: E402
+from atlas.build.scope_budget import check_region  # noqa: E402
 from atlas.build.scope_payloads import (  # noqa: E402
+    EVIDENCE_CORE,
+    EVIDENCE_DETAIL_DIR,
     VIEWS,
     build_scope_payloads,
+    expected_evidence_files,
     expected_scope_files,
     sync_scope_payloads,
 )
@@ -44,6 +48,17 @@ def _check_scope_views(folder: Path, slug: str) -> None:
     try:
         files = build_scope_payloads(folder, slug)
         changes = sync_scope_payloads(folder / "views", files, check=True)
+        # Snapshots from before the Evidence view have no evidence files at all; a partial
+        # evidence namespace (shards without a core) is still reported.
+        evidence_dir = folder / "views" / EVIDENCE_DETAIL_DIR
+        if not (folder / "views" / EVIDENCE_CORE).is_file() and not (
+            evidence_dir.is_dir() and any(evidence_dir.iterdir())
+        ):
+            changes = [
+                key
+                for key in changes
+                if key.name != EVIDENCE_CORE and EVIDENCE_DETAIL_DIR not in key.parts
+            ]
     except (OSError, ValueError, KeyError) as error:
         raise PublishError(f"Cannot check views for {slug}: {error}") from error
     if changes:
@@ -51,6 +66,26 @@ def _check_scope_views(folder: Path, slug: str) -> None:
             f"Stale views for {slug}: {changes[0]} differs from index.json. "
             f"Rebuild with: py -3.14 scripts/build_scope_payloads.py --region {slug}"
         )
+
+
+def _validate_evidence_snapshot(folder: Path, manifest, slug: str) -> None:
+    """Refuse an R2 manifest that includes an incomplete evidence snapshot."""
+    core_key = f"views/{EVIDENCE_CORE}"
+    shard_prefix = f"views/{EVIDENCE_DETAIL_DIR}/"
+    shard_keys = {key for key in manifest.objects if key.startswith(shard_prefix)}
+    if core_key not in manifest.objects:
+        if shard_keys:
+            raise PublishError(f"Evidence shards without a core for {slug}: {min(shard_keys)}.")
+        return
+    try:
+        core = json.loads((folder / core_key).read_bytes())
+        expected = {f"views/{key}" for key in expected_evidence_files(core)}
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        raise PublishError(f"Invalid evidence snapshot for {slug}: {error}") from error
+    if missing := expected - manifest.objects.keys():
+        raise PublishError(f"Incomplete evidence snapshot for {slug}: missing {min(missing)}.")
+    if extra := shard_keys - expected:
+        raise PublishError(f"Unexpected evidence file for {slug}: {min(extra)}.")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -115,6 +150,12 @@ def main(argv: list[str] | None = None) -> int:
             folder = root / data_dir
             _check_scope_views(folder, slug)
             manifest = build_manifest(folder, slug)
+            _validate_evidence_snapshot(folder, manifest, slug)
+            # EM-SCOPE-1: never publish a scope whose first data is over the payload budget.
+            if over := [r for r in check_region(folder, slug) if r.status == "fail"]:
+                raise PublishError(
+                    f"Over the payload budget for {slug}: {over[0].view} ({over[0].reason})."
+                )
             # The manifest recursively includes views/. Legacy exports may have none.
             if any(key.startswith("views/") for key in manifest.objects):
                 for view in VIEWS:

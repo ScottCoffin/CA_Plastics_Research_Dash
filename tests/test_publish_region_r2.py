@@ -159,3 +159,14 @@ def test_atomic_write_retries_a_briefly_locked_target(tmp_path, monkeypatch):
     r2._atomic_write(target, b'{"2026-12": 1}')
     assert target.read_bytes() == b'{"2026-12": 1}'
     assert calls["n"] == 3
+
+
+def test_cli_refuses_a_scope_over_the_payload_budget(tmp_path, monkeypatch, capsys):
+    from atlas.build import scope_budget
+
+    monkeypatch.setattr(scope_budget, "RAW_LIMIT", 1)
+    counter = tmp_path / "r2_writes.json"
+    args = ["--region", "fiji", "--trial", "--counter", str(counter)]
+    assert publish_region_r2.main(args) == 1
+    assert "Over the payload budget for fiji" in capsys.readouterr().err
+    assert not counter.exists()

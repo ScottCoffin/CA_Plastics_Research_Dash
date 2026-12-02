@@ -1,65 +1,99 @@
-"""Check the raw and gzip budgets for the first Authors and Institutions data."""
+"""Check raw and gzip budgets for the first data in region scope views."""
 
 from __future__ import annotations
 
 import argparse
-import gzip
+import json
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from atlas.build.scope_payloads import SUMMARY_LIMIT, VIEWS, region_directory  # noqa: E402
+from atlas.build.scope_budget import (  # noqa: E402
+    check_region,
+    measure,
+    result_dict,
+)
+from atlas.build.scope_payloads import VIEWS, region_directory  # noqa: E402
+from atlas.regions.atlas import atlas_regions  # noqa: E402
 
-RAW_LIMIT = 2_000_000
-GZIP_LIMIT = 500_000
+
+def committed_slugs(root: Path) -> list[str]:
+    """Return region slugs with tracked Authors summaries."""
+    output = subprocess.run(
+        ["git", "ls-files", "site/data/*/views/authors_summary.json"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    return list(dict.fromkeys(Path(line).parts[2] for line in output.splitlines() if line))
 
 
-def payload_size(paths: list[Path]) -> tuple[int, int]:
-    """Sum raw and gzip bytes, where each HTTP object compresses independently."""
-    raw = compressed = 0
-    for path in paths:
-        body = path.read_bytes()
-        raw += len(body)
-        compressed += len(gzip.compress(body, mtime=0))
-    return raw, compressed
+def selected_slugs(args: argparse.Namespace) -> list[str]:
+    if args.region:
+        return list(dict.fromkeys(args.region))
+    if args.committed:
+        return committed_slugs(args.root)
+    return [
+        region.slug
+        for region in atlas_regions(args.root)
+        if (region_directory(args.root, region.slug) / "views").is_dir()
+    ]
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--region", action="append", required=True, help="region slug (repeatable)")
+    modes = parser.add_mutually_exclusive_group(required=True)
+    modes.add_argument("--region", action="append", help="region slug (repeatable)")
+    modes.add_argument("--committed", action="store_true", help="tracked Authors scope summaries")
+    modes.add_argument("--all", action="store_true", help="atlas regions with a views directory")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--views-root", type=Path, help="prefer staged views at <dir>/<slug>")
+    parser.add_argument("--require-evidence", action="store_true")
+    parser.add_argument("--json", type=Path, metavar="OUT", help="write result list as JSON")
     args = parser.parse_args(argv)
+
+    report: list[dict[str, object]] = []
     failed = False
-    for slug in dict.fromkeys(args.region):
-        try:
+    try:
+        slugs = selected_slugs(args)
+        for slug in slugs:
             region = region_directory(args.root, slug)
-            views = region / "views"
-            if args.views_root is not None and (args.views_root / slug).is_dir():
-                views = args.views_root / slug
+            views = args.views_root / slug if args.views_root is not None else None
+            if views is not None and not views.is_dir():
+                views = None
             legacy = [region / "index.json", region / "institutions.json"]
-            old = payload_size(legacy) if all(path.is_file() for path in legacy) else None
-            for view in VIEWS:
-                summary = views / f"{view}_summary.json"
-                paths = [summary, views / f"{view}_pages/1.json", views / f"{view}_index.json"]
-                raw, compressed = payload_size(paths)
-                over = (
-                    raw > RAW_LIMIT
-                    or compressed > GZIP_LIMIT
-                    or summary.stat().st_size > SUMMARY_LIMIT
-                )
-                failed |= over
-                verdict = "FAIL" if over else "PASS"
-                old_raw, old_gzip = (f"{value:,} -> " for value in old) if old else ("", "")
-                print(
-                    f"{slug} {view}: {old_raw}{raw:,} raw bytes, "
-                    f"{old_gzip}{compressed:,} gzip bytes ({verdict})"
-                )
-        except (OSError, ValueError) as error:
-            print(f"{slug}: {error}", file=sys.stderr)
-            failed = True
+            old = measure(legacy) if all(path.is_file() for path in legacy) else None
+            results = check_region(
+                region,
+                slug,
+                views_dir=views,
+                require_evidence=args.require_evidence,
+            )
+            old_raw, old_gzip = (f"{value:,} -> " for value in old) if old else ("", "")
+            for result in results:
+                report.append(result_dict(slug, result))
+                failed |= result.status == "fail"
+                verdict = result.status.upper()
+                if result.status == "legacy":
+                    print(f"{slug} {result.view}: legacy ({result.reason})")
+                else:
+                    raw_from, gzip_from = (old_raw, old_gzip) if result.view in VIEWS else ("", "")
+                    print(
+                        f"{slug} {result.view}: {raw_from}{result.raw:,} raw bytes, "
+                        f"{gzip_from}{result.gzip:,} gzip bytes ({verdict})"
+                    )
+                    if result.reason:
+                        print(f"  {result.reason}")
+    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+        print(str(error), file=sys.stderr)
+        failed = True
+
+    if args.json is not None:
+        args.json.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     return int(failed)
 
 

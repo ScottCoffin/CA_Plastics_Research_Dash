@@ -12,6 +12,7 @@ import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
 import {labelSummary} from "./ev_heatmap_model.js";
 import {mountWorksTable} from "./ev_table.js";
+import {TITLES_PATH, createDetailStore, loadEvidenceCore, loadEvidenceTitles} from "./evidence_scope.js";
 import {attachJournalMetrics, isMatrixTag, normaliseRows} from "./ev_table_model.js";
 import {
   JOURNAL_FACET,
@@ -33,6 +34,7 @@ import {
 import {sectorLabel, workTypeLabel} from "./shared/labels.js";
 
 const $ = (id) => document.getElementById(id);
+const evidenceUrl = (path) => regionDataUrl(path);
 
 // Facets shown as checkbox groups. Plastic relevance is not a choice here: the page always applies it.
 // The institution facet stays valid in the hash but has no UI.
@@ -62,6 +64,9 @@ const app = {
   rows: [],
   current: null,
   detail: null,
+  detailStore: null,
+  coreMode: false,
+  titlesPromise: null,
   views: [],
   // Work ids that match the page filters, and the heatmap selection (null when nothing is selected).
   lastIds: [],
@@ -382,7 +387,20 @@ function bindFilters() {
     // The journal search only hides options; it is not part of the filter state.
     if (event.target.dataset?.role === "journal-search") return;
     clearTimeout(timer);
-    timer = setTimeout(() => setState(readControls()), 150);
+    timer = setTimeout(() => {
+      const next = readControls();
+      if (next.q.trim() && app.coreMode && !app.index.hasTitles) {
+        showStatus("Loading titles for search…");
+        if (!app.titlesPromise) {
+          app.titlesPromise = loadEvidenceTitles(evidenceUrl(TITLES_PATH), app.index.workIds)
+            .then((titles) => app.index.setTitles(titles))
+            .catch((error) => { app.titlesPromise = null; throw error; });
+        }
+        app.titlesPromise.then(() => {
+          if ($("evidence-search").value === next.q) setState(readControls());
+        }).catch(() => showStatus("Could not load titles for search."));
+      } else setState(next);
+    }, 150);
   });
   $("evidence-reset").addEventListener("click", () => {
     const search = $("evidence-groups").querySelector("[data-role='journal-search']");
@@ -426,11 +444,32 @@ async function loadBundle() {
   let index;
   let detail = null;
   try {
-    // The works detail names each work's journal. Without it the journal filter is left out, not the page.
-    [index, detail] = await Promise.all([
-      window.AtlasFacets.BitmaskIndex.load(regionDataUrl("bundle/")),
-      loadDetail().catch(() => null)
-    ]);
+    if (isRegion()) {
+      try {
+        const core = await loadEvidenceCore(evidenceUrl("views/evidence_core.json"));
+        index = await window.AtlasFacets.BitmaskIndex.load(evidenceUrl("bundle/"), {
+          works: {work_ids: core.workIds, years: core.years, titles: null}
+        });
+        detail = core.rows;
+        app.coreMode = true;
+        app.detailStore = createDetailStore(
+          (page) => evidenceUrl(`views/evidence_detail/${page}.json`) + (core.generation ? `?v=${core.generation}` : ""),
+          {loadAll: evidenceUrl("works_detail.json"), rankOf: core.rankOf, pageSize: core.pageSize}
+        );
+      } catch {
+        [index, detail] = await Promise.all([
+          window.AtlasFacets.BitmaskIndex.load(evidenceUrl("bundle/")),
+          loadDetail().catch(() => null)
+        ]);
+        app.coreMode = false;
+        app.detailStore = null;
+      }
+    } else {
+      [index, detail] = await Promise.all([
+        window.AtlasFacets.BitmaskIndex.load(evidenceUrl("bundle/")),
+        loadDetail().catch(() => null)
+      ]);
+    }
   } catch {
     showFailed();
     return;
@@ -456,7 +495,16 @@ async function loadBundle() {
     bindFilters();
     bound = true;
   }
+  app.detail = detail;
   app.state = sanitizeState(parseHash(location.hash), app.known);
+  if (app.coreMode && app.state.q && !index.hasTitles) {
+    showStatus("Loading titles for search…");
+    try {
+      index.setTitles(await loadEvidenceTitles(evidenceUrl(TITLES_PATH), index.workIds));
+    } catch {
+      app.state = {...app.state, q: ""};
+    }
+  }
   setState(app.state, {sync: true});
   showStatus(`Loaded ${formatCount(index.N)} works.`);
   await mountViews(index);
@@ -486,7 +534,8 @@ async function mountViews(index) {
   let detail;
   let journals;
   try {
-    [detail, journals] = await Promise.all([loadDetail(), loadJournalMetrics()]);
+    if (app.coreMode) [detail, journals] = [app.detail, null];
+    else [detail, journals] = await Promise.all([loadDetail(), loadJournalMetrics()]);
   } catch {
     $("ev-table").textContent = "Could not load the publication details.";
     if (isRegion()) return;
@@ -510,6 +559,7 @@ async function mountViews(index) {
   $("ev-heatmap").closest("section").hidden = false;
   app.table = mountWorksTable($("ev-table"), {
     initialRows: attachJournalMetrics(plasticWorks, journals),
+    detail: app.detailStore,
     metricsColumn: !isRegion(),
     newOnly: app.state.newOnly === true,
     onFilter: onTableFilter,

@@ -9,6 +9,7 @@ from pathlib import Path
 
 import pytest
 
+from atlas.build import scope_budget
 from atlas.build.scope_payloads import (
     AUTHOR_PAGE_SIZE,
     AUTHOR_SORT_FIELDS,
@@ -183,10 +184,10 @@ def test_scope_budget_reports_and_rejects_oversize(
         in expected_scope_files("authors", {"schema": 1, "count": 1, "pageSize": AUTHOR_PAGE_SIZE})
         and key.name != "authors_search.json"
     ]
-    total_raw, total_gzip = budget.payload_size([output / key for key in first])
+    total_raw, total_gzip = scope_budget.measure([output / key for key in first])
     assert total_raw == sum(len(files[key]) for key in first)
     assert total_gzip == sum(len(gzip.compress(files[key], mtime=0)) for key in first)
-    monkeypatch.setattr(budget, limit, 1)
+    monkeypatch.setattr(scope_budget, limit, 1)
     assert budget.main(args) == 1
     assert capsys.readouterr().out.count("(FAIL)") == 2
 

@@ -133,6 +133,13 @@ function authorHref(authorId) {
 
 // Resolves to the name -> author_id map from the region index. A name shared by two different authors is left
 // out. A failed index load leaves the names unlinked and the table still loads.
+// Region scopes: [author_id, name, ...] rows from the Authors view search file.
+function scopeAuthorIds() {
+  return loadJson("views/authors_search.json", {optional: true})
+    .then((rows) => authorIdsByName((Array.isArray(rows) ? rows : []).map((row) => ({author_id: row[0], name: row[1]}))))
+    .catch(() => new Map());
+}
+
 function authorIdsReady() {
   return loadJson("index.json", {optional: true})
     .then((payload) => authorIdsByName(payload && payload.authors))
@@ -140,8 +147,8 @@ function authorIdsReady() {
 }
 
 // ctx: {authorIds, isOn(key, label)} from the mounted table.
-function rowHtml(row, isNew, metricsColumn, ctx) {
-  const title = row.title || "Untitled work";
+function rowHtml(row, isNew, metricsColumn, ctx, pendingDetail = false) {
+  const title = pendingDetail ? "Loading…" : row.title || "Untitled work";
   const added = addedLabel(row);
   const badge = isNew
     ? ` <span class="ev-badge"${added ? ` title="Added ${escapeHtml(added)}"` : ""}>New`
@@ -219,7 +226,8 @@ export function mountWorksTable(
     newOnly = false,
     onNewChange = null,
     onFilter = null,
-    isFilterOn = () => false
+    isFilterOn = () => false,
+    detail = null
   } = {}
 ) {
   container.classList.add("ev-table-root");
@@ -255,6 +263,9 @@ export function mountWorksTable(
     announcing: false
   };
   const openIds = new Set();
+  let allDetailsPromise = null;
+  let allDetailsLoaded = false;
+  let renderVersion = 0;
   // Where focus goes after a tag click re-renders the table: {key, label, workId} of the pressed control.
   let pendingFocus = null;
 
@@ -268,7 +279,7 @@ export function mountWorksTable(
   });
 
   const baseRows = () => (state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows);
-  const visibleRows = () => sortRows(filterRows(baseRows(), filters(), today), state.sortKey, state.sortDir);
+  const visibleRows = () => sortRows(filterRows(baseRows().map(mergedRow), filters(), today), state.sortKey, state.sortDir);
   const ctx = {authorIds: state.authorIds, isOn: (key, label) => isFilterOn(key, label) === true};
 
   // The chip counts new works under every other filter, so it says how many a click would show.
@@ -338,14 +349,24 @@ export function mountWorksTable(
     }
   }
 
+  function isPending(row) {
+    return Boolean(detail && !detail.get(row.work_id) && !detail.isMissing(row.work_id));
+  }
+
+  function mergedRow(row) {
+    const extra = detail && detail.get(row.work_id);
+    return extra ? normaliseRows([{...row, ...extra}])[0] || row : row;
+  }
+
   function render() {
     if (!state.loaded) return;
+    const version = ++renderVersion;
     const all = visibleRows();
     const info = pageInfo(all.length, state.page);
     state.page = info.page;
     const items = pageRows(all, info.page);
     el.rows.innerHTML = items.length
-      ? items.map((row) => rowHtml(row, isNewWork(row, today), metricsColumn, ctx)).join("")
+      ? items.map((row) => rowHtml(mergedRow(row), isNewWork(row, today), metricsColumn, ctx, isPending(row))).join("")
       : `<tr><td class="ev-empty" colspan="${columnCount}">No works match these filters.</td></tr>`;
     el.rows.querySelectorAll("details.ev-abstract").forEach((details) => {
       details.addEventListener("toggle", () => {
@@ -367,6 +388,35 @@ export function mountWorksTable(
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
     syncNewChip();
+    if (detail && items.some((row) => !detail.get(row.work_id) && !detail.isMissing(row.work_id))) {
+      detail.need(items.map((row) => row.work_id)).then(() => {
+        if (version === renderVersion) render();
+      }).catch(() => {
+        if (version !== renderVersion) return;
+        const retry = document.createElement("button");
+        retry.type = "button";
+        retry.textContent = "Retry";
+        retry.addEventListener("click", () => render());
+        el.status.replaceChildren("Some publication details could not load. ", retry);
+      });
+    }
+  }
+
+  function ensureAllDetails(action) {
+    if (!detail) return action();
+    if (allDetailsLoaded) return action();
+    if (!allDetailsPromise) {
+      el.status.textContent = "Loading all titles…";
+      allDetailsPromise = detail.loadAll().then(() => {
+        allDetailsLoaded = true;
+      }).catch(() => {
+        allDetailsPromise = null;
+        el.status.textContent = "All publication details could not load. Try again.";
+      });
+    }
+    allDetailsPromise.then(() => {
+      if (allDetailsLoaded) action();
+    });
   }
 
   function resetAndRender() {
@@ -375,6 +425,7 @@ export function mountWorksTable(
   }
 
   function setSort(key) {
+    if (key === "title") return ensureAllDetails(() => setSort(key));
     state.note = "";
     if (state.sortKey === key) {
       state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
@@ -422,12 +473,19 @@ export function mountWorksTable(
   // updated, and snaps the select back to the old sort (EV-TABLE sort bug).
   const filterChanged = () => {
     state.note = "";
-    resetAndRender();
+    if (el.q.value.trim()) ensureAllDetails(resetAndRender);
+    else resetAndRender();
   };
   el.q.addEventListener("input", filterChanged);
   el.min.addEventListener("input", filterChanged);
   el.oa.addEventListener("change", filterChanged);
   el.sort.addEventListener("change", () => {
+    if (el.sort.value === "title") return ensureAllDetails(() => {
+      state.note = "";
+      state.sortKey = "title";
+      state.sortDir = DEFAULT_DIRS.title;
+      resetAndRender();
+    });
     state.note = "";
     state.sortKey = SORT_KEYS.includes(el.sort.value) ? el.sort.value : "pub_date";
     state.sortDir = DEFAULT_DIRS[state.sortKey];
@@ -438,7 +496,7 @@ export function mountWorksTable(
     state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
     resetAndRender();
   });
-  el.csv.addEventListener("click", downloadCsv);
+  el.csv.addEventListener("click", () => ensureAllDetails(downloadCsv));
   el.newChip.addEventListener("click", () => {
     state.note = "";
     state.newOnly = !state.newOnly;
@@ -472,11 +530,21 @@ export function mountWorksTable(
     el.status.textContent = "";
     render();
   };
-  const ready = Promise.all([resolveWorksRows(initialRows, loadJson), authorIdsReady()])
+  // With a detail store (region scopes) the author links come from the small authors_search.json after
+  // the first render, so the region's large index.json is never needed.
+  const ready = Promise.all([resolveWorksRows(initialRows, loadJson), detail ? new Map() : authorIdsReady()])
     .then(([rows, authorIds]) => {
       state.authorIds = authorIds;
       ctx.authorIds = authorIds;
       setLoadedRows(rows);
+      if (detail) {
+        scopeAuthorIds().then((ids) => {
+          if (!ids.size) return;
+          state.authorIds = ids;
+          ctx.authorIds = ids;
+          render();
+        });
+      }
     })
     .catch(() => {
       el.status.textContent = "The works list is unavailable right now.";

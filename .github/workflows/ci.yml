@@ -58,6 +58,9 @@ jobs:
       - name: Check generated region routes
         run: python scripts/build_region_routes.py --check
 
+      - name: Check scope payload budgets (EM-SCOPE-1)
+        run: python scripts/check_scope_payload_budget.py --committed --require-evidence
+
       - name: Check tracked region data budget
         if: ${{ hashFiles('regions/_registry.yml') != '' }}
         run: python scripts/check_region_git_budget.py
