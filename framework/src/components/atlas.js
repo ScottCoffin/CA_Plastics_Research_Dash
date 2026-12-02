@@ -14,8 +14,7 @@ function pageBase() {
 
 // Region slugs with a data folder under data/<slug>/, from the generated region_registry.js (which
 // reproduces regions/_registry.yml, tier A). California is the default region.
-// Aggregate scopes are reserved for the local scope preview until their production routes are enabled.
-export const REGION_SLUGS = Object.freeze([...ATLAS_REGIONS.map((r) => r.slug), "africa", "world"]);
+export const REGION_SLUGS = Object.freeze(ATLAS_REGIONS.map((r) => r.slug));
 export const DEFAULT_REGION_SLUG = "california";
 // Display names for the region slugs (wording on region pages). Keys are REGION_SLUGS.
 export const REGION_NAMES = Object.freeze(Object.fromEntries(ATLAS_REGIONS.map((r) => [r.slug, r.name])));

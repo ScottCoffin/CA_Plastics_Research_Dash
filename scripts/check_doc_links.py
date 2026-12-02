@@ -30,7 +30,7 @@ _SKIP_DIRS = {
 }
 # Observable Framework page sources use clean URLs (./experts); `observable build` validates them.
 # Region templates render into framework/src/<slug>/; check_region_links.py checks the output.
-_SKIP_PATHS = {("framework", "src"), ("framework", "region_templates")}
+_SKIP_PATHS = {("framework", "src"), ("framework", "region_templates"), ("framework", "preview")}
 
 
 def _blank(value: str) -> str:

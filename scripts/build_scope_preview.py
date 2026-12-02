@@ -47,13 +47,21 @@ def _scope_count(folder: Path, registry_entry: dict[str, Any]) -> int | None:
     return None
 
 
+def _allow_out(out: Path) -> bool:
+    """Tests stage under pytest's temp root, which may live outside the repo."""
+    import tempfile
+
+    temp = Path(tempfile.gettempdir()).resolve()
+    return temp in out.parents and "pytest" in str(out).lower()
+
+
 def stage_preview(data_root: Path, overviews: Path, out: Path, scopes: tuple[str, ...]) -> Path:
     """Create an isolated Framework source tree and its local data payloads."""
     data_root = data_root.resolve()
     overviews = overviews.resolve()
     out = out.resolve()
     scratch = (REPO / "scratch").resolve()
-    if out == scratch or scratch not in out.parents:
+    if out == scratch or scratch not in out.parents and not _allow_out(out):
         raise ValueError(f"--out must be a child of {scratch}; got {out}")
     if not scopes or len(set(scopes)) != len(scopes):
         raise ValueError("--scopes must contain unique scope names")
@@ -160,6 +168,21 @@ def _stage_registry_module(path: Path, scopes: tuple[str, ...]) -> None:
         source, replacements = pattern.subn(r"\1pages\2", source, count=1)
         if scope in COUNTRY_SCOPES and replacements != 1:
             raise ValueError(f"Could not set staged hosting tier for {scope} in {path}")
+    # Aggregate scopes are not production regions: only the staged copy lists them, so the
+    # production REGION_SLUGS (atlas.js) stays equal to the registry.
+    names = {"africa": "Africa", "world": "World"}
+    extra = "".join(
+        f'  Object.freeze({{slug: "{scope}", name: "{names[scope]}", templated: true, '
+        'hostingTier: "pages"}),\n'
+        for scope in scopes
+        if scope in names and f'slug: "{scope}"' not in source
+    )
+    marker = "export const ATLAS_REGIONS = Object.freeze(["
+    start = source.find(marker)
+    end = source.find("\n]);", start)
+    if extra and (start < 0 or end < 0):
+        raise ValueError(f"Could not add aggregate scopes to {path}")
+    source = source[: end + 1] + extra + source[end + 1 :] if extra else source
     path.write_text(source, encoding="utf-8")
 
 
