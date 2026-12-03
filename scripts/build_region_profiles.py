@@ -141,10 +141,56 @@ SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
 )
 
 
+R2_SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
+    (
+        "      // Expert id -> name from data/california/index.json "
+        "(about 2.5 MB). Fetched once; null when unavailable.",
+        "      // The compact author list identifies current profiles "
+        "even while R2 retains old files.",
+        1,
+    ),
+    (
+        'S.expertNamesPromise = fetchJson("index.json")\n'
+        "            .then((json) => {\n"
+        "              S.expertNames = new Map((json.authors || [])"
+        ".map((a) => [a.author_id, a.name]));\n"
+        "              return S.expertNames;\n"
+        "            })\n"
+        "            .catch(() => null);",
+        'S.expertNamesPromise = fetchJson("views/authors_search.json")\n'
+        "            .then((rows) => {\n"
+        "              S.expertNames = new Map(rows.map(([id, name]) => [id, name]));\n"
+        "              return S.expertNames;\n"
+        "            })\n"
+        "            .catch(() => { S.expertNamesPromise = null; return null; });",
+        1,
+    ),
+    (
+        "      async function route() {",
+        "      async function loadAuthorProfile(id) {\n"
+        "        const names = await loadExpertNames();\n"
+        "        if (!names) return false;\n"
+        "        if (!names.has(id)) return null;\n"
+        "        return fetchJson(`authors/${encodeURIComponent(id)}.json`)\n"
+        '          .catch((error) => error.message === "HTTP 404" ? null : false);\n'
+        "      }\n\n"
+        "      async function route() {",
+        1,
+    ),
+    (
+        "fetchJson(`authors/${encodeURIComponent(raw)}.json`)\n"
+        '            .catch((error) => error.message === "HTTP 404" ? null : false)',
+        "loadAuthorProfile(raw)",
+        1,
+    ),
+)
+
+
 def render(source: str, slug: str, tier: HostingTier = "pages") -> str:
     """Return the region page for slug; raises ValueError when a substitution does not match."""
     text = source
-    for old, new, expected in SUBSTITUTIONS:
+    substitutions = SUBSTITUTIONS + (R2_SUBSTITUTIONS if tier == "r2" else ())
+    for old, new, expected in substitutions:
         found = text.count(old)
         if found != expected:
             raise ValueError(f"{SOURCE.name}: expected {expected} x {old!r}, found {found}")

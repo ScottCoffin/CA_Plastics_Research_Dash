@@ -99,6 +99,20 @@ def test_region_copy_loads_abstracts_without_changing_california_source() -> Non
     assert "loadRegionAbstracts" not in source_bytes.decode("utf-8")
 
 
+def test_r2_profiles_require_current_author_membership() -> None:
+    source = BRP.SOURCE.read_text(encoding="utf-8")
+    remote = BRP.render(source, "canada", "r2")
+    profile_loader = remote.split("async function loadAuthorProfile(id) {", 1)[1].split(
+        "async function route()", 1
+    )[0]
+    assert 'fetchJson("views/authors_search.json")' in remote
+    assert "loadAuthorProfile(raw)" in remote
+    assert profile_loader.index("if (!names.has(id)) return null;") < profile_loader.index(
+        "return fetchJson"
+    )
+    assert "loadAuthorProfile" not in BRP.render(source, "norway", "pages")
+
+
 def test_a_changed_california_page_fails_loudly() -> None:
     with pytest.raises(ValueError):
         BRP.render("<html>no expected markers</html>", "norway")

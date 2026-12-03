@@ -383,15 +383,15 @@
           ? `<a href="institution#inst=${encodeURIComponent(id)}">${label}</a>`
           : label;
       }
-      // Expert id -> name from data/california/index.json (about 2.5 MB). Fetched once; null when unavailable.
+      // The compact author list identifies current profiles even while R2 retains old files.
       function loadExpertNames() {
         if (!S.expertNamesPromise) {
-          S.expertNamesPromise = fetchJson("index.json")
-            .then((json) => {
-              S.expertNames = new Map((json.authors || []).map((a) => [a.author_id, a.name]));
+          S.expertNamesPromise = fetchJson("views/authors_search.json")
+            .then((rows) => {
+              S.expertNames = new Map(rows.map(([id, name]) => [id, name]));
               return S.expertNames;
             })
-            .catch(() => null);
+            .catch(() => { S.expertNamesPromise = null; return null; });
         }
         return S.expertNamesPromise;
       }
@@ -746,6 +746,14 @@
         });
       }
 
+      async function loadAuthorProfile(id) {
+        const names = await loadExpertNames();
+        if (!names) return false;
+        if (!names.has(id)) return null;
+        return fetchJson(`authors/${encodeURIComponent(id)}.json`)
+          .catch((error) => error.message === "HTTP 404" ? null : false);
+      }
+
       async function route() {
         const expert = parseExpertId(location.search, location.hash);
         if (expert.status === "missing") {
@@ -780,8 +788,7 @@
         $("expert-now").innerHTML = "";
         $("open-in-list").href = `authors#author=${encodeURIComponent(raw)}`;
         const [detail, institutions, badges, networks] = await Promise.all([
-          fetchJson(`authors/${encodeURIComponent(raw)}.json`)
-            .catch((error) => error.message === "HTTP 404" ? null : false),
+          loadAuthorProfile(raw),
           loadInstitutions(),
           loadBadges(),
           loadNetworks()
