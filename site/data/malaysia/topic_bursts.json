@@ -10,7 +10,7 @@
     "human_exposure_and_health_risk",
     "risk_assessment"
   ],
-  "generated_at": "2026-12-01T04:24:18+00:00",
+  "generated_at": "2026-12-03T02:24:16+00:00",
   "last_complete_year": 2025,
   "min_window_works": 10,
   "schema": "bq4-v1",

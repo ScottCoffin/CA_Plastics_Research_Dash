@@ -6,7 +6,7 @@
     "status": "not_computed"
   },
   "flagged": [],
-  "generated_at": "2026-11-29T11:24:09+00:00",
+  "generated_at": "2026-12-03T03:07:18+00:00",
   "last_complete_year": 2025,
   "min_window_works": 10,
   "schema": "bq4-v1",

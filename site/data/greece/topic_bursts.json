@@ -11,7 +11,7 @@
     "soil_and_agriculture",
     "risk_assessment"
   ],
-  "generated_at": "2026-12-01T02:57:13+00:00",
+  "generated_at": "2026-12-03T02:49:31+00:00",
   "last_complete_year": 2025,
   "min_window_works": 10,
   "schema": "bq4-v1",

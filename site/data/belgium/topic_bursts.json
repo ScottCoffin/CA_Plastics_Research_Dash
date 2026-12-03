@@ -8,7 +8,7 @@
   "flagged": [
     "fate_transport_and_sorption"
   ],
-  "generated_at": "2026-11-27T14:23:00+00:00",
+  "generated_at": "2026-12-03T01:55:15+00:00",
   "last_complete_year": 2025,
   "min_window_works": 10,
   "schema": "bq4-v1",
