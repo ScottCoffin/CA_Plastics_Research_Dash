@@ -1,34 +1,36 @@
-# Handoff — 2026-12-02 (late night) — owner fixes live (topics, breadcrumbs, glossary, region career metrics); GLOBAL-WORDING live; EM-SCOPE-RETAIN + EM-SCOPE-2 live
+# Handoff — 2026-12-03 — OWNER-FIXES-2 sealed
 
-## Done this session (pushed; hosted CI and deploy green)
+## Done
 
-- H79 fixed by the owner (+ step e, account ID secret). Seed uploaded to the private bucket (`seed/2026-12-02`, 8 objects, 511 MB, 48 s), restored and verified (42,764 members, ~2 min). First hosted dry run died in seconds (`check` passed twice to `subprocess.run`, fixed 55313e399); rerun 46883611521: all build phases pass in 5 h 23 m (regions 5.0 h of a 330-minute cap), peak RSS 1.58 GB, parity 1,510 files differ (counts only), publish_plan failed (no public `R2_*` secrets). `docs/GLOBAL_CLOUD_REFRESH_S1_VERIFICATION.md`; slice 2 design `docs/GLOBAL_CLOUD_REFRESH_S2_PLAN.md` (Codex Sol).
-- EM-SCOPE-RETAIN (d58c68b44): `publish_region_r2.py --retire-older-than 30d`, ledger-tracked orphans, pointer-first, manifest recheck, 24 h plan-age guard, locked Class A budget; Codex Luna x3 + Sol review x3. First live run: 195 regions, 0 orphans, 0 deletes. `docs/EM_SCOPE_RETAIN_VERIFICATION.md`. Single-writer rule.
-- EM-SCOPE-2 (b4719c335, c0730f9c7): Evidence views sub-tabs (Works and evidence | Topic trends), Topics out of the menus but built and in the sitemap; region `first_seen` from the earliest raw page, blank before 2026-11-26 (the backfill), region.json `added_by_day` ({} today). R2: 390 PUTs. Live on California, Kenya, Norway, China at 1440/390.
-- EM-SCOPE-3 phase 3 slices 1-2 (46531da9f + fixes 34f29f754, 7d56ed77b, 739e16878): plan `docs/EM_SCOPE_3_PHASE3_PLAN.md`; `build_scope_overviews.py` (World + 6 continents from partition rows, 13 s); local `[scope]` preview (`framework/preview/`, `build_scope_preview.py`, `check_scope_preview.py`) on China, Kenya, Grenada, Africa, World. Production: kind-aware overview copy and the works-per-year chart label fix (live China now shows 5,807, not ",807").
-
-- Owner H80 (ADR-GLOBAL-SITE-2026-12-02): keep the live country design (e.g. /brazil/); "We are global now." GLOBAL-WORDING (e6ddb3233, a49474ff0): landing map countries link to region pages (222, live click verified to /brazil/); no "live / in preparation / California first" text on the landing page, Regions menus, Explore or region pages. FUND-GLOBAL plan `docs/FUNDING_GLOBAL_PLAN.md` (lower priority).
-- Owner fixes batch (Codex Luna x4 parallel + lead): Evidence Topic facet top 3 + Show more; scope breadcrumbs link to /explore and /explore#scope=cont:<name> (were /<region>/explore 404s); Topics share-by-year heatmap, Jaccard/Lift/Phi notes, full-width pair table; global Glossary shell; `fetch_region_author_metrics.py --career` (cache v2) + region m_quotient/early_career + m-quotient sort on every region. Norway fetched (1,458 credits) and rebuilt: 389 of 1,458 early career. Other regions: REGION-CAREER.
+- `6139a2190` tightens regional author membership to an in-region authorship, publishes scope overviews for continent Explore, adds Countries networks to regional pages, and makes the institution lead-authors table use the available width. Regional profiles load abstracts from `work_text/abstracts.json`. `network.py` retries a non-finite ForceAtlas2 layout with a deterministic nudge.
+- `d630aa9e3` rebuilds all 207 non-California exports and search indexes. Generated routes, profiles, scope overviews, and both payload budgets pass. A5039798807 is absent in Canada and present in the United States.
+- `14601ec89` checks the current compact author list on R2 profile pages before fetching details. R2 retains old objects under its existing retirement policy. In the local browser regression, the stale profile object was available but was never fetched. Pages-tier profile behavior is preserved.
+- R2 published 83,470 PUTs across 195 regions. Dry-run receipt is `scratch/of2_r2_remote.log` and apply receipt is `scratch/of2_r2_apply.log`. The monthly ledger finished at 182,313 attempts against the 800,000 ceiling.
+- Local Chromium passed at 1440 and 390 px on Norway, California, and all five Europe Explore views. Live Chromium passed at both widths for the Canada institution and abstracts, the excluded Canada and retained United States profiles, the five North America Explore views, the California institution and network, and the Australia and China Countries views. The live China R2 payload matched the rebuilt local payload byte for byte. Logs are `scratch/verify_of2_local.log`, `scratch/of2_r2_profile_local.log`, `scratch/of2_canada_live.log`, and `scratch/verify_of2_live_final.log`.
 
 ## State of the repo
 
-- Gate on 739e16878: 4,514 passed, Worker 411, build OK, links/scaffolds/ruff/public text OK; hosted CI green.
-- `UPDATES_OPEN` false; `ALERTS_OPEN = "pilot"`.
-- Preview output and overviews live in ignored `scratch/scope-preview/` and `scratch/scope_overviews/` (rebuild: `build_scope_overviews.py --scope all --out scratch/scope_overviews`, then `build_scope_preview.py --data-root site/data --overviews scratch/scope_overviews --out scratch/scope-preview --scopes china,kenya,grenada,africa,world`).
+- Full clean-worktree gates pass on the code, data, and profile commits. The last gate ran 4,534 Python tests and 411 Worker tests successfully and built Framework. Local receipts are `scratch/gate_of2.log`, `scratch/gate_of2_data.log`, and `scratch/gate_of2_profile.log`.
+- Hosted CI and Pages deployment passed on all three commits. [Code CI](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47030980278) · [Code Pages](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47030980113) · [Data CI](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47040301787) · [Data Pages](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47040301262) · [Profile CI](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47043583222) · [Profile Pages](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47043583102)
+- `UPDATES_OPEN` is false and `ALERTS_OPEN` is `"pilot"`. The batch ended with this checkpoint.
 
-## Next tasks (suggested order)
+## Next task
 
-1. REGION-CAREER (other regions' career years), then EM-SCOPE-3 slice 3 country route parity reproducing the live design. Owner-triggered: "test send OK" -> Worker CPU per tick into `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`; "open updates" -> flags, deploy, live check, Buttondown note.
-2. GLOBAL-CLOUD-REFRESH slice 2 shadow delta (3 Codex Luna workers per the S2 plan, Sol review), hosted runs: identical replay, weekly delta, cold recovery.
-3. EM-SCOPE-3 slice 4 (aggregate view payloads: World Evidence/Authors need shards) can start before H80 since it adds no routes.
+1. REGION-CAREER. Fetch career start years for the remaining regions in budgeted batches with `fetch_region_author_metrics.py --career`, then rebuild and publish affected regions. Norway already has career years.
+2. EM-SCOPE-3 slice 3. Refactor country routes for parity with the live design approved in H80, per `docs/EM_SCOPE_3_PHASE3_PLAN.md`.
+3. GLOBAL-CLOUD-REFRESH slice 2. Build and verify shadow delta per `docs/GLOBAL_CLOUD_REFRESH_S2_PLAN.md`. The dry runner now has a `scope_overviews` phase.
 
 ## Gotchas
 
-- Codex fix-round briefs must restate the forbidden list (a worker edited `.agent/*` and tried to commit); carry back owned paths only.
-- Run the full gate before pushing worker work: focused tests missed 6+ failures this session. Hosted ruff rejects non-UTF-8 files that local ruff accepts.
-- R2-tier regions (China) only smoke against the live site; local servers have no clean URLs (`./topics` 404s locally; use `serve_framework_preview.py`).
-- Codex worktrees: atlas9 (retention), atlas10 (overviews), atlas11 (preview) are carried back; reset before reuse. atlas5/6 hold superseded drafts.
+- The full 207-region rebuild takes roughly three hours across four local shards. Use the successful `done <slug>` lines to resume, and keep generated timestamps with the batch.
+- After a restart, check for a stale `.git/index.lock` and remove it only after confirming no active Git process owns it.
+- The restricted Windows sandbox can report bundle directories as missing. When that happens, inspect actual Git status or assemble the preview under the Windows user with access to those directories.
 
 ## Needs owner input
 
-- H78 step 3c remainder (Monday digest check after Mon 7 Dec 14:00 UTC, then "test send OK"). Existing: H39, H28, H42; optional H58; H64 deferred.
+- H78 step 3c digest after Monday, 7 December at 14:00 UTC, followed by H39, H28, H42, and optional H58.
+- On “test send OK”, record Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`. On “open updates”, set the approved flags, deploy, verify live, and prepare the Buttondown note.
+
+## Large files
+
+- Inspect `site/data/<slug>/index.json` with a targeted JSON query. Summarize logs under `scratch/` with `Get-Content -Tail`. Keep credentials and raw store data out of output.

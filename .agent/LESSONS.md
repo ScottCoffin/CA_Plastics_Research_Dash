@@ -1,5 +1,11 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-03 — OWNER-FIXES-2 rebuild and R2 profiles
+
+- A full 207-region rebuild takes roughly three hours across four local shards. Resume from the recorded `done <slug>` lines and keep the generated batch outputs together so freshness checks compare one consistent snapshot.
+- After a machine restart, confirm no Git process owns a stale `.git/index.lock` before removing it. Check Git status as the Windows user when the restricted sandbox reports inaccessible bundle directories as deletions.
+- R2 retains previous author objects. A standalone profile must consult the current compact author list before displaying an author from a direct URL.
+
 ## 2026-12-02 -- Worker fix rounds, full-suite gates and mocked runners
 - A Codex fix-round brief that said "same forbidden list as before" instead of restating it got `.agent/*` edits and a commit attempt. Restate the forbidden list inline in every brief, including fix rounds, and carry back only the owned paths.
 - Workers' focused tests passed while the full gate failed twice: a fixture raw page without `fetched_utc` crashed the new parser, and the copied `site/assets/region-data/region_registry.js` went stale after a routes change (rerun `scripts/build_region_profiles.py`). Gate every worker checkpoint with the full suite before pushing.

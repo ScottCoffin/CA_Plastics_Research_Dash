@@ -366,3 +366,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-02 | GLOBAL-WORDING landing map | Codex Luna (atlas11) | Map country links, landing wording | Accepted | 1 run |
 | 2026-12-02 | GLOBAL-WORDING Explore | Codex Luna (atlas10) | Remove ATLAS status model from Explore | Accepted; lead fixed a stale test | 1 run |
 | 2026-12-02 | Owner fixes B5-1..4 | Codex Luna (atlas8-11, parallel) | Topic Show more + breadcrumbs; topics heatmap + metric notes; glossary shell; region career metrics | Accepted; lead added the region m-quotient sort option, Norway fetch + rebuild | 4 runs |
+| 2026-12-02 | OWNER-FIXES-2 W1 | Codex Luna (atlas8) | Full-width lead-authors table and lazy regional abstracts | Accepted and generated profile pages verified | 1 run |
+| 2026-12-02 | OWNER-FIXES-2 W2 | Codex Luna (atlas9) | Require in-region authorship in region indexes | Accepted; all regions rebuilt and Canada/United States example verified | 1 run |
+| 2026-12-02 | OWNER-FIXES-2 W3 | Codex Luna (atlas10) | Publish continent Explore data and add the scope-overview dry-run phase | Accepted; lead retained title relevance filtering and scope-aware notes | 1 run |
+| 2026-12-02 | OWNER-FIXES-2 W4 | Codex Luna (atlas11) | Regional Authors and Countries network views | Accepted; lead kept the author copy on the Authors view | 1 run |
