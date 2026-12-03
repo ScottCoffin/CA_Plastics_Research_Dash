@@ -1,0 +1,1084 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "south-america",
+  "name": "South America",
+  "iso": "AA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 5509,
+    "first_year": 1967,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1952
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0
+    },
+    {
+      "year": 1971,
+      "count": 0
+    },
+    {
+      "year": 1972,
+      "count": 0
+    },
+    {
+      "year": 1973,
+      "count": 0
+    },
+    {
+      "year": 1974,
+      "count": 0
+    },
+    {
+      "year": 1975,
+      "count": 0
+    },
+    {
+      "year": 1976,
+      "count": 0
+    },
+    {
+      "year": 1977,
+      "count": 0
+    },
+    {
+      "year": 1978,
+      "count": 0
+    },
+    {
+      "year": 1979,
+      "count": 0
+    },
+    {
+      "year": 1980,
+      "count": 0
+    },
+    {
+      "year": 1981,
+      "count": 0
+    },
+    {
+      "year": 1982,
+      "count": 2
+    },
+    {
+      "year": 1983,
+      "count": 0
+    },
+    {
+      "year": 1984,
+      "count": 0
+    },
+    {
+      "year": 1985,
+      "count": 0
+    },
+    {
+      "year": 1986,
+      "count": 0
+    },
+    {
+      "year": 1987,
+      "count": 0
+    },
+    {
+      "year": 1988,
+      "count": 0
+    },
+    {
+      "year": 1989,
+      "count": 0
+    },
+    {
+      "year": 1990,
+      "count": 0
+    },
+    {
+      "year": 1991,
+      "count": 0
+    },
+    {
+      "year": 1992,
+      "count": 0
+    },
+    {
+      "year": 1993,
+      "count": 0
+    },
+    {
+      "year": 1994,
+      "count": 1
+    },
+    {
+      "year": 1995,
+      "count": 2
+    },
+    {
+      "year": 1996,
+      "count": 1
+    },
+    {
+      "year": 1997,
+      "count": 3
+    },
+    {
+      "year": 1998,
+      "count": 2
+    },
+    {
+      "year": 1999,
+      "count": 6
+    },
+    {
+      "year": 2000,
+      "count": 7
+    },
+    {
+      "year": 2001,
+      "count": 2
+    },
+    {
+      "year": 2002,
+      "count": 7
+    },
+    {
+      "year": 2003,
+      "count": 7
+    },
+    {
+      "year": 2004,
+      "count": 7
+    },
+    {
+      "year": 2005,
+      "count": 16
+    },
+    {
+      "year": 2006,
+      "count": 10
+    },
+    {
+      "year": 2007,
+      "count": 13
+    },
+    {
+      "year": 2008,
+      "count": 17
+    },
+    {
+      "year": 2009,
+      "count": 31
+    },
+    {
+      "year": 2010,
+      "count": 31
+    },
+    {
+      "year": 2011,
+      "count": 34
+    },
+    {
+      "year": 2012,
+      "count": 28
+    },
+    {
+      "year": 2013,
+      "count": 43
+    },
+    {
+      "year": 2014,
+      "count": 52
+    },
+    {
+      "year": 2015,
+      "count": 62
+    },
+    {
+      "year": 2016,
+      "count": 90
+    },
+    {
+      "year": 2017,
+      "count": 114
+    },
+    {
+      "year": 2018,
+      "count": 144
+    },
+    {
+      "year": 2019,
+      "count": 189
+    },
+    {
+      "year": 2020,
+      "count": 291
+    },
+    {
+      "year": 2021,
+      "count": 396
+    },
+    {
+      "year": 2022,
+      "count": 461
+    },
+    {
+      "year": 2023,
+      "count": 647
+    },
+    {
+      "year": 2024,
+      "count": 770
+    },
+    {
+      "year": 2025,
+      "count": 981
+    },
+    {
+      "year": 2026,
+      "count": 1041,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 2947
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 301
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 217
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 135
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 105
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 81
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 69
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 63
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 53
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 50
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I17974374",
+      "name": "Universidade de São Paulo",
+      "ror": "https://ror.org/036rp1748",
+      "type": "education",
+      "works": 492
+    },
+    {
+      "id": "I151201029",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+      "ror": "https://ror.org/03cqe8w59",
+      "type": "government",
+      "works": 416
+    },
+    {
+      "id": "I879563668",
+      "name": "Universidade Estadual Paulista (Unesp)",
+      "ror": "https://ror.org/00987cb86",
+      "type": "education",
+      "works": 260
+    },
+    {
+      "id": "I122140584",
+      "name": "Universidade Federal do Rio de Janeiro",
+      "ror": "https://ror.org/03490as77",
+      "type": "education",
+      "works": 217
+    },
+    {
+      "id": "I177909021",
+      "name": "Universidade Federal de São Carlos",
+      "ror": "https://ror.org/00qdc6m37",
+      "type": "education",
+      "works": 176
+    },
+    {
+      "id": "I25112270",
+      "name": "Universidade Federal de Pernambuco",
+      "ror": "https://ror.org/047908t24",
+      "type": "education",
+      "works": 167
+    },
+    {
+      "id": "I181391015",
+      "name": "Universidade Estadual de Campinas (UNICAMP)",
+      "ror": "https://ror.org/04wffgt70",
+      "type": "education",
+      "works": 153
+    },
+    {
+      "id": "I161127581",
+      "name": "Universidade Federal Fluminense",
+      "ror": "https://ror.org/02rjhbb08",
+      "type": "education",
+      "works": 149
+    },
+    {
+      "id": "I274899335",
+      "name": "Universidad del Atlántico",
+      "ror": "https://ror.org/05mm1w714",
+      "type": "education",
+      "works": 137
+    },
+    {
+      "id": "I271457894",
+      "name": "Universidad San Ignacio de Loyola",
+      "ror": "https://ror.org/03vgk3f90",
+      "type": "education",
+      "works": 132
+    },
+    {
+      "id": "I2802166871",
+      "name": "Universidad Católica del Norte",
+      "ror": "https://ror.org/02akpm128",
+      "type": "education",
+      "works": 127
+    },
+    {
+      "id": "I126460647",
+      "name": "Universidade Federal do Rio Grande",
+      "ror": "https://ror.org/05hpfkn88",
+      "type": "education",
+      "works": 123
+    },
+    {
+      "id": "I59606676",
+      "name": "Universidade Federal do Pará",
+      "ror": "https://ror.org/03q9sr818",
+      "type": "education",
+      "works": 123
+    },
+    {
+      "id": "I130442723",
+      "name": "Universidade Federal do Rio Grande do Sul",
+      "ror": "https://ror.org/041yk2d64",
+      "type": "education",
+      "works": 122
+    },
+    {
+      "id": "I40034438",
+      "name": "Universidade do Estado do Rio de Janeiro",
+      "ror": "https://ror.org/0198v2949",
+      "type": "education",
+      "works": 120
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5034142580",
+      "name": "Gabriel Enrique De-la-Torre",
+      "works": 117
+    },
+    {
+      "id": "A5057210692",
+      "name": "Nelson Guillermo Rangel-Buitrago",
+      "works": 108
+    },
+    {
+      "id": "A5012886667",
+      "name": "Martín Thiel",
+      "works": 96
+    },
+    {
+      "id": "A5074804419",
+      "name": "Guilherme Malafaia",
+      "works": 88
+    },
+    {
+      "id": "A5050889449",
+      "name": "Monica Ferreira da Costa",
+      "works": 60
+    },
+    {
+      "id": "A5004995990",
+      "name": "Tommaso Giarrizzo",
+      "works": 53
+    },
+    {
+      "id": "A5014854455",
+      "name": "Ítalo Braga Castro",
+      "works": 45
+    },
+    {
+      "id": "A5013032031",
+      "name": "Alexander Turra",
+      "works": 44
+    },
+    {
+      "id": "A5053024837",
+      "name": "Thiarlen Marinho da Luz",
+      "works": 40
+    },
+    {
+      "id": "A5025391896",
+      "name": "Guido N. Rimondino",
+      "works": 37
+    },
+    {
+      "id": "A5064287739",
+      "name": "Ana D. Forero López",
+      "works": 37
+    },
+    {
+      "id": "A5069574957",
+      "name": "Andrés  Hugo Arias",
+      "works": 35
+    },
+    {
+      "id": "A5003090183",
+      "name": "Rômulo A. Ando",
+      "works": 33
+    },
+    {
+      "id": "A5002651709",
+      "name": "Victor Vasques Ribeiro",
+      "works": 31
+    },
+    {
+      "id": "A5069983910",
+      "name": "Marcelo de Oliveira Soares",
+      "works": 31
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 464
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 409
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 260
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 259
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 197
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 195
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 178
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 142
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 135
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 122
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in South America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in South America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in South America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in South America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from South America beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in South America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows South America can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  },
+  "kind": "continent",
+  "parent": "world",
+  "countries": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "EC",
+    "FK",
+    "GF",
+    "GY",
+    "PE",
+    "PY",
+    "SR",
+    "UY",
+    "VE"
+  ],
+  "recent_works": [
+    {
+      "id": "W7238828201",
+      "doi": "https://doi.org/10.1007/s43615-026-01185-7",
+      "title": "E-waste Plastics in Concrete: A Systematic Review of Applications, Mechanical Performance, and Critical Research Gaps",
+      "date": "2026-11-23",
+      "source": null,
+      "first_author": "Marcela Martins Carrara",
+      "n_authors": 4,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7237780407",
+      "doi": "https://doi.org/10.66221/5za78x61",
+      "title": "AVALIAÇÃO DA SENSIBILIDADE DE Daphnia similis APÓS A EXPOSIÇÃO À ALIMENTO CONTAMINADO COM MICROPLÁSTICOS E BENZO[A]PIRENO POR GERAÇÕES CONSECUTIVAS",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Paloma Choueri",
+      "n_authors": 3,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7237820943",
+      "doi": "https://doi.org/10.66221/d4d7ck15",
+      "title": "INFLUÊNCIA DA COMPOSIÇÃO DAS MICROFIBRAS TÊXTEIS SOBRE PARÂMETROS MORFOMÉTRICOS E BIOQUÍMICOS BRANQUIAIS DE Danio rerio",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Renata de Britto Mari",
+      "n_authors": 4,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7237931383",
+      "doi": "https://doi.org/10.66221/k8qas685",
+      "title": "AVALIAÇÃO DA PEROXIDAÇÃO LIPÍDICA (LPO) COMO BIOMARCADOR DE ESTRESSE OXIDATIVO EM UCIDES CORDATUS EXPOSTOS A MICROFIBRAS SINTÉTICAS E NATURAIS",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Ana Passarelli",
+      "n_authors": 3,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7238252927",
+      "doi": "https://doi.org/10.66221/p6jsby69",
+      "title": "MICROPLÁSTICOS E SAÚDE HUMANA: MECANISMOS BIOLÓGICOS ENVOLVIDOS E POTENCIAIS IMPLICAÇÕES PARA SAÚDE PÚBLICA",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Bruno Silva",
+      "n_authors": 3,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7238263601",
+      "doi": "https://doi.org/10.66221/h5v2dg45",
+      "title": "UMA AVALIAÇÃO PRELIMINAR DOS DETRITOS (LIXO) NAS AREIAS DAS PRAIAS DE SANTOS – SP",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Jorge Santos",
+      "n_authors": 2,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7238463691",
+      "doi": "https://doi.org/10.22490/26194759.12256",
+      "title": "Plantas medicinales frente a la contaminación por microplásticos: implicaciones para la calidad de la materia prima vegetal y oportunidades de innovación mediante bioplásticos y economía circular",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Vicky Consuelo Caycedo Rodríguez",
+      "n_authors": 1,
+      "countries": [
+        "CO"
+      ]
+    },
+    {
+      "id": "W7237348390",
+      "doi": "https://doi.org/10.56238/rcsv16n11-011",
+      "title": "PLASTIC PARTICLES IN INSECTS: A CRITICAL SYSTEMATIC REVIEW OF TOXICOLOGICAL EFFECTS, SPECIES SUSCEPTIBILITY, AND ECOLOGICAL CONSEQUENCES ACROSS SIX ORDERS",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "M.S. Fernandes",
+      "n_authors": 5,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7236994076",
+      "doi": "https://doi.org/10.1080/10942912.2026.2765060",
+      "title": "Preliminary assessment of suspected microplastic-like particles in herbal teas",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Azam Mohammadi",
+      "n_authors": 6,
+      "countries": [
+        "DE",
+        "IR",
+        "PE"
+      ]
+    },
+    {
+      "id": "W7236108491",
+      "doi": "https://doi.org/10.5194/ar-2026-44",
+      "title": "Anthropogenic Particles in the Urban Atmosphere: Evidence of microplastics and textile fibers in the air of Rionegro, Colombia",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "María Isabel Ríos-Pulgarín",
+      "n_authors": 5,
+      "countries": [
+        "CO",
+        "MX"
+      ]
+    },
+    {
+      "id": "W7236320796",
+      "doi": "https://doi.org/10.1007/s11356-026-38384-6",
+      "title": "Plastic pollution in Brazilian fish: distribution, risk factors, and implications across inland and coastal waters",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Guilherme José da Costa Silva",
+      "n_authors": 3,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7236372148",
+      "doi": "https://doi.org/10.3390/foods15224142",
+      "title": "A Practical Guide to Risk Assessment Indices for Microplastics in Food",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Adriano V.B. Chagas",
+      "n_authors": 8,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7236596863",
+      "doi": "https://doi.org/10.1002/jat.70513",
+      "title": "Exploratory Assessment of Biochemical and Behavioral Profiles in a Tropical Freshwater Fish ( Astyanax sp.) Exposed to Fire‐Derived Microplastics",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Herbert Júnior Dias",
+      "n_authors": 11,
+      "countries": [
+        "BR",
+        "MX"
+      ]
+    },
+    {
+      "id": "W7234731065",
+      "doi": "https://doi.org/10.1016/j.ces.2026.125605",
+      "title": "From fabrication to application: A decision-guided framework for microreactor design in complex wastewater treatment-A comprehensive review",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Mouslim Messali",
+      "n_authors": 8,
+      "countries": [
+        "CO",
+        "MA",
+        "SA"
+      ]
+    },
+    {
+      "id": "W7234773065",
+      "doi": "https://doi.org/10.1016/j.etap.2026.105234",
+      "title": "Microplastics and nanoplastics in soils: Inconsistent evidence and unresolved toxicological risks for terrestrial invertebrates",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Marinaldo Pacífico Cavalcanti Neto",
+      "n_authors": 9,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7235149188",
+      "doi": "https://doi.org/10.3390/microorganisms14112663",
+      "title": "Environmental and Nutritional Regulation of Polyhydroxybutyrate Biosynthesis in Microalgae: A Comparative Study of Chlorella vulgaris and Scenedesmus obliquus with Integrated Polymer Characterisation",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Ravuri Jaya Madhuri",
+      "n_authors": 4,
+      "countries": [
+        "EC",
+        "IN"
+      ]
+    },
+    {
+      "id": "W7235425683",
+      "doi": "https://doi.org/10.3389/fbuil.2026.1978455",
+      "title": "Toward sustainable gypsum-based building materials: combined effects of expanded clay and polypropylene fiber reinforcement",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Hasan Mostafaei",
+      "n_authors": 5,
+      "countries": [
+        "AU",
+        "BR",
+        "ES",
+        "PT"
+      ]
+    },
+    {
+      "id": "W7235781693",
+      "doi": "https://doi.org/10.1016/j.jclepro.2026.149969",
+      "title": "Attributional and consequential life cycle assessment of end-of-life options for flexible pipelines from oil well decommissioning",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Dejair de Pontes Souza",
+      "n_authors": 6,
+      "countries": [
+        "BR",
+        "DK"
+      ]
+    },
+    {
+      "id": "W7234303720",
+      "doi": "https://doi.org/10.3390/plants15223589",
+      "title": "Role of Macrophyte Identity and Hydraulic Configuration in the Apparent Removal of 1–10 µm Microplastics by Tropical Constructed Wetlands",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Florentina Zurita",
+      "n_authors": 5,
+      "countries": [
+        "CO",
+        "MX"
+      ]
+    },
+    {
+      "id": "W7234328622",
+      "doi": "https://doi.org/10.1007/s11356-026-38340-4",
+      "title": "Artificial intelligence classification of scanning electron microscopy images of atmospheric particles: enhancing morphology analysis",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Boris R. Galvis",
+      "n_authors": 3,
+      "countries": [
+        "BR",
+        "CO"
+      ]
+    },
+    {
+      "id": "W7215750217",
+      "doi": "https://doi.org/10.21741/9781644904374-1",
+      "title": "Microplastics in Indoor Environments: Contamination, Toxicity and Mitigation Strategies",
+      "date": "2026-11-15",
+      "source": null,
+      "first_author": "Janet de los Angeles Chinellato Díaz",
+      "n_authors": 1,
+      "countries": [
+        "AR"
+      ]
+    },
+    {
+      "id": "W7216055840",
+      "doi": "https://doi.org/10.21741/9781644904374-11",
+      "title": "Toxicological Impacts of Fish Contaminated by MPs and Effects on Human Health",
+      "date": "2026-11-15",
+      "source": null,
+      "first_author": "Bárbara Classen",
+      "n_authors": 1,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7216113856",
+      "doi": "https://doi.org/10.21741/9781644904374-7",
+      "title": "The dangers of Microplastics in Drinking Water, Beverages and Refreshments",
+      "date": "2026-11-15",
+      "source": null,
+      "first_author": "J.R. Barbosa",
+      "n_authors": 1,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7233755363",
+      "doi": "https://doi.org/10.3390/su182211627",
+      "title": "Public Connection with Sandy Beaches: From Flagship Species to Ecosystem Services and Conservation Engagement",
+      "date": "2026-11-15",
+      "source": null,
+      "first_author": "Ilana Rosental Zalmon",
+      "n_authors": 4,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7226001348",
+      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120568",
+      "title": "Allochthonous marine litter as a threat to the Brazilian Amazon coast: Distribution, sources and origin",
+      "date": "2026-11-14",
+      "source": null,
+      "first_author": "Andrés Velástegui-Montoya",
+      "n_authors": 6,
+      "countries": [
+        "BR",
+        "EC"
+      ]
+    }
+  ],
+  "country_links": [
+    {
+      "a": "BR",
+      "b": "CO",
+      "works": 52
+    },
+    {
+      "a": "AR",
+      "b": "BR",
+      "works": 50
+    },
+    {
+      "a": "BR",
+      "b": "PE",
+      "works": 50
+    },
+    {
+      "a": "BR",
+      "b": "CL",
+      "works": 42
+    },
+    {
+      "a": "AR",
+      "b": "PE",
+      "works": 33
+    },
+    {
+      "a": "CL",
+      "b": "CO",
+      "works": 26
+    },
+    {
+      "a": "CL",
+      "b": "EC",
+      "works": 23
+    },
+    {
+      "a": "AR",
+      "b": "CL",
+      "works": 20
+    },
+    {
+      "a": "EC",
+      "b": "PE",
+      "works": 16
+    },
+    {
+      "a": "BR",
+      "b": "EC",
+      "works": 15
+    },
+    {
+      "a": "BR",
+      "b": "UY",
+      "works": 15
+    },
+    {
+      "a": "CL",
+      "b": "PE",
+      "works": 14
+    },
+    {
+      "a": "CO",
+      "b": "PE",
+      "works": 11
+    },
+    {
+      "a": "CO",
+      "b": "EC",
+      "works": 10
+    },
+    {
+      "a": "AR",
+      "b": "EC",
+      "works": 9
+    },
+    {
+      "a": "AR",
+      "b": "UY",
+      "works": 8
+    },
+    {
+      "a": "CL",
+      "b": "UY",
+      "works": 7
+    },
+    {
+      "a": "AR",
+      "b": "CO",
+      "works": 5
+    },
+    {
+      "a": "BR",
+      "b": "VE",
+      "works": 5
+    },
+    {
+      "a": "CO",
+      "b": "UY",
+      "works": 3
+    },
+    {
+      "a": "EC",
+      "b": "VE",
+      "works": 3
+    },
+    {
+      "a": "AR",
+      "b": "VE",
+      "works": 2
+    },
+    {
+      "a": "CO",
+      "b": "VE",
+      "works": 2
+    },
+    {
+      "a": "BO",
+      "b": "BR",
+      "works": 1
+    },
+    {
+      "a": "BR",
+      "b": "FK",
+      "works": 1
+    },
+    {
+      "a": "CL",
+      "b": "VE",
+      "works": 1
+    },
+    {
+      "a": "CO",
+      "b": "PY",
+      "works": 1
+    },
+    {
+      "a": "FK",
+      "b": "PE",
+      "works": 1
+    },
+    {
+      "a": "GY",
+      "b": "PE",
+      "works": 1
+    },
+    {
+      "a": "PE",
+      "b": "UY",
+      "works": 1
+    },
+    {
+      "a": "UY",
+      "b": "VE",
+      "works": 1
+    }
+  ],
+  "added_by_day": {}
+}

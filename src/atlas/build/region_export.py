@@ -289,6 +289,8 @@ AUTHORSHIP_COLUMNS = [
     "author_name",
     "author_orcid",
     "institution_id",
+    "institution_country",
+    "author_countries",
 ]
 
 
@@ -619,7 +621,7 @@ def build_region_export(
 
     author_metrics = _read_region_author_metrics(metrics_path)
     author_rows = _index_authors(
-        included, works_by_id, names, rows_by_work, author_metrics=author_metrics
+        included, code, works_by_id, names, rows_by_work, author_metrics=author_metrics
     )
     indexed = {a["author_id"] for a in author_rows if a["work_count"] >= MIN_AUTHOR_WORKS}
     authors = [a for a in author_rows if a["author_id"] in indexed]
@@ -880,15 +882,17 @@ def _author_files(
 
 def _index_authors(
     included: Sequence[str],
+    region_iso: str,
     works_by_id: Mapping[str, Mapping[str, Any]],
     names: Mapping[str, str],
     rows_by_work: Mapping[str, list[Mapping[str, Any]]],
     *,
     author_metrics: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """Every author on an included work, with the works and institutions the payload references."""
+    """Region authors on included works, with all their included works and institutions."""
     work_ids: defaultdict[str, set[str]] = defaultdict(set)
     inst_ids: defaultdict[str, set[str]] = defaultdict(set)
+    in_region: set[str] = set()
     orcid: dict[str, str] = {}
     years: defaultdict[str, list[int]] = defaultdict(list)
     for wid in included:
@@ -898,6 +902,10 @@ def _index_authors(
             if not aid:
                 continue
             work_ids[aid].add(wid)
+            if _country(row.get("institution_country")) == region_iso or region_iso in {
+                code for value in row.get("author_countries") or [] if (code := _country(value))
+            }:
+                in_region.add(aid)
             inst = _text(row.get("institution_id"))
             if inst:
                 inst_ids[aid].add(inst)
@@ -908,7 +916,7 @@ def _index_authors(
                 years[aid].append(year)
     authors = []
     author_metrics = author_metrics or {}
-    for aid in sorted(work_ids):
+    for aid in sorted(work_ids.keys() & in_region):
         ys = years.get(aid, [])
         first = min(ys) if ys else None
         citation_counts = [works_by_id[wid].get("cited_by_count") for wid in work_ids[aid]]

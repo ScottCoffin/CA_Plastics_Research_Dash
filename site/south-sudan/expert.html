@@ -335,6 +335,8 @@
         expertNamesPromise: null,
         badgesPromise: null,
         networksPromise: null,
+        abstractsPromise: null,
+        abstractsLoading: false,
         loadToken: 0
       };
       const $ = (id) => document.getElementById(id);
@@ -592,7 +594,8 @@
           + (tags.length ? `<div class="topic-chips">${tags.map((tag) => topicButton(tag)).join("")}</div>` : "")
           + (abstract
             ? `<details class="abstract"><summary>Abstract</summary><p>${escapeHtml(abstract)}</p></details>`
-            : '<p class="no-abstract">No abstract available</p>')
+            : (S.abstractsLoading ? '<p class="no-abstract">Loading abstract…</p>'
+              : '<p class="no-abstract">No abstract available</p>'))
           + "</li>";
       }
 
@@ -716,6 +719,33 @@
       }
 
       // ---- Routing and events -----------------------------------------------------
+      async function loadRegionAbstracts(token) {
+        if (!S.abstractsPromise) {
+          S.abstractsPromise = fetchJson("work_text/abstracts.json")
+            .then((payload) => {
+              const abstracts = payload?.abstracts;
+              return abstracts && typeof abstracts === "object" ? abstracts : {};
+            })
+            .catch((error) => { S.abstractsPromise = null; return null; });
+        }
+        const abstracts = await S.abstractsPromise;
+        if (token !== S.loadToken) return;
+        let filled = false;
+        if (abstracts) {
+          for (const work of S.works) {
+            if (!work.abstract && typeof abstracts[work.work_id] === "string") {
+              work.abstract = abstracts[work.work_id];
+              filled = true;
+            }
+          }
+        }
+        S.abstractsLoading = false;
+        if (filled) renderList();
+        else document.querySelectorAll("#pub-list .no-abstract").forEach((node) => {
+          node.textContent = "No abstract available";
+        });
+      }
+
       async function route() {
         const expert = parseExpertId(location.search, location.hash);
         if (expert.status === "missing") {
@@ -765,7 +795,9 @@
           showMessage("Profile not available", `No profile is available for "${raw}" in this snapshot.`, "error");
           return;
         }
+        S.abstractsLoading = true;
         renderExpert(detail, institutions, badges, networks);
+        void loadRegionAbstracts(token);
       }
 
       function clearFilters() {

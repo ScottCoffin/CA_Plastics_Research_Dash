@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import importlib.util
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -76,6 +77,26 @@ def test_region_copy_reads_its_own_data_folder_only() -> None:
     )
     assert 'href="../"' in page
     assert "logo_282.webp" in page
+
+
+def test_region_copy_loads_abstracts_without_changing_california_source() -> None:
+    source_bytes = BRP.SOURCE.read_bytes()
+    committed_source = subprocess.run(
+        ["git", "show", "HEAD:site/california/expert.html"],
+        cwd=ROOT,
+        check=True,
+        capture_output=True,
+    ).stdout
+    assert source_bytes == committed_source
+
+    page = BRP.render(source_bytes.decode("utf-8"), "norway")
+    assert 'fetchJson("work_text/abstracts.json")' in page
+    assert "abstractsPromise = null" in page
+    assert "abstracts[work.work_id]" in page
+    assert "token !== S.loadToken" in page
+    assert "if (filled) renderList();" in page
+    assert "Loading abstract…" in page
+    assert "loadRegionAbstracts" not in source_bytes.decode("utf-8")
 
 
 def test_a_changed_california_page_fails_loudly() -> None:

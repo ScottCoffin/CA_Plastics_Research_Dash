@@ -1,0 +1,1242 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "north-america",
+  "name": "North America",
+  "iso": "AA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 16806,
+    "first_year": 1951,
+    "last_complete_year": 2025,
+    "works_with_pmid": 6189
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 4
+    },
+    {
+      "year": 1971,
+      "count": 5
+    },
+    {
+      "year": 1972,
+      "count": 9
+    },
+    {
+      "year": 1973,
+      "count": 4
+    },
+    {
+      "year": 1974,
+      "count": 13
+    },
+    {
+      "year": 1975,
+      "count": 8
+    },
+    {
+      "year": 1976,
+      "count": 5
+    },
+    {
+      "year": 1977,
+      "count": 6
+    },
+    {
+      "year": 1978,
+      "count": 12
+    },
+    {
+      "year": 1979,
+      "count": 5
+    },
+    {
+      "year": 1980,
+      "count": 8
+    },
+    {
+      "year": 1981,
+      "count": 3
+    },
+    {
+      "year": 1982,
+      "count": 16
+    },
+    {
+      "year": 1983,
+      "count": 8
+    },
+    {
+      "year": 1984,
+      "count": 14
+    },
+    {
+      "year": 1985,
+      "count": 2
+    },
+    {
+      "year": 1986,
+      "count": 11
+    },
+    {
+      "year": 1987,
+      "count": 21
+    },
+    {
+      "year": 1988,
+      "count": 23
+    },
+    {
+      "year": 1989,
+      "count": 14
+    },
+    {
+      "year": 1990,
+      "count": 24
+    },
+    {
+      "year": 1991,
+      "count": 22
+    },
+    {
+      "year": 1992,
+      "count": 32
+    },
+    {
+      "year": 1993,
+      "count": 21
+    },
+    {
+      "year": 1994,
+      "count": 29
+    },
+    {
+      "year": 1995,
+      "count": 60
+    },
+    {
+      "year": 1996,
+      "count": 32
+    },
+    {
+      "year": 1997,
+      "count": 39
+    },
+    {
+      "year": 1998,
+      "count": 39
+    },
+    {
+      "year": 1999,
+      "count": 36
+    },
+    {
+      "year": 2000,
+      "count": 40
+    },
+    {
+      "year": 2001,
+      "count": 41
+    },
+    {
+      "year": 2002,
+      "count": 50
+    },
+    {
+      "year": 2003,
+      "count": 64
+    },
+    {
+      "year": 2004,
+      "count": 49
+    },
+    {
+      "year": 2005,
+      "count": 63
+    },
+    {
+      "year": 2006,
+      "count": 54
+    },
+    {
+      "year": 2007,
+      "count": 64
+    },
+    {
+      "year": 2008,
+      "count": 66
+    },
+    {
+      "year": 2009,
+      "count": 73
+    },
+    {
+      "year": 2010,
+      "count": 97
+    },
+    {
+      "year": 2011,
+      "count": 112
+    },
+    {
+      "year": 2012,
+      "count": 123
+    },
+    {
+      "year": 2013,
+      "count": 142
+    },
+    {
+      "year": 2014,
+      "count": 169
+    },
+    {
+      "year": 2015,
+      "count": 187
+    },
+    {
+      "year": 2016,
+      "count": 259
+    },
+    {
+      "year": 2017,
+      "count": 283
+    },
+    {
+      "year": 2018,
+      "count": 426
+    },
+    {
+      "year": 2019,
+      "count": 592
+    },
+    {
+      "year": 2020,
+      "count": 895
+    },
+    {
+      "year": 2021,
+      "count": 1169
+    },
+    {
+      "year": 2022,
+      "count": 1484
+    },
+    {
+      "year": 2023,
+      "count": 1769
+    },
+    {
+      "year": 2024,
+      "count": 2321
+    },
+    {
+      "year": 2025,
+      "count": 2683
+    },
+    {
+      "year": 2026,
+      "count": 2975,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 7896
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 900
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 572
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 289
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 259
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 198
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 195
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 150
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 142
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 119
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I185261750",
+      "name": "University of Toronto",
+      "ror": "https://ror.org/03dbr7087",
+      "type": "education",
+      "works": 439
+    },
+    {
+      "id": "I141945490",
+      "name": "University of British Columbia",
+      "ror": "https://ror.org/03rmrcq20",
+      "type": "education",
+      "works": 272
+    },
+    {
+      "id": "I8961855",
+      "name": "Universidad Nacional Autónoma de México",
+      "ror": "https://ror.org/01tmp8f25",
+      "type": "education",
+      "works": 267
+    },
+    {
+      "id": "I24603500",
+      "name": "University of Massachusetts Amherst",
+      "ror": "https://ror.org/0072zz521",
+      "type": "education",
+      "works": 254
+    },
+    {
+      "id": "I1342547582",
+      "name": "Environment and Climate Change Canada",
+      "ror": "https://ror.org/026ny0e17",
+      "type": "government",
+      "works": 232
+    },
+    {
+      "id": "I87216513",
+      "name": "Michigan State University",
+      "ror": "https://ror.org/05hs6h993",
+      "type": "education",
+      "works": 224
+    },
+    {
+      "id": "I129902397",
+      "name": "Dalhousie University",
+      "ror": "https://ror.org/01e6qks80",
+      "type": "education",
+      "works": 218
+    },
+    {
+      "id": "I137902535",
+      "name": "North Carolina State University",
+      "ror": "https://ror.org/04tj63d06",
+      "type": "education",
+      "works": 218
+    },
+    {
+      "id": "I5023651",
+      "name": "McGill University",
+      "ror": "https://ror.org/01pxwe438",
+      "type": "education",
+      "works": 215
+    },
+    {
+      "id": "I151746483",
+      "name": "University of Waterloo",
+      "ror": "https://ror.org/01aff2v68",
+      "type": "education",
+      "works": 206
+    },
+    {
+      "id": "I91045830",
+      "name": "Texas A&M University",
+      "ror": "https://ror.org/01f5ytq51",
+      "type": "education",
+      "works": 201
+    },
+    {
+      "id": "I72951846",
+      "name": "Washington State University",
+      "ror": "https://ror.org/05dk0ce17",
+      "type": "education",
+      "works": 199
+    },
+    {
+      "id": "I97018004",
+      "name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "type": "education",
+      "works": 194
+    },
+    {
+      "id": "I173911158",
+      "name": "Iowa State University",
+      "ror": "https://ror.org/04rswrd78",
+      "type": "education",
+      "works": 192
+    },
+    {
+      "id": "I79817857",
+      "name": "University of Guelph",
+      "ror": "https://ror.org/01r7awg59",
+      "type": "education",
+      "works": 192
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5031423229",
+      "name": "Chelsea M. Rochman",
+      "works": 178
+    },
+    {
+      "id": "A5035633946",
+      "name": "Baoshan Xing",
+      "works": 148
+    },
+    {
+      "id": "A5008622082",
+      "name": "Tony Robert Walker",
+      "works": 112
+    },
+    {
+      "id": "A5001112960",
+      "name": "Jennifer  Francoise Provencher",
+      "works": 111
+    },
+    {
+      "id": "A5083589781",
+      "name": "Amar Kumar Mohanty",
+      "works": 79
+    },
+    {
+      "id": "A5049150802",
+      "name": "Manjusri Misra",
+      "works": 74
+    },
+    {
+      "id": "A5019205006",
+      "name": "Markus Flury",
+      "works": 59
+    },
+    {
+      "id": "A5114219774",
+      "name": "V.C. Shruti",
+      "works": 57
+    },
+    {
+      "id": "A5085963115",
+      "name": "Wei‐Min Wu",
+      "works": 56
+    },
+    {
+      "id": "A5030240930",
+      "name": "Gurusamy Kutralam-Muniasamy",
+      "works": 55
+    },
+    {
+      "id": "A5014764104",
+      "name": "Mark L. Mallory",
+      "works": 53
+    },
+    {
+      "id": "A5081541713",
+      "name": "Susanne M. Brander",
+      "works": 53
+    },
+    {
+      "id": "A5081770881",
+      "name": "Nathalie Tufenkji",
+      "works": 50
+    },
+    {
+      "id": "A5040092735",
+      "name": "Julien Gigault",
+      "works": 49
+    },
+    {
+      "id": "A5060724374",
+      "name": "Timothy J. Hoellein",
+      "works": 47
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 1807
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 741
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 520
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 509
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 450
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 447
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 419
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 415
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 351
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 329
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in North America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in North America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in North America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in North America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from North America beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in North America.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows North America can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  },
+  "kind": "continent",
+  "parent": "world",
+  "countries": [
+    "AG",
+    "AW",
+    "BB",
+    "BM",
+    "BS",
+    "BZ",
+    "CA",
+    "CR",
+    "CU",
+    "CW",
+    "DM",
+    "DO",
+    "GD",
+    "GL",
+    "GP",
+    "GT",
+    "HN",
+    "HT",
+    "JM",
+    "KN",
+    "LC",
+    "MX",
+    "NI",
+    "PA",
+    "PR",
+    "SV",
+    "TC",
+    "TT",
+    "US",
+    "VI"
+  ],
+  "recent_works": [
+    {
+      "id": "W7163038666",
+      "doi": "https://doi.org/10.1038/s44454-026-00068-8",
+      "title": "Microplastics in pediatric tonsil tissue: distribution and immunomodulatory effects in human lymphoid aggregate organoids",
+      "date": "2026-11-23",
+      "source": null,
+      "first_author": "Kara D. Meister",
+      "n_authors": 15,
+      "countries": [
+        "TW",
+        "US"
+      ]
+    },
+    {
+      "id": "W7238793899",
+      "doi": "https://doi.org/10.32351/rca.v11.475",
+      "title": "Efectos tóxicos de la exposición a microplásticos en deportistas: Una revisión narrativa",
+      "date": "2026-11-23",
+      "source": null,
+      "first_author": "Israel Osuna-Flores",
+      "n_authors": 1,
+      "countries": [
+        "MX"
+      ]
+    },
+    {
+      "id": "W7238204239",
+      "doi": "https://doi.org/10.1093/ntr/ntag251",
+      "title": "Presence of tobacco product litter in nine cities in India",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Kevin Welding",
+      "n_authors": 7,
+      "countries": [
+        "IN",
+        "US"
+      ]
+    },
+    {
+      "id": "W7238870800",
+      "doi": "https://doi.org/10.26434/chemrxiv.15012590/v1",
+      "title": "Are fungi and their enzymes effective for biodegradable microplastics in wastewater? Linking particle retention to polymer-carbon conversion",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Seyed Hesam‐Aldin Samaei",
+      "n_authors": 4,
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "id": "W7165414150",
+      "doi": "https://doi.org/10.1016/j.eja.2026.128427",
+      "title": "Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Yuan Li",
+      "n_authors": 9,
+      "countries": [
+        "AU",
+        "CA",
+        "CN",
+        "FI",
+        "US"
+      ]
+    },
+    {
+      "id": "W7237357142",
+      "doi": "https://doi.org/10.1021/acsestengg.6c00830",
+      "title": "Removing Microplastics from Drinking Water through Spin-Down Filtration",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Anne Jennifer McNeil",
+      "n_authors": 4,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7237360680",
+      "doi": "https://doi.org/10.1016/j.resconrec.2026.109248",
+      "title": "Policy is essential to curb plastic pollution: the example of California’s senate Bill 54",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Darcy Bradley",
+      "n_authors": 4,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7204088154",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11086938/v1",
+      "title": "Modeling Ingestion and Clearance Kinetics of Polydispersed Micro- and Nanoplastics in Daphnia magna Utilizing spICP-MS",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Jordan Crago",
+      "n_authors": 4,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7237078238",
+      "doi": "https://doi.org/10.1021/acs.est.6c12473",
+      "title": "Tire-Derived Chemicals in Human Populations: A Global Review of Exposure Pathways, Biomonitoring Evidence, Health Outcomes, and Risk Assessment Implications",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Yichao Huang",
+      "n_authors": 7,
+      "countries": [
+        "CN",
+        "US"
+      ]
+    },
+    {
+      "id": "W7237214293",
+      "doi": "https://doi.org/10.1021/acsagscitech.6c00670",
+      "title": "Agricultural Digesters as Biorefining Hubs: Food Waste Co-digestion Focused on Farmers",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Tiffany L. Chin",
+      "n_authors": 6,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7237239340",
+      "doi": "https://doi.org/10.3390/microplastics5040237",
+      "title": "Microplastic Contamination in the Genus Litopenaeus: A Systematic Review of Current Evidence and Future Perspectives",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Fabiola Lango‐Reynoso",
+      "n_authors": 7,
+      "countries": [
+        "MX"
+      ]
+    },
+    {
+      "id": "W7237260972",
+      "doi": "https://doi.org/10.1088/2515-7620/aec54a",
+      "title": "Microplastics Under a One Environmental Health Lens: Interconnectedness Between Sea Turtles, Marine Mammals and Humans",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "John Pierce Wise",
+      "n_authors": 4,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7237344962",
+      "doi": "https://doi.org/10.1002/anie.8063015",
+      "title": "One‐Step Conversion of Thermoplastic Elastomers into Ionic Ordered Mesoporous Polymers via Interface‐Directed Chain Scission: A Plastic Upcycling Strategy for Atmospheric Water Harvesting",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Zhe Qiang",
+      "n_authors": 6,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7237351487",
+      "doi": "https://doi.org/10.1002/ange.8063015",
+      "title": "One‐Step Conversion of Thermoplastic Elastomers into Ionic Ordered Mesoporous Polymers via Interface‐Directed Chain Scission: A Plastic Upcycling Strategy for Atmospheric Water Harvesting",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Zhe Qiang",
+      "n_authors": 6,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7221715338",
+      "doi": "https://doi.org/10.1039/d6ay01616b",
+      "title": "Characterization of single and mixed microplastics in environmental matrices using Rock–Eval® pyrolysis",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Amna Afzal",
+      "n_authors": 4,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236564603",
+      "doi": "https://doi.org/10.3390/pathophysiology33040090",
+      "title": "Micro/Nanoplastics and Plastic-Associated Chemicals as Candidate Developmental Neuroimmune Disruptors in Autism",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "George S Ayoub",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236642224",
+      "doi": "https://doi.org/10.3389/fpubh.2026.2007938",
+      "title": "Integrating microplastic analysis, artificial intelligence, and governance in wastewater systems: a narrative review for LMICs",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Mike Onyewelehi Ojemaye",
+      "n_authors": 6,
+      "countries": [
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7236649671",
+      "doi": "https://doi.org/10.58088/vyxy-6y28",
+      "title": "EFFECTS OF A SINGLE-DOSE MICRO AND NANO PLASTIC EXPOSURE ON INTESTINAL ABSORPTION, TISSUE DISTRIBUTION, AND GUT HEALTH IN BROILER CHICKENS AND ENTEROID MODEL",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Isabella Nicole Ferraro",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236696102",
+      "doi": "https://doi.org/10.58088/6wdn-n152",
+      "title": "Process Systems Engineering Frameworks for Sustainable Technology Transitions under Policy and Uncertainty",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Dat Huynh",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236727251",
+      "doi": "https://doi.org/10.58088/v0v6-z777",
+      "title": "CATALYST INNOVATION FOR PROCESSING MOLECULAR CHEMICALS AND POLYOLEFIN PLASTICS",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Ali Kamali",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236755482",
+      "doi": "https://doi.org/10.58088/8gj3-ej13",
+      "title": "Engineering Catalyst Active Sites For Plastics Waste Reutilization",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Jessie Aaron Sun",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236795094",
+      "doi": "https://doi.org/10.58088/vbnt-5y03",
+      "title": "CATALYST AND PROCESS DESIGN FOR THE HYDROCONVERSION OF MULTILAYER AND CROSSLINKED PLASTICS",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Christine Oberhausen",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236797005",
+      "doi": "https://doi.org/10.5281/zenodo.24373328",
+      "title": "Nanoplastics Trigger A-cleavage in APP Pathway in Alzheimer's disease model",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Wangsichen Zhan",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236817270",
+      "doi": "https://doi.org/10.1016/j.jhazmat.2026.144267",
+      "title": "Biofilm-mediated accumulation and release of microplastics and nanoplastics in potable water pipes: experiments and kinetic modeling",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Maryam Salehi",
+      "n_authors": 5,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7236817845",
+      "doi": "https://doi.org/10.1007/s44274-026-01204-2",
+      "title": "A critical review of transformation pathways and carbon fate during electrochemical advanced oxidation of PET PS and PE microplastics in water",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Yizeng Zheng",
+      "n_authors": 4,
+      "countries": [
+        "CN",
+        "GB",
+        "HK",
+        "US"
+      ]
+    }
+  ],
+  "country_links": [
+    {
+      "a": "CA",
+      "b": "US",
+      "works": 511
+    },
+    {
+      "a": "MX",
+      "b": "US",
+      "works": 111
+    },
+    {
+      "a": "CA",
+      "b": "MX",
+      "works": 29
+    },
+    {
+      "a": "PR",
+      "b": "US",
+      "works": 16
+    },
+    {
+      "a": "PA",
+      "b": "US",
+      "works": 13
+    },
+    {
+      "a": "CR",
+      "b": "US",
+      "works": 5
+    },
+    {
+      "a": "GT",
+      "b": "US",
+      "works": 5
+    },
+    {
+      "a": "BB",
+      "b": "US",
+      "works": 4
+    },
+    {
+      "a": "US",
+      "b": "VI",
+      "works": 4
+    },
+    {
+      "a": "BB",
+      "b": "MX",
+      "works": 3
+    },
+    {
+      "a": "CU",
+      "b": "MX",
+      "works": 3
+    },
+    {
+      "a": "DO",
+      "b": "US",
+      "works": 3
+    },
+    {
+      "a": "GP",
+      "b": "MX",
+      "works": 3
+    },
+    {
+      "a": "HN",
+      "b": "MX",
+      "works": 3
+    },
+    {
+      "a": "SV",
+      "b": "US",
+      "works": 3
+    },
+    {
+      "a": "TT",
+      "b": "US",
+      "works": 3
+    },
+    {
+      "a": "BB",
+      "b": "GP",
+      "works": 2
+    },
+    {
+      "a": "BB",
+      "b": "JM",
+      "works": 2
+    },
+    {
+      "a": "BB",
+      "b": "TT",
+      "works": 2
+    },
+    {
+      "a": "BS",
+      "b": "US",
+      "works": 2
+    },
+    {
+      "a": "CA",
+      "b": "GL",
+      "works": 2
+    },
+    {
+      "a": "CR",
+      "b": "MX",
+      "works": 2
+    },
+    {
+      "a": "CR",
+      "b": "SV",
+      "works": 2
+    },
+    {
+      "a": "GP",
+      "b": "US",
+      "works": 2
+    },
+    {
+      "a": "HN",
+      "b": "SV",
+      "works": 2
+    },
+    {
+      "a": "JM",
+      "b": "TT",
+      "works": 2
+    },
+    {
+      "a": "KN",
+      "b": "US",
+      "works": 2
+    },
+    {
+      "a": "MX",
+      "b": "PA",
+      "works": 2
+    },
+    {
+      "a": "MX",
+      "b": "PR",
+      "works": 2
+    },
+    {
+      "a": "NI",
+      "b": "US",
+      "works": 2
+    },
+    {
+      "a": "AG",
+      "b": "LC",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "BS",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "CR",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "DO",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "GT",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "KN",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "PA",
+      "works": 1
+    },
+    {
+      "a": "BB",
+      "b": "PR",
+      "works": 1
+    },
+    {
+      "a": "BM",
+      "b": "US",
+      "works": 1
+    },
+    {
+      "a": "BS",
+      "b": "CA",
+      "works": 1
+    },
+    {
+      "a": "BS",
+      "b": "GT",
+      "works": 1
+    },
+    {
+      "a": "BS",
+      "b": "KN",
+      "works": 1
+    },
+    {
+      "a": "BS",
+      "b": "MX",
+      "works": 1
+    },
+    {
+      "a": "BS",
+      "b": "TT",
+      "works": 1
+    },
+    {
+      "a": "BZ",
+      "b": "JM",
+      "works": 1
+    },
+    {
+      "a": "CA",
+      "b": "CR",
+      "works": 1
+    },
+    {
+      "a": "CA",
+      "b": "GP",
+      "works": 1
+    },
+    {
+      "a": "CA",
+      "b": "PA",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "DO",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "GP",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "GT",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "NI",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "PA",
+      "works": 1
+    },
+    {
+      "a": "CR",
+      "b": "TT",
+      "works": 1
+    },
+    {
+      "a": "CU",
+      "b": "PA",
+      "works": 1
+    },
+    {
+      "a": "CU",
+      "b": "US",
+      "works": 1
+    },
+    {
+      "a": "CW",
+      "b": "US",
+      "works": 1
+    },
+    {
+      "a": "DO",
+      "b": "GP",
+      "works": 1
+    },
+    {
+      "a": "DO",
+      "b": "PA",
+      "works": 1
+    },
+    {
+      "a": "DO",
+      "b": "TT",
+      "works": 1
+    }
+  ],
+  "added_by_day": {}
+}

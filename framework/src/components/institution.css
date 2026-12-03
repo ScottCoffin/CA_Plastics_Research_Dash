@@ -258,6 +258,12 @@
 #institution-root .inst-table-scroll,
 #institution-root .ev-table-scroll { max-width: 100%; overflow-x: auto; }
 
+#institution-root .inst-table-scroll {
+  width: 100%;
+  max-width: none;
+  overflow-x: auto;
+}
+
 #institution-root .ev-table-scroll {
   display: block;
   width: 100%;
@@ -297,6 +303,7 @@
 
 #institution-root .inst-table {
   width: 100%;
+  max-width: none;
   min-width: 48rem;
   border-collapse: collapse;
   color: var(--pv-ink);
@@ -307,8 +314,12 @@
 #institution-root .inst-table thead { border-top: 1px solid var(--pv-ink); }
 #institution-root .inst-table th,
 #institution-root .inst-table td { padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--pv-line); text-align: left; vertical-align: top; }
-#institution-root .inst-table thead th { color: var(--pv-ink-2); font: 400 0.65rem / 1.4 var(--pv-mono); text-transform: uppercase; }
-#institution-root .inst-table .num { color: var(--pv-ink); font: 400 0.72rem var(--pv-mono); text-align: right; }
+#institution-root .inst-table thead th { color: var(--pv-ink-2); font: 400 0.65rem / 1.4 var(--pv-mono); text-transform: uppercase; white-space: nowrap; }
+#institution-root .inst-table th:first-child,
+#institution-root .inst-table td:first-child { min-width: 14ch; }
+#institution-root .inst-table th:last-child,
+#institution-root .inst-table td:last-child { width: 100%; }
+#institution-root .inst-table .num { color: var(--pv-ink); font: 400 0.72rem var(--pv-mono); text-align: right; white-space: nowrap; }
 #institution-root .inst-table .topic-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
 #institution-root .inst-list { margin: 0.4rem 0; padding-left: 1.35rem; }
 #institution-root .inst-list li { padding: 0.4rem 0; }

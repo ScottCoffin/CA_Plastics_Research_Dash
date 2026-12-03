@@ -1,0 +1,1271 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "africa",
+  "name": "Africa",
+  "iso": "AA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 5435,
+    "first_year": 1974,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1392
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0
+    },
+    {
+      "year": 1971,
+      "count": 0
+    },
+    {
+      "year": 1972,
+      "count": 0
+    },
+    {
+      "year": 1973,
+      "count": 0
+    },
+    {
+      "year": 1974,
+      "count": 1
+    },
+    {
+      "year": 1975,
+      "count": 0
+    },
+    {
+      "year": 1976,
+      "count": 0
+    },
+    {
+      "year": 1977,
+      "count": 0
+    },
+    {
+      "year": 1978,
+      "count": 0
+    },
+    {
+      "year": 1979,
+      "count": 0
+    },
+    {
+      "year": 1980,
+      "count": 0
+    },
+    {
+      "year": 1981,
+      "count": 0
+    },
+    {
+      "year": 1982,
+      "count": 0
+    },
+    {
+      "year": 1983,
+      "count": 1
+    },
+    {
+      "year": 1984,
+      "count": 0
+    },
+    {
+      "year": 1985,
+      "count": 1
+    },
+    {
+      "year": 1986,
+      "count": 2
+    },
+    {
+      "year": 1987,
+      "count": 4
+    },
+    {
+      "year": 1988,
+      "count": 5
+    },
+    {
+      "year": 1989,
+      "count": 0
+    },
+    {
+      "year": 1990,
+      "count": 1
+    },
+    {
+      "year": 1991,
+      "count": 1
+    },
+    {
+      "year": 1992,
+      "count": 1
+    },
+    {
+      "year": 1993,
+      "count": 2
+    },
+    {
+      "year": 1994,
+      "count": 1
+    },
+    {
+      "year": 1995,
+      "count": 3
+    },
+    {
+      "year": 1996,
+      "count": 1
+    },
+    {
+      "year": 1997,
+      "count": 2
+    },
+    {
+      "year": 1998,
+      "count": 0
+    },
+    {
+      "year": 1999,
+      "count": 8
+    },
+    {
+      "year": 2000,
+      "count": 2
+    },
+    {
+      "year": 2001,
+      "count": 3
+    },
+    {
+      "year": 2002,
+      "count": 3
+    },
+    {
+      "year": 2003,
+      "count": 2
+    },
+    {
+      "year": 2004,
+      "count": 9
+    },
+    {
+      "year": 2005,
+      "count": 5
+    },
+    {
+      "year": 2006,
+      "count": 5
+    },
+    {
+      "year": 2007,
+      "count": 7
+    },
+    {
+      "year": 2008,
+      "count": 14
+    },
+    {
+      "year": 2009,
+      "count": 8
+    },
+    {
+      "year": 2010,
+      "count": 6
+    },
+    {
+      "year": 2011,
+      "count": 14
+    },
+    {
+      "year": 2012,
+      "count": 17
+    },
+    {
+      "year": 2013,
+      "count": 24
+    },
+    {
+      "year": 2014,
+      "count": 27
+    },
+    {
+      "year": 2015,
+      "count": 39
+    },
+    {
+      "year": 2016,
+      "count": 50
+    },
+    {
+      "year": 2017,
+      "count": 62
+    },
+    {
+      "year": 2018,
+      "count": 74
+    },
+    {
+      "year": 2019,
+      "count": 133
+    },
+    {
+      "year": 2020,
+      "count": 266
+    },
+    {
+      "year": 2021,
+      "count": 374
+    },
+    {
+      "year": 2022,
+      "count": 480
+    },
+    {
+      "year": 2023,
+      "count": 615
+    },
+    {
+      "year": 2024,
+      "count": 887
+    },
+    {
+      "year": 2025,
+      "count": 1044
+    },
+    {
+      "year": 2026,
+      "count": 1231,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 2439
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 336
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 191
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 178
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 170
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 118
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 96
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 83
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 71
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 64
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I157614274",
+      "name": "University of Cape Town",
+      "ror": "https://ror.org/03p74gp79",
+      "type": "education",
+      "works": 167
+    },
+    {
+      "id": "I24027795",
+      "name": "University of Johannesburg",
+      "ror": "https://ror.org/04z6c2n17",
+      "type": "education",
+      "works": 159
+    },
+    {
+      "id": "I184834183",
+      "name": "Al-Azhar University",
+      "ror": "https://ror.org/05fnp1145",
+      "type": "education",
+      "works": 118
+    },
+    {
+      "id": "I21376657",
+      "name": "Tanta University",
+      "ror": "https://ror.org/016jp5b92",
+      "type": "education",
+      "works": 102
+    },
+    {
+      "id": "I95023434",
+      "name": "University of KwaZulu-Natal",
+      "ror": "https://ror.org/04qzfn040",
+      "type": "education",
+      "works": 96
+    },
+    {
+      "id": "I177181097",
+      "name": "Durban University of Technology",
+      "ror": "https://ror.org/0303y7a51",
+      "type": "education",
+      "works": 95
+    },
+    {
+      "id": "I91041137",
+      "name": "Assiut University",
+      "ror": "https://ror.org/01jaj8n65",
+      "type": "education",
+      "works": 91
+    },
+    {
+      "id": "I4210131959",
+      "name": "National Research Centre",
+      "ror": "https://ror.org/02n85j827",
+      "type": "facility",
+      "works": 90
+    },
+    {
+      "id": "I145487455",
+      "name": "Cairo University",
+      "ror": "https://ror.org/03q21mh05",
+      "type": "education",
+      "works": 87
+    },
+    {
+      "id": "I165390105",
+      "name": "University of South Africa",
+      "ror": "https://ror.org/048cwvf49",
+      "type": "education",
+      "works": 87
+    },
+    {
+      "id": "I26092322",
+      "name": "Stellenbosch University",
+      "ror": "https://ror.org/05bk57929",
+      "type": "education",
+      "works": 86
+    },
+    {
+      "id": "I84524832",
+      "name": "Alexandria University",
+      "ror": "https://ror.org/00mzz1w90",
+      "type": "education",
+      "works": 86
+    },
+    {
+      "id": "I181631907",
+      "name": "University of Ibadan",
+      "ror": "https://ror.org/03wx2rr30",
+      "type": "education",
+      "works": 85
+    },
+    {
+      "id": "I203238179",
+      "name": "Rhodes University",
+      "ror": "https://ror.org/016sewp10",
+      "type": "education",
+      "works": 83
+    },
+    {
+      "id": "I166928557",
+      "name": "University of Monastir",
+      "ror": "https://ror.org/00nhtcg76",
+      "type": "education",
+      "works": 79
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5023495526",
+      "name": "Peter G. Ryan",
+      "works": 77
+    },
+    {
+      "id": "A5003571565",
+      "name": "Mohamed Bannı",
+      "works": 52
+    },
+    {
+      "id": "A5087760800",
+      "name": "Alaa El‐Din H. Sayed",
+      "works": 44
+    },
+    {
+      "id": "A5008275794",
+      "name": "Mohamed Ben-Haddad",
+      "works": 38
+    },
+    {
+      "id": "A5091797422",
+      "name": "Tatenda Dalu",
+      "works": 37
+    },
+    {
+      "id": "A5050785303",
+      "name": "Bilal Mghili",
+      "works": 34
+    },
+    {
+      "id": "A5081279462",
+      "name": "Mohamed Rida Abelouah",
+      "works": 33
+    },
+    {
+      "id": "A5053665490",
+      "name": "Sameh Samir Ali",
+      "works": 31
+    },
+    {
+      "id": "A5057604581",
+      "name": "Amar Encadreur Tilmatine",
+      "works": 31
+    },
+    {
+      "id": "A5077379900",
+      "name": "Vonica Perold",
+      "works": 28
+    },
+    {
+      "id": "A5002676520",
+      "name": "Mohamed Alaraby",
+      "works": 25
+    },
+    {
+      "id": "A5070662330",
+      "name": "Aicha Ait Alla",
+      "works": 24
+    },
+    {
+      "id": "A5083295199",
+      "name": "Gerardo I. Zardi",
+      "works": 24
+    },
+    {
+      "id": "A5041267807",
+      "name": "Conrad A. J. Sparks",
+      "works": 23
+    },
+    {
+      "id": "A5050344661",
+      "name": "Laurent Seuront",
+      "works": 22
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 409
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 384
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 340
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 309
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 306
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 281
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 218
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 198
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 150
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 145
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Africa beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Africa.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Africa can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  },
+  "kind": "continent",
+  "parent": "world",
+  "countries": [
+    "AO",
+    "BF",
+    "BI",
+    "BJ",
+    "BW",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CV",
+    "DJ",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "GA",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "KE",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "ML",
+    "MR",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "RE",
+    "RW",
+    "SC",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SZ",
+    "TD",
+    "TG",
+    "TN",
+    "TZ",
+    "UG",
+    "YT",
+    "ZA",
+    "ZM",
+    "ZW"
+  ],
+  "recent_works": [
+    {
+      "id": "W7238261997",
+      "doi": "https://doi.org/10.1038/s41598-026-65376-w",
+      "title": "Effects of spectroscopically and thermochemically characterized dietary microplastics on growth, feeding behavior, and tissue histology of tilapia (Oreochromis niloticus)",
+      "date": "2026-11-23",
+      "source": null,
+      "first_author": "Imrana Amir",
+      "n_authors": 7,
+      "countries": [
+        "CD",
+        "PK"
+      ]
+    },
+    {
+      "id": "W7238872406",
+      "doi": "https://doi.org/10.5281/zenodo.24475285",
+      "title": "Performance Evaluation of Cementitious Interlocking Blocks Incorporating Recycled Mixed Plastic Waste as Partial Sand Replacement.",
+      "date": "2026-11-23",
+      "source": null,
+      "first_author": "Sylvester Augustine Eneje",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7237729776",
+      "doi": "https://doi.org/10.1016/j.bbrep.2026.102907",
+      "title": "Biochemical and biophysical determinants of microplastic–persistent organic pollutant interactions: from polymer partitioning to internal chemical dose",
+      "date": "2026-11-22",
+      "source": null,
+      "first_author": "Esther Ugo Alum",
+      "n_authors": 2,
+      "countries": [
+        "NG",
+        "UG"
+      ]
+    },
+    {
+      "id": "W7237347807",
+      "doi": "https://doi.org/10.1016/j.conbuildmat.2026.148955",
+      "title": "Durability performance and optimization of quicklime-soil-stabilized adobe bricks reinforced with recycled agricultural LDPE fibers using response surface methodology",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Abderrahmane Sahraoui",
+      "n_authors": 3,
+      "countries": [
+        "DZ"
+      ]
+    },
+    {
+      "id": "W7237357266",
+      "doi": "https://doi.org/10.1038/s41598-026-80766-w",
+      "title": "Identification and characterization of unique plastic degrading bacteria from the east Kolkata wetlands",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Arup Kumar Mitra",
+      "n_authors": 8,
+      "countries": [
+        "IN",
+        "NG",
+        "UG"
+      ]
+    },
+    {
+      "id": "W7237366224",
+      "doi": "https://doi.org/10.56919/usci.2655.016",
+      "title": "Spatial and Temporal Variation in Physicochemical Parameters and Microplastic Occurrence in an Urban Reach of Kaduna River, Northwestern Nigeria",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Solomon Bitrus",
+      "n_authors": 5,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7237078428",
+      "doi": "https://doi.org/10.3390/constrmater6060108",
+      "title": "A Critical Review of the Use of Modifiers in Improving the Fatigue Life of Flexible Pavements in Moisture-Prone Areas: Implications for Nigeria’s Niger Delta",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Thankgod Ode",
+      "n_authors": 4,
+      "countries": [
+        "GB",
+        "NG"
+      ]
+    },
+    {
+      "id": "W7237161238",
+      "doi": "https://doi.org/10.33003/fjs-2026-1024-6472",
+      "title": "Environmental Microbiology and Neuroscience: The Nexus",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Chinyere Augusta Ajuzieogu",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7236642224",
+      "doi": "https://doi.org/10.3389/fpubh.2026.2007938",
+      "title": "Integrating microplastic analysis, artificial intelligence, and governance in wastewater systems: a narrative review for LMICs",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Mike Onyewelehi Ojemaye",
+      "n_authors": 6,
+      "countries": [
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7236719307",
+      "doi": "https://doi.org/10.1016/j.heliyon.2026.e45754",
+      "title": "Valorization of waste plastics into useful gaseous fuels using fast pyrolysis process",
+      "date": "2026-11-19",
+      "source": null,
+      "first_author": "Ange Nzihou",
+      "n_authors": 9,
+      "countries": [
+        "FR",
+        "GH"
+      ]
+    },
+    {
+      "id": "W7234878495",
+      "doi": "https://doi.org/10.1016/j.envres.2026.126228",
+      "title": "From environment to biota: Distribution, characteristics, ecological risk of microplastics and the bioindicator potential of freshwater mussels in the Nile River",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Ali Ashry",
+      "n_authors": 2,
+      "countries": [
+        "EG",
+        "LT"
+      ]
+    },
+    {
+      "id": "W7235349325",
+      "doi": "https://doi.org/10.1007/698_2026_1302",
+      "title": "Freshwater Plastisphere: A Review on Microbial Community Composition, Functional Roles, Drivers, and Potential Implications",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Pule P. Mpopetsi",
+      "n_authors": 4,
+      "countries": [
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7235989887",
+      "doi": "https://doi.org/10.56201/rjpst.v7.no6.2024.pg9.21",
+      "title": "Assessing Concentrations of Microplastics as Emerging Environmental Pollutants, A Case Study of Otuoke River",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Isaac U. Isaac",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7236000107",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11129181/v1",
+      "title": "Blue-Green Acupuncture: Transforming Stormwater Ponds into Multifunctional Green Infrastructure in Cape Town",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Kathryn Ewing",
+      "n_authors": 3,
+      "countries": [
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7236032285",
+      "doi": "https://doi.org/10.1186/s11671-026-05151-y",
+      "title": "Macrofungi derived green nanoparticles for active and intelligent food packaging through biosynthesis mechanisms functional performance and industrial applications",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Neela  Kumar Satheesh",
+      "n_authors": 7,
+      "countries": [
+        "CN",
+        "ET",
+        "IN"
+      ]
+    },
+    {
+      "id": "W7236078314",
+      "doi": "https://doi.org/10.3390/cleantechnol8060189",
+      "title": "The Fate of Microplastics During Physicochemical and Biological Wastewater Treatment: A Critical Review of Pathways and Mechanisms",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Muhammad Shariq Vohra",
+      "n_authors": 3,
+      "countries": [
+        "SA",
+        "TZ"
+      ]
+    },
+    {
+      "id": "W7236128142",
+      "doi": "https://doi.org/10.58216/kjri.v16i3.843",
+      "title": "Community Perceptions, Pollution Pathways, and Governance Factors Influencing Microplastic Pollution Management in Lake Naivasha Basin, Kenya",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Rose Nyakemiso Sagwe",
+      "n_authors": 3,
+      "countries": [
+        "KE"
+      ]
+    },
+    {
+      "id": "W7234277539",
+      "doi": "https://doi.org/10.1007/s10532-026-10408-5",
+      "title": "Microplastic-degrading enzymes: polymer-specific evidence, molecular mechanisms, multi-omics discovery and biodegradation validation",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Timoth Mkilima",
+      "n_authors": 1,
+      "countries": [
+        "TZ"
+      ]
+    },
+    {
+      "id": "W7234731065",
+      "doi": "https://doi.org/10.1016/j.ces.2026.125605",
+      "title": "From fabrication to application: A decision-guided framework for microreactor design in complex wastewater treatment-A comprehensive review",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Mouslim Messali",
+      "n_authors": 8,
+      "countries": [
+        "CO",
+        "MA",
+        "SA"
+      ]
+    },
+    {
+      "id": "W7235394942",
+      "doi": "https://doi.org/10.56201/rjpst.vol.9.no10.2026.pg1.20",
+      "title": "Microplastics in Sachet Drinking Water in Lagos, Nigeria: Occurrence, Packaging-Related Release Mechanism, and Implications for Human Exposure",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Chinedu Franklin Elechi",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7235595499",
+      "doi": "https://doi.org/10.33003/fjs-2026-1024-6554",
+      "title": "Characterization of Plastic-Associated Microplastics in Cooked Foods using FTIR Spectroscopy and Scanning Electron Microscopy",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Amina Ibrahim Malumfashi",
+      "n_authors": 5,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7234163591",
+      "doi": "https://doi.org/10.1007/s43621-026-04956-2",
+      "title": "Artificial intelligence for marine pollution monitoring and control",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Ahmed El-Zeiny",
+      "n_authors": 2,
+      "countries": [
+        "EG"
+      ]
+    },
+    {
+      "id": "W7233584867",
+      "doi": "https://doi.org/10.53982/ajerd.2026.0903.23-j",
+      "title": "Synthesis and Characterization of Bioplastic from Potato Peels Starch and Watermelon Rinds",
+      "date": "2026-11-15",
+      "source": null,
+      "first_author": "Ogirima Olawole Olanipekun",
+      "n_authors": 4,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7224280212",
+      "doi": "https://doi.org/10.1080/15376516.2026.2755752",
+      "title": "Nanoplastics as hepatic toxicant vectors: interactions with environmental chemicals, organelle dysfunction, and regulated cell death",
+      "date": "2026-11-14",
+      "source": null,
+      "first_author": "Ahmed M. Hjazi",
+      "n_authors": 10,
+      "countries": [
+        "EG",
+        "IN",
+        "IQ",
+        "JO",
+        "SA",
+        "UZ"
+      ]
+    },
+    {
+      "id": "W7230749292",
+      "doi": "https://doi.org/10.9734/ajrn/2026/v9i1134",
+      "title": "Evaluation of the Nephrotoxic and Oxidative Stress Effects of Polyethylene Terephthalate 1 Microplastics and Cornstarch-Based Bioplastics in Albino Rats",
+      "date": "2026-11-14",
+      "source": null,
+      "first_author": "Ibioku Elekima",
+      "n_authors": 3,
+      "countries": [
+        "NG"
+      ]
+    }
+  ],
+  "country_links": [
+    {
+      "a": "NG",
+      "b": "ZA",
+      "works": 87
+    },
+    {
+      "a": "KE",
+      "b": "ZA",
+      "works": 25
+    },
+    {
+      "a": "MA",
+      "b": "TN",
+      "works": 24
+    },
+    {
+      "a": "GH",
+      "b": "NG",
+      "works": 23
+    },
+    {
+      "a": "NG",
+      "b": "UG",
+      "works": 23
+    },
+    {
+      "a": "ZA",
+      "b": "ZW",
+      "works": 23
+    },
+    {
+      "a": "BW",
+      "b": "ZA",
+      "works": 18
+    },
+    {
+      "a": "UG",
+      "b": "ZA",
+      "works": 15
+    },
+    {
+      "a": "GH",
+      "b": "ZA",
+      "works": 13
+    },
+    {
+      "a": "DZ",
+      "b": "TN",
+      "works": 11
+    },
+    {
+      "a": "KE",
+      "b": "NG",
+      "works": 11
+    },
+    {
+      "a": "EG",
+      "b": "NG",
+      "works": 10
+    },
+    {
+      "a": "NG",
+      "b": "RW",
+      "works": 10
+    },
+    {
+      "a": "KE",
+      "b": "UG",
+      "works": 9
+    },
+    {
+      "a": "MW",
+      "b": "ZA",
+      "works": 9
+    },
+    {
+      "a": "EG",
+      "b": "LY",
+      "works": 8
+    },
+    {
+      "a": "ET",
+      "b": "KE",
+      "works": 8
+    },
+    {
+      "a": "GH",
+      "b": "KE",
+      "works": 8
+    },
+    {
+      "a": "TZ",
+      "b": "ZA",
+      "works": 8
+    },
+    {
+      "a": "MW",
+      "b": "ZW",
+      "works": 7
+    },
+    {
+      "a": "BJ",
+      "b": "NG",
+      "works": 6
+    },
+    {
+      "a": "EG",
+      "b": "ZA",
+      "works": 6
+    },
+    {
+      "a": "KE",
+      "b": "TZ",
+      "works": 6
+    },
+    {
+      "a": "NG",
+      "b": "ZW",
+      "works": 6
+    },
+    {
+      "a": "RW",
+      "b": "UG",
+      "works": 6
+    },
+    {
+      "a": "BW",
+      "b": "NG",
+      "works": 5
+    },
+    {
+      "a": "CD",
+      "b": "NG",
+      "works": 5
+    },
+    {
+      "a": "EG",
+      "b": "MA",
+      "works": 5
+    },
+    {
+      "a": "EG",
+      "b": "TN",
+      "works": 5
+    },
+    {
+      "a": "KE",
+      "b": "MW",
+      "works": 5
+    },
+    {
+      "a": "MA",
+      "b": "ZA",
+      "works": 5
+    },
+    {
+      "a": "NA",
+      "b": "ZA",
+      "works": 5
+    },
+    {
+      "a": "BJ",
+      "b": "EG",
+      "works": 4
+    },
+    {
+      "a": "BJ",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "CD",
+      "b": "TG",
+      "works": 4
+    },
+    {
+      "a": "CD",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "ET",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "KE",
+      "b": "RW",
+      "works": 4
+    },
+    {
+      "a": "KE",
+      "b": "TG",
+      "works": 4
+    },
+    {
+      "a": "KE",
+      "b": "ZW",
+      "works": 4
+    },
+    {
+      "a": "LY",
+      "b": "TN",
+      "works": 4
+    },
+    {
+      "a": "MU",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "MW",
+      "b": "NG",
+      "works": 4
+    },
+    {
+      "a": "MW",
+      "b": "RW",
+      "works": 4
+    },
+    {
+      "a": "MW",
+      "b": "UG",
+      "works": 4
+    },
+    {
+      "a": "NG",
+      "b": "TZ",
+      "works": 4
+    },
+    {
+      "a": "RW",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "RW",
+      "b": "ZW",
+      "works": 4
+    },
+    {
+      "a": "SZ",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "TG",
+      "b": "ZA",
+      "works": 4
+    },
+    {
+      "a": "UG",
+      "b": "ZW",
+      "works": 4
+    },
+    {
+      "a": "ZA",
+      "b": "ZM",
+      "works": 4
+    },
+    {
+      "a": "BF",
+      "b": "BJ",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "BW",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "CD",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "GM",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "KE",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "MW",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "RW",
+      "works": 3
+    },
+    {
+      "a": "BJ",
+      "b": "SZ",
+      "works": 3
+    }
+  ],
+  "added_by_day": {}
+}

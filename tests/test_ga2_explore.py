@@ -144,9 +144,12 @@ def test_module_fetches_explore_json_through_site_root_and_exports_mount():
     assert "document.body" not in js
 
 
-def test_preview_copy_is_honest_about_what_arrives_later():
+def test_live_scope_copy_does_not_claim_profiles_arrive_later():
     js = MODULE.read_text(encoding="utf-8")
-    assert "arrive with the global build" in js
+    assert "arrive with the global build" not in js
+    assert "This preview carries full profiles" not in js
+    assert "global build keeps only institutions" not in js
+    assert "the global build adds a relevance check" not in js
     assert "Illustrative counts" in js
 
 
@@ -360,8 +363,11 @@ def test_network_tab_loads_the_graph_viewer_lazily_under_the_gv_namespace():
     assert 'parseGraphHash(location.hash, GRAPH_PREFIX).graph ?? "institutions"' in js
     assert '["authors", "institutions", "works"]' in js
     # Only the world scope mounts the viewer; country and continent scopes keep the country network.
-    assert 'if (scope.kind !== "world") return countryNetworkPanel(el);' in js
-    assert "function countryNetworkPanel(el)" in js
+    assert (
+        'if (scope.kind !== "world") return countryNetworkPanel(el, '
+        'scope.kind === "cont" ? sampleForScope() : null);' in js
+    )
+    assert "function countryNetworkPanel(el, aggregate = null)" in js
 
 
 def test_network_download_links_point_at_the_exports_manifest_files():

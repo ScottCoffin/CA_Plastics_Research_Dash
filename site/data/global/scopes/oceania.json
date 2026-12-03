@@ -1,0 +1,1002 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "oceania",
+  "name": "Oceania",
+  "iso": "AA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 3939,
+    "first_year": 1963,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1636
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0
+    },
+    {
+      "year": 1971,
+      "count": 1
+    },
+    {
+      "year": 1972,
+      "count": 0
+    },
+    {
+      "year": 1973,
+      "count": 1
+    },
+    {
+      "year": 1974,
+      "count": 0
+    },
+    {
+      "year": 1975,
+      "count": 0
+    },
+    {
+      "year": 1976,
+      "count": 0
+    },
+    {
+      "year": 1977,
+      "count": 0
+    },
+    {
+      "year": 1978,
+      "count": 1
+    },
+    {
+      "year": 1979,
+      "count": 0
+    },
+    {
+      "year": 1980,
+      "count": 1
+    },
+    {
+      "year": 1981,
+      "count": 1
+    },
+    {
+      "year": 1982,
+      "count": 1
+    },
+    {
+      "year": 1983,
+      "count": 1
+    },
+    {
+      "year": 1984,
+      "count": 0
+    },
+    {
+      "year": 1985,
+      "count": 2
+    },
+    {
+      "year": 1986,
+      "count": 0
+    },
+    {
+      "year": 1987,
+      "count": 0
+    },
+    {
+      "year": 1988,
+      "count": 1
+    },
+    {
+      "year": 1989,
+      "count": 3
+    },
+    {
+      "year": 1990,
+      "count": 0
+    },
+    {
+      "year": 1991,
+      "count": 5
+    },
+    {
+      "year": 1992,
+      "count": 2
+    },
+    {
+      "year": 1993,
+      "count": 2
+    },
+    {
+      "year": 1994,
+      "count": 1
+    },
+    {
+      "year": 1995,
+      "count": 2
+    },
+    {
+      "year": 1996,
+      "count": 4
+    },
+    {
+      "year": 1997,
+      "count": 3
+    },
+    {
+      "year": 1998,
+      "count": 7
+    },
+    {
+      "year": 1999,
+      "count": 4
+    },
+    {
+      "year": 2000,
+      "count": 7
+    },
+    {
+      "year": 2001,
+      "count": 5
+    },
+    {
+      "year": 2002,
+      "count": 5
+    },
+    {
+      "year": 2003,
+      "count": 7
+    },
+    {
+      "year": 2004,
+      "count": 5
+    },
+    {
+      "year": 2005,
+      "count": 7
+    },
+    {
+      "year": 2006,
+      "count": 8
+    },
+    {
+      "year": 2007,
+      "count": 11
+    },
+    {
+      "year": 2008,
+      "count": 17
+    },
+    {
+      "year": 2009,
+      "count": 18
+    },
+    {
+      "year": 2010,
+      "count": 20
+    },
+    {
+      "year": 2011,
+      "count": 18
+    },
+    {
+      "year": 2012,
+      "count": 25
+    },
+    {
+      "year": 2013,
+      "count": 26
+    },
+    {
+      "year": 2014,
+      "count": 46
+    },
+    {
+      "year": 2015,
+      "count": 41
+    },
+    {
+      "year": 2016,
+      "count": 67
+    },
+    {
+      "year": 2017,
+      "count": 78
+    },
+    {
+      "year": 2018,
+      "count": 103
+    },
+    {
+      "year": 2019,
+      "count": 159
+    },
+    {
+      "year": 2020,
+      "count": 254
+    },
+    {
+      "year": 2021,
+      "count": 346
+    },
+    {
+      "year": 2022,
+      "count": 429
+    },
+    {
+      "year": 2023,
+      "count": 411
+    },
+    {
+      "year": 2024,
+      "count": 510
+    },
+    {
+      "year": 2025,
+      "count": 618
+    },
+    {
+      "year": 2026,
+      "count": 653,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 2123
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 135
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 69
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 59
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 48
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 44
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 42
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 42
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 41
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 39
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I165143802",
+      "name": "The University of Queensland",
+      "ror": "https://ror.org/00rqy9422",
+      "type": "education",
+      "works": 351
+    },
+    {
+      "id": "I82951845",
+      "name": "RMIT University",
+      "ror": "https://ror.org/04ttjf776",
+      "type": "education",
+      "works": 307
+    },
+    {
+      "id": "I129801699",
+      "name": "University of Tasmania",
+      "ror": "https://ror.org/01nfmeh72",
+      "type": "education",
+      "works": 228
+    },
+    {
+      "id": "I31746571",
+      "name": "UNSW Sydney",
+      "ror": "https://ror.org/03r8z3t63",
+      "type": "education",
+      "works": 222
+    },
+    {
+      "id": "I177877127",
+      "name": "The University of Western Australia",
+      "ror": "https://ror.org/047272k79",
+      "type": "education",
+      "works": 196
+    },
+    {
+      "id": "I78757542",
+      "name": "University of Newcastle Australia",
+      "ror": "https://ror.org/00eae9z71",
+      "type": "education",
+      "works": 194
+    },
+    {
+      "id": "I114017466",
+      "name": "University of Technology Sydney",
+      "ror": "https://ror.org/03f0f6041",
+      "type": "education",
+      "works": 191
+    },
+    {
+      "id": "I1292875679",
+      "name": "Commonwealth Scientific and Industrial Research Organisation",
+      "ror": "https://ror.org/03qn8fb07",
+      "type": "government",
+      "works": 188
+    },
+    {
+      "id": "I154130895",
+      "name": "University of Auckland",
+      "ror": "https://ror.org/03b94tp07",
+      "type": "education",
+      "works": 181
+    },
+    {
+      "id": "I11701301",
+      "name": "Griffith University",
+      "ror": "https://ror.org/02sc3r913",
+      "type": "education",
+      "works": 177
+    },
+    {
+      "id": "I149704539",
+      "name": "Deakin University",
+      "ror": "https://ror.org/02czsnj07",
+      "type": "education",
+      "works": 166
+    },
+    {
+      "id": "I56590836",
+      "name": "Monash University",
+      "ror": "https://ror.org/02bfwt286",
+      "type": "education",
+      "works": 153
+    },
+    {
+      "id": "I165779595",
+      "name": "The University of Melbourne",
+      "ror": "https://ror.org/01ej9dk98",
+      "type": "education",
+      "works": 152
+    },
+    {
+      "id": "I5681781",
+      "name": "The University of Adelaide",
+      "ror": "https://ror.org/00892tw58",
+      "type": "education",
+      "works": 141
+    },
+    {
+      "id": "I129604602",
+      "name": "The University of Sydney",
+      "ror": "https://ror.org/0384j8v12",
+      "type": "education",
+      "works": 138
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5025064301",
+      "name": "Britta Denise Hardesty",
+      "works": 95
+    },
+    {
+      "id": "A5024655565",
+      "name": "Chris Wilcox",
+      "works": 66
+    },
+    {
+      "id": "A5041198532",
+      "name": "Jennifer L. Lavers",
+      "works": 66
+    },
+    {
+      "id": "A5056640675",
+      "name": "Bing‐Jie Ni",
+      "works": 65
+    },
+    {
+      "id": "A5020019418",
+      "name": "Kevin Victor Thomas",
+      "works": 64
+    },
+    {
+      "id": "A5033174291",
+      "name": "Cheng Fang",
+      "works": 57
+    },
+    {
+      "id": "A5076180727",
+      "name": "Elvis D. Okoffo",
+      "works": 54
+    },
+    {
+      "id": "A5002248149",
+      "name": "Ravi Naidu",
+      "works": 45
+    },
+    {
+      "id": "A5006316137",
+      "name": "Cassandra Rauert",
+      "works": 44
+    },
+    {
+      "id": "A5007065483",
+      "name": "Nanthi Sirangie Bolan",
+      "works": 43
+    },
+    {
+      "id": "A5080107448",
+      "name": "Palanisami Thavamani",
+      "works": 41
+    },
+    {
+      "id": "A5023244478",
+      "name": "Biplob Kumar Pramanik",
+      "works": 39
+    },
+    {
+      "id": "A5074992112",
+      "name": "Frédéric D.L. Leusch",
+      "works": 37
+    },
+    {
+      "id": "A5100323635",
+      "name": "Wei Wei",
+      "works": 36
+    },
+    {
+      "id": "A5045274651",
+      "name": "Tanveer M. Adyel",
+      "works": 35
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 709
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 419
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 402
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 218
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 183
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 143
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 138
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 136
+    },
+    {
+      "iso": "BD",
+      "name": "Bangladesh",
+      "works": 113
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 101
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Oceania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Oceania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Oceania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Oceania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Oceania beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Oceania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Oceania can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  },
+  "kind": "continent",
+  "parent": "world",
+  "countries": [
+    "AU",
+    "FJ",
+    "FM",
+    "GU",
+    "NC",
+    "NZ",
+    "PF",
+    "PG",
+    "PW",
+    "VU",
+    "WS"
+  ],
+  "recent_works": [
+    {
+      "id": "W7165414150",
+      "doi": "https://doi.org/10.1016/j.eja.2026.128427",
+      "title": "Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Yuan Li",
+      "n_authors": 9,
+      "countries": [
+        "AU",
+        "CA",
+        "CN",
+        "FI",
+        "US"
+      ]
+    },
+    {
+      "id": "W7237345287",
+      "doi": "https://doi.org/10.1007/s11356-026-38417-0",
+      "title": "From cryogenic ball milling to aqueous dispersion: preparation of fragment-like polyethylene and polystyrene microplastic test materials",
+      "date": "2026-11-21",
+      "source": null,
+      "first_author": "Adnan Irshad",
+      "n_authors": 4,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7237146891",
+      "doi": "https://doi.org/10.1007/s42452-026-09773-w",
+      "title": "Microplastic removal using upcycled magnetic biochar with experimental data-driven modelling and interpretable machine learning algorithms",
+      "date": "2026-11-20",
+      "source": null,
+      "first_author": "Mallavarapu Megharaj",
+      "n_authors": 4,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7236200813",
+      "doi": "https://doi.org/10.3390/toxics14111016",
+      "title": "Microplastics and Nanoplastics in Bone Homeostasis: Cellular Effects and Mechanistic Evidence",
+      "date": "2026-11-18",
+      "source": null,
+      "first_author": "Weidong Mu",
+      "n_authors": 4,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7234881729",
+      "doi": "https://doi.org/10.25919/gg5y-h377",
+      "title": "SS2011_T03 Southern Seaboard Bathymetry 10m - 210m Multi-resolution AusSeabed products",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Francisco Navidad",
+      "n_authors": 7,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7235425683",
+      "doi": "https://doi.org/10.3389/fbuil.2026.1978455",
+      "title": "Toward sustainable gypsum-based building materials: combined effects of expanded clay and polypropylene fiber reinforcement",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Hasan Mostafaei",
+      "n_authors": 5,
+      "countries": [
+        "AU",
+        "BR",
+        "ES",
+        "PT"
+      ]
+    },
+    {
+      "id": "W7235684343",
+      "doi": "https://doi.org/10.25919/cwm8-8137",
+      "title": "SS2012_T06 Eastern Indian Ocean and Timor Sea Bathymetry 10m - 210m Multi-resolution AusSeabed products",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Chris Wilcox",
+      "n_authors": 8,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7235805535",
+      "doi": "https://doi.org/10.1038/s41467-026-79689-x",
+      "title": "Upcycling of polyolefin and polyester mixtures via a single-atom alloy",
+      "date": "2026-11-17",
+      "source": null,
+      "first_author": "Dongchen Qi",
+      "n_authors": 14,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7234144579",
+      "doi": "https://doi.org/10.1002/ange.8288860",
+      "title": "Mechanocatalytic Upcycling of Diverse Plastic Wastes via an Fe/SiO 2 Catalyst",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Yan Luo",
+      "n_authors": 11,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7234463987",
+      "doi": "https://doi.org/10.1002/anie.8288860",
+      "title": "Mechanocatalytic Upcycling of Diverse Plastic Wastes via an Fe/SiO 2 Catalyst",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Yalin Lu",
+      "n_authors": 11,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7234465825",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11519635/v1",
+      "title": "Ecologically safe microplastic removal from saline water via temperature and buoyancy separation",
+      "date": "2026-11-16",
+      "source": null,
+      "first_author": "Mehdi Vahabzadeh Bozorg",
+      "n_authors": 2,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7226040157",
+      "doi": "https://doi.org/10.1016/j.cej.2026.184257",
+      "title": "Redirecting persulfate-based advanced oxidation from mineralization to oxidative polymerization: Mechanisms, products, and resource recovery for sustainable water treatment",
+      "date": "2026-11-14",
+      "source": null,
+      "first_author": "Pengwei Huo",
+      "n_authors": 9,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7226023589",
+      "doi": "https://doi.org/10.1002/kot2.70067",
+      "title": "Sustainable Production and Consumption of Single‐Use Plastic Packaging in Aotearoa New Zealand: Expert Interpretations and Major Supermarket Representations",
+      "date": "2026-11-13",
+      "source": null,
+      "first_author": "Samantha Gardyne",
+      "n_authors": 4,
+      "countries": [
+        "NZ"
+      ]
+    },
+    {
+      "id": "W7226030026",
+      "doi": "https://doi.org/10.1177/0734242x261499523",
+      "title": "Dental solid waste management and associated environmental impacts in Australia: A mini-review",
+      "date": "2026-11-13",
+      "source": null,
+      "first_author": "Prabhakar Veginadu",
+      "n_authors": 6,
+      "countries": [
+        "AU"
+      ]
+    },
+    {
+      "id": "W7155063942",
+      "doi": "https://doi.org/10.1016/j.polymdegradstab.2026.112593",
+      "title": "Unveiling the role of Brønsted and Lewis active sites over HZSM-5 for polypropylene upcycling via ReaxFF MD and DFT simulations",
+      "date": "2026-11-12",
+      "source": null,
+      "first_author": "Ivan Miguel De Cachinho Cordeiro",
+      "n_authors": 6,
+      "countries": [
+        "AU",
+        "HK"
+      ]
+    },
+    {
+      "id": "W7225811684",
+      "doi": "https://doi.org/10.1007/978-3-032-42399-3_15",
+      "title": "Recycled Plastics as Modified Binders for Road Construction",
+      "date": "2026-11-12",
+      "source": null,
+      "first_author": "Sumesh Narayan",
+      "n_authors": 4,
+      "countries": [
+        "FJ"
+      ]
+    },
+    {
+      "id": "W7225885331",
+      "doi": "https://doi.org/10.1016/j.memsci.2026.126406",
+      "title": "Gravity-driven simultaneous removal of emulsified oil and nanoplastics by biomimetic superhydrophilic membranes",
+      "date": "2026-11-12",
+      "source": null,
+      "first_author": "Bart Van der Bruggen",
+      "n_authors": 12,
+      "countries": [
+        "AU",
+        "BE",
+        "CN",
+        "CZ",
+        "FI",
+        "GB",
+        "KR"
+      ]
+    },
+    {
+      "id": "W7225793579",
+      "doi": "https://doi.org/10.1186/s12989-026-00716-2",
+      "title": "Microplastics in whole blood and gastric tissues of adults with obesity: associations with serum metabolomic and gut metagenomic profiles",
+      "date": "2026-11-11",
+      "source": null,
+      "first_author": "Dong Peng",
+      "n_authors": 10,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7225709058",
+      "doi": "https://doi.org/10.3390/cleantechnol8060186",
+      "title": "The Biodegradability Paradox: Hidden Toxicological and Additive-Driven Risks of Mismanaged Bioplastics",
+      "date": "2026-11-10",
+      "source": null,
+      "first_author": "Akila Ravindran",
+      "n_authors": 8,
+      "countries": [
+        "AU",
+        "IN",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7225734323",
+      "doi": "https://doi.org/10.1016/j.ces.2026.125583",
+      "title": "Valorization of spent fluid catalytic cracking (FCC) catalyst into autoclaved aerated concrete (AAC): the role of PCE superplasticizers",
+      "date": "2026-11-10",
+      "source": null,
+      "first_author": "Binbin Qian",
+      "n_authors": 11,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7225634116",
+      "doi": "https://doi.org/10.3390/polym18212797",
+      "title": "Water Hyacinth Cellulose for Polymer Composites and Bioplastics: A Review of Extraction, Formulation and Applications",
+      "date": "2026-11-09",
+      "source": null,
+      "first_author": "Oluwaseyi Matthew Abioye",
+      "n_authors": 8,
+      "countries": [
+        "AU",
+        "NG",
+        "TH"
+      ]
+    },
+    {
+      "id": "W7225588618",
+      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120554",
+      "title": "Microplastic ingestion and polymer characterisation in commercial fish from a tropical coastal lagoon, Pulicat Lake, India and potential ecological risks",
+      "date": "2026-11-08",
+      "source": null,
+      "first_author": "Shambanagouda Rudragouda Marigoudar",
+      "n_authors": 8,
+      "countries": [
+        "AU",
+        "IN"
+      ]
+    },
+    {
+      "id": "W7225389975",
+      "doi": "https://doi.org/10.1016/j.envres.2026.126124",
+      "title": "Polymer-specific stimulation of sulfide and methane production by microplastics in sewer biofilm",
+      "date": "2026-11-07",
+      "source": null,
+      "first_author": "Haixiao Guo",
+      "n_authors": 12,
+      "countries": [
+        "AU",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7225461723",
+      "doi": "https://doi.org/10.1016/j.jenvman.2026.131319",
+      "title": "Maintenance matters: Insights from guidelines and practice on nature-based stormwater solutions",
+      "date": "2026-11-07",
+      "source": null,
+      "first_author": "Sophie Duchesne",
+      "n_authors": 14,
+      "countries": [
+        "AT",
+        "AU",
+        "CA",
+        "EE",
+        "FR",
+        "IT",
+        "NL",
+        "NO",
+        "SG"
+      ]
+    },
+    {
+      "id": "W7202392731",
+      "doi": "https://doi.org/10.1016/j.polymertesting.2026.109419",
+      "title": "Tritium as a complementary marker for verifying bio-based content in polymers",
+      "date": "2026-11-06",
+      "source": null,
+      "first_author": "Stefan Hill",
+      "n_authors": 7,
+      "countries": [
+        "NZ"
+      ]
+    }
+  ],
+  "country_links": [
+    {
+      "a": "AU",
+      "b": "NZ",
+      "works": 108
+    },
+    {
+      "a": "AU",
+      "b": "FJ",
+      "works": 5
+    },
+    {
+      "a": "AU",
+      "b": "NC",
+      "works": 5
+    },
+    {
+      "a": "AU",
+      "b": "PF",
+      "works": 3
+    },
+    {
+      "a": "FJ",
+      "b": "VU",
+      "works": 3
+    },
+    {
+      "a": "NC",
+      "b": "NZ",
+      "works": 2
+    },
+    {
+      "a": "NZ",
+      "b": "PF",
+      "works": 2
+    },
+    {
+      "a": "AU",
+      "b": "WS",
+      "works": 1
+    },
+    {
+      "a": "FJ",
+      "b": "NC",
+      "works": 1
+    },
+    {
+      "a": "FJ",
+      "b": "NZ",
+      "works": 1
+    },
+    {
+      "a": "GU",
+      "b": "NZ",
+      "works": 1
+    }
+  ],
+  "added_by_day": {}
+}

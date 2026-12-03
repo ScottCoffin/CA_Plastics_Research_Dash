@@ -27,6 +27,7 @@ PHASE_ORDER = (
     "countries",
     "region_pages",
     "regions",
+    "scope_overviews",
     "graphs",
     "works_graph",
     "graph_exports",
@@ -92,6 +93,7 @@ def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
         (py, "scripts/partition_global.py", "--check"),
         (py, "scripts/build_tier_b.py", "--check"),
         (py, "scripts/build_region_pages.py", "--check"),
+        (py, "scripts/build_scope_overviews.py", "--scope", "all", "--site", "--check"),
         (py, "scripts/build_global_graphs.py", "--check"),
         (py, "scripts/build_global_works_graph.py", "--check"),
         (py, "scripts/build_graph_exports.py", "--check"),
@@ -114,6 +116,11 @@ def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
             "region_pages", ((py, "scripts/build_region_pages.py"),), (Path("site/data"),)
         ),
         "regions": Phase("regions", region_batches, (Path("site/data"),)),
+        "scope_overviews": Phase(
+            "scope_overviews",
+            ((py, "scripts/build_scope_overviews.py", "--scope", "all", "--site"),),
+            (Path("site/data/global/scopes"),),
+        ),
         "graphs": Phase(
             "graphs", ((py, "scripts/build_global_graphs.py"),), (Path("site/data/global/graphs"),)
         ),

@@ -9,9 +9,12 @@ title: Somalia collaboration network
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-network"></use></svg> Explore</p>
 <h1>Somalia collaboration network</h1>
-<p class="atlas-page-head__lead">Each dot represents an author with at least one work in Somalia in the Plastiverse index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
+<p class="atlas-page-head__lead">Explore collaboration across authors or countries in the Plastiverse index for Somalia.</p>
 </header>
 </div>
+<div class="net-view-switch" role="group" aria-label="Choose network view"><span>Show:</span> <button type="button" class="seg" data-network-view="authors" aria-pressed="true">Authors</button> <button type="button" class="seg" data-network-view="countries" aria-pressed="false">Countries</button></div>
+<div id="authors-network-view">
+<p class="net-view-lede">Each dot represents an author with at least one work in Somalia in the Plastiverse index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
 <div class="rg-note-slot" data-region-note="network"></div>
 <p class="atlas-callout atlas-callout--info"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> <span><strong>Volume note.</strong> The network shows up to 400 Somalia authors with the most works. Counts show volume, not quality: a well-connected author is not necessarily a better researcher. Works are unscreened index hits, not yet checked for plastic relevance.</span></p>
 
@@ -107,13 +110,37 @@ title: Somalia collaboration network
 </details>
 </section>
 
+</div>
+<section id="countries-network-view" class="net-countries" aria-label="Country co-authorship network" hidden></section>
+
 ```js
 import {mountNetwork} from "../components/network.js";
+import {mountCountryNetwork} from "../components/region_country_network.js";
 import {initTooltips} from "../components/shared/tooltip.js";
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="network"]'));
 initTooltips(document);
 mountNetwork();
+const viewButtons = [...document.querySelectorAll("[data-network-view]")];
+const authorsView = document.querySelector("#authors-network-view");
+const countriesView = document.querySelector("#countries-network-view");
+let countriesMounted = false;
+function setNetworkView(view, updateHash = false) {
+  const countries = view === "countries";
+  authorsView.hidden = countries;
+  countriesView.hidden = !countries;
+  viewButtons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.networkView === (countries ? "countries" : "authors"))));
+  if (countries && !countriesMounted) { countriesMounted = true; mountCountryNetwork(countriesView); }
+  if (updateHash) {
+    const params = new URLSearchParams(location.hash.slice(1));
+    if (countries) params.set("graph", "countries"); else params.delete("graph");
+    const hash = params.size ? `#${params}` : "";
+    history.replaceState(null, "", `${location.pathname}${location.search}${hash}`);
+  }
+}
+viewButtons.forEach((button) => button.addEventListener("click", () => setNetworkView(button.dataset.networkView, true)));
+window.addEventListener("hashchange", () => setNetworkView(new URLSearchParams(location.hash.slice(1)).get("graph") === "countries" ? "countries" : "authors"));
+setNetworkView(new URLSearchParams(location.hash.slice(1)).get("graph") === "countries" ? "countries" : "authors");
 import {mountScopeShell} from "../components/scope_shell.js";
 mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

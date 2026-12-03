@@ -12,6 +12,7 @@ RUNTIME_CHECK = ROOT / "tests" / "framework_institution_runtime.mjs"
 COMPONENTS = ROOT / "framework" / "src" / "components"
 PAGE = ROOT / "framework" / "src" / "california" / "institution.md"
 CONFIG = ROOT / "framework" / "observablehq.config.js"
+INSTITUTION_CSS = COMPONENTS / "institution.css"
 INSTITUTIONS_JS = COMPONENTS / "institutions.js"
 DETAIL_JS = COMPONENTS / "institution.js"
 MODEL_JS = COMPONENTS / "institution_model.js"
@@ -42,6 +43,19 @@ def test_page_markup_and_mount() -> None:
     model = _read(MODEL_JS)
     assert "ev_table" not in model, "the model stays DOM-free"
     assert "document." not in model, "the model stays DOM-free"
+
+
+def test_lead_author_table_can_fill_and_scroll_its_content_column() -> None:
+    css = _read(INSTITUTION_CSS)
+    assert "#institution-root .inst-table-scroll {" in css
+    assert "#institution-root .inst-table {" in css
+    assert "  width: 100%;\n  max-width: none;\n  overflow-x: auto;" in css
+    assert "  width: 100%;\n  max-width: none;\n  min-width: 48rem;" in css
+    assert "#institution-root .inst-table thead th" in css
+    assert "white-space: nowrap;" in css
+    assert "#institution-root .inst-table td:first-child { min-width: 14ch; }" in css
+    assert "#institution-root .inst-table td:last-child { width: 100%; }" in css
+    assert "@media (max-width: 40rem)" in css
 
 
 def test_institution_links_point_at_the_detail_page() -> None:

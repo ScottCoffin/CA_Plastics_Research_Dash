@@ -19,7 +19,11 @@ EXPLORE = ROOT / "site" / "data" / "global" / "explore.json"
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scope", choices=[*SCOPE_NAMES, "all"], required=True)
-    parser.add_argument("--out", type=Path, required=True, help="output root directory")
+    output = parser.add_mutually_exclusive_group(required=True)
+    output.add_argument("--out", type=Path, help="write <out>/<slug>/region.json")
+    output.add_argument(
+        "--site", action="store_true", help="write site/data/global/scopes/<slug>.json"
+    )
     parser.add_argument("--partition-dir", type=Path, default=ROOT / "data/processed/global")
     parser.add_argument("--check", action="store_true", help="verify existing files are current")
     args = parser.parse_args(argv)
@@ -31,7 +35,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     selected = payloads if args.scope == "all" else {args.scope: payloads[args.scope]}
-    return write_scope_payloads(selected, args.out, check=args.check)
+    out_dir = ROOT / "site/data/global/scopes" if args.site else args.out
+    return write_scope_payloads(selected, out_dir, check=args.check, flat=args.site)
 
 
 if __name__ == "__main__":

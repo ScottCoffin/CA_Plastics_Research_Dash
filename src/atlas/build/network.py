@@ -11,6 +11,7 @@ this module cheap.
 
 from __future__ import annotations
 
+import hashlib
 import math
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping, Sequence
@@ -117,19 +118,41 @@ def forceatlas2_positions(
     import numpy as np  # networkx 3.6 (Python 3.11 lock) calls .copy() on each start position
 
     mass = {node: 1.0 + float(strength) for node, strength in graph.degree(weight="weight")}
-    raw = nx.forceatlas2_layout(
-        graph,
-        pos={node: np.asarray(point, dtype=float) for node, point in start.items()},
-        max_iter=iterations,
-        jitter_tolerance=1.0,
-        scaling_ratio=LAYOUT_SCALING_RATIO,
-        gravity=LAYOUT_GRAVITY,
-        strong_gravity=True,
-        linlog=False,
-        node_mass=mass,
-        weight="weight",
-    )
-    return _normalise({node: (float(xy[0]), float(xy[1])) for node, xy in raw.items()})
+
+    def run(points: Mapping[str, Any]) -> dict[str, tuple[float, float]]:
+        raw = nx.forceatlas2_layout(
+            graph,
+            pos={node: np.asarray(point, dtype=float) for node, point in points.items()},
+            max_iter=iterations,
+            jitter_tolerance=1.0,
+            scaling_ratio=LAYOUT_SCALING_RATIO,
+            gravity=LAYOUT_GRAVITY,
+            strong_gravity=True,
+            linlog=False,
+            node_mass=mass,
+            weight="weight",
+        )
+        return {node: (float(xy[0]), float(xy[1])) for node, xy in raw.items()}
+
+    try:
+        return _normalise(run(start))
+    except ValueError:
+        # Two nodes meeting at one point divide by zero inside ForceAtlas2. Retry once from a
+        # tiny deterministic per-node offset; layouts that already succeed are unchanged.
+        nudged = {
+            node: (
+                float(point[0]) + _offset(f"{node}:x"),
+                float(point[1]) + _offset(f"{node}:y"),
+            )
+            for node, point in start.items()
+        }
+        return _normalise(run(nudged))
+
+
+def _offset(key: str) -> float:
+    """A stable offset in [-1e-3, 1e-3) derived from ``key``."""
+    digest = hashlib.sha256(key.encode("utf-8")).digest()
+    return (int.from_bytes(digest[:4], "big") / 2**32 - 0.5) * 2e-3
 
 
 def _home_institution(row: Mapping[str, Any]) -> str | None:

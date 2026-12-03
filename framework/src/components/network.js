@@ -655,7 +655,12 @@ export async function mountNetwork() {
   // Controls are not rewritten here, so a half-typed year is never cleared mid-entry.
   function commit(next) {
     state = next;
-    window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${formatNetworkHash(state)}`);
+    const networkHash = formatNetworkHash(state);
+    const graph = new URLSearchParams(window.location.hash.slice(1)).get("graph");
+    const hash = graph === "countries"
+      ? `${networkHash}${networkHash ? "&" : "#"}graph=countries`
+      : networkHash;
+    window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
     render();
   }
 

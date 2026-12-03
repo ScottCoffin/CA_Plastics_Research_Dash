@@ -31,6 +31,22 @@ export function topTopics(entry, n = 3) {
   return (entry?.top_primary_topics || []).slice(0, n);
 }
 
+export function continentScopeSlug(name) {
+  return String(name).toLowerCase().replace(/\s+/g, "-");
+}
+export function continentSample(payload) {
+  if (!payload || payload.kind !== "continent" || !Array.isArray(payload.recent_works)) return null;
+  return {
+    authors: (payload.top_researchers || []).map((x) => ({key: x.id, name: x.name, count: x.works})),
+    institutions: (payload.top_institutions || []).map((x) => ({key: x.id, name: x.name, count: x.works})),
+    topics: (payload.top_topics || []).map((x) => ({key: x.id, name: x.name, count: x.count})),
+    years: (payload.works_by_year || []).map((x) => ({key: x.year, count: x.count})),
+    recent: payload.recent_works,
+    countries: payload.countries || [],
+    country_links: payload.country_links || [],
+  };
+}
+
 // The pure map helpers (projection, zoom, gestures, place search) live in world_map.js, which the ambassadors page
 // shares. They are re-exported here so the runtime tests keep importing them from explore.js.
 export {
@@ -94,7 +110,6 @@ export async function mountExplore(root) {
     return {name, list, works: list.reduce((s, c) => s + c.works, 0), week: list.reduce((s, c) => s + c.week, 0)};
   }).sort((a, b) => b.works - a.works);
   const contOf = (name) => CONTS.find((c) => c.name === name);
-  const PREVIEW = COUNTRIES.slice(0, 3).map((c) => c.iso);
   const NOW_Y = new Date().getFullYear();
   const years = Object.entries(D.trend_world).map(([y, n]) => [+y, n]).filter(([y]) => y <= NOW_Y);
   const lastYear = Math.max(...years.map((y) => y[0]));
@@ -114,6 +129,43 @@ export async function mountExplore(root) {
   const scopeName = (s = scope) => (s.kind === "world" ? "World" : s.kind === "cont" ? s.name : C[s.iso].name);
   const scopeWorks = (s = scope) => (s.kind === "world" ? totalWorld : s.kind === "cont" ? contOf(s.name).works : C[s.iso].works);
   const sampleOf = (s = scope) => (s.kind === "world" ? S.world : s.kind === "country" ? S[s.iso] : null);
+  const continentLoads = new Map();
+  const continentPayload = new Map();
+  function loadContinent(name) {
+    const slug = continentScopeSlug(name);
+    if (!continentLoads.has(slug)) {
+      const request = fetch(globalDataUrl(`scopes/${slug}.json`), {cache: "no-cache"})
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+        .then((p) => {
+          const adapted = continentSample(p);
+          if (!adapted) throw new Error("invalid continent scope payload");
+          continentPayload.set(slug, adapted);
+          return adapted;
+        })
+        .catch(() => { continentPayload.set(slug, null); return null; });
+      continentLoads.set(slug, request);
+    }
+    return continentLoads.get(slug);
+  }
+  function sampleForScope() {
+    if (scope.kind !== "cont") return sampleOf();
+    return continentPayload.get(continentScopeSlug(scope.name)) || null;
+  }
+  function continentLoadNotice(what) {
+    const slug = continentScopeSlug(scope.name);
+    if (!continentLoads.has(slug)) {
+      const name = scope.name;
+      const activeTab = tab;
+      loadContinent(name).then(() => {
+        if (root.isConnected && scope.kind === "cont" && scope.name === name && tab === activeTab) renderPanel();
+      });
+      return `<p class="lede">Loading ${esc(what.toLowerCase())} for ${esc(scope.name)}.</p>`;
+    }
+    if (continentPayload.get(slug) === null) {
+      return `<p class="lede">${esc(what)} for ${esc(scope.name)} could not load. Reload the page to try again.</p>`;
+    }
+    return `<p class="lede">Loading ${esc(what.toLowerCase())} for ${esc(scope.name)}.</p>`;
+  }
   // countries.json, fetched once when a country scope first needs it. undefined: not loaded yet; null: absent.
   let countryFile;
   let countryLoad = null;
@@ -557,12 +609,13 @@ export async function mountExplore(root) {
     return `<div class="box region-page-box"><h3>Region page</h3><p class="lede">Authors, institutions, evidence and network for this country.</p><p><a href="${regionPageUrl(region.slug)}">Open the ${name} region page ${ARROW}</a></p>${caLink}</div>`;
   }
   function previewNotice(what) {
+    if (scope.kind === "cont") return continentLoadNotice(what);
     if (scope.kind === "country") {
       const region = REGION_BY_ISO.get(scope.iso);
       if (region) return regionNotice(region);
       return `<div class="notice"><p>${what} for ${esc(scopeName())} are listed in the site's region pages menu.</p></div>`;
     }
-    return `<div class="notice"><p><b>${what} for ${esc(scopeName())} arrive with the global build.</b> This preview carries full profiles for three countries.</p><div class="row2">${PREVIEW.map((i) => `<button type="button" class="btn" data-go="${i}">${C[i].name}</button>`).join("")}</div></div>`;
+    return `<div class="notice"><p>${what} for ${esc(scopeName())} could not load. Reload the page to try again.</p></div>`;
   }
   function wireGo(el) { el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => go({kind: "country", iso: b.dataset.go}))); el.querySelectorAll("button.hb[data-iso]").forEach((b) => b.addEventListener("click", () => go({kind: "country", iso: b.dataset.iso}))); }
 
@@ -630,7 +683,7 @@ export async function mountExplore(root) {
     }
     const series = scope.kind === "country" && countryFile ? countrySeries(countryFile, scope.iso) : null;
     if (series) return countryTrend(el, series);
-    const s = sampleOf();
+    const s = sampleForScope();
     const data = scope.kind === "world" ? years : s?.years ? s.years.map((g) => [+g.key, g.count]).sort((a, b) => a[0] - b[0]) : null;
     if (!data) { el.innerHTML = `<h2>Works per year</h2><p class="lede">How fast research grows in ${esc(scopeName())}.</p>${previewNotice("Yearly counts")}`; return wireGo(el); }
     const view = trendPanel.view || "chart", from = scope.kind === "world" ? 1970 : 1990, rows = data.filter(([y]) => y >= from && y <= lastYear);
@@ -704,20 +757,20 @@ export async function mountExplore(root) {
   }
   const qExp = {v: ""}, qInst = {v: ""};
   function expertsPanel(el) {
-    const s = sampleOf();
+    const s = sampleForScope();
     if (!s?.authors) { el.innerHTML = `<h2>Authors</h2><p class="lede">The most published researchers in ${esc(scopeName())}.</p>${previewNotice("Author rankings")}`; return wireGo(el); }
     rankTable(el, {title: scope.kind === "world" ? "The most published researchers." : `Most published researchers on ${esc(scopeName())} works.`,
       lede: "Ranked by works under the plastics query. Counts are works, not citations or quality.",
       items: s.authors.map((a, i) => ({...a, rank: i + 1})), unit: "works", linkBase: "https://openalex.org/authors/", q: qExp, authorProfiles: true,
-      note: scope.kind === "world" ? "One person can hold more than one OpenAlex author record." : `Includes co-authors abroad on works with an author in ${esc(scopeName())}.`});
+      note: scope.kind === "world" ? "One person can hold more than one OpenAlex author record." : scope.kind === "cont" ? `Only authors with an affiliation in ${esc(scopeName())}.` : `Includes co-authors abroad on works with an author in ${esc(scopeName())}.`});
   }
   function institutionsPanel(el) {
-    const s = sampleOf();
+    const s = sampleForScope();
     if (!s?.institutions) { el.innerHTML = `<h2>Institutions</h2><p class="lede">Universities, agencies and institutes in ${esc(scopeName())}.</p>${previewNotice("Institution rankings")}`; return wireGo(el); }
     rankTable(el, {title: scope.kind === "world" ? "Institutions with the most plastics works." : `Institutions on ${esc(scopeName())} works.`,
       lede: "Ranked by works under the plastics query that list the institution.",
       items: s.institutions.map((a, i) => ({...a, rank: i + 1})), unit: "works", linkBase: "https://openalex.org/institutions/", q: qInst,
-      note: scope.kind === "world" ? "" : `Includes partner institutions abroad; the global build keeps only institutions located in ${esc(scopeName())}.`});
+      note: scope.kind === "world" ? "" : scope.kind === "cont" ? `Only institutions located in ${esc(scopeName())}.` : `Includes partner institutions abroad on works with an author in ${esc(scopeName())}.`});
   }
 
   // ---- Network tab: the global graph viewer (world scope) --------------------------------
@@ -784,20 +837,31 @@ export async function mountExplore(root) {
   // Country and continent scopes keep the country network below; the world scope adds the viewer above it.
   function networkPanel(el) {
     closeNetwork();
-    if (scope.kind !== "world") return countryNetworkPanel(el);
+    if (scope.kind !== "world") return countryNetworkPanel(el, scope.kind === "cont" ? sampleForScope() : null);
     el.innerHTML = `<div id="gx-global"></div><div id="gx-countries"></div>`;
     globalGraphPanel($("#gx-global", el));
     countryNetworkPanel($("#gx-countries", el));
   }
 
-  function countryNetworkPanel(el) {
+  function countryNetworkPanel(el, aggregate = null) {
     const ego = scope.kind === "country" ? scope.iso : null;
     let nodes, links;
+    if (scope.kind === "cont" && !aggregate) {
+      el.innerHTML = `<h2>Collaboration network</h2>${previewNotice("Co-author networks")}`;
+      return wireGo(el);
+    }
     if (ego) {
       const p = partnersOf(ego);
       if (!p) { el.innerHTML = `<h2>Collaboration network</h2>${previewNotice("Co-author networks")}`; return wireGo(el); }
       nodes = [{iso: ego, works: C[ego].works}, ...p.slice(0, 12).map((x) => ({iso: x.iso, works: C[x.iso].works, w: x.count}))];
       links = nodes.slice(1).map((n) => ({a: ego, b: n.iso, w: n.w}));
+    } else if (aggregate) {
+      const linked = new Set(aggregate.country_links.flatMap((link) => [link.a, link.b]));
+      const set = aggregate.countries.filter((iso) => C[iso] && (scope.kind !== "world" || linked.has(iso)));
+      if (set.length < 2 || !aggregate.country_links.length) { el.innerHTML = `<h2>Collaboration network</h2><p class="lede">No country links are available for ${esc(scope.name)}.</p>`; return; }
+      nodes = set.map((iso) => ({iso, works: C[iso].works}));
+      links = aggregate.country_links.filter((link) => set.includes(link.a) && set.includes(link.b)).map((link) => ({a: link.a, b: link.b, w: link.works}));
+      if (!links.length) { el.innerHTML = `<h2>Collaboration network</h2><p class="lede">No country links are available for ${esc(scope.name)}.</p>`; return; }
     } else {
       const set = Object.keys(S).filter((k) => k !== "world" && C[k]).filter((k) => scope.kind !== "cont" || C[k].continent === scope.name);
       if (set.length < 2) { el.innerHTML = `<h2>Collaboration network</h2>${previewNotice("Co-author networks")}`; return wireGo(el); }
@@ -821,7 +885,7 @@ export async function mountExplore(root) {
     <p class="lede">${ego ? "Circle size shows a country's works; line width shows the works it shares with each partner." : "The largest research countries and their shared works. Circle size shows a country's works; line width shows works they share. Hover or focus a country to isolate its links; select it to open its profile."}</p>
     <div class="netgrid"><div class="net" id="net">${svg}</div>
     <div class="box"><h3>Strongest links</h3><p class="lede">Works co-authored by both countries.</p><div id="net-list">${hbars(ranked.map((l) => ({name: `${C[l.a].name} · ${C[l.b].name}`, count: l.w})))}</div></div></div>
-    <p class="src">Co-author countries from OpenAlex group_by on each country's works. ${SRC}</p>`;
+    <p class="src">${aggregate ? "Shared works between countries in this continent." : "Co-author countries from OpenAlex group_by on each country's works."} ${SRC}</p>`;
     const net = $("#net", el);
     net.style.setProperty("--fs", (12 * Math.min((760 + 2 * mg) / Math.max(net.clientWidth, 1), 3.2)).toFixed(1) + "px");
     const adj = (iso) => links.filter((l) => l.a === iso || l.b === iso);
@@ -843,16 +907,16 @@ export async function mountExplore(root) {
 
   const qWorks = {v: ""};
   function worksPanel(el) {
-    const s = sampleOf();
+    const s = sampleForScope();
     if (!s?.recent) { el.innerHTML = `<h2>Newest works</h2>${previewNotice("Works lists")}`; return wireGo(el); }
     const rel = s.recent.filter((w) => /plastic|polymer|microfib|tyre|tire/i.test(w.title || ""));
     const shown = rel.filter((w) => !qWorks.v || (w.title + " " + (w.source || "")).toLowerCase().includes(qWorks.v.toLowerCase()));
     el.innerHTML = `<h2>The newest works.</h2><p class="lede">Most recent first${scope.kind === "world" ? "" : ", with at least one author in " + esc(scope.kind === "country" ? inName(scope.iso) : scopeName())}.</p>
     <div class="toolbar">${evFilter ? `<span class="chip">Evidence cell: ${esc(evFilter)}<button type="button" id="evx" aria-label="Remove the evidence cell filter"><svg class="i" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.5"/></svg></button></span>` : ""}
     <label class="sr" for="wq">Filter works</label><input class="field" id="wq" type="search" placeholder="Filter titles and journals" value="${esc(qWorks.v)}" style="width:min(320px,100%)"><span class="count">${shown.length} works</span></div>
-    ${evFilter ? `<p class="lede">The preview does not filter by evidence cell yet; the live map will list this cell's works here.</p>` : ""}
+    ${evFilter ? `<p class="lede">The evidence cell filter is not available in this list.</p>` : ""}
     <ol class="works">${shown.map((w) => `<li><a class="ti" href="${esc(w.doi || "https://openalex.org/" + w.id)}" rel="noreferrer">${esc(w.title)}</a><span class="dt">${esc(w.date)}</span><span class="meta">${esc(w.first_author || "Unknown author")}${w.n_authors > 1 ? " et al." : ""}${w.source ? " · " + esc(w.source) : ""}${w.countries.length ? `<span class="cc" aria-label="Author countries">${w.countries.slice(0, 5).map((c) => `<span>${esc(C[c]?.name || c)}</span>`).join("")}${w.countries.length > 5 ? `<span>+${w.countries.length - 5}</span>` : ""}</span>` : ""}</span></li>`).join("") || `<li class="empty"><b>No work matches “${esc(qWorks.v)}”.</b><button type="button" class="linkbtn" id="wclear">Clear the filter</button></li>`}</ol>
-    <p class="src">Newest works under the plastics query. This preview hides titles that do not name plastic; the global build adds a relevance check. ${SRC}</p>`;
+    <p class="src">Newest works under the plastics query; titles that do not name plastic are hidden. ${SRC}</p>`;
     $("#wq", el).addEventListener("input", (e) => { qWorks.v = e.target.value; const p = e.target.selectionStart; worksPanel(el); const n = $("#wq", el); n.focus(); n.setSelectionRange(p, p); });
     $("#wclear", el)?.addEventListener("click", () => { qWorks.v = ""; worksPanel(el); $("#wq", el).focus(); });
     $("#evx", el)?.addEventListener("click", () => { evFilter = null; worksPanel(el); $("#wq", el).focus(); });

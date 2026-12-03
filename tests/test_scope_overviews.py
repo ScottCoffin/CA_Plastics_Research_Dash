@@ -6,8 +6,11 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-from atlas.build.region_pages import validate_payload
-from atlas.build.scope_overviews import build_scope_payloads, write_scope_payloads
+from atlas.build.scope_overviews import (
+    _validate_scope_payload,
+    build_scope_payloads,
+    write_scope_payloads,
+)
 
 
 def _fixture(root: Path) -> tuple[Path, Path, Path]:
@@ -16,6 +19,10 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
     works = [
         {
             "work_id": "W1",
+            "doi": "10.1/w1",
+            "title": "Plastic in Kenya",
+            "publication_date": "2022-03-01",
+            "venue": None,
             "publication_year": 2020,
             "pmid": "1",
             "primary_topic_id": "T1",
@@ -23,6 +30,10 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
         },
         {
             "work_id": "W2",
+            "doi": None,
+            "title": "Microplastic and France",
+            "publication_date": "2024-01-01",
+            "venue": "Marine Journal",
             "publication_year": 2022,
             "pmid": None,
             "primary_topic_id": "T2",
@@ -30,6 +41,10 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
         },
         {
             "work_id": "W3",
+            "doi": None,
+            "title": "Polymer study",
+            "publication_date": "2024-01-01",
+            "venue": None,
             "publication_year": 2024,
             "pmid": "3",
             "primary_topic_id": "T1",
@@ -37,6 +52,10 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
         },
         {
             "work_id": "W4",
+            "doi": None,
+            "title": "Plastic in the US",
+            "publication_date": None,
+            "venue": None,
             "publication_year": None,
             "pmid": None,
             "primary_topic_id": None,
@@ -56,6 +75,7 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
     authorships = [
         {
             "work_id": "W1",
+            "author_position": 0,
             "author_id": "A1",
             "author_name": "Alice",
             "institution_id": "I1",
@@ -63,9 +83,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R1",
             "institution_country": "KE",
             "institution_type": "education",
+            "author_countries": ["KE", "NG"],
         },
         {
             "work_id": "W1",
+            "author_position": 0,
             "author_id": "A1",
             "author_name": "Alice",
             "institution_id": "I2",
@@ -73,9 +95,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R2",
             "institution_country": "NG",
             "institution_type": "education",
+            "author_countries": ["KE", "NG"],
         },
         {
             "work_id": "W1",
+            "author_position": 1,
             "author_id": "A2",
             "author_name": "Bob",
             "institution_id": "I3",
@@ -83,9 +107,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R3",
             "institution_country": "CA",
             "institution_type": "education",
+            "author_countries": ["CA"],
         },
         {
             "work_id": "W2",
+            "author_position": 0,
             "author_id": "A1",
             "author_name": "Alice",
             "institution_id": "I1",
@@ -93,9 +119,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R1",
             "institution_country": "KE",
             "institution_type": "education",
+            "author_countries": ["KE"],
         },
         {
             "work_id": "W2",
+            "author_position": 1,
             "author_id": "A3",
             "author_name": "Carol",
             "institution_id": "I4",
@@ -103,9 +131,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R4",
             "institution_country": "FR",
             "institution_type": "education",
+            "author_countries": ["FR"],
         },
         {
             "work_id": "W3",
+            "author_position": 0,
             "author_id": "A4",
             "author_name": "Dana",
             "institution_id": "I5",
@@ -113,9 +143,11 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R5",
             "institution_country": "JP",
             "institution_type": "education",
+            "author_countries": ["JP"],
         },
         {
             "work_id": "W4",
+            "author_position": 0,
             "author_id": "A5",
             "author_name": "Eve",
             "institution_id": "I6",
@@ -123,6 +155,7 @@ def _fixture(root: Path) -> tuple[Path, Path, Path]:
             "institution_ror": "R6",
             "institution_country": "US",
             "institution_type": "education",
+            "author_countries": ["US"],
         },
     ]
     pq.write_table(pa.Table.from_pylist(works), partition / "works.parquet")
@@ -176,8 +209,7 @@ def test_membership_deduplication_and_multi_continent_work(tmp_path: Path) -> No
     assert world["kind"] == "world" and world["parent"] is None
     assert africa["kind"] == "continent" and africa["parent"] == "world"
     assert "partial" in africa["works_by_year"][-1]
-    assert validate_payload(africa, aggregate=True) == []
-    assert any("top-level keys differ" in issue for issue in validate_payload(africa))
+    assert _validate_scope_payload(africa) == []
 
 
 def test_partner_country_exclusion_and_row_derived_rankings(tmp_path: Path) -> None:
@@ -194,9 +226,53 @@ def test_partner_country_exclusion_and_row_derived_rankings(tmp_path: Path) -> N
     ]
     assert [row["id"] for row in africa["top_institutions"]] == ["I1", "I2"]
     assert africa["top_researchers"][0] == {"id": "A1", "name": "Alice", "works": 2}
+    assert {row["id"] for row in africa["top_researchers"]} == {"A1"}
     assert all(set(row) == {"id", "name", "works"} for row in africa["top_researchers"])
     assert all(section["items"] == [] for section in africa["sections"])
     assert africa["added_by_day"] == {}
+
+
+def test_recent_works_and_country_links_match_explore_shape(tmp_path: Path) -> None:
+    partition, countries, names = _fixture(tmp_path)
+    payloads = build_scope_payloads(partition, countries, names_path=names)
+    africa = json.loads(payloads["africa"])
+    world = json.loads(payloads["world"])
+
+    assert [row["id"] for row in africa["recent_works"]] == ["W2", "W1"]
+    assert africa["recent_works"][0] == {
+        "id": "W2",
+        "doi": None,
+        "title": "Microplastic and France",
+        "date": "2024-01-01",
+        "source": "Marine Journal",
+        "first_author": "Alice",
+        "n_authors": 2,
+        "countries": ["FR", "KE"],
+    }
+    assert africa["country_links"] == [{"a": "KE", "b": "NG", "works": 1}]
+    assert world["country_links"] == [
+        {"a": "CA", "b": "KE", "works": 1},
+        {"a": "CA", "b": "NG", "works": 1},
+        {"a": "FR", "b": "KE", "works": 1},
+        {"a": "KE", "b": "NG", "works": 1},
+        {"a": "US", "b": "ZZ", "works": 1},
+    ]
+    assert [row["id"] for row in world["recent_works"][:2]] == ["W2", "W3"]
+
+
+def test_site_mode_writes_flat_payloads_and_check(tmp_path: Path, monkeypatch) -> None:
+    from scripts import build_scope_overviews as cli
+
+    partition, countries, names = _fixture(tmp_path)
+    monkeypatch.setattr(cli, "ROOT", tmp_path)
+    monkeypatch.setattr(cli, "COUNTRIES", countries)
+    monkeypatch.setattr(cli, "EXPLORE", names)
+    args = ["--scope", "africa", "--partition-dir", str(partition), "--site"]
+
+    assert cli.main(args) == 0
+    output = tmp_path / "site/data/global/scopes/africa.json"
+    assert output.is_file()
+    assert cli.main([*args, "--check"]) == 0
 
 
 def test_repeat_build_is_byte_stable_and_check_mode(tmp_path: Path) -> None:

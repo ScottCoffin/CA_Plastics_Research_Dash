@@ -44,6 +44,20 @@ SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
         1,
     ),
     (
+        "        networksPromise: null,\n        loadToken: 0",
+        "        networksPromise: null,\n"
+        "        abstractsPromise: null,\n"
+        "        abstractsLoading: false,\n"
+        "        loadToken: 0",
+        1,
+    ),
+    (
+        ": '<p class=\"no-abstract\">No abstract available</p>')",
+        ": (S.abstractsLoading ? '<p class=\"no-abstract\">Loading abstract…</p>'\n"
+        "              : '<p class=\"no-abstract\">No abstract available</p>'))",
+        1,
+    ),
+    (
         '"Counted only over works in the Atlas California corpus."',
         '"Counted only over works in this region\'s Atlas corpus."',
         1,
@@ -84,6 +98,44 @@ SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
         "          return;\n"
         "        }\n"
         "        if (!detail) {",
+        1,
+    ),
+    (
+        "      async function route() {",
+        "      async function loadRegionAbstracts(token) {\n"
+        "        if (!S.abstractsPromise) {\n"
+        '          S.abstractsPromise = fetchJson("work_text/abstracts.json")\n'
+        "            .then((payload) => {\n"
+        "              const abstracts = payload?.abstracts;\n"
+        '              return abstracts && typeof abstracts === "object" ? abstracts : {};\n'
+        "            })\n"
+        "            .catch((error) => { S.abstractsPromise = null; return null; });\n"
+        "        }\n"
+        "        const abstracts = await S.abstractsPromise;\n"
+        "        if (token !== S.loadToken) return;\n"
+        "        let filled = false;\n"
+        "        if (abstracts) {\n"
+        "          for (const work of S.works) {\n"
+        '            if (!work.abstract && typeof abstracts[work.work_id] === "string") {\n'
+        "              work.abstract = abstracts[work.work_id];\n"
+        "              filled = true;\n"
+        "            }\n"
+        "          }\n"
+        "        }\n"
+        "        S.abstractsLoading = false;\n"
+        "        if (filled) renderList();\n"
+        '        else document.querySelectorAll("#pub-list .no-abstract").forEach((node) => {\n'
+        '          node.textContent = "No abstract available";\n'
+        "        });\n"
+        "      }\n\n"
+        "      async function route() {",
+        1,
+    ),
+    (
+        "        renderExpert(detail, institutions, badges, networks);",
+        "        S.abstractsLoading = true;\n"
+        "        renderExpert(detail, institutions, badges, networks);\n"
+        "        void loadRegionAbstracts(token);",
         1,
     ),
 )

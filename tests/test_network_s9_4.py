@@ -278,3 +278,32 @@ def test_no_labels_when_no_community_reaches_four() -> None:
     payload = build_network(INDEX)
     assert payload["community_labels"] == []
     assert SCHEMA_VERSION == payload["schema_version"] == "s9.4-v1.1"
+
+
+def test_forceatlas2_retries_from_a_nudged_start_when_a_layout_goes_non_finite(monkeypatch):
+    import networkx as nx
+    import numpy as np
+
+    from atlas.build import network as network_module
+
+    graph = nx.Graph()
+    graph.add_edge("A1", "A2", weight=1.0)
+    graph.add_edge("A2", "A3", weight=1.0)
+    start = {"A1": (0.0, 0.0), "A2": (0.0, 0.0), "A3": (1.0, 1.0)}
+    calls = []
+    real = nx.forceatlas2_layout
+
+    def fake(g, pos, **kwargs):
+        calls.append({node: tuple(point) for node, point in pos.items()})
+        if len(calls) == 1:
+            return {node: np.array([np.nan, 0.0]) for node in pos}
+        return real(g, pos=pos, **kwargs)
+
+    monkeypatch.setattr(nx, "forceatlas2_layout", fake)
+    positions = network_module.forceatlas2_positions(graph, start, iterations=20)
+    assert len(calls) == 2
+    assert calls[1]["A1"] != calls[1]["A2"]
+    assert all(np.isfinite(value) for point in positions.values() for value in point)
+    calls.clear()
+    assert positions == network_module.forceatlas2_positions(graph, start, iterations=20)
+    assert len(calls) == 2

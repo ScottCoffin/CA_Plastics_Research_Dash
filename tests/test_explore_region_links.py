@@ -29,8 +29,7 @@ def test_listed_countries_get_a_plain_region_page_link() -> None:
     assert "Open the ${esc(region.name)} region page" in js
     assert 'class="country-region-link"' in js
     assert "regionProfile(region, california)" in js
-    # The world and continent notice keeps its existing wording.
-    assert "arrive with the global build" in js
+    assert "arrive with the global build" not in js
 
 
 def test_region_links_are_built_from_the_site_root_helper_only() -> None:

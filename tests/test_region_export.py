@@ -48,7 +48,7 @@ def _work(work_id, year, title, topic="Plastic waste", cited=3):
     }
 
 
-def _auth(work_id, pos, author_id, name, inst):
+def _auth(work_id, pos, author_id, name, inst, country="NO", author_countries=()):
     return {
         "work_id": work_id,
         "author_position": pos,
@@ -56,6 +56,8 @@ def _auth(work_id, pos, author_id, name, inst):
         "author_name": name,
         "author_orcid": None,
         "institution_id": inst,
+        "institution_country": country,
+        "author_countries": list(author_countries),
     }
 
 
@@ -112,11 +114,11 @@ def _region_inputs() -> rx.RegionInputs:
     authorships = [
         _auth("W1", 1, "A1", "Ada One", "I1"),
         _auth("W1", 2, "A2", "Bo Two", "I1"),
-        _auth("W1", 3, "A3", "Cy Three", "I4"),
+        _auth("W1", 3, "A3", "Cy Three", "I4", "BE"),
         _auth("W2", 1, "A1", "Ada One", "I1"),
         _auth("W2", 2, "A4", "Di Four", "I2"),
-        _auth("W3", 1, "A6", "Ed Six", "I4"),
-        _auth("W5", 1, "A5", "Fy Five", "I4"),
+        _auth("W3", 1, "A6", "Ed Six", "I4", "BE"),
+        _auth("W5", 1, "A5", "Fy Five", "I4", "BE"),
     ]
     institutions = [
         _inst("I1", "Norwegian Uni", "NO", "education"),
@@ -380,6 +382,51 @@ def test_institution_works_and_index_references_are_consistent():
     assert [a["author_id"] for a in export.index["authors"]] == ["A1"]
     assert export.index["counts"]["works"] == 2
     assert export.index["counts"]["institutions"] == 2
+
+
+def test_author_index_requires_a_region_authorship_but_keeps_all_region_works():
+    works = [_work("W1", 2020, "First"), _work("W2", 2021, "Second")]
+    work_regions = [
+        {
+            "work_id": work["work_id"],
+            "region_kind": "country",
+            "region_code": "CA",
+            "basis": "institution_country",
+        }
+        for work in works
+    ]
+    authorships = [
+        _auth("W1", 1, "LOCAL", "Local Author", "I-CA", "CA"),
+        _auth("W1", 2, "FOREIGN", "Foreign Coauthor", "I-US", "US", ["US"]),
+        _auth("W1", 3, "MIXED", "Mixed Author", "I-CA", "CA"),
+        _auth("W2", 1, "LOCAL", "Local Author", "I-CA", "CA"),
+        _auth("W2", 2, "FOREIGN", "Foreign Coauthor", "I-US", "US", ["US"]),
+        _auth("W2", 3, "MIXED", "Mixed Author", "I-US", "US", ["US"]),
+        _auth("W2", 4, "NO-INST", "No Institution", None, None),
+    ]
+    inputs = rx.RegionInputs(
+        works,
+        work_regions,
+        authorships,
+        [_inst("I-CA", "Canadian Institute", "CA", "education")],
+    )
+
+    export = rx.build_region_export("canada", "CA", inputs, "2026-11-26T00:00:00+00:00")
+    indexed = {author["author_id"]: author for author in export.index["authors"]}
+
+    assert set(indexed) == {"LOCAL", "MIXED"}
+    assert set(export.author_files) == {"LOCAL", "MIXED"}
+    assert indexed["LOCAL"]["work_ids"] == ["W1", "W2"]
+    assert indexed["MIXED"]["work_ids"] == ["W1", "W2"]
+    work_one = next(
+        work for work in export.author_files["LOCAL"]["works"] if work["work_id"] == "W1"
+    )
+    assert work_one["authors"] == [
+        {"id": "LOCAL", "name": "Local Author"},
+        {"id": "FOREIGN", "name": "Foreign Coauthor"},
+        {"id": "MIXED", "name": "Mixed Author"},
+    ]
+    assert "FOREIGN" not in export.author_files and "NO-INST" not in export.author_files
 
 
 def test_output_is_deterministic_under_input_order():
