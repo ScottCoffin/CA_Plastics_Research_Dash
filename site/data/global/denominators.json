@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T12:43:18Z",
+  "generated_at": "2026-12-04T19:11:11Z",
   "metrics": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "ci_level": 0.95,
     "method": {
       "cagr": "Ordinary least squares of ln(value) on calendar year over the used years, slope b. CAGR = exp(b) - 1. A CAGR needs at least 2 used years; the 95% interval needs at least 3. Interval = exp(b -/+ t * SE(b)) - 1, with SE(b) from the residual scatter and t the two-sided 95% Student t quantile at df = n - 2.",
@@ -7651,10 +7651,10 @@
   ],
   "source": {
     "schema_version": "denominator_series.v1",
-    "sha256": "75c33b7903e6266d5aa3d216dfb919d870454aba73b47d33af39f2cd75a87c09"
+    "sha256": "d901547d22089f7c430630879e7b560ed869c261073ae91f41330253626b2941"
   },
   "version": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "last_complete_year": 2025,
     "query_version": "plastic-v3.1",
     "window_end": 2025,
