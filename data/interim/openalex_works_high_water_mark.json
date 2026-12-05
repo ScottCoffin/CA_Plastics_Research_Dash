@@ -1,15 +1,15 @@
 {
-  "fetched": 170,
+  "fetched": 174,
   "incremental_field": "publication_date",
   "incremental_from": "2026-11-02",
-  "last_publication_date": "2026-12-02",
-  "last_run_id": "openalex-works-20261204T190746Z",
-  "last_successful_run_utc": "2026-12-04T19:07:46.482384+00:00",
-  "last_updated_date": "2026-12-04",
+  "last_publication_date": "2026-12-04",
+  "last_run_id": "openalex-works-20261205T184831Z",
+  "last_successful_run_utc": "2026-12-05T18:48:31.392371+00:00",
+  "last_updated_date": "2026-12-05",
   "lookback_days": 30,
   "mode": "publication_date",
   "query_version": "plastic-v3.1",
   "requests": 166,
-  "rows_written": 2120,
+  "rows_written": 2121,
   "schema_version": 1
 }

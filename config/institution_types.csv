@@ -46,7 +46,7 @@ I135369504,"California State University, Monterey Bay",CSU,owner_override,,4,70,
 I138285227,Agilent Technologies (United States),company,owner_override,,6,52,false
 I142934699,"California State University, Fullerton",CSU,owner_reviewed,,8,42,false
 I149919469,California Polytechnic State University,CSU,owner_reviewed,,30,15,false
-I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,64,10,false
+I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,65,10,false
 I154570441,"University of California, Santa Barbara",UC,owner_reviewed,,109,6,false
 I156087764,"University of California, Merced",UC,owner_reviewed,,14,26,false
 I157638225,"California State University, Northridge",CSU,owner_reviewed,,22,20,false
@@ -85,7 +85,7 @@ I2802731940,Butte College,private,rule,,1,143,false
 I2803209242,University of California System,UC,owner_reviewed,,30,16,false
 I290598920,"California State University, Dominguez Hills",CSU,rule,,2,103,false
 I36053171,"California State University, Chico",CSU,owner_reviewed,,14,28,false
-I36258959,University of California San Diego,UC,owner_reviewed,,111,5,false
+I36258959,University of California San Diego,UC,owner_reviewed,,112,5,false
 I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,6,54,false
 I4210085935,IBM Research - Almaden,company,owner_override,I4210114115,15,25,false
 I4210086937,Oak Crest Institute of Science,nonprofit/NGO,rule,,2,104,false

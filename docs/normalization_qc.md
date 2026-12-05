@@ -1,32 +1,32 @@
 # OpenAlex normalization QC
 
-Generated at (UTC): `2026-12-04T19:09:31+00:00`
+Generated at (UTC): `2026-12-05T18:50:19+00:00`
 Source: `data/interim/works_raw.parquet`
 
 The normalizer treats the reviewed California institution registry as the authoritative resolved-CA set. `ca_led` is true only when the first authorship has a California basis; `ca_any_author` is true when any authorship does. An authorship's `ca_basis` is `registry` (resolved CA institution), `raw_affiliation` (strict California pattern in the raw affiliation string) or `author_carry_forward` (no affiliation at all, same author has a CA authorship within 2 years). A CA-like unresolved affiliation is reported when its affiliation contains `California` or a standalone `CA` token but no resolved CA institution is linked for that work.
 
 | Check | Count |
 |---|---:|
-| Source raw work rows | 2120 |
-| Normalized unique works | 2081 |
-| Authorship rows | 14771 |
-| Authors with non-null IDs | 9333 |
-| Linked/raw institution rows | 2413 |
+| Source raw work rows | 2121 |
+| Normalized unique works | 2082 |
+| Authorship rows | 14793 |
+| Authors with non-null IDs | 9344 |
+| Linked/raw institution rows | 2416 |
 | Authorships with missing raw affiliation | 1221 |
 | Authorships with null author IDs | 784 |
 | Null author IDs filled by curated attach (author_attach.csv) | 0 |
 | Null author IDs filled by ORCID (raw index or orcid_author_ids.csv) | 68 |
 | Null author IDs filled by name and institution (unique match) | 58 |
 | Authorships with null author IDs after repair | 658 |
-| Unresolved institution links | 11670 |
+| Unresolved institution links | 11697 |
 | Works with CA-like affiliation but no resolved CA institution | 140 |
 | Works with ca_led=true | 1088 |
-| Works with ca_any_author=true | 2021 |
+| Works with ca_any_author=true | 2022 |
 | Near-duplicate works collapsed into a kept work | 39 |
 | Mis-attached OpenAlex abstracts blanked | 10 |
 | Near-duplicate groups | 36 |
 | Same-title article pairs kept apart (distinct DOIs) | 11 |
-| Authorships CA by registry institution | 4653 |
+| Authorships CA by registry institution | 4654 |
 | Authorships CA by raw affiliation string | 516 |
 | Authorships CA by author carry-forward (no affiliation, +/-2 years) | 216 |
 | Carry-forwards dropped: ORCID dated non-CA employment covers the year | 37 |
