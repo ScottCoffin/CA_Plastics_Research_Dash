@@ -1,6 +1,6 @@
 {
   "schema": "cg-roster-v1",
-  "retrieved_at": "2026-11-26",
+  "retrieved_at": "2026-12-06",
   "source": "Break Free From Plastic member map, organisations only (members_org), as cited (Break Free From Plastic 2026)",
   "source_url": "https://coremember.breakfreefromplastic.org/api/members_org",
   "records": [
@@ -34807,6 +34807,32 @@
       "bffp_listed_asof": "2026-11-26",
       "org_status": "source_declared_org",
       "roster_retrieved_at": "2026-11-26"
+    },
+    {
+      "group_id": "cg_d388ca93e7dab67b",
+      "name": "NHL Stenden University of Applied Sciences",
+      "name_alt": [],
+      "country": "AF",
+      "region": "Southern Asia",
+      "ambassador_region": "afghanistan",
+      "url": "https://www.nhlstenden.com/en/research/professorships/circular-plastics",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-06",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-06"
+    },
+    {
+      "group_id": "cg_1f8f582f96e1aa23",
+      "name": "Reusable Seacoast",
+      "name_alt": [],
+      "country": "US",
+      "region": "Northern America",
+      "ambassador_region": "united-states",
+      "url": "https://www.blueoceansociety.org/reusable-seacoast",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-06",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-06"
     }
   ]
 }

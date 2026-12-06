@@ -1,25 +1,25 @@
 {
  "default_hierarchy": "geography",
- "denominator_note": "Based on 0 of 2673 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
- "generated_from": "2026-11-26",
+ "denominator_note": "Based on 0 of 2675 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "generated_from": "2026-12-06",
  "hierarchies": {
   "centrality": {
    "children": [
     {
-     "count": 2673,
+     "count": 2675,
      "counts": {
       "distinct": 0,
-      "roster": 2673,
+      "roster": 2675,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2673)",
+     "label": "Not yet tagged (2675)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2673,
+    "roster": 2675,
     "tagged": 0
    },
    "id": "centrality",
@@ -29,20 +29,20 @@
   "function": {
    "children": [
     {
-     "count": 2673,
+     "count": 2675,
      "counts": {
       "distinct": 0,
-      "roster": 2673,
+      "roster": 2675,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2673)",
+     "label": "Not yet tagged (2675)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2673,
+    "roster": 2675,
     "tagged": 0
    },
    "id": "function",
@@ -1545,20 +1545,20 @@
       {
        "children": [
         {
-         "count": 652,
+         "count": 653,
          "counts": {
           "distinct": 0,
-          "roster": 652,
+          "roster": 653,
           "tagged": 0
          },
          "id": "geography/Northern America/US/not_yet_tagged",
-         "label": "Not yet tagged (652)",
+         "label": "Not yet tagged (653)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 652,
+        "roster": 653,
         "tagged": 0
        },
        "id": "geography/Northern America/US",
@@ -1568,7 +1568,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 706,
+      "roster": 707,
       "tagged": 0
      },
      "id": "geography/Northern America",
@@ -2376,20 +2376,20 @@
       {
        "children": [
         {
-         "count": 193,
+         "count": 194,
          "counts": {
           "distinct": 0,
-          "roster": 193,
+          "roster": 194,
           "tagged": 0
          },
          "id": "geography/Southern Asia/AF/not_yet_tagged",
-         "label": "Not yet tagged (193)",
+         "label": "Not yet tagged (194)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 193,
+        "roster": 194,
         "tagged": 0
        },
        "id": "geography/Southern Asia/AF",
@@ -2560,7 +2560,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 407,
+      "roster": 408,
       "tagged": 0
      },
      "id": "geography/Southern Asia",
@@ -3642,7 +3642,7 @@
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2673,
+    "roster": 2675,
     "tagged": 0
    },
    "id": "geography",
@@ -3654,20 +3654,20 @@
   "centrality": {
    "children": [
     {
-     "count": 2673,
+     "count": 2675,
      "counts": {
       "distinct": 0,
-      "roster": 2673,
+      "roster": 2675,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2673)",
+     "label": "Not yet tagged (2675)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2673,
+    "roster": 2675,
     "tagged": 0
    },
    "id": "centrality",
@@ -3677,20 +3677,20 @@
   "function": {
    "children": [
     {
-     "count": 2673,
+     "count": 2675,
      "counts": {
       "distinct": 0,
-      "roster": 2673,
+      "roster": 2675,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2673)",
+     "label": "Not yet tagged (2675)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2673,
+    "roster": 2675,
     "tagged": 0
    },
    "id": "function",

@@ -1,5 +1,17 @@
 {
  "by_ambassador_region": {
+  "afghanistan": {
+   "roster": 1,
+   "status": {
+    "ambassador_tagged": 0,
+    "assigned": 0,
+    "cannot_determine": 0,
+    "group_confirmed": 0,
+    "reviewed": 0,
+    "unlabelled": 1
+   },
+   "tagged": 0
+  },
   "belgium": {
    "roster": 23,
    "status": {
@@ -35,6 +47,18 @@
     "unlabelled": 4
    },
    "tagged": 0
+  },
+  "united-states": {
+   "roster": 1,
+   "status": {
+    "ambassador_tagged": 0,
+    "assigned": 0,
+    "cannot_determine": 0,
+    "group_confirmed": 0,
+    "reviewed": 0,
+    "unlabelled": 1
+   },
+   "tagged": 0
   }
  },
  "by_country": {
@@ -51,14 +75,14 @@
    "tagged": 0
   },
   "AF": {
-   "roster": 193,
+   "roster": 194,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 193
+    "unlabelled": 194
    },
    "tagged": 0
   },
@@ -1659,14 +1683,14 @@
    "tagged": 0
   },
   "US": {
-   "roster": 652,
+   "roster": 653,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 652
+    "unlabelled": 653
    },
    "tagged": 0
   },
@@ -1901,14 +1925,14 @@
    "tagged": 0
   },
   "Northern America": {
-   "roster": 706,
+   "roster": 707,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 706
+    "unlabelled": 707
    },
    "tagged": 0
   },
@@ -1973,14 +1997,14 @@
    "tagged": 0
   },
   "Southern Asia": {
-   "roster": 407,
+   "roster": 408,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 407
+    "unlabelled": 408
    },
    "tagged": 0
   },
@@ -2045,10 +2069,10 @@
    "tagged": 0
   }
  },
- "denominator_note": "Based on 0 of 2673 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
- "generated_from": "2026-11-26",
+ "denominator_note": "Based on 0 of 2675 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "generated_from": "2026-12-06",
  "languages": {},
- "roster_total": 2673,
+ "roster_total": 2675,
  "schema": "cg-coverage-v1",
  "tagged_total": 0,
  "weekly_tagged": []

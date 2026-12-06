@@ -573,7 +573,7 @@
      ]
     }
    },
-   "roster": 706,
+   "roster": 707,
    "tagged": 0
   },
   "Northern Europe": {
@@ -861,7 +861,7 @@
      ]
     }
    },
-   "roster": 407,
+   "roster": 408,
    "tagged": 0
   },
   "Southern Europe": {
@@ -1171,7 +1171,7 @@
   },
   "Northern America": {
    "coverage": 0.0,
-   "roster": 706,
+   "roster": 707,
    "tagged": 0
   },
   "Northern Europe": {
@@ -1201,7 +1201,7 @@
   },
   "Southern Asia": {
    "coverage": 0.0,
-   "roster": 407,
+   "roster": 408,
    "tagged": 0
   },
   "Southern Europe": {
@@ -1230,7 +1230,7 @@
    "tagged": 0
   }
  },
- "denominator_note": "Based on 0 of 2673 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "denominator_note": "Based on 0 of 2675 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
  "facets": {
   "entity_type": {
    "agreement": null,
@@ -1273,7 +1273,7 @@
    "with_evidence_n": 0
   }
  },
- "generated_from": "2026-11-26",
+ "generated_from": "2026-12-06",
  "schema": "cg-precision-v2",
  "tier1_facets": [
   "entity_type",

@@ -1,8 +1,8 @@
 {
-  "retrieved_at": "2026-11-26",
+  "retrieved_at": "2026-12-06",
   "parser_version": "cg-roster-parser-1",
   "admitted_by_org_status": {
-    "source_declared_org": 2673,
+    "source_declared_org": 2675,
     "heuristic_org": 0,
     "human_confirmed_org": 0
   },

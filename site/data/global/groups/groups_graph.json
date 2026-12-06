@@ -1,13 +1,13 @@
 {
  "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
- "denominator_note": "Based on 0 of 2673 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "denominator_note": "Based on 0 of 2675 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
  "edge_types": [
   "assignment",
   "affiliation",
   "co_occurrence"
  ],
  "edges": [],
- "generated_from": "2026-11-26",
+ "generated_from": "2026-12-06",
  "layout": {
   "algorithm": "ForceAtlas2 (networkx)",
   "edge_types": [
