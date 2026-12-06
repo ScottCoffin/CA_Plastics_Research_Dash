@@ -1,6 +1,6 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-06T18:49:00+00:00",
+  "generated_at": "2026-12-06T20:57:08+00:00",
   "source": {
     "index": "site/data/california/index.json",
     "index_build_timestamp": "2026-12-06T18:47:49+00:00",
@@ -475,38 +475,38 @@
             "window": "all",
             "replicates": 100,
             "seed": 42,
-            "nswap": 67020,
-            "max_tries": 1340400,
+            "nswap": 67270,
+            "max_tries": 1345400,
             "swaps_succeeded": {
-              "min": 67020,
-              "mean": 67020.0,
-              "max": 67020
+              "min": 67270,
+              "mean": 67270.0,
+              "max": 67270
             },
-            "attempts_mean": 69526.2,
-            "nodes": 2170,
-            "edges": 6702,
+            "attempts_mean": 69773.6,
+            "nodes": 2177,
+            "edges": 6727,
             "statistics": {
               "average_clustering": {
-                "observed": 0.6844,
-                "null_mean": 0.0128,
+                "observed": 0.6847,
+                "null_mean": 0.0126,
                 "null_sd": 0.0012,
-                "z": 558.2199,
+                "z": 543.4163,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.8818,
-                "null_mean": 0.4427,
+                "observed": 0.8815,
+                "null_mean": 0.4428,
                 "null_sd": 0.0019,
-                "z": 235.9443,
+                "z": 232.4729,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.4779,
+                "observed": 0.4791,
                 "null_mean": 0.869,
-                "null_sd": 0.0013,
-                "z": -311.3383,
+                "null_sd": 0.001,
+                "z": -386.1281,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -598,38 +598,38 @@
             "window": "2021-2025",
             "replicates": 100,
             "seed": 42,
-            "nswap": 41010,
-            "max_tries": 820200,
+            "nswap": 41040,
+            "max_tries": 820800,
             "swaps_succeeded": {
-              "min": 41010,
-              "mean": 41010.0,
-              "max": 41010
+              "min": 41040,
+              "mean": 41040.0,
+              "max": 41040
             },
-            "attempts_mean": 43180.6,
-            "nodes": 1260,
-            "edges": 4101,
+            "attempts_mean": 43200.3,
+            "nodes": 1261,
+            "edges": 4104,
             "statistics": {
               "average_clustering": {
-                "observed": 0.695,
-                "null_mean": 0.0173,
-                "null_sd": 0.0018,
-                "z": 370.6163,
+                "observed": 0.6952,
+                "null_mean": 0.0172,
+                "null_sd": 0.0017,
+                "z": 402.7514,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.8959,
-                "null_mean": 0.4218,
-                "null_sd": 0.0025,
-                "z": 192.5389,
+                "observed": 0.896,
+                "null_mean": 0.4222,
+                "null_sd": 0.0023,
+                "z": 204.2256,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.35,
-                "null_mean": 0.8729,
+                "observed": 0.3497,
+                "null_mean": 0.8732,
                 "null_sd": 0.0015,
-                "z": -339.0743,
+                "z": -353.0971,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -639,38 +639,38 @@
             "window": "2026",
             "replicates": 100,
             "seed": 42,
-            "nswap": 14840,
-            "max_tries": 296800,
+            "nswap": 15240,
+            "max_tries": 304800,
             "swaps_succeeded": {
-              "min": 14840,
-              "mean": 14840.0,
-              "max": 14840
+              "min": 15240,
+              "mean": 15240.0,
+              "max": 15240
             },
-            "attempts_mean": 15671.2,
-            "nodes": 620,
-            "edges": 1484,
+            "attempts_mean": 16052.6,
+            "nodes": 632,
+            "edges": 1524,
             "statistics": {
               "average_clustering": {
-                "observed": 0.6938,
-                "null_mean": 0.0161,
-                "null_sd": 0.0027,
-                "z": 252.7817,
+                "observed": 0.7003,
+                "null_mean": 0.0155,
+                "null_sd": 0.003,
+                "z": 227.1234,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.9505,
-                "null_mean": 0.4373,
-                "null_sd": 0.0036,
-                "z": 143.5441,
+                "observed": 0.9524,
+                "null_mean": 0.4363,
+                "null_sd": 0.0035,
+                "z": 147.8785,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.0871,
-                "null_mean": 0.8567,
-                "null_sd": 0.0028,
-                "z": -272.4119,
+                "observed": 0.0854,
+                "null_mean": 0.8595,
+                "null_sd": 0.0031,
+                "z": -251.8919,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -685,38 +685,38 @@
             "window": "all",
             "replicates": 100,
             "seed": 42,
-            "nswap": 278420,
-            "max_tries": 5568400,
+            "nswap": 280610,
+            "max_tries": 5612200,
             "swaps_succeeded": {
-              "min": 278420,
-              "mean": 278420.0,
-              "max": 278420
+              "min": 280610,
+              "mean": 280610.0,
+              "max": 280610
             },
-            "attempts_mean": 372966.5,
-            "nodes": 1915,
-            "edges": 27842,
+            "attempts_mean": 376415.1,
+            "nodes": 1921,
+            "edges": 28061,
             "statistics": {
               "average_clustering": {
-                "observed": 0.7807,
-                "null_mean": 0.1461,
-                "null_sd": 0.0032,
-                "z": 198.6787,
+                "observed": 0.7801,
+                "null_mean": 0.1471,
+                "null_sd": 0.003,
+                "z": 212.2921,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.5182,
-                "null_mean": 0.1658,
-                "null_sd": 0.0012,
-                "z": 300.0178,
+                "observed": 0.5171,
+                "null_mean": 0.1653,
+                "null_sd": 0.0011,
+                "z": 312.9318,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.9666,
-                "null_mean": 0.9922,
+                "observed": 0.9667,
+                "null_mean": 0.9921,
                 "null_sd": 0.0002,
-                "z": -135.5683,
+                "z": -106.5848,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -849,38 +849,38 @@
             "window": "2026",
             "replicates": 100,
             "seed": 42,
-            "nswap": 37160,
-            "max_tries": 743200,
+            "nswap": 39570,
+            "max_tries": 791400,
             "swaps_succeeded": {
-              "min": 37160,
-              "mean": 37160.0,
-              "max": 37160
+              "min": 39570,
+              "mean": 39570.0,
+              "max": 39570
             },
-            "attempts_mean": 47583.4,
-            "nodes": 598,
-            "edges": 3716,
+            "attempts_mean": 50861.5,
+            "nodes": 611,
+            "edges": 3957,
             "statistics": {
               "average_clustering": {
-                "observed": 0.824,
-                "null_mean": 0.1128,
-                "null_sd": 0.0048,
-                "z": 146.6622,
+                "observed": 0.8239,
+                "null_mean": 0.1139,
+                "null_sd": 0.0051,
+                "z": 140.226,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.6608,
-                "null_mean": 0.2561,
-                "null_sd": 0.0028,
-                "z": 142.6239,
+                "observed": 0.6479,
+                "null_mean": 0.2503,
+                "null_sd": 0.0024,
+                "z": 165.7036,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.9314,
-                "null_mean": 0.9882,
+                "observed": 0.9329,
+                "null_mean": 0.9883,
                 "null_sd": 0.0007,
-                "z": -84.7708,
+                "z": -79.0941,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -893,40 +893,40 @@
       "label": "G-A, all years",
       "seed": 42,
       "observed": {
-        "nodes": 2170,
+        "nodes": 2177,
         "statistics": {
-          "average_clustering": 0.6844,
-          "modularity": 0.8818,
-          "giant_component_share": 0.4779
+          "average_clustering": 0.6847,
+          "modularity": 0.8815,
+          "giant_component_share": 0.4791
         }
       },
       "merge_same_name_within_component": {
-        "nodes": 2167,
+        "nodes": 2174,
         "statistics": {
-          "average_clustering": 0.6852,
-          "modularity": 0.8836,
-          "giant_component_share": 0.4776
+          "average_clustering": 0.6855,
+          "modularity": 0.8826,
+          "giant_component_share": 0.4788
         },
         "merged_away": 3,
         "delta": {
           "average_clustering": 0.0008,
-          "modularity": 0.0018,
+          "modularity": 0.0011,
           "giant_component_share": -0.0003
         }
       },
       "split_authors": {
-        "nodes": 2197,
+        "nodes": 2201,
         "statistics": {
-          "average_clustering": 0.6832,
-          "modularity": 0.8814,
-          "giant_component_share": 0.4784
+          "average_clustering": 0.6839,
+          "modularity": 0.8825,
+          "giant_component_share": 0.4816
         },
         "authors_split": 84,
         "split_share": 0.05,
         "delta": {
-          "average_clustering": -0.0012,
-          "modularity": -0.0004,
-          "giant_component_share": 0.0005
+          "average_clustering": -0.0008,
+          "modularity": 0.001,
+          "giant_component_share": 0.0025
         }
       }
     }
