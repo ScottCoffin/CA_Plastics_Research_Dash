@@ -2,7 +2,7 @@
  "schema_version": "plat2b.v1",
  "query_version": "plastic-v3.1",
  "cells_version": "evidence-cells-v2",
- "fetched_at": "2026-12-05T18:51:31+00:00",
+ "fetched_at": "2026-12-06T18:48:39+00:00",
  "source": "OpenAlex works count per cell (title and abstract search, active plastics query)",
  "note": "Search hits, not classified works; a work can count in several cells.",
  "gap_share": 0.02,
@@ -68,45 +68,45 @@
  ],
  "counts": [
   [
-   4611,
-   3363,
-   1635,
+   4632,
+   3376,
+   1640,
    646,
-   2344,
-   1321
+   2359,
+   1330
   ],
   [
-   2759,
-   2296,
-   2508,
-   622,
-   4055,
-   2751
+   2780,
+   2318,
+   2519,
+   624,
+   4076,
+   2761
   ],
   [
-   2521,
-   1868,
-   1204,
-   486,
-   1679,
-   1267
+   2536,
+   1876,
+   1215,
+   488,
+   1691,
+   1271
   ],
   [
-   2552,
-   2162,
-   2382,
+   2562,
+   2174,
+   2392,
    483,
-   1200,
-   846
+   1207,
+   850
   ],
   [
-   2982,
-   2935,
-   2144,
-   509,
-   2330,
-   1609
+   2996,
+   2951,
+   2153,
+   511,
+   2337,
+   1614
   ]
  ],
- "max": 4611
+ "max": 4632
 }

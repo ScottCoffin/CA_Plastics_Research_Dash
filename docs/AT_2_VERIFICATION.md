@@ -5,15 +5,15 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2082; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- Works in the v3.1 corpus: 2087; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
 - California institutions with at least one non-excluded v3.1 work: 210.
 - Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 210, one row each in `config/institution_types.csv`.
 - type_source: owner_override 60, owner_reviewed 58, rule 92.
-- needs_review true (rule-typed and in the new top 100): 0.
+- needs_review true (rule-typed and in the new top 100): 1.
 - Old top-100 review list: 100 institutions; 54 remain in the v3.1 top 100; 46 drop out. 72 of the old list are on the site.
 - Newly in the v3.1 top 100: 46; written to `data/processed/institution_review_needs_v31.csv`.
 - Owner overrides: 71 rows; 60 apply to site institutions. Not used on the site (no v3.1 works): I1295908608, I204866599, I2801272649, I2801403999, I2802673095, I4210094059, I4210110459, I4210117038, I4210133819, I4210161945, I4405283712.
-- Rank 100 is a tie: 26 institutions share the cut-off count of 2 work(s) (ranks 94 to 119); ties are ordered by inst_id, so membership at the boundary is arbitrary.
+- Rank 100 is a tie: 27 institutions share the cut-off count of 2 work(s) (ranks 94 to 120); ties are ordered by inst_id, so membership at the boundary is arbitrary.
 
 ## Method
 
@@ -30,10 +30,10 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 |---|---|---|---|---|---|---|
 | 1 | I84218800 | University of California, Davis | 202 | UC | owner_reviewed | old top 100 |
 | 2 | I97018004 | Stanford University | 183 | private | owner_reviewed | old top 100 |
-| 3 | I95457486 | University of California, Berkeley | 163 | UC | owner_reviewed | old top 100 |
+| 3 | I95457486 | University of California, Berkeley | 164 | UC | owner_reviewed | old top 100 |
 | 4 | I103635307 | University of California, Riverside | 130 | UC | owner_reviewed | old top 100 |
 | 5 | I36258959 | University of California San Diego | 112 | UC | owner_reviewed | old top 100 |
-| 6 | I154570441 | University of California, Santa Barbara | 109 | UC | owner_reviewed | old top 100 |
+| 6 | I154570441 | University of California, Santa Barbara | 111 | UC | owner_reviewed | old top 100 |
 | 7 | I161318765 | University of California, Los Angeles | 102 | UC | owner_reviewed | old top 100 |
 | 8 | I1174212 | University of Southern California | 70 | private | owner_reviewed | old top 100 |
 | 9 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
@@ -46,7 +46,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 16 | I2803209242 | University of California System | 30 | UC | owner_reviewed | old top 100 |
 | 17 | I4210111001 | San Francisco Estuary Institute | 26 | JPA | owner_override | new |
 | 18 | I4405266016 | Hopkins Marine Station | 24 | private | owner_override | old top 100 |
-| 19 | I53012624 | Joint BioEnergy Institute | 23 | federal | owner_override | old top 100 |
+| 19 | I53012624 | Joint BioEnergy Institute | 24 | federal | owner_override | old top 100 |
 | 20 | I157638225 | California State University, Northridge | 22 | CSU | owner_reviewed | old top 100 |
 
 ## Newly in the v3.1 top 100
@@ -64,11 +64,11 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 41 | I4210112098 | National University | 9 | private |
 | 44 | I118839592 | California State University, Bakersfield | 7 | CSU |
 | 45 | I124104796 | Marine Mammal Center | 7 | nonprofit/NGO |
-| 47 | I4210090234 | Marine Megafauna Foundation | 7 | nonprofit/NGO |
-| 48 | I4210103292 | California Marine Sanctuary Foundation | 7 | nonprofit/NGO |
-| 52 | I138285227 | Agilent Technologies (United States) | 6 | company |
-| 53 | I226560621 | California State University, San Marcos | 6 | CSU |
-| 54 | I38257878 | Energy Biosciences Institute | 6 | nonprofit/NGO |
+| 47 | I38257878 | Energy Biosciences Institute | 7 | nonprofit/NGO |
+| 48 | I4210090234 | Marine Megafauna Foundation | 7 | nonprofit/NGO |
+| 49 | I4210103292 | California Marine Sanctuary Foundation | 7 | nonprofit/NGO |
+| 53 | I138285227 | Agilent Technologies (United States) | 6 | company |
+| 54 | I226560621 | California State University, San Marcos | 6 | CSU |
 | 55 | I4210097936 | Terasaki Foundation | 6 | nonprofit/NGO |
 | 56 | I4210140879 | Brown and Caldwell (United States) | 6 | company |
 | 58 | I4405284138 | Kaiser Permanente Northern California | 6 | nonprofit/NGO |
@@ -95,7 +95,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 92 | I4210164553 | Biospherical Instruments (United States) | 3 | company |
 | 93 | I4405269264 | Stanford Cardiovascular Institute | 3 | private |
 | 94 | CAAG-SLC | California State Lands Commission | 2 | state-agency |
-| 96 | I1295874195 | California Coastal Commission | 2 | state-agency |
-| 98 | I1327551190 | Zoological Society of San Diego | 2 | nonprofit/NGO |
-| 99 | I1328614147 | California Department of Transportation | 2 | state-agency |
-| 100 | I158011677 | Sonoma State University | 2 | CSU |
+| 96 | I129302853 | Roche (United States) | 2 | company |
+| 97 | I1295874195 | California Coastal Commission | 2 | state-agency |
+| 99 | I1327551190 | Zoological Society of San Diego | 2 | nonprofit/NGO |
+| 100 | I1328614147 | California Department of Transportation | 2 | state-agency |
