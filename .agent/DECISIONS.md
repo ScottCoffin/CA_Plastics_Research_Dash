@@ -1052,3 +1052,8 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - Context: owner review of the EM-SCOPE-3 local preview (H80) found it inferior to the live country pages, because the preview built only 2 of 10 views and no global pages; the owner also found the landing map's countries were not clickable and that "California is live, Norway is in preparation" text remained.
 - Decision (owner): "This site has MOVED OUT of just California! We are global now." (1) Keep the live country region design (e.g. /brazil/) for every scope; no preview rebuild or design review; EM-SCOPE-3 slice 3 is a parity refactor and World/continent scopes reuse that design once their view data exists. (2) Remove region-by-region status wording sitewide and make every country on the landing map open its region page (GLOBAL-WORDING). (3) Federal funding calls and awards become part of the plan, lower priority (FUND-GLOBAL, docs/FUNDING_GLOBAL_PLAN.md).
 - Consequences: no "live/in preparation/first" region labels in any UI; funding and other data sources are planned nationally/globally, not CA-only; the `framework/preview/` tooling stays a developer aid only.
+
+## ADR-ALERTS-FEED-RECOVERY-2026-12-07
+
+- The pilot missed its first send window because the primary Actions run had not started. The daily watchdog also counted failed upload attempts for the prior publication week toward the cooldown.
+- Add a Monday 13:47 UTC watchdog run, 30 minutes after the primary feed schedule and 13 minutes before sends open. The upload artifact must name the current publication week. Retry timing applies to attempts made in the current week. The regular daily watchdog still checks for later recovery.

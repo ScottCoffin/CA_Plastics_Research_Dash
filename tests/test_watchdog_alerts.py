@@ -27,9 +27,11 @@ def test_watchdog_monitors_weekly_alert_feed() -> None:
     assert "scripts/alerts_feed_health.py" in alerts_script
     assert "run download" in alerts_script
     assert "Research updates: weekly feed needs attention" in alerts_script
+    assert {"cron": "47 13 * * 1"} in workflow[True]["schedule"]  # PyYAML parses `on` as true.
 
     pages_job = jobs["watchdog"]
     assert pages_job["name"] == "Recover a missed Pages build"
+    assert pages_job["if"] == "github.event.schedule != '47 13 * * 1'"
     pages_script = "\n".join(step.get("run", "") for step in pages_job["steps"])
     assert 'workflow="build_deploy.yml"' in pages_script
 

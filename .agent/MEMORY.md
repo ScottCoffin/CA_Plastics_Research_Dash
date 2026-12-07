@@ -199,7 +199,7 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
   `[vars] ALERTS_OPEN` is "true" or "pilot" (pilot since 2026-12-01; ALERTS-HARDEN Worker c41fbc9b since 2026-12-02: pilot enrols/confirms/sends only to the HMAC
   allowlist in secrets ALERTS_PILOT_KEY/ALERTS_PILOT_ALLOWLIST); the */15 send cron checks the same. Cap/pause/mail ceilings are
   `[vars]` (80 readers; 20 + 80 mails/day; 2,400 digests/month); Resend webhook `/alerts/webhook/resend` (secret RESEND_WEBHOOK_SECRET).
-  `watchdog.yml` job `alerts-feed` reruns a missed weekly feed and opens an issue (no local machine needed; owner rule). The 03:17 cron also runs `alerts_purge.ts`
+  `watchdog.yml` job `alerts-feed` checks the exact week in the upload receipt. It runs daily at 11:47 UTC and Mondays at 13:47 UTC to recover a missed feed ahead of sends. The 03:17 cron also runs `alerts_purge.ts`
   (always, when ALERTS_DB is bound). Site pages `/updates`, `/updates/{confirm,manage,unsubscribe}` (`components/updates*.js`,
   constants in `components/api_config.js`); entry points render only when `UPDATES_OPEN` in `components/updates_entry.js` is
   true: flip it with ALERTS_OPEN, never before.

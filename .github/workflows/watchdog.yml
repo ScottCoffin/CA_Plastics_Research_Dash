@@ -3,6 +3,7 @@ name: Workflow watchdog
 on:
   schedule:
     - cron: "47 11 * * *"
+    - cron: "47 13 * * 1" # Recover the Monday feed before the 14:00 UTC send window.
   workflow_dispatch:
 
 permissions:
@@ -12,6 +13,7 @@ permissions:
 jobs:
   watchdog:
     name: Recover a missed Pages build
+    if: github.event.schedule != '47 13 * * 1'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -83,7 +85,7 @@ jobs:
             --workflow "$workflow" \
             --branch "$DEFAULT_BRANCH" \
             --limit 100 \
-            --json databaseId,createdAt,status,conclusion,url)"
+            --json databaseId,createdAt,event,status,conclusion,url)"
           artifact_root="$(mktemp -d)"
           while IFS= read -r run_id; do
             [[ -n "$run_id" ]] || continue

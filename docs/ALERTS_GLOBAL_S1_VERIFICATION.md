@@ -191,3 +191,25 @@ framework runtime checks, TypeScript and `git diff --check`. The 80-reader cohor
 exactly once, with 42 D1 statements at peak. An in-memory upgrade from migrations 0001 through 0003
 preserved usage and webhook counts, cleared a seeded plaintext retry, reconciled a seeded early
 event and passed the foreign-key check.
+
+## Pilot digest recovery (2026-12-07)
+
+The Monday feed had no scheduled run when checked at 16:10 UTC. D1 had one active pilot reader,
+the previous ready feed for November 23, and zero deliveries. Prior retries rebuilt that same week
+and returned HTTP 409 because it was already ready. The watchdog's elapsed-time cooldown had no
+publication-week boundary.
+
+The lead dispatched the weekly feed on main. Run 47863432525 uploaded the November 30–December 6
+publication week with 540 works. D1 recorded exactly one `sent` delivery with provider acceptance
+at 16:15:09 UTC. The owner still needs to verify inbox receipt and the H78 checks.
+[Weekly feed recovery run](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47863432525)
+
+The watchdog now checks `week_start` in successful upload receipts and runs on Mondays at 13:47
+UTC in addition to its daily check. Prior-week attempts do not hold the current week's cooldown.
+An already-ready current week prevents a duplicate dispatch. Tests reproduce the failed Sunday
+retry, missed Monday schedule, failed primary Monday run, and already-ready week.
+
+The candidate passed 4,536 Python tests. The same Worker and Framework sources passed 411
+Worker tests and the clean Framework build in the prerequisite checkpoint. Replaying the
+actual successful hosted upload receipt selected the current week and issued no duplicate
+dispatch.

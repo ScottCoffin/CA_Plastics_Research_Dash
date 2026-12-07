@@ -5,13 +5,13 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, time, timedelta
 from pathlib import Path
 from typing import Any
 
-STALE_AFTER = timedelta(days=7, hours=6)
 ISSUE_AFTER = timedelta(days=9)
 DISPATCH_COOLDOWN = timedelta(hours=20)
+SCHEDULED_RETRY_COOLDOWN = timedelta(minutes=30)
 
 
 def _date(value: str | None) -> datetime | None:
@@ -20,21 +20,24 @@ def _date(value: str | None) -> datetime | None:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
-def _artifact_uploaded(run: dict[str, Any], artifact_root: Path | None) -> bool:
+def _uploaded_week(run: dict[str, Any], artifact_root: Path | None) -> str | None:
     if "uploaded" in run:
-        return run["uploaded"] is True
+        return run.get("week_start") if run["uploaded"] is True else None
     if artifact_root is None:
-        return False
+        return None
     status_path = artifact_root / str(run.get("databaseId", "")) / "alerts-feed-status.json"
     try:
         status = json.loads(status_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return False
-    return (
-        status.get("schema") == "alerts-feed-status.v1"
+        return None
+    if (
+        isinstance(status, dict)
+        and status.get("schema") == "alerts-feed-status.v1"
         and status.get("uploaded") is True
         and status.get("reason") == "uploaded"
-    )
+    ):
+        return status.get("week_start")
+    return None
 
 
 def decide(
@@ -57,41 +60,35 @@ def decide(
             "reason": "run_in_progress",
         }
 
-    ready = next(
-        (
-            run
-            for run in ordered
-            if run.get("conclusion") == "success" and _artifact_uploaded(run, artifact_root)
-        ),
-        None,
-    )
+    now = now.astimezone(UTC)
+    monday = datetime.combine(now.date() - timedelta(days=now.weekday()), time.min, UTC)
+    expected_week = (monday.date() - timedelta(days=7)).isoformat()
+    uploaded = [
+        (run, week)
+        for run in ordered
+        if run.get("conclusion") == "success" and (week := _uploaded_week(run, artifact_root))
+    ]
+    ready = next((run for run, week in uploaded if week == expected_week), None)
     latest_created = _date(latest.get("createdAt"))
     latest_conclusion = latest.get("conclusion")
-    failed = latest_conclusion in {"failure", "cancelled", "timed_out"}
-    dispatch_cooldown_passed = latest_created is None or now - latest_created > DISPATCH_COOLDOWN
-    stale_ready = ready is None or (
-        (ready_created := _date(ready.get("createdAt"))) is None
-        or now - ready_created > STALE_AFTER
+    current_attempt = latest_created is not None and latest_created >= monday
+    failed = current_attempt and latest_conclusion in {"failure", "cancelled", "timed_out"}
+    cooldown = (
+        SCHEDULED_RETRY_COOLDOWN
+        if failed and latest.get("event") == "schedule"
+        else DISPATCH_COOLDOWN
     )
-    dispatch = (stale_ready or failed) and dispatch_cooldown_passed
-    if ready is None:
-        # Runs from before the status artifact carry no evidence. Raise an issue only once the
-        # recorded runs span the issue window without a ready week (or there are no runs).
-        oldest_created = _date(ordered[-1].get("createdAt")) if ordered else None
-        issue = failed or oldest_created is None or now - oldest_created > ISSUE_AFTER
+    if ready is not None:
+        dispatch, issue, reason = False, False, "healthy"
+    elif now < monday + timedelta(hours=13, minutes=47):
+        dispatch, issue, reason = False, False, "waiting_for_weekly_feed"
     else:
-        issue = failed
-        ready_created = _date(ready.get("createdAt"))
-        issue = issue or ready_created is None or now - ready_created > ISSUE_AFTER
-
-    if dispatch:
-        reason = "stale_ready_feed" if stale_ready else "failed_run"
-    elif (stale_ready or failed) and not dispatch_cooldown_passed:
-        reason = "dispatch_cooldown"
-    elif ready is None:
-        reason = "no_ready_run"
-    else:
-        reason = "healthy" if not stale_ready else "stale_ready_feed"
+        dispatch = not current_attempt or now - latest_created >= cooldown
+        # Report a current failure immediately, or an extended gap since the last verified upload.
+        history_run = uploaded[0][0] if uploaded else ordered[-1] if ordered else {}
+        history_date = _date(history_run.get("createdAt"))
+        issue = failed or history_date is None or now - history_date > ISSUE_AFTER
+        reason = "stale_ready_feed" if dispatch else "dispatch_cooldown"
     return {
         "dispatch": dispatch,
         "issue": issue,
