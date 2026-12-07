@@ -191,7 +191,10 @@ describe("renderDigest", () => {
     expect(out.text).not.toContain("W4");
     expect(out.text).toContain("A. Researcher, B. Scientist | Open Research Archive");
     expect(out.text).toContain("Tags: T1, T2, T3");
-    expect(out.text).toContain("Preview: “A useful abstract preview");
+    expect(out.text).toContain("“A useful abstract preview");
+    expect(out.text).not.toContain("Preview: “");
+    expect(out.html).toContain(">“A useful abstract preview");
+    expect(out.html).not.toContain("<strong>Preview:</strong>");
     expect(out.html).toContain("table-layout:fixed");
   });
 
@@ -230,7 +233,7 @@ describe("renderDigest", () => {
       settingsUrl: "https://x/s",
       unsubscribeUrl: "https://x/u",
     });
-    const preview = out.text.match(/Preview: “([^”]+)”/)?.[1] ?? "";
+    const preview = out.text.match(/^ {3}“([^”]+)”$/m)?.[1] ?? "";
     expect(Array.from(preview).length).toBeLessThanOrEqual(175);
     expect(preview.endsWith("…")).toBe(true);
     expect(preview).not.toContain("\uFFFD");

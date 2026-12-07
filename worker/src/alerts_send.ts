@@ -324,7 +324,7 @@ function renderPaperFragment(m: MatchedWork, index: number, maxExcerpt: number):
   }
   const lines = [`${index + 1}. ${w.title}`, `   ${meta}`];
   if (tags.length) lines.push(`   Tags: ${tags.join(", ")}`);
-  if (excerptText) lines.push(`   Preview: “${excerptText}”`);
+  if (excerptText) lines.push(`   “${excerptText}”`);
   if (readMore) lines.push(`   Read more: ${readMore}`);
   lines.push(`   OpenAlex: ${workUrl}`);
   const text = lines.join("\n");
@@ -333,7 +333,7 @@ function renderPaperFragment(m: MatchedWork, index: number, maxExcerpt: number):
     `<div style="margin:0 0 20px;${style}"><a href="${escapeHtml(workUrl)}" style="color:#17263D;font-size:17px;font-weight:bold;text-decoration:underline">${escapeHtml(w.title)}</a>` +
     `<div style="margin:4px 0 0;color:#436487;font-size:13px;line-height:1.5">${escapeHtml(meta)}</div>` +
     (tags.length ? `<div style="margin:5px 0 0;color:#436487;font-size:12px;line-height:1.45"><strong>Tags:</strong> ${escapeHtml(tags.join(", "))}</div>` : "") +
-    (excerptText ? `<div style="margin:8px 0 0;font-size:15px;line-height:1.55"><strong>Preview:</strong> “${escapeHtml(excerptText)}”${readMore ? ` <a href="${escapeHtml(readMore)}" style="color:#436487;text-decoration:underline">Read more</a>` : ""}</div>` : "") +
+    (excerptText ? `<div style="margin:8px 0 0;font-size:15px;line-height:1.55">“${escapeHtml(excerptText)}”${readMore ? ` <a href="${escapeHtml(readMore)}" style="color:#436487;text-decoration:underline">Read more</a>` : ""}</div>` : "") +
     `</div>`;
   return { text, html, textBytes: bytes(text), htmlBytes: bytes(html) };
 }

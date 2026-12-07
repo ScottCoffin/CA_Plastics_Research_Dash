@@ -247,3 +247,11 @@ did not send another pilot email.
 Live Chromium at 1440 and 390 px verified the deployed stop page with an intercepted API response
 and a synthetic token. Each viewport sent one request after the click and showed a focused
 confirmation. [Hosted Pages](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47927805189)
+
+The owner approved the synthetic layout and requested the quoted abstract excerpt start directly.
+Worker `2b4095ab-16f2-4331-b026-ee5f4aa72575` removes the prefix in HTML and plain text. Gemini
+drafted the scoped source and test edits and Luna independently checked the fixture procedure.
+The normal and stress fixtures still show 40 of 87 and 14 of 540 papers and fit both byte limits.
+Chromium checks passed at 1440 and 390 px. Typechecking passed. The first full Worker run passed
+412 of 415 checks, with three group integration timeouts under concurrent load. All three passed
+on serial replay, and the 30 digest tests passed on a dedicated run.

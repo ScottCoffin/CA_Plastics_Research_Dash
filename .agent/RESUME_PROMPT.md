@@ -9,19 +9,19 @@ You are Codex Sol, taking over as lead for Plastiverse Live in `C:\Users\scoff\C
 
 ## Routing
 
-Use Light unless the owner selects another route. Read `.agent/README.md`, `.agent/TODO.md`, and the selected task contract before editing. Complete one dependency-satisfied checkpoint at a time. Delegate bounded work to Codex Luna with exact files and tests when authorized. For useful independent analysis, use the bounded headless Gemini `agy` workflow in `AGENTS.md`, with an explicit low-cost model, timeout, JSON schema and envelope validation. Preserve unrelated work and stage only the current checkpoint.
+Use Light unless the owner selects another route. Read `.agent/README.md`, `.agent/TODO.md`, and the selected task contract before editing. Complete one dependency-satisfied checkpoint at a time. Delegate bounded work to Codex Luna with exact files and tests when authorized. Use the headless Gemini `agy` workflow in `AGENTS.md` wherever bounded drafting, analysis, or review helps. Use an explicit low-cost model, timeout, JSON schema and envelope validation. Preserve unrelated work and stage only the current checkpoint.
 
 ## State on 2026-12-07
 
-- ALERTS-FEED-RECOVERY is live (`ebe18bfda`). Run `47863432525` uploaded 540 works for November 30–December 6. Resend accepted one pilot email at 16:15:09 UTC, and the owner received it. The Monday 13:47 UTC check verifies the specific week. The hosted replay did not dispatch a duplicate.
-- ALERTS-DIGEST is live (`318acb359`, D1 migration 0005, Worker `88009fa6`). The owner’s unsubscribe was recorded. The revised stop page shows confirmation and passed live 1440 and 390 px checks with a synthetic token. Digests report topic and region counts and show up to 40 compact papers. The revised email still needs an inbox check. `UPDATES_OPEN` is false and `ALERTS_OPEN` is `"pilot"`.
-- OWNER-FIXES-2 is live (`6139a2190`, `d630aa9e3`, `14601ec89`, seal `076657a7e`). All 207 non-California regions were rebuilt. R2 published 83,470 PUTs across 195 regions. Regional author profiles check current membership. San Marino and the current group scopes were published separately (`096fd322a`). See `.agent/HANDOFF.md` and the verification notes.
-- The December 3 interrupted career fetch saved 600 lookups in `data/interim/region_author_metrics.json`. Norway has career years live. Prior local edits to `AGENTS.md` and `CLAUDE.md` belong to the owner.
+- ALERTS-FEED-RECOVERY is live (`ebe18bfda`). Run `47863432525` uploaded 540 works for November 30–December 6. The owner received the recovered pilot email. The Monday 13:47 UTC watchdog checks the specific publication week.
+- ALERTS-DIGEST is live (`318acb359`, seal `cc3a45974`, D1 migration 0005). The owner approved the synthetic layout. Worker `2b4095ab` starts the abstract excerpt directly in both email formats. Chromium passed at 1440 and 390 px. The live stop page shows confirmation. H78 still needs an inbox check. `UPDATES_OPEN` is false and `ALERTS_OPEN` is `"pilot"`.
+- OWNER-FIXES-2 is live (`6139a2190`, `d630aa9e3`, `14601ec89`, seal `076657a7e`). All 207 non-California regions were rebuilt and 83,470 PUTs published across 195 R2 regions. Profiles check current regional authorship membership. San Marino and the group scopes were published separately (`096fd322a`).
+- REGION-CAREER is in progress. Norway is live. The 107-credit Kenya and Costa Rica fetch completed and the cached years cover all 121 profiles. The full local gate stalled at 80%. Save or reuse `scratch/dec07_career_candidate.patch` and the current cache. No Kenya or Costa Rica career release was published. See `.agent/HANDOFF.md` for the candidate receipt. Local owner edits to `AGENTS.md` and `CLAUDE.md` are outside release commits.
 
 ## Next logical batch
 
-1. REGION-CAREER. Check the authenticated OpenAlex allowance and recount pending authors. Use `scripts/fetch_region_author_metrics.py --career` in budgeted batches, then rebuild and publish the affected data. Start with a small Pages and R2 batch. Keep cloud integration tied to GLOBAL-CLOUD-REFRESH.
-2. EM-SCOPE-3 slice 3. Refactor country routes for parity with the live design accepted in H80. Follow `docs/EM_SCOPE_3_PHASE3_PLAN.md` and verify live at both viewport widths.
+1. REGION-CAREER. Inspect the saved candidate and rerun the full isolated gate with visible progress. Publish Kenya on Pages and Costa Rica on R2 after the gate. Verify the two Authors pages at both viewport widths. Recheck OpenAlex allowance and continue the remaining 73,483 due profiles in budgeted batches using `scripts/fetch_region_author_metrics.py --career`. Keep cloud integration tied to GLOBAL-CLOUD-REFRESH.
+2. EM-SCOPE-3 slice 3. Refactor country routes for parity with the live country design accepted in H80. Follow `docs/EM_SCOPE_3_PHASE3_PLAN.md` and verify live at both viewport widths.
 3. GLOBAL-CLOUD-REFRESH slice 2. Follow `docs/GLOBAL_CLOUD_REFRESH_S2_PLAN.md` for shadow delta, identical replay, the weekly delta, and cold recovery.
 
 ## Owner-triggered side tasks

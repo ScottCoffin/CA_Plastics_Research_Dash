@@ -1063,3 +1063,4 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - The owner asked for a full-width digest with topic and place detail and more visible papers, and a confirmation after stopping updates. Keep the confirmed settings and withdrawal workflow.
 - Count distinct matching works for each selected topic and place rule. Broad rules add observed topic and affiliation-country pairs. Label overlap and show the number of papers displayed.
 - Render up to 40 compact paper entries within 80 KiB HTML and 20 KiB plain text. Keep titles, available author names and venues, tags, and short excerpts. Add the optional author field with a default empty array. Deploy the migration before the Worker and preserve existing staged feed checksums.
+- The owner approved the synthetic layout. Start the quoted abstract excerpt directly in HTML and plain text.
