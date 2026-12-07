@@ -569,7 +569,7 @@ const recoverMarkup = `
 export async function mountManage(root) {
   if (!root) return;
   let token = takeToken();
-  root.innerHTML = `<p class="upd-status" data-status="page" role="status"></p>
+  root.innerHTML = `<p class="upd-status" data-status="page" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
     <button class="upd-btn primary" type="button" data-open-settings hidden>Open settings</button>
     <section class="upd-section" data-manage hidden aria-labelledby="upd-manage-title">
       <h2 id="upd-manage-title">Your research alerts</h2>
@@ -583,8 +583,11 @@ export async function mountManage(root) {
     </section>
     ${recoverMarkup}
     ${homeLink}`;
-  const pageStatus = (text) => {
-    root.querySelector('[data-status="page"]').textContent = text;
+  const pageStatus = (text, kind = "") => {
+    const line = root.querySelector('[data-status="page"]');
+    line.textContent = text;
+    if (kind) line.dataset.kind = kind;
+    else delete line.dataset.kind;
   };
   let csrfToken = null;
   let recoverWidget = null;
@@ -743,7 +746,8 @@ export async function mountManage(root) {
         csrfToken = null;
         manage.hidden = true;
         recover.hidden = true;
-        pageStatus("Weekly updates are stopped. You will not get more research emails.");
+        pageStatus("Weekly updates are stopped. You will not get more research emails.", "success");
+        root.querySelector('[data-status="page"]').focus();
         return;
       }
       button.disabled = false;
@@ -760,12 +764,15 @@ export async function mountUnsubscribe(root) {
   const token = takeToken();
   root.innerHTML = `<section class="upd-panel" aria-labelledby="upd-unsub-title">
     <h1 id="upd-unsub-title">Stop research updates</h1>
-    <p class="upd-status" data-status="unsub" role="status"></p>
+    <p class="upd-status" data-status="unsub" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
     <div data-action></div>
     ${homeLink}
   </section>`;
-  const status = (text) => {
-    root.querySelector('[data-status="unsub"]').textContent = text;
+  const status = (text, kind = "") => {
+    const line = root.querySelector('[data-status="unsub"]');
+    line.textContent = text;
+    if (kind) line.dataset.kind = kind;
+    else delete line.dataset.kind;
   };
   const action = root.querySelector("[data-action]");
   if (!token) {
@@ -780,7 +787,8 @@ export async function mountUnsubscribe(root) {
     const result = await alertsApi("/alerts/unsubscribe", {method: "POST", body: {token}});
     if (result.ok) {
       action.innerHTML = "";
-      status("Weekly updates are stopped. You will not get more research emails.");
+      status("Weekly updates are stopped. You will not get more research emails.", "success");
+      root.querySelector('[data-status="unsub"]').focus();
       return;
     }
     button.disabled = false;

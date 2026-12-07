@@ -213,3 +213,26 @@ The candidate passed 4,536 Python tests. The same Worker and Framework sources p
 Worker tests and the clean Framework build in the prerequisite checkpoint. Replaying the
 actual successful hosted upload receipt selected the current week and issued no duplicate
 dispatch.
+
+The hosted watchdog completed its healthy replay on the production branch, and the latest
+weekly feed run stayed at 47863432525. [Hosted watchdog run](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47927568481)
+
+## Pilot digest revisions (2026-12-07)
+
+The owner checked the email and confirmed that Edit digest opened settings and Stop these updates
+opened the right page. The production database recorded the unsubscribe. The stop pages now show
+and focus a visible confirmation after the API succeeds.
+
+The full-width digest reports exact counts for selected topic combinations and places. Broad rules
+also show the top six observed topic and affiliation-country pairs. It displays up to 40 papers
+with linked titles, available venue and author names, tags, and short abstract previews. Each entry
+shows up to five authors and uses “et al.” where more names are available. Migration 0005 adds an
+optional author-name field to the feed path. Chunks staged before the migration keep their checksum
+and can publish with empty author names.
+
+The clean candidate passed 4,537 Python tests, 415 Worker tests and the Framework build.
+Chromium verified the unsubscribe confirmation and the full-width synthetic digests at 1440 and
+390 px. The normal fixture showed 40 of 87 papers. The long-metadata fixture showed 14 of 540 to
+stay under the 20 KiB text limit. Both stayed under the 80 KiB HTML limit. The renderer’s median
+local Node time was 1.53 ms on the normal fixture and 3.76 ms on the stress fixture. Cloudflare CPU
+measurement remains an owner-triggered step after the pilot email is accepted.

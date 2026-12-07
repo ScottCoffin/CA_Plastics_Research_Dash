@@ -302,13 +302,14 @@ function makeEl() {
   const children = new Map();
   const listeners = {};
   const el = {
-    textContent: "", innerHTML: "", disabled: false, hidden: false, dataset: {}, listeners,
+    textContent: "", innerHTML: "", disabled: false, hidden: false, dataset: {}, listeners, focused: false,
     querySelector(sel) {
       if (!children.has(sel)) children.set(sel, makeEl());
       return children.get(sel);
     },
     querySelectorAll() { return []; },
     addEventListener(type, fn) { listeners[type] = fn; },
+    focus() { el.focused = true; },
     async click() { await listeners.click({currentTarget: el, target: el}); },
   };
   return el;
@@ -371,6 +372,10 @@ check("unsubscribe page: no request on load, token stripped, one POST after the 
   assert.ok(!urlCalls[0].includes("token"));
   await root.querySelector("[data-action]").querySelector("[data-stop]").click();
   assert.deepEqual(requests.map((r) => r.method), ["POST"]);
+  const success = root.querySelector('[data-status="unsub"]');
+  assert.match(success.textContent, /Weekly updates are stopped/);
+  assert.equal(success.dataset.kind, "success");
+  assert.equal(success.focused, true, "success is focused after the stop button is removed");
 });
 
 check("a malformed or missing token is stripped too and sends nothing", async () => {
@@ -448,6 +453,10 @@ check("manage page: exchanges once, then uses the cookie and CSRF header for sav
   }
   assert.deepEqual(JSON.parse(writes[2].body), {action: "unsubscribe"});
   assert.equal(root.querySelector("[data-manage]").hidden, true);
+  const stopped = root.querySelector('[data-status="page"]');
+  assert.match(stopped.textContent, /Weekly updates are stopped/);
+  assert.equal(stopped.dataset.kind, "success");
+  assert.equal(stopped.focused, true, "manage page announces the visible stop confirmation");
 });
 
 check("all email pages strip fragment tokens before requesting anything and keep legacy link support", async () => {

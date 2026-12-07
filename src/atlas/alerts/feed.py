@@ -18,7 +18,7 @@ from datetime import date, timedelta
 from typing import Any
 from urllib.parse import urlencode
 
-from atlas.ingest.normalize import compact_id
+from atlas.ingest.normalize import compact_id, redact_emails
 from atlas.ingest.openalex import OPENALEX_BASE
 from atlas.nlp.labels import _taxonomy_tags
 from atlas.regions.scope import registry_row_matcher
@@ -30,6 +30,8 @@ SOURCE_BATCH = 100
 CREDITS_PER_PAGE = 10
 EXCERPT_MAX_WORDS = 80
 EXCERPT_MAX_BYTES = 1200
+AUTHOR_NAME_MAX = 100
+AUTHOR_NAMES_MAX = 20
 SOURCE_FIELDS = "id,display_name,issn_l,summary_stats,type"
 RUN_STATUSES = frozenset({"complete", "empty", "exhausted", "partial"})
 ABSTRACT_STATES = frozenset({"unavailable", "complete", "truncated"})
@@ -197,6 +199,33 @@ def _text(value: object) -> str:
     return _normalise_space(str(value or ""))
 
 
+def _author_display_names(authorships: object) -> list[str]:
+    """Bound author display names and remove contact emails before serialising the feed."""
+
+    names: list[str] = []
+    seen: set[str] = set()
+    if not isinstance(authorships, list):
+        return names
+    for authorship in authorships:
+        if not isinstance(authorship, Mapping):
+            continue
+        author = authorship.get("author")
+        if not isinstance(author, Mapping):
+            continue
+        name = author.get("display_name")
+        if not isinstance(name, str):
+            continue
+        without_email = redact_emails(name).replace("[email removed]", "")
+        cleaned = _normalise_space(without_email).strip(" <>")[:AUTHOR_NAME_MAX].rstrip()
+        key = cleaned.casefold()
+        if cleaned and key not in seen:
+            names.append(cleaned)
+            seen.add(key)
+        if len(names) >= AUTHOR_NAMES_MAX:
+            break
+    return names
+
+
 def normalize_work(
     work: Mapping[str, Any],
     *,
@@ -270,6 +299,7 @@ def normalize_work(
         "country_codes": sorted(country_codes),
         "region_ids": sorted(region_ids),
         "author_ids": sorted(author_ids),
+        "author_names": _author_display_names(work.get("authorships")),
         "institution_ids": sorted(institution_ids),
         "source_id": compact_id(source.get("id")) or None,
         "source_type": _text(source.get("type")) or None,

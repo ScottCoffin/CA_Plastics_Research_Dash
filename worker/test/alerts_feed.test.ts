@@ -60,6 +60,7 @@ describe("feed upload", () => {
           country_codes: ["KE", "NO"],
           region_ids: ["norway"],
           author_ids: ["https://openalex.org/A5"],
+          author_names: ["Ada Lovelace", "Grace Hopper grace@example.org"],
           institution_ids: ["I7"],
           source_id: "S1",
           topic_ids: ["t1", "t2"],
@@ -71,6 +72,10 @@ describe("feed upload", () => {
     );
     expect(res.status).toBe(200);
     expect(await n("alert_works")).toBe(3);
+    const names = await db().prepare("SELECT author_names_json FROM alert_works WHERE work_id = 'W1'").first<{ author_names_json: string }>();
+    expect(JSON.parse(names?.author_names_json ?? "null")).toEqual(["Ada Lovelace", "Grace Hopper"]);
+    const legacyNames = await db().prepare("SELECT author_names_json FROM alert_works WHERE work_id = 'W2'").first<{ author_names_json: string }>();
+    expect(legacyNames?.author_names_json).toBe("[]");
     expect(await n("alert_week_sources")).toBe(1);
     expect(await n("alert_staged_chunks")).toBe(0);
     const keys = await db()
@@ -106,6 +111,17 @@ describe("feed upload", () => {
     expect(((await (await upload("/alerts/feed/chunk", body)).json()) as { status: string }).status).toBe("duplicate");
     expect(await n("alert_staged_chunks")).toBe(1);
     expect((await upload("/alerts/feed/chunk", { ...body, items: [work("W9")] })).status).toBe(409);
+  });
+
+  it("resumes chunks staged before author names were added", async () => {
+    const body = { week_start: WEEK, build_id: BUILD, kind: "works", chunk: 0, total_chunks: 1, items: [work("W1")] };
+    expect((await upload("/alerts/feed/chunk", body)).status).toBe(200);
+    const staged = await db().prepare("SELECT rows_json FROM alert_staged_chunks").first<{ rows_json: string }>();
+    expect(JSON.parse(staged!.rows_json)[0]).not.toHaveProperty("author_names_json");
+    expect(await (await upload("/alerts/feed/chunk", body)).json()).toMatchObject({ status: "duplicate" });
+    const manifest = { week_start: WEEK, build_id: BUILD, status: "complete", count: 1, sources_count: 0, query_version: "q", taxonomy_version: "t" };
+    expect((await upload("/alerts/feed/publish", manifest)).status).toBe(200);
+    expect(await db().prepare("SELECT work_id, author_names_json FROM alert_works").first()).toEqual({ work_id: "W1", author_names_json: "[]" });
   });
 
   it("refuses to publish when a chunk is missing or counts differ, and publishes nothing", async () => {
@@ -179,5 +195,7 @@ describe("feed upload", () => {
     expect((await upload("/alerts/feed/chunk", { ...good, chunk: 1 })).status).toBe(400);
     expect((await upload("/alerts/feed/chunk", { ...good, items: Array.from({ length: 201 }, (_, i) => work(`W${i + 1}`)) })).status).toBe(400);
     expect((await upload("/alerts/feed/chunk", { ...good, items: [{ id: "bad" }] })).status).toBe(400);
+    expect((await upload("/alerts/feed/chunk", { ...good, items: [work("W1", { author_names: ["A".repeat(101)] })] })).status).toBe(400);
+    expect((await upload("/alerts/feed/chunk", { ...good, items: [work("W1", { author_names: Array.from({ length: 21 }, () => "A") })] })).status).toBe(400);
   });
 });

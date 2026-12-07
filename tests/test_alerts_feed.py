@@ -154,7 +154,23 @@ def test_multi_country_work_lists_each_country_once(taxonomy, rules):
     record = _normalise(work, taxonomy, rules)
     assert record["country_codes"] == ["DE", "US"]
     assert record["author_ids"] == ["A1", "A2", "A3"]
+    assert record["author_names"] == []
     assert record["institution_ids"] == ["I1", "I2", "I3"]
+
+
+def test_author_display_names_are_ordered_bounded_and_email_cleaned(taxonomy, rules):
+    work = _work(
+        "W1",
+        authorships=[
+            {"author": {"display_name": "  Ada  Lovelace ", "id": "A1"}},
+            {"author": {"display_name": "Grace Hopper <grace@example.org>", "id": "A2"}},
+            {"author": {"display_name": "X" * 120, "id": "A3"}},
+            {"author": {"display_name": "", "id": "A4"}},
+        ],
+    )
+    record = _normalise(work, taxonomy, rules)
+    assert record["author_names"] == ["Ada Lovelace", "Grace Hopper", "X" * 100]
+    assert "@" not in json.dumps(record)
 
 
 def test_california_work_gets_registry_region_id(taxonomy, rules, institution_regions):
@@ -273,6 +289,7 @@ def test_raw_affiliation_strings_never_reach_the_record(taxonomy, rules):
         "country_codes",
         "region_ids",
         "author_ids",
+        "author_names",
         "institution_ids",
         "source_id",
         "source_type",

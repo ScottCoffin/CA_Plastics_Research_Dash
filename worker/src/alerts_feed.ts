@@ -17,6 +17,9 @@ const SOURCE_RE = /^S\d{1,15}$/;
 const AUTHOR_RE = /^A\d{1,15}$/;
 const INSTITUTION_RE = /^I\d{1,15}$/;
 const TOPIC_RE = /^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$/;
+const AUTHOR_NAME_MAX = 100;
+const AUTHOR_NAMES_MAX = 20;
+const AUTHOR_EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/g;
 const SUCCESS_STATUSES = new Set(["complete", "empty"]);
 const NO_REFERRER = { "Referrer-Policy": "no-referrer" };
 
@@ -66,6 +69,19 @@ function textList(raw: unknown): string[] | null {
   return raw as string[];
 }
 
+function authorNameList(raw: unknown): string[] | null {
+  if (raw === undefined || raw === null) return [];
+  if (!Array.isArray(raw) || raw.length > AUTHOR_NAMES_MAX || raw.some((x) => typeof x !== "string" || [...x].length > AUTHOR_NAME_MAX)) return null;
+  const names: string[] = [];
+  for (const value of raw as string[]) {
+    // Names are display-only metadata. Never persist an email, even from an older or
+    // externally generated feed, and keep the same short bound as the Python producer.
+    const name = value.replace(AUTHOR_EMAIL_RE, "").replace(/[\s\u00a0]+/g, " ").trim();
+    if (name) names.push(name);
+  }
+  return names;
+}
+
 interface StagedWork {
   row: Record<string, unknown>;
   keys: [string, string, string][];
@@ -85,8 +101,9 @@ function normaliseWork(raw: unknown): StagedWork | null {
   const countries = textList(w.country_codes);
   const regions = textList(w.region_ids);
   const authors = idList(w.author_ids, AUTHOR_RE);
+  const authorNames = authorNameList(w.author_names);
   const institutions = idList(w.institution_ids, INSTITUTION_RE);
-  if (topics === null || countries === null || regions === null || authors === null || institutions === null) return null;
+  if (topics === null || countries === null || regions === null || authors === null || authorNames === null || institutions === null) return null;
   if (topics.some((t) => !TOPIC_RE.test(t))) return null;
   const hasSource = w.source_id !== null && w.source_id !== undefined && w.source_id !== "";
   const sourceId = hasSource ? idOf(w.source_id, SOURCE_RE) : null;
@@ -103,6 +120,7 @@ function normaliseWork(raw: unknown): StagedWork | null {
     row: {
       id,
       title: w.title.trim().slice(0, 500),
+      ...(authorNames.length ? { author_names_json: JSON.stringify(authorNames) } : {}),
       published_at: publishedAt,
       source_id: sourceId,
       source_type: typeof w.source_type === "string" ? w.source_type.slice(0, 40) : null,
@@ -298,9 +316,9 @@ async function handlePublish(request: Request, db: D1Database, now: number): Pro
       .bind(weekStart, buildId, count, keyTotal, sourcesCount, meta.results.length, now, queryVersion, taxonomyVersion, status),
     db
       .prepare(
-        "INSERT OR IGNORE INTO alert_works (week_start, work_id, title, published_at, source_id, source_type, abstract_excerpt, abstract_state, url) " +
-          "SELECT sc.week_start, json_extract(j.value, '$.id'), json_extract(j.value, '$.title'), json_extract(j.value, '$.published_at'), " +
-          "json_extract(j.value, '$.source_id'), json_extract(j.value, '$.source_type'), json_extract(j.value, '$.excerpt'), " +
+        "INSERT OR IGNORE INTO alert_works (week_start, work_id, title, author_names_json, published_at, source_id, source_type, abstract_excerpt, abstract_state, url) " +
+          "SELECT sc.week_start, json_extract(j.value, '$.id'), json_extract(j.value, '$.title'), COALESCE(json_extract(j.value, '$.author_names_json'), '[]'), " +
+          "json_extract(j.value, '$.published_at'), json_extract(j.value, '$.source_id'), json_extract(j.value, '$.source_type'), json_extract(j.value, '$.excerpt'), " +
           `json_extract(j.value, '$.state'), json_extract(j.value, '$.url') ${stagedFrom("rows_json", "works")}`,
       )
       .bind(weekStart, buildId),

@@ -92,6 +92,7 @@ body:has(.upd) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); 
 .upd .upd-panel h3 { margin: 0 0 6px; font-size: 19px; font-weight: 600; }
 .upd .upd-panel p { margin: 0; }
 .upd .upd-panel .upd-status { font-size: 16px; color: var(--pv-ink); margin: 0 0 12px; }
+.upd .upd-status[data-kind="success"] { margin: 12px 0; padding: 12px 14px; border: 2px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink); font-weight: 700; }
 .upd .upd-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .upd .upd-links { margin-top: 18px; font-size: 14px; color: var(--pv-ink-2); }
 .upd .upd-recover { border-top: 1px solid var(--pv-ink); }

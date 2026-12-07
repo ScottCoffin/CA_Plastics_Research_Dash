@@ -127,6 +127,8 @@ doesn't undo an exclusion.
    count and checksum. Each work carries ID, title, publication date, topic
    IDs, country and registry-region IDs, author and institution IDs, and its
    primary OpenAlex source ID, source type, and DOI/publisher URL where known.
+   Where available, include the first 20 distinct author display names in
+   authorship order, with contact emails removed and each name capped at 100 characters.
    Reconstruct abstract text from the OpenAlex work's `abstract_inverted_index`, normalize whitespace and
    carry a plain-text excerpt capped at 80 words and 1,200 UTF-8 bytes, ending
    at a Unicode word boundary. Use a grapheme boundary if a single token alone
@@ -156,16 +158,21 @@ doesn't undo an exclusion.
    a stale payload and recalculate only if no send was attempted. Rank newest
    first with work ID as a stable tie-break after applying the journal screens.
    Lead with the count of unique qualifying works before the display limit
-   and a breakdown by selected places. Count a work once within each place.
+   and a breakdown for each selected topic combination and place. Count a work once
+   within each combination and place. For broad subscriptions, show a short ranked
+   breakdown of observed topic and affiliation-country pairs when available.
    Show an overlap note when a work counts in more than one place and include
    a count for works that matched only through follows when applicable.
-   Show up to 10 works, each with its abstract excerpt when available. For a
-   truncated excerpt, add a **Read more** link to its DOI/publisher landing
+   Show up to 40 works within the message budgets. Each compact entry includes
+   the title, available author names and venue, Plastiverse Live tags, and a short
+   abstract preview of up to 175 characters when available. For a truncated
+   preview, add a **Read more** link to its DOI/publisher landing
    page when known, otherwise to the OpenAlex work record. Link the title to
    the OpenAlex work. Include those links in plain text and offer a link to
    explore more research. Skip mail for zero matches.
-   Use the shared [branded mail shell](../worker/src/templates.ts) with plain
-   text and a footer for settings and unsubscribe.
+   Use the full-width variant of the shared [branded mail shell](../worker/src/templates.ts),
+   with plain text and a footer for settings and unsubscribe. Show and focus a
+   visible receipt after a reader confirms stopping updates on the site.
 5. A unique subscriber/week row, a short claim lease and a Resend idempotency
    key prevent duplicate sends. Freeze the exact payload for retries within
    the provider's 24-hour window, and stop retries on withdrawal or a change
@@ -284,9 +291,9 @@ provider's actual monthly quota cycle. Use a shared mail gate and account usage
 checks to give existing sign-in mail priority. Reduce capacity if existing mail,
 retries, or measured Worker/D1 usage need more headroom.
 
-Abstracts and the summary still fit in one email per matched recipient, so the
+The paper previews and summary share one email per matched recipient, so the
 recorded Resend free-tier counts stay the same. Check message size instead.
-Start with at most 10 displayed works and the excerpt cap above. Budget at
+Start with at most 40 displayed works and the preview cap above. Budget at
 most 80 KiB of final UTF-8 HTML and 20 KiB of final plain text for a digest,
 including the template and links. Measure after escaping, using long titles,
 non-ASCII text and the maximum breakdown size in a worst-case fixture. If a
@@ -368,5 +375,5 @@ ntfy links available.
 8. **New, recommended.** Start with no journal exclusions and the threshold
    off. On opt-in, suggest a minimum of 1.0 for OpenAlex two-year mean citedness.
    Keep unknown values eligible unless the journal is explicitly excluded.
-9. **New, recommended.** Include up to 80 words and 1,200 UTF-8 bytes per
-   available abstract, with a **Read more** link for any trimmed excerpt.
+9. **Revised after the December 7 pilot.** Display compact paper entries with a short
+   preview and keep the **Read more** link. Save the bounded source excerpt for the weekly feed.

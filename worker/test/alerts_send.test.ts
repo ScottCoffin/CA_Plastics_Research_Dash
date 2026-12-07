@@ -149,8 +149,8 @@ describe("matchWorks", () => {
 });
 
 describe("renderDigest", () => {
-  it("shows up to 10 works, links titles to OpenAlex and adds Read more only for trimmed excerpts", () => {
-    const works = Array.from({ length: 12 }, (_, i) =>
+  it("shows more than 10 works, links titles to OpenAlex and adds Read more only for trimmed excerpts", () => {
+    const works = Array.from({ length: 45 }, (_, i) =>
       rec(`W${100 + i}`, {
         publishedAt: Date.UTC(2026, 10, 3) - i * 1000,
         excerpt: `Excerpt ${i}`,
@@ -160,8 +160,8 @@ describe("renderDigest", () => {
     );
     const out = renderDigest({ match: matchWorks(prefs(), works), weekStart: weekMs(WEEK), siteOrigin: "https://plastiverse.live", settingsUrl: "https://x/s", unsubscribeUrl: "https://x/u" });
     expect(out.shown).toHaveLength(DISPLAY_LIMIT);
-    expect(out.subject).toBe("New plastics research for your updates: 12 papers (week of 2026-11-02)");
-    expect(out.text).toContain("Showing the 10 newest of 12");
+    expect(out.subject).toBe("New plastics research for your updates: 45 papers (week of 2026-11-02)");
+    expect(out.text).toContain("Showing the 40 newest of 45");
     expect(out.text).toContain("Read more: https://doi.org/10.1/x");
     expect(out.text).toContain("Read more: https://openalex.org/W101");
     expect(out.text.match(/Read more:/g)).toHaveLength(2);
@@ -169,10 +169,77 @@ describe("renderDigest", () => {
     expect(out.text).toContain("Explore more research: https://plastiverse.live/");
   });
 
+  it("counts unique papers per selected topic combination and matched place, and shows readable metadata", () => {
+    const selected = [{ allTopics: false, topics: ["t1", "t2"], places: ["KE", "NO"] }];
+    const works = [
+      rec("W1", { topics: ["t1", "t2", "t3"], places: ["world", "KE", "NO"], authorNames: ["A. Researcher", "B. Scientist"], sourceName: "Open Research Archive", excerpt: "A useful abstract preview that should be clearly marked as a short preview.", abstractState: "complete" }),
+      rec("W2", { topics: ["t1", "t2"], places: ["world", "KE"] }),
+      rec("W3", { topics: ["t1", "t2"], places: ["world", "NO"] }),
+      rec("W4", { topics: ["t1"], places: ["world", "KE"] }),
+    ];
+    const out = renderDigest({
+      match: matchWorks(prefs({ rules: selected }), works),
+      preferences: { rules: selected },
+      weekStart: weekMs(WEEK),
+      siteOrigin: "https://plastiverse.live",
+      settingsUrl: "https://x/s",
+      unsubscribeUrl: "https://x/u",
+    });
+    expect(out.text).toContain("By topic and place:");
+    expect(out.text).toContain("T1 + T2 · Kenya: 2 papers");
+    expect(out.text).toContain("T1 + T2 · Norway: 2 papers");
+    expect(out.text).not.toContain("W4");
+    expect(out.text).toContain("A. Researcher, B. Scientist | Open Research Archive");
+    expect(out.text).toContain("Tags: T1, T2, T3");
+    expect(out.text).toContain("Preview: “A useful abstract preview");
+    expect(out.html).toContain("table-layout:fixed");
+  });
+
+  it("adds a bounded actual tag by country breakdown for broad rules and excludes non-country place keys", () => {
+    const selected = [{ allTopics: true, topics: [], places: ["world"] }];
+    const works = [
+      rec("W1", { topics: ["air", "plastisphere"], places: ["world", "africa", "KE", "NO", "US-CA", "XX"] }),
+      rec("W2", { topics: ["air"], places: ["world", "africa", "KE"] }),
+      rec("W3", { topics: [], places: ["world", "NO"] }),
+    ];
+    const out = renderDigest({
+      match: matchWorks(prefs({ rules: selected }), works),
+      preferences: { rules: selected },
+      weekStart: weekMs(WEEK),
+      siteOrigin: "https://plastiverse.live",
+      settingsUrl: "https://x/s",
+      unsubscribeUrl: "https://x/u",
+    });
+    expect(out.text).toContain("All topics · Worldwide: 3 papers");
+    expect(out.text).toContain("Actual tagged topics × affiliation countries (top 4):");
+    expect(out.text).toContain("Air · Kenya: 2 papers");
+    expect(out.text).toContain("Plastisphere · Norway: 1 paper");
+    expect(out.text).not.toContain("Worldwide: 2 papers");
+    expect(out.text).not.toContain("Africa:");
+    expect(out.text).not.toContain("US CA");
+    expect(out.text).toContain("A paper can appear in more than one pair.");
+    expect(out.text).toContain("Papers without a topic tag or known country code are omitted");
+  });
+
+  it("keeps an excerpt preview within 175 Unicode code points including its ellipsis", () => {
+    const excerpt = `${"🧪e\u0301 field observations ".repeat(20)}`;
+    const out = renderDigest({
+      match: matchWorks(prefs(), [rec("W1", { excerpt, abstractState: "complete" })]),
+      weekStart: weekMs(WEEK),
+      siteOrigin: "https://plastiverse.live",
+      settingsUrl: "https://x/s",
+      unsubscribeUrl: "https://x/u",
+    });
+    const preview = out.text.match(/Preview: “([^”]+)”/)?.[1] ?? "";
+    expect(Array.from(preview).length).toBeLessThanOrEqual(175);
+    expect(preview.endsWith("…")).toBe(true);
+    expect(preview).not.toContain("\uFFFD");
+  });
+
   it("keeps the worst case under the size budgets (long non-ASCII titles, max excerpts, 50 places)", () => {
     const places = Array.from({ length: 50 }, (_, i) => `place-${i}`);
     const rules = Array.from({ length: 5 }, (_, r) => ({ allTopics: false, topics: ["t1"], places: places.slice(r * 10, r * 10 + 10) }));
-    const works = Array.from({ length: 30 }, (_, i) =>
+    const works = Array.from({ length: 40 }, (_, i) =>
       rec(`W${1000 + i}`, {
         title: `${"Ünïcödé–微塑料 ".repeat(40)}`.slice(0, 500),
         excerpt: "é".repeat(2000),
@@ -190,7 +257,7 @@ describe("renderDigest", () => {
       unsubscribeUrl: `https://plastiverse.live/updates/unsubscribe#token=${"b".repeat(43)}`,
     });
     const bytes = (s: string): number => new TextEncoder().encode(s).length;
-    expect(out.shown.length).toBeLessThanOrEqual(DISPLAY_LIMIT);
+    expect(out.shown.length).toBeLessThan(DISPLAY_LIMIT);
     expect(out.shown.length).toBeGreaterThan(0);
     expect(bytes(out.html)).toBeLessThanOrEqual(HTML_BUDGET_BYTES);
     expect(bytes(out.html)).toBeLessThan(100 * 1024);

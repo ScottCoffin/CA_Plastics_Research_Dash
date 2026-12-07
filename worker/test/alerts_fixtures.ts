@@ -105,6 +105,7 @@ export interface FeedWork {
   country_codes?: string[];
   region_ids?: string[];
   author_ids?: string[];
+  author_names?: string[];
   institution_ids?: string[];
   source_id?: string | null;
   source_type?: string;

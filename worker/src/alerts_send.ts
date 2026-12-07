@@ -2,7 +2,7 @@ import type { Preferences } from "./alerts";
 import { issueAlertToken } from "./alerts";
 import { alertMailMapping } from "./alerts_webhook";
 import { isPilotReader } from "./alerts_pilot";
-import { normalizePlace, placeLabel } from "./alerts_places";
+import { COUNTRY_CONTINENT, CONTINENTS, normalizePlace, placeLabel } from "./alerts_places";
 import { b64url } from "./crypto";
 import { alertsAreOpen, requireSecret, type Env } from "./env";
 import { chooseSender, type EmailSender, MailHttpError } from "./mail";
@@ -16,7 +16,7 @@ import { brandedHtml, escapeHtml, listUnsubscribeHeaders } from "./templates";
 
 const HOUR_MS = 60 * 60 * 1000;
 const DAY_MS = 24 * HOUR_MS;
-export const DISPLAY_LIMIT = 10;
+export const DISPLAY_LIMIT = 40;
 export const HTML_BUDGET_BYTES = 80 * 1024;
 export const TEXT_BUDGET_BYTES = 20 * 1024;
 // Three readers per tick keeps D1 statements under the free plan limit of 50.
@@ -36,6 +36,8 @@ export interface WorkRecord {
   title: string;
   publishedAt: number | null;
   sourceId: string | null;
+  sourceName?: string | null;
+  authorNames?: string[];
   excerpt: string | null;
   abstractState: "unavailable" | "complete" | "truncated";
   url: string | null;
@@ -127,6 +129,8 @@ export function matchWorks(prefs: Preferences, works: readonly WorkRecord[]): Ma
 
 export interface DigestInput {
   match: MatchResult;
+  /** Saved rule selections used to explain the exact topic-combination × place totals. */
+  preferences?: Pick<Preferences, "rules">;
   weekStart: number;
   siteOrigin: string;
   settingsUrl: string;
@@ -146,67 +150,218 @@ const openAlexUrl = (id: string): string => `https://openalex.org/${id}`;
 const bytes = (s: string): number => encoder.encode(s).length;
 
 function shorten(excerpt: string, maxChars: number): { text: string; cut: boolean } {
-  if (excerpt.length <= maxChars) return { text: excerpt, cut: false };
-  const slice = excerpt.slice(0, maxChars);
+  const clean = excerpt.replace(/\s+/g, " ").trim();
+  const chars = Array.from(clean);
+  if (chars.length <= maxChars) return { text: clean, cut: false };
+  const visibleLimit = Math.max(0, maxChars - 1); // Reserve one character for the ellipsis.
+  const slice = chars.slice(0, visibleLimit).join("");
   const at = slice.lastIndexOf(" ");
-  return { text: `${(at > 40 ? slice.slice(0, at) : slice).trimEnd()}...`, cut: true };
+  const body = (at > 40 ? slice.slice(0, at) : slice).trimEnd();
+  return { text: `${body}…`, cut: true };
 }
 
-function renderOnce(input: DigestInput, show: number, maxExcerpt: number): RenderedDigest {
+const TOPIC_LABELS: Readonly<Record<string, string>> = {
+  occurrence_and_monitoring: "Occurrence and monitoring",
+  analytical_methods: "Analytical methods",
+  fate_transport_and_sorption: "Fate, transport and sorption",
+  wastewater_and_treatment: "Wastewater and treatment",
+  ecotoxicology_and_trophic_transfer: "Ecotoxicology and trophic transfer",
+  soil_and_agriculture: "Soil and agriculture",
+  human_exposure_and_health_risk: "Human exposure and health risk",
+  air: "Air",
+  risk_assessment: "Risk assessment",
+  plastisphere: "Plastisphere",
+  plastic_associated_chemicals: "Plastic-associated chemicals",
+  lca_and_sustainability: "Life-cycle and sustainability",
+  waste_management_and_recycling: "Waste management and recycling",
+  waste_trade_and_global_flows: "Waste trade and global flows",
+  policy_law_and_governance: "Policy, law and governance",
+  behaviour_and_perception: "Behaviour and perception",
+  justice_colonialism_and_power: "Justice, colonialism and power",
+  litter_and_trash: "Litter and trash",
+  bioplastics_and_alternatives: "Bioplastics and alternatives",
+  safe_and_sustainable_by_design: "Safe and sustainable by design",
+  culture_media_and_discourse: "Culture, media and discourse",
+};
+
+function topicLabel(topic: string): string {
+  return TOPIC_LABELS[topic] ?? topic.replace(/[_-]+/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
+}
+
+function topicPlaceSummary(input: DigestInput): string[] {
+  const rules = input.preferences?.rules;
+  if (!rules?.length) return [];
+  const counts = new Map<string, { topics: string; place: string; count: number }>();
+  for (const rule of rules) {
+    const topicIds = rule.allTopics ? [] : [...rule.topics].sort();
+    const topicKey = rule.allTopics ? "*" : topicIds.join("\u001f");
+    const topics = rule.allTopics ? "All topics" : topicIds.map(topicLabel).join(" + ");
+    for (const rawPlace of rule.places) {
+      const place = normalizePlace(rawPlace);
+      const key = `${topicKey}\u001e${place}`;
+      if (!counts.has(key)) counts.set(key, { topics, place, count: 0 });
+    }
+  }
+  for (const matched of input.match.works) {
+    const countedPairs = new Set<string>();
+    for (const rule of rules) {
+      const topicIds = rule.allTopics ? [] : [...rule.topics].sort();
+      if (!rule.allTopics && !topicIds.every((topic) => matched.work.topics.has(topic))) continue;
+      for (const rawPlace of rule.places) {
+        const place = normalizePlace(rawPlace);
+        if (!matched.countedPlaces.includes(place)) continue;
+        const key = `${rule.allTopics ? "*" : topicIds.join("\u001f")}\u001e${place}`;
+        if (countedPairs.has(key)) continue;
+        countedPairs.add(key);
+        const count = counts.get(key);
+        if (count) count.count += 1;
+      }
+    }
+  }
+  return [...counts.values()].map(({ topics, place, count }) => `${topics} · ${placeLabel(place)}: ${papers(count)}`);
+}
+
+function broadRuleSummary(input: DigestInput): string[] {
+  const rules = input.preferences?.rules.filter((rule) =>
+    rule.allTopics || rule.places.some((place) => {
+      const key = normalizePlace(place);
+      return key === "world" || Object.hasOwn(CONTINENTS, key);
+    }),
+  ) ?? [];
+  if (!rules.length) return [];
+
+  const counts = new Map<string, { topic: string; country: string; count: number }>();
+  let representedWorks = 0;
+  let pairedWorks = 0;
+  for (const matched of input.match.works) {
+    const broadHits = rules.filter((rule) => {
+      const topicHit = rule.allTopics || rule.topics.every((topic) => matched.work.topics.has(topic));
+      const placeHit = rule.places.some((place) => matched.countedPlaces.includes(normalizePlace(place)));
+      return topicHit && placeHit;
+    });
+    if (!broadHits.length) continue;
+    representedWorks += 1;
+    const topics = [...matched.work.topics];
+    const countries = new Set([...matched.work.places]
+      .map((place) => place.trim().toUpperCase())
+      .filter((place) => /^[A-Z]{2}$/.test(place) && Object.hasOwn(COUNTRY_CONTINENT, place)));
+    if (topics.length && countries.size) pairedWorks += 1;
+    for (const topic of topics) {
+      for (const country of countries) {
+        const key = `${topic}\u001f${country}`;
+        const pair = counts.get(key);
+        if (pair) pair.count += 1;
+        else counts.set(key, { topic, country, count: 1 });
+      }
+    }
+  }
+  if (!representedWorks) return [];
+
+  const topPairs = [...counts.values()]
+    .sort((a, b) => b.count - a.count || a.topic.localeCompare(b.topic) || a.country.localeCompare(b.country))
+    .slice(0, 6);
+  const lines = topPairs.length
+    ? [`Actual tagged topics × affiliation countries (top ${topPairs.length}):`, ...topPairs.map(({ topic, country, count }) => `• ${topicLabel(topic)} · ${placeLabel(country)}: ${papers(count)}`)]
+    : [];
+  if (topPairs.length) lines.push("A paper can appear in more than one pair.");
+  if (pairedWorks < representedWorks) lines.push("Papers without a topic tag or known country code are omitted from this breakdown.");
+  return lines;
+}
+
+interface DigestSummary {
+  subject: string;
+  date: string;
+  lines: string[];
+}
+
+function buildDigestSummary(input: DigestInput): DigestSummary {
   const { match } = input;
   const date = isoDate(input.weekStart);
   const subject = `New plastics research for your updates: ${papers(match.total)} (week of ${date})`;
-  const shownWorks = match.works.slice(0, show);
   const summaryLines: string[] = [`${papers(match.total)} published in the week of ${date} match your updates.`];
-  if (match.perPlace.length > 0) {
+  if (input.preferences?.rules.length) {
+    if (match.perPlace.length > 0) {
+      summaryLines.push(`By place: ${match.perPlace.map((p) => `${p.label} ${p.count}`).join(", ")}.`);
+    }
+    const intersections = topicPlaceSummary(input);
+    if (intersections.length) summaryLines.push(`By topic and place:\n${intersections.map((line) => `• ${line}`).join("\n")}`);
+  } else if (match.perPlace.length > 0) {
     summaryLines.push(`By place: ${match.perPlace.map((p) => `${p.label} ${p.count}`).join(", ")}.`);
   }
+  const broad = broadRuleSummary(input);
+  if (broad.length) summaryLines.push(broad.join("\n"));
   if (match.overlapWorks > 0) {
     summaryLines.push(
-      `${papers(match.overlapWorks)} involve more than one of your places, so each place counts them and the place totals can add up to more than ${match.total}.`,
+      `${papers(match.overlapWorks)} ${match.overlapWorks === 1 ? "involves" : "involve"} more than one of your places, so each place counts them and the place totals can add up to more than ${match.total}.`,
     );
   }
   if (match.followOnly > 0) summaryLines.push(`${papers(match.followOnly)} matched only through authors or institutions you follow.`);
-  if (show < match.total) summaryLines.push(`Showing the ${show} newest of ${match.total}.`);
+  return { subject, date, lines: summaryLines };
+}
 
-  const textItems: string[] = [];
-  const htmlItems: string[] = [];
-  shownWorks.forEach((m, index) => {
-    const w = m.work;
-    const meta = [w.publishedAt !== null ? `Published ${isoDate(w.publishedAt)}` : null, ...m.reasons].filter(Boolean).join(" | ");
-    const workUrl = openAlexUrl(w.id);
-    let excerptText = "";
-    let readMore: string | null = null;
-    if (w.excerpt !== null && w.abstractState !== "unavailable") {
-      const cut = shorten(w.excerpt, maxExcerpt);
-      excerptText = cut.text;
-      if (w.abstractState === "truncated" || cut.cut) readMore = w.url ?? workUrl;
-    }
-    const lines = [`${index + 1}. ${w.title}`, `   ${meta}`];
-    if (excerptText) lines.push(`   ${excerptText}`);
-    if (readMore) lines.push(`   Read more: ${readMore}`);
-    lines.push(`   OpenAlex: ${workUrl}`);
-    textItems.push(lines.join("\n"));
-    const style = "font-family:'Helvetica Neue',Arial,sans-serif;color:#17263D";
-    htmlItems.push(
-      `<div style="margin:0 0 20px;${style}"><a href="${escapeHtml(workUrl)}" style="color:#17263D;font-size:17px;font-weight:bold;text-decoration:underline">${escapeHtml(w.title)}</a>` +
-        `<div style="margin:4px 0 0;color:#436487;font-size:13px;line-height:1.5">${escapeHtml(meta)}</div>` +
-        (excerptText ? `<div style="margin:8px 0 0;font-size:15px;line-height:1.55">${escapeHtml(excerptText)}${readMore ? ` <a href="${escapeHtml(readMore)}" style="color:#436487;text-decoration:underline">Read more</a>` : ""}</div>` : "") +
-        `</div>`,
-    );
-  });
+interface PaperFragment {
+  text: string;
+  html: string;
+  textBytes: number;
+  htmlBytes: number;
+}
 
-  const explore = `${input.siteOrigin}/`;
-  const text =
-    `${summaryLines.join("\n\n")}\n\n${textItems.join("\n\n")}\n\nExplore more research: ${explore}\n\n` +
-    `Settings: ${input.settingsUrl}\nUnsubscribe (one click): ${input.unsubscribeUrl}\n`;
-  const para = "margin:0 0 14px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.55;color:#17263D";
-  const bodyHtml =
-    summaryLines.map((l, i) => `<p style="${para}${i === 0 ? ";font-size:16px;font-weight:bold" : ""}">${escapeHtml(l)}</p>`).join("") +
-    htmlItems.join("") +
-    `<p style="${para}"><a href="${escapeHtml(explore)}" style="color:#436487;text-decoration:underline">Explore more research</a></p>`;
-  const html = brandedHtml({
-    preheader: summaryLines[0] ?? subject,
+const DIGEST_PARA_STYLE = "margin:0 0 14px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.55;color:#17263D";
+
+function renderPaperFragment(m: MatchedWork, index: number, maxExcerpt: number): PaperFragment {
+  const w = m.work;
+  const authorNames = w.authorNames?.filter(Boolean) ?? [];
+  const authors = authorNames.length > 5 ? `${authorNames.slice(0, 5).join(", ")}, et al.` : authorNames.join(", ");
+  const tags = [...w.topics].slice(0, 5).map(topicLabel);
+  const meta = [authors || null, w.sourceName?.trim() || null, w.publishedAt !== null ? `Published ${isoDate(w.publishedAt)}` : null, ...m.reasons].filter(Boolean).join(" | ");
+  const workUrl = openAlexUrl(w.id);
+  let excerptText = "";
+  let readMore: string | null = null;
+  if (w.excerpt !== null && w.abstractState !== "unavailable") {
+    const cut = shorten(w.excerpt, maxExcerpt);
+    excerptText = cut.text;
+    if (w.abstractState === "truncated" || cut.cut) readMore = w.url ?? workUrl;
+  }
+  const lines = [`${index + 1}. ${w.title}`, `   ${meta}`];
+  if (tags.length) lines.push(`   Tags: ${tags.join(", ")}`);
+  if (excerptText) lines.push(`   Preview: “${excerptText}”`);
+  if (readMore) lines.push(`   Read more: ${readMore}`);
+  lines.push(`   OpenAlex: ${workUrl}`);
+  const text = lines.join("\n");
+  const style = "font-family:'Helvetica Neue',Arial,sans-serif;color:#17263D";
+  const html =
+    `<div style="margin:0 0 20px;${style}"><a href="${escapeHtml(workUrl)}" style="color:#17263D;font-size:17px;font-weight:bold;text-decoration:underline">${escapeHtml(w.title)}</a>` +
+    `<div style="margin:4px 0 0;color:#436487;font-size:13px;line-height:1.5">${escapeHtml(meta)}</div>` +
+    (tags.length ? `<div style="margin:5px 0 0;color:#436487;font-size:12px;line-height:1.45"><strong>Tags:</strong> ${escapeHtml(tags.join(", "))}</div>` : "") +
+    (excerptText ? `<div style="margin:8px 0 0;font-size:15px;line-height:1.55"><strong>Preview:</strong> “${escapeHtml(excerptText)}”${readMore ? ` <a href="${escapeHtml(readMore)}" style="color:#436487;text-decoration:underline">Read more</a>` : ""}</div>` : "") +
+    `</div>`;
+  return { text, html, textBytes: bytes(text), htmlBytes: bytes(html) };
+}
+
+interface DigestFrame {
+  textPrefix: string;
+  textSuffix: string;
+  htmlPrefix: string;
+  htmlSuffix: string;
+  textBaseBytes: number;
+  htmlBaseBytes: number;
+}
+
+interface DigestStatic {
+  summaryTextPrefix: string;
+  summaryTextBytes: number;
+  summaryHtml: string;
+  summaryHtmlBytes: number;
+  textSuffix: string;
+  textSuffixBytes: number;
+  htmlSuffix: string;
+  htmlSuffixBytes: number;
+  htmlShellBytes: number;
+}
+
+function brandedDigest(input: DigestInput, summary: DigestSummary, bodyHtml: string): string {
+  return brandedHtml({
+    preheader: summary.lines[0] ?? summary.subject,
     heading: "Your weekly research updates",
     bodyHtml,
     links: {
@@ -215,25 +370,128 @@ function renderOnce(input: DigestInput, show: number, maxExcerpt: number): Rende
       settingsLabel: "Change what you follow",
       unsubscribeLabel: "Stop these updates",
     },
+    fullWidth: true,
   });
-  return { subject, text, html, shown: shownWorks.map((m) => m.work.id) };
+}
+
+function buildDigestStatic(input: DigestInput, summary: DigestSummary): DigestStatic {
+  const summaryHtml = summary.lines.map((line, index) =>
+    `<p style="${DIGEST_PARA_STYLE}${index === 0 ? ";font-size:16px;font-weight:bold" : ""}">${escapeHtml(line).replace(/\n/g, "<br>")}</p>`,
+  ).join("");
+  const summaryTextPrefix = `${summary.lines.join("\n\n")}\n\n`;
+  const textSuffix = `\n\nExplore more research: ${input.siteOrigin}/\n\nSettings: ${input.settingsUrl}\nUnsubscribe (one click): ${input.unsubscribeUrl}\n`;
+  const htmlSuffix = `<p style="${DIGEST_PARA_STYLE}"><a href="${escapeHtml(`${input.siteOrigin}/`)}" style="color:#436487;text-decoration:underline">Explore more research</a></p>`;
+  const marker = "__DIGEST_BODY_SIZE_MARKER__";
+  const htmlShellBytes = bytes(brandedDigest(input, summary, marker)) - bytes(marker);
+  return {
+    summaryTextPrefix,
+    summaryTextBytes: bytes(summaryTextPrefix),
+    summaryHtml,
+    summaryHtmlBytes: bytes(summaryHtml),
+    textSuffix,
+    textSuffixBytes: bytes(textSuffix),
+    htmlSuffix,
+    htmlSuffixBytes: bytes(htmlSuffix),
+    htmlShellBytes,
+  };
+}
+
+function buildDigestFrame(input: DigestInput, show: number, common: DigestStatic): DigestFrame {
+  const shownCount = show ? `Showing the ${show} newest of ${input.match.total}.` : `Showing 0 of ${input.match.total} papers.`;
+  const countParagraph = `<p style="${DIGEST_PARA_STYLE}">${escapeHtml(shownCount)}</p>`;
+  const countText = `${shownCount}\n\n`;
+  const textPrefix = common.summaryTextPrefix + countText;
+  const htmlPrefix = common.summaryHtml + countParagraph;
+  return {
+    textPrefix,
+    textSuffix: common.textSuffix,
+    htmlPrefix,
+    htmlSuffix: common.htmlSuffix,
+    textBaseBytes: common.summaryTextBytes + bytes(countText) + common.textSuffixBytes,
+    htmlBaseBytes: common.htmlShellBytes + common.summaryHtmlBytes + bytes(countParagraph) + common.htmlSuffixBytes,
+  };
+}
+
+function renderFragments(input: DigestInput, summary: DigestSummary, frame: DigestFrame, fragments: readonly PaperFragment[], show: number): RenderedDigest {
+  const selected = fragments.slice(0, show);
+  return {
+    subject: summary.subject,
+    text: frame.textPrefix + selected.map((fragment) => fragment.text).join("\n\n") + frame.textSuffix,
+    html: brandedDigest(input, summary, frame.htmlPrefix + selected.map((fragment) => fragment.html).join("") + frame.htmlSuffix),
+    shown: input.match.works.slice(0, show).map((matched) => matched.work.id),
+  };
+}
+
+interface FittingPrefix {
+  fragments: PaperFragment[];
+  count: number;
+  frame: DigestFrame;
+}
+
+function renderFittingPrefix(input: DigestInput, common: DigestStatic, limit: number, maxExcerpt: number): FittingPrefix {
+  const fragments: PaperFragment[] = [];
+  let textBytes = 0;
+  let htmlBytes = 0;
+  let frame = buildDigestFrame(input, 0, common);
+  for (let index = 0; index < limit; index += 1) {
+    const fragment = renderPaperFragment(input.match.works[index], index, maxExcerpt);
+    const count = index + 1;
+    const candidateFrame = buildDigestFrame(input, count, common);
+    const candidateTextBytes = textBytes + fragment.textBytes + (count > 1 ? 2 : 0);
+    const candidateHtmlBytes = htmlBytes + fragment.htmlBytes;
+    if (candidateFrame.textBaseBytes + candidateTextBytes > TEXT_BUDGET_BYTES ||
+        candidateFrame.htmlBaseBytes + candidateHtmlBytes > HTML_BUDGET_BYTES) break;
+    fragments.push(fragment);
+    textBytes = candidateTextBytes;
+    htmlBytes = candidateHtmlBytes;
+    frame = candidateFrame;
+  }
+  return { fragments, count: fragments.length, frame };
 }
 
 /**
- * Up to 10 works. If the render exceeds the design budget (80 KiB HTML, 20 KiB text) shorten excerpts at word
+ * Up to 40 works. If the render exceeds the design budget (80 KiB HTML, 20 KiB text) shorten excerpts at word
  * boundaries, then show fewer works with the same total and the explore link.
  */
 export function renderDigest(input: DigestInput): RenderedDigest {
-  let show = Math.min(DISPLAY_LIMIT, input.match.works.length);
-  for (const maxExcerpt of [1200, 400, 160]) {
-    const out = renderOnce(input, show, maxExcerpt);
-    if (bytes(out.html) <= HTML_BUDGET_BYTES && bytes(out.text) <= TEXT_BUDGET_BYTES) return out;
+  const summary = buildDigestSummary(input);
+  const requested = Math.min(DISPLAY_LIMIT, input.match.works.length);
+  const common = buildDigestStatic(input, summary);
+  const standard = renderFittingPrefix(input, common, requested, 175);
+  if (standard.count === requested) {
+    const out = renderFragments(input, summary, standard.frame, standard.fragments, standard.count);
+    if (bytes(out.text) <= TEXT_BUDGET_BYTES && bytes(out.html) <= HTML_BUDGET_BYTES) return out;
   }
-  for (; show > 1; show -= 1) {
-    const out = renderOnce(input, show - 1, 160);
-    if (bytes(out.html) <= HTML_BUDGET_BYTES && bytes(out.text) <= TEXT_BUDGET_BYTES) return out;
+
+  // Try shorter previews only when needed. Since clipping can add Read more links, retain whichever tier fits more.
+  const shorter = renderFittingPrefix(input, common, requested, 120);
+  const best = shorter.count > standard.count ? shorter : standard;
+  if (best.count > 0) {
+    const out = renderFragments(input, summary, best.frame, best.fragments, best.count);
+    if (bytes(out.text) <= TEXT_BUDGET_BYTES && bytes(out.html) <= HTML_BUDGET_BYTES) return out;
   }
-  return renderOnce(input, 1, 160);
+
+  // A verbose summary can leave no room for a paper. Keep exact topic/place totals and the required footer.
+  if (standard.frame.textBaseBytes <= TEXT_BUDGET_BYTES && standard.frame.htmlBaseBytes <= HTML_BUDGET_BYTES) {
+    return renderFragments(input, summary, standard.frame, [], 0);
+  }
+
+  const compactLines = summary.lines.filter((line, index) => index === 0 || line.startsWith("By topic and place:\n"));
+  compactLines.push("Additional summary details were omitted to fit this email.");
+  const compact = { ...summary, lines: compactLines };
+  const compactCommon = buildDigestStatic(input, compact);
+  const compactFrame = buildDigestFrame(input, 0, compactCommon);
+  if (compactFrame.textBaseBytes <= TEXT_BUDGET_BYTES && compactFrame.htmlBaseBytes <= HTML_BUDGET_BYTES) {
+    return renderFragments(input, compact, compactFrame, [], 0);
+  }
+  const bare = { ...summary, lines: [summary.lines[0] ?? `${papers(input.match.total)} match your updates.`, "Detailed topic and place counts were omitted to fit this email."] };
+  const bareCommon = buildDigestStatic(input, bare);
+  const bareFrame = buildDigestFrame(input, 0, bareCommon);
+  const out = renderFragments(input, bare, bareFrame, [], 0);
+  if (bytes(out.text) > TEXT_BUDGET_BYTES || bytes(out.html) > HTML_BUDGET_BYTES) {
+    throw new Error("digest summary and required links exceed the configured mail size budgets");
+  }
+  return out;
 }
 
 // ---- sending ----
@@ -356,7 +614,7 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
   const result = await db
     .prepare(
       "SELECT w.work_id AS id, w.title AS title, w.published_at AS published_at, w.source_id AS source_id, w.abstract_excerpt AS excerpt, " +
-        "w.abstract_state AS state, w.url AS url, s.two_yr_mean_citedness AS citedness, " +
+        "w.abstract_state AS state, w.url AS url, s.two_yr_mean_citedness AS citedness, s.name AS source_name, w.author_names_json, " +
         "(SELECT json_group_array(k.kind || ':' || k.value) FROM alert_work_keys k WHERE k.week_start = w.week_start AND k.work_id = w.work_id) AS keys " +
         "FROM alert_works w LEFT JOIN alert_week_sources s ON s.week_start = w.week_start AND s.source_id = w.source_id " +
         `WHERE w.week_start = ?1 AND w.work_id IN (SELECT work_id FROM alert_work_keys WHERE week_start = ?1 AND (${clauses.join(" OR ")}))`,
@@ -367,6 +625,8 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
       title: string;
       published_at: number | null;
       source_id: string | null;
+      source_name: string | null;
+      author_names_json: string;
       excerpt: string | null;
       state: "unavailable" | "complete" | "truncated";
       url: string | null;
@@ -384,6 +644,8 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
       title: r.title,
       publishedAt: r.published_at,
       sourceId: r.source_id,
+      sourceName: r.source_name,
+      authorNames: JSON.parse(r.author_names_json) as string[],
       excerpt: r.excerpt,
       abstractState: r.state,
       url: r.url,
@@ -461,6 +723,7 @@ async function deliverOne(
     await db.batch([unsub.statement, manage.statement]);
     const digest = renderDigest({
       match,
+      preferences: prefs,
       weekStart,
       siteOrigin: env.SITE_ORIGIN,
       settingsUrl: `${env.SITE_ORIGIN}/updates/manage#token=${manage.token}`,
