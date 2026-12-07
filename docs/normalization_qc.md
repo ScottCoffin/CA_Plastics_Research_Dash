@@ -1,6 +1,6 @@
 # OpenAlex normalization QC
 
-Generated at (UTC): `2026-12-06T18:46:53+00:00`
+Generated at (UTC): `2026-12-07T23:53:28+00:00`
 Source: `data/interim/works_raw.parquet`
 
 The normalizer treats the reviewed California institution registry as the authoritative resolved-CA set. `ca_led` is true only when the first authorship has a California basis; `ca_any_author` is true when any authorship does. An authorship's `ca_basis` is `registry` (resolved CA institution), `raw_affiliation` (strict California pattern in the raw affiliation string) or `author_carry_forward` (no affiliation at all, same author has a CA authorship within 2 years). A CA-like unresolved affiliation is reported when its affiliation contains `California` or a standalone `CA` token but no resolved CA institution is linked for that work.
@@ -26,8 +26,8 @@ The normalizer treats the reviewed California institution registry as the author
 | Mis-attached OpenAlex abstracts blanked | 10 |
 | Near-duplicate groups | 36 |
 | Same-title article pairs kept apart (distinct DOIs) | 12 |
-| Authorships CA by registry institution | 4685 |
-| Authorships CA by raw affiliation string | 522 |
+| Authorships CA by registry institution | 4687 |
+| Authorships CA by raw affiliation string | 520 |
 | Authorships CA by author carry-forward (no affiliation, +/-2 years) | 216 |
 | Carry-forwards dropped: ORCID dated non-CA employment covers the year | 37 |
 | Authorships CA by eScholarship (UC thesis author or matched UC co-author) | 56 |
