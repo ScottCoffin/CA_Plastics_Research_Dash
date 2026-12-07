@@ -66,6 +66,7 @@ jobs:
             site/data/global/groups/groups.json
             site/data/global/groups/groups_tree.json
             site/data/global/groups/groups_graph.json
+            site/data/global/groups/scopes.json
             site/data/global/groups/coverage.json
             site/data/global/groups/flows.json
             site/data/global/groups/precision_card.json

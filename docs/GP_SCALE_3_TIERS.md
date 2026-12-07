@@ -90,3 +90,15 @@ and small regional metadata for the Pages checkout. For R2 regions keep `authors
 `& $py scripts/check_region_git_budget.py` after staging. It reads Git index blob sizes, reports
 the tracked site against the 1 GB Pages budget, and rejects tracked bulk R2 data. Deploy Pages from
 that clean checkout. Use the full local publishing checkout for later refreshes.
+
+## San Marino registration on 2026-12-07
+
+The daily Explore refresh added San Marino to its country list. The regional exporter found zero
+works for San Marino in the pinned global partition, so its regional pages report that coverage.
+The Explore country-link check and all three serving-payload budgets passed. The separate BFFP
+roster publish now includes `groups/scopes.json` alongside the other derived group files. The
+rebuilt group files passed `scripts/build_groups.py --check`.
+
+The clean snapshot passed 4,534 Python tests, 411 Worker tests, and the Framework build. R2
+published 29 objects totaling 15,754 bytes, and a comparison against the new manifest planned
+zero additional writes.

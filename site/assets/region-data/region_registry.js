@@ -213,6 +213,7 @@ export const ATLAS_REGIONS = Object.freeze([
   Object.freeze({slug: "yemen", name: "Yemen", templated: true, hostingTier: "r2"}),
   Object.freeze({slug: "zambia", name: "Zambia", templated: true, hostingTier: "r2"}),
   Object.freeze({slug: "zimbabwe", name: "Zimbabwe", templated: true, hostingTier: "r2"}),
+  Object.freeze({slug: "san-marino", name: "San Marino", templated: true, hostingTier: "r2"}),
 ]);
 export const REGION_ROUTES = Object.freeze([
   Object.freeze(["Authors", "authors"]),
