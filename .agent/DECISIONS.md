@@ -1057,3 +1057,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 
 - The pilot missed its first send window because the primary Actions run had not started. The daily watchdog also counted failed upload attempts for the prior publication week toward the cooldown.
 - Add a Monday 13:47 UTC watchdog run, 30 minutes after the primary feed schedule and 13 minutes before sends open. The upload artifact must name the current publication week. Retry timing applies to attempts made in the current week. The regular daily watchdog still checks for later recovery.
+
+## ADR-ALERTS-DIGEST-2026-12-07
+
+- The owner asked for a full-width digest with topic and place detail and more visible papers, and a confirmation after stopping updates. Keep the confirmed settings and withdrawal workflow.
+- Count distinct matching works for each selected topic and place rule. Broad rules add observed topic and affiliation-country pairs. Label overlap and show the number of papers displayed.
+- Render up to 40 compact paper entries within 80 KiB HTML and 20 KiB plain text. Keep titles, available author names and venues, tags, and short excerpts. Add the optional author field with a default empty array. Deploy the migration before the Worker and preserve existing staged feed checksums.

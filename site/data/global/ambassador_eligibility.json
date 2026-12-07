@@ -36628,6 +36628,10 @@
       "trusted_email_suffixes": [],
       "institutions": []
     },
+    "san-marino": {
+      "trusted_email_suffixes": [],
+      "institutions": []
+    },
     "sao-tome-and-principe": {
       "trusted_email_suffixes": [],
       "institutions": []

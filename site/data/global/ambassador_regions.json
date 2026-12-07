@@ -1775,6 +1775,17 @@
     },
     {
       "country_codes": [
+        "SM"
+      ],
+      "eligible_institutions": 0,
+      "name": "San Marino",
+      "page": "./san-marino/",
+      "slug": "san-marino",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "ST"
       ],
       "eligible_institutions": 0,

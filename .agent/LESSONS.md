@@ -1,5 +1,9 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-07 — Isolated Framework gates on Windows
+
+- Framework follows the dependency realpath. For a temporary worktree's clean gate, install or physically copy `framework/node_modules` there. A junction to the main checkout can make the project's own modules external to the build.
+
 ## 2026-12-03 — OWNER-FIXES-2 rebuild and R2 profiles
 
 - A full 207-region rebuild takes roughly three hours across four local shards. Resume from the recorded `done <slug>` lines and keep the generated batch outputs together so freshness checks compare one consistent snapshot.

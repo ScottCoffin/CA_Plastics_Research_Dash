@@ -201,7 +201,7 @@ publication-week boundary.
 
 The lead dispatched the weekly feed on main. Run 47863432525 uploaded the November 30–December 6
 publication week with 540 works. D1 recorded exactly one `sent` delivery with provider acceptance
-at 16:15:09 UTC. The owner still needs to verify inbox receipt and the H78 checks.
+at 16:15:09 UTC. The owner confirmed inbox receipt and supplied feedback for the revisions below.
 [Weekly feed recovery run](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47863432525)
 
 The watchdog now checks `week_start` in successful upload receipts and runs on Mondays at 13:47
@@ -236,3 +236,14 @@ Chromium verified the unsubscribe confirmation and the full-width synthetic dige
 stay under the 20 KiB text limit. Both stayed under the 80 KiB HTML limit. The renderer’s median
 local Node time was 1.53 ms on the normal fixture and 3.76 ms on the stress fixture. Cloudflare CPU
 measurement remains an owner-triggered step after the pilot email is accepted.
+
+The release applied migration 0005 to production D1 before deploying Worker
+`88009fa6-5dff-444e-be31-9d512f08888f`. All 997 existing work rows had valid author arrays after
+the migration. The live API reported open and unpaused in pilot mode, and its region registry
+matched all 209 entries in the deployed Worker. The owner remains unsubscribed. The release
+did not send another pilot email.
+[Hosted CI](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47927805262)
+
+Live Chromium at 1440 and 390 px verified the deployed stop page with an intercepted API response
+and a synthetic token. Each viewport sent one request after the click and showed a focused
+confirmation. [Hosted Pages](https://github.com/ScottCoffin/CA_Plastics_Research_Dash/actions/runs/47927805189)
