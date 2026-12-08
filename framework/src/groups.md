@@ -33,7 +33,7 @@ head: |
     <button type="button" class="btn keep" id="groups-regions-btn" aria-expanded="false" aria-controls="groups-regions-pop">Regions <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
-    <a class="btn solid keep" href="#updates">Get updates</a>
+    <a class="btn solid keep" href="./updates">Get updates</a>
   </nav>
   <details class="gm-mobile-menu">
   <summary>Menu</summary>
@@ -45,7 +45,7 @@ head: |
     <a href="./norway/">Norway profile</a>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
-    <a href="#updates">Get updates</a>
+    <a href="./updates">Get updates</a>
   </div>
 </details>
 </header>

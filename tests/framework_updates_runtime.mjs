@@ -562,3 +562,15 @@ check("the shared header menu opens, closes on Escape and returns a cleanup", ()
 
 for (const run of queue) await run();
 console.log(`${passed} updates model checks passed`);
+
+// Regression (live smoke 2026-12-08): native fetch throws "Illegal invocation" unless called unbound.
+{
+  const {searchEntities} = await import("../framework/src/components/updates_lookup.js");
+  const strictFetch = function (url) {
+    if (this !== undefined && this !== globalThis) throw new TypeError("Illegal invocation");
+    return Promise.resolve({ok: true, json: async () => ({results: [{id: "https://openalex.org/A5031423229", display_name: "Chelsea M. Rochman", hint: "University of Toronto, Canada", works_count: 282}]})});
+  };
+  const found = await searchEntities("authors", "rochman", {fetch: strictFetch});
+  if (found.length !== 1 || found[0].id !== "A5031423229") throw new Error("searchEntities must call fetch unbound");
+  console.log("ok - name search calls fetch unbound");
+}

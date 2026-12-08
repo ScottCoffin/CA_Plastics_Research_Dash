@@ -30,7 +30,7 @@ head: |
     <button type="button" class="btn keep" id="regions-btn" aria-expanded="false" aria-controls="regions-pop">Regions <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
-    <a class="btn solid keep" href="#updates">Get updates</a>
+    <a class="btn solid keep" href="./updates">Get updates</a>
   </nav>
 </header>
 <div class="pop" id="regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">

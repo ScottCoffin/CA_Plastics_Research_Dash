@@ -15,7 +15,8 @@ function requestOptions(fetcher, signal) {
     else signal.addEventListener("abort", abort, {once: true});
   }
   return {
-    fetcher,
+    // Native fetch throws "Illegal invocation" when called as a method of another object, so call it unbound.
+    fetcher: (...args) => fetcher.call(globalThis, ...args),
     signal: controller.signal,
     done() {
       clearTimeout(timer);

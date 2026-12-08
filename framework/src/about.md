@@ -39,6 +39,7 @@ pager: false
   </div>
 </details>
 </header>
+
 ```js
 import {globalDataUrl} from "./components/atlas.js";
 import {mountGlobalFlow} from "./components/about_flow.js";
@@ -47,6 +48,7 @@ const globalFlow = await fetch(globalDataUrl("flow.json"), {cache: "no-cache"})
   .catch(() => null);
 mountGlobalFlow(document.getElementById("global-about-flow"), globalFlow);
 ```
+
 <div id="main" class="wrap" tabindex="-1">
 <article class="global-reference">
 <h1>About</h1>

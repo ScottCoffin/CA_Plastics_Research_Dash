@@ -253,15 +253,16 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
 
   function addFollowId(id, name = id) {
     const result = M.addFollow(state, $(`[data-follow-kind]`).value, id);
+    // The model returns a copy of the state, so the picked name goes into the copy's labels.
     if (!result.message) remember(id, {name});
-    apply(result, "follow");
+    apply({...result, state: {...result.state, labels: state.labels}}, "follow");
     if (!result.message) { $(`[data-follow-input]`).value = ""; searchEntitiesFor("follow"); }
   }
 
   function addJournalId(id, name = id, citedness = null) {
     const result = M.addExclusion(state, id);
     if (!result.message) remember(id, {name, ...(citedness == null ? {} : {citedness})});
-    apply(result, "journal");
+    apply({...result, state: {...result.state, labels: state.labels}}, "journal");
     if (!result.message) { $(`[data-journal-input]`).value = ""; searchEntitiesFor("journal"); }
   }
 

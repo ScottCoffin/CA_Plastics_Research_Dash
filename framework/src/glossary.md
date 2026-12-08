@@ -23,7 +23,7 @@ pager: false
     <a href="./#regions">Regions</a>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
-    <a class="btn solid keep" href="#updates">Get updates</a>
+    <a class="btn solid keep" href="./updates">Get updates</a>
   </nav>
   <details class="gm-mobile-menu">
   <summary>Menu</summary>
@@ -34,7 +34,7 @@ pager: false
     <a href="./#regions">Regions</a>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
-    <a href="#updates">Get updates</a>
+    <a href="./updates">Get updates</a>
   </div>
 </details>
 </header>
@@ -219,7 +219,7 @@ pager: false
 
 <footer class="foot" id="updates">
   <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
-  <div><b>Get updates</b><br><a href="./#updates">Updates and alerts</a>.</div>
+  <div><b>Get updates</b><br><a href="./updates">Updates and alerts</a>.</div>
   <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</div>
 </footer>
 </div>
