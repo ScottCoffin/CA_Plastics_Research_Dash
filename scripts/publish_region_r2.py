@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
+import time
 from datetime import UTC
 from functools import partial
 from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -45,6 +49,74 @@ from atlas.publish.region_retire import (  # noqa: E402
 from atlas.regions.atlas import REGISTRY_RELPATH, atlas_regions  # noqa: E402
 from atlas.regions.hosting import PILOTS  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
+
+PUBLIC_MANIFEST = "https://data.plastiverse.live/regions/{slug}/manifest.json"
+SLUG_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
+def _http_get(url: str, *, timeout: int = 20):
+    request = Request(
+        url,
+        headers={
+            "User-Agent": "Plastiverse-Atlas-R2/1.0",
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
+        },
+    )
+    return urlopen(request, timeout=timeout)
+
+
+def capture_previous_manifests(
+    slugs: list[str], destination: Path, *, getter=_http_get, retries: int = 3
+) -> dict[str, dict[str, object]]:
+    """Capture anonymous public manifests with bounded retries and safe metadata only."""
+    if retries < 1 or retries > 5:
+        raise ValueError("manifest retries must be between 1 and 5")
+    result: dict[str, dict[str, object]] = {}
+    for slug in slugs:
+        if SLUG_RE.fullmatch(slug) is None:
+            raise PublishError(f"Invalid region slug: {slug!r}.")
+        url = PUBLIC_MANIFEST.format(slug=slug)
+        error = "manifest unavailable"
+        for attempt in range(retries):
+            try:
+                response = getter(url, timeout=20)
+                with response:
+                    raw = response.read()
+                    headers = {k.lower(): v for k, v in response.headers.items()}
+                parsed = parse_manifest(raw, slug=slug)
+                if not parsed.objects:
+                    raise PublishError(f"Invalid public manifest for {slug}.")
+                target = destination / slug / MANIFEST_KEY
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(raw)
+                metadata = {
+                    "url": url,
+                    "sha256": hashlib.sha256(raw).hexdigest(),
+                    "cache_control": headers.get("cache-control"),
+                    "etag": headers.get("etag"),
+                    "last_modified": headers.get("last-modified"),
+                }
+                (target.parent / "capture.json").write_text(
+                    json.dumps(metadata, sort_keys=True, indent=2) + "\n", encoding="utf-8"
+                )
+                result[slug] = {"status": "captured", **metadata}
+                break
+            except HTTPError as exc:
+                error = f"HTTP {exc.code}"
+                if exc.code != 429 and not 500 <= exc.code <= 599:
+                    break
+            except (OSError, ValueError, PublishError) as exc:
+                error = (
+                    str(exc) if isinstance(exc, PublishError) else "invalid or unavailable response"
+                )
+                if isinstance(exc, PublishError):
+                    break
+            if attempt + 1 < retries:
+                time.sleep(min(2**attempt, 4))
+        if slug not in result:
+            result[slug] = {"status": "incomplete", "error": error}
+    return result
 
 
 def _retire_days(value: str) -> int:
@@ -140,6 +212,12 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument(
         "--previous-manifests", type=Path, help="dry run using <dir>/<slug>/manifest.json"
     )
+    parser.add_argument(
+        "--capture-previous-manifests",
+        type=Path,
+        help="GET public manifests into this directory, then use them as the dry-run baseline",
+    )
+    parser.add_argument("--report-json", type=Path, help="write the per-slug PUT plan as JSON")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--counter", type=Path, help="default: data/interim/r2_writes.json")
     parser.add_argument("--ceiling", type=int, default=DEFAULT_CEILING)
@@ -153,6 +231,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.retire_older_than is not None and not (args.apply or args.remote):
         parser.error("--retire-older-than requires --apply or --remote.")
+    if args.capture_previous_manifests and (args.apply or args.remote or args.previous_manifests):
+        parser.error("--capture-previous-manifests is an offline public-manifest dry-run mode.")
     if args.max_deletes < 0:
         parser.error("--max-deletes must be nonnegative.")
     if args.trial and (not args.region or len(args.region) != 1 or args.region[0] not in PILOTS):
@@ -177,6 +257,13 @@ def main(argv: list[str] | None = None) -> int:
         if not slugs:
             print("No exported R2 regions to publish.")
             return 0
+        captured: dict[str, dict[str, object]] = {}
+        if args.capture_previous_manifests:
+            captured = capture_previous_manifests(slugs, args.capture_previous_manifests)
+            args.previous_manifests = args.capture_previous_manifests
+            missing = [slug for slug, row in captured.items() if row["status"] != "captured"]
+            if missing:
+                raise PublishError(f"Missing or invalid public baseline for {', '.join(missing)}.")
         registry = load_registry(root / REGISTRY_RELPATH)
         credentials = load_credentials(root / ".env") if args.apply or args.remote else None
         targets = []
@@ -232,10 +319,47 @@ def main(argv: list[str] | None = None) -> int:
             names[folder] = slug
 
         publish_plans: list[PublishPlan] = []
+        report_regions: dict[str, dict[str, object]] = {}
 
         def report(target: PublishTarget, plan: PublishPlan) -> None:
             publish_plans.append(plan)
-            print(f"{names[target.folder]}: {plan.write_count:,} PUTs, {plan.bytes:,} bytes")
+            slug = names[target.folder]
+            previous = target.previous_path.read_bytes() if target.previous_path else None
+            old_manifest = parse_manifest(previous, slug=slug) if previous is not None else None
+            removed = (
+                sorted(set(old_manifest.objects) - set(target.manifest.objects))
+                if old_manifest
+                else []
+            )
+            changed = list(plan.shards)
+            timestamp_names = {
+                "countries.json",
+                "overview.json",
+                "index.json",
+                "institutions.json",
+                "inst_tiers.json",
+                "manifest.json",
+                "network.json",
+                "search_index.json",
+                "topics_timeseries.json",
+                "topic_bursts.json",
+                "ambassador_institutions.json",
+                "ambassador_cases.json",
+                "graphs_manifest.json",
+            }
+            report_regions[slug] = {
+                "puts": plan.write_count,
+                "bytes": plan.bytes,
+                "object_puts": len(changed),
+                "manifest_put": bool(plan.write_count and plan.write_count > len(changed)),
+                "changed_objects": changed,
+                "removed_references": removed,
+                "timestamp_churn": [key for key in changed if Path(key).name in timestamp_names],
+                "timestamp_churn_basis": (
+                    "allowlisted changes are candidates; prior object bytes are unavailable"
+                ),
+            }
+            print(f"{slug}: {plan.write_count:,} PUTs, {plan.bytes:,} bytes")
 
         if not args.apply and not (args.remote or args.previous_manifests):
             print("Offline dry run: counting all files and manifests as new.")
@@ -289,7 +413,39 @@ def main(argv: list[str] | None = None) -> int:
             workers=args.workers,
             after_publish=retire if args.retire_older_than is not None else None,
         )
+        if args.report_json:
+            args.report_json.parent.mkdir(parents=True, exist_ok=True)
+            report_data = {
+                "complete": True,
+                "regions": report_regions,
+                "totals": {
+                    "puts": sum(plan.write_count for plan in plans),
+                    "bytes": sum(plan.bytes for plan in plans),
+                    "removed_references": sum(
+                        len(row["removed_references"]) for row in report_regions.values()
+                    ),
+                },
+            }
+            args.report_json.write_text(
+                json.dumps(report_data, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            )
     except (PublishError, ValueError) as exc:
+        if args.report_json:
+            args.report_json.parent.mkdir(parents=True, exist_ok=True)
+            args.report_json.write_text(
+                json.dumps(
+                    {
+                        "complete": False,
+                        "error": str(exc),
+                        "regions": locals().get("captured", {}),
+                        "totals": {},
+                    },
+                    indent=2,
+                    sort_keys=True,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
         prefix = "" if str(exc).startswith("Remote preflight stop:") else "Publish stopped: "
         print(f"{prefix}{exc}", file=sys.stderr)
         return 1

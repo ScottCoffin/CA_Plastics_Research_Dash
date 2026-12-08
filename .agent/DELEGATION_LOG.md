@@ -370,3 +370,6 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-02 | OWNER-FIXES-2 W2 | Codex Luna (atlas9) | Require in-region authorship in region indexes | Accepted; all regions rebuilt and Canada/United States example verified | 1 run |
 | 2026-12-02 | OWNER-FIXES-2 W3 | Codex Luna (atlas10) | Publish continent Explore data and add the scope-overview dry-run phase | Accepted; lead retained title relevance filtering and scope-aware notes | 1 run |
 | 2026-12-02 | OWNER-FIXES-2 W4 | Codex Luna (atlas11) | Regional Authors and Countries network views | Accepted; lead kept the author copy on the Authors view | 1 run |
+| 2026-12-08 | EM-SCOPE-3 slice 3 | Codex Luna (atlas12) | Replace generated country Markdown with `framework/src/[scope]/` + `dynamicPaths` | Accepted after 1 correction (title suffix dropped; Markdown-unsafe placeholder rendered bold); lead ran the online before/after builds (atlas13 baseline) | 2 runs |
+| 2026-12-08 | EM-SCOPE-3 slice 3 review | Codex Sol (read-only) | Pre-deploy correctness review of the slice 3 diff | No blocking findings | 1 run |
+| 2026-12-08 | GLOBAL-CLOUD-REFRESH S2 W3 | Codex Luna (atlas14) | Normalised parity tool + credential-free manifest capture and PUT report | Accepted; lead removed a dead branch; live Costa Rica capture planned 0 PUTs | 1 run |
