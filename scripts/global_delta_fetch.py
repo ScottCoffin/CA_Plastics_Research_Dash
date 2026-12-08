@@ -318,6 +318,118 @@ def _current_state(client: Any, qhash: str) -> tuple[dict[str, Any] | None, str 
     return revision_index(client, qhash, current), current
 
 
+def _seed_baseline(
+    client: Any, seed_prefix: str, qhash: str, *, with_hashes: bool = True
+) -> dict[str, Any] | None:
+    """Read seed state and page archives in archive-sized GETs, never per page/work.
+
+    ``with_hashes=False`` (dry runs) reads only the state archive: enough for the window.
+
+    Bootstrap downloads the state archive and each raw-page archive once, bounding
+    R2 reads by the seed's archive count while deriving exact content hashes locally.
+    """
+    raw_index = client.get(f"{seed_prefix}/index.json")
+    if raw_index is None:
+        return None
+    index = json.loads(raw_index)
+    if index.get("schema") != "global-store.v1" or not isinstance(index.get("archives"), dict):
+        return None
+    members = index.get("members")
+    if not isinstance(members, dict):
+        return None
+    state_member = "data/raw/openalex_global/state.json"
+    state_info = members.get(state_member)
+    if not isinstance(state_info, dict):
+        return None
+    state_archives = [name for name in index["archives"] if name.startswith("openalex-state-")]
+    raw_archives = [name for name in index["archives"] if name.startswith("openalex-raw-")]
+    if not state_archives or not raw_archives:
+        return None
+
+    def read_archive(name: str) -> bytes | None:
+        info = index["archives"].get(name)
+        if not isinstance(info, dict):
+            return None
+        body = client.get(f"{seed_prefix}/archives/{name}")
+        if (
+            body is None
+            or len(body) != info.get("bytes")
+            or hashlib.sha256(body).hexdigest() != info.get("sha256")
+        ):
+            return None
+        return body
+
+    state_body = None
+    for archive_name in state_archives:
+        state_archive = read_archive(archive_name)
+        if state_archive is None:
+            return None
+        with tarfile.open(fileobj=io.BytesIO(state_archive), mode="r:gz") as archive:
+            try:
+                member = archive.getmember(state_member)
+            except KeyError:
+                continue
+            stream = archive.extractfile(member)
+            state_body = stream.read() if stream is not None else None
+            break
+    if state_body is None or hashlib.sha256(state_body).hexdigest() != state_info.get("sha256"):
+        return None
+    state = json.loads(state_body)
+    if not isinstance(state, dict) or state.get("query_hash") != qhash:
+        return {"query_hash": state.get("query_hash") if isinstance(state, dict) else None}
+    slices = state.get("slices")
+    if not isinstance(slices, dict):
+        return None
+    completed = [
+        item.get("high_water_publication_date")
+        for item in slices.values()
+        if isinstance(item, dict)
+        and item.get("done") is True
+        and isinstance(item.get("high_water_publication_date"), str)
+    ]
+    if not completed:
+        return None
+    cutoff = max(completed)
+    if not with_hashes:
+        return {"query_hash": qhash, "completed_cutoff": cutoff, "state": {}}
+    hashes: dict[str, str] = {}
+    updated_dates: dict[str, str | None] = {}
+    for archive_name in raw_archives:
+        body = read_archive(archive_name)
+        if body is None:
+            return None
+        with tarfile.open(fileobj=io.BytesIO(body), mode="r:gz") as archive:
+            for member in archive:
+                if not member.isfile() or not member.name.startswith(
+                    "data/raw/openalex_global/pages/"
+                ):
+                    continue
+                stream = archive.extractfile(member)
+                if stream is None:
+                    return None
+                for line_number, line in enumerate(gzip.decompress(stream.read()).splitlines()):
+                    if line_number == 0:
+                        try:
+                            header = json.loads(line)
+                        except (json.JSONDecodeError, UnicodeDecodeError):
+                            return None
+                        if header.get("record_type") == "page_header":
+                            continue
+                    try:
+                        work = json.loads(line)
+                    except (json.JSONDecodeError, UnicodeDecodeError):
+                        return None
+                    work_id = _work_id(work) if isinstance(work, dict) else None
+                    if work_id:
+                        hashes[work_id] = content_hash(work)
+                        updated_dates[work_id] = work.get("updated_date")
+    return {
+        "query_hash": qhash,
+        "completed_cutoff": cutoff,
+        "state": {"id_hashes": hashes, "updated_dates": updated_dates},
+    }
+
+
 def _collect_window(
     client: Any,
     config: dict[str, Any],
@@ -469,6 +581,28 @@ def run_delta(
     prior, parent = _current_state(r2, qhash)
     yesterday = clock.date() - timedelta(days=1)
     full_reason = _full_rebuild_reason(active_query, qhash, prior is not None)
+    seed_prefix = prior.get("seed_prefix") if prior else None
+    bootstrap_state = None
+    bootstrap = False
+    if not seed_prefix:
+        latest = r2.get("seed/LATEST")
+        if latest is not None:
+            seed_prefix = latest.decode("utf-8").strip()
+            if not seed_prefix or seed_prefix == "latest":
+                seed_prefix = None
+    if active_query is None and prior is None and seed_prefix:
+        bootstrap_state = _seed_baseline(r2, seed_prefix, qhash, with_hashes=not dry_run)
+        if bootstrap_state and bootstrap_state.get("query_hash") != qhash:
+            full_reason = "query_hash_changed"
+        elif bootstrap_state and bootstrap_state.get("completed_cutoff"):
+            bootstrap = True
+            full_reason = None
+            start = max(
+                date.fromisoformat(bootstrap_state["completed_cutoff"]) - timedelta(days=30),
+                date(1900, 1, 1),
+            )
+        else:
+            full_reason = "missing_prior_state"
     if full_reason == "query_hash_changed":
         start = yesterday
         prior = None
@@ -477,24 +611,22 @@ def run_delta(
         start = yesterday
         prior = None
         parent = None
-    elif prior.get("query_hash") != qhash:
+    elif prior is not None and prior.get("query_hash") != qhash:
         full_reason = "query_hash_changed"
         start = yesterday
     else:
-        start = max(
-            date.fromisoformat(prior["completed_cutoff"]) - timedelta(days=30), date(1900, 1, 1)
-        )
-    seed_prefix = prior.get("seed_prefix") if prior else None
-    if not seed_prefix:
-        latest = r2.get("seed/LATEST")
-        if latest is None:
-            raise DeltaError("Cannot create a revision: seed/LATEST is missing")
-        seed_prefix = latest.decode("utf-8").strip()
-        if not seed_prefix or seed_prefix == "latest":
-            raise DeltaError("Cannot create a revision: seed/LATEST has no concrete seed prefix")
+        if not bootstrap:
+            start = max(
+                date.fromisoformat(prior["completed_cutoff"]) - timedelta(days=30),
+                date(1900, 1, 1),
+            )
     primary = os.environ.get("OPENALEX_API_KEY") or os.environ.get("OPEN_ALEX_API_KEY")
     if not primary:
         raise DeltaError("OPENALEX_API_KEY is not configured")
+    if not seed_prefix and not dry_run:
+        if latest is None:
+            raise DeltaError("Cannot create a revision: seed/LATEST is missing")
+        raise DeltaError("Cannot create a revision: seed/LATEST has no concrete seed prefix")
     alt = os.environ.get("OPENALEX_API_KEY_ALT")
     prefix = _private_prefix(qhash)
     week = clock.date().isocalendar()
@@ -523,6 +655,7 @@ def run_delta(
             "max_credits": int(grant),
             "estimated_pages": len(chunks),
             "full_rebuild_required": bool(full_reason),
+            "bootstrap": "seed" if bootstrap else None,
         }
     if grant <= 0:
         raise DeltaError("No credits remain after the weekly and daily reserve formulas")
@@ -543,7 +676,8 @@ def run_delta(
         "reservations": reservations,
     }
     put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
-    old_hashes = (prior or {}).get("state", {}).get("id_hashes", {})
+    old_state = (prior or bootstrap_state or {}).get("state", {})
+    old_hashes = old_state.get("id_hashes", {})
     works: dict[str, dict[str, Any]] = {}
     raw_pages: list[dict[str, Any]] = []
     spent = Decimal(0)
@@ -647,7 +781,7 @@ def run_delta(
     current_hashes = {work_id: content_hash(work) for work_id, work in works.items()}
     for work_id in set(old_hashes) - set(current_hashes) - confirmed_removed:
         current_hashes[work_id] = old_hashes[work_id]
-    current_dates = dict((prior or {}).get("state", {}).get("updated_dates", {}))
+    current_dates = dict(old_state.get("updated_dates", {}))
     current_dates.update({work_id: work.get("updated_date") for work_id, work in works.items()})
     for work_id in confirmed_removed:
         current_dates.pop(work_id, None)
@@ -659,10 +793,8 @@ def run_delta(
     )
     updated_date_changes = sorted(
         work_id
-        for work_id in set(current_dates)
-        & set((prior or {}).get("state", {}).get("updated_dates", {}))
-        if current_dates[work_id]
-        != (prior or {}).get("state", {}).get("updated_dates", {}).get(work_id)
+        for work_id in set(current_dates) & set(old_state.get("updated_dates", {}))
+        if current_dates[work_id] != old_state.get("updated_dates", {}).get(work_id)
     )
     changes = {
         "schema": "global-changes.v1",

@@ -20,8 +20,10 @@ class MemoryR2:
         self.objects: dict[str, bytes] = {}
         self.metadata: dict[str, dict[str, str]] = {}
         self.writes: list[str] = []
+        self.gets: list[str] = []
 
     def get(self, key: str) -> bytes | None:
+        self.gets.append(key)
         return self.objects.get(key)
 
     def head(self, key: str) -> dict[str, str] | None:
@@ -177,6 +179,175 @@ def _seed_store(tmp_path: Path, config: dict, qhash: str):
     client.objects[f"shadow/{qhash}/CURRENT"] = (seed_revision["revision_id"] + "\n").encode()
     client.objects["shadow/ACTIVE_QUERY"] = (qhash + "\n").encode()
     return client
+
+
+def _bootstrap_seed(tmp_path: Path, config: dict, state_hash: str):
+    root = tmp_path / "bootstrap-seed"
+    raw = root / "data/raw/openalex_global"
+    pages = raw / "pages"
+    pages.mkdir(parents=True)
+    _write_page(
+        pages / "2025_00001.jsonl.gz",
+        header={"record_type": "page_header", "query_hash": state_hash},
+        works=[_work("W1", "same"), _work("W2", "seed W2")],
+    )
+    (raw / "state.json").write_text(
+        json.dumps(
+            {
+                "query_hash": state_hash,
+                "slices": {
+                    "2025": {
+                        "done": True,
+                        "high_water_publication_date": "2026-11-24",
+                    },
+                    "2026": {
+                        "done": False,
+                        "high_water_publication_date": "2026-12-01",
+                    },
+                },
+            }
+        ),
+        encoding="utf-8",
+    )
+    packed = tmp_path / "bootstrap-packed"
+    entries = [
+        {
+            "path": "data/raw/openalex_global/pages",
+            "kind": "raw",
+            "required": True,
+            "archive": "openalex-raw",
+            "why": "test",
+        },
+        {
+            "path": "data/raw/openalex_global/state.json",
+            "kind": "state",
+            "required": True,
+            "archive": "openalex-state",
+            "why": "test",
+        },
+    ]
+    store.pack(root, packed, entries, created_at="2026-12-02T00:00:00Z")
+    client = MemoryR2()
+    store.upload(
+        packed,
+        "seed/2026-12-02",
+        client,
+        apply=True,
+        counter_path=tmp_path / "bootstrap-writes.json",
+    )
+    client.gets.clear()
+    return client
+
+
+class BootstrapOpenAlex:
+    def __init__(self):
+        self.calls: list[str] = []
+        self.works = {
+            "W1": _work("W1", "same"),
+            "W2": _work("W2", "current W2"),
+            "W4": _work("W4", "new W4"),
+        }
+
+    def rate_limit(self, _key: str) -> dict:
+        return {"credits_used": 0, "credits_remaining": 10_000, "daily_remaining_usd": 10}
+
+    def get_json(self, url: str, _key: str) -> dict:
+        self.calls.append(url)
+        filters = parse_qs(urlsplit(url).query).get("filter", [""])[0]
+        if "ids.openalex:" in filters:
+            ids = filters.rsplit("ids.openalex:", 1)[-1].split("|")
+            rows = [self.works[item] for item in ids if item in self.works]
+            return {"results": rows, "meta": {"count": len(rows)}}
+        if "from_publication_date:" in filters:
+            return {"results": list(self.works.values()), "meta": {"count": 3}}
+        raise AssertionError(f"unexpected OpenAlex URL: {url}")
+
+
+def test_seed_bootstrap_window_classifies_changes_and_second_run_uses_current(
+    tmp_path, monkeypatch
+):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _bootstrap_seed(tmp_path, config, qhash)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    now = delta.datetime(2026, 12, 8, 3, 0, tzinfo=delta.UTC)
+    dry = delta.run_delta(
+        max_credits=100,
+        dry_run=True,
+        openalex=BootstrapOpenAlex(),
+        r2=r2,
+        now=now,
+    )
+    assert dry["from"] == "2026-10-25"
+    assert dry["through"] == "2026-12-07"
+    assert dry["full_rebuild_required"] is False
+    assert dry["bootstrap"] == "seed"
+    # A dry run reads LATEST, the seed index and only the state archive (no raw pages).
+    assert len([key for key in r2.gets if key.startswith("seed/")]) == 3
+    archives = [key for key in r2.gets if key.startswith("seed/2026-12-02/archives/")]
+    assert len(archives) == 1 and "openalex-state-" in archives[0]
+
+    r2.gets.clear()
+    result = delta.run_delta(
+        max_credits=100,
+        openalex=BootstrapOpenAlex(),
+        r2=r2,
+        now=now,
+        usage_log=tmp_path / "bootstrap-usage.jsonl",
+    )
+    assert len(r2.gets) == 27
+    assert result["changes"]["parent_revision"] is None
+    assert result["changes"]["added"] == ["W4"]
+    assert result["changes"]["updated"] == ["W2"]
+    assert result["changes"]["removed"] == []
+    revision = store.revision_index(r2, qhash)
+    assert revision["seed_prefix"] == "seed/2026-12-02"
+    assert revision["completed_cutoff"] == "2026-12-07"
+
+    r2.gets.clear()
+    next_dry = delta.run_delta(
+        max_credits=100,
+        dry_run=True,
+        openalex=BootstrapOpenAlex(),
+        r2=r2,
+        now=delta.datetime(2026, 12, 9, 3, 0, tzinfo=delta.UTC),
+    )
+    assert next_dry["from"] == "2026-11-07"
+    assert next_dry["bootstrap"] is None
+    assert next_dry["full_rebuild_required"] is False
+    assert not any(key.startswith("seed/2026-12-02/") for key in r2.gets)
+
+
+def test_seed_query_hash_mismatch_and_missing_seed_dry_run_reasons(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    mismatch = _bootstrap_seed(tmp_path, config, "different-query")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    now = delta.datetime(2026, 12, 8, 3, 0, tzinfo=delta.UTC)
+    changed = delta.run_delta(
+        max_credits=100,
+        dry_run=True,
+        openalex=BootstrapOpenAlex(),
+        r2=mismatch,
+        now=now,
+    )
+    assert changed["from"] == "2026-12-07"
+    assert changed["full_rebuild_required"] is True
+    assert changed["bootstrap"] is None
+
+    class NoSeed(MemoryR2):
+        pass
+
+    missing = delta.run_delta(
+        max_credits=100,
+        dry_run=True,
+        openalex=BootstrapOpenAlex(),
+        r2=NoSeed(),
+        now=now,
+    )
+    assert missing["from"] == "2026-12-07"
+    assert missing["full_rebuild_required"] is True
+    assert missing["bootstrap"] is None
 
 
 def test_delta_produces_revision_restores_partitions_and_replays_safely(tmp_path, monkeypatch):
