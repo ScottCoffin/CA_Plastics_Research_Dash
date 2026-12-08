@@ -75,3 +75,20 @@ Owner requests (2026-12-08):
   - `/updates?place=california` preselects "California". Every Get updates link points to `/updates`.
   - Axe: 0 serious/critical on `/updates` and `/about`. The `#about-stats` definition-list finding on `/california/about` is in the a11y baseline (the CI audit passed).
 - Since the second pass, a pasted ID's chip also shows the name once OpenAlex answers. Before, it showed the ID.
+
+## After H81 (owner deploy, 2026-12-08)
+
+- Live Worker:
+  - `?author=A5031423229` returns Atom 200, with attribution, stable `alerts/work/W…` IDs and `Cache-Control: public, max-age=3600`.
+  - Air + China returns 200 with 10 entries.
+  - A non-canonical URL returns a 301 to the canonical form; `bogus=1` returns 400.
+  - `/alerts/ntfy/register` with a fake token returns 403 `bot_check_failed`, so the route, secret and table are live.
+- Bug: topics + Worldwide returned 503 `channel_capacity`, because weekly works (457-540) were prefiltered by place only.
+  - Fix f96237b16: a topic prefilter for channels only (the email SQL is unchanged and verified), a cap of 1,000 a week, feeds default to the latest week (`weeks=2..4` explicit) for the free CPU budget, and Atom `updated` follows the newest entry. Worker vitest 435 passed.
+  - Sol's claim that the prefilter was uncorrelated was tested in SQLite and is a false positive: only the topic-matching work is admitted.
+  - Needs owner redeploy H82.
+- Owner report: Send did nothing.
+  - The Worker side was verified healthy (preflight and POST CORS, 403 on a bad token, status open).
+  - The refusal messages were written below the privacy notice, off screen, and Send was refused while Turnstile still showed "Verifying".
+  - Fix d423be8b9 (deployed): the message sits under the button and scrolls into view, Send waits up to 15 s for the check, and the button shows "Sending…".
+  - Live headed Chromium: "Finishing the security check…" 76 px under the button with the button disabled, then the timeout message at 15 s (automation never passes Turnstile).

@@ -2,7 +2,7 @@
 
 ## In progress
 
-- UPD-HUB: the Worker part waits on the owner (H81: D1 0006, secret ALERTS_NTFY_KEY, deploy with ALERTS_CHANNELS_OPEN:true). Then set `ALERTS_CHANNELS_OPEN = "true"` in `worker/wrangler.toml` and live-check:
+- UPD-HUB: H81 done and the channels are live. Topics + Worldwide feeds hit the candidate cap; fix f96237b16 waits for the owner redeploy H82. Sign-up Send fix d423be8b9 is live. After H82, live-check:
   - a feed URL (301 to canonical, 200 Atom, cache hit, attribution);
   - one ntfy registration (same topic twice);
   - the Monday publish in the Worker logs.
