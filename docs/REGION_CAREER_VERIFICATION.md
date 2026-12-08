@@ -39,3 +39,16 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   4,475 credits. Distinct due profiles fell from 73,483 to 69,010, and 162 of 208 regions are now
   complete. Bulgaria keeps 2 due IDs, which most likely have no first year in OpenAlex; those
   stay due by rule.
+
+## Batch 1 release (2026-12-08)
+
+- Rebuild: `build_region_batch.py` in five parts of 25 regions, each exit 0 (about 4.1 h in total).
+  456 timestamp-only files (`topics_timeseries`, `topic_bursts`, `ambassador_cases`,
+  `ambassador_institutions`) were reverted, and every one had only a `generated_at` change.
+- Author membership is unchanged in all 114 regions (4,622 profiles). 4,620 have a known first
+  publication year and 1,814 match the early-career filter.
+- Pages tier: Iceland, Fiji, Laos and Bhutan (`index.json`, `authors/` and `views/` files).
+  R2 tier: the other 110 regions, where a remote plan of 5,335 PUTs was applied as
+  5,335 PUTs and the replay plan shows 0. Their tracked `index.json` files are in the commit.
+- Gate: links and `git diff --check` passed, and the isolated worktree (HEAD 50d792541 plus the
+  identical patch) passed 4,582 tests.
