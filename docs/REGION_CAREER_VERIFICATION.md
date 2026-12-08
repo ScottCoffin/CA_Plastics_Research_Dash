@@ -52,3 +52,7 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   5,335 PUTs and the replay plan shows 0. Their tracked `index.json` files are in the commit.
 - Gate: links and `git diff --check` passed, and the isolated worktree (HEAD 50d792541 plus the
   identical patch) passed 4,582 tests.
+- Live, after Pages run for 288d68b39 (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
+  390 px): Iceland 9 of 36 and Fiji 11 of 23 (Pages), Albania 5 of 15, Serbia 58 of 188, Chile 74 of 240
+  and New Zealand 52 of 212 (R2). Every count matches the released `index.json`, with no "not loaded"
+  panel, no request or page errors and no horizontal overflow.
