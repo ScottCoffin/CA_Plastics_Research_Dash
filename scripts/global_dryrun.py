@@ -30,6 +30,7 @@ PHASE_ORDER = (
     "affected",
     "countries",
     "region_pages",
+    "california_page",
     "regions",
     "scope_overviews",
     "aggregate_views",
@@ -253,6 +254,11 @@ def build_phase_plan(
         "region_pages": Phase(
             "region_pages", ((py, "scripts/build_region_pages.py"),), (Path("site/data"),)
         ),
+        "california_page": Phase(
+            "california_page",
+            ((py, "scripts/build_region_pages.py", "--slug", "california"),),
+            (Path("site/data/california"),),
+        ),
         "regions": Phase("regions", region_batches, (Path("site/data"),)),
         "scope_overviews": Phase(
             "scope_overviews",
@@ -458,6 +464,7 @@ def parse_phase_selection(
                 "partition",
                 "affected",
                 "countries",
+                "california_page",
                 "regions",
                 "scope_overviews",
                 "aggregate_views",
@@ -490,6 +497,7 @@ def parse_phase_selection(
             "partition",
             "affected",
             "countries",
+            "california_page",
             "regions",
             "scope_overviews",
             "aggregate_views",

@@ -40,6 +40,34 @@ def test_region_batches_are_capped_at_25() -> None:
     assert commands[1].count("--region") == 1
 
 
+def test_full_default_selection_stays_unchanged_and_delta_builds_california() -> None:
+    expected_full = [
+        "restore",
+        "partition",
+        "countries",
+        "region_pages",
+        "regions",
+        "scope_overviews",
+        "aggregate_views",
+        "graphs",
+        "works_graph",
+        "graph_exports",
+        "checks",
+        "publish_plan",
+    ]
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        selected_full = dryrun.parse_phase_selection(None, None)
+        delta_plan = dryrun.build_phase_plan(mode="delta")
+
+    assert selected_full == expected_full
+    assert "california_page" not in selected_full
+    assert delta_plan["california_page"].commands == (
+        (dryrun.sys.executable, "scripts/build_region_pages.py", "--slug", "california"),
+    )
+    assert delta_plan["california_page"].outputs == (Path("site/data/california"),)
+    assert all("--apply" not in command for command in delta_plan["california_page"].commands)
+
+
 def test_delta_and_replay_plans_are_selected_and_safe() -> None:
     with patch.object(dryrun, "_registry_slugs", return_value=["norway", "belgium"]):
         plan = dryrun.build_phase_plan(mode="delta")
@@ -54,6 +82,7 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
         "partition",
         "affected",
         "countries",
+        "california_page",
         "regions",
         "scope_overviews",
         "aggregate_views",
