@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Author profile · CA Plastics Research Atlas</title>
+    <title>Author profile · Plastiverse Live</title>
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -218,7 +218,7 @@
         <section class="panel" aria-labelledby="cit-h">
           <h2 id="cit-h">Citations by year</h2>
           <figure class="cit-figure">
-            <figcaption>Citations received per year (OpenAlex; last 10 years). Plastics = works matching the Atlas plastics query.</figcaption>
+            <figcaption>Citations received per year (OpenAlex; last 10 years). Plastics = works matching the Plastiverse Live plastics query.</figcaption>
             <div id="cit-chart"></div>
           </figure>
           <p id="cit-note" class="muted" hidden></p>
@@ -290,7 +290,7 @@
           <img class="footer-logo" src="../assets/landing/logo_282.webp" width="282" height="282" alt="Plastiverse Live: From Pollution to Progress">
           <div>
             <p class="footer-copy"><small>Data files for this region are served from this site.</small></p>
-            <p class="footer-copy">Author records come from the Atlas static snapshot. Publication lists are not a complete census of a researcher's output.</p>
+            <p class="footer-copy">Author records come from the Plastiverse Live static snapshot. Publication lists are not a complete census of a researcher's output.</p>
             <p class="footer-copy">Created by <a href="https://scottcoff.in" target="_blank" rel="noreferrer">Scott Coffin</a>.</p>
             <p class="footer-copy"><a href="authors">Back to the Authors list</a></p>
             <nav aria-label="Footer links">
@@ -313,12 +313,12 @@
 
       const { escapeHtml, safeHttpUrl, parseExpertId, filterWorks, sortWorks, mQuotientText, plasticShare, yearRangesText, coauthorCounts, tagScale, bylineNames, coauthorEntries, authorLineHtml, profileHtml, citationSeries, citationHistogramSvg, isoDate, fundingStatus, expertBadgesHtml, networkBadgesHtml, fundingHtml, datasetsHtml, coauthorInstitutionSummary, coauthorInstitutionsHtml, expertiseStatement } = AtlasExpert;
 
-      const RISING_TIP = "Trend in this author's share of all Atlas authors' plastics citations over the last 5 complete years; percentile among authors";
+      const RISING_TIP = "Trend in this author's share of all Plastiverse Live authors' plastics citations over the last 5 complete years; percentile among authors";
       const CHART_LABEL = "Citations received per year, all and plastics-related";
       const RECENT_YEARS = 10;
       const COAUTHOR_SHOWN = 12;
       const INST_ID_RE = /^[A-Za-z0-9]{1,40}$/;
-      const SOURCE_LABELS = { openalex_last_known: "last known, OpenAlex", atlas_recent: "recent Atlas works" };
+      const SOURCE_LABELS = { openalex_last_known: "last known, OpenAlex", atlas_recent: "recent Plastiverse Live works" };
       const DEFAULT_FILTERS = { q: "", yearFrom: "", yearTo: "", plasticOnly: false };
 
       const S = {
@@ -435,7 +435,7 @@
         $("expert-now").innerHTML = "";
         $("expert-meta").textContent = "";
         setStatus("Not available", state || "error");
-        document.title = `${title} · Author profile · CA Plastics Research Atlas`;
+        document.title = `${title} · Author profile · Plastiverse Live`;
       }
       function setStatus(text, state) {
         const el = $("expert-status");
@@ -491,11 +491,11 @@
             label: "Plastics citations",
             value: metricNumber(author.plastic_citations),
             note: `${share === null ? "—" : `${share}%`} of total${corpusOnly ? " (CA corpus only)" : ""}`,
-            title: corpusOnly ? "Counted only over works in this region's Atlas corpus." : "Counted across the whole OpenAlex record."
+            title: corpusOnly ? "Counted only over works in this region's Plastiverse Live corpus." : "Counted across the whole OpenAlex record."
           },
           { label: "Plastics works", value: metricNumber(author.plastic_works_count) },
           { label: "CA-affiliated works", value: metricNumber(author.ca_works_count) },
-          { label: "Rising score percentile", value: risingPct === null ? "—" : ordinal(risingPct), title: RISING_TIP, note: "among Atlas authors" },
+          { label: "Rising score percentile", value: risingPct === null ? "—" : ordinal(risingPct), title: RISING_TIP, note: "among Plastiverse Live authors" },
           { label: "First publication", value: first === null ? "—" : String(first), note: author.early_career === true ? "Early-career researcher" : "" }
         ];
         $("metrics").innerHTML = tiles.map((t) => `<div class="metric"><dt>${escapeHtml(t.label)}</dt><dd${t.title ? ` title="${escapeHtml(t.title)}"` : ""}>${escapeHtml(t.value)}${t.note ? `<small>${escapeHtml(t.note)}</small>` : ""}</dd></div>`).join("");
@@ -696,7 +696,7 @@
         S.tags = new Set();
         S.sort = "year";
         S.coauthorsDone = false;
-        document.title = `${S.name} · Author profile · CA Plastics Research Atlas`;
+        document.title = `${S.name} · Author profile · Plastiverse Live`;
         renderHeader(author, institutions);
         renderProfile(detail.profile);
         renderMetrics(author);

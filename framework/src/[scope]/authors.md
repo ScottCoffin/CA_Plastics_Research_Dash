@@ -31,7 +31,7 @@ title: Authors
 <div class="atlas-filters__grid expert-primary-filters">
 <div class="atlas-field">
 <label class="atlas-label" for="expert-search">Search name or ID</label>
-<div class="atlas-search">${icon("search")}<input id="expert-search" class="atlas-input" name="search" type="search" autocomplete="off" placeholder="e.g. Rochman, UC Davis"></div>
+<div class="atlas-search">${icon("search")}<input id="expert-search" class="atlas-input" name="search" type="search" autocomplete="off" placeholder="Name, institution or OpenAlex ID"></div>
 </div>
 <div class="atlas-field">
 <label class="atlas-label" for="tag-filter">Domain or matrix tag</label>
@@ -101,8 +101,8 @@ title: Authors
 <div class="atlas-disclosure__body">
 <p class="expert-term-note">Chips show each author's research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the author's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
 <ul>
-<li><a href="../glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in ATLAS-SCOPE-NAME-TOKEN. ATLAS-SCOPE-NAME-TOKEN works have not been screened for relevance yet.</li>
-<li><a href="../glossary#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; ATLAS-SCOPE-NAME-TOKEN counts include every unscreened query hit.</li>
+<li><a href="../glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched Plastiverse Live's plastics search and lists an author at an institution in ATLAS-SCOPE-NAME-TOKEN. ATLAS-SCOPE-NAME-TOKEN works have not been screened for relevance yet.</li>
+<li><a href="../glossary#plastic-related">Plastic-related</a>: the relevance screen used in California's screened collection; ATLAS-SCOPE-NAME-TOKEN counts include every unscreened query hit.</li>
 <li><a href="../glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
 </ul>
 </div>
@@ -115,7 +115,7 @@ title: Authors
 <div class="drawer-heading">
 <p class="atlas-page-head__eyebrow">${icon("person")} Researcher detail</p>
 <h2 id="drawer-title">Researcher</h2>
-<p class="atlas-page-head__lead"><a id="drawer-issue-link" class="atlas-btn atlas-btn--ghost" href="mailto:theplastiverse@gmail.com?subject=Atlas%20correction" rel="external">Is this you? Report a correction</a></p>
+<p class="atlas-page-head__lead"><a id="drawer-issue-link" class="atlas-btn atlas-btn--ghost" href="mailto:theplastiverse@gmail.com?subject=Plastiverse%20Live%20correction" rel="external">Is this you? Report a correction</a></p>
 </div>
 <button id="drawer-close" class="atlas-btn atlas-btn--secondary" type="button">Close</button>
 </header>

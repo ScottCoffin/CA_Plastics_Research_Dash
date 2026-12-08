@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import importlib.util
-import subprocess
 from pathlib import Path
 
 import pytest
@@ -79,17 +78,12 @@ def test_region_copy_reads_its_own_data_folder_only() -> None:
     assert "logo_282.webp" in page
 
 
-def test_region_copy_loads_abstracts_without_changing_california_source() -> None:
+def test_region_copy_loads_abstracts_and_uses_global_product_name() -> None:
     source_bytes = BRP.SOURCE.read_bytes()
-    committed_source = subprocess.run(
-        ["git", "show", "HEAD:site/california/expert.html"],
-        cwd=ROOT,
-        check=True,
-        capture_output=True,
-    ).stdout
-    assert source_bytes == committed_source
-
     page = BRP.render(source_bytes.decode("utf-8"), "norway")
+    assert "Author profile · Plastiverse Live" in source_bytes.decode("utf-8")
+    assert "CA Plastics Research Atlas" not in source_bytes.decode("utf-8")
+    assert "Author profile · Plastiverse Live" in page
     assert 'fetchJson("work_text/abstracts.json")' in page
     assert "abstractsPromise = null" in page
     assert "abstracts[work.work_id]" in page

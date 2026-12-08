@@ -58,8 +58,8 @@ SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
         1,
     ),
     (
-        '"Counted only over works in the Atlas California corpus."',
-        '"Counted only over works in this region\'s Atlas corpus."',
+        '"Counted only over works in the Plastiverse Live California corpus."',
+        '"Counted only over works in this region\'s Plastiverse Live corpus."',
         1,
     ),
     ("../data/california/", "", 5),

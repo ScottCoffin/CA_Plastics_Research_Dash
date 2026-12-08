@@ -77,6 +77,21 @@ def test_token_pages_load_no_third_party_resources() -> None:
         assert "turnstile" not in text.lower(), page
 
 
+def test_token_page_region_fallbacks_use_global_explore_copy() -> None:
+    shared = _text(SRC / "updates.md")
+    expected = (
+        '<div class="pop-h">Region pages</div>',
+        "Explore every country",
+        "region pages for every country with published plastics research",
+        "Every country with published plastics research has a region page.",
+    )
+    for page in TOKEN_PAGES:
+        text = _text(SRC / page)
+        assert all(copy in shared and copy in text for copy in expected), page
+        assert "in preparation" not in text.lower(), page
+        assert "Help build it" not in text, page
+
+
 def test_turnstile_is_used_only_in_sign_up_and_recover() -> None:
     text = _text(VIEW)
     confirm = _block(text, "export async function mountConfirm", "// ---- /updates/manage")

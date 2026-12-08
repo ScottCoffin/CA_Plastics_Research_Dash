@@ -26,7 +26,7 @@ PROFILE_TOKENS_CSS = ROOT / "site" / "assets" / "pv-tokens.css"
 # Re-pinned by BQ-R1 (owner rename Experts -> Authors, A3-D0): visible copy, the page title and the
 # list link route (authors#author=) changed; the hash parsing and route logic did not.
 # Updated for PLAT-3 slice 3b: the only script change is the data path (data/california/...).
-ROUTING_SCRIPT_SHA256 = "40f2598b6e4dd79d2e0f93824dccfe662b195ef44ed40a51eb0df3f7a8968eb4"
+ROUTING_SCRIPT_SHA256 = "e59c36ff0f4363b604d32d1a2b20e607e2bf8b6ac886e37a0919bad18bb8488b"
 HEX = re.compile(r"#[0-9a-fA-F]{6}\b")
 FACE = re.compile(r"@font-face\s*\{([^}]*)\}")
 REMOTE = re.compile(

@@ -8,7 +8,7 @@ head: '<meta name="robots" content="noindex, nofollow">'
 
 <header class="atlas-page-head">
   <p class="atlas-page-head__eyebrow">Search</p>
-  <h1>Search the Atlas</h1>
+  <h1>Search regional research</h1>
   <p class="atlas-page-head__lead">Search ATLAS-SCOPE-NAME-TOKEN authors, institutions, and topic tags in the regional research export.</p>
 </header>
 <div class="rg-note-slot" data-region-note="search"></div>
