@@ -41,7 +41,7 @@ mountAboutFlow(document.getElementById("about-flow"), metadata, releaseFlow);
 ## Get updates
 
 <p>Research updates now live on one page for the whole site. Choose topics, places, people and journals, then get a weekly email, a feed for your reader, or phone alerts.</p>
-<p><a class="atlas-btn atlas-btn--primary" href="../updates?place=california">Choose California updates</a></p>
+<p><a class="atlas-btn atlas-btn--secondary" href="../updates?place=california">Choose California updates</a></p>
 <p>Already subscribed to the California feed (https://plastiverse.live/feed.xml) or the ntfy topic plastiverse-california? Both keep working.</p>
 </section>
 
