@@ -481,3 +481,8 @@ The "stall at 80%" in the career gate was only the slow tail (ambassador Worker 
 ## Coupled parallel workers need a written contract first (2026-12-08)
 
 The slice 2 fetch and selection workers ran in parallel against a one-page contract (`docs/GLOBAL_CLOUD_REFRESH_S2_CONTRACT.md`) that had concrete JSON examples. Both workers' outputs matched on the first integration test. Feedback still found three contract gaps: a circular hash, a query change that looked the same as missing prior state, and unreconciled credit reservations. It also found a cold-runner gap: the "before" membership did not exist on a fresh runner. Ask workers to report contract gaps, add an end-to-end test of the producer early (it caught a batch-key collision), and run the full suite on the combined diff. The combined gate caught a shared-helper regression that neither worker's focused tests covered.
+
+## Run the full suite on a stack that deletes paths (2026-12-08)
+EM-SCOPE-3 slice 3 deleted 2,080 generated region files. Codex's focused tests all passed, but 7 full-suite tests still
+read the deleted per-country folders (ambassador builder, AT-5, search glossary, atlas.regions, doc links). When a change
+removes or moves files, `grep` for readers of the old path and run the full suite on the stacked commits before release.
