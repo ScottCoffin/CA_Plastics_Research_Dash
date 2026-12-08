@@ -1,0 +1,59 @@
+# UPD-PICKERS, UPD-HUB and ABOUT-FLOW-GLOBAL verification (2026-12-08)
+
+Owner requests (2026-12-08):
+
+- Following an author or institution and journal screening on `/updates` must not require finding OpenAlex IDs. Explain two-year mean citedness against the JIF, with reference journals.
+- Show the PRISMA-style flow on the site-wide About page.
+- Fold the ntfy and XML feed methods into the one `/updates` page with the same granular filters, and drop California's own Get updates section.
+
+## What changed
+
+- **Name pickers** (`components/updates_lookup.js`, `updates.js`, `updates_model.js`):
+  - Authors, institutions and journals are found by name through anonymous OpenAlex autocomplete, called from the visitor's browser.
+  - Journal results show the two-year mean citedness from the source record.
+  - Names are kept on the page only (`state.labels`). The email payload keys are unchanged. The manage page resolves stored IDs to names with one batch lookup per kind.
+  - Pasting an ID or an openalex.org link still works.
+  - The privacy notice now explains name search.
+- **Citedness explainer**: the measure is defined, the JIF differences are given (open index, every item in the denominator, continuous updates), and a reference table is shown (`CITEDNESS_REFERENCE`).
+- **Global flow**:
+  - Built by `scripts/build_global_flow.py [--check]` into `site/data/global/flow.json` (`global-flow-v1`).
+  - It needs the local global store: 136,086 records retrieved, 12 duplicates merged, 136,074 unique works (equal to World `works_total`), 108,740 also on country pages.
+  - Rendered on `/about` by `mountGlobalFlow` in `components/about_flow.js`. California keeps its own flow.
+- **One updates page**:
+  - California About keeps `#get-updates` only as a pointer to `/updates?place=california`. The header, footer and landing links point to `/updates`.
+  - `/updates` adds "Other ways to get these updates" (`components/updates_channels.js`). It offers a filtered Atom feed address and an ntfy phone topic, built from the same rule as the email (`buildRules`).
+  - Until the Worker answers, the page says these open soon. The earlier California-only `feed.xml` and `plastiverse-california` topic remain listed for existing subscribers.
+- **Worker** (`worker/src/alerts_channels.ts`, D1 migration `0006`; not deployed):
+  - `GET /alerts/atom`: public, canonical parameters, 301 to the canonical form, at most 5 D1 statements, a 500-candidate cap that fails closed, 1 h edge cache, no abstracts, stable work entry IDs.
+  - `POST /alerts/ntfy/register`: Turnstile action `alerts_ntfy`, HMAC rule hash (secret `ALERTS_NTFY_KEY`), random topic, 500 active topics enforced atomically, 365-day expiry with renewal.
+  - Weekly publisher (cron `41 * * * 1`): at most 40 topics and 45 subrequests per run, an atomic daily cap of 100, failed and rate-limited sends stay retryable, and expired rows are purged nightly.
+  - Gated by `[vars] ALERTS_CHANNELS_OPEN` (committed `"false"`).
+
+## Checks
+
+- OpenAlex probe (Haiku, 2026-12-08, anonymous):
+  - Autocomplete and singletons cost 0 credits and allow any origin (CORS `*`), at about 0.5 s.
+  - Citedness: Nature 21.48, Water Research 14.20, Environmental Science & Technology 12.88, Microplastics and Nanoplastics 10.53, Science of the Total Environment 9.91, Microplastics (MDPI) 6.46.
+  - Definition from help.openalex.org: "a journal impact factor-style measure ... every work counts except peer reviews".
+- Codex Sol:
+  - Contract first.
+  - Pre-deploy review: verdict "fix first", 4 major and 2 minor findings, all fixed by Luna in one correction round.
+  - Recheck: 1 new major (an expired rule could not renew at a full cap). Fixed by the lead, with a regression test that fails without the fix.
+- Worker vitest: 431 passed (28 files); `tsc --noEmit` clean.
+- Runtime checks:
+  - updates model: 32 checks;
+  - channels;
+  - about flow.
+- Focused pytest: 89 passed.
+- Full gate in a clean worktree:
+  - 4,644 passed. Two failures were investigated:
+    - The region-name ratchet flagged "California" in the new builder; the wording was fixed.
+    - The AT-10 "outside git" test failed only because pytest's temp folder sat inside the worktree; it passes with the default temp folder.
+  - Links and A1-A4 scaffolds OK; ruff check and format clean; `git diff --check` clean.
+  - Framework build with postbuild OK; `check_public_text.py` OK (2,827 files); `check_at5.py --dist dist` OK.
+  - `build_global_flow.py --check` passes.
+
+## Not done here
+
+- Worker deploy, D1 migration 0006 and secret `ALERTS_NTFY_KEY` are an owner step (HUMAN_TASKS H81). After it, set `ALERTS_CHANNELS_OPEN = "true"` in `wrangler.toml`, then live-check the feed (canonical redirect, cache, attribution) and one phone topic.
+- `flow.json` is rebuilt by hand from local data. Adding it to the cloud refresh is a follow-up.

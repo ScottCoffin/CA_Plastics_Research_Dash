@@ -592,7 +592,7 @@ async function loadPreferences(db: D1Database, subscriberId: string): Promise<Pr
 }
 
 /** One indexed lookup of every week work that could match (by place or follow), keys and source metric included. */
-async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferences): Promise<WorkRecord[]> {
+export async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferences, limit?: number): Promise<WorkRecord[]> {
   const places = [...new Set(prefs.rules.flatMap((r) => r.places.map(normalizePlace)))];
   const authors = [...new Set(prefs.follows.authors.map((a) => a.toUpperCase()))];
   const institutions = [...new Set(prefs.follows.institutions.map((i) => i.toUpperCase()))];
@@ -604,11 +604,8 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
     ["institution", institutions],
   ] as const) {
     if (values.length === 0) continue;
-    const marks = values.map((v) => {
-      binds.push(v);
-      return `?${binds.length}`;
-    });
-    clauses.push(`(kind = '${kind}' AND value IN (${marks.join(", ")}))`);
+    binds.push(JSON.stringify(values));
+    clauses.push(`(kind = '${kind}' AND value IN (SELECT value FROM json_each(?${binds.length})))`);
   }
   if (clauses.length === 0) return [];
   const result = await db
@@ -617,7 +614,8 @@ async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferen
         "w.abstract_state AS state, w.url AS url, s.two_yr_mean_citedness AS citedness, s.name AS source_name, w.author_names_json, " +
         "(SELECT json_group_array(k.kind || ':' || k.value) FROM alert_work_keys k WHERE k.week_start = w.week_start AND k.work_id = w.work_id) AS keys " +
         "FROM alert_works w LEFT JOIN alert_week_sources s ON s.week_start = w.week_start AND s.source_id = w.source_id " +
-        `WHERE w.week_start = ?1 AND w.work_id IN (SELECT work_id FROM alert_work_keys WHERE week_start = ?1 AND (${clauses.join(" OR ")}))`,
+        `WHERE w.week_start = ?1 AND w.work_id IN (SELECT work_id FROM alert_work_keys WHERE week_start = ?1 AND (${clauses.join(" OR ")})) ` +
+        (limit === undefined ? "" : `LIMIT ${Math.max(1, Math.floor(limit))}`),
     )
     .bind(...binds)
     .all<{

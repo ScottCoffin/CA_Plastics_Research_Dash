@@ -11,11 +11,12 @@ head: |
   <meta name="theme-color" content="#f6f8f9">
 ---
 
-<!-- ALERTS-GLOBAL slice 4a: Get research updates. The page shell is static; components/updates.js draws the page.
-     Styles: components/updates.css. No third-party resources on this page. -->
+<!-- ALERTS-GLOBAL slice 4a: Get research updates. The signup and channels are drawn by components/updates.js and updates_channels.js.
+     Styles: components/updates.css and components/updates_channels.css. Turnstile checks and OpenAlex place search load when used. -->
 
 <link rel="stylesheet" href="./components/explore.css">
 <link rel="stylesheet" href="./components/updates.css">
+<link rel="stylesheet" href="./components/updates_channels.css">
 <style>@import url("./assets/region_shell.css");</style>
 
 <div class="gx">
@@ -54,9 +55,10 @@ head: |
 <div id="main" tabindex="-1">
 <section class="upd-hero upd-wrap" aria-labelledby="upd-title">
   <h1 id="upd-title">Stay informed with custom research alerts</h1>
-  <p class="upd-lede">Choose the topics, places and people you care about. Get one weekly email when new research matches your choices.</p>
+  <p class="upd-lede">Choose the topics, places, people and journals you care about. Get a weekly email, a feed for your reader, or phone alerts when new research matches.</p>
 </section>
 <div id="updates-app" class="upd-app" aria-live="off"><p class="upd-status" role="status">Loading the form.</p></div>
+<section id="updates-channels"></section>
 <section class="upd-sample"><div class="upd-sample-inner">
   <details>
     <summary>View sample email</summary>
@@ -80,9 +82,14 @@ head: |
 
 ```js
 import {mountSignup, mountShellMenu} from "./components/updates.js";
+import {mountChannels} from "./components/updates_channels.js";
 mountShellMenu();
 // The static menu is a fallback; the live list (count, search, every region page) replaces it.
 import {fillRegionsPops} from "./components/regions_pop.js";
 fillRegionsPops([document.getElementById("upd-regions-pop")]).catch((error) => console.error("regions menu:", error));
-mountSignup(document.querySelector("#updates-app")).catch((error) => console.error("updates sign-up:", error));
+const choices = await mountSignup(document.querySelector("#updates-app")).catch((error) => {
+  console.error("updates sign-up:", error);
+  return null;
+});
+await mountChannels(document.querySelector("#updates-channels"), {getState: () => choices?.get()});
 ```

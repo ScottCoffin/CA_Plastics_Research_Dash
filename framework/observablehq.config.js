@@ -157,7 +157,7 @@ function regionShell(path) {
 const SUN_MARK = `<svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g>${Array.from({length: 16}, (_, i) => { const a = i * Math.PI / 8; const x1 = (13 + Math.cos(a) * 7.6).toFixed(2); const y1 = (13 + Math.sin(a) * 7.6).toFixed(2); const x2 = (13 + Math.cos(a) * 10.4).toFixed(2); const y2 = (13 + Math.sin(a) * 10.4).toFixed(2); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("")}</g></svg>`;
 
 function globalTopLinks(authorsHref) {
-  return `<li><a href="./">Home</a></li><li><a href="./explore">Evidence map</a></li><li><a href="${authorsHref}">Authors</a></li><li><a href="./groups">Groups</a></li><li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li><li><a class="pv-gnav-btn" href="./#updates">Get updates</a></li>`;
+  return `<li><a href="./">Home</a></li><li><a href="./explore">Evidence map</a></li><li><a href="${authorsHref}">Authors</a></li><li><a href="./groups">Groups</a></li><li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li><li><a class="pv-gnav-btn" href="./updates">Get updates</a></li>`;
 }
 
 function regionHeader({title, path}) {
@@ -183,11 +183,11 @@ function regionFooter({path}) {
     '<li><a href="./about">About</a></li><li><a href="./methods">Methods</a></li><li><a href="./california/glossary">Glossary</a></li>' +
     '<li><a href="./california/quality">Quality</a></li>' +
     '<li><a href="./about#how-to-cite">How to cite</a></li>' +
-    '<li><a href="./#updates">Get California updates</a></li>' +
+    '<li><a href="./updates">Get updates</a></li>' +
     '<li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li></ul></nav>';
   const {region, routeLinks} = shell;
   const californiaLinks = region?.path === "california"
-    ? '<li><a href="./california/about#how-to-cite">How to cite</a></li><li><a href="./california/about#get-updates">Get California updates</a></li><li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li>'
+    ? '<li><a href="./california/about#how-to-cite">How to cite</a></li><li><a href="./updates">Get updates</a></li><li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li>'
     : "";
   return `<div class="pv-region-footer"><div class="pv-region-footer-brand"><a href="./">Plastiverse Live</a><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"><span>${region ? `${region.label} evidence map` : "Global research profiles"}</span></div>${region ? `
 <nav aria-label="${region.label} footer pages"><ul>${routeLinks}${californiaLinks}</ul></nav>` : ""}

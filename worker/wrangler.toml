@@ -28,6 +28,9 @@ migrations_dir = "migrations_alerts"
 # Reader routes are closed by default. Use "pilot" for the secret allowlist or "true" for public sign-ups.
 # Pilot since 2026-12-01 (ALERTS-LAUNCH): only addresses in the secret ALERTS_PILOT_ALLOWLIST are enrolled.
 ALERTS_OPEN = "pilot"
+ALERTS_CHANNELS_OPEN = "false"
+ALERTS_NTFY_MAX = "500"
+ALERTS_NTFY_DAILY = "100"
 ALERTS_READER_CAP = "80"
 ALERTS_SIGNUPS_PAUSED = "false"
 ALERTS_MAIL_DAILY_CEILING = "20"
@@ -58,4 +61,4 @@ OWNER_ORCID = "0000-0002-7035-1282"
 
 # Nightly cleanup (slice 2b): expired ORCID states, sign-up sessions and links; stale pending sign-ups.
 [triggers]
-crons = ["17 3 * * *", "*/15 * * * *"]
+crons = ["17 3 * * *", "*/15 * * * *", "41 * * * 1"]

@@ -1064,3 +1064,8 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - Count distinct matching works for each selected topic and place rule. Broad rules add observed topic and affiliation-country pairs. Label overlap and show the number of papers displayed.
 - Render up to 40 compact paper entries within 80 KiB HTML and 20 KiB plain text. Keep titles, available author names and venues, tags, and short excerpts. Add the optional author field with a default empty array. Deploy the migration before the Worker and preserve existing staged feed checksums.
 - The owner approved the synthetic layout. Start the quoted abstract excerpt directly in HTML and plain text.
+
+## ADR-UPD-HUB-2026-12-08
+- Context: owner asked for one site-wide Get updates page offering email, a feed and phone alerts with the same granular filters, name-based pickers instead of OpenAlex IDs, and California's own updates section removed.
+- Decision: the feed is a stateless public Worker route (`/alerts/atom`) built from stored weekly works with the digest matcher; phone alerts use first-party ntfy topics registered per anonymous rule (option a of the Sol contract), not an RSS-to-ntfy bridge, because a bridge needs third-party setup. Topics hold no personal data (rule hash, canonical rule, random topic, dates); caps 500 topics, 100 pushes/day, 365-day expiry with renewal. Name search goes from the browser to OpenAlex (disclosed in the privacy notice). The frozen California feed and topic stay for existing subscribers.
+- Consequences: Worker deploy, D1 0006 and the ALERTS_NTFY_KEY secret are owner steps (H81); channels stay hidden behind `ALERTS_CHANNELS_OPEN` until then.

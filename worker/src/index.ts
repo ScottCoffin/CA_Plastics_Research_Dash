@@ -1,5 +1,6 @@
 import { ALERTS_CSRF_HEADER, ALERTS_SETTINGS_ORIGIN, handleAlerts, handleAlertsStatus } from "./alerts";
 import { handleAlertsFeed } from "./alerts_feed";
+import { handleAtom, handleNtfyRegister, purgeExpiredNtfy, runNtfyPublish } from "./alerts_channels";
 import { runAlertsPurge } from "./alerts_purge";
 import { runAlertSends } from "./alerts_send";
 import { handleResendWebhook } from "./alerts_webhook";
@@ -57,15 +58,23 @@ export async function handle(
   // The email confirmation form posts from the API itself. Other endpoints keep the site CORS policy.
   const verifyPost = url.pathname === "/auth/verify" && request.method === "POST";
   const alertsRoute = url.pathname.startsWith("/alerts/");
+  const publicChannel = url.pathname === "/alerts/atom" || url.pathname === "/alerts/ntfy/register";
   const settings = url.pathname === "/alerts/settings" || url.pathname === "/alerts/settings/preview";
   const allowedOrigin = settings ? ALERTS_SETTINGS_ORIGIN : verifyPost ? new URL(env.PUBLIC_API_URL).origin : env.ALLOWED_ORIGIN;
   const originRequired = settings && (request.method === "POST" || request.method === "OPTIONS");
-  if ((originRequired || origin !== null) && origin !== allowedOrigin) return json({ ok: false, error: "origin_not_allowed" }, 403);
+  if (!publicChannel && (originRequired || origin !== null) && origin !== allowedOrigin) return json({ ok: false, error: "origin_not_allowed" }, 403);
   const withCors = (res: Response): Response => {
+    if (publicChannel) return res;
     if (origin !== null) for (const [k, v] of Object.entries(corsHeaders(origin, !alertsRoute || settings, settings))) res.headers.set(k, v);
     return res;
   };
 
+  if (request.method === "OPTIONS" && publicChannel) {
+    return new Response(null, { status: 204, headers: {
+      "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600",
+    } });
+  }
   if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
 
   const readClock = clock ?? (requestNow === undefined ? Date.now : () => requestNow);
@@ -74,6 +83,12 @@ export async function handle(
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
     if (alertsRoute) {
+      if (url.pathname === "/alerts/atom") {
+        return request.method === "GET" ? withCors(await handleAtom(request, env, now)) : methodNotAllowed();
+      }
+      if (url.pathname === "/alerts/ntfy/register") {
+        return request.method === "POST" ? withCors(await handleNtfyRegister(request, env, now)) : methodNotAllowed();
+      }
       if (url.pathname === "/alerts/status") {
         return request.method === "GET" ? withCors(handleAlertsStatus(env)) : methodNotAllowed();
       }
@@ -197,6 +212,10 @@ export default {
    * Logs counts only.
    */
   async scheduled(controller: ScheduledController, env: Env): Promise<void> {
+    if (controller.cron === "41 * * * 1") {
+      console.log("ntfy publish", JSON.stringify(await runNtfyPublish(env, Date.now())));
+      return;
+    }
     if (controller.cron === "*/15 * * * *") {
       console.log("alerts sends", JSON.stringify(await runAlertSends(env, Date.now(), undefined, Date.now)));
       return;
@@ -207,6 +226,7 @@ export default {
     if (env.ALERTS_DB) {
       try {
         console.log("alerts purge", JSON.stringify(await runAlertsPurge(env.ALERTS_DB, Date.now())));
+        await purgeExpiredNtfy(env.ALERTS_DB, Date.now());
       } catch (err) {
         console.error("alerts purge error", err instanceof Error ? err.name : "unknown");
       }

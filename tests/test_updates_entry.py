@@ -56,11 +56,12 @@ def test_entry_page_wires_the_module_and_a_hidden_slot(page: Path) -> None:
         assert needle in text, f"{needle} missing from {page.name}"
 
 
-def test_landing_text_is_unchanged_while_switch_is_off() -> None:
+def test_landing_points_to_shared_updates_while_switch_is_off() -> None:
     text = (SRC / "index.md").read_text(encoding="utf-8")
     assert "Weekly email (soon), " in text
-    assert 'href="./feed.xml"' in text
-    assert "ntfy.sh/plastiverse-california" in text
+    assert 'href="./updates">choose topics, places, people and journals</a>' in text
+    assert 'href="./feed.xml"' not in text
+    assert "ntfy.sh/plastiverse-california" not in text
 
 
 def test_no_page_hard_codes_the_switch_on() -> None:

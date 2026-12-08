@@ -8,6 +8,7 @@ export const DAY = 24 * 60 * 60 * 1000;
 export const HOUR = 60 * 60 * 1000;
 
 export const ALERTS_TABLES = [
+  "alert_ntfy_topics",
   "alert_webhook_counts",
   "alert_webhook_replays",
   "alert_webhook_pending",

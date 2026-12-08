@@ -259,7 +259,14 @@ def test_every_markup_interpolation_is_escaped_or_a_constant() -> None:
         "more.",
         "browse",
     )
-    safe = {"kind", "matches.length", "total", "loaded.extraRules + 1", "label"}
+    safe = {
+        "kind",
+        "matches.length",
+        "total",
+        "loaded.extraRules + 1",
+        "label",
+        'follow ? "follow" : "journal"',
+    }
     checked = 0
     for template in re.findall(r"`([^`]*<[^`]*)`", view):
         for expr in re.findall(r"\$\{([^}]*)\}", template):
@@ -267,3 +274,18 @@ def test_every_markup_interpolation_is_escaped_or_a_constant() -> None:
             checked += 1
             assert stripped.startswith(allowed) or "esc(" in stripped or stripped in safe, expr
     assert checked > 20
+
+
+def test_updates_page_mounts_filtered_channels_and_keeps_the_earlier_details() -> None:
+    page = _text(SRC / "updates.md")
+    channels = _text(COMPONENTS / "updates_channels.js")
+    assert '<section id="updates-channels"></section>' in page
+    assert 'import {mountChannels} from "./components/updates_channels.js";' in page
+    assert (
+        'await mountChannels(document.querySelector("#updates-channels"), '
+        "{getState: () => choices?.get()});"
+    ) in page
+    assert '<details class="upd-channels-old">' in channels
+    assert "Earlier California-only feed and phone topic" in channels
+    assert "https://plastiverse.live/feed.xml" in channels
+    assert "plastiverse-california" in channels

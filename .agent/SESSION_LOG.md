@@ -354,3 +354,4 @@
 | 2026-12-08 | EM-SCOPE-3 slice 6 code (routes off) | Aggregate readers, switchable routes, topic payloads; 4 Luna workers + 3 correction rounds, Sol + Gemini reviews; real flag-on browser checks fixed 9 bugs; gate 4,639 + harness fix; next: aggregate R2 publish + activation |
 | 2026-12-08 | EM-SCOPE-3 slice 6 release | Aggregate R2 publish 28,318 PUTs (replay 0); routes activated (deploy 48070426428); 84/84 live probes clean; CI registry check fixed (unset flag keeps the committed state); hosted delta dry run recorded (California drift, 4 h 20 m first delta). |
 | 2026-12-08 | GLOBAL-CLOUD-REFRESH California phase + handoff | Delta/replay dry runs rebuild California (Luna); handoff and resume prompt for a new session. |
+| 2026-12-08 | UPD-PICKERS, ABOUT-FLOW-GLOBAL, UPD-HUB S1/S2 | Name pickers + citedness explainer; global flow on /about; one /updates page with feed/phone section (open-soon fallback); Worker Atom/ntfy built and Sol-reviewed, owner deploy H81 |

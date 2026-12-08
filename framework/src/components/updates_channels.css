@@ -1,0 +1,34 @@
+/* Filtered feeds and phone alerts on /updates. Colours follow the shared update-page tokens. */
+.upd .upd-channels { padding-block: 36px; }
+.upd .upd-channel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.upd .upd-channel { min-width: 0; padding-top: 14px; border-top: 1px solid var(--pv-ink); }
+.upd .upd-channel h3 { margin: 0 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
+.upd .upd-channel p { max-width: 68ch; margin: 10px 0 0; color: var(--pv-ink-2); font-size: 14px; }
+.upd .upd-channel-address { display: flex; align-items: stretch; gap: 8px; min-width: 0; margin-top: 12px; }
+.upd .upd-channel-address code,
+.upd .upd-topic-result code { display: block; min-width: 0; flex: 1 1 220px; padding: 9px 10px; border: 1px solid var(--pv-line); background: var(--pv-paper); font: 12px/1.5 var(--pv-mono); overflow-wrap: anywhere; }
+.upd .upd-channel .upd-btn { min-height: 44px; padding: 8px 12px; border: 1px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink); }
+.upd .upd-channel .upd-btn:hover:not(:disabled) { background: var(--pv-wash); }
+.upd .upd-channel .upd-btn.primary { margin-top: 10px; background: var(--pv-ink); color: var(--pv-paper); }
+.upd .upd-channel .upd-btn.primary:hover:not(:disabled) { background: var(--pv-slate); }
+.upd .upd-channel-steps { display: grid; gap: 7px; margin: 12px 0 0; padding-left: 22px; }
+.upd .upd-channel-steps li { padding-left: 2px; }
+.upd .upd-turnstile { min-height: 66px; margin-top: 12px; }
+.upd .upd-topic-result { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.upd .upd-topic-result a { display: inline-flex; align-items: center; min-height: 44px; color: var(--pv-coral-ink); }
+.upd .upd-channel .upd-status { min-height: 1em; }
+.upd .upd-channel .upd-status:empty { min-height: 0; margin-top: 0; }
+.upd .upd-channels-old { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--pv-line); }
+.upd .upd-channels-old > summary { min-height: 44px; display: flex; align-items: center; width: fit-content; cursor: pointer; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.upd .upd-channels-old > p { margin: 8px 0; color: var(--pv-ink-2); font-size: 14px; }
+@media (max-width: 700px) {
+  .upd .upd-channels { padding-block: 28px; }
+  .upd .upd-channel-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 440px) {
+  .upd .upd-channel-address { flex-direction: column; }
+  .upd .upd-channel-address code { flex-basis: auto; }
+  .upd .upd-channel-address .upd-btn { width: 100%; }
+  .upd .upd-topic-result { align-items: stretch; }
+  .upd .upd-topic-result code { flex-basis: 100%; }
+}

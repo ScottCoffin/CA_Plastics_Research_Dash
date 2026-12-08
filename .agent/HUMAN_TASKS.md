@@ -12,11 +12,18 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in Git Bash:
 `cd ~/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-02.
+Last updated: 2026-12-08.
 
 ---
 
 ## Do now
+
+### H81. Switch on custom feeds and phone alerts (about 10 minutes)
+Built and reviewed (UPD-HUB, `docs/UPD_HUB_VERIFICATION.md`); `/updates` says they "open soon" until this is done. In Git Bash from the repository folder:
+1. Apply the new table to the updates database only: `cd worker && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler d1 migrations apply ALERTS_DB --remote` (it should list `0006_alert_ntfy_topics.sql`).
+2. Add the topic key: `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler secret put ALERTS_NTFY_KEY` and paste a long random value (for example the output of `openssl rand -hex 32`).
+3. Deploy with the channels on: `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy --var ALERTS_CHANNELS_OPEN:true`.
+Then tell the agent "H81 done". The agent sets the flag in `wrangler.toml`, checks a live feed and one phone topic, and updates the note.
 
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:

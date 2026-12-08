@@ -46,6 +46,13 @@ def test_pipeline_health_links_are_real_links_not_literal_markup() -> None:
     assert "<a href=${classicUrl" not in ABOUT
 
 
+def test_california_about_keeps_the_live_flow_from_build_metadata() -> None:
+    assert 'loadJson("build_metadata.json")' in ABOUT
+    assert 'loadJson("methods_flow.json", {optional: true})' in ABOUT
+    assert 'mountAboutFlow(document.getElementById("about-flow"), metadata, releaseFlow)' in ABOUT
+    assert '<div id="about-flow" class="about-flow-host"></div>' in ABOUT
+
+
 def test_licence_text_is_the_verbatim_polyform_noncommercial_1_0_0() -> None:
     # Owner 2026-11-18 (ADR-LICENSE-PFNC-2026-11-18): the code licence is PolyForm Noncommercial
     # 1.0.0, copied verbatim from polyformproject/polyform-licenses tag 1.0.0 (sha256 of the
