@@ -23,6 +23,25 @@ export function liveFlowRows(flow) {
   return rows;
 }
 
+export function globalFlowRows(flow) {
+  if (!flow || flow.schema !== "global-flow-v1" || typeof flow.generated_at !== "string" ||
+      typeof flow.as_of !== "string" || typeof flow.query_version !== "string" ||
+      typeof flow.method !== "string" || !Array.isArray(flow.steps) || flow.steps.length === 0) return null;
+  const validCount = (value) => Number.isFinite(value) && Number.isInteger(value);
+  const validLabel = (value) => typeof value === "string";
+  if (!flow.steps.every((step) => step && validLabel(step.id) && validLabel(step.label) &&
+      (step.note === null || typeof step.note === "string") && validCount(step.value) &&
+      (step.out === null || (step.out && validLabel(step.out.label) && validCount(step.out.value))))) return null;
+  const last = flow.steps.length - 1;
+  return flow.steps.map((step, i) => ({
+    label: step.label,
+    note: step.note,
+    value: step.value,
+    out: step.out,
+    c: i === last ? "--pv-ink" : i === last - 1 ? "--pv-gold" : i < 2 ? "--pv-slate-2" : "--pv-slate"
+  }));
+}
+
 export function releaseFlowRows(data) {
   const steps = (data?.stages ?? []).flatMap((stage) => stage.steps ?? []).filter((s) => Number.isFinite(s.value));
   if (!steps.length) return null;
@@ -60,4 +79,11 @@ export function mountAboutFlow(container, metadata, releaseFlow) {
     const version = releaseFlow?.release_version ? ` ${esc(releaseFlow.release_version)}` : "";
     renderFlow(container, releaseFlowRows(releaseFlow), `Counts from the archived release${version}; the daily build will replace them with live counts. Laid out after the ROSES flow diagram for systematic maps (CC BY 4.0).`);
   }
+}
+
+export function mountGlobalFlow(container, flow) {
+  const rows = globalFlowRows(flow);
+  renderFlow(container, rows, "Counts for the whole global corpus from the latest build. Laid out after the PRISMA and ROSES flow diagrams used for systematic maps.");
+  if (!rows) return;
+  container.insertAdjacentHTML("beforeend", `<details class="about-flow__method"><summary>How each step is counted</summary><p>${esc(flow.method)}</p></details>`);
 }

@@ -8,6 +8,7 @@ pager: false
 ---
 
 <link rel="stylesheet" href="./components/explore.css">
+<link rel="stylesheet" href="./components/about.css">
 <link rel="stylesheet" href="./components/groups_scope_map.css">
 <link rel="stylesheet" href="./components/global_reference.css">
 <style>@import url("./assets/region_shell.css");</style>
@@ -23,7 +24,7 @@ pager: false
     <a href="./#regions">Regions</a>
     <a href="./methods">Methods</a>
     <a href="./about" aria-current="page">About</a>
-    <a class="btn solid keep" href="#updates">Get updates</a>
+    <a class="btn solid keep" href="./updates">Get updates</a>
   </nav>
   <details class="gm-mobile-menu">
   <summary>Menu</summary>
@@ -34,10 +35,18 @@ pager: false
     <a href="./#regions">Regions</a>
     <a href="./methods">Methods</a>
     <a href="./about" aria-current="page">About</a>
-    <a href="#updates">Get updates</a>
+    <a href="./updates">Get updates</a>
   </div>
 </details>
 </header>
+```js
+import {globalDataUrl} from "./components/atlas.js";
+import {mountGlobalFlow} from "./components/about_flow.js";
+const globalFlow = await fetch(globalDataUrl("flow.json"), {cache: "no-cache"})
+  .then((response) => response.ok ? response.json() : null)
+  .catch(() => null);
+mountGlobalFlow(document.getElementById("global-about-flow"), globalFlow);
+```
 <div id="main" class="wrap" tabindex="-1">
 <article class="global-reference">
 <h1>About</h1>
@@ -59,6 +68,13 @@ pager: false
 </dl>
 <p data-coverage="dates">The counts in Explore come from published snapshots.</p>
 <p>The author count covers a subset of the global search. <a href="./explore">Explore</a> shows a smaller network drawn from that subset. <a href="./methods#author-profiles">Global author profiles</a> have a separate inclusion rule.</p>
+</section>
+
+<section class="about-section" aria-labelledby="how-works-get-in">
+<h2 id="how-works-get-in">How works get into the evidence map</h2>
+<p>This flow shows how records from across the global search are gathered, checked and included in the evidence map.</p>
+<div id="global-about-flow" class="about-flow-host"></div>
+<p>California uses stricter screening, including California-affiliated authors and a plastic-relevance review. <a href="./california/about#how-works-are-screened">See how California works are screened</a>.</p>
 </section>
 
 <section aria-labelledby="data-and-licences">
@@ -87,7 +103,7 @@ pager: false
 
 <footer class="foot" id="updates">
   <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
-  <div><b>Get updates</b><br><a href="./#updates">Updates and alerts</a>.</div>
+  <div><b>Get updates</b><br><a href="./updates">Updates and alerts</a>.</div>
   <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</div>
 </footer>
 </div>

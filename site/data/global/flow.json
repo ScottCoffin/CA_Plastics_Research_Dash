@@ -1,0 +1,46 @@
+{
+  "schema": "global-flow-v1",
+  "generated_at": "2026-12-08T19:09:06Z",
+  "as_of": "2026-11-25",
+  "query_version": "plastic-v3.1",
+  "steps": [
+    {
+      "id": "retrieved",
+      "label": "Records retrieved",
+      "note": "OpenAlex search, every publication year",
+      "value": 136086,
+      "out": {
+        "label": "Removed: deleted at OpenAlex or no OpenAlex ID",
+        "value": 0
+      }
+    },
+    {
+      "id": "identified",
+      "label": "Records still listed by OpenAlex",
+      "note": null,
+      "value": 136086,
+      "out": {
+        "label": "Duplicate records merged",
+        "value": 12
+      }
+    },
+    {
+      "id": "unique",
+      "label": "Unique works on the World evidence map",
+      "note": "Every one appears on the World pages",
+      "value": 136074,
+      "out": {
+        "label": "No author country recorded (World pages only)",
+        "value": 27334
+      }
+    },
+    {
+      "id": "known_country",
+      "label": "Also placed on country and continent pages",
+      "note": null,
+      "value": 108740,
+      "out": null
+    }
+  ],
+  "method": "Counted at each build from 1,413 saved pages of OpenAlex search results. Records retrieved is every record the plastics search returned, for every publication year. A record is dropped when OpenAlex has since deleted it. Duplicates are the same work returned more than once; one copy is kept. Every unique work appears on the World pages. A work also appears on a country or continent page when at least one author has a recorded country. The search never returns errata, front matter, peer reviews or retraction notices. The global corpus has no relevance screen yet."
+}

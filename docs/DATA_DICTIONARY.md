@@ -398,6 +398,13 @@ Each entry is `[name, kind, parent, iso2, geom, population]`: `kind` and `parent
 Sources: countries from world-atlas `countries-50m.json` (Natural Earth 1:50m admin-0, public domain); regions from Natural Earth 10m admin-1 (public domain); cities from GeoNames `cities15000` (population of at least 15,000; CC BY 4.0, credited in `credit`). A place's parent is its region and country for a city (`Hordaland, Norway`), or its country.
 Missing file: `/explore` searches the countries in `explore.json` only and draws no small-country dots.
 
+### `site/data/global/flow.json`
+
+Purpose: the whole-corpus screening flow on the site-wide About page, the global counterpart of the California flow (records retrieved, duplicates merged, unique works, works with a known author country). Counts come from the local global raw store and partition, so only the owner's machine can rebuild it. Written by `py -3.14 scripts/build_global_flow.py` (`--check` fails when the committed file is stale, ignoring `generated_at`).
+Top-level keys: `schema` (`global-flow-v1`), `generated_at` (UTC ISO 8601), `as_of` (`YYYY-MM-DD`, the latest raw page fetch date), `query_version` (e.g. `plastic-v3.1`), `steps` (array, in flow order), `method` (string).
+`steps[]`: `id`, `label`, `note` (string or null), `value` (integer), `out` (`label` and integer `value` for the works removed before the next step, or null). Each `out.value` equals this step's `value` minus the next step's `value`.
+Missing file: no global flow is shown until the file is built (the About page wiring is not part of this file).
+
 ### `site/data/california/quality.json` and `site/data/global/quality.json`
 
 Purpose: the public corpus-quality status for `/california/quality` and `/quality` (BQ-1.4, `scripts/build_quality_json.py`; estimators in `docs/QUALITY_ESTIMATORS.md`). Both files share schema `bq1-v1`.
