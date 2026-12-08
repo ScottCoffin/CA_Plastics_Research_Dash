@@ -18,7 +18,7 @@ EXPLORE = ROOT / "site" / "data" / "global" / "explore.json"
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--scope", choices=[*SCOPE_NAMES, "all"], required=True)
+    parser.add_argument("--scope", choices=[*SCOPE_NAMES, "all"], action="append", required=True)
     output = parser.add_mutually_exclusive_group(required=True)
     output.add_argument("--out", type=Path, help="write <out>/<slug>/region.json")
     output.add_argument(
@@ -34,7 +34,8 @@ def main(argv: list[str] | None = None) -> int:
     except (OSError, ValueError, KeyError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
-    selected = payloads if args.scope == "all" else {args.scope: payloads[args.scope]}
+    scope_names = list(dict.fromkeys(args.scope))
+    selected = payloads if "all" in scope_names else {name: payloads[name] for name in scope_names}
     out_dir = ROOT / "site/data/global/scopes" if args.site else args.out
     return write_scope_payloads(selected, out_dir, check=args.check, flat=args.site)
 

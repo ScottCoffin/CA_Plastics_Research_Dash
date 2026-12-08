@@ -40,7 +40,13 @@ from atlas.publish.r2 import (  # noqa: E402
     publish_many,
     utc_now,
 )
-from atlas.publish.region_r2 import build_manifest, parse_manifest  # noqa: E402
+from atlas.publish.region_r2 import (  # noqa: E402
+    AGGREGATE_SCOPES,
+    build_aggregate_manifest,
+    build_aggregate_shared_manifest,
+    build_manifest,
+    parse_manifest,
+)
 from atlas.publish.region_retire import (  # noqa: E402
     RetirePlan,
     apply_retirement,
@@ -74,7 +80,7 @@ def capture_previous_manifests(
         raise ValueError("manifest retries must be between 1 and 5")
     result: dict[str, dict[str, object]] = {}
     for slug in slugs:
-        if SLUG_RE.fullmatch(slug) is None:
+        if slug != "_shared" and SLUG_RE.fullmatch(slug) is None:
             raise PublishError(f"Invalid region slug: {slug!r}.")
         url = PUBLIC_MANIFEST.format(slug=slug)
         error = "manifest unavailable"
@@ -104,6 +110,29 @@ def capture_previous_manifests(
                 break
             except HTTPError as exc:
                 error = f"HTTP {exc.code}"
+                if exc.code == 404 and (slug in AGGREGATE_SCOPES or slug == "_shared"):
+                    raw = (
+                        json.dumps(
+                            {
+                                "schema": "atlas-region-manifest-v1",
+                                "region": slug,
+                                "objects": {},
+                                "baseline": "empty",
+                            },
+                            sort_keys=True,
+                            separators=(",", ":"),
+                        )
+                        + "\n"
+                    ).encode()
+                    target = destination / slug / MANIFEST_KEY
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_bytes(raw)
+                    metadata = {"url": url, "sha256": hashlib.sha256(raw).hexdigest()}
+                    (target.parent / "capture.json").write_text(
+                        json.dumps(metadata, sort_keys=True, indent=2) + "\n", encoding="utf-8"
+                    )
+                    result[slug] = {"status": "captured", "baseline": "empty", **metadata}
+                    break
                 if exc.code != 429 and not 500 <= exc.code <= 599:
                     break
             except (OSError, ValueError, PublishError) as exc:
@@ -200,9 +229,22 @@ def _validate_evidence_snapshot(folder: Path, manifest, slug: str) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    selection = parser.add_mutually_exclusive_group(required=True)
+    selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--region", action="append", help="region slug (repeatable)")
     selection.add_argument("--all", action="store_true", help="all exported regions on R2")
+    aggregate_selection = parser.add_mutually_exclusive_group()
+    aggregate_selection.add_argument(
+        "--aggregate", action="append", help="aggregate scope slug (repeatable)"
+    )
+    aggregate_selection.add_argument(
+        "--aggregate-all", action="store_true", help="all aggregate scopes"
+    )
+    parser.add_argument("--aggregate-root", type=Path, help="Slice 4 output root")
+    parser.add_argument(
+        "--allow-aggregate-apply",
+        action="store_true",
+        help="allow future aggregate upload execution",
+    )
     parser.add_argument(
         "--trial", action="store_true", help="publish one Pages pilot to test its R2 prefix"
     )
@@ -229,6 +271,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--full-rewrite", action="store_true", help="republish all current objects")
     args = parser.parse_args(argv)
+    if not (args.region or args.all or args.aggregate or args.aggregate_all):
+        parser.error("select --region/--all and/or --aggregate/--aggregate-all")
+    if (args.aggregate or args.aggregate_all) and args.aggregate_root is None:
+        parser.error("--aggregate-root is required with aggregate selection")
+    if args.apply and (args.aggregate or args.aggregate_all) and not args.allow_aggregate_apply:
+        parser.error("aggregate --apply requires --allow-aggregate-apply (Slice 6 gate)")
     if args.retire_older_than is not None and not (args.apply or args.remote):
         parser.error("--retire-older-than requires --apply or --remote.")
     if args.capture_previous_manifests and (args.apply or args.remote or args.previous_manifests):
@@ -252,14 +300,24 @@ def main(argv: list[str] | None = None) -> int:
         slugs = (
             [slug for slug, region in exported.items() if region.hosting_tier == "r2"]
             if args.all
-            else list(dict.fromkeys(args.region))
+            else list(dict.fromkeys(args.region or []))
         )
-        if not slugs:
+        aggregate_slugs = (
+            sorted(AGGREGATE_SCOPES)
+            if args.aggregate_all
+            else list(dict.fromkeys(args.aggregate or []))
+        )
+        if invalid := sorted(set(aggregate_slugs) - AGGREGATE_SCOPES):
+            raise PublishError(f"Unknown aggregate scope(s): {', '.join(invalid)}.")
+        if not slugs and not aggregate_slugs:
             print("No exported R2 regions to publish.")
             return 0
         captured: dict[str, dict[str, object]] = {}
         if args.capture_previous_manifests:
-            captured = capture_previous_manifests(slugs, args.capture_previous_manifests)
+            capture_slugs = [*slugs, *aggregate_slugs]
+            if aggregate_slugs:
+                capture_slugs.append("_shared")
+            captured = capture_previous_manifests(capture_slugs, args.capture_previous_manifests)
             args.previous_manifests = args.capture_previous_manifests
             missing = [slug for slug, row in captured.items() if row["status"] != "captured"]
             if missing:
@@ -317,6 +375,50 @@ def main(argv: list[str] | None = None) -> int:
                 )
             )
             names[folder] = slug
+
+        if aggregate_slugs:
+            aggregate_root = args.aggregate_root.resolve()
+            shared_folder = aggregate_root / "shared"
+            if not shared_folder.is_dir():
+                raise PublishError(f"Missing aggregate shared detail tree: {shared_folder}")
+            shared_manifest = build_aggregate_shared_manifest(shared_folder)
+            shared_baseline = (
+                args.previous_manifests / "_shared" / MANIFEST_KEY
+                if args.previous_manifests
+                else None
+            )
+            shared_client = R2Client(credentials, "regions/_shared/") if credentials else None
+            targets.append(
+                PublishTarget(
+                    shared_folder,
+                    shared_manifest,
+                    partial(parse_manifest, slug="_shared"),
+                    shared_client,
+                    shared_baseline,
+                    aggregate=True,
+                )
+            )
+            names[shared_folder] = "_shared"
+            for slug in aggregate_slugs:
+                folder = aggregate_root / slug
+                manifest = build_aggregate_manifest(folder, slug)
+                previous = (
+                    args.previous_manifests / slug / MANIFEST_KEY
+                    if args.previous_manifests
+                    else None
+                )
+                client = R2Client(credentials, f"regions/{slug}/") if credentials else None
+                targets.append(
+                    PublishTarget(
+                        folder,
+                        manifest,
+                        partial(parse_manifest, slug=slug),
+                        client,
+                        previous,
+                        aggregate=True,
+                    )
+                )
+                names[folder] = slug
 
         publish_plans: list[PublishPlan] = []
         report_regions: dict[str, dict[str, object]] = {}

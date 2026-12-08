@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -42,7 +43,19 @@ def main(argv: list[str] | None = None) -> int:
         )
         file_count = sum(not key.as_posix().startswith("shared/works/") for key in payload)
         print(f"{scope}: wrote {file_count} files")
-    write_scope_views(args.out, merge_shared_details(payloads, existing_root=args.out))
+    merged = merge_shared_details(payloads, existing_root=args.out)
+    write_scope_views(args.out, merged)
+    shard_map = {path.name[:2]: path.as_posix() for path in sorted(merged)}
+    map_body = (
+        json.dumps(
+            {"schema": "shared-works-map-v1", "shards": shard_map},
+            sort_keys=True,
+            separators=(",", ":"),
+        ).encode()
+        + b"\n"
+    )
+    for scope in scopes:
+        write_scope_views(args.out, {Path(scope) / "views/shared_works.json": map_body})
     return 0
 
 

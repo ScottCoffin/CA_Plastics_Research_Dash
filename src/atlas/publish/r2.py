@@ -151,10 +151,23 @@ class _NoRedirect(HTTPRedirectHandler):
 SHORT_TTL_NAMES = frozenset({MANIFEST_KEY, "index.json", "evidence_core.json"})
 
 
-def _is_pointer(key: str) -> bool:
+def _is_pointer(key: str, *, aggregate: bool = False) -> bool:
     """Files that name other objects: uploaded after them and cached for less time."""
     name = key.rsplit("/", 1)[-1]
-    return name in SHORT_TTL_NAMES or name.endswith("_summary.json")
+    if name in SHORT_TTL_NAMES or name.endswith("_summary.json"):
+        return True
+    return aggregate and (
+        key == "region.json"
+        or name
+        in {
+            "authors_index.json",
+            "authors_search.json",
+            "institutions_index.json",
+            "evidence_manifest.json",
+            "evidence_core.json",
+            "shared_works.json",
+        }
+    )
 
 
 class R2Client:
@@ -559,6 +572,7 @@ class PublishTarget:
     parse_previous: Callable[[bytes], ObjectManifest]
     client: R2Client | None = None
     previous_path: Path | None = None
+    aggregate: bool = False
 
     def prepare(self, counter: Path, full_rewrite: bool) -> tuple[PublishPlan, Path | None, str]:
         fingerprint = self.manifest.fingerprint
@@ -642,8 +656,13 @@ def publish_many(
 
                     # Pointer files (summaries, the evidence core) go up only after every object
                     # they name, so a reader never meets a pointer whose targets are missing.
-                    pointers = [key for key in plan.shards if _is_pointer(key)]
-                    for batch in ([k for k in plan.shards if not _is_pointer(k)], pointers):
+                    pointers = [
+                        key for key in plan.shards if _is_pointer(key, aggregate=target.aggregate)
+                    ]
+                    for batch in (
+                        [k for k in plan.shards if not _is_pointer(k, aggregate=target.aggregate)],
+                        pointers,
+                    ):
                         if workers == 1:
                             for key in batch:
                                 put_shard(key)

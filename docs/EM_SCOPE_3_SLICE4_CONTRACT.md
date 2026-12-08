@@ -148,3 +148,16 @@ Measured result: 42 of 42 checks pass across seven scopes. World opens at 11.5 K
 for Network, 9.6 KB for Authors, 38.0 KB for Institutions and 45.1 KB for Evidence. Its largest on-demand file
 is 442 KB gzip. Building the views, networks and overviews for all seven scopes takes about 4 minutes and
 writes 28,245 files (World 266 MB, shared 61 MB). A repeat build is byte-identical.
+
+## Slice 5 amendments (2026-12-08, after the Codex Sol pre-deploy review)
+
+- **Shared detail shards** are content-addressed (`shared/works/<2 hex>.<16 hex of sha256>.json`). Each scope
+  gets `views/shared_works.json` (`shared-works-map-v1`), written after the merge, which names the shard files
+  it reads. A subset build keeps the other scopes' maps valid, because the builder never deletes old shard files.
+  Retiring unreferenced shards is not built yet: it belongs with the R2 retention step before weekly refreshes.
+- **R2 layout:** each aggregate publishes under `regions/<slug>/`, like a country, and the shared detail under
+  `regions/_shared/works/`. Aggregate index and manifest files count as pointers and upload after the objects
+  they name. A confirmed 404 on a not-yet-published aggregate baseline counts as an empty baseline.
+  `--apply` refuses aggregates unless `--allow-aggregate-apply` is given.
+- **Measured plan:** the real-data plan for all seven scopes plus `_shared` is 28,304 PUTs and about
+  593 MB on a first publish.

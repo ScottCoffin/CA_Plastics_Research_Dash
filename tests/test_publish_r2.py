@@ -162,6 +162,16 @@ def test_plans_only_changed_shards_and_ignores_timestamp(tmp_path):
     )
 
 
+def test_aggregate_pointer_classification_preserves_country_rules():
+    assert r2._is_pointer("views/authors_index.json", aggregate=True)
+    assert r2._is_pointer("views/evidence_manifest.json", aggregate=True)
+    assert r2._is_pointer("views/shared_works.json", aggregate=True)
+    assert r2._is_pointer("region.json", aggregate=True)
+    assert not r2._is_pointer("views/authors_index.json")
+    assert not r2._is_pointer("region.json")
+    assert r2._is_pointer("views/evidence_core.json")
+
+
 def test_manifest_last_with_signed_content_and_cache_headers(tmp_path, monkeypatch):
     folder = tmp_path / "shards"
     old = _manifest(tmp_path / "old", {FIRST: b"{}", SECOND: b"[]"})

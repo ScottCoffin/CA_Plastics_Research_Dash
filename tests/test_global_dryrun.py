@@ -56,6 +56,7 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
         "countries",
         "regions",
         "scope_overviews",
+        "aggregate_views",
         "graphs",
         "works_graph",
         "graph_exports",
@@ -75,6 +76,26 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
     )
     replay = dryrun.build_phase_plan(mode="replay", before_membership_exists=False)
     assert replay["restore"].commands == plan["restore"].commands
+    assert "@affected-aggregate-scopes@" in plan["aggregate_views"].commands[0]
+    assert "--require-evidence" in plan["aggregate_views"].commands[-1]
+
+
+def test_aggregate_phase_in_every_mode_and_affected_continents() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway", "kenya"]):
+        for mode in ("full", "delta", "replay"):
+            plan = dryrun.build_phase_plan(mode=mode)
+            selected = dryrun.parse_phase_selection(
+                None, None, mode=mode, before_membership_exists=True
+            )
+            assert "aggregate_views" in plan
+            assert "aggregate_views" in selected
+            assert selected.index("aggregate_views") > selected.index("scope_overviews")
+    assert dryrun.affected_aggregate_scopes({"slugs": ["norway", "kenya"]}) == [
+        "world",
+        "africa",
+        "europe",
+    ]
+    assert dryrun.affected_aggregate_scopes({"slugs": [], "full_rebuild": False}) == ["world"]
 
 
 def test_warm_runner_skips_parent_restore_and_partition() -> None:
@@ -136,6 +157,44 @@ def test_replay_zero_put_assertion_uses_structured_report() -> None:
         "expected 0 region PUTs, got 1",
     )
     assert not dryrun._replay_puts_assertion({"complete": False})[0]
+
+
+def test_replay_publish_plan_includes_aggregate_and_reports_zero_puts(tmp_path: Path) -> None:
+    phase = dryrun.Phase(
+        "publish_plan",
+        (
+            (
+                "python",
+                "publisher.py",
+                "--region",
+                "@affected-r2-regions@",
+                "--aggregate",
+                "@affected-aggregate-scopes@",
+            ),
+        ),
+        (Path("site/data"), Path("data/interim/global_refresh/publish_plan.json")),
+    )
+
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        report_path = tmp_path / "data/interim/global_refresh/publish_plan.json"
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(json.dumps({"complete": True, "totals": {"puts": 0}}))
+        return subprocess.CompletedProcess(command, 0, "Dry run: 0 PUTs across 2 regions.\n", "")
+
+    with patch.object(dryrun, "ROOT", tmp_path):
+        report = dryrun.execute(
+            ["publish_plan"],
+            report_path=tmp_path / "dryrun.json",
+            log_dir=tmp_path / "logs",
+            runner=fake_runner,
+            phase_plan={"publish_plan": phase},
+            mode="replay",
+        )
+    result = report["phases"][0]
+    assert report["exit_code"] == 0
+    assert result["planned_puts"] == 0
+    assert "--aggregate" in result["commands"][0]["argv"]
+    assert "world" in result["commands"][0]["argv"]
 
 
 def test_apply_refusal() -> None:

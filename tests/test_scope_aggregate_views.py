@@ -7,7 +7,12 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-from atlas.build.scope_aggregate_views import _bounded_counts, build_scope_views
+from atlas.build.scope_aggregate_views import (
+    _bounded_counts,
+    build_scope_views,
+    merge_shared_details,
+)
+from scripts import build_scope_views as scope_builder
 from scripts.build_scope_views import main
 
 
@@ -153,12 +158,33 @@ def test_shared_details_by_stable_id_without_scope_work_export(tmp_path: Path) -
     detail = next(path for path in africa if path.as_posix().startswith("shared/works/"))
     shard = json.loads(africa[detail])
     assert shard["schema"] == "shared-work-details-v1"
-    assert detail.stem == hashlib.sha256(b"W0").hexdigest()[:2]
+    assert detail.name.startswith(hashlib.sha256(b"W0").hexdigest()[:2] + ".")
+    assert detail.stem.split(".")[1] == hashlib.sha256(africa[detail]).hexdigest()[:16]
     assert list(shard["records"]) == ["W0"]
     page = _json(africa, "views/evidence_detail/1.json")
     assert page["rows"][0]["work_id"] == "W0"
     assert "works_detail.json" not in {path.name for path in africa}
     assert _json(north_america, "views/evidence_detail/1.json")["rows"][0]["work_id"] == "W0"
+
+
+def test_shared_shard_content_address_changes_only_with_content() -> None:
+    path = Path("shared/works/ab." + "0" * 16 + ".json")
+    first = {path: b'{"records":{"W0":{"title":"First"}}}\n'}
+    assert merge_shared_details([first]) == merge_shared_details([first])
+    changed = {path: b'{"records":{"W0":{"title":"Changed"}}}\n'}
+    first_shards = merge_shared_details([first])
+    changed_shards = merge_shared_details([changed])
+    first_name = next(iter(first_shards))
+    changed_name = next(iter(changed_shards))
+    assert first_name != changed_name
+    assert first_name.name.startswith("ab.") and changed_name.name.startswith("ab.")
+    assert (
+        first_name.name.split(".")[1] == hashlib.sha256(first_shards[first_name]).hexdigest()[:16]
+    )
+    assert (
+        changed_name.name.split(".")[1]
+        == hashlib.sha256(changed_shards[changed_name]).hexdigest()[:16]
+    )
 
 
 def test_evidence_partition_completeness_ordering_paging_and_cross_shard_counts(
@@ -300,7 +326,7 @@ def test_single_value_aggregate_facets_are_omitted(tmp_path: Path) -> None:
     )
 
 
-def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path) -> None:
+def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path, monkeypatch) -> None:
     data = _global_data(tmp_path)
     output = tmp_path / "out"
     shared_shard = hashlib.sha256(b"W0").hexdigest()[:2]
@@ -310,17 +336,40 @@ def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path) ->
         if (candidate := f"OLD{number}")
         and hashlib.sha256(candidate.encode()).hexdigest()[:2] == shared_shard
     )
-    retained_file = output / f"shared/works/{shared_shard}.json"
-    retained_file.parent.mkdir(parents=True)
-    retained_file.write_text(
+    retained_body = (
         json.dumps(
             {
                 "schema": "shared-work-details-v1",
                 "records": {retained_id: {"work_id": retained_id, "title": "Retained"}},
-            }
-        ),
-        encoding="utf-8",
+            },
+            sort_keys=True,
+            separators=(",", ":"),
+        ).encode()
+        + b"\n"
     )
+    retained_file = (
+        output
+        / f"shared/works/{shared_shard}.{hashlib.sha256(retained_body).hexdigest()[:16]}.json"
+    )
+    retained_file.parent.mkdir(parents=True)
+    retained_file.write_bytes(retained_body)
+    old_map = {
+        "schema": "shared-works-map-v1",
+        "shards": {shared_shard: retained_file.relative_to(output).as_posix()},
+    }
+    (output / "asia/views").mkdir(parents=True)
+    (output / "asia/views/shared_works.json").write_text(
+        json.dumps(old_map, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8"
+    )
+    old_map_bytes = (output / "asia/views/shared_works.json").read_bytes()
+    writes: list[Path] = []
+    original_write = scope_builder.write_scope_views
+
+    def tracking_write(root, payload):
+        writes.extend(Path(key) for key in payload)
+        original_write(root, payload)
+
+    monkeypatch.setattr(scope_builder, "write_scope_views", tracking_write)
     assert (
         main(
             [
@@ -338,8 +387,18 @@ def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path) ->
     )
     assert json.loads((output / "africa/membership.json").read_bytes())["workIds"] == ["W0"]
     assert (output / "north-america/views/evidence_core.json").is_file()
-    shared = json.loads(retained_file.read_bytes())
+    shard_map = json.loads((output / "africa/views/shared_works.json").read_bytes())
+    assert shard_map["schema"] == "shared-works-map-v1"
+    assert shard_map["shards"][shared_shard].startswith(f"shared/works/{shared_shard}.")
+    assert (output / "north-america/views/shared_works.json").is_file()
+    assert (output / "asia/views/shared_works.json").read_bytes() == old_map_bytes
+    merged_file = output / shard_map["shards"][shared_shard]
+    shared = json.loads(merged_file.read_bytes())
     assert list(shared["records"]) == sorted(["W0", retained_id])
+    assert retained_file.is_file()  # Old content-addressed objects are retained.
+    assert writes.index(Path(shard_map["shards"][shared_shard])) < writes.index(
+        Path("africa/views/shared_works.json")
+    )
 
 
 def test_title_partitions_cover_every_work_once_and_nest_in_core_partitions(

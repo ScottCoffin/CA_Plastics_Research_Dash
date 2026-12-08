@@ -32,6 +32,7 @@ PHASE_ORDER = (
     "region_pages",
     "regions",
     "scope_overviews",
+    "aggregate_views",
     "graphs",
     "works_graph",
     "graph_exports",
@@ -47,6 +48,7 @@ DEFAULT_PHASES = (
     "region_pages",
     "regions",
     "scope_overviews",
+    "aggregate_views",
     "graphs",
     "works_graph",
     "graph_exports",
@@ -55,6 +57,15 @@ DEFAULT_PHASES = (
 )
 TIME_RE = re.compile(r"Maximum resident set size \(kbytes\):\s*(\d+)")
 ELAPSED_RE = re.compile(r"Elapsed \(wall clock\) time \(h:mm:ss or m:ss\):\s*(\S+)")
+AGGREGATE_SCOPE_SLUGS = (
+    "world",
+    "africa",
+    "asia",
+    "europe",
+    "north-america",
+    "south-america",
+    "oceania",
+)
 
 
 @dataclass(frozen=True)
@@ -92,6 +103,111 @@ def _registry_slugs() -> list[str]:
 
 def _batches(values: Sequence[str], size: int = 25) -> list[tuple[str, ...]]:
     return [tuple(values[index : index + size]) for index in range(0, len(values), size)]
+
+
+def affected_aggregate_scopes(affected: dict[str, Any]) -> list[str]:
+    """World is always rebuilt; add continents represented by affected country slugs."""
+    from atlas.regions.continents import continent_for, continent_slug
+
+    countries = set(affected.get("slugs", []))
+    if affected.get("full_rebuild"):
+        return list(AGGREGATE_SCOPE_SLUGS)
+    from atlas.regions.registry import load_registry
+
+    registry = load_registry(ROOT / "regions/_registry.yml")
+    codes = [
+        code
+        for region in registry.regions
+        if region.slug in countries and region.predicate is not None
+        for code in region.predicate.country_codes
+    ]
+    continents = {continent_slug(continent_for(code)) for code in codes}
+    return ["world", *sorted(continent for continent in continents if continent)]
+
+
+def _aggregate_views_phase(py: str, mode: str) -> Phase:
+    output = Path("data/interim/global_refresh/aggregate")
+    global_data = "data/processed/global"
+    marker = "@affected-aggregate-scopes@"
+    if mode == "full":
+        build_views = (
+            py,
+            "scripts/build_scope_views.py",
+            "--global-data",
+            global_data,
+            "--out",
+            str(output),
+            "--all",
+        )
+        build_network = (
+            py,
+            "scripts/build_network.py",
+            "--global-data",
+            global_data,
+            "--views-root",
+            str(output),
+            "--all",
+        )
+        build_overviews = (
+            py,
+            "scripts/build_scope_overviews.py",
+            "--scope",
+            "all",
+            "--out",
+            str(output),
+        )
+    else:
+        build_views = (
+            py,
+            "scripts/build_scope_views.py",
+            "--global-data",
+            global_data,
+            "--out",
+            str(output),
+            "--scope",
+            marker,
+        )
+        build_network = (
+            py,
+            "scripts/build_network.py",
+            "--global-data",
+            global_data,
+            "--views-root",
+            str(output),
+            "--scope",
+            marker,
+        )
+        build_overviews = (
+            py,
+            "scripts/build_scope_overviews.py",
+            "--scope",
+            marker,
+            "--out",
+            str(output),
+        )
+    copy_registry = (
+        py,
+        "-c",
+        (
+            "from pathlib import Path; import shutil; "
+            "src=Path('site/data/global/regions.json'); "
+            "dst=Path('data/interim/global_refresh/aggregate/regions.json'); "
+            "dst.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(src, dst)"
+        ),
+    )
+    check = (
+        py,
+        "scripts/check_scope_payload_budget.py",
+        "--views-root",
+        str(output),
+        "--all",
+        "--require-evidence",
+    )
+    return Phase(
+        "aggregate_views",
+        (build_views, build_network, build_overviews, copy_registry, check),
+        (output,),
+    )
 
 
 def build_phase_plan(
@@ -143,6 +259,7 @@ def build_phase_plan(
             ((py, "scripts/build_scope_overviews.py", "--scope", "all", "--site"),),
             (Path("site/data/global/scopes"),),
         ),
+        "aggregate_views": _aggregate_views_phase(py, mode),
         "graphs": Phase(
             "graphs", ((py, "scripts/build_global_graphs.py"),), (Path("site/data/global/graphs"),)
         ),
@@ -164,7 +281,17 @@ def build_phase_plan(
         ),
         "publish_plan": Phase(
             "publish_plan",
-            ((py, "scripts/publish_region_r2.py", "--all", "--remote"),),
+            (
+                (
+                    py,
+                    "scripts/publish_region_r2.py",
+                    "--all",
+                    "--aggregate-all",
+                    "--aggregate-root",
+                    "data/interim/global_refresh/aggregate",
+                    "--remote",
+                ),
+            ),
             (Path("site/data"),),
         ),
     }
@@ -254,6 +381,7 @@ def build_phase_plan(
                     ),
                     (Path("site/data"), refresh / "regions_report.json"),
                 ),
+                "aggregate_views": _aggregate_views_phase(py, mode),
                 "parity": Phase(
                     "parity",
                     (
@@ -282,6 +410,10 @@ def build_phase_plan(
                             str(refresh / "publish_plan.json"),
                             "--region",
                             "@affected-r2-regions@",
+                            "--aggregate",
+                            "@affected-aggregate-scopes@",
+                            "--aggregate-root",
+                            "data/interim/global_refresh/aggregate",
                         ),
                     ),
                     (Path("site/data"), refresh / "publish_plan.json"),
@@ -328,6 +460,7 @@ def parse_phase_selection(
                 "countries",
                 "regions",
                 "scope_overviews",
+                "aggregate_views",
                 "graphs",
                 "works_graph",
                 "graph_exports",
@@ -359,6 +492,7 @@ def parse_phase_selection(
             "countries",
             "regions",
             "scope_overviews",
+            "aggregate_views",
             "graphs",
             "works_graph",
             "graph_exports",
@@ -566,6 +700,35 @@ def execute(
     for index, name in enumerate(selected, start=1):
         phase = plan[name]
         parity_skipped = False
+        if name == "aggregate_views" and mode in {"delta", "replay"}:
+            affected_path = ROOT / "data/interim/global_refresh/affected.json"
+            try:
+                affected = json.loads(affected_path.read_text(encoding="utf-8"))
+                scopes = affected_aggregate_scopes(affected)
+            except (OSError, ValueError, TypeError):
+                scopes = list(AGGREGATE_SCOPE_SLUGS)
+            aggregate_root = ROOT / "data/interim/global_refresh/aggregate"
+            if any(
+                not (aggregate_root / scope / "membership.json").is_file()
+                for scope in AGGREGATE_SCOPE_SLUGS
+            ):
+                scopes = list(AGGREGATE_SCOPE_SLUGS)
+            scopes_record = ROOT / "data/interim/global_refresh/aggregate_scopes.json"
+            scopes_record.parent.mkdir(parents=True, exist_ok=True)
+            scopes_record.write_text(
+                json.dumps({"scopes": scopes}, sort_keys=True) + "\n", encoding="utf-8"
+            )
+            commands = []
+            for command in phase.commands:
+                if "@affected-aggregate-scopes@" not in command:
+                    commands.append(command)
+                    continue
+                option = "--scope"
+                expanded = list(command[: command.index("@affected-aggregate-scopes@") - 1])
+                for scope in scopes:
+                    expanded.extend((option, scope))
+                commands.append(tuple(expanded))
+            phase = Phase(phase.name, tuple(commands), phase.outputs)
         if name == "publish_plan" and mode in {"delta", "replay"}:
             affected_path = ROOT / "data/interim/global_refresh/affected.json"
             try:
@@ -584,18 +747,48 @@ def execute(
                 slugs = [slug for slug in requested_slugs if slug in r2]
             except (OSError, ValueError, TypeError):
                 slugs = []
+                affected = {}
+            try:
+                if any(row["name"] == "aggregate_views" for row in results):
+                    scopes_record = ROOT / "data/interim/global_refresh/aggregate_scopes.json"
+                    aggregate_scopes = json.loads(scopes_record.read_text(encoding="utf-8")).get(
+                        "scopes", []
+                    )
+                else:
+                    aggregate_scopes = affected_aggregate_scopes(affected)
+                if not aggregate_scopes:
+                    aggregate_scopes = ["world"]
+            except (OSError, ValueError, TypeError):
+                aggregate_scopes = ["world"]
             commands = []
             for command in phase.commands:
                 resolved: list[str] = []
-                for argument in command:
-                    if argument == "@affected-r2-regions@":
+                index = 0
+                while index < len(command):
+                    argument = command[index]
+                    if (
+                        argument == "--region"
+                        and index + 1 < len(command)
+                        and command[index + 1] == "@affected-r2-regions@"
+                    ):
                         for slug in slugs:
                             resolved.extend(("--region", slug))
+                        index += 2
+                    elif (
+                        argument == "--aggregate"
+                        and index + 1 < len(command)
+                        and command[index + 1] == "@affected-aggregate-scopes@"
+                    ):
+                        for slug in aggregate_scopes:
+                            resolved.extend(("--aggregate", slug))
+                        index += 2
                     else:
                         resolved.append(argument)
+                        index += 1
                 commands.append(tuple(resolved))
-            phase = Phase(phase.name, tuple(commands) if slugs else (), phase.outputs)
-            if not slugs:
+            has_targets = bool(slugs or aggregate_scopes)
+            phase = Phase(phase.name, tuple(commands) if has_targets else (), phase.outputs)
+            if not has_targets:
                 publish_report_path = ROOT / "data/interim/global_refresh/publish_plan.json"
                 _write_empty_publish_report(publish_report_path)
         if name == "parity" and phase.commands:

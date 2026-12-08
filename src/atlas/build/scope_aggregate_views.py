@@ -787,9 +787,11 @@ def build_scope_views(
         shard = hashlib.sha256(work_id.encode()).hexdigest()[:2]
         shared_by_shard[shard][work_id] = detail
     for shard, records in shared_by_shard.items():
-        files[Path(f"shared/works/{shard}.json")] = _json(
+        content = _json(
             {"schema": "shared-work-details-v1", "records": dict(sorted(records.items()))}
         )
+        digest = hashlib.sha256(content).hexdigest()[:16]
+        files[Path(f"shared/works/{shard}.{digest}.json")] = content
     return files
 
 
@@ -799,19 +801,23 @@ def merge_shared_details(
     """Merge stable-ID detail shards, retaining records already referenced under the output root."""
     grouped: dict[str, dict[str, dict]] = defaultdict(dict)
     if existing_root is not None:
-        for path in (Path(existing_root) / "shared/works").glob("*.json"):
-            grouped[path.stem].update(json.loads(path.read_bytes()).get("records", {}))
+        for path in sorted((Path(existing_root) / "shared/works").glob("*.json")):
+            shard = path.name[:2]
+            if len(shard) == 2 and all(char in "0123456789abcdef" for char in shard):
+                grouped[shard].update(json.loads(path.read_bytes()).get("records", {}))
     for payload in payloads:
         for path, content in payload.items():
             if path.as_posix().startswith("shared/works/"):
-                shard = path.stem
+                shard = path.name[:2]
                 grouped[shard].update(json.loads(content)["records"])
-    return {
-        Path(f"shared/works/{key}.json"): _json(
+    merged = {}
+    for key, records in grouped.items():
+        content = _json(
             {"schema": "shared-work-details-v1", "records": dict(sorted(records.items()))}
         )
-        for key, records in grouped.items()
-    }
+        digest = hashlib.sha256(content).hexdigest()[:16]
+        merged[Path(f"shared/works/{key}.{digest}.json")] = content
+    return merged
 
 
 def write_scope_views(out: str | Path, payload: dict[Path, bytes]) -> None:

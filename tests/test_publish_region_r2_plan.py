@@ -120,3 +120,31 @@ def test_capture_http_404_is_missing_baseline(tmp_path):
     )
     assert result["sample-region"]["status"] == "incomplete"
     assert result["sample-region"]["error"] == "HTTP 404"
+
+
+@pytest.mark.parametrize("slug", ["world", "_shared"])
+def test_aggregate_capture_http_404_is_empty_baseline(tmp_path, slug):
+    def getter(_url, *, timeout):
+        raise HTTPError("https://example.invalid", 404, "missing", {}, io.BytesIO())
+
+    result = publish_region_r2.capture_previous_manifests(
+        [slug], tmp_path, getter=getter, retries=1
+    )
+    assert result[slug]["status"] == "captured"
+    assert result[slug]["baseline"] == "empty"
+    previous = region_r2.parse_manifest((tmp_path / slug / "manifest.json").read_bytes(), slug)
+    current = manifest(slug, {"new.json": region_r2.ObjectInfo(sha256(b"x").hexdigest(), 1)})
+    from atlas.publish.r2 import plan_publish
+
+    assert plan_publish(current, previous).shards == ("new.json",)
+
+
+def test_aggregate_capture_http_500_remains_incomplete(tmp_path):
+    def getter(_url, *, timeout):
+        raise HTTPError("https://example.invalid", 500, "unavailable", {}, io.BytesIO())
+
+    result = publish_region_r2.capture_previous_manifests(
+        ["world"], tmp_path, getter=getter, retries=1
+    )
+    assert result["world"]["status"] == "incomplete"
+    assert result["world"]["error"] == "HTTP 500"
