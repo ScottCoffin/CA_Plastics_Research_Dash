@@ -3,6 +3,15 @@ name: Global refresh dry run
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: "Refresh mode: full, delta, or replay"
+        required: false
+        type: choice
+        options:
+          - full
+          - delta
+          - replay
+        default: full
       phases:
         description: "Optional comma-separated phase list"
         required: false
@@ -60,9 +69,11 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           PHASES: ${{ inputs.phases }}
           REPEAT_EXPORT: ${{ inputs.repeat_export }}
+          MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
           args=(--report dryrun_report.json)
+          if [[ -n "$MODE" ]]; then args+=(--mode "$MODE"); fi
           if [[ -n "$PHASES" ]]; then args+=(--phases "$PHASES"); fi
           if [[ -n "$REPEAT_EXPORT" ]]; then args+=(--repeat-export "$REPEAT_EXPORT"); fi
           python scripts/global_dryrun.py "${args[@]}"

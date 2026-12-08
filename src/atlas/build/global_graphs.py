@@ -39,6 +39,7 @@ from typing import Any
 
 from atlas.analytics.denominators import load_pollution_core
 from atlas.build.network import forceatlas2_positions
+from atlas.ingest.global_delta import active_work, load_tombstones, tombstone_path_for
 from atlas.ingest.global_partition import NoRawStoreError, raw_page_paths
 from atlas.review_highlight import term_pattern
 
@@ -213,11 +214,15 @@ def _read_header(path: Path) -> dict[str, Any]:
 
 
 def _iter_works(path: Path) -> Iterator[Mapping[str, Any]]:
+    tombstones = load_tombstones(tombstone_path_for(path.parent.parent))
     with gzip.open(path, "rt", encoding="utf-8") as handle:
         handle.readline()
         for line in handle:
             if line.strip():
-                yield json.loads(line)
+                work = json.loads(line)
+                active = active_work(work, tombstones)
+                if active is not None:
+                    yield active
 
 
 def _ordered_pages(raw_dir: str | Path) -> tuple[list[tuple[dict[str, Any], Path]], str, str]:

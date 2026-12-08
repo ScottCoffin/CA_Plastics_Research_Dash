@@ -196,3 +196,427 @@ def test_upload_budget_is_locked_and_charges_each_put_attempt(fixture_tree, tmp_
     assert written == planned == 4
     assert sum(json.loads(counter.read_text(encoding="utf-8")).values()) == 8
     assert not state["locked"]
+
+
+def test_revision_restore_writes_sorted_zdelta_pages_and_contract_documents(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    packed = tmp_path / "packed"
+    store.pack(root, packed, entries)
+    client = FakeR2()
+    store.upload(packed, "seed/2026-12-02", client, apply=True, counter_path=tmp_path / "counter")
+
+    payload = io.BytesIO()
+    with tarfile.open(fileobj=payload, mode="w:gz") as archive:
+        for name in ("page_00002.jsonl.gz", "page_00001.jsonl.gz"):
+            page = gzip.compress(
+                (
+                    json.dumps(
+                        {"record_type": "page_header", "batch_id": "b20261214T0300Z-12345678"}
+                    )
+                    + "\n"
+                ).encode()
+            )
+            info = tarfile.TarInfo(name)
+            info.size = len(page)
+            archive.addfile(info, io.BytesIO(page))
+    batch = payload.getvalue()
+    revision_id = "r20261214T0300Z-1a2b3c4d"
+    query_hash = "abc123"
+    batch_key = f"shadow/{query_hash}/batches/b20261214T0300Z-12345678.tar.gz"
+    client.objects[batch_key] = batch
+    client.objects[f"shadow/{query_hash}/revisions/{revision_id}/index.json"] = json.dumps(
+        {
+            "schema": "global-revision.v1",
+            "revision_id": revision_id,
+            "parent_revision": None,
+            "seed_prefix": "seed/2026-12-02",
+            "query_hash": query_hash,
+            "sealed_through": "2026-12-13",
+            "completed_cutoff": "2026-12-13",
+            "batches": [
+                {
+                    "key": batch_key,
+                    "sha256": hashlib.sha256(batch).hexdigest(),
+                    "bytes": len(batch),
+                    "pages": 2,
+                    "works": 0,
+                }
+            ],
+            "credits": {"spent": 0, "reserved": 10},
+            "state": {"cursors": {}, "sweep": {}},
+        }
+    ).encode()
+    changes = {
+        "schema": "global-changes.v1",
+        "revision_id": revision_id,
+        "parent_revision": None,
+        "full_rebuild_required": False,
+        "reason": None,
+        "added": [],
+        "updated": [],
+        "removed": [],
+        "counts": {"added": 0, "updated": 0, "removed": 0},
+    }
+    changes_key = f"shadow/{query_hash}/revisions/{revision_id}/changes.json"
+    changes_body = json.dumps(changes).encode()
+    client.objects[changes_key] = changes_body
+    client.metadata[changes_key] = {
+        "content-length": str(len(changes_body)),
+        "x-amz-meta-sha256": hashlib.sha256(changes_body).hexdigest(),
+    }
+    store._restore_revision(tmp_path / "dest", query_hash, revision_id, client, entries)
+    restored = tmp_path / "dest/data/raw/openalex_global/pages"
+    assert [path.name for path in sorted(restored.glob("zdelta_*.jsonl.gz"))] == [
+        "zdelta_b20261214T0300Z-12345678_00001.jsonl.gz",
+        "zdelta_b20261214T0300Z-12345678_00002.jsonl.gz",
+    ]
+    assert (
+        json.loads((tmp_path / "dest/data/interim/global_refresh/revision.json").read_text())[
+            "schema"
+        ]
+        == "global-revision.v1"
+    )
+    assert (
+        json.loads((tmp_path / "dest/data/interim/global_refresh/changes.json").read_text())[
+            "schema"
+        ]
+        == "global-changes.v1"
+    )
+
+
+def _install_revision(client, query_hash, revision_id, parent, batch_id, work_id, removed):
+    page = gzip.compress(
+        (
+            json.dumps({"record_type": "page_header", "batch_id": batch_id}, sort_keys=True)
+            + "\n"
+            + json.dumps({"id": f"https://openalex.org/{work_id}"}, sort_keys=True)
+            + "\n"
+        ).encode(),
+        mtime=0,
+    )
+    archive_bytes = io.BytesIO()
+    with tarfile.open(fileobj=archive_bytes, mode="w:gz") as archive:
+        info = tarfile.TarInfo("00001.jsonl.gz")
+        info.size = len(page)
+        info.mtime = 0
+        archive.addfile(info, io.BytesIO(page))
+    batch = archive_bytes.getvalue()
+    batch_key = f"shadow/{query_hash}/batches/{batch_id}.tar.gz"
+    client.objects[batch_key] = batch
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": revision_id,
+        "parent_revision": parent,
+        "seed_prefix": "seed/2026-12-02",
+        "query_hash": query_hash,
+        "sealed_through": "2026-12-13",
+        "completed_cutoff": "2026-12-13",
+        "batches": [
+            {
+                "key": batch_key,
+                "sha256": hashlib.sha256(batch).hexdigest(),
+                "bytes": len(batch),
+                "pages": 1,
+                "works": 1,
+            }
+        ],
+        "credits": {"spent": 1, "reserved": 10},
+        "state": {"cursors": {}, "sweep": {}},
+    }
+    client.objects[f"shadow/{query_hash}/revisions/{revision_id}/index.json"] = json.dumps(
+        index
+    ).encode()
+    changes = {
+        "schema": "global-changes.v1",
+        "revision_id": revision_id,
+        "parent_revision": parent,
+        "full_rebuild_required": False,
+        "reason": None,
+        "added": [work_id],
+        "updated": [],
+        "removed": removed,
+        "counts": {"added": 1, "updated": 0, "removed": len(removed)},
+    }
+    changes_key = f"shadow/{query_hash}/revisions/{revision_id}/changes.json"
+    changes_body = json.dumps(changes).encode()
+    client.objects[changes_key] = changes_body
+    client.metadata[changes_key] = {
+        "content-length": str(len(changes_body)),
+        "x-amz-meta-sha256": hashlib.sha256(changes_body).hexdigest(),
+    }
+
+
+def _revision_store_fixture(root, entries, tmp_path):
+    packed = tmp_path / "revision-seed"
+    store.pack(root, packed, entries)
+    client = FakeR2()
+    store.upload(
+        packed,
+        "seed/2026-12-02",
+        client,
+        apply=True,
+        counter_path=tmp_path / "counter.json",
+    )
+    return client
+
+
+def test_parent_restore_with_null_parent_is_seed_only(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    client = _revision_store_fixture(root, entries, tmp_path)
+    query_hash = "parent-null"
+    _install_revision(client, query_hash, "r-current", None, "b-current", "W10", [])
+    client.objects[f"shadow/{query_hash}/CURRENT"] = b"r-current\n"
+    dest = tmp_path / "parent-seed"
+    store._restore_revision(dest, query_hash, "PARENT", client, entries)
+    assert not list((dest / "data/raw/openalex_global/pages").glob("zdelta_*.jsonl.gz"))
+    refresh = dest / "data/interim/global_refresh"
+    assert not (refresh / "revision.json").exists()
+    assert not (refresh / "changes.json").exists()
+    assert not (refresh / "tombstones.json").exists()
+
+
+def test_parent_restore_with_revision_parent_has_cumulative_tombstones(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    client = _revision_store_fixture(root, entries, tmp_path)
+    query_hash = "parent-chain"
+    _install_revision(
+        client,
+        query_hash,
+        "r-parent",
+        None,
+        "b-parent",
+        "W10",
+        [{"id": "W1", "reason": "deleted", "alias_of": None}],
+    )
+    _install_revision(client, query_hash, "r-current", "r-parent", "b-current", "W11", [])
+    current_index_key = f"shadow/{query_hash}/revisions/r-current/index.json"
+    current_index = json.loads(client.objects[current_index_key])
+    current_index["seed_prefix"] = "seed/must-not-be-used"
+    client.objects[current_index_key] = json.dumps(current_index).encode()
+    client.objects[f"shadow/{query_hash}/CURRENT"] = b"r-current\n"
+    dest = tmp_path / "parent-real"
+    store._restore_revision(dest, query_hash, "PARENT", client, entries)
+    refresh = dest / "data/interim/global_refresh"
+    revision = json.loads((refresh / "revision.json").read_text(encoding="utf-8"))
+    tombstones = json.loads((refresh / "tombstones.json").read_text(encoding="utf-8"))
+    assert revision["revision_id"] == "r-parent"
+    assert tombstones["removed"] == {"W1": {"reason": "deleted", "alias_of": None}}
+    assert [
+        path.name for path in (dest / "data/raw/openalex_global/pages").glob("zdelta_*.jsonl.gz")
+    ] == ["zdelta_b-parent_00001.jsonl.gz"]
+
+
+def test_parent_then_current_restore_matches_direct_current_idempotently(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    query_hash = "parent-current"
+    staged_client = _revision_store_fixture(root, entries, tmp_path / "staged")
+    direct_client = _revision_store_fixture(root, entries, tmp_path / "direct")
+    for client in (staged_client, direct_client):
+        _install_revision(
+            client,
+            query_hash,
+            "r-parent",
+            None,
+            "b-parent",
+            "W10",
+            [{"id": "W1", "reason": "deleted", "alias_of": None}],
+        )
+        _install_revision(
+            client,
+            query_hash,
+            "r-current",
+            "r-parent",
+            "b-current",
+            "W11",
+            [{"id": "W2", "reason": "merged", "alias_of": "W11"}],
+        )
+        client.objects[f"shadow/{query_hash}/CURRENT"] = b"r-current\n"
+    staged = tmp_path / "staged-dest"
+    direct = tmp_path / "direct-dest"
+    stale_pages = staged / "data/raw/openalex_global/pages"
+    stale_pages.mkdir(parents=True)
+    (stale_pages / "zdelta_b-foreign_00001.jsonl.gz").write_bytes(b"foreign lineage")
+    store._restore_revision(staged, query_hash, "PARENT", staged_client, entries)
+    store._restore_revision(staged, query_hash, "CURRENT", staged_client, entries)
+    store._restore_revision(direct, query_hash, "CURRENT", direct_client, entries)
+    staged_pages = staged / "data/raw/openalex_global/pages"
+    direct_pages = direct / "data/raw/openalex_global/pages"
+    staged_delta = {path.name: path.read_bytes() for path in staged_pages.glob("zdelta_*.jsonl.gz")}
+    direct_delta = {path.name: path.read_bytes() for path in direct_pages.glob("zdelta_*.jsonl.gz")}
+    assert staged_delta == direct_delta
+    assert len(staged_delta) == 2
+    assert not (staged_pages / "zdelta_b-foreign_00001.jsonl.gz").exists()
+    for name in ("revision.json", "changes.json", "tombstones.json"):
+        assert (staged / "data/interim/global_refresh" / name).read_bytes() == (
+            direct / "data/interim/global_refresh" / name
+        ).read_bytes()
+
+
+def test_current_pointer_rolls_back_when_candidate_verification_fails(tmp_path, monkeypatch):
+    client = FakeR2()
+    client.objects["shadow/qh/CURRENT"] = b"r-old\n"
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "r-new",
+        "parent_revision": "r-old",
+        "query_hash": "qh",
+        "sealed_through": "2026-12-13",
+    }
+    changes = {"schema": "global-changes.v1", "revision_id": "r-new"}
+
+    def bad_verify(_client, _query_hash, _pointer):
+        raise ValueError("candidate failed")
+
+    monkeypatch.setattr(store, "revision_index", bad_verify)
+    with pytest.raises(ValueError, match="candidate failed"):
+        store.set_revision_pointers(
+            client,
+            "qh",
+            index,
+            changes,
+            prior_revision="r-old",
+            counter_path=tmp_path / "counter.json",
+        )
+    assert client.get("shadow/qh/CURRENT") == b"r-old\n"
+
+
+def test_active_query_updates_after_verified_current_and_rolls_back_on_failure(
+    tmp_path, monkeypatch
+):
+    client = FakeR2()
+    client.objects["shadow/qh/CURRENT"] = b"r-old\n"
+    client.objects["shadow/ACTIVE_QUERY"] = b"old-qh\n"
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "r-new",
+        "parent_revision": "r-old",
+        "query_hash": "qh",
+        "sealed_through": "2026-12-13",
+    }
+    changes = {"schema": "global-changes.v1", "revision_id": "r-new"}
+    real_put_pointer = store._put_pointer
+
+    def fail_active(client_arg, key, value, counter_path):
+        real_put_pointer(client_arg, key, value, counter_path)
+        if key == "shadow/ACTIVE_QUERY":
+            raise ValueError("ACTIVE_QUERY verification failed")
+
+    monkeypatch.setattr(store, "_put_pointer", fail_active)
+    with pytest.raises(ValueError, match="ACTIVE_QUERY verification failed"):
+        store.set_revision_pointers(
+            client,
+            "qh",
+            index,
+            changes,
+            prior_revision="r-old",
+            counter_path=tmp_path / "counter.json",
+        )
+    assert client.get("shadow/qh/CURRENT") == b"r-old\n"
+    assert client.get("shadow/ACTIVE_QUERY") == b"old-qh\n"
+
+
+def test_active_query_pointer_advances_after_current_verifies(tmp_path):
+    client = FakeR2()
+    client.objects["shadow/qh/CURRENT"] = b"r-old\n"
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "r-new",
+        "parent_revision": "r-old",
+        "query_hash": "qh",
+        "sealed_through": "2026-12-13",
+    }
+    changes = {"schema": "global-changes.v1", "revision_id": "r-new"}
+    assert (
+        store.set_revision_pointers(
+            client,
+            "qh",
+            index,
+            changes,
+            prior_revision="r-old",
+            counter_path=tmp_path / "counter.json",
+        )
+        == "r-new"
+    )
+    assert client.get("shadow/qh/CURRENT") == b"r-new\n"
+    assert client.get("shadow/ACTIVE_QUERY") == b"qh\n"
+
+
+def test_revision_pointer_advance_rejects_missing_or_corrupt_batch(tmp_path):
+    for body in (None, b"wrong bytes"):
+        client = FakeR2()
+        if body is not None:
+            client.objects["shadow/qh/batches/b1.tar.gz"] = body
+        index = {
+            "schema": "global-revision.v1",
+            "revision_id": "r-new",
+            "query_hash": "qh",
+            "batches": [
+                {
+                    "key": "shadow/qh/batches/b1.tar.gz",
+                    "bytes": 4,
+                    "sha256": hashlib.sha256(b"good").hexdigest(),
+                }
+            ],
+        }
+        with pytest.raises(ValueError, match="Delta batch checksum mismatch"):
+            store.set_revision_pointers(
+                client,
+                "qh",
+                index,
+                {"schema": "global-changes.v1", "revision_id": "r-new"},
+                prior_revision=None,
+                counter_path=tmp_path
+                / ("counter-missing.json" if body is None else "counter-bad.json"),
+            )
+        assert "shadow/qh/PENDING" not in client.objects
+        assert "shadow/qh/CURRENT" not in client.objects
+
+
+def test_pointer_rollback_has_reserved_write_capacity(tmp_path, monkeypatch):
+    monkeypatch.setattr(r2, "DEFAULT_CEILING", 7)
+    client = FakeR2()
+    client.objects["shadow/qh/CURRENT"] = b"r-old\n"
+    client.objects["shadow/ACTIVE_QUERY"] = b"old-qh\n"
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "r-new",
+        "parent_revision": "r-old",
+        "query_hash": "qh",
+        "sealed_through": "2026-12-13",
+    }
+    real_put = store._put_pointer
+
+    def fail_after_active_write(client_arg, key, value, counter_path):
+        real_put(client_arg, key, value, counter_path)
+        if key == "shadow/ACTIVE_QUERY" and value == "qh":
+            raise ValueError("injected active pointer failure")
+
+    monkeypatch.setattr(store, "_put_pointer", fail_after_active_write)
+    with pytest.raises(ValueError, match="injected active pointer failure"):
+        store.set_revision_pointers(
+            client,
+            "qh",
+            index,
+            {"schema": "global-changes.v1", "revision_id": "r-new"},
+            prior_revision="r-old",
+            counter_path=tmp_path / "counter.json",
+        )
+    assert client.get("shadow/qh/CURRENT") == b"r-old\n"
+    assert client.get("shadow/ACTIVE_QUERY") == b"old-qh\n"
+    assert sum(json.loads((tmp_path / "counter.json").read_text()).values()) == 7
+
+
+def test_restore_verifies_all_changes_before_writing_delta_pages(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    client = _revision_store_fixture(root, entries, tmp_path)
+    query_hash = "verify-before-write"
+    _install_revision(client, query_hash, "r-parent", None, "b-parent", "W10", [])
+    _install_revision(client, query_hash, "r-current", "r-parent", "b-current", "W11", [])
+    client.objects[f"shadow/{query_hash}/CURRENT"] = b"r-current\n"
+    current_changes = f"shadow/{query_hash}/revisions/r-current/changes.json"
+    client.metadata[current_changes]["x-amz-meta-sha256"] = "0" * 64
+    dest = tmp_path / "verify-first"
+    with pytest.raises(ValueError, match="Revision changes checksum mismatch"):
+        store._restore_revision(dest, query_hash, "CURRENT", client, entries)
+    assert not list((dest / "data/raw/openalex_global/pages").glob("zdelta_*.jsonl.gz"))
+    assert not (dest / "data/interim/global_refresh/revision.json").exists()

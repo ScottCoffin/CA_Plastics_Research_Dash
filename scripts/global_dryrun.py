@@ -22,6 +22,25 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 PHASE_ORDER = (
+    "restore_parent",
+    "partition_before",
+    "save_before",
+    "restore",
+    "partition",
+    "affected",
+    "countries",
+    "region_pages",
+    "regions",
+    "scope_overviews",
+    "graphs",
+    "works_graph",
+    "graph_exports",
+    "checks",
+    "parity",
+    "publish_plan",
+    "churn",
+)
+DEFAULT_PHASES = (
     "restore",
     "partition",
     "countries",
@@ -33,9 +52,7 @@ PHASE_ORDER = (
     "graph_exports",
     "checks",
     "publish_plan",
-    "churn",
 )
-DEFAULT_PHASES = PHASE_ORDER[:-1]
 TIME_RE = re.compile(r"Maximum resident set size \(kbytes\):\s*(\d+)")
 ELAPSED_RE = re.compile(r"Elapsed \(wall clock\) time \(h:mm:ss or m:ss\):\s*(\S+)")
 
@@ -77,7 +94,12 @@ def _batches(values: Sequence[str], size: int = 25) -> list[tuple[str, ...]]:
     return [tuple(values[index : index + size]) for index in range(0, len(values), size)]
 
 
-def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
+def build_phase_plan(
+    repeat_export: str | None = None,
+    mode: str = "full",
+    *,
+    before_membership_exists: bool | None = None,
+) -> dict[str, Phase]:
     """Build commands from the checked-in registry and each builder's CLI."""
     py = sys.executable
     slugs = _registry_slugs()
@@ -146,6 +168,132 @@ def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
             (Path("site/data"),),
         ),
     }
+    if mode not in {"full", "delta", "replay"}:
+        raise ValueError(f"unknown mode: {mode}")
+    if mode in {"delta", "replay"}:
+        refresh = Path("data/interim/global_refresh")
+        before_membership = refresh / "work_regions_before.parquet"
+        plan.update(
+            {
+                "restore_parent": Phase(
+                    "restore_parent",
+                    (
+                        (
+                            py,
+                            "scripts/global_store_r2.py",
+                            "restore",
+                            "--dest",
+                            ".",
+                            "--revision",
+                            "PARENT",
+                        ),
+                    ),
+                    (Path("data/raw"), refresh),
+                ),
+                "partition_before": Phase(
+                    "partition_before",
+                    ((py, "scripts/partition_global.py"),),
+                    (Path("data/processed/global"),),
+                ),
+                "save_before": Phase(
+                    "save_before",
+                    (
+                        (
+                            py,
+                            "scripts/global_affected_regions.py",
+                            "--save-before",
+                            str(before_membership),
+                        ),
+                    ),
+                    (before_membership,),
+                ),
+                "restore": Phase(
+                    "restore",
+                    (
+                        (
+                            py,
+                            "scripts/global_store_r2.py",
+                            "restore",
+                            "--dest",
+                            ".",
+                            "--revision",
+                            "CURRENT",
+                        ),
+                    ),
+                    (Path("data/raw"), refresh),
+                ),
+                "affected": Phase(
+                    "affected",
+                    (
+                        (
+                            py,
+                            "scripts/global_affected_regions.py",
+                            "--changes",
+                            str(refresh / "changes.json"),
+                            "--before",
+                            str(refresh / "work_regions_before.parquet"),
+                            "--after",
+                            "data/processed/global/work_regions.parquet",
+                            "--out",
+                            str(refresh / "affected.json"),
+                        ),
+                    ),
+                    (refresh / "affected.json",),
+                ),
+                "regions": Phase(
+                    "regions",
+                    (
+                        (
+                            py,
+                            "scripts/build_region_batch.py",
+                            "--regions-file",
+                            str(refresh / "affected.json"),
+                            "--report",
+                            str(refresh / "regions_report.json"),
+                        ),
+                    ),
+                    (Path("site/data"), refresh / "regions_report.json"),
+                ),
+                "parity": Phase(
+                    "parity",
+                    (
+                        (
+                            py,
+                            "scripts/global_refresh_parity.py",
+                            "--before",
+                            "data/interim/global_refresh/parity_before",
+                            "--after",
+                            "site/data",
+                            "--out",
+                            str(refresh / "parity_report.json"),
+                        ),
+                    ),
+                    (refresh / "parity_report.json",),
+                ),
+                "publish_plan": Phase(
+                    "publish_plan",
+                    (
+                        (
+                            py,
+                            "scripts/publish_region_r2.py",
+                            "--capture-previous-manifests",
+                            str(refresh / "previous_manifests"),
+                            "--report-json",
+                            str(refresh / "publish_plan.json"),
+                            "--region",
+                            "@affected-r2-regions@",
+                        ),
+                    ),
+                    (Path("site/data"), refresh / "publish_plan.json"),
+                ),
+            }
+        )
+        if before_membership_exists is None:
+            before_membership_exists = (ROOT / before_membership).is_file()
+        if before_membership_exists:
+            plan.pop("restore_parent")
+            plan.pop("partition_before")
+            plan.pop("save_before")
     if repeat_export:
         plan["churn"] = Phase(
             "churn",
@@ -156,17 +304,69 @@ def build_phase_plan(repeat_export: str | None = None) -> dict[str, Phase]:
 
 
 def parse_phase_selection(
-    phases: str | None, skip: str | None, *, repeat_export: str | None = None
+    phases: str | None,
+    skip: str | None,
+    *,
+    repeat_export: str | None = None,
+    mode: str = "full",
+    before_membership_exists: bool | None = None,
 ) -> list[str]:
-    available = build_phase_plan(repeat_export)
-    requested = _parse_names(phases, "--phases") if phases else list(DEFAULT_PHASES)
+    available = build_phase_plan(
+        repeat_export, mode, before_membership_exists=before_membership_exists
+    )
+    requested = (
+        _parse_names(phases, "--phases")
+        if phases
+        else (
+            [
+                "restore_parent",
+                "partition_before",
+                "save_before",
+                "restore",
+                "partition",
+                "affected",
+                "countries",
+                "regions",
+                "scope_overviews",
+                "graphs",
+                "works_graph",
+                "graph_exports",
+                "checks",
+                "parity",
+                "publish_plan",
+            ]
+            if mode in {"delta", "replay"}
+            else list(DEFAULT_PHASES)
+        )
+    )
+    if phases is None:
+        requested = [name for name in requested if name in available]
     if phases is None and repeat_export:
         requested.append("churn")
     skipped = set(_parse_names(skip, "--skip")) if skip else set()
     unknown = (set(requested) | skipped) - set(available)
     if unknown:
         raise ValueError(f"unknown phase(s): {', '.join(sorted(unknown))}")
-    selected = [name for name in PHASE_ORDER if name in requested and name not in skipped]
+    order = PHASE_ORDER
+    if mode in {"delta", "replay"}:
+        order = (
+            "restore_parent",
+            "partition_before",
+            "save_before",
+            "restore",
+            "partition",
+            "affected",
+            "countries",
+            "regions",
+            "scope_overviews",
+            "graphs",
+            "works_graph",
+            "graph_exports",
+            "checks",
+            "parity",
+            "publish_plan",
+        )
+    selected = [name for name in order if name in requested and name not in skipped]
     return selected
 
 
@@ -251,6 +451,32 @@ def _planned_puts(output: str) -> int | None:
     return int(matches[-1].replace(",", "")) if matches else None
 
 
+def _replay_puts_assertion(report: dict[str, Any]) -> tuple[bool, str | None]:
+    """Validate the publisher's structured replay count."""
+    try:
+        puts = report["totals"]["puts"]
+    except (KeyError, TypeError):
+        return False, "publish plan report missing or invalid"
+    if puts != 0:
+        return False, f"expected 0 region PUTs, got {puts}"
+    return True, None
+
+
+def _option_value(command: Sequence[str], option: str) -> str | None:
+    try:
+        return command[command.index(option) + 1]
+    except (ValueError, IndexError):
+        return None
+
+
+def _write_empty_publish_report(path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps({"complete": True, "regions": {}, "totals": {"puts": 0, "bytes": 0}}) + "\n",
+        encoding="utf-8",
+    )
+
+
 def run_phase(
     phase: Phase,
     *,
@@ -333,11 +559,72 @@ def execute(
     log_dir: Path,
     runner: Callable[..., subprocess.CompletedProcess[str]] = _run_subprocess,
     phase_plan: dict[str, Phase] | None = None,
+    mode: str = "full",
 ) -> dict[str, Any]:
     plan = phase_plan or build_phase_plan()
     results: list[dict[str, Any]] = []
     for index, name in enumerate(selected, start=1):
-        result = run_phase(plan[name], runner=runner, log_dir=log_dir, phase_index=index)
+        phase = plan[name]
+        parity_skipped = False
+        if name == "publish_plan" and mode in {"delta", "replay"}:
+            affected_path = ROOT / "data/interim/global_refresh/affected.json"
+            try:
+                affected = json.loads(affected_path.read_text(encoding="utf-8"))
+                from atlas.regions.atlas import atlas_regions
+
+                regions = atlas_regions(ROOT)
+                requested_slugs = affected.get("slugs", [])
+                if affected.get("full_rebuild"):
+                    requested_slugs = [region.slug for region in regions]
+                r2 = {
+                    region.slug
+                    for region in regions
+                    if region.hosting_tier == "r2" and region.slug != "california"
+                }
+                slugs = [slug for slug in requested_slugs if slug in r2]
+            except (OSError, ValueError, TypeError):
+                slugs = []
+            commands = []
+            for command in phase.commands:
+                resolved: list[str] = []
+                for argument in command:
+                    if argument == "@affected-r2-regions@":
+                        for slug in slugs:
+                            resolved.extend(("--region", slug))
+                    else:
+                        resolved.append(argument)
+                commands.append(tuple(resolved))
+            phase = Phase(phase.name, tuple(commands) if slugs else (), phase.outputs)
+            if not slugs:
+                publish_report_path = ROOT / "data/interim/global_refresh/publish_plan.json"
+                _write_empty_publish_report(publish_report_path)
+        if name == "parity" and phase.commands:
+            before_arg = _option_value(phase.commands[0], "--before")
+            if before_arg and not (ROOT / before_arg).exists():
+                report_arg = _option_value(phase.commands[0], "--out")
+                parity_report_path = ROOT / report_arg if report_arg else None
+                if parity_report_path:
+                    parity_report_path.parent.mkdir(parents=True, exist_ok=True)
+                    parity_report_path.write_text(
+                        json.dumps({"skipped": "no reference"}, indent=2) + "\n",
+                        encoding="utf-8",
+                    )
+                phase = Phase(phase.name, (), phase.outputs)
+                parity_skipped = True
+        result = run_phase(phase, runner=runner, log_dir=log_dir, phase_index=index)
+        if parity_skipped:
+            result["skipped"] = "no reference"
+        if name == "publish_plan" and mode == "replay" and not result["exit_code"]:
+            report_file = ROOT / "data/interim/global_refresh/publish_plan.json"
+            try:
+                publish_report = json.loads(report_file.read_text(encoding="utf-8"))
+                valid, reason = _replay_puts_assertion(publish_report)
+                if not valid:
+                    result["exit_code"] = 1
+                    result["replay_assertion"] = reason
+            except (OSError, ValueError, KeyError, TypeError):
+                result["exit_code"] = 1
+                result["replay_assertion"] = "publish plan report missing or invalid"
         results.append(result)
         if result["exit_code"]:
             break
@@ -394,6 +681,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--phases", help="comma-separated phase names")
     parser.add_argument("--skip", help="comma-separated phase names to skip")
     parser.add_argument("--report", type=Path, default=Path("dryrun_report.json"))
+    parser.add_argument("--mode", choices=("full", "delta", "replay"), default="full")
     parser.add_argument(
         "--repeat-export", metavar="SLUG", help="rerun one region export and measure byte churn"
     )
@@ -402,8 +690,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     try:
-        phase_plan = build_phase_plan(args.repeat_export)
-        selected = parse_phase_selection(args.phases, args.skip, repeat_export=args.repeat_export)
+        phase_plan = build_phase_plan(args.repeat_export, args.mode)
+        selected = parse_phase_selection(
+            args.phases, args.skip, repeat_export=args.repeat_export, mode=args.mode
+        )
     except (ValueError, OSError) as error:
         parser.error(str(error))
     if args.dry_run:
@@ -422,6 +712,7 @@ def main(argv: list[str] | None = None) -> int:
         report_path=args.report,
         log_dir=Path("dryrun_logs"),
         phase_plan=phase_plan,
+        mode=args.mode,
     )
     print(f"Dry run finished with exit code {report['exit_code']}; report: {args.report}")
     return int(report["exit_code"])

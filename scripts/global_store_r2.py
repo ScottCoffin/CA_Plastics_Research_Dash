@@ -378,6 +378,294 @@ def verify(dest: Path, index: dict[str, Any], entries: list[dict[str, Any]]) -> 
     return count
 
 
+def _private_prefix(query_hash: str) -> str:
+    if not query_hash or any(part in {"", ".", ".."} for part in query_hash.split("/")):
+        raise ValueError("Invalid query hash")
+    return f"shadow/{query_hash}"
+
+
+def _get_text(client: Any, key: str) -> str | None:
+    raw = client.get(key)
+    return raw.decode("utf-8").strip() if raw is not None else None
+
+
+def put_immutable(client: Any, key: str, body: bytes, *, counter_path: Path | None = None) -> None:
+    digest = hashlib.sha256(body).hexdigest()
+    existing = client.get(key)
+    if existing is not None:
+        if hashlib.sha256(existing).hexdigest() != digest:
+            raise ValueError(f"Immutable R2 object already differs: {key}")
+        return
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
+    with _publish_lock(counter):
+        budget = WriteBudget(counter, DEFAULT_CEILING, None)
+        budget.preflight(1)
+        client.put(key, body, budget.reserve_attempt, metadata={"sha256": digest})
+    written = client.get(key)
+    if written is None or hashlib.sha256(written).hexdigest() != digest:
+        raise ValueError(f"R2 object failed read-after-write verification: {key}")
+
+
+def upload_batch(
+    client: Any, key: str, body: bytes, *, counter_path: Path | None = None
+) -> dict[str, Any]:
+    put_immutable(client, key, body, counter_path=counter_path)
+    return {"key": key, "sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)}
+
+
+def put_mutable(client: Any, key: str, body: bytes, *, counter_path: Path | None = None) -> None:
+    """Write and read-verify a mutable private ledger or pointer object."""
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
+    digest = hashlib.sha256(body).hexdigest()
+    with _publish_lock(counter):
+        budget = WriteBudget(counter, DEFAULT_CEILING, None)
+        budget.preflight(1)
+        client.put(key, body, budget.reserve_attempt, metadata={"sha256": digest})
+    actual = client.get(key)
+    if actual is None or hashlib.sha256(actual).hexdigest() != digest:
+        raise ValueError(f"Mutable R2 object failed read-after-write verification: {key}")
+
+
+def revision_index(client: Any, query_hash: str, revision: str = "CURRENT") -> dict[str, Any]:
+    prefix = _private_prefix(query_hash)
+    revision_id = (
+        _get_text(client, f"{prefix}/{revision}")
+        if revision in {"CURRENT", "PENDING"}
+        else revision
+    )
+    if not revision_id:
+        raise ValueError(f"Revision pointer {revision} is missing")
+    raw = client.get(f"{prefix}/revisions/{revision_id}/index.json")
+    if raw is None:
+        raise ValueError(f"Revision index is missing: {revision_id}")
+    index = json.loads(raw)
+    if (
+        index.get("schema") != "global-revision.v1"
+        or index.get("revision_id") != revision_id
+        or index.get("query_hash") != query_hash
+    ):
+        raise ValueError("Invalid global revision index")
+    return index
+
+
+def set_revision_pointers(
+    client: Any,
+    query_hash: str,
+    index: dict[str, Any],
+    changes: dict[str, Any],
+    *,
+    prior_revision: str | None,
+    counter_path: Path | None = None,
+) -> str:
+    """Persist immutable revision metadata, then pending/current with rollback on failure."""
+    prefix = _private_prefix(query_hash)
+    revision_id = index["revision_id"]
+    for batch in index.get("batches", []):
+        key = batch.get("key")
+        body = client.get(key) if isinstance(key, str) else None
+        if (
+            body is None
+            or len(body) != batch.get("bytes")
+            or hashlib.sha256(body).hexdigest() != batch.get("sha256")
+        ):
+            raise ValueError(f"Delta batch checksum mismatch: {key}")
+    for obj, payload in (("index.json", index), ("changes.json", changes)):
+        body = (json.dumps(payload, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        put_immutable(
+            client, f"{prefix}/revisions/{revision_id}/{obj}", body, counter_path=counter_path
+        )
+        check = client.get(f"{prefix}/revisions/{revision_id}/{obj}")
+        if check != body:
+            raise ValueError(f"Revision metadata verification failed: {obj}")
+    # Reserve the full pointer transition, including worst-case rollback, before
+    # making PENDING visible. Each PUT still charges the shared counter.
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
+    with _publish_lock(counter):
+        WriteBudget(counter, DEFAULT_CEILING, None).preflight(5)
+    _put_pointer(client, f"{prefix}/PENDING", revision_id, counter_path)
+    if _get_text(client, f"{prefix}/PENDING") != revision_id:
+        raise ValueError("PENDING pointer verification failed")
+    prior_current = _get_text(client, f"{prefix}/CURRENT")
+    prior_active_query = _get_text(client, "shadow/ACTIVE_QUERY")
+    try:
+        _put_pointer(client, f"{prefix}/CURRENT", revision_id, counter_path)
+        verified = revision_index(client, query_hash, "CURRENT")
+        if verified != index or verified.get("sealed_through") != index.get("sealed_through"):
+            raise ValueError("CURRENT revision verification failed")
+        _put_pointer(client, "shadow/ACTIVE_QUERY", query_hash, counter_path)
+        if _get_text(client, "shadow/ACTIVE_QUERY") != query_hash:
+            raise ValueError("ACTIVE_QUERY pointer verification failed")
+    except Exception:
+        _put_pointer(
+            client, f"{prefix}/CURRENT", prior_current or prior_revision or "", counter_path
+        )
+        if prior_active_query != query_hash:
+            _put_pointer(client, "shadow/ACTIVE_QUERY", prior_active_query or "", counter_path)
+        raise
+    return revision_id
+
+
+def _put_pointer(client: Any, key: str, value: str, counter_path: Path | None) -> None:
+    body = (value + "\n").encode()
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
+    with _publish_lock(counter):
+        budget = WriteBudget(counter, DEFAULT_CEILING, None)
+        client.put(
+            key, body, budget.reserve_attempt, metadata={"sha256": hashlib.sha256(body).hexdigest()}
+        )
+    if _get_text(client, key) != value:
+        raise ValueError(f"Pointer verification failed: {key}")
+
+
+def _restore_revision(
+    dest: Path, query_hash: str, revision: str, client: Any, entries: list[dict[str, Any]]
+) -> tuple[int, float]:
+    if revision == "PARENT":
+        current_index = revision_index(client, query_hash, "CURRENT")
+        parent_id = current_index.get("parent_revision")
+        index = revision_index(client, query_hash, parent_id) if parent_id else None
+        seed_prefix = (
+            index.get("seed_prefix", "latest")
+            if index
+            else current_index.get("seed_prefix", "latest")
+        )
+    else:
+        index = revision_index(client, query_hash, revision)
+        seed_prefix = index.get("seed_prefix", "latest")
+    prefix = _private_prefix(query_hash)
+    pages = dest / "data/raw/openalex_global/pages"
+    received = 0
+    lineage = [index] if index is not None else []
+    while lineage and lineage[-1].get("parent_revision"):
+        lineage.append(revision_index(client, query_hash, lineage[-1]["parent_revision"]))
+    lineage.reverse()
+    desired_pages: dict[str, bytes] = {}
+    for revision_item in lineage:
+        for batch in revision_item.get("batches", []):
+            batch_key = batch.get("key")
+            expected_batch_prefix = f"{prefix}/batches/"
+            if (
+                not isinstance(batch_key, str)
+                or not batch_key.startswith(expected_batch_prefix)
+                or "/../" in batch_key
+                or not batch_key.endswith(".tar.gz")
+            ):
+                raise ValueError("Unsafe delta batch key in revision index")
+            body = client.get(batch_key)
+            if (
+                body is None
+                or len(body) != batch.get("bytes")
+                or hashlib.sha256(body).hexdigest() != batch.get("sha256")
+            ):
+                raise ValueError(f"Delta batch checksum mismatch: {batch_key}")
+            received += len(body)
+            batch_id = Path(batch_key).name.removesuffix(".tar.gz")
+            with tarfile.open(fileobj=io.BytesIO(body), mode="r:gz") as archive:
+                members = sorted(archive.getmembers(), key=lambda member: member.name)
+                for page_number, member in enumerate(members, 1):
+                    if (
+                        not member.isfile()
+                        or not member.name.endswith(".jsonl.gz")
+                        or Path(member.name).name != member.name
+                    ):
+                        raise ValueError(f"Unsafe delta page member: {member.name}")
+                    source = archive.extractfile(member)
+                    if source is None:
+                        raise ValueError(f"Unreadable delta page: {member.name}")
+                    page_bytes = source.read()
+                    try:
+                        header = json.loads(gzip.decompress(page_bytes).splitlines()[0])
+                    except (IndexError, json.JSONDecodeError, UnicodeDecodeError, OSError) as error:
+                        raise ValueError(f"Invalid delta page header: {member.name}") from error
+                    if (
+                        not isinstance(header, dict)
+                        or header.get("record_type") != "page_header"
+                        or header.get("batch_id") != batch_id
+                        or "revision_id" in header
+                    ):
+                        raise ValueError(f"Delta page header does not match batch: {member.name}")
+                    target_name = f"zdelta_{batch_id}_{page_number:05d}.jsonl.gz"
+                    if target_name in desired_pages and desired_pages[target_name] != page_bytes:
+                        raise ValueError(f"Conflicting delta page in lineage: {target_name}")
+                    desired_pages[target_name] = page_bytes
+    # Verify every lineage change document before mutating the destination.
+    changes_by_revision: dict[str, dict[str, Any]] = {}
+    for revision_item in lineage:
+        changes_key = f"{prefix}/revisions/{revision_item['revision_id']}/changes.json"
+        change_bytes = client.get(changes_key)
+        head = client.head(changes_key) if hasattr(client, "head") else None
+        if (
+            change_bytes is None
+            or head is None
+            or head.get("content-length") != str(len(change_bytes))
+            or head.get("x-amz-meta-sha256") != hashlib.sha256(change_bytes).hexdigest()
+        ):
+            raise ValueError(f"Revision changes checksum mismatch: {revision_item['revision_id']}")
+        try:
+            parsed = json.loads(change_bytes)
+        except (json.JSONDecodeError, UnicodeDecodeError) as error:
+            raise ValueError(f"Invalid revision changes: {revision_item['revision_id']}") from error
+        if (
+            not isinstance(parsed, dict)
+            or parsed.get("schema") != "global-changes.v1"
+            or parsed.get("revision_id") != revision_item["revision_id"]
+        ):
+            raise ValueError(f"Invalid revision changes: {revision_item['revision_id']}")
+        changes_by_revision[revision_item["revision_id"]] = parsed
+    changes = changes_by_revision[index["revision_id"]] if index is not None else None
+    # All remote lineage material is now verified; seed and delta writes may begin.
+    seed_received, elapsed = restore(dest, seed_prefix, client, entries)
+    received += seed_received
+    pages.mkdir(parents=True, exist_ok=True)
+    for name, page_bytes in desired_pages.items():
+        target = pages / name
+        if target.exists() and target.read_bytes() != page_bytes:
+            raise ValueError(f"Restored delta page differs from immutable batch: {name}")
+    for name, page_bytes in desired_pages.items():
+        target = pages / name
+        if not target.exists():
+            target.write_bytes(page_bytes)
+    # A restore target is a complete snapshot. Remove stale delta pages from a prior target.
+    for existing in pages.glob("zdelta_*.jsonl.gz"):
+        if existing.name not in desired_pages:
+            existing.unlink()
+    if index is None:
+        refresh = dest / "data/interim/global_refresh"
+        for name in ("revision.json", "changes.json", "tombstones.json"):
+            (refresh / name).unlink(missing_ok=True)
+        return received, elapsed
+    removed: dict[str, Any] = {}
+    for revision_item in lineage:
+        for item in changes_by_revision[revision_item["revision_id"]].get("removed", []):
+            removed[item["id"]] = {"reason": item["reason"], "alias_of": item.get("alias_of")}
+    refresh = dest / "data/interim/global_refresh"
+    refresh.mkdir(parents=True, exist_ok=True)
+    for name, payload in (
+        ("revision.json", index),
+        ("changes.json", changes),
+        (
+            "tombstones.json",
+            {
+                "schema": "global-tombstones.v1",
+                "revision_id": index["revision_id"],
+                "removed": dict(sorted(removed.items())),
+            },
+        ),
+    ):
+        (refresh / name).write_text(
+            json.dumps(payload, sort_keys=True, indent=2) + "\n", encoding="utf-8"
+        )
+    return received, elapsed
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory-file", type=Path, default=DEFAULT_INVENTORY)
@@ -395,6 +683,7 @@ def main(argv: list[str] | None = None) -> int:
     restorer = sub.add_parser("restore")
     restorer.add_argument("--dest", type=Path, required=True)
     restorer.add_argument("--prefix", default="latest")
+    restorer.add_argument("--revision", help="restore a private revision ID or CURRENT")
     verifier = sub.add_parser("verify")
     verifier.add_argument("--dest", type=Path, required=True)
     verifier.add_argument("--index", type=Path)
@@ -418,7 +707,14 @@ def main(argv: list[str] | None = None) -> int:
             upload(args.source, args.prefix, client, apply=args.apply)
         else:
             client = _client(ROOT / ".env")
-            restore(args.dest, args.prefix, client, entries)
+            if args.revision:
+                from atlas.ingest.global_raw import query_hash
+                from atlas.query import load_query_config
+
+                qhash = query_hash(load_query_config(ROOT / "config/queries.yml"))
+                _restore_revision(args.dest, qhash, args.revision, client, entries)
+            else:
+                restore(args.dest, args.prefix, client, entries)
         return 0
     except (OSError, ValueError, KeyError, tarfile.TarError, PublishError) as exc:
         print(f"global store: {exc}", file=sys.stderr)

@@ -27,7 +27,25 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from atlas.regions.atlas import atlas_regions  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
+
+
+def selected_slugs(payload: Any, exported_slugs: list[str]) -> list[str]:
+    """Resolve an affected file payload, including full-rebuild fallback."""
+    if isinstance(payload, dict) and payload.get("full_rebuild") is True:
+        return list(exported_slugs)
+    slugs = payload.get("slugs") if isinstance(payload, dict) else payload
+    if not isinstance(slugs, list) or not all(isinstance(slug, str) for slug in slugs):
+        raise ValueError("regions file must contain a list of slugs")
+    return slugs
+
+
+def write_region_report(path: Path | None, rows: list[dict[str, Any]]) -> None:
+    if path is None:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def measure_region_data(data_dir: Path, slug: str) -> dict[str, Any]:
@@ -64,14 +82,38 @@ def _run(command: list[str], check: bool) -> bool:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--region", action="append", required=True, help="region slug (repeatable)")
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--region", action="append", help="region slug (repeatable)")
+    selection.add_argument(
+        "--regions-file",
+        type=Path,
+        help="affected.json (or JSON list) containing the selected region slugs",
+    )
     parser.add_argument("--check", action="store_true", help="check rather than write outputs")
     parser.add_argument("--report", type=Path, help="write the size table as JSON")
     args = parser.parse_args(argv)
 
+    selected = args.region
+    if args.regions_file:
+        try:
+            payload = json.loads(args.regions_file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as error:
+            print(f"ERROR: cannot read selected regions: {error}", file=sys.stderr)
+            return 2
+        try:
+            selected = selected_slugs(payload, [region.slug for region in atlas_regions()])
+        except ValueError as error:
+            print(f"ERROR: {error}", file=sys.stderr)
+            return 2
+
+    if args.regions_file and not selected:
+        write_region_report(args.report, [])
+        print("No affected regions; regional build skipped.")
+        return 0
+
     registry = load_registry()
     regions = []
-    for slug in args.region:
+    for slug in selected:
         try:
             regions.append(registry.get(slug))
         except KeyError:
@@ -79,18 +121,19 @@ def main(argv: list[str] | None = None) -> int:
             return 2
 
     # 1. Data per region. index.json from the export is what makes a region an atlas region.
-    for region in regions:
-        slug = region.slug
-        for step in (
-            ["scripts/build_region_export.py", "--region", slug],
-            ["scripts/build_region_pages.py", "--slug", slug],
-            ["scripts/build_topics_json.py", "--region", slug],
-            ["scripts/build_network.py", "--region", slug],
-            ["scripts/build_ambassador_data.py", "--slug", slug],
-            ["scripts/build_scope_payloads.py", "--region", slug],
-        ):
-            if not _run(step, args.check):
-                return 1
+    for offset in range(0, len(regions), 25):
+        for region in regions[offset : offset + 25]:
+            slug = region.slug
+            for step in (
+                ["scripts/build_region_export.py", "--region", slug],
+                ["scripts/build_region_pages.py", "--slug", slug],
+                ["scripts/build_topics_json.py", "--region", slug],
+                ["scripts/build_network.py", "--region", slug],
+                ["scripts/build_ambassador_data.py", "--slug", slug],
+                ["scripts/build_scope_payloads.py", "--region", slug],
+            ):
+                if not _run(step, args.check):
+                    return 1
     # 2. Pages: the search index reads the generated region pages (glossary terms), so routes come
     #    first; a new country's search index would otherwise miss them.
     for step in (["scripts/build_region_routes.py"], ["scripts/build_region_profiles.py"]):
@@ -124,8 +167,7 @@ def main(argv: list[str] | None = None) -> int:
             return 1
 
     if args.report:
-        args.report.parent.mkdir(parents=True, exist_ok=True)
-        args.report.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8", newline="\n")
+        write_region_report(args.report, rows)
     return 0
 
 

@@ -1,0 +1,788 @@
+"""Fetch a resumable, private OpenAlex delta revision.
+
+Network and R2 operations are isolated behind injected clients so tests can stay offline.
+"""
+
+from __future__ import annotations
+
+import argparse
+import gzip
+import hashlib
+import io
+import json
+import os
+import sys
+import tarfile
+import urllib.error
+import urllib.request
+import uuid
+from datetime import UTC, date, datetime, timedelta
+from decimal import Decimal
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlencode, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from global_store_r2 import (  # noqa: E402
+    _get_text,
+    _private_prefix,
+    put_mutable,
+    revision_index,
+    set_revision_pointers,
+    upload_batch,
+)
+
+from atlas.ingest.global_delta import content_hash, short_work_id  # noqa: E402
+from atlas.ingest.global_raw import (  # noqa: E402
+    DEFAULT_CONFIG,
+    DEFAULT_USAGE_LOG,
+    _accounted,
+    _daily_budget,
+    build_global_url,
+    query_hash,
+)
+from atlas.ingest.openalex import OPENALEX_BASE, _request_json, load_openalex_key  # noqa: E402
+from atlas.query import load_query_config, openalex_filter, type_filters  # noqa: E402
+from atlas.util.cost import ApiCostLogger  # noqa: E402
+
+WEEKLY_CAP = Decimal(2000)
+DAILY_HARD_CAP = Decimal(9500)
+DAILY_HEADROOM = Decimal(2000)
+UNKNOWN_RESERVE = Decimal(10)
+ID_BATCH = 100
+
+
+class DeltaError(RuntimeError):
+    pass
+
+
+class OpenAlexClient:
+    """Small replaceable transport boundary; no requests happen at module import."""
+
+    def __init__(self, run_id: str | None = None, usage_log: Path = DEFAULT_USAGE_LOG) -> None:
+        self.run_id = run_id or (
+            "global-delta-"
+            + datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
+            + "-"
+            + uuid.uuid4().hex[:8]
+        )
+        self.usage_log = usage_log
+        self.logger = ApiCostLogger(
+            self.run_id,
+            self.usage_log,
+        )
+        self.logger.__enter__()
+        self._entered = True
+        self.cost_per_credit_usd = _daily_budget("config/budget.yml").cost_per_credit_usd
+        self.spent_credits = Decimal(0)
+        self.weekly_remaining = Decimal(0)
+        self.grant = Decimal(0)
+
+    def _account_since(self, start: int) -> None:
+        credits, _ = _accounted(self.logger, start, self.cost_per_credit_usd)
+        self.spent_credits += credits
+        if self.spent_credits > self.grant:
+            raise DeltaError("reported OpenAlex credits exceeded the reserved grant")
+
+    def close(self) -> None:
+        if self._entered:
+            self.logger.__exit__(None, None, None)
+            self._entered = False
+
+    def rate_limit(self, key: str) -> dict[str, Any]:
+        request = urllib.request.Request(
+            f"{OPENALEX_BASE}/rate-limit", headers={"Authorization": f"Bearer {key}"}
+        )
+        with urllib.request.urlopen(request, timeout=30) as response:
+            payload = json.load(response)
+        if not isinstance(payload, dict) or not isinstance(payload.get("rate_limit"), dict):
+            raise DeltaError("OpenAlex rate-limit telemetry is unavailable")
+        self.logger.record_account_balance_snapshot(
+            url=request.full_url, status_code=200, snapshot=payload["rate_limit"]
+        )
+        return payload["rate_limit"]
+
+    def get_json(self, url: str, key: str) -> dict[str, Any]:
+        # Disable the shared helper's implicit fallback: this workflow must check ALT allowance
+        # separately after a primary 429 before switching accounts.
+        import atlas.ingest.openalex as openalex_module
+
+        work_path = urlsplit(url).path
+        if "/works/" in work_path and work_path.rsplit("/", 1)[-1].startswith("W"):
+            request_reserve = Decimal(0)
+        elif "ids.openalex%3A" in url or "ids.openalex:" in url:
+            request_reserve = Decimal(1)
+        else:
+            request_reserve = UNKNOWN_RESERVE
+        if self.spent_credits + request_reserve > self.grant:
+            raise DeltaError("request reservation would exceed the available credit grant")
+
+        selected_var = (
+            openalex_module.FALLBACK_KEY_VAR
+            if key == os.environ.get("OPENALEX_API_KEY_ALT")
+            else openalex_module.PRIMARY_KEY_VAR
+        )
+        prior_var = openalex_module._active_key_var
+        alt_key = os.environ.get("OPENALEX_API_KEY_ALT")
+        if selected_var == openalex_module.PRIMARY_KEY_VAR:
+            os.environ.pop("OPENALEX_API_KEY_ALT", None)
+        openalex_module._active_key_var = selected_var
+        before = len(self.logger.request_metrics)
+        try:
+            body = _request_json(url, logger=self.logger, attempts=1)
+            self._account_since(before)
+            return body
+        except openalex_module.OpenAlexRateLimitError:
+            self._account_since(before)
+            if selected_var == openalex_module.FALLBACK_KEY_VAR:
+                raise
+            if not alt_key:
+                raise
+            # The explicit second telemetry request is the required ALT allowance check.
+            alt_rate = self.rate_limit(alt_key)
+            alt_allowance = _credit_allowance(
+                alt_rate, self.weekly_remaining, self.cost_per_credit_usd
+            )
+            if min(alt_allowance, self.grant - self.spent_credits) < UNKNOWN_RESERVE:
+                raise DeltaError("ALT allowance check found insufficient credits")
+            openalex_module._active_key_var = openalex_module.FALLBACK_KEY_VAR
+            before_alt = len(self.logger.request_metrics)
+            body = _request_json(url, logger=self.logger, attempts=1)
+            self._account_since(before_alt)
+            return body
+        except Exception:
+            self._account_since(before)
+            raise
+        finally:
+            openalex_module._active_key_var = prior_var
+            if alt_key and selected_var == openalex_module.PRIMARY_KEY_VAR:
+                os.environ["OPENALEX_API_KEY_ALT"] = alt_key
+
+
+def _date_chunks(start: date, end: date, days: int = 7) -> list[tuple[str, str]]:
+    result = []
+    cursor = start
+    while cursor <= end:
+        stop = min(cursor + timedelta(days=days - 1), end)
+        result.append((cursor.isoformat(), stop.isoformat()))
+        cursor = stop + timedelta(days=1)
+    return result
+
+
+def _revision_id(prefix: str, body: dict[str, Any], at: datetime) -> str:
+    empty = {**body, "revision_id": ""}
+    digest = hashlib.sha256(
+        (json.dumps(empty, sort_keys=True, separators=(",", ":")) + "\n").encode()
+    ).hexdigest()[:8]
+    return f"{prefix}{at.strftime('%Y%m%dT%H%MZ')}-{digest}"
+
+
+def _credit_allowance(
+    rate: dict[str, Any],
+    weekly_remaining: Decimal,
+    cost_per_credit_usd: Decimal = Decimal("0.0001"),
+) -> Decimal:
+    try:
+        used = Decimal(str(rate["credits_used"]))
+        remaining = Decimal(str(rate["credits_remaining"]))
+        daily_remaining = Decimal(str(rate["daily_remaining_usd"]))
+    except (KeyError, ValueError, ArithmeticError) as error:
+        raise DeltaError(
+            "Rate-limit telemetry is missing valid credits_used/remaining fields"
+        ) from error
+    if min(used, remaining, daily_remaining) < 0:
+        raise DeltaError("Rate-limit telemetry has negative values")
+    return max(
+        Decimal(0),
+        min(
+            weekly_remaining,
+            remaining,
+            daily_remaining / cost_per_credit_usd,
+            DAILY_HARD_CAP - used - DAILY_HEADROOM,
+        ),
+    )
+
+
+def _cost_log_spent(run_id: str, path: Path) -> Decimal | None:
+    if not path.is_file():
+        return None
+    found = False
+    spent = Decimal(0)
+    with path.open(encoding="utf-8") as stream:
+        for line in stream:
+            try:
+                row = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if (
+                not isinstance(row, dict)
+                or row.get("run_id") != run_id
+                or row.get("record_type") != "request"
+                or row.get("endpoint_type") == "account_balance_snapshot"
+            ):
+                continue
+            found = True
+            if row.get("credits_known") is True:
+                spent += Decimal(str(row.get("credits", 0)))
+            elif row.get("status_code") == 429:
+                spent += UNKNOWN_RESERVE
+            else:
+                return None
+    return spent if found else None
+
+
+def _reconcile_ledger(
+    ledger: dict[str, Any], current_run_id: str, usage_log: Path
+) -> tuple[list[dict[str, Any]], Decimal]:
+    rows = ledger.get("reservations")
+    if not isinstance(rows, list):
+        # Older aggregate ledgers cannot be reconciled per run; treat both totals as spent.
+        legacy_spent = Decimal(str(ledger.get("spent", 0))) + Decimal(
+            str(ledger.get("reserved", 0))
+        )
+        rows = []
+        if legacy_spent:
+            rows.append(
+                {
+                    "run_id": "legacy-unattributed",
+                    "reserved": float(legacy_spent),
+                    "spent": float(legacy_spent),
+                    "status": "closed",
+                    "started_at": "legacy",
+                }
+            )
+    normalized: list[dict[str, Any]] = []
+    for reservation in rows:
+        if not isinstance(reservation, dict):
+            continue
+        row = {
+            "run_id": str(reservation["run_id"]),
+            "reserved": float(reservation["reserved"]),
+            "spent": float(reservation.get("spent", 0)),
+            "status": reservation["status"],
+            "started_at": str(reservation["started_at"]),
+        }
+        if row["status"] == "open" and row["run_id"] != current_run_id:
+            actual = _cost_log_spent(row["run_id"], usage_log)
+            row["spent"] = float(actual if actual is not None else Decimal(str(row["reserved"])))
+            row["status"] = "closed"
+        normalized.append(row)
+    spent = sum(
+        (Decimal(str(row["spent"])) for row in normalized if row["status"] == "closed"),
+        Decimal(0),
+    )
+    return normalized, spent
+
+
+def _full_rebuild_reason(
+    active_query: str | None, query_hash_value: str, has_current: bool
+) -> str | None:
+    if active_query and active_query != query_hash_value:
+        return "query_hash_changed"
+    if active_query is None or not has_current:
+        return "missing_prior_state"
+    return None
+
+
+def _rate_calls(client: Any, primary: str, alt: str | None) -> tuple[dict[str, Any], str]:
+    try:
+        return client.rate_limit(primary), primary
+    except urllib.error.HTTPError as error:
+        if error.code != 429 or not alt:
+            raise DeltaError("Primary rate-limit allowance check failed") from error
+        # ALT is only eligible after 429 and gets its own independent telemetry check.
+        return client.rate_limit(alt), alt
+
+
+def _id_batch_url(ids: list[str]) -> str:
+    params = {"filter": "ids.openalex:" + "|".join(ids), "per-page": 100}
+    return f"{OPENALEX_BASE}/works?{urlencode(params)}"
+
+
+def _membership_url(config: dict[str, Any], ids: list[str]) -> str:
+    filters = [openalex_filter(config), *type_filters(config), "ids.openalex:" + "|".join(ids)]
+    return f"{OPENALEX_BASE}/works?{urlencode({'filter': ','.join(filters), 'per-page': 100})}"
+
+
+def _work_id(work: dict[str, Any]) -> str | None:
+    return short_work_id(work.get("id"))
+
+
+def _current_state(client: Any, qhash: str) -> tuple[dict[str, Any] | None, str | None]:
+    current = _get_text(client, f"{_private_prefix(qhash)}/CURRENT")
+    if not current:
+        return None, None
+    return revision_index(client, qhash, current), current
+
+
+def _collect_window(
+    client: Any,
+    config: dict[str, Any],
+    start: date,
+    end: date,
+    key: str,
+    cap: Decimal,
+    *,
+    dry_run: bool,
+) -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]], Decimal]:
+    found: dict[str, dict[str, Any]] = {}
+    pages: list[dict[str, Any]] = []
+    spent = Decimal(0)
+
+    def fetch_range(lo: date, hi: date) -> None:
+        nonlocal spent
+        cursor = "*"
+        local_pages: list[dict[str, Any]] = []
+        expected_count: int | None = None
+        while True:
+            url = build_global_url(
+                config, start_date=lo.isoformat(), end_date=hi.isoformat(), cursor=cursor
+            )
+            if dry_run:
+                pages.append({"requested_url": url, "estimated_credits": 10, "works": []})
+                return
+            if spent + UNKNOWN_RESERVE > cap:
+                raise DeltaError("credit reservation would exceed the available grant")
+            try:
+                body = client.get_json(url, key)
+            except Exception as error:
+                text = str(error).casefold()
+                if cursor != "*" and "cursor" in text and ("expired" in text or "invalid" in text):
+                    # Discard partial results and replay bounded date chunks.
+                    for partial_page in local_pages:
+                        for partial_work in partial_page["works"]:
+                            partial_id = _work_id(partial_work)
+                            if partial_id is not None:
+                                found.pop(partial_id, None)
+                    if lo == hi:
+                        raise DeltaError("expired cursor could not replay within a one-day window")
+                    half = max(1, (hi - lo).days // 2 + 1)
+                    for chunk_start, chunk_end in _date_chunks(lo, hi, half):
+                        fetch_range(date.fromisoformat(chunk_start), date.fromisoformat(chunk_end))
+                    return
+                raise
+            rows = body.get("results")
+            if not isinstance(rows, list):
+                raise DeltaError("OpenAlex returned a partial page without a results list")
+            meta = body.get("meta") if isinstance(body.get("meta"), dict) else {}
+            if isinstance(meta.get("count"), int) and not isinstance(meta.get("count"), bool):
+                expected_count = meta["count"]
+            works = [row for row in rows if isinstance(row, dict) and _work_id(row)]
+            for work in works:
+                found[_work_id(work)] = work
+            local_pages.append({"requested_url": url, "works": works, "meta": meta})
+            spent += Decimal(10)
+            cursor_next = meta.get("next_cursor")
+            if not cursor_next:
+                observed_count = sum(len(page["works"]) for page in local_pages)
+                if expected_count is not None and observed_count != expected_count:
+                    raise DeltaError("OpenAlex cursor window was incomplete")
+                pages.extend(local_pages)
+                return
+            cursor = str(cursor_next)
+
+    fetch_range(start, end)
+    return found, pages, spent
+
+
+def _page_tar(
+    batch_id: str,
+    pages: list[dict[str, Any]],
+    query_version: str,
+    qhash: str,
+    fetched: str,
+) -> bytes:
+    output = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=output, mtime=0) as compressed:
+        with tarfile.open(fileobj=compressed, mode="w") as archive:
+            for i, page in enumerate(pages, 1):
+                local = io.BytesIO()
+                lines = [
+                    json.dumps(
+                        {
+                            "record_type": "page_header",
+                            "schema_version": 1,
+                            "query_version": query_version,
+                            "query_hash": qhash,
+                            "batch_id": batch_id,
+                            "requested_url": page["requested_url"],
+                            "fetched_utc": fetched,
+                            "page_index": i,
+                            "meta": page.get("meta", {}),
+                        },
+                        sort_keys=True,
+                    )
+                ]
+                lines.extend(
+                    json.dumps(work, sort_keys=True, separators=(",", ":"))
+                    for work in page["works"]
+                )
+                local.write(gzip.compress(("\n".join(lines) + "\n").encode(), mtime=0))
+                info = tarfile.TarInfo(f"{i:05d}.jsonl.gz")
+                info.size = local.tell()
+                info.mtime = 0
+                info.uid = info.gid = 0
+                info.uname = info.gname = ""
+                info.mode = 0o644
+                archive.addfile(info, io.BytesIO(local.getvalue()))
+    return output.getvalue()
+
+
+def _batch_id(pages: list[dict[str, Any]], at: datetime) -> str:
+    digest = hashlib.sha256()
+    for page in pages:
+        # Hash JSONL work payloads; page headers are excluded because they carry batch_id.
+        digest.update(page["requested_url"].encode("utf-8"))
+        digest.update(b"\n")
+        digest.update(
+            json.dumps(page.get("meta", {}), sort_keys=True, separators=(",", ":")).encode("utf-8")
+        )
+        digest.update(b"\n")
+        digest.update(b"\x00page\x00")
+        for work in page["works"]:
+            digest.update(json.dumps(work, sort_keys=True, separators=(",", ":")).encode("utf-8"))
+            digest.update(b"\n")
+    return f"b{at.strftime('%Y%m%dT%H%MZ')}-{digest.hexdigest()[:8]}"
+
+
+def run_delta(
+    *,
+    max_credits: int,
+    dry_run: bool = False,
+    openalex: Any | None = None,
+    r2: Any | None = None,
+    config_path: Path = DEFAULT_CONFIG,
+    usage_log: Path = DEFAULT_USAGE_LOG,
+    now: datetime | None = None,
+) -> dict[str, Any]:
+    if max_credits <= 0:
+        raise DeltaError("--max-credits must be positive")
+    if openalex is None or r2 is None:
+        raise DeltaError("OpenAlex and R2 clients must be injected")
+    clock = now or datetime.now(UTC)
+    config = load_query_config(config_path)
+    qhash = query_hash(config)
+    active_query = _get_text(r2, "shadow/ACTIVE_QUERY")
+    prior, parent = _current_state(r2, qhash)
+    yesterday = clock.date() - timedelta(days=1)
+    full_reason = _full_rebuild_reason(active_query, qhash, prior is not None)
+    if full_reason == "query_hash_changed":
+        start = yesterday
+        prior = None
+        parent = None
+    elif full_reason == "missing_prior_state":
+        start = yesterday
+        prior = None
+        parent = None
+    elif prior.get("query_hash") != qhash:
+        full_reason = "query_hash_changed"
+        start = yesterday
+    else:
+        start = max(
+            date.fromisoformat(prior["completed_cutoff"]) - timedelta(days=30), date(1900, 1, 1)
+        )
+    seed_prefix = prior.get("seed_prefix") if prior else None
+    if not seed_prefix:
+        latest = r2.get("seed/LATEST")
+        if latest is None:
+            raise DeltaError("Cannot create a revision: seed/LATEST is missing")
+        seed_prefix = latest.decode("utf-8").strip()
+        if not seed_prefix or seed_prefix == "latest":
+            raise DeltaError("Cannot create a revision: seed/LATEST has no concrete seed prefix")
+    primary = os.environ.get("OPENALEX_API_KEY") or os.environ.get("OPEN_ALEX_API_KEY")
+    if not primary:
+        raise DeltaError("OPENALEX_API_KEY is not configured")
+    alt = os.environ.get("OPENALEX_API_KEY_ALT")
+    prefix = _private_prefix(qhash)
+    week = clock.date().isocalendar()
+    ledger_key = f"{prefix}/credits/{week.year}-W{week.week:02d}.json"
+    ledger = json.loads(r2.get(ledger_key) or b'{"schema":"global-credit-ledger.v1"}')
+    run_id = getattr(openalex, "run_id", None) or (
+        "global-delta-" + clock.strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:8]
+    )
+    reservations, ledger_spent = _reconcile_ledger(ledger, run_id, usage_log)
+    weekly_remaining = max(Decimal(0), WEEKLY_CAP - ledger_spent)
+    rate, active_key = _rate_calls(openalex, primary, alt)
+    daily_budget = _daily_budget("config/budget.yml")
+    available = _credit_allowance(rate, weekly_remaining, daily_budget.cost_per_credit_usd)
+    grant = min(Decimal(max_credits), available)
+    if isinstance(openalex, OpenAlexClient):
+        openalex.weekly_remaining = weekly_remaining
+        openalex.grant = grant
+    chunks = _date_chunks(start, yesterday)
+    if dry_run:
+        return {
+            "status": "estimate",
+            "query_hash": qhash,
+            "from": start.isoformat(),
+            "through": yesterday.isoformat(),
+            "windows": len(chunks),
+            "max_credits": int(grant),
+            "estimated_pages": len(chunks),
+            "full_rebuild_required": bool(full_reason),
+        }
+    if grant <= 0:
+        raise DeltaError("No credits remain after the weekly and daily reserve formulas")
+    # Reserve before paid requests. An interrupted run keeps this reservation so a retry
+    # cannot spend the same allowance twice.
+    reservations.append(
+        {
+            "run_id": run_id,
+            "reserved": float(grant),
+            "spent": 0,
+            "status": "open",
+            "started_at": clock.isoformat(),
+        }
+    )
+    ledger = {
+        "schema": "global-credit-ledger.v1",
+        "week": f"{week.year}-W{week.week:02d}",
+        "reservations": reservations,
+    }
+    put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
+    old_hashes = (prior or {}).get("state", {}).get("id_hashes", {})
+    works: dict[str, dict[str, Any]] = {}
+    raw_pages: list[dict[str, Any]] = []
+    spent = Decimal(0)
+    for lo_text, hi_text in chunks:
+        partial, pages, used = _collect_window(
+            openalex,
+            config,
+            date.fromisoformat(lo_text),
+            date.fromisoformat(hi_text),
+            active_key,
+            grant - spent,
+            dry_run=False,
+        )
+        works.update(partial)
+        raw_pages.extend(pages)
+        spent += used
+    # Recheck prior IDs in batches; missing results need singleton confirmation.
+    removed: list[dict[str, Any]] = []
+    prior_ids = sorted(old_hashes)
+    suspects: set[str] = set()
+    for offset in range(0, len(prior_ids), ID_BATCH):
+        batch = prior_ids[offset : offset + ID_BATCH]
+        if spent + 1 > grant:
+            break
+        response = openalex.get_json(_id_batch_url(batch), active_key)
+        spent += Decimal(1)
+        rows = response.get("results") if isinstance(response, dict) else None
+        meta = response.get("meta") if isinstance(response, dict) else None
+        if not isinstance(rows, list):
+            continue
+        if (
+            isinstance(meta, dict)
+            and isinstance(meta.get("count"), int)
+            and meta["count"] != len(rows)
+        ):
+            continue
+        returned = {_work_id(row): row for row in rows if isinstance(row, dict) and _work_id(row)}
+        for old_id in batch:
+            if old_id in returned:
+                works[old_id] = returned[old_id]
+            else:
+                suspects.add(old_id)
+    confirmed_removed: set[str] = set()
+    query_exit_candidates: set[str] = set()
+    for suspect in sorted(suspects):
+        try:
+            singleton = openalex.get_json(f"{OPENALEX_BASE}/works/{suspect}", active_key)
+        except (RuntimeError, TimeoutError, ConnectionError, urllib.error.URLError) as error:
+            if "HTTP 404" in str(error) or (
+                isinstance(error, urllib.error.HTTPError) and error.code == 404
+            ):
+                removed.append({"id": suspect, "reason": "deleted", "alias_of": None})
+                confirmed_removed.add(suspect)
+                continue
+            if (
+                isinstance(error, TimeoutError | ConnectionError | urllib.error.URLError)
+                or "timeout" in str(error).casefold()
+                or "timed out" in str(error).casefold()
+            ):
+                continue
+            raise
+        if not isinstance(singleton, dict) or not _work_id(singleton):
+            continue
+        actual = _work_id(singleton)
+        if actual != suspect:
+            removed.append({"id": suspect, "reason": "merged", "alias_of": actual})
+            confirmed_removed.add(suspect)
+            works[actual] = singleton
+        elif singleton.get("is_retracted"):
+            removed.append({"id": suspect, "reason": "retracted", "alias_of": None})
+            confirmed_removed.add(suspect)
+        else:
+            works[actual] = singleton
+            query_exit_candidates.add(suspect)
+    # Existing singleton records leave the active query only after a successful query+ID check.
+    for offset in range(0, len(query_exit_candidates), ID_BATCH):
+        batch = sorted(query_exit_candidates)[offset : offset + ID_BATCH]
+        if spent + 1 > grant:
+            break
+        try:
+            response = openalex.get_json(_membership_url(config, batch), active_key)
+        except (RuntimeError, TimeoutError, ConnectionError):
+            continue
+        rows = response.get("results") if isinstance(response, dict) else None
+        if not isinstance(rows, list):
+            continue
+        meta = response.get("meta")
+        if (
+            isinstance(meta, dict)
+            and isinstance(meta.get("count"), int)
+            and meta["count"] != len(rows)
+        ):
+            continue
+        spent += Decimal(1)
+        in_query = {_work_id(row) for row in rows if isinstance(row, dict) and _work_id(row)}
+        for work_id in batch:
+            if work_id not in in_query:
+                removed.append({"id": work_id, "reason": "query_exit", "alias_of": None})
+                confirmed_removed.add(work_id)
+                works.pop(work_id, None)
+    current_hashes = {work_id: content_hash(work) for work_id, work in works.items()}
+    for work_id in set(old_hashes) - set(current_hashes) - confirmed_removed:
+        current_hashes[work_id] = old_hashes[work_id]
+    current_dates = dict((prior or {}).get("state", {}).get("updated_dates", {}))
+    current_dates.update({work_id: work.get("updated_date") for work_id, work in works.items()})
+    for work_id in confirmed_removed:
+        current_dates.pop(work_id, None)
+    added = sorted(set(current_hashes) - set(old_hashes))
+    updated = sorted(
+        work_id
+        for work_id in set(current_hashes) & set(old_hashes)
+        if current_hashes[work_id] != old_hashes[work_id]
+    )
+    updated_date_changes = sorted(
+        work_id
+        for work_id in set(current_dates)
+        & set((prior or {}).get("state", {}).get("updated_dates", {}))
+        if current_dates[work_id]
+        != (prior or {}).get("state", {}).get("updated_dates", {}).get(work_id)
+    )
+    changes = {
+        "schema": "global-changes.v1",
+        "revision_id": "",
+        "parent_revision": parent,
+        "full_rebuild_required": bool(full_reason),
+        "reason": full_reason,
+        "added": added,
+        "updated": updated,
+        "removed": sorted(removed, key=lambda item: item["id"]),
+        "counts": {"added": len(added), "updated": len(updated), "removed": len(removed)},
+    }
+    actual_spent = _cost_log_spent(run_id, usage_log)
+    if isinstance(openalex, OpenAlexClient) and openalex.spent_credits > 0:
+        actual_spent = openalex.spent_credits
+    reported_spent = actual_spent if actual_spent is not None else spent
+    if not full_reason and not (added or updated or removed or updated_date_changes):
+        # A clean no-op closes its credit row but does not append duplicate raw pages or
+        # create a new revision. CURRENT remains the verified revision already in place.
+        own_row = next(row for row in reservations if row["run_id"] == run_id)
+        own_row["spent"] = float(reported_spent)
+        own_row["status"] = "closed"
+        ledger["reservations"] = reservations
+        put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
+        no_change_document = {
+            "schema": "global-changes.v1",
+            "revision_id": parent,
+            "parent_revision": parent,
+            "full_rebuild_required": False,
+            "reason": None,
+            "added": [],
+            "updated": [],
+            "removed": [],
+            "counts": {"added": 0, "updated": 0, "removed": 0},
+        }
+        return {
+            "status": "no_changes",
+            "revision_id": parent,
+            "changes": no_change_document,
+            "credits": int(reported_spent),
+        }
+    batch_id = _batch_id(raw_pages, clock)
+    batch_key = f"{prefix}/batches/{batch_id}.tar.gz"
+    batch_clock = clock.replace(second=0, microsecond=0)
+    batch_tar = _page_tar(
+        batch_id, raw_pages, str(config["version"]), qhash, batch_clock.isoformat()
+    )
+    batch = upload_batch(r2, batch_key, batch_tar)
+    batch.update({"pages": len(raw_pages), "works": len(works)})
+    state = {
+        "cursors": {},
+        "sweep": {},
+        "id_hashes": current_hashes,
+        "updated_dates": current_dates,
+        "updated_date_changes": updated_date_changes,
+    }
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "",
+        "parent_revision": parent,
+        "seed_prefix": seed_prefix,
+        "query_hash": qhash,
+        "sealed_through": yesterday.isoformat(),
+        "completed_cutoff": yesterday.isoformat(),
+        "batches": [batch],
+        "credits": {"spent": int(reported_spent), "reserved": int(grant)},
+        "state": state,
+    }
+    revision = _revision_id("r", index, clock)
+    index["revision_id"] = revision
+    changes["revision_id"] = revision
+    own_row = next(row for row in reservations if row["run_id"] == run_id)
+    own_row["spent"] = float(reported_spent)
+    own_row["status"] = "closed"
+    ledger["reservations"] = reservations
+    put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
+    set_revision_pointers(r2, qhash, index, changes, prior_revision=parent)
+    return {
+        "status": "committed",
+        "revision_id": revision,
+        "changes": changes,
+        "credits": int(reported_spent),
+    }
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--max-credits", type=int, required=True)
+    parser.add_argument("--dry-run", action="store_true")
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = build_parser().parse_args(argv)
+    try:
+        load_openalex_key()
+        from global_store_r2 import _client
+
+        run_id = (
+            "global-delta-"
+            + datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
+            + "-"
+            + uuid.uuid4().hex[:8]
+        )
+        openalex = OpenAlexClient(run_id)
+        try:
+            result = run_delta(
+                max_credits=args.max_credits,
+                dry_run=args.dry_run,
+                openalex=openalex,
+                r2=_client(ROOT / ".env"),
+            )
+        finally:
+            openalex.close()
+        print(json.dumps(result, indent=2, sort_keys=True))
+        return 0
+    except (DeltaError, OSError, ValueError, RuntimeError) as error:
+        print(f"global delta fetch: {error}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

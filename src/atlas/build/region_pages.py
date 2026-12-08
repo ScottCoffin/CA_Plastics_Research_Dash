@@ -26,6 +26,13 @@ from typing import Any
 
 import yaml
 
+from atlas.ingest.global_delta import (
+    active_work,
+    canonical_work_id,
+    load_tombstones,
+    tombstone_path_for,
+)
+
 SCHEMA_VERSION = "region-v1"
 PAGE_STATUS = "in_preparation"
 SCREENING_STATUS = "unscreened_query_hit"
@@ -331,16 +338,27 @@ def scan_authorships(
 ) -> dict[str, list[dict[str, Any]]]:
     """Slim authorships for the wanted works, read from raw gzip JSONL pages (later pages win)."""
     found: dict[str, list[dict[str, Any]]] = {}
-    for path in page_paths:
+    paths = list(page_paths)
+    tombstones = load_tombstones(tombstone_path_for(paths[0].parent.parent)) if paths else {}
+    wanted_ids = set(work_ids)
+    wanted_ids.update(
+        removed_id
+        for removed_id in tombstones
+        if canonical_work_id(removed_id, tombstones) in work_ids
+    )
+    for path in paths:
         with gzip.open(path, "rt", encoding="utf-8") as handle:
             handle.readline()  # page_header
             for line in handle:
                 if not line.strip():
                     continue
                 # Cheap pre-filter: most lines are other works; parse only the wanted ones.
-                if not any(w in work_ids for w in _OPENALEX_WORK.findall(line)):
+                if not any(w in wanted_ids for w in _OPENALEX_WORK.findall(line)):
                     continue
                 work = json.loads(line)
+                work = active_work(work, tombstones)
+                if work is None:
+                    continue
                 work_id = _short(work.get("id"))
                 if work_id not in work_ids:
                     continue

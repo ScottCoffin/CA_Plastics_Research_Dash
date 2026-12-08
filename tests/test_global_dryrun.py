@@ -40,6 +40,104 @@ def test_region_batches_are_capped_at_25() -> None:
     assert commands[1].count("--region") == 1
 
 
+def test_delta_and_replay_plans_are_selected_and_safe() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway", "belgium"]):
+        plan = dryrun.build_phase_plan(mode="delta")
+        selected = dryrun.parse_phase_selection(
+            None, None, mode="delta", before_membership_exists=False
+        )
+    assert selected == [
+        "restore_parent",
+        "partition_before",
+        "save_before",
+        "restore",
+        "partition",
+        "affected",
+        "countries",
+        "regions",
+        "scope_overviews",
+        "graphs",
+        "works_graph",
+        "graph_exports",
+        "checks",
+        "parity",
+        "publish_plan",
+    ]
+    assert "PARENT" in plan["restore_parent"].commands[0]
+    assert plan["partition_before"].commands[0][-1] == "scripts/partition_global.py"
+    assert "--revision" in plan["restore"].commands[0]
+    assert "CURRENT" in plan["restore"].commands[0]
+    assert "work_regions_before.parquet" in plan["save_before"].commands[0][-1]
+    assert "--regions-file" in plan["regions"].commands[0]
+    assert "--capture-previous-manifests" in plan["publish_plan"].commands[0]
+    assert all(
+        "--apply" not in " ".join(command) for phase in plan.values() for command in phase.commands
+    )
+    replay = dryrun.build_phase_plan(mode="replay", before_membership_exists=False)
+    assert replay["restore"].commands == plan["restore"].commands
+
+
+def test_warm_runner_skips_parent_restore_and_partition() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        plan = dryrun.build_phase_plan(mode="delta", before_membership_exists=True)
+        selected = dryrun.parse_phase_selection(
+            None, None, mode="delta", before_membership_exists=True
+        )
+    assert not {"restore_parent", "partition_before", "save_before"} & plan.keys()
+    assert selected[:4] == ["restore", "partition", "affected", "countries"]
+
+
+def test_parity_skips_and_records_when_reference_is_absent(tmp_path: Path) -> None:
+    plan = {
+        "parity": dryrun.Phase(
+            "parity",
+            (
+                (
+                    "python",
+                    "scripts/global_refresh_parity.py",
+                    "--before",
+                    "missing",
+                    "--after",
+                    "site",
+                    "--out",
+                    "parity.json",
+                ),
+            ),
+            (Path("parity.json"),),
+        )
+    }
+
+    def should_not_run(*args: object, **kwargs: object) -> subprocess.CompletedProcess[str]:
+        raise AssertionError("parity subprocess should be skipped without a reference")
+
+    with patch.object(dryrun, "ROOT", tmp_path):
+        report = dryrun.execute(
+            ["parity"],
+            report_path=tmp_path / "dryrun.json",
+            log_dir=tmp_path / "logs",
+            runner=should_not_run,
+            phase_plan=plan,
+        )
+    assert report["phases"][0]["skipped"] == "no reference"
+    assert json.loads((tmp_path / "parity.json").read_text()) == {"skipped": "no reference"}
+    assert (tmp_path / "dryrun.json").is_file()
+
+
+def test_empty_publish_report_is_zero_puts(tmp_path: Path) -> None:
+    path = tmp_path / "publish.json"
+    dryrun._write_empty_publish_report(path)
+    assert json.loads(path.read_text())["totals"]["puts"] == 0
+
+
+def test_replay_zero_put_assertion_uses_structured_report() -> None:
+    assert dryrun._replay_puts_assertion({"totals": {"puts": 0}}) == (True, None)
+    assert dryrun._replay_puts_assertion({"totals": {"puts": 1}}) == (
+        False,
+        "expected 0 region PUTs, got 1",
+    )
+    assert not dryrun._replay_puts_assertion({"complete": False})[0]
+
+
 def test_apply_refusal() -> None:
     with pytest.raises(ValueError, match="--apply"):
         dryrun._safe_command(["python", "publisher.py", "--apply"])
@@ -116,6 +214,7 @@ def test_workflow_is_dispatch_only_and_read_only() -> None:
     raw = workflow_path.read_text(encoding="utf-8")
     workflow = yaml.load(raw, Loader=yaml.BaseLoader)
     assert set(workflow["on"]) == {"workflow_dispatch"}
+    assert workflow["on"]["workflow_dispatch"]["inputs"]["mode"]["default"] == "full"
     assert workflow["permissions"] == {"contents": "read"}
     assert "--apply" not in raw
     assert "OPENALEX_API_KEY" not in raw

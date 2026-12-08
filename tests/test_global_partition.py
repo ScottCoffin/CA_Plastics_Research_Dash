@@ -219,6 +219,46 @@ def test_build_dedupes_latest_page_wins(raw_dir: Path, tmp_path: Path) -> None:
     assert by_id["W1"]["pmid"] == "123"
 
 
+def test_zdelta_tombstone_and_merge_alias_apply_to_partition_and_raw_reader(
+    raw_dir: Path, tmp_path: Path
+) -> None:
+    tombstone_path = raw_dir.parent.parent / "interim/global_refresh/tombstones.json"
+    tombstone_path.parent.mkdir(parents=True)
+    tombstone_path.write_text(
+        '{"schema":"global-tombstones.v1","revision_id":"r1","removed":'
+        '{"W1":{"reason":"merged","alias_of":"W2"},'
+        '"W3":{"reason":"deleted","alias_of":null}}}',
+        encoding="utf-8",
+    )
+    _write_page(
+        raw_dir,
+        "zdelta_r1_00001.jsonl.gz",
+        _header("2026-03-01T00:00:00Z", 3),
+        [_work("W2", title="canonical latest")],
+    )
+    result = build_partition(raw_dir, tmp_path / "partition")
+    rows = {row["work_id"]: row for row in pq.read_table(result.works_path).to_pylist()}
+    assert rows["W2"]["title"] == "canonical latest"
+    assert "W1" not in rows and "W3" not in rows
+
+    from atlas.build.region_pages import scan_authorships
+
+    alias_page = tmp_path / "alias_raw"
+    _write_page(
+        alias_page,
+        "zdelta_r1_00002.jsonl.gz",
+        _header("2026-03-02T00:00:00Z", 4),
+        [_work("W1", authorships=[_authorship(countries=["KE"])])],
+    )
+    # Place tombstones at the same data-root-relative location used by the helper.
+    alias_tombstones = alias_page.parent.parent / "interim/global_refresh/tombstones.json"
+    alias_tombstones.parent.mkdir(parents=True, exist_ok=True)
+    alias_tombstones.write_text(tombstone_path.read_text(encoding="utf-8"), encoding="utf-8")
+    slim = scan_authorships([alias_page / "pages/zdelta_r1_00002.jsonl.gz"], {"W2"})
+    assert slim["W2"][0]["countries"] == ["KE"]
+    tombstone_path.unlink(missing_ok=True)
+
+
 def test_california_predicate_matches_geo_and_raw_but_not_baja(
     raw_dir: Path, tmp_path: Path
 ) -> None:

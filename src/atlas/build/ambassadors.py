@@ -43,6 +43,7 @@ from urllib.parse import urlsplit
 import pyarrow.parquet as pq
 import yaml
 
+from atlas.ingest.global_delta import active_work, load_tombstones, tombstone_path_for
 from atlas.ingest.global_partition import raw_page_paths
 from atlas.ingest.openalex import OPENALEX_BASE, _request_json
 from atlas.ingest.openalex import chunks as openalex_chunks
@@ -781,13 +782,18 @@ def _collect_country(
     needle = f'"{iso}"'
     facts: dict[str, Facts] = {}
     local_titles: dict[str, str | None] = {}
-    for path in raw_page_paths(root / RAW_PAGES):
+    page_paths = raw_page_paths(root / RAW_PAGES)
+    tombstones = load_tombstones(tombstone_path_for(root / RAW_PAGES))
+    for path in page_paths:
         with gzip.open(path, "rt", encoding="utf-8") as handle:
             handle.readline()  # page_header
             for line in handle:
                 if needle not in line and not place.search(line):
                     continue
                 work = json.loads(line)
+                work = active_work(work, tombstones)
+                if work is None:
+                    continue
                 work_id = _short(work.get("id"))
                 if work_id in corpus:
                     _add_country_work(facts, local_titles, work, work_id, iso, place)

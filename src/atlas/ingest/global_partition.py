@@ -43,6 +43,7 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
+from atlas.ingest.global_delta import active_work, load_tombstones, tombstone_path_for
 from atlas.ingest.normalize import matches_california_affiliation, redact_emails
 from atlas.regions import scope
 from atlas.regions.registry import Region, load_registry
@@ -173,12 +174,20 @@ def _read_header(path: Path) -> dict[str, Any]:
     return header
 
 
-def _read_works(path: Path) -> Iterable[dict[str, Any]]:
+def _read_works(
+    path: Path, tombstones: Mapping[str, Mapping[str, Any]] | None = None
+) -> Iterable[dict[str, Any]]:
     with gzip.open(path, "rt", encoding="utf-8") as handle:
         handle.readline()
         for line in handle:
             if line.strip():
-                yield json.loads(line)
+                work = json.loads(line)
+                if tombstones is not None:
+                    active = active_work(work, tombstones)
+                    if active is None:
+                        continue
+                    work = active
+                yield work
 
 
 def _short_id(value: object) -> str | None:
@@ -465,10 +474,8 @@ def build_partition(
     pages = raw_page_paths(raw_dir)
     if not pages:
         raise NoRawStoreError(f"no raw pages under {Path(raw_dir) / 'pages'}")
-    headers = sorted(
-        ((_read_header(path), path) for path in pages),
-        key=lambda item: (str(item[0].get("fetched_utc") or ""), item[1].name),
-    )
+    # Filename order is the override contract: zdelta pages follow seed pages.
+    headers = [(_read_header(path), path) for path in pages]
     query_identities = {
         (str(header.get("query_version")), str(header.get("query_hash"))) for header, _ in headers
     }
@@ -487,8 +494,9 @@ def build_partition(
     bases: dict[str, dict[tuple[str, str], str]] = {}
     winner: dict[str, int] = {}  # work_id -> index in ``headers`` of the page that wins
     skipped = 0
+    tombstones = load_tombstones(tombstone_path_for(raw_dir))
     for ordinal, (header, path) in enumerate(headers):
-        for work in _read_works(path):
+        for work in _read_works(path, tombstones):
             row = work_row(work, header)
             if row is None:
                 skipped += 1
@@ -503,7 +511,7 @@ def build_partition(
         for work_id in sorted(bases)
         for (kind, code), basis in sorted(bases[work_id].items())
     ]
-    authorships = _authorship_table(headers, winner)
+    authorships = _authorship_table(headers, winner, tombstones)
     works_table = pa.Table.from_pylist(works, schema=WORKS_SCHEMA)
     institutions = institutions_table(authorships, works_table)
 
@@ -532,7 +540,9 @@ def build_partition(
 
 
 def _authorship_table(
-    headers: Sequence[tuple[Mapping[str, Any], Path]], winner: Mapping[str, int]
+    headers: Sequence[tuple[Mapping[str, Any], Path]],
+    winner: Mapping[str, int],
+    tombstones: Mapping[str, Mapping[str, Any]],
 ) -> pa.Table:
     """Authorship rows from the winning record of each work (second pass over the pages).
 
@@ -543,7 +553,7 @@ def _authorship_table(
     pending: list[dict[str, Any]] = []
     for ordinal, (_, path) in enumerate(headers):
         page_works: dict[str, Mapping[str, Any]] = {}
-        for work in _read_works(path):
+        for work in _read_works(path, tombstones):
             work_id = _short_id(work.get("id"))
             if work_id is not None and winner.get(work_id) == ordinal:
                 page_works[work_id] = work
