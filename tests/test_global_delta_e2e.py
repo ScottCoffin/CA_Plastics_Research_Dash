@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import gzip
 import hashlib
+import io
 import json
+import tarfile
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -263,6 +266,46 @@ class BootstrapOpenAlex:
         raise AssertionError(f"unexpected OpenAlex URL: {url}")
 
 
+class RotatingRecheckOpenAlex:
+    def __init__(self):
+        self.calls: list[list[str]] = []
+
+    def rate_limit(self, _key: str) -> dict:
+        return {"credits_used": 0, "credits_remaining": 10_000, "daily_remaining_usd": 10}
+
+    def get_json(self, url: str, _key: str) -> dict:
+        filters = parse_qs(urlsplit(url).query).get("filter", [""])[0]
+        ids = filters.rsplit("ids.openalex:", 1)[-1].split("|")
+        self.calls.append(ids)
+        rows = [_work(work_id, f"prior {work_id}") for work_id in ids]
+        return {"results": rows, "meta": {"count": len(rows)}}
+
+
+class PersistRecheckOpenAlex:
+    def __init__(self, rows: dict[str, dict], *, singleton_rows=None):
+        self.rows = rows
+        self.singleton_rows = singleton_rows or {}
+        self.calls: list[str] = []
+
+    def rate_limit(self, _key: str) -> dict:
+        return {"credits_used": 0, "credits_remaining": 10_000, "daily_remaining_usd": 10}
+
+    def get_json(self, url: str, _key: str) -> dict:
+        self.calls.append(url)
+        parsed = urlsplit(url)
+        if parsed.path.startswith("/works/") and parsed.path != "/works":
+            work_id = parsed.path.rsplit("/", 1)[-1]
+            row = self.singleton_rows.get(work_id)
+            if row is None:
+                raise RuntimeError("OpenAlex returned HTTP 404")
+            return row
+        ids = (
+            parse_qs(parsed.query).get("filter", [""])[0].rsplit("ids.openalex:", 1)[-1].split("|")
+        )
+        rows = [self.rows[work_id] for work_id in ids if work_id in self.rows]
+        return {"results": rows, "meta": {"count": len(rows)}}
+
+
 def test_seed_bootstrap_window_classifies_changes_and_second_run_uses_current(
     tmp_path, monkeypatch
 ):
@@ -302,6 +345,8 @@ def test_seed_bootstrap_window_classifies_changes_and_second_run_uses_current(
     assert result["changes"]["updated"] == ["W2"]
     assert result["changes"]["removed"] == []
     revision = store.revision_index(r2, qhash)
+    # The seed is consistent with its own hashes, so a bootstrap persists only changed works.
+    assert revision["state"]["persist_rule"] == "changed"
     assert revision["seed_prefix"] == "seed/2026-12-02"
     assert revision["completed_cutoff"] == "2026-12-07"
 
@@ -348,6 +393,224 @@ def test_seed_query_hash_mismatch_and_missing_seed_dry_run_reasons(tmp_path, mon
     assert missing["from"] == "2026-12-07"
     assert missing["full_rebuild_required"] is True
     assert missing["bootstrap"] is None
+
+
+def _install_recheck_ids(r2, qhash: str, ids: list[str], cursor: str | None = None):
+    revision_key = f"shadow/{qhash}/revisions/r20261213T0000Z-seed0001/index.json"
+    revision = json.loads(r2.get(revision_key))
+    state = revision["state"]
+    state["id_hashes"] = {
+        work_id: content_hash(_work(work_id, f"prior {work_id}")) for work_id in ids
+    }
+    state["updated_dates"] = {work_id: "2026-12-13" for work_id in ids}
+    if cursor is not None:
+        state["recheck_cursor"] = cursor
+    r2.objects[revision_key] = (
+        json.dumps(revision, sort_keys=True, separators=(",", ":")) + "\n"
+    ).encode()
+
+
+def _run_recheck(r2, monkeypatch, tmp_path, now, *, max_credits=1):
+    client = RotatingRecheckOpenAlex()
+    result = delta.run_delta(
+        max_credits=max_credits,
+        openalex=client,
+        r2=r2,
+        now=now,
+        usage_log=tmp_path / f"usage-{now.strftime('%H%M%S')}.jsonl",
+    )
+    revision = store.revision_index(r2, query_hash(load_query_config(delta.DEFAULT_CONFIG)))
+    return client, result, revision
+
+
+def _batch_works(r2, revision):
+    assert len(revision["batches"]) == 1
+    body = r2.get(revision["batches"][0]["key"])
+    with tarfile.open(fileobj=io.BytesIO(body), mode="r:gz") as archive:
+        pages = []
+        for name in archive.getnames():
+            member = archive.extractfile(name)
+            assert member is not None
+            lines = gzip.decompress(member.read()).splitlines()
+            pages.append((json.loads(lines[0]), [json.loads(line) for line in lines[1:]]))
+    return pages
+
+
+def test_legacy_recheck_heals_unchanged_rows_and_partition_uses_new_content(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    monkeypatch.setattr(delta, "_date_chunks", lambda *_args: [])
+    rows = {
+        "W1": _work("W1", "old W1"),
+        "W2": _work("W2", "new W2"),
+        "W3": _work("W3", "old W3"),
+    }
+    client = PersistRecheckOpenAlex(rows)
+    result = delta.run_delta(
+        max_credits=1,
+        openalex=client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, 3, tzinfo=delta.UTC),
+        usage_log=tmp_path / "usage-legacy.jsonl",
+    )
+    prefix = f"shadow/{qhash}"
+    revision = store.revision_index(r2, qhash)
+    pages = _batch_works(r2, revision)
+    all_rows = [work for _, works in pages for work in works]
+    assert [work["id"].rsplit("/", 1)[-1] for work in all_rows] == ["W1", "W2", "W3"]
+    assert len({work["id"] for work in all_rows}) == len(all_rows)
+    assert all(
+        parse_qs(urlsplit(header["requested_url"]).query)["filter"][0].startswith("ids.openalex:")
+        for header, _ in pages
+    )
+    assert result["changes"]["updated"] == ["W2"]
+    assert revision["state"]["persist_rule"] == "heal-legacy"
+
+    dest = tmp_path / "legacy-restored"
+    store._restore_revision(dest, qhash, "CURRENT", r2, _inventory())
+    partition = build_partition(dest / "data/raw/openalex_global", dest / "data/processed/global")
+    works = {row["work_id"]: row for row in pq.read_table(partition.works_path).to_pylist()}
+    assert works["W2"]["title"] == "new W2"
+    assert prefix in revision["batches"][0]["key"]
+
+
+def test_post_fix_recheck_persists_only_changed_rows_and_merge_target(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    revision_key = f"shadow/{qhash}/revisions/r20261213T0000Z-seed0001/index.json"
+    seed_revision = json.loads(r2.get(revision_key))
+    seed_revision["state"]["recheck_cursor"] = "W1"
+    r2.objects[revision_key] = (
+        json.dumps(seed_revision, sort_keys=True, separators=(",", ":")) + "\n"
+    ).encode()
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    monkeypatch.setattr(delta, "_date_chunks", lambda *_args: [])
+    rows = {
+        "W1": _work("W1", "new W1"),
+        "W2": _work("W2", "old W2"),
+    }
+    client = PersistRecheckOpenAlex(rows, singleton_rows={"W3": _work("W4", "merged target W4")})
+    result = delta.run_delta(
+        max_credits=1,
+        openalex=client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, 3, tzinfo=delta.UTC),
+        usage_log=tmp_path / "usage-postfix.jsonl",
+    )
+    revision = store.revision_index(r2, qhash)
+    pages = _batch_works(r2, revision)
+    all_rows = [work for _, works in pages for work in works]
+    assert sorted(work["id"].rsplit("/", 1)[-1] for work in all_rows) == ["W1", "W4"]
+    assert len({work["id"] for work in all_rows}) == len(all_rows)
+    assert result["changes"]["updated"] == ["W1"]
+    assert result["changes"]["added"] == ["W4"]
+    assert result["changes"]["removed"] == [{"id": "W3", "reason": "merged", "alias_of": "W4"}]
+    assert revision["state"]["persist_rule"] == "changed"
+    assert any(header["requested_url"].endswith("/works/W3") for header, _ in pages)
+
+
+def test_capped_prior_id_rechecks_rotate_and_persist_cursor(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    ids = [f"W{number:03d}" for number in range(250)]
+    _install_recheck_ids(r2, qhash, ids)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    monkeypatch.setattr(delta, "_date_chunks", lambda *_args: [])
+
+    first_client, first, first_revision = _run_recheck(
+        r2, monkeypatch, tmp_path, delta.datetime(2026, 12, 14, 3, tzinfo=delta.UTC)
+    )
+    second_client, second, second_revision = _run_recheck(
+        r2, monkeypatch, tmp_path, delta.datetime(2026, 12, 15, 3, tzinfo=delta.UTC)
+    )
+
+    assert first_client.calls == [ids[:100]]
+    assert second_client.calls == [ids[100:200]]
+    assert first["recheck"] == {
+        "checked": 100,
+        "total": 250,
+        "start": ids[0],
+        "wrapped": False,
+    }
+    assert first["status"] == second["status"] == "committed"
+    assert len(first_revision["batches"]) == 1
+    assert second_revision["batches"] == []
+    first_pages = _batch_works(r2, first_revision)
+    first_rows = [work for _, works in first_pages for work in works]
+    assert len(first_rows) == 100
+    assert (
+        first["changes"]["counts"]
+        == second["changes"]["counts"]
+        == {
+            "added": 0,
+            "updated": 0,
+            "removed": 0,
+        }
+    )
+    assert second["recheck"] == {
+        "checked": 100,
+        "total": 250,
+        "start": ids[100],
+        "wrapped": False,
+    }
+    assert first_revision["state"]["recheck_cursor"] == ids[100]
+    assert second_revision["state"]["recheck_cursor"] == ids[200]
+
+
+def test_prior_id_recheck_wraps_and_full_coverage_returns_to_start(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    ids = [f"W{number:03d}" for number in range(250)]
+    _install_recheck_ids(r2, qhash, ids, cursor=ids[200])
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    monkeypatch.setattr(delta, "_date_chunks", lambda *_args: [])
+
+    client, result, revision = _run_recheck(
+        r2,
+        monkeypatch,
+        tmp_path,
+        delta.datetime(2026, 12, 14, 3, tzinfo=delta.UTC),
+        max_credits=3,
+    )
+    assert client.calls == [ids[200:] + ids[:50], ids[50:150], ids[150:200]]
+    assert result["recheck"] == {
+        "checked": 250,
+        "total": 250,
+        "start": ids[200],
+        "wrapped": True,
+    }
+    assert revision["state"]["recheck_cursor"] == ids[200]
+
+
+def test_bootstrap_recheck_cursor_defaults_to_first_prior_id(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    ids = [f"W{number:03d}" for number in range(250)]
+    _install_recheck_ids(r2, qhash, ids)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    monkeypatch.setattr(delta, "_date_chunks", lambda *_args: [])
+
+    client, result, _revision = _run_recheck(
+        r2, monkeypatch, tmp_path, delta.datetime(2026, 12, 14, 3, tzinfo=delta.UTC), max_credits=3
+    )
+    assert client.calls == [ids[:100], ids[100:200], ids[200:]]
+    assert result["recheck"] == {
+        "checked": 250,
+        "total": 250,
+        "start": ids[0],
+        "wrapped": False,
+    }
 
 
 def test_delta_produces_revision_restores_partitions_and_replays_safely(tmp_path, monkeypatch):
@@ -475,3 +738,40 @@ def test_delta_produces_revision_restores_partitions_and_replays_safely(tmp_path
     store._restore_revision(dest, qhash, "CURRENT", r2, _inventory())
     assert sorted(path.name for path in pages.glob("*.jsonl.gz")) == page_names
     assert len(r2.list(f"{prefix}/batches/")) == 1
+
+
+class RepeatedWindowRowOpenAlex(BootstrapOpenAlex):
+    """Cursor paging returned W4 twice with differing payloads (an update mid-run)."""
+
+    def get_json(self, url: str, _key: str) -> dict:
+        filters = parse_qs(urlsplit(url).query).get("filter", [""])[0]
+        if "from_publication_date:" in filters:
+            self.calls.append(url)
+            rows = [self.works["W1"], self.works["W2"], _work("W4", "first W4"), self.works["W4"]]
+            return {"results": rows, "meta": {"count": len(rows)}}
+        return super().get_json(url, _key)
+
+
+def test_repeated_window_row_with_new_payload_is_persisted_once(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _bootstrap_seed(tmp_path, config, qhash)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    monkeypatch.delenv("OPENALEX_API_KEY_ALT", raising=False)
+    result = delta.run_delta(
+        max_credits=100,
+        openalex=RepeatedWindowRowOpenAlex(),
+        r2=r2,
+        now=delta.datetime(2026, 12, 8, 3, 0, tzinfo=delta.UTC),
+        usage_log=tmp_path / "repeat-usage.jsonl",
+    )
+    assert result["changes"]["added"] == ["W4"]
+    revision = store.revision_index(r2, qhash)
+    rows = [
+        work
+        for _header, works in _batch_works(r2, revision)
+        for work in works
+        if work["id"].endswith("/W4")
+    ]
+    assert len(rows) == 1
+    assert rows[0]["title"] == "new W4"

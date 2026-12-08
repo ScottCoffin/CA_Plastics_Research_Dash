@@ -1,6 +1,10 @@
 """Fetch a resumable, private OpenAlex delta revision.
 
-Network and R2 operations are isolated behind injected clients so tests can stay offline.
+Prior IDs are rechecked in sorted batches from the persisted ``recheck_cursor``, wrapping
+once when needed; each revision stores the first unchecked ID, or the starting ID after
+full coverage. Partial progress gets a metadata-only revision when the data is unchanged,
+so the cursor survives capped runs. Network and R2 operations are isolated behind injected
+clients so tests can stay offline.
 """
 
 from __future__ import annotations
@@ -694,16 +698,35 @@ def run_delta(
         works.update(partial)
         raw_pages.extend(pages)
         spent += used
-    # Recheck prior IDs in batches; missing results need singleton confirmation.
+    # Recheck prior IDs in batches; missing results need singleton confirmation. Rotate
+    # from the prior revision's cursor so a recurring credit cap cannot starve high IDs.
     removed: list[dict[str, Any]] = []
+    work_sources: dict[str, str] = {}
+    recheck_rows: set[str] = set()
     prior_ids = sorted(old_hashes)
+    prior_cursor = old_state.get("recheck_cursor")
+    start_offset = (
+        next(
+            (index for index, work_id in enumerate(prior_ids) if work_id >= prior_cursor),
+            0,
+        )
+        if isinstance(prior_cursor, str)
+        else 0
+    )
+    recheck_start = prior_ids[start_offset] if prior_ids else None
+    recheck_order = prior_ids[start_offset:] + prior_ids[:start_offset]
+    checked = 0
+    wrapped = False
     suspects: set[str] = set()
-    for offset in range(0, len(prior_ids), ID_BATCH):
-        batch = prior_ids[offset : offset + ID_BATCH]
+    for offset in range(0, len(recheck_order), ID_BATCH):
+        batch = recheck_order[offset : offset + ID_BATCH]
         if spent + 1 > grant:
             break
-        response = openalex.get_json(_id_batch_url(batch), active_key)
+        requested_url = _id_batch_url(batch)
+        response = openalex.get_json(requested_url, active_key)
         spent += Decimal(1)
+        checked += len(batch)
+        wrapped = start_offset > 0 and checked > len(prior_ids) - start_offset
         rows = response.get("results") if isinstance(response, dict) else None
         meta = response.get("meta") if isinstance(response, dict) else None
         if not isinstance(rows, list):
@@ -718,13 +741,23 @@ def run_delta(
         for old_id in batch:
             if old_id in returned:
                 works[old_id] = returned[old_id]
+                work_sources[old_id] = requested_url
+                recheck_rows.add(old_id)
             else:
                 suspects.add(old_id)
+    recheck_cursor = recheck_order[checked] if checked < len(recheck_order) else recheck_start
+    recheck = {
+        "checked": checked,
+        "total": len(prior_ids),
+        "start": recheck_start,
+        "wrapped": wrapped,
+    }
     confirmed_removed: set[str] = set()
     query_exit_candidates: set[str] = set()
     for suspect in sorted(suspects):
         try:
-            singleton = openalex.get_json(f"{OPENALEX_BASE}/works/{suspect}", active_key)
+            requested_url = f"{OPENALEX_BASE}/works/{suspect}"
+            singleton = openalex.get_json(requested_url, active_key)
         except (RuntimeError, TimeoutError, ConnectionError, urllib.error.URLError) as error:
             if "HTTP 404" in str(error) or (
                 isinstance(error, urllib.error.HTTPError) and error.code == 404
@@ -742,15 +775,18 @@ def run_delta(
         if not isinstance(singleton, dict) or not _work_id(singleton):
             continue
         actual = _work_id(singleton)
+        recheck_rows.add(actual)
         if actual != suspect:
             removed.append({"id": suspect, "reason": "merged", "alias_of": actual})
             confirmed_removed.add(suspect)
             works[actual] = singleton
+            work_sources[actual] = requested_url
         elif singleton.get("is_retracted"):
             removed.append({"id": suspect, "reason": "retracted", "alias_of": None})
             confirmed_removed.add(suspect)
         else:
             works[actual] = singleton
+            work_sources[actual] = requested_url
             query_exit_candidates.add(suspect)
     # Existing singleton records leave the active query only after a successful query+ID check.
     for offset in range(0, len(query_exit_candidates), ID_BATCH):
@@ -778,6 +814,7 @@ def run_delta(
                 removed.append({"id": work_id, "reason": "query_exit", "alias_of": None})
                 confirmed_removed.add(work_id)
                 works.pop(work_id, None)
+    recheck_rows.intersection_update(works)
     current_hashes = {work_id: content_hash(work) for work_id, work in works.items()}
     for work_id in set(old_hashes) - set(current_hashes) - confirmed_removed:
         current_hashes[work_id] = old_hashes[work_id]
@@ -796,6 +833,93 @@ def run_delta(
         for work_id in set(current_dates) & set(old_state.get("updated_dates", {}))
         if current_dates[work_id] != old_state.get("updated_dates", {}).get(work_id)
     )
+    alias_targets = {
+        item["alias_of"]
+        for item in removed
+        if item.get("reason") == "merged" and item.get("alias_of")
+    }
+    # Only a real pre-fix revision needs healing; seed pages already match the seed hashes.
+    persist_rule = (
+        "heal-legacy" if prior is not None and "recheck_cursor" not in old_state else "changed"
+    )
+    persist_ids = set(added) | set(updated) | alias_targets
+    if persist_rule == "heal-legacy":
+        persist_ids.update(recheck_rows)
+    # A removed ID (for example an alias target that also left the query) is never persisted.
+    persist_ids -= confirmed_removed
+
+    # The date-window pages contain query results, while recheck and singleton calls
+    # can discover newer content or merge targets. Make the batch a complete source
+    # for every changed ID and, once, for all rows checked against legacy state.
+    occurrences: dict[str, list[tuple[int, int, dict[str, Any]]]] = {}
+    for page_index, page in enumerate(raw_pages):
+        for row_index, work in enumerate(page["works"]):
+            work_id = _work_id(work)
+            if work_id:
+                occurrences.setdefault(work_id, []).append((page_index, row_index, work))
+    replace_ids: set[str] = set()
+    for work_id in sorted(persist_ids):
+        work = works.get(work_id)
+        if work is None:
+            continue
+        found = occurrences.get(work_id, [])
+        if not found or any(existing != work for _, _, existing in found):
+            replace_ids.add(work_id)
+            if found:
+                # Cursor paging can repeat a work with differing payloads; keep the window
+                # page as its source when no recheck or singleton URL is recorded.
+                work_sources.setdefault(work_id, raw_pages[found[0][0]]["requested_url"])
+    if replace_ids:
+        for page in raw_pages:
+            page["works"] = [work for work in page["works"] if _work_id(work) not in replace_ids]
+
+    # Deduplicate window results and any already present changed rows. Keep the
+    # first occurrence unless the row was replaced above by the authoritative fetch.
+    seen_page_ids: set[str] = set()
+    for page in raw_pages:
+        unique_works = []
+        for work in page["works"]:
+            work_id = _work_id(work)
+            if work_id and work_id in seen_page_ids:
+                continue
+            if work_id:
+                seen_page_ids.add(work_id)
+            unique_works.append(work)
+        page["works"] = unique_works
+
+    synthetic_by_url: dict[str, list[dict[str, Any]]] = {}
+    page_ids = {_work_id(work) for page in raw_pages for work in page["works"] if _work_id(work)}
+    for work_id in sorted(persist_ids):
+        if work_id in page_ids:
+            continue
+        work = works.get(work_id)
+        if work is None:
+            continue
+        requested_url = work_sources.get(work_id)
+        if requested_url is None:
+            raise DeltaError(f"cannot persist changed work without a source URL: {work_id}")
+        synthetic_by_url.setdefault(requested_url, []).append(work)
+    synthetic_pages = []
+    for requested_url in sorted(synthetic_by_url):
+        rows = sorted(synthetic_by_url[requested_url], key=_work_id)
+        for offset in range(0, len(rows), 100):
+            synthetic_pages.append(
+                {
+                    "requested_url": requested_url,
+                    "works": rows[offset : offset + 100],
+                    "meta": {},
+                }
+            )
+    synthetic_pages.sort(key=lambda page: _work_id(page["works"][0]))
+    raw_pages.extend(synthetic_pages)
+    persisted_ids = {
+        _work_id(work) for page in raw_pages for work in page["works"] if _work_id(work)
+    }
+    missing_persisted = sorted(persist_ids - persisted_ids)
+    if missing_persisted:
+        raise DeltaError(
+            "changed works are missing from raw pages: " + ", ".join(missing_persisted)
+        )
     changes = {
         "schema": "global-changes.v1",
         "revision_id": "",
@@ -811,7 +935,12 @@ def run_delta(
     if isinstance(openalex, OpenAlexClient) and openalex.spent_credits > 0:
         actual_spent = openalex.spent_credits
     reported_spent = actual_spent if actual_spent is not None else spent
-    if not full_reason and not (added or updated or removed or updated_date_changes):
+    if (
+        not full_reason
+        and not (added or updated or removed or updated_date_changes)
+        and not (persist_rule == "heal-legacy" and recheck_rows)
+        and (checked == 0 or checked == len(prior_ids) or recheck_cursor == prior_cursor)
+    ):
         # A clean no-op closes its credit row but does not append duplicate raw pages or
         # create a new revision. CURRENT remains the verified revision already in place.
         own_row = next(row for row in reservations if row["run_id"] == run_id)
@@ -835,21 +964,28 @@ def run_delta(
             "revision_id": parent,
             "changes": no_change_document,
             "credits": int(reported_spent),
+            "recheck": recheck,
         }
-    batch_id = _batch_id(raw_pages, clock)
-    batch_key = f"{prefix}/batches/{batch_id}.tar.gz"
-    batch_clock = clock.replace(second=0, microsecond=0)
-    batch_tar = _page_tar(
-        batch_id, raw_pages, str(config["version"]), qhash, batch_clock.isoformat()
-    )
-    batch = upload_batch(r2, batch_key, batch_tar)
-    batch.update({"pages": len(raw_pages), "works": len(works)})
+    batches = []
+    if raw_pages:
+        batch_id = _batch_id(raw_pages, clock)
+        batch_key = f"{prefix}/batches/{batch_id}.tar.gz"
+        batch_clock = clock.replace(second=0, microsecond=0)
+        batch_tar = _page_tar(
+            batch_id, raw_pages, str(config["version"]), qhash, batch_clock.isoformat()
+        )
+        batch = upload_batch(r2, batch_key, batch_tar)
+        batch.update({"pages": len(raw_pages), "works": len(works)})
+        batches.append(batch)
     state = {
         "cursors": {},
         "sweep": {},
         "id_hashes": current_hashes,
         "updated_dates": current_dates,
         "updated_date_changes": updated_date_changes,
+        "recheck_cursor": recheck_cursor,
+        "recheck": recheck,
+        "persist_rule": persist_rule,
     }
     index = {
         "schema": "global-revision.v1",
@@ -859,7 +995,7 @@ def run_delta(
         "query_hash": qhash,
         "sealed_through": yesterday.isoformat(),
         "completed_cutoff": yesterday.isoformat(),
-        "batches": [batch],
+        "batches": batches,
         "credits": {"spent": int(reported_spent), "reserved": int(grant)},
         "state": state,
     }
@@ -877,6 +1013,7 @@ def run_delta(
         "revision_id": revision,
         "changes": changes,
         "credits": int(reported_spent),
+        "recheck": recheck,
     }
 
 
