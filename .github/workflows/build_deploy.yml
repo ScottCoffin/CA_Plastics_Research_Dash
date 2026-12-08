@@ -135,7 +135,9 @@ jobs:
                   canonical_path = f"{slug}/" if view == "index" else f"{slug}/{view}"
                   canonical = f'<link rel="canonical" href="https://plastiverse.live/{canonical_path}">'
                   assert canonical in html.read_text(encoding="utf-8"), (html, canonical)
-                  expected_urls.add(f"https://plastiverse.live/{canonical_path}")
+                  # Topics stays out of the sitemap until aggregate works carry topic tags.
+                  if view != "topics":
+                      expected_urls.add(f"https://plastiverse.live/{canonical_path}")
           ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
           sitemap = ET.parse("site/sitemap-pages.xml")
           actual_urls = {node.text for node in sitemap.findall(".//s:loc", ns)}
