@@ -251,11 +251,22 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
   let journalSequence = 0;
   const remember = (id, label) => { state.labels = {...state.labels, [id]: {...state.labels[id], ...label}}; };
 
+  // A pasted ID shows as the ID until OpenAlex returns its name.
+  function nameLater(kind, id) {
+    resolveNames(kind, [id]).then((resolved) => {
+      const name = resolved.get(id);
+      if (!name) return;
+      remember(id, {name});
+      render();
+    });
+  }
+
   function addFollowId(id, name = id) {
     const result = M.addFollow(state, $(`[data-follow-kind]`).value, id);
     // The model returns a copy of the state, so the picked name goes into the copy's labels.
     if (!result.message) remember(id, {name});
     apply({...result, state: {...result.state, labels: state.labels}}, "follow");
+    if (!result.message && name === id) nameLater($(`[data-follow-kind]`).value, id);
     if (!result.message) { $(`[data-follow-input]`).value = ""; searchEntitiesFor("follow"); }
   }
 
@@ -263,6 +274,7 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
     const result = M.addExclusion(state, id);
     if (!result.message) remember(id, {name, ...(citedness == null ? {} : {citedness})});
     apply({...result, state: {...result.state, labels: state.labels}}, "journal");
+    if (!result.message && name === id) nameLater("sources", id);
     if (!result.message) { $(`[data-journal-input]`).value = ""; searchEntitiesFor("journal"); }
   }
 
