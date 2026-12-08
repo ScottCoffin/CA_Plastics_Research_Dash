@@ -111,3 +111,8 @@ Owner requests (2026-12-08):
 - /updates: after a topic is shown, and while the choices match it, the button reads "Send a test message". The steps say to subscribe first and then send a test, because ntfy's docs do not promise that a new subscriber sees messages cached before it subscribed. An older Worker without `welcome` shows "Your phone topic is ready."
 - Checks: Worker vitest 438 passed; `tsc --noEmit` clean; `tests/framework_updates_channels_runtime.mjs` passed; focused pytest 129 passed; doc links OK. Codex Sol pre-deploy review: no blockers; two minor findings (ambiguous quota release retry, "was sent" wording) fixed by the lead.
 - Not yet live: the Worker part needs owner redeploy H83.
+
+## After H83 (owner redeploy, 2026-12-08)
+
+- Owner: phone topic and test message work on the redeployed Worker.
+- Owner's repeat sign-up sent no mail. D1 (counts only, 23:36 UTC): today's address window count 5 against `ADDRESS_PER_DAY = 2`; no new token and no new mail quota. The limit dropped it, as designed. Retry after the 00:00 UTC reset is pending.
