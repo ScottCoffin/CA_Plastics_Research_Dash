@@ -333,6 +333,17 @@ const ACCEPTED = { ok: true, status: "check_inbox" } as const;
 const SIGNUPS_PAUSED = { ok: false, error: "signups_paused" } as const;
 const OCCUPIES_SPOT = "state = 'active' OR (state = 'pending' AND created_at > ?1)";
 
+async function issueManageToken(db: D1Database, emailHash: string, issuedAt: number): Promise<TransactionalToken | null> {
+  const token = randomToken(32);
+  const tokenHash = await sha256Hex(token);
+  const subscriberId = await db.prepare(
+    "INSERT INTO alert_tokens (token_hash, subscriber_id, purpose, created_at, expires_at) " +
+      "SELECT ?1, id, 'manage', ?2, ?3 FROM alert_subscribers WHERE email_hash = ?4 AND state = 'active' " +
+      `AND NOT ${suppressed("?4", "?2")} RETURNING subscriber_id`,
+  ).bind(tokenHash, issuedAt, issuedAt + MANAGE_TTL_MS, emailHash).first<string>("subscriber_id");
+  return subscriberId === null ? null : { token, tokenHash, subscriberId };
+}
+
 export function handleAlertsStatus(env: Env): Response {
   const open = env.ALERTS_DB !== undefined && alertsAreOpen(env);
   // Capacity is private. Exposing the last slot would reveal whether a specific signup used it.
@@ -390,7 +401,18 @@ export async function handleSubscribe(request: Request, env: Env, db: D1Database
       if (pilot && !(await isPilotReader(env, email))) return;
       const clock = ctx.clock ?? Date.now;
       const issued = await reserveSignup(env, db, clock(), emailHash, email, parsed.prefs);
-      if (!issued) return;
+      if (!issued) {
+        const manage = await issueManageToken(db, emailHash, clock());
+        if (!manage) return;
+        const link = `${env.SITE_ORIGIN}/updates/manage#token=${manage.token}`;
+        const subject = "You're already subscribed to Plastiverse research updates";
+        const text = `This address already gets weekly research updates from Plastiverse Live. Your choices were not changed.\n\nTo see or change your choices, or to stop updates, use this link within 1 hour:\n\n${link}\n\nIf you did not ask for this, ignore this message. Nothing changes unless you use the link.`;
+        await sendTransactional(env, db, clock, "recovery", manage, {
+          to: email, subject, text,
+          html: transactionalMailHtml({ text, heading: "You're already subscribed", preheader: subject, buttonLabel: "Manage updates", mainUrl: link }),
+        });
+        return;
+      }
       const link = `${env.SITE_ORIGIN}/updates/confirm#token=${issued.token}`;
       const subject = "Confirm your Plastiverse research updates";
       const text =
@@ -466,20 +488,14 @@ export async function handleRecover(request: Request, env: Env, db: D1Database, 
       const emailHash = await keyedHash(key, "alerts-email", email);
       if (await bump(db, `addr:${emailHash}`, DAY_MS, ctx.now) > ADDRESS_PER_DAY) return;
       // Existing readers can recover even when enrollment is restricted.
-      const token = randomToken(32);
-      const tokenHash = await sha256Hex(token);
       const clock = ctx.clock ?? Date.now;
       const issuedAt = clock();
-      const subscriberId = await db.prepare(
-        "INSERT INTO alert_tokens (token_hash, subscriber_id, purpose, created_at, expires_at) " +
-          "SELECT ?1, id, 'manage', ?2, ?3 FROM alert_subscribers WHERE email_hash = ?4 AND state = 'active' " +
-          `AND NOT ${suppressed("?4", "?2")} RETURNING subscriber_id`,
-      ).bind(tokenHash, issuedAt, issuedAt + MANAGE_TTL_MS, emailHash).first<string>("subscriber_id");
-      if (subscriberId === null) return;
-      const link = `${env.SITE_ORIGIN}/updates/manage#token=${token}`;
+      const issued = await issueManageToken(db, emailHash, issuedAt);
+      if (!issued) return;
+      const link = `${env.SITE_ORIGIN}/updates/manage#token=${issued.token}`;
       const subject = "Manage your Plastiverse research updates";
       const text = `Manage your Plastiverse research updates (valid 1 hour):\n\n${link}\n\nIf you did not ask for this, ignore this message.`;
-      await sendTransactional(env, db, clock, "recovery", { token, tokenHash, subscriberId }, {
+      await sendTransactional(env, db, clock, "recovery", issued, {
         to: email, subject, text,
         html: transactionalMailHtml({ text, heading: "Manage your updates", preheader: subject, buttonLabel: "Manage updates", mainUrl: link }),
       });

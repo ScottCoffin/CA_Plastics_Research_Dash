@@ -78,7 +78,7 @@ export async function runAlertsPurge(db: D1Database, now: number): Promise<Alert
     db.prepare("DELETE FROM alert_rate_windows WHERE expires_at < ?1").bind(counterCutoff),
     db
       .prepare(
-        "DELETE FROM alert_quota WHERE (kind IN ('mail_day', 'send_day', 'provider_day') AND updated_at < ?1) OR (kind IN ('mail_month', 'send_month', 'provider_month') AND updated_at < ?2)",
+        "DELETE FROM alert_quota WHERE (kind IN ('mail_day', 'send_day', 'provider_day', 'ntfy_day', 'ntfy_welcome_day') AND updated_at < ?1) OR (kind IN ('mail_month', 'send_month', 'provider_month') AND updated_at < ?2)",
       )
       .bind(counterCutoff, monthlyCutoff),
     db.prepare("DELETE FROM alert_webhook_counts WHERE day < ?1")

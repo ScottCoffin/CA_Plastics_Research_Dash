@@ -356,3 +356,4 @@
 | 2026-12-08 | GLOBAL-CLOUD-REFRESH California phase + handoff | Delta/replay dry runs rebuild California (Luna); handoff and resume prompt for a new session. |
 | 2026-12-08 | UPD-PICKERS, ABOUT-FLOW-GLOBAL, UPD-HUB S1/S2 | Name pickers + citedness explainer; global flow on /about; one /updates page with feed/phone section (open-soon fallback); Worker Atom/ntfy built and Sol-reviewed, owner deploy H81 |
 | 2026-12-08 | UPD-HUB after H81 | Live channels checked; Worldwide cap fix (owner redeploy H82); sign-up Send fix live after owner report |
+| 2026-12-08 | UPD-RESUB-NTFY-WELCOME | Already-subscribed manage-link email and ntfy welcome/test push built and Sol-reviewed; owner redeploy H83; delta dry run 48152192746 still running past 120 min at 22:57 UTC |

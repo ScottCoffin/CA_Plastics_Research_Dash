@@ -18,6 +18,12 @@ Last updated: 2026-12-08.
 
 ## Do now
 
+### H83. Redeploy the updates Worker for the phone test message and the "already subscribed" email (3 minutes)
+Both fixes you asked for on 2026-12-08 are committed and Sol-reviewed (no blockers). No database change. From the repository folder: `git pull`, then `cd worker && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy`. Then:
+1. Phone: on https://plastiverse.live/updates pick your choices and press **Get my phone topic**. Subscribe to the topic in the ntfy app, then press **Send a test message** (wait a minute between presses). A message "Plastiverse Live: phone alerts are set up" should arrive. Tell the agent the topic, and whether the same topic came back on the second press.
+2. Email: sign up again with your already-subscribed address. Within a minute you should get "You're already subscribed to Plastiverse research updates" with a Manage button (works for 1 hour). Each address gets 2 sign-up tries a day, so this may not arrive until tomorrow if you already tried twice today.
+Tell the agent "H83 done" and what arrived.
+
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).

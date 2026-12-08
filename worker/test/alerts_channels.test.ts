@@ -1,7 +1,7 @@
 import { env } from "cloudflare:test";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { handle } from "../src/index";
-import { canonicalChannelQuery, CHANNEL_CANDIDATE_CAP, handleAtom, purgeExpiredNtfy, runNtfyPublish } from "../src/alerts_channels";
+import { canonicalChannelQuery, CHANNEL_CANDIDATE_CAP, handleAtom, handleNtfyRegister, purgeExpiredNtfy, runNtfyPublish } from "../src/alerts_channels";
 import { countD1, type D1Counts } from "./d1_counter";
 import { clearAlerts, publishWeek, work, DAY } from "./alerts_fixtures";
 
@@ -37,6 +37,13 @@ async function ntfyRegister(q = canonical, token = "ok") {
     method: "POST", headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.7" },
     body: JSON.stringify({ query: q, turnstileToken: token }),
   }), withVars(), now);
+}
+
+async function ntfyRegisterWithFetcher(at: number, fetcher: typeof fetch, overrides: Record<string, unknown> = {}) {
+  return handleNtfyRegister(new Request("https://api.plastiverse.live/alerts/ntfy/register", {
+    method: "POST", headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.7" },
+    body: JSON.stringify({ query: canonical, turnstileToken: "ok" }),
+  }), withVars(overrides) as never, at, fetcher);
 }
 
 describe("filtered public channels", () => {
@@ -143,6 +150,61 @@ describe("filtered public channels", () => {
       expect((await handle(new Request("https://api.plastiverse.live/alerts/ntfy/register", { method: "POST", headers: { "Content-Type": "application/json", "CF-Connecting-IP": "203.0.113.7" }, body: JSON.stringify({ query: another.toString(), turnstileToken: "ok" }) }), withVars({ ALERTS_NTFY_MAX: "1" }), now)).status).toBe(503);
       for (let i = 0; i < 2; i++) expect((await ntfyRegister()).status).toBe(200);
       expect((await ntfyRegister()).status).toBe(429);
+    } finally { globalThis.fetch = original; }
+  });
+
+  it("sends one welcome per rule in each one-minute window", async () => {
+    const original = globalThis.fetch;
+    globalThis.fetch = vi.fn(async () => Response.json({ success: true, hostname: "plastiverse.live", action: "alerts_ntfy" }));
+    const fetcher = vi.fn(async (_input: RequestInfo | URL, _init?: RequestInit) => new Response("ok"));
+    try {
+      const first = await ntfyRegisterWithFetcher(now, fetcher);
+      const firstBody = await first.json<{ topic: string; subscribe_url: string; expires_at: number; welcome: string }>();
+      expect(first.status).toBe(200);
+      expect(firstBody).toMatchObject({ subscribe_url: `https://ntfy.sh/${firstBody.topic}`, expires_at: now + 365 * DAY, welcome: "sent" });
+      expect(fetcher).toHaveBeenCalledTimes(1);
+      const [url, init] = fetcher.mock.calls[0];
+      expect(url).toBe(`https://ntfy.sh/${firstBody.topic}`);
+      expect(init?.headers).toMatchObject({
+        Title: "Plastiverse Live: phone alerts are set up",
+        Tags: "white_check_mark",
+        Click: "https://plastiverse.live/updates",
+        "Content-Type": "text/plain; charset=utf-8",
+      });
+      expect(init?.signal).toBeInstanceOf(AbortSignal);
+      expect(init?.body).toContain("This topic works");
+      expect(init?.body).toContain("2027-12-08");
+
+      const second = await ntfyRegisterWithFetcher(now + 30_000, fetcher);
+      expect(second.status).toBe(200);
+      expect(await second.json()).toMatchObject({ topic: firstBody.topic, welcome: "throttled" });
+      expect(fetcher).toHaveBeenCalledTimes(1);
+
+      const nextWindow = await ntfyRegisterWithFetcher(now + 60_000, fetcher);
+      expect(nextWindow.status).toBe(200);
+      expect(await nextWindow.json()).toMatchObject({ topic: firstBody.topic, welcome: "sent" });
+      expect(fetcher).toHaveBeenCalledTimes(2);
+    } finally { globalThis.fetch = original; }
+  });
+
+  it("releases welcome quota when ntfy fails and reports an exhausted quota", async () => {
+    const original = globalThis.fetch;
+    globalThis.fetch = vi.fn(async () => Response.json({ success: true, hostname: "plastiverse.live", action: "alerts_ntfy" }));
+    try {
+      const failedFetcher = vi.fn(async () => new Response("no", { status: 500 }));
+      const failed = await ntfyRegisterWithFetcher(now, failedFetcher);
+      expect(failed.status).toBe(200);
+      const failedBody = await failed.json<{ topic: string; welcome: string }>();
+      expect(failedBody).toMatchObject({ welcome: "failed" });
+      expect(failedBody.topic).toMatch(/^pv-[a-z2-7]{24}$/);
+      expect(await env.ALERTS_DB.prepare("SELECT used FROM alert_quota WHERE kind='ntfy_welcome_day' AND period=?1").bind(Math.floor(now / DAY)).first<{ used: number }>()).toMatchObject({ used: 0 });
+
+      await env.ALERTS_DB.prepare("INSERT INTO alert_quota(kind,period,used,updated_at) VALUES('ntfy_welcome_day',?1,1,?2) ON CONFLICT(kind,period) DO UPDATE SET used=1,updated_at=excluded.updated_at").bind(Math.floor(now / DAY), now).run();
+      const blockedFetcher = vi.fn(async () => new Response("unexpected"));
+      const quota = await ntfyRegisterWithFetcher(now + 60_000, blockedFetcher, { ALERTS_NTFY_DAILY: "1" });
+      expect(quota.status).toBe(200);
+      expect(await quota.json()).toMatchObject({ topic: failedBody.topic, welcome: "quota" });
+      expect(blockedFetcher).not.toHaveBeenCalled();
     } finally { globalThis.fetch = original; }
   });
 

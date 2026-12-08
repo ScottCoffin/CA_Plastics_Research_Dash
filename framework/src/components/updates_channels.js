@@ -140,7 +140,8 @@ export async function mountChannels(host, {getState = () => null, apiBase = API_
       <h3>Phone alerts (ntfy)</h3>
       <ol class="upd-channel-steps"><li>Install the free <a href="https://ntfy.sh" target="_blank" rel="noopener noreferrer">ntfy app</a>.</li>
         <li>Press <strong>Get my phone topic</strong> below.</li>
-        <li>Copy the topic or open it in ntfy.</li></ol>
+        <li>Subscribe to the topic in ntfy (copy it, or Open in ntfy).</li>
+        <li>Press <strong>Send a test message</strong> and check that it arrives in ntfy.</li></ol>
       <div class="upd-turnstile" data-channel-turnstile></div>
       <button class="upd-btn primary" type="button" data-register disabled>Get my phone topic</button>
       <div class="upd-topic-result" data-topic-result hidden><code data-topic></code><button class="upd-btn" type="button" data-copy-topic>Copy topic</button><a data-open-topic target="_blank" rel="noopener noreferrer">Open in ntfy</a></div>
@@ -178,8 +179,11 @@ export async function mountChannels(host, {getState = () => null, apiBase = API_
   let token = "";
   let widgetId = null;
   let registering = false;
+  let topicQuery = "";
+  const topicReady = () => Boolean(topicQuery) && topicQuery === canonicalQuery(state());
   const updateRegisterButton = () => {
     button.disabled = !token || !canonicalQuery(state()) || registering;
+    button.textContent = topicReady() ? "Send a test message" : "Get my phone topic";
   };
   const appRoot = document.querySelector("#updates-app");
   if (appRoot) {
@@ -203,7 +207,7 @@ export async function mountChannels(host, {getState = () => null, apiBase = API_
     if (!query || !token || registering) return;
     registering = true;
     updateRegisterButton();
-    phoneStatus.textContent = "Getting your phone topic.";
+    phoneStatus.textContent = topicReady() ? "Sending a test message." : "Getting your phone topic.";
     resultBox.hidden = true;
     try {
       const response = await fetch(`${String(apiBase).replace(/\/$/, "")}/alerts/ntfy/register`, {
@@ -219,7 +223,14 @@ export async function mountChannels(host, {getState = () => null, apiBase = API_
         const link = content.querySelector("[data-open-topic]");
         link.href = `https://ntfy.sh/${encodeURIComponent(data.topic)}`;
         resultBox.hidden = false;
-        phoneStatus.textContent = "Your phone topic is ready.";
+        topicQuery = query;
+        phoneStatus.textContent = data.welcome === "sent"
+          ? "Your phone topic is ready, and we sent it a test message. Subscribe to it in ntfy. If the message does not show up there, press Send a test message."
+          : data.welcome === "throttled"
+            ? "A test message was requested less than a minute ago. Wait a minute, then try again."
+            : data.welcome === undefined
+              ? "Your phone topic is ready."
+              : "Your phone topic is ready. We could not send a test message right now; the Monday alert will still come.";
         content.querySelector("[data-copy-topic]").onclick = copyAddress(resultBox, data.topic, phoneStatus, "Copied.");
       }
     } catch {

@@ -84,8 +84,14 @@ it.each(cases)("$route gives equal answers and D1 work for every address ($mode,
   expect(logs[0]).toHaveLength(1);
   for (const sequence of logs) expect(sequence).toEqual(logs[0]);
   const sent = await env.DB.prepare("SELECT to_address FROM outbox ORDER BY id").all<{ to_address: string }>();
-  const eligible = route === "subscribe" ? ["new", "pending", "withdrawn"] : ["active", "outsider"];
-  expect(sent.results.map((mail) => mail.to_address)).toEqual((budget === "room" || (route === "recover" && budget === "at cap")) ? eligible.map(address) : []);
+  // Subscribing an active address sends a manage link on the recovery budget, like /recover.
+  const readers = mode === "true" ? ["active", "outsider"] : ["active"];
+  const order = (list: string[]) => states.filter((state) => list.includes(state));
+  const expected = route === "recover"
+    ? (budget === "room" || budget === "at cap" ? ["active", "outsider"] : [])
+    : budget === "room" ? order(["new", "pending", "withdrawn", ...readers])
+      : budget === "at cap" ? readers : [];
+  expect(sent.results.map((mail) => mail.to_address)).toEqual(expected.map(address));
 });
 
 it.each([

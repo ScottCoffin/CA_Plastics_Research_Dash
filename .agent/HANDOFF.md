@@ -6,10 +6,11 @@
   - a feed URL (301 to canonical, 200 Atom, cache hit, attribution);
   - one ntfy registration (same topic twice);
   - the Monday publish in the Worker logs.
-- GLOBAL-CLOUD-REFRESH slice 2 follow-up: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC (OpenAlex had 3,074 credits left). Read its result: checks including California, time against <=120 min. Then an identical replay (0 region PUTs) and cold recovery, recorded in `docs/GLOBAL_CLOUD_REFRESH_S2_VERIFICATION.md`.
+- GLOBAL-CLOUD-REFRESH slice 2 follow-up: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC and was still in progress at 22:57 UTC (already past the 120 min target; record that) (OpenAlex had 3,074 credits left). Read its result: checks including California, time against <=120 min. Then an identical replay (0 region PUTs) and cold recovery, recorded in `docs/GLOBAL_CLOUD_REFRESH_S2_VERIFICATION.md`.
 
 ## Done
 
+- UPD-RESUB-NTFY-WELCOME (owner request, in code; Worker live after H83): already-subscribed manage-link email; ntfy welcome/test push with a "Send a test message" button. Sol: no blockers. Evidence in `docs/UPD_HUB_VERIFICATION.md`.
 - UPD-PICKERS: `/updates` finds authors, institutions and journals by name (anonymous OpenAlex autocomplete in the browser, 0 credits). The citedness explainer plus reference table (OpenAlex values from 2026-12-08) is in place, along with the privacy line.
 - ABOUT-FLOW-GLOBAL: `site/data/global/flow.json` (`scripts/build_global_flow.py --check`, local data) renders on `/about`.
 - UPD-HUB S2 (front end):
@@ -28,7 +29,7 @@
 
 ## Next task
 
-1. On "H81 done": flip the flag in `wrangler.toml`, live-verify the channels, and close UPD-HUB.
+1. On "H83 done": confirm the test push and the already-subscribed mail, then the first Monday push; close UPD-HUB.
 2. GLOBAL-CLOUD-REFRESH delta, replay and cold recovery, then slice 3. Add `build_global_flow.py` to the refresh so `/about` stays current.
 3. EM-SCOPE-AGG-FIELDS (Codex Sol contract first), then REGION-CAREER batch 3.
 
@@ -40,4 +41,4 @@
 
 ## Needs owner input
 
-- H81 (new), then H78 step 3c, H39, H28, H42, optional H58.
+- H83 (Worker redeploy, then phone test message and already-subscribed email), then H78 step 3c, H39, H28, H42, optional H58.

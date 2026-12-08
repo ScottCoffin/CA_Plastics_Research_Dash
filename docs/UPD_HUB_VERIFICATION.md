@@ -103,3 +103,11 @@ Owner requests (2026-12-08):
   - The address window shows 3 attempts against `ADDRESS_PER_DAY = 2`.
   - No suppressions; the mail budget did not move.
 - Still open: one owner phone-topic test (Turnstile blocks automation).
+
+## Welcome push and already-subscribed email (2026-12-08, owner request)
+
+- `/alerts/subscribe` for an active, unsuppressed address now issues a 1-hour manage token (shared `issueManageToken`, same SQL as `/alerts/recover`) and sends "You're already subscribed" on the recovery mail budget. The HTTP reply stays `{ok:true,status:"check_inbox"}` for every address; `alerts_harden` now expects the active address (and, outside pilot mode, the non-allowlisted active address) to receive mail, including at the reader cap.
+- `/alerts/ntfy/register` sends a push to the topic after registration: per-rule 60 s window in `alert_rate_windows`, atomic daily reservation `alert_quota` kind `ntfy_welcome_day` (cap `ALERTS_NTFY_DAILY`), 5 s timeout, release once on failure. Response adds `welcome` (`sent`, `throttled`, `quota`, `failed`); registration never fails on a failed push. Purge now also drops `ntfy_day` and `ntfy_welcome_day` rows.
+- /updates: after a topic is shown, and while the choices match it, the button reads "Send a test message". The steps say to subscribe first and then send a test, because ntfy's docs do not promise that a new subscriber sees messages cached before it subscribed. An older Worker without `welcome` shows "Your phone topic is ready."
+- Checks: Worker vitest 438 passed; `tsc --noEmit` clean; `tests/framework_updates_channels_runtime.mjs` passed; focused pytest 129 passed; doc links OK. Codex Sol pre-deploy review: no blockers; two minor findings (ambiguous quota release retry, "was sent" wording) fixed by the lead.
+- Not yet live: the Worker part needs owner redeploy H83.

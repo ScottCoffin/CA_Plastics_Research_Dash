@@ -216,17 +216,46 @@ describe("alerts: opt-in flow", () => {
 });
 
 describe("alerts: duplicates and races", () => {
-  it("gives the same response for an active address, sends no mail and keeps its choices", async () => {
+  it("emails active readers a working manage link without changing their choices and preserves the generic response", async () => {
     const email = "active@example.org";
     await activate(email);
-    const mails = await mailCount();
-    const before = await count("alert_rule_places");
-    const res = await subscribe(email, { rules: [{ topics: "all", places: ["world"] }, RULE] });
-    expect(await res.json()).toEqual({ ok: true, status: "check_inbox" });
-    expect(await mailCount()).toBe(mails);
-    expect(await count("alert_subscribers")).toBe(1);
-    expect(await count("alert_rule_places")).toBe(before);
-    expect(await count("alert_rules")).toBe(1);
+    // Activation used the first address attempt; make the three duplicate attempts easy to observe.
+    await env.ALERTS_DB.prepare("DELETE FROM alert_rate_windows WHERE bucket = ?1").bind(
+      `addr:${await emailHash(email)}:${Math.floor(Date.now() / 86400000)}`,
+    ).run();
+    const activeId = (await env.ALERTS_DB.prepare("SELECT id FROM alert_subscribers WHERE email_hash = ?1")
+      .bind(await emailHash(email)).first<{ id: string }>())!.id;
+    const prefsBefore = {
+      rules: (await env.ALERTS_DB.prepare("SELECT position, all_topics FROM alert_rules WHERE subscriber_id = ?1 ORDER BY position").bind(activeId).all()).results,
+      topics: (await env.ALERTS_DB.prepare("SELECT t.topic_id FROM alert_rule_topics t JOIN alert_rules r ON r.id = t.rule_id WHERE r.subscriber_id = ?1 ORDER BY t.topic_id").bind(activeId).all()).results,
+      places: (await env.ALERTS_DB.prepare("SELECT p.place_key FROM alert_rule_places p JOIN alert_rules r ON r.id = p.rule_id WHERE r.subscriber_id = ?1 ORDER BY p.place_key").bind(activeId).all()).results,
+    };
+    const first = await subscribe(email, { rules: [{ topics: "all", places: ["world"] }, RULE] }, "203.0.113.21");
+    const unknown = await subscribe("unknown@example.org", {}, "203.0.113.22");
+    expect(first.status).toBe(unknown.status);
+    expect(await first.text()).toBe(await unknown.text());
+    expect(await mailCount()).toBe(3); // activation, active-address notice, unknown-address confirmation
+    const mailed = await env.DB.prepare("SELECT subject FROM outbox WHERE to_address = ?1 ORDER BY id DESC LIMIT 1")
+      .bind(email).first<string>("subject");
+    expect(mailed).toBe("You're already subscribed to Plastiverse research updates");
+    const token = (await mailedToken(email))!;
+    const settings = await post("/alerts/settings/preview", { token });
+    expect(settings.status).toBe(200);
+    expect((await settings.json<{ preferences: { rules: unknown[] } }>()).preferences.rules).toHaveLength(1);
+    expect({
+      rules: (await env.ALERTS_DB.prepare("SELECT position, all_topics FROM alert_rules WHERE subscriber_id = ?1 ORDER BY position").bind(activeId).all()).results,
+      topics: (await env.ALERTS_DB.prepare("SELECT t.topic_id FROM alert_rule_topics t JOIN alert_rules r ON r.id = t.rule_id WHERE r.subscriber_id = ?1 ORDER BY t.topic_id").bind(activeId).all()).results,
+      places: (await env.ALERTS_DB.prepare("SELECT p.place_key FROM alert_rule_places p JOIN alert_rules r ON r.id = p.rule_id WHERE r.subscriber_id = ?1 ORDER BY p.place_key").bind(activeId).all()).results,
+    }).toEqual(prefsBefore);
+    expect(await count("alert_subscribers")).toBe(2);
+    expect(await count("alert_rules")).toBe(2);
+
+    const second = await subscribe(email, {}, "203.0.113.23");
+    expect(second.status).toBe(200);
+    expect(await mailCount()).toBe(4);
+    const third = await subscribe(email, {}, "203.0.113.24");
+    expect(third.status).toBe(200);
+    expect(await mailCount()).toBe(4);
   });
 
   it("resends a link for a pending address without a second subscriber", async () => {
@@ -421,6 +450,19 @@ describe("alerts: quota, rate limits and suppression", () => {
     const rec = await post("/alerts/recover", { email, turnstileToken: "recover-token" }, "198.51.100.7");
     expect(rec.status).toBe(200);
     expect(await mailCount()).toBe(0);
+  });
+
+  it("sends no duplicate-subscription mail to a suppressed active address", async () => {
+    const email = "suppressed-active@example.org";
+    await activate(email);
+    await env.ALERTS_DB.prepare(
+      "INSERT INTO alert_suppressions (address_hash, reason, created_at, expires_at) VALUES (?1, 'hard_bounce', ?2, ?3)",
+    ).bind(await emailHash(email), Date.now(), Date.now() + 86400000).run();
+    const before = await mailCount();
+    const res = await subscribe(email, {}, "192.0.2.8");
+    expect(res.status).toBe(200);
+    expect(await mailCount()).toBe(before);
+    expect(await count("alert_subscribers")).toBe(1);
   });
 });
 

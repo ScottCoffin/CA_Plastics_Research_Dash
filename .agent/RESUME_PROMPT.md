@@ -5,7 +5,7 @@ You are the lead for Plastiverse Live in `C:\Users\scoff\CA_Plastics_Research_Da
 - Run `git status --short | grep -v site/data/ | head -40` and `git log --oneline -5`.
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - Check `git diff HEAD -- .agent/QUESTIONS.md`.
-- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: the phone-topic test (owner presses "Get my phone topic" on /updates twice and reports the topic), H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
+- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H83 (redeploy the Worker, then test the phone "Send a test message" and the already-subscribed email), H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
 
 ## Routing
 
@@ -25,9 +25,10 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
 - UPD-HUB:
   - Front end is live: one site-wide `/updates` page, and California About only points there. The feed and phone section is live.
   - Worker `/alerts/atom`, `/alerts/ntfy/register`, the Monday publisher and D1 0006 are live since H81 (2026-12-08). Fix f96237b16 (topic prefilter, cap 1,000, one-week default) is live since H82; Worldwide feeds return 200 and /updates shows the feed and phone cards.
-  - Sign-up Send fix d423be8b9 is live. The owner is an active, confirmed pilot subscriber (a repeat sign-up of an active address sends nothing by design).
+  - Sign-up Send fix d423be8b9 is live. The owner is an active, confirmed pilot subscriber.
+  - UPD-RESUB-NTFY-WELCOME is committed and Sol-reviewed, but its Worker part waits for owner redeploy H83. A repeat sign-up of an active address will then email a 1-hour manage link. Phone registration will push a welcome or test message, and the /updates button will become "Send a test message". The front-end copy is already live; it falls back to "Your phone topic is ready." on the old Worker.
   - Evidence: `docs/UPD_HUB_VERIFICATION.md`.
-- GLOBAL-CLOUD-REFRESH: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC. Read its result first.
+- GLOBAL-CLOUD-REFRESH: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC and was still running at 22:57 UTC, past the 120 min target. Read its result first and record the overrun.
 - EM-SCOPE-3 complete. REGION-CAREER batches 1-2 live (162 of 208 regions). About 6,926 OpenAlex credits spent on 2026-12-08.
 - Alerts: `UPDATES_OPEN = false`, `ALERTS_OPEN = "pilot"`, `ALERTS_CHANNELS_OPEN = "true"` (committed and live).
 
@@ -44,8 +45,7 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
 
 ## Owner-triggered side tasks
 
-- On the owner's phone-topic report: confirm the same topic came back twice and that a Monday push arrives (cron `41 * * * 1`). Then close UPD-HUB.
-- Optional UX follow-up (offered to the owner, not started): email an already-active address a "you are already subscribed" note with a manage link instead of nothing.
+- On "H83 done": live-check that `/alerts/ntfy/register` returns `welcome`, that the same topic came back twice, and that the already-subscribed mail arrived (D1 counts only; never print addresses). Then confirm the Monday push arrives (cron `41 * * * 1`) and close UPD-HUB. Run a Haiku Playwright smoke of the /updates phone card.
 - On "test send OK", record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
 - On "open updates", set the approved Worker and site flags, deploy, verify live, and prepare the Buttondown note for the owner to send.
 - After any front-end deploy, run a live Playwright smoke (Haiku). Mocked tests missed four live bugs this session.

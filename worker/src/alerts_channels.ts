@@ -9,6 +9,8 @@ const HOUR = 3_600_000;
 export const CHANNEL_CANDIDATE_CAP = 1000;
 // One week by default keeps the worst case near 1,000 candidates on the free CPU budget; weeks=2..4 is explicit.
 export const DEFAULT_WEEKS = 1;
+// One welcome or test push per phone topic per minute; registration itself is also capped per IP.
+export const WELCOME_WINDOW = 60_000;
 type ChannelEnv = Env & {
   ALERTS_CHANNELS_OPEN?: string;
   ALERTS_NTFY_KEY?: string;
@@ -153,7 +155,7 @@ function truncateUtf8(value: string, maxBytes: number): string {
   return out;
 }
 
-export async function handleNtfyRegister(request: Request, env: ChannelEnv, now: number): Promise<Response> {
+export async function handleNtfyRegister(request: Request, env: ChannelEnv, now: number, fetcher: typeof fetch = fetch): Promise<Response> {
   if (!channelOpen(env)) return error("channels_closed", 503);
   const db = env.ALERTS_DB!;
   let body: Record<string, unknown>;
@@ -182,7 +184,52 @@ export async function handleNtfyRegister(request: Request, env: ChannelEnv, now:
   const result = inserted ?? await db.prepare("SELECT topic FROM alert_ntfy_topics WHERE rule_hash=?1").bind(ruleHash).first<{ topic: string }>();
   if (!result) return error("ntfy_full", 503);
   const topic = result.topic;
-  return Response.json({ topic, subscribe_url: `https://ntfy.sh/${topic}`, expires_at: expires }, { headers: CHANNEL_HEADERS });
+  let welcome: "sent" | "throttled" | "quota" | "failed" = "failed";
+  const welcomeDay = Math.floor(now / DAY);
+  let welcomeReserved = false;
+  try {
+    const welcomeWindow = Math.floor(now / WELCOME_WINDOW);
+    const welcomeHit = await db.prepare("INSERT INTO alert_rate_windows (bucket,count,expires_at) VALUES (?1,1,?2) ON CONFLICT(bucket) DO UPDATE SET count=count+1 RETURNING count")
+      .bind(`ntfy-welcome:${ruleHash}:${welcomeWindow}`, (welcomeWindow + 1) * WELCOME_WINDOW).first<{ count: number }>();
+    if (!welcomeHit) throw new Error("welcome_throttle_failed");
+    if (welcomeHit.count !== 1) welcome = "throttled";
+    else {
+      const configuredDailyCap = Number(env.ALERTS_NTFY_DAILY ?? "100");
+      const dailyCap = Number.isFinite(configuredDailyCap) ? configuredDailyCap : 100;
+      const reservation = await db.prepare("INSERT INTO alert_quota(kind,period,used,updated_at) SELECT 'ntfy_welcome_day',?1,1,?2 WHERE ?3 > 0 ON CONFLICT(kind,period) DO UPDATE SET used=used+1,updated_at=excluded.updated_at WHERE alert_quota.used < ?3 RETURNING used")
+        .bind(welcomeDay, now, dailyCap).first<{ used: number }>();
+      if (!reservation) welcome = "quota";
+      else {
+        welcomeReserved = true;
+        const expiresDate = new Date(expires).toISOString().slice(0, 10);
+        const text = `This topic works. Each Monday you will get one alert listing new papers that match your choices, only when there are matches. This topic stops on ${expiresDate} unless you get your topic again at plastiverse.live/updates.`;
+        const response = await fetcher(`https://ntfy.sh/${topic}`, {
+          method: "POST",
+          headers: {
+            Title: "Plastiverse Live: phone alerts are set up",
+            Tags: "white_check_mark",
+            Click: "https://plastiverse.live/updates",
+            "Content-Type": "text/plain; charset=utf-8",
+          },
+          body: text,
+          signal: AbortSignal.timeout(5000),
+        });
+        if (response.ok) welcome = "sent";
+        else {
+          // Clear the flag first so an ambiguous release failure is never retried (no undercount).
+          welcomeReserved = false;
+          await db.prepare("UPDATE alert_quota SET used=MAX(used-1,0),updated_at=?2 WHERE kind='ntfy_welcome_day' AND period=?1").bind(welcomeDay, now).run();
+          welcome = "failed";
+        }
+      }
+    }
+  } catch {
+    if (welcomeReserved) {
+      try { await db.prepare("UPDATE alert_quota SET used=MAX(used-1,0),updated_at=?2 WHERE kind='ntfy_welcome_day' AND period=?1").bind(welcomeDay, now).run(); } catch { /* Keep registration successful if quota cleanup also fails. */ }
+    }
+    welcome = "failed";
+  }
+  return Response.json({ topic, subscribe_url: `https://ntfy.sh/${topic}`, expires_at: expires, welcome }, { headers: CHANNEL_HEADERS });
 }
 
 function preferencesFromCanonical(canonical: string): Preferences | null {
