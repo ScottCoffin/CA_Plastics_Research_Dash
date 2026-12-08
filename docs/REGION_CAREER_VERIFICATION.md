@@ -1,0 +1,39 @@
+# REGION-CAREER verification
+
+Career start years for non-California regions come from
+`scripts/fetch_region_author_metrics.py --career` (one OpenAlex `group_by=publication_year`
+request per author, 1 credit each, 180-day refresh) into the ignored cache
+`data/interim/region_author_metrics.json`, then `scripts/build_region_batch.py` rebuilds the
+regions. Pages-tier regions commit `site/data/<slug>/`; R2-tier regions publish with
+`scripts/publish_region_r2.py --region <slug> --apply`.
+
+## Norway (2026-12-02)
+
+Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at the time.
+
+## Kenya and Costa Rica (fetched 2026-12-07, released 2026-12-08)
+
+- Fetch: 107 credits for 121 profiles. Every profile has a known first year: Kenya has 99 known years
+  and 44 early-career matches, Costa Rica has 22 and 13.
+- Author membership is unchanged against the live exports (99 and 22 IDs). No timestamp-only
+  churn was staged. 103 tracked files changed: Kenya `authors/` (95), `views/` (6) and
+  `index.json`, plus Costa Rica `index.json`.
+- Gate: lint, format, compileall and `git diff --check` passed in main. The isolated worktree
+  (HEAD 4e05a9f4a plus the identical patch) passed links, the four add-on scaffolds and all 4,546
+  tests. The two tests that failed there failed only because of the chosen `--basetemp`, and
+  both passed on rerun (see LESSONS, 2026-12-08). The earlier "stall at 80%" was the slow tail.
+  The full suite took 10.5 minutes, with the slowest tests at 104 s (ambassador Worker suite),
+  79 s (fixture rebuild) and 44 s (privacy scan).
+- R2: the Costa Rica plan was 29 PUTs and 213,936 bytes, matching the December 7 receipt. Apply
+  made 29 PUTs, and the replay plan shows 0.
+- Live browser check (`#early=1` on `/<slug>/authors` at 1440 and 390 px): see the result below.
+  Before the release, Kenya showed "1 of 99 authors".
+
+## Batch 1 fetch (2026-12-08)
+
+- Free `/rate-limit` before the fetch showed 10,000 credits remaining. The run was capped at 4,600
+  credits so that the daily CI ingest keeps its share.
+- 114 regions were chosen smallest-first so that each one finishes completely. The fetch spent
+  4,475 credits. Distinct due profiles fell from 73,483 to 69,010, and 162 of 208 regions are now
+  complete. Bulgaria keeps 2 due IDs, which most likely have no first year in OpenAlex; those
+  stay due by rule.
