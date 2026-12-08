@@ -499,3 +499,11 @@ a missing DOM id, author links, title search wiring, sort, dates, per-page shard
 390 px overflow and an SEO false positive. Node harnesses have no DOM and use tiny fixtures. Before sealing a reader
 change: build the site with the change switched on, serve real payloads locally (`?regiondata=` for R2-tier scopes),
 and run the smoke scripts plus a page-error/overflow probe at 1440 and 390 px.
+
+## 2026-12-08: "No email" in pilot mode is usually a silent gate
+Sign-up answers the same for everyone. Before suspecting the Worker, check in D1 (counts only):
+- the `addr:` (2 a day) and `ip:` (5 an hour) windows;
+- whether the address is the active subscriber (compare inside SQL, never print it);
+- whether a token was issued and claimed.
+
+Non-pilot addresses are dropped with no row. Browser autofill can submit a different address than the owner thinks.

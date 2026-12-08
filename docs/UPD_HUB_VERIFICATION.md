@@ -116,3 +116,11 @@ Owner requests (2026-12-08):
 
 - Owner: phone topic and test message work on the redeployed Worker.
 - Owner's repeat sign-up sent no mail. D1 (counts only, 23:36 UTC): today's address window count 5 against `ADDRESS_PER_DAY = 2`; no new token and no new mail quota. The limit dropped it, as designed. Retry after the 00:00 UTC reset is pending.
+- Owner retries (23:36-23:49 UTC) showed two causes of "no email". Both were by design, and neither was a fault:
+  - the 2-a-day address limit and the 5-an-hour connection limit (the agent cleared today's windows at the owner's request);
+  - the owner's gmail address was not on the pilot list. Pilot mode drops non-members silently. One try also came in with the owner's other (already active) test address, probably from browser autofill, so its "already subscribed" mail went to that inbox.
+- At the owner's request the agent rotated `ALERTS_PILOT_KEY` and set `ALERTS_PILOT_ALLOWLIST` to the active test address plus the owner's gmail (`wrangler secret bulk` from stdin; nothing printed or stored).
+- Result in D1 (counts only):
+  - gmail confirm token mailed 23:48:57 and used, so the subscriber is active;
+  - the repeat sign-up issued a manage token that was mailed and used at 23:49.
+- The already-subscribed path works end to end, and H83 is closed.

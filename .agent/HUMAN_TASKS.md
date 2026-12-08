@@ -18,13 +18,6 @@ Last updated: 2026-12-08.
 
 ## Do now
 
-### H83. Redeploy the updates Worker for the phone test message and the "already subscribed" email (3 minutes)
-**Status 2026-12-08 23:36 UTC:** redeploy and the phone test message are done (owner). The email retry did not send because the address had already used today's 2 sign-up tries (counter 5). Retry step 2 once after 00:00 UTC (4 pm Pacific); one try is enough.
-Both fixes you asked for on 2026-12-08 are committed and Sol-reviewed (no blockers). No database change. From the repository folder: `git pull`, then `cd worker && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy`. Then:
-1. Phone: on https://plastiverse.live/updates pick your choices and press **Get my phone topic**. Subscribe to the topic in the ntfy app, then press **Send a test message** (wait a minute between presses). A message "Plastiverse Live: phone alerts are set up" should arrive. Tell the agent the topic, and whether the same topic came back on the second press.
-2. Email: sign up again with your already-subscribed address. Within a minute you should get "You're already subscribed to Plastiverse research updates" with a Manage button (works for 1 hour). Each address gets 2 sign-up tries a day, so this may not arrive until tomorrow if you already tried twice today.
-Tell the agent "H83 done" and what arrived.
-
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
@@ -40,6 +33,8 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
       Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
 4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+
+### H83 is done (2026-12-08): Worker redeployed; the phone test message works; gmail added to the pilot list (pilot key rotated by the agent at the owner's request); the gmail sign-up confirmed, and a repeat sign-up sent the "already subscribed" email whose Manage link worked.
 
 ### H82 is done (2026-12-08): Worker redeployed; topics + Worldwide feeds return 200 (air 33 entries, all topics 100); /updates shows the feed and phone cards. The owner's retried sign-ups sent no mail because the address was already active (confirmed earlier that day) and then hit the 2-per-day address limit: working as designed.
 
