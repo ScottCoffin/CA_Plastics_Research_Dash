@@ -64,3 +64,27 @@ replay, a representative weekly delta and a cold recovery.
 - Not yet run: the three hosted cases (identical replay, representative weekly delta, cold recovery). They need
   private R2 writes and about 200–500 OpenAlex credits for the first delta. The same-revision full-reference build
   for parity also comes later.
+
+## Hosted delta dry run on the first live revision (2026-12-08)
+
+Run 48025260851, `global_refresh_dryrun.yml`, mode `delta`, commit `b4952afc5` (before the recheck rotation and
+the aggregate phase). Input was the first live revision `r20261208T0855Z-852362dc`: 1,077 works added, 17,072
+updated, 1 removed. The job failed after 4 h 21 min, inside the 330 min limit.
+
+| Phase | Seconds | Note |
+|---|---:|---|
+| restore_parent + partition_before + restore + partition | 577 | two partitions of the corpus |
+| affected | 0.8 | the 17,072 updates touched nearly every region |
+| regions | 14,518 | `build_region_batch.py` on the affected list; site/data grew from 11,181 to 114,720 files (1.5 GB) |
+| scope_overviews, graphs, works_graph, graph_exports | 490 | |
+| checks | 43 | **failed**: `build_region_pages.py --check` |
+| total | 15,630 | peak RSS 1.6 GB; output 2.67 GB in 117,722 files |
+
+Findings:
+- **California drifts from `countries.json`.** The check fails with "california: works_by_year differs from
+  countries.json" and "stats.works_total differs". The delta refreshes the global `countries.json`, but the
+  cloud never rebuilds California's static `region.json`. Fix before the weekly schedule: either rebuild it or
+  limit the equality check to regions the run rebuilds.
+- **The first delta behaves like a full rebuild.** Seeding the delta made almost every work "updated", so every
+  region was rebuilt (about 4 h). A routine weekly delta should touch far fewer regions. The aggregate phase,
+  added later, needs a few minutes more. Re-measure on the next delta, which also heals the first revision.

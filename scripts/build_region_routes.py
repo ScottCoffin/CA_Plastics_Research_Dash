@@ -318,6 +318,22 @@ def expected_outputs(
     return outputs
 
 
+def aggregate_routes_enabled(root: Path) -> bool:
+    """ATLAS_AGGREGATE_ROUTES=1/0 decides; unset keeps the committed registry's state.
+
+    Callers that do not set the variable (CI checks, the weekly ingest, region batches) must
+    neither drop nor add the World and continent rows.
+    """
+    flag = os.environ.get("ATLAS_AGGREGATE_ROUTES")
+    if flag is not None and flag.strip() != "":
+        return flag.strip() == "1"
+    committed = _json_file(root / REGIONS_JSON) or {}
+    return any(
+        isinstance(row, dict) and row.get("kind") in {"world", "continent"}
+        for row in committed.get("regions") or []
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="fail when an output is stale")
@@ -332,7 +348,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = args.root.resolve()
 
-    aggregate_routes = os.environ.get("ATLAS_AGGREGATE_ROUTES") == "1"
+    aggregate_routes = aggregate_routes_enabled(root)
     aggregate_root = args.aggregate_root.resolve() if args.aggregate_root else None
     outputs = expected_outputs(
         root, aggregate_root=aggregate_root, aggregate_routes=aggregate_routes

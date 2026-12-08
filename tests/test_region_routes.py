@@ -407,3 +407,19 @@ def test_registry_check_detects_stale_generated_outputs(tmp_path: Path) -> None:
     assert BRR.main(["--root", str(root)]) == 0
     (root / BRR.REGISTRY_JS).write_text("drifted\n", encoding="utf-8")
     assert BRR.main(["--check", "--root", str(root)]) == 1
+
+
+def test_unset_flag_keeps_the_committed_aggregate_state(tmp_path, monkeypatch) -> None:
+    root = make_tree(tmp_path)
+    monkeypatch.setenv("ATLAS_AGGREGATE_ROUTES", "1")
+    assert BRR.main(["--root", str(root)]) == 0
+    monkeypatch.delenv("ATLAS_AGGREGATE_ROUTES")
+    # CI, the weekly ingest and region batches run without the variable: rows stay, --check passes.
+    assert BRR.aggregate_routes_enabled(root) is True
+    assert BRR.main(["--check", "--root", str(root)]) == 0
+    monkeypatch.setenv("ATLAS_AGGREGATE_ROUTES", "0")
+    assert BRR.aggregate_routes_enabled(root) is False
+    assert BRR.main(["--check", "--root", str(root)]) == 1
+    assert BRR.main(["--root", str(root)]) == 0
+    monkeypatch.delenv("ATLAS_AGGREGATE_ROUTES")
+    assert BRR.aggregate_routes_enabled(root) is False
