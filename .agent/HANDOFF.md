@@ -2,7 +2,7 @@
 
 ## In progress
 
-- UPD-HUB: H81 done and the channels are live. Topics + Worldwide feeds hit the candidate cap; fix f96237b16 waits for the owner redeploy H82. Sign-up Send fix d423be8b9 is live. After H82, live-check:
+- UPD-HUB: H81 done and the channels are live. Fix f96237b16 is live since H82 (Worldwide feeds 200; cards on /updates). Sign-up Send fix d423be8b9 is live; the owner is an active subscriber. Remaining:
   - a feed URL (301 to canonical, 200 Atom, cache hit, attribution);
   - one ntfy registration (same topic twice);
   - the Monday publish in the Worker logs.

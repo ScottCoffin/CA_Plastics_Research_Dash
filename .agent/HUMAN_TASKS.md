@@ -18,9 +18,6 @@ Last updated: 2026-12-08.
 
 ## Do now
 
-### H82. Redeploy the updates Worker once more (2 minutes)
-H81 is done (2026-12-08). Live checks found that topic + Worldwide feeds hit a safety cap; the fix is committed (f96237b16) and Sol-reviewed. From the repository folder: `git pull`, then `cd worker && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy` (the channels flag is now on in `wrangler.toml`, so no `--var` is needed). Then try the sign-up again at https://plastiverse.live/updates: the message under the button now says what is happening. Tell the agent "H82 done" and whether the confirmation email arrived.
-
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
@@ -36,6 +33,8 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
       Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
 4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+
+### H82 is done (2026-12-08): Worker redeployed; topics + Worldwide feeds return 200 (air 33 entries, all topics 100); /updates shows the feed and phone cards. The owner's retried sign-ups sent no mail because the address was already active (confirmed earlier that day) and then hit the 2-per-day address limit: working as designed.
 
 ### H81 is done (2026-12-08): D1 0006 applied, ALERTS_NTFY_KEY set, Worker deployed with the channels on; live feed routes answer (author feed 200, redirect 301, bad input 400, phone route 403 on a fake token).
 

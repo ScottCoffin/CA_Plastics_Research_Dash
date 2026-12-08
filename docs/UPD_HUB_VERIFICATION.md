@@ -92,3 +92,14 @@ Owner requests (2026-12-08):
   - The refusal messages were written below the privacy notice, off screen, and Send was refused while Turnstile still showed "Verifying".
   - Fix d423be8b9 (deployed): the message sits under the button and scrolls into view, Send waits up to 15 s for the check, and the button shows "Sending…".
   - Live headed Chromium: "Finishing the security check…" 76 px under the button with the button disabled, then the timeout message at 15 s (automation never passes Turnstile).
+
+## After H82 (owner redeploy, 2026-12-08)
+
+- Air + Worldwide: 200 with 33 entries in 0.37 s. All topics + Worldwide: 200 with 100 entries in 1.4 s.
+- `/updates` shows the Feed reader and Phone alerts cards, and the feed URL follows the choices.
+- The owner's "no confirmation email" was explained from D1, without reading addresses:
+  - The one subscriber is active and confirmed (signed up about 4.5 h earlier).
+  - A repeat sign-up of an active address sends nothing (uniform reply).
+  - The address window shows 3 attempts against `ADDRESS_PER_DAY = 2`.
+  - No suppressions; the mail budget did not move.
+- Still open: one owner phone-topic test (Turnstile blocks automation).

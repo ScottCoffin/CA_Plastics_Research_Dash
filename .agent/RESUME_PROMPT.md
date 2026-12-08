@@ -5,7 +5,7 @@ You are the lead for Plastiverse Live in `C:\Users\scoff\CA_Plastics_Research_Da
 - Run `git status --short | grep -v site/data/ | head -40` and `git log --oneline -5`.
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - Check `git diff HEAD -- .agent/QUESTIONS.md`.
-- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H82 (redeploy the updates Worker, then retry the sign-up), H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
+- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: the phone-topic test (owner presses "Get my phone topic" on /updates twice and reports the topic), H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
 
 ## Routing
 
@@ -23,9 +23,9 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
   - `/updates` finds authors, institutions and journals by name, and explains citedness against the JIF with a reference table.
   - `/about` shows the global flow (`scripts/build_global_flow.py --check`, local data).
 - UPD-HUB:
-  - Front end is live: one site-wide `/updates` page, and California About only points there. The feed and phone section shows "open soon" until the Worker answers.
-  - Worker `/alerts/atom`, `/alerts/ntfy/register`, the Monday publisher and D1 0006 are live since H81 (2026-12-08). Fix f96237b16 (topic prefilter, cap 1,000, one-week default) waits for the owner redeploy H82.
-  - Sign-up Send fix d423be8b9 is live; the owner should retry the sign-up after H82.
+  - Front end is live: one site-wide `/updates` page, and California About only points there. The feed and phone section is live.
+  - Worker `/alerts/atom`, `/alerts/ntfy/register`, the Monday publisher and D1 0006 are live since H81 (2026-12-08). Fix f96237b16 (topic prefilter, cap 1,000, one-week default) is live since H82; Worldwide feeds return 200 and /updates shows the feed and phone cards.
+  - Sign-up Send fix d423be8b9 is live. The owner is an active, confirmed pilot subscriber (a repeat sign-up of an active address sends nothing by design).
   - Evidence: `docs/UPD_HUB_VERIFICATION.md`.
 - GLOBAL-CLOUD-REFRESH: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC. Read its result first.
 - EM-SCOPE-3 complete. REGION-CAREER batches 1-2 live (162 of 208 regions). About 6,926 OpenAlex credits spent on 2026-12-08.
@@ -44,10 +44,8 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
 
 ## Owner-triggered side tasks
 
-- On "H82 done":
-  - Live-check topics + Worldwide `/alerts/atom` (200, not `channel_capacity`) and that `/updates` shows the feed and phone cards.
-  - Ask the owner to press "Get my phone topic" once (Turnstile blocks automation) and confirm the same topic comes back twice.
-  - Confirm the owner's confirmation email arrived. Then close UPD-HUB.
+- On the owner's phone-topic report: confirm the same topic came back twice and that a Monday push arrives (cron `41 * * * 1`). Then close UPD-HUB.
+- Optional UX follow-up (offered to the owner, not started): email an already-active address a "you are already subscribed" note with a manage link instead of nothing.
 - On "test send OK", record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
 - On "open updates", set the approved Worker and site flags, deploy, verify live, and prepare the Buttondown note for the owner to send.
 - After any front-end deploy, run a live Playwright smoke (Haiku). Mocked tests missed four live bugs this session.
