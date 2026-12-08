@@ -1,6 +1,6 @@
 ---
 name: Plastiverse Live
-description: Global plastics-research platform; a black story ground that bursts into an airy light ground of navy ink, slate data and one coral live mark.
+description: Global plastics-research platform; a black story ground that bursts into an airy light ground of navy ink, slate data and coral brand accents.
 colors:
   coral: "#fa6b68"
   coral-ink: "#c53e39"
@@ -286,7 +286,7 @@ components:
 
 **Creative North Star: "From Night to Daylight"**
 
-Plastiverse Live is told as one passage from darkness into light. The story opens on a pure black ground where real photographed plastics and real paper pages sit under hard light; once the knowledge bulb bursts, the page turns to an airy, nearly white ground and everything after is flat data drawn in navy ink and slate, with a single coral mark for what is live. The light half is the working half of the system: calm, square, hairline-ruled, generous with air, and quiet enough that the one coral mark carries the meaning.
+Plastiverse Live is told as one passage from darkness into light. The story opens on a pure black ground where real photographed plastics and real paper pages sit under hard light; once the knowledge bulb bursts, the page turns to an airy, nearly white ground and everything after is flat data drawn in navy ink and slate, with coral reserved for brand and action accents. The light half is the working half of the system: calm, square, hairline-ruled, and generous with air.
 
 The system is restrained by default and dramatic only once, in the landing story. Type is a regular-weight grotesk set large with tight tracking, so headlines read as plain statements rather than shouts; a narrow monospace appears only where a number or a source is being cited. There are no rounded corners, no decorative shadows, and no ornament on the light ground beyond a faint 24 px grid behind the regions band.
 
@@ -298,7 +298,7 @@ The system is restrained by default and dramatic only once, in the landing story
 
 **Key Characteristics:**
 - Two grounds: black for the story and the footer, a cool near-white for everything else.
-- Navy ink, slate data, coral only for "live".
+- Navy ink, slate data, coral brand and action accents.
 - Regular-weight headlines with -0.03em tracking; monospace only for data and sources.
 - Square corners and 1 px hairlines; no rounded surfaces, no card shadows.
 - Real photographs and paper pages before the light; flat data marks after it.
@@ -308,8 +308,8 @@ The system is restrained by default and dramatic only once, in the landing story
 A cool navy-and-slate palette taken from the logo, lit by one warm coral and a sunburst yellow.
 
 ### Primary
-- **Live Coral** (`coral`): the brand accent. "LIVE" in the wordmark on dark, California on the world map (breathing), the live row's swatch in the region picker, the one highlighted mark in each feature pictogram, text selection, and accents on the black ground. On the light ground it appears only as a fill or as large text.
-- **Coral Ink** (`coral-ink`): coral darkened for text on light. "LIVE" in the light header, "Open atlas" and feature links, the dashed "in preparation" swatch, Norway's dashed outline on the map, gap-cell labels, and every focus ring. The spec proposed #D9443F; it measured 4.06:1 on the ground and failed AA, so the shipped value is darker (4.6:1, ADR-PLAT2-BUILD-2026-11-17).
+- **Coral** (`coral`): the brand accent. "LIVE" in the wordmark on dark, the California mark in the landing story, text selection, and accents on the black ground. On the light ground it appears as a fill or large text.
+- **Coral Ink** (`coral-ink`): coral darkened for text on light. "LIVE" in the light header, links and actions, gap-cell labels, and focus rings. The spec proposed #D9443F; it measured 4.06:1 on the ground and failed AA, so the shipped value is darker (4.6:1, ADR-PLAT2-BUILD-2026-11-17).
 
 ### Secondary
 - **Data Slate** (`slate`): data marks on light: chart dots, network nodes, the top step of the country ramp, and the full-strength end of the evidence-cell shading.
@@ -337,13 +337,13 @@ A cool navy-and-slate palette taken from the logo, lit by one warm coral and a s
 `--pv-cream` is defined as a logo reserve but no surface uses it yet; it is not part of the working palette until one does.
 
 ### Named Rules
-**The Coral Ink Rule.** On a light ground coral is a fill or large text only; any coral text, arrow or focus ring at body size uses coral-ink. On the black ground, coral itself is used.
+**The Coral Ink Rule.** On a light ground, use coral-ink for text, arrows and focus at body size; reserve bright coral for fills or large text. On the black ground, coral itself is used.
 
-**The One Live Mark Rule.** In every data graphic, coral marks the single live or featured thing (California, the live atlas row, the last mark of each pictogram); everything else is ink, slate or mint. If two things on one view are coral, one of them is wrong.
+**The Single Highlight Rule.** Coral may mark one featured detail in a story graphic or pictogram; the app map uses its work-count ramp, and coral does not mark region-page availability.
 
 **The Mint After Dark Rule.** Mint is text only on the black ground. On light it may appear only as a data-ramp fill step, never as text.
 
-**The Live Atlas Rule.** In the app, coral fills and coral tints (7% at rest, 12 to 14% on hover) belong to the live regional atlas (California) and its entry points alone: its map cells and callout, its ladder step, its table sub-row, its overview box and its drawer row. An atlas in preparation gets a dashed coral-ink swatch or outline, never a fill; a requestable region gets a plain ink-2 outline. Ordinary hover and selection tints are slate (6% hover, 8% list hover, 10% current row), never coral.
+**The Coral Brand and Action Rule.** In the app, coral-ink marks the brand, links, actions and focus. The map uses its work-count ramp, and the Regions menu lists region pages without status swatches or tints; coral does not encode region-page availability. Ordinary hover and selection tints are slate.
 
 ## Typography
 
@@ -364,14 +364,14 @@ Both faces are self-hosted latin woff2 subsets under `site/assets/fonts/` with t
 - **Lede** (400, clamp 16 to 19 px, 1.5, ink-2, max 56 to 60ch): the paragraph under a headline.
 - **Body** (400, 17 px, 1.5): running text and picker rows.
 - **UI** (400, 15 px): navigation links and buttons.
-- **Label** (600, 13 px): picker header, link-actions ("Open atlas" at 14 px 600); notes at 13 px 400 in ink-2.
+- **Label** (600, 13 px): picker header and menu actions ("Open" at 14 px 600); notes at 13 px 400 in ink-2.
 - **Wordmark** (700, 18 px, 0.09em, uppercase): "PLASTIVERSE LIVE" only.
 - **Data** (Martian Mono 400, 11 px): source and citation lines, table headers, legends, chart axis labels.
 - **Data Cell** (Martian Mono 400, 12 px, tabular figures): counts inside evidence cells.
 - **Headline Page** (400, clamp 36 to 60 px, 1.03, -0.03em, balanced; app, platform-wide): the app's page heading, which names the scope ("Plastics research, worldwide.", a continent, a country).
 - **Headline Panel** (400, clamp 24 to 32 px, 1.1, -0.03em; app): the heading of each view panel ("Every country, ranked."), 6 px above its lede.
 - **Title** carries over as the panel-box heading (500, 20 px) in the app.
-- **Meta** (400, 14 px; app): secondary metadata, mostly in ink-2: the table's continent column, the works list's author line, panel-box ledes, ranked-bar names, filter chips, and link-actions ("Open atlas" at 14 px 600 in coral-ink).
+- **Meta** (400, 14 px; app): secondary metadata, mostly in ink-2: the table's continent column, the works list's author line, panel-box ledes, ranked-bar names, filter chips, and region-page links in coral-ink.
 - **Scope statement** (app): the Lede step (ink-2, -0.01em, max 54ch) beside the page heading, with its counts set inline in Martian Mono at 0.82em in ink and one emphasised name at 500 in ink.
 - **Data** also sets the app's table headers, ladder and list counts, the tooltip value line and the result count; numeric table cells use Data Cell (12 px, tabular, right-aligned); chart axes run at 10.5 px.
 
@@ -388,13 +388,13 @@ The light half of the platform is a single centred column (max 1344 px) inside a
 
 Responsive behaviour turns on three breakpoints. At 860 px or less, two-column grids stack, story captions take the full width, header text links hide (the Regions button stays), and the map's country outlines drop. At 600 px or less, the evidence table drops its minimum width and switches to abbreviated labels so it fits without sideways scrolling. At 430 px or less, the header's solid "Get updates" button hides (the footer carries it). The header respects the top safe-area inset and the footer the bottom one.
 
-**App layout (platform-wide).** Below the 60 px header sits a sticky 52 px scope bar (`scope-bar`, paper, line hairline below), so anchors scroll-pad by 124 px (60 + 52 + 12). The head pairs the page heading with the scope statement on a 1 to 1.25 grid (gaps 16 by 56 px, bottom-aligned, 36 px top padding), then the view tabs, then the active panel (24 px top, 80 px bottom; 56 px between sections inside it). Overview panel boxes run on a 1.35 to 1 grid (gaps 32 by 48 px); the network sits beside its partner list at 1.5 to 1 (list at least 260 px). Ranking tables for people and institutions cap at 980 px. At 1100 px or less the head and both grids stack and the find box narrows to 220 px. At 860 px or less the ladder and the find box collapse into one full-width Scope button, the head's top padding drops to 24 px, the tabs bleed to the screen edge and scroll sideways, and the country table drops its continent, weekly and bar columns. Two components measure their own width rather than the viewport: the map card hides callout notes under 1100 px and swaps callouts for the atlas strip under 640 px; the column chart drops to 70% height with ten-year ticks under 560 px.
+**App layout (platform-wide).** Below the 60 px header sits a sticky 52 px scope bar (`scope-bar`, paper, line hairline below), so anchors scroll-pad by 124 px (60 + 52 + 12). The head pairs the page heading with the scope statement on a 1 to 1.25 grid (gaps 16 by 56 px, bottom-aligned, 36 px top padding), then the view tabs, then the active panel (24 px top, 80 px bottom; 56 px between sections inside it). Overview panel boxes run on a 1.35 to 1 grid (gaps 32 by 48 px); the network sits beside its partner list at 1.5 to 1 (list at least 260 px). Ranking tables for people and institutions cap at 980 px. At 1100 px or less the head and both grids stack and the find box narrows to 220 px. At 860 px or less the ladder and the find box collapse into one full-width Scope button, the head's top padding drops to 24 px, the tabs bleed to the screen edge and scroll sideways, and the country table drops its continent, weekly and bar columns. The map card changes its world view to two stacked panes under 640 px; the column chart drops to 70% height with ten-year ticks under 560 px.
 
 **The Measured Safe Zone Rule (landing-only).** Story text never overlaps an image. Layout measures each caption's text box and places every visual right of the widest side caption plus 40 px (or 40% of the width, whichever is greater) on desktop, and between the top and bottom captions at 860 px or less.
 
 ## Elevation & Depth
 
-The system is flat. Depth on the light ground comes from tone and rules: paper surfaces sit on the slightly cooler ground, edged by a 1 px ink rule when interactive (buttons, the picker) and by 1 px line hairlines when structural. Hover and selection are tonal shifts (an ink fill on buttons, a coral tint on picker rows), never lifts. The black ground needs no elevation at all; the header separates from it by an on-dark-line hairline.
+The system is flat. Depth on the light ground comes from tone and rules: paper surfaces sit on the slightly cooler ground, edged by a 1 px ink rule when interactive (buttons, the picker) and by 1 px line hairlines when structural. Hover and selection are tonal shifts (an ink fill on buttons, a slate tint on rows), never lifts. The black ground needs no elevation at all; the header separates from it by an on-dark-line hairline.
 
 ### Shadow Vocabulary
 - **Paper page** (`box-shadow: 0 10px 30px rgb(0 0 0 / .55)`): landing-only, on the real paper first pages as they stack over the black story ground. It is the one shadow in the system and exists to make photographed paper read as physical.
@@ -406,7 +406,7 @@ In the app, two inset rings are state, not depth: the selected tab's 2 px ink un
 
 ## Shapes
 
-Every corner is square (`rounded.none`): buttons, the picker, table cells, swatches, map pixels and pictogram bars. The form language is rectilinear and ruled: 1 px borders, a 24 px background grid, a pixel-grid world map, hatched 45-degree stripes for missing evidence and dashed outlines for regions in preparation. The only curves are data marks (dots, network nodes) and the sunburst mark's disc and rays. The favicon is the one rounded tile (5 px on 26 px), as an app-icon convention.
+Every corner is square (`rounded.none`): buttons, the picker, table cells, map pixels and pictogram bars. The form language is rectilinear and ruled: 1 px borders, a 24 px background grid, a pixel-grid world map, and hatched 45-degree stripes for missing evidence. The only curves are data marks (dots, network nodes) and the sunburst mark's disc and rays. The favicon is the one rounded tile (5 px on 26 px), as an app-icon convention.
 
 ## Components
 
@@ -431,7 +431,7 @@ Fixed, 60 px, full width, ground with a line hairline below. Left: the sunburst 
 - **On dark:** outline goes transparent with on-dark text and border; solid becomes an on-dark fill with night text.
 
 ### Region picker (platform-wide)
-A paper panel with a 1 px ink border (420 px wide, or full width less 32 px). A label-weight header row with a count on the right, then rows on a 14 px swatch, name, action grid with line hairlines between them. The live row has a 7% coral tint, a solid coral swatch, a bold name and a coral-ink "Open atlas" with an arrow; in-preparation rows use a dashed coral-ink swatch, requestable rows a plain ink-2 outline, and their actions sit in ink-2. Hover deepens the tint to 12% coral. A 13 px ink-2 note closes the panel. It drops from the header as a disclosure and sits inline in the regions band.
+A paper panel with a 1 px ink border, a "Find a region" search and a scrollable list of every region. Each row shows the name and a coral-ink "Open" action, with line hairlines between rows; there are no status swatches or tints. It drops from the header's Regions disclosure.
 
 ### Footer (platform-wide)
 Black (night) band, 48 px padding plus the bottom safe area, wrapping columns with 24 by 48 px gaps, 14 px mint text, paper headings at 600 and paper underlined links. The full logo leads at 282 px square with descriptive alt text. On the landing it is the owner's logo animation (LOGO-1, 2026-11-18): a static poster (`logo_motion_poster.webp`, the final frame on black) stays in place until the footer is within 200 px of the viewport, then a muted, looping, inline MP4 (`plastiverse_live.mp4`, 7 s, 24 fps) replaces it, paused whenever the footer is off screen, with a 32 px square on-dark Pause/Play toggle at its bottom right (WCAG 2.2.2). Under reduced motion, or where MP4 cannot play, the poster stays and the MP4 is never fetched. Image credits sit in a collapsed `<details>` at 11 px in credit.
@@ -445,25 +445,25 @@ A fixed-layout table whose cells mix slate into paper in proportion to the count
 **App additions (platform-wide).** Each cell is a full-size button: hover draws a 2 px inset ink ring, focus sits 3 px inside. Shading follows the square root of the count (up to 95% slate); a cell past 68% slate switches to paper text and is pushed to at least 90%, so no cell sits in the band where neither ink nor paper text reads. At 600 px or less the matrix keeps the landing's phone layout (abbreviated labels, 10 px headers, 44 px rows, 10.5 px counts) with the full labels kept for screen readers.
 
 ### World pixel map (landing-only)
-A square-pixel world on a canvas with SVG overlays: countries step through wash, mint, slate-2 and slate by works; California is a coral fill breathing to 1.2x scale over 2.8 s; Norway is a 1.1 px coral-ink dashed outline. A mono legend below shows the four-step ramp.
+The landing's pixel world map: country cells use the wash-to-slate work-count ramp, with California highlighted in coral. SVG country outlines link to region pages; hovering an outline changes it to mint with a coral-ink border and shows a tooltip. A mono legend below shows the four-step ramp.
 
 ### Scroll story (landing-only)
 One sticky full-viewport stage (canvas plus DOM captions) over a 31.5-unit scroll, each unit about 95% of a viewport height. The timeline table `TU` in `landing_story.js` is the one place to tune dwell; motion uses cubic ease-out and ease-in-out. Captions fade in and out by beat; headings are on-dark and paragraphs mint while the ground is black, ink and ink-2 after the burst. The first viewport is a composed picnic image that fades in over 0.45 s and hands over to the canvas on the first scroll. A mint scroll cue (a 1 px line pulsing over 1.6 s) and a "Skip to the evidence map" link sit at the bottom corners. Under reduced motion the stage is replaced by a column of full-height stills, one per beat, each with its caption, and all animation and transition stop.
 
 ### Scope ladder bar (platform-wide, app)
-The app's spine: a sticky 52 px paper bar under the header, line hairline below. Left, a breadcrumb ladder World > continent > country; each step is a 36 px disclosure button (15 px, transparent 1 px border, line border on hover, ink border while open, 600 on the current step, ink-2 for an unchosen "Choose a continent/country" step) with its works count in 11 px mono ink-2. Steps are joined by small drawn chevrons (7 px, 1.2 px ink-2 strokes). Opening a step drops a list popover (paper, 1 px ink border, 360 px or full width less 32 px, label-weight header with an ink-2 note, 44 px rows with mono counts, slate 8% hover, arrow keys move, Escape closes). When the country has a regional atlas, a last step follows: a live atlas is a coral-tinted link (7%, 40% coral border, 14% on hover) with a coral swatch, its count and a 13 px coral-ink "Open live atlas" arrow; an atlas in preparation is an ink-2 link with the dashed coral-ink swatch. Right, the "Find a country" combobox (280 px, 36 px, ground fill, line border, inline SVG search glyph; on focus paper fill and ink border; results in the same popover, `aria-activedescendant`). At 860 px or less the ladder, the find box and the view tabs collapse into one full-width Menu button (a 16 px three-line icon, then "view · scope" and the mono count), which opens a left drawer (paper, `min(340px, 88vw)`, 1 px ink right edge, 40% ink scrim, slides in over 0.3 s): a 15 px 600 "Menu" header with a 40 px close button, a "Views" group (the seven views as 44 px rows; the current one inverts to ink and carries `aria-current`; choosing one closes the drawer and moves focus to its panel), a "Scope" group with the find box, then the vertical ladder (indent 16 px per level; the current row inverts to ink with paper text and mint counts) and a "Regional atlases" group closing the list.
+The app's spine: a sticky 52 px paper bar under the header, line hairline below. Left, a breadcrumb ladder World > continent > country; each step is a 36 px disclosure button (15 px, transparent 1 px border, line border on hover, ink border while open, 600 on the current step, ink-2 for an unchosen "Choose a continent/country" step) with its works count in 11 px mono ink-2. Steps are joined by small drawn chevrons (7 px, 1.2 px ink-2 strokes). Opening a step drops a list popover (paper, 1 px ink border, 360 px or full width less 32 px, label-weight header with an ink-2 note, 44 px rows with mono counts, slate 8% hover, arrow keys move, Escape closes). For a country with a region page, a plain coral-ink text link follows the country step: "Open the <Name> region page". Right, the "Find a country" combobox (280 px, 36 px, ground fill, line border, inline SVG search glyph; on focus paper fill and ink border; results in the same popover, `aria-activedescendant`). At 860 px or less the ladder and the view tabs collapse into one full-width Menu button (a 16 px three-line icon, then "view · scope" and the mono count), which opens a left drawer (paper, `min(340px, 88vw)`, 1 px ink right edge, 40% ink scrim, slides in over 0.3 s): a 15 px 600 "Menu" header with a 40 px close button, a "Views" group (the seven views as 44 px rows; the current one inverts to ink and carries `aria-current`; choosing one closes the drawer and moves focus to its panel), and a "Scope" group with the vertical ladder (indent 16 px per level; the current row inverts to ink with paper text and mint counts). The Regions menu lists every region page.
 
 ### View tabs (platform-wide, app)
 A row of text tabs on a line hairline, 28 px apart, on screens wider than 860 px. At 860 px or less the row is hidden and the views live in the side Menu drawer (owner, 2026-11-18: no sideways-scrolling navigation on phones). Tabs are 15 px ink-2, ink on hover; the selected tab is ink with a 2 px ink underline. A true tablist: arrow keys, Home and End move selection, only the selected tab is in the tab order, and the focus ring sits inside the tab.
 
 ### Pixel world map card (platform-wide, app)
-The landing's pixel world, made interactive. A paper card with a line border over a 24 px grid ground, a mono legend strip below (22 by 9 px ramp swatches, "under 30 · 30–299 · 300–2,999 · 3,000+") with a 13 px ink-2 hint. Countries step through wash, mint, slate-2 and slate; countries with no works sit in grid. California's cells are coral (static here, no breathing); an atlas in preparation (Norway) is a 1.2 px coral-ink 3/2.5 dashed outline traced from the region's own cell edges. The frame carries an empty Arctic band above the first raster row so labels never sit on land at the top. Hovering a country fills it ink and shows a dark tooltip (ink, paper 13 px name, 11 px mono values in mint). Atlas callouts are linked boxes (paper, 1 px ink border, 13 px, max 220 px; the live one coral-tinted; border turns coral-ink on hover) placed in open space by trying each side in order and clearing the anchor and each other, tied to their region by a 1 px leader ending in a 2.5 px dot (ink, or coral-ink dashed 3/3 for preparation). When the scope changes, out-of-scope countries fade to 22% and the viewBox zooms to the scope over 450 ms with a cubic ease-out, callouts hiding during the move and re-placing after; under reduced motion the jump is instant. A "Back to continent" or "Whole world" outline button (36 px) sits at the top left when scoped. Under 640 px of card width, callouts and leaders give way to an atlas strip of picker rows under the map, and the map grows to most of the phone screen (owner, 2026-11-18: about 70 to 80%): a world scope draws two stacked panes, "Americas" and "Europe, Africa, Asia and Oceania", each its own viewBox over the same country cells with an 11 px mono ink-2 caption; a continent or country scope draws one 3:5 portrait map whose viewBox takes that aspect.
+The app's interactive pixel world. A paper card with a line border over a 24 px grid ground and a mono legend strip below with a 13 px ink-2 hint. Countries step through wash, mint, slate-2 and slate by works; countries with no works sit in grid. No country has a special coral fill. Hovering a country fills it ink and shows a dark tooltip. The map zooms to the selected scope over 450 ms; under reduced motion the jump is instant. A "Back to continent" or "Whole world" outline button sits at the top left when scoped. Under 640 px of card width, a world scope draws two stacked panes; a continent or country scope draws one portrait map.
 
 ### Data table (platform-wide, app)
-A sortable table in a paper box with a line border, scrolling sideways in its own container. Headers are 11 px mono ink-2 above a 1 px ink rule, each a sort button (ink when sorted, a small SVG arrow, `aria-sort` on the column). Rows are 44 px with line hairlines, 15 px text, an 11 px mono ink-2 rank column (48 px), right-aligned 12 px mono numbers and a 14 px ink-2 continent column; the whole row selects (slate 6% hover, slate 10% current) and the name is a button underlined on hover. The works bar is two-tone: slate-2 for all works (10 px tall, scaled to the leader) with the last-five-years share in slate from the left. A live atlas gets a sub-row under its country: 48 px, coral 7% tint (12% on hover), a drawn ladder connector (ink-2 elbow), the coral swatch, the bold name, a 13 px ink-2 note and "Open atlas". Countries with an atlas in preparation carry a 13 px ink-2 badge with the dashed swatch. The toolbar above holds 40 px fields (filter input, a select with a drawn chevron) and an 11 px mono result count on the right. An empty filter result is a row saying so in 500 ink with a coral-ink underlined "Clear the filter".
+A sortable table in a paper box with a line border, scrolling sideways in its own container. Headers are 11 px mono ink-2 above a 1 px ink rule, each a sort button (ink when sorted, a small SVG arrow, `aria-sort` on the column). Rows are 44 px with line hairlines, 15 px text, an 11 px mono ink-2 rank column (48 px), right-aligned 12 px mono numbers and a 14 px ink-2 continent column; the whole row selects (slate 6% hover, slate 10% current) and the name is a button underlined on hover, followed by an inline coral-ink "region page" link where one exists. The works bar is two-tone: slate-2 for all works (10 px tall, scaled to the leader) with the last-five-years share in slate from the left. The toolbar above holds 40 px fields (filter input, a select with a drawn chevron) and an 11 px mono result count on the right. An empty filter result is a row saying so in 500 ink with a coral-ink underlined "Clear the filter".
 
 ### Ranked bars and panel boxes (platform-wide, app)
-Panel boxes are ruled, not boxed: a 1 px ink rule on top, 14 px above a Title heading and a 14 px ink-2 lede. Inside, ranked horizontal bars run on a 34% / 1fr / 64 px grid at least 32 px tall with line hairlines: a 14 px name (ellipsis), an 8 px slate bar and a right-aligned 12 px mono count. Bars that open a profile are buttons whose name underlines on hover. An atlas box closes a country overview: 1 px ink border, coral 7% tint for a live atlas or paper for one in preparation, swatch, name, note and action.
+Panel boxes are ruled, not boxed: a 1 px ink rule on top, 14 px above a Title heading and a 14 px ink-2 lede. Inside, ranked horizontal bars run on a 34% / 1fr / 64 px grid at least 32 px tall with line hairlines: a 14 px name (ellipsis), an 8 px slate bar and a right-aligned 12 px mono count. Bars that open a profile are buttons whose name underlines on hover. A ruled "Region page" box closes a country overview with a short description and links to that country's region page and California's page when available.
 
 ### Column chart (platform-wide, app)
 Works per year as slate columns (76% of the slot) on grid gridlines with a 1 px ink baseline and 10.5 px mono ink-2 axes. The current, partial year is hatched (slate-2 and paper at 45 degrees, slate outline) and named "to date" in its tooltip. A column turns ink on hover. A thin ink-2 annotation line with mono text may mark one year. A joined Chart/Table toggle (36 px outline buttons, solid when pressed) switches to a table of the same numbers.
@@ -491,7 +491,7 @@ Every interactive scope change (ladder, drawer, find, map, table, bars, network)
 - **Do** draw icons as inline SVG using `currentColor` or the token fills.
 - **Do** label illustrative data as illustrative, in an 11 px mono source line under it.
 - **Do** keep story text out of image boxes by measuring caption boxes, and test it.
-- **Do** keep coral fills and tints for the live regional atlas; use slate tints for ordinary hover and selection.
+- **Do** use coral-ink for brand and action cues; keep map colour tied to the work-count ramp and ordinary hover and selection tints slate.
 - **Do** announce every scope change in one polite live region and carry scope and view in the URL.
 - **Do** end every data view with an 11 px mono source line that names illustrative data and preview limits.
 - **Do** show an honest notice with links to profiles that exist when a view has no data, rather than an empty chart.
@@ -501,7 +501,7 @@ Every interactive scope change (ladder, drawer, find, map, table, bars, network)
 - **Don't** put an eyebrow or kicker label above a heading.
 - **Don't** use Martian Mono for headings, buttons or navigation.
 - **Don't** set mint text on a light ground.
-- **Don't** colour more than one thing coral in a data graphic.
+- **Don't** use coral to imply that a region page is more or less available than another.
 - **Don't** round corners or add shadows on the light ground.
 - **Don't** use gradient text or hard offset shadows.
 - **Don't** load fonts or scripts from external CDNs; fonts are self-hosted.
