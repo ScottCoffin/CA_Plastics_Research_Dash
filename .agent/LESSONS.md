@@ -473,3 +473,7 @@ The owner's editor (visual markdown mode) re-saved `.agent/TODO.md` and `docs/GL
 ## Digest recovery follows the publication week (2026-12-07)
 
 An uploaded digest week is immutable. A rerun can return HTTP 409 when that week is already ready. Check the upload receipt's `week_start` and aggregate D1 feed and delivery counts before retrying. Failed attempts for the preceding week should never consume the current week's recovery cooldown.
+
+## Isolated gate: keep pytest's default temp root (2026-12-08)
+
+The "stall at 80%" in the career gate was only the slow tail (ambassador Worker suite 104 s, fixture rebuild 79 s, privacy scan 44 s; the full suite takes about 10.5 minutes isolated). Do not pass `--basetemp` to the isolated full suite: `test_release_at10` needs a temp root outside any Git tree, and `test_scope_preview` needs one either outside the repo or under that worktree's own `scratch/`. A main-repo `scratch/` temp root fails both. In the main worktree, `test_ambassador_data::test_check_never_uses_the_network` and `test_bq24_denominators::test_check_mode...` compare committed files with ignored local inputs. They fail after a daily CI data commit because the local inputs are older than the ones CI used, and they skip in a clean tree.

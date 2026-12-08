@@ -26,8 +26,10 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   79 s (fixture rebuild) and 44 s (privacy scan).
 - R2: the Costa Rica plan was 29 PUTs and 213,936 bytes, matching the December 7 receipt. Apply
   made 29 PUTs, and the replay plan shows 0.
-- Live browser check (`#early=1` on `/<slug>/authors` at 1440 and 390 px): see the result below.
-  Before the release, Kenya showed "1 of 99 authors".
+- Live browser check after Pages run 47978629187 (`#early=1` on `/<slug>/authors` at 1440 and 390 px,
+  `scratch/dec08_career_browser.py`): Kenya shows "44 of 99 authors" (before the release:
+  "1 of 99") and Costa Rica shows "13 of 22". There was no "not loaded" panel, no request or page
+  errors and no horizontal overflow at either width.
 
 ## Batch 1 fetch (2026-12-08)
 
