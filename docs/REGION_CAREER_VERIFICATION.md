@@ -56,3 +56,12 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   390 px): Iceland 9 of 36 and Fiji 11 of 23 (Pages), Albania 5 of 15, Serbia 58 of 188, Chile 74 of 240
   and New Zealand 52 of 212 (R2). Every count matches the released `index.json`, with no "not loaded"
   panel, no request or page errors and no horizontal overflow.
+
+## Batch 2 (2026-12-08)
+
+- Fetch: 1,887 credits for Bulgaria, the Philippines, Romania, Ireland, Argentina, Finland and Egypt
+  (the free `/rate-limit` showed 5,461 credits left).
+- Bulgaria's last 2 due IDs have no first year in OpenAlex, so its export did not change. The
+  other six regions rebuilt with no change in author membership: 1,960 profiles, all with a
+  first year, 744 of them early-career. 28 timestamp-only files were reverted.
+- R2: a plan of 2,015 PUTs was applied as 2,015 PUTs, and the replay plan shows 0.
