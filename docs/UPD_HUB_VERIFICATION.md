@@ -57,3 +57,21 @@ Owner requests (2026-12-08):
 
 - Worker deploy, D1 migration 0006 and secret `ALERTS_NTFY_KEY` are an owner step (HUMAN_TASKS H81). After it, set `ALERTS_CHANNELS_OPEN = "true"` in `wrangler.toml`, then live-check the feed (canonical redirect, cache, attribution) and one phone topic.
 - `flow.json` is rebuilt by hand from local data. Adding it to the cloud refresh is a follow-up.
+
+## Live verification (2026-12-08, Haiku Playwright smoke at 1440 and 390 px)
+
+- First pass, deploy 5a74947b0: 20 of 57 checks failed.
+  - Name search was always empty: native `fetch` was called as a method and threw "Illegal invocation". The mocked tests could not see this.
+  - Picked names were dropped from the model's copy of the state.
+  - The `/about` flow script sat inside an HTML block (no blank line before the fence), so it never ran.
+  - Global pages still linked Get updates to `#updates`.
+  - Axe flagged color-contrast on the California pointer button, because shell links are coral, which put coral text on the ink primary button.
+  - All of these were fixed in 002a757fa and the following commit. The unbound fetch has a regression test that fails without the fix.
+- Second pass:
+  - Author search: "Chelsea M. Rochman" in about 1 s, and the chip shows the name. The institution chip shows "University of Toronto".
+  - The journal chip shows "Microplastics · 6.5". The reference table has 6 rows.
+  - The channels section shows "open soon" and the California details.
+  - `/about` flow: 136,086 / 136,086 / 136,074 / 108,740.
+  - `/updates?place=california` preselects "California". Every Get updates link points to `/updates`.
+  - Axe: 0 serious/critical on `/updates` and `/about`. The `#about-stats` definition-list finding on `/california/about` is in the a11y baseline (the CI audit passed).
+- Since the second pass, a pasted ID's chip also shows the name once OpenAlex answers. Before, it showed the ID.

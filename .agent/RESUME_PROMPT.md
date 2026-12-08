@@ -5,7 +5,7 @@ You are the lead for Plastiverse Live in `C:\Users\scoff\CA_Plastics_Research_Da
 - Run `git status --short | grep -v site/data/ | head -40` and `git log --oneline -5`.
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - Check `git diff HEAD -- .agent/QUESTIONS.md`.
-- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
+- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H81 (switch on custom feeds and phone alerts), H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
 
 ## Routing
 
@@ -17,30 +17,38 @@ Read `.agent/TODO.md` and the selected task contract before editing. Complete on
 
 Review every diff, gate it in a clean worktree, and commit, push and live-verify after every TODO item. Preserve unrelated work and stage only the current checkpoint; never stage the owner's `AGENTS.md`/`CLAUDE.md` edits. The full pytest run stalls at about 80% in the main tree (ignored local data), so run it in a clean worktree with `framework/node_modules` (`npm ci`).
 
-## State on 2026-12-08
+## State on 2026-12-08 (evening)
 
-- EM-SCOPE-3 is complete and live. World plus 6 continents serve Overview, Evidence, Authors, Institutions and Network from R2, with repo variable `ATLAS_AGGREGATE_ROUTES=1`. See `docs/EM_SCOPE_3_SLICE6_VERIFICATION.md`.
-- With the variable unset, `build_region_routes.py` now keeps the committed registry's aggregate rows (the CI fix).
-- GLOBAL-CLOUD-REFRESH slice 2 recorded its first hosted delta dry run: 4 h 20 m, a full rebuild because it was the first delta, and California drift. Delta and replay now rebuild California (`california_page` phase). See `docs/GLOBAL_CLOUD_REFRESH_S2_VERIFICATION.md`.
-- REGION-CAREER batches 1-2 are live: 162 of 208 regions have complete career caches. About 6,900 OpenAlex credits were spent on 2026-12-08.
-- Alerts: `UPDATES_OPEN = false`, `ALERTS_OPEN = "pilot"`. H78 still needs the inbox check.
+- UPD-PICKERS and ABOUT-FLOW-GLOBAL are done and live.
+  - `/updates` finds authors, institutions and journals by name, and explains citedness against the JIF with a reference table.
+  - `/about` shows the global flow (`scripts/build_global_flow.py --check`, local data).
+- UPD-HUB:
+  - Front end is live: one site-wide `/updates` page, and California About only points there. The feed and phone section shows "open soon" until the Worker answers.
+  - Worker `/alerts/atom`, `/alerts/ntfy/register`, the Monday publisher and D1 0006 are committed and Sol-reviewed, but not deployed (owner H81).
+  - Evidence: `docs/UPD_HUB_VERIFICATION.md`.
+- GLOBAL-CLOUD-REFRESH: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC. Read its result first.
+- EM-SCOPE-3 complete. REGION-CAREER batches 1-2 live (162 of 208 regions). About 6,926 OpenAlex credits spent on 2026-12-08.
+- Alerts: `UPDATES_OPEN = false`, `ALERTS_OPEN = "pilot"`, `ALERTS_CHANNELS_OPEN = "false"`.
 
 ## Next logical batch
 
-1. GLOBAL-CLOUD-REFRESH: dispatch `global_refresh_dryrun.yml` with `mode=delta`, which also heals the first revision. Then:
-   - Confirm the checks pass, including California.
-   - Re-measure against <=120 min.
-   - Run an identical replay, which must show 0 region and aggregate PUTs.
-   - Run cold recovery.
-   - Record everything in the S2 verification note, then start slice 3 (shadow publish).
-2. EM-SCOPE-AGG-FIELDS: World and continent scopes need a journal filter, Topics, and author/institution counts.
-   - Get a Codex Sol contract first: a work-id side table of `journal`/`domain_tags`, built once from raw pages plus `atlas.nlp.labels` (see `src/atlas/build/region_export.py`).
-   - Then Luna workers. Rebuild and republish the aggregates (replay 0), re-add `topics` to `AGGREGATE_VIEWS` and the sitemap, deploy, and live-verify.
-3. REGION-CAREER batch 3: czechia, vietnam, south-africa, singapore, denmark, hong-kong (about 400 credits each). Check the free `/rate-limit` first and leave about half the day's credits for CI.
+1. GLOBAL-CLOUD-REFRESH:
+   - Record run 48152192746: checks including California, and time against <=120 min.
+   - Run an identical replay (0 region and aggregate PUTs), then cold recovery. Record both in the S2 verification note.
+   - Add `build_global_flow.py` to the refresh so `/about` stays current. Then start slice 3 (shadow publish).
+2. EM-SCOPE-AGG-FIELDS: World and continent scopes need a journal filter, Topics and author/institution counts.
+   - Get a Codex Sol contract first for a work-id side table of `journal`/`domain_tags` (see `src/atlas/build/region_export.py`).
+   - Then Luna workers. Republish (replay 0), re-add `topics` to `AGGREGATE_VIEWS` and the sitemap, deploy, and live-verify.
+3. REGION-CAREER batch 3: czechia, vietnam, south-africa, singapore, denmark, hong-kong (about 400 credits each). Check `/rate-limit` first.
 
 ## Owner-triggered side tasks
 
+- On "H81 done":
+  - Set `ALERTS_CHANNELS_OPEN = "true"` in `worker/wrangler.toml` and commit.
+  - Live-check a feed URL (301 to canonical, Atom 200, cache, attribution) and one ntfy registration (same topic twice; do not spam).
+  - Close UPD-HUB.
 - On "test send OK", record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
 - On "open updates", set the approved Worker and site flags, deploy, verify live, and prepare the Buttondown note for the owner to send.
+- After any front-end deploy, run a live Playwright smoke (Haiku). Mocked tests missed four live bugs this session.
 
 Finish with a committed, pushed, clean worktree and live verification of every change. Then overwrite `.agent/RESUME_PROMPT.md` with the prompt for the next orchestrator in the same shape, including entry reads, routing, state, the next logical batch, owner-triggered side tasks, and this closing instruction. End your final message with that prompt verbatim.

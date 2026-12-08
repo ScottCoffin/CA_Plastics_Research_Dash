@@ -6,7 +6,7 @@
   - a feed URL (301 to canonical, 200 Atom, cache hit, attribution);
   - one ntfy registration (same topic twice);
   - the Monday publish in the Worker logs.
-- GLOBAL-CLOUD-REFRESH slice 2 follow-up (unchanged from the last handoff): dispatch `global_refresh_dryrun.yml` with `mode=delta`, re-measure (target <=120 min), then an identical replay (0 region PUTs) and cold recovery.
+- GLOBAL-CLOUD-REFRESH slice 2 follow-up: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC (OpenAlex had 3,074 credits left). Read its result: checks including California, time against <=120 min. Then an identical replay (0 region PUTs) and cold recovery, recorded in `docs/GLOBAL_CLOUD_REFRESH_S2_VERIFICATION.md`.
 
 ## Done
 
@@ -19,7 +19,7 @@
   - `/alerts/atom`, `/alerts/ntfy/register`, the weekly publisher and D1 0006 are built.
   - Sol reviewed it twice; every finding is fixed.
   - Vitest 431 passed.
-- Evidence: `docs/UPD_HUB_VERIFICATION.md`.
+- Evidence: `docs/UPD_HUB_VERIFICATION.md`. Live smoke (two Haiku passes) found and the lead fixed: unbound fetch, dropped names, the `/about` fence in an HTML block, `#updates` links, and coral-on-ink button contrast. Second pass clean; CI, deploy and a11y green.
 
 ## State of the repo
 
@@ -35,6 +35,7 @@
 ## Gotchas
 
 - `canonicalQuery` (front end) must stay equal to the Worker's `canonicalChannelQuery`. Both use one rule from `buildRules`, sorted lists, and the parameter order rule, author, institution, exclude, min_citedness.
+- In Framework Markdown, a ```js fence directly after an HTML block (no blank line) renders as text. Always leave a blank line before and after.
 - The full pytest gate's AT-10 "outside git" test fails if `--basetemp` sits inside the worktree. Use the default temp folder.
 
 ## Needs owner input

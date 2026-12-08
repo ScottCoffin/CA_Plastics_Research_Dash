@@ -1,5 +1,11 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-08 — Mocked browser APIs hid live failures (UPD-PICKERS)
+- An injectable `fetch` stored on an object and called as `obj.fetcher(url)` throws "Illegal invocation" in browsers; Node mocks never do. Call injected natives unbound (`fetcher.call(globalThis, ...)`) and give the mock a `this` check.
+- A ```js fence right after an HTML block (no blank line) renders as literal text in Framework; the page builds and tests that read the source still pass. Grep the built HTML for the fence or the module import.
+- Region-shell links are coral (`#observablehq-main a`), so an `<a class="atlas-btn--primary">` there fails contrast; use the secondary button for links.
+- Run a live Playwright smoke after every front-end deploy; here it caught 4 bugs that 4,644 tests missed.
+
 ## 2026-12-07 — Isolated Framework gates on Windows
 
 - Framework follows the dependency realpath. For a temporary worktree's clean gate, install or physically copy `framework/node_modules` there. A junction to the main checkout can make the project's own modules external to the build.
