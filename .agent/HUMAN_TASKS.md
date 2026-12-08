@@ -18,6 +18,9 @@ Last updated: 2026-12-08.
 
 ## Do now
 
+### H84. Read the Worker CPU time for the pilot send (2 minutes)
+Step 3c of H78 is done (owner "test send OK", 2026-12-08). The free plan allows about 10 ms CPU per run, and tests cannot measure real CPU. Open the Cloudflare dashboard > Workers & Pages > `plastiverse-ambassadors` > Metrics. Set the range to the last 7 days. Read **CPU time** (median and P99), and note any "Exceeded CPU" errors. Tell the agent the two numbers, or send a screenshot. The send ticks ran Monday, December 7.
+
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
 Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
@@ -26,7 +29,7 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
 3. Pilot mode limits sign-up and delivery to members of a private list. Enrollment for the first digest closed Monday, December 7 at 05:00 Pacific (13:00 UTC).
    a. (Done 2026-12-02) Test address on the pilot list (secrets ALERTS_PILOT_KEY and ALERTS_PILOT_ALLOWLIST). Tip: in your own terminals start every wrangler command with `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID` (a token there blocks wrangler).
    b. (Done 2026-12-02) Resend webhook for bounces and complaints connected (secret RESEND_WEBHOOK_SECRET).
-   c. (Sign-up, confirm and manage done 2026-12-02; owner found that Save choices showed no confirmation, fixed the same day: a "Saved at <time>" box now appears. Only the Monday digest check below is left.) **Sign up as the only reader.** Open https://plastiverse.live/updates. Pick a topic and a place that get new papers every week, for example Microplastics x World. Enter your test address, complete the security check and select Send. Within a minute a "Confirm" mail should arrive. Check it:
+   c. (Done 2026-12-08: owner "test send OK" after the gmail confirm, already-subscribed and manage checks.) (Sign-up, confirm and manage done 2026-12-02; owner found that Save choices showed no confirmation, fixed the same day: a "Saved at <time>" box now appears. Only the Monday digest check below is left.) **Sign up as the only reader.** Open https://plastiverse.live/updates. Pick a topic and a place that get new papers every week, for example Microplastics x World. Enter your test address, complete the security check and select Send. Within a minute a "Confirm" mail should arrive. Check it:
       - In Gmail: the "from" address is @plastiverse.live. Open the small arrow under the sender: "signed-by" says plastiverse.live (DKIM works).
       - Select the confirm button. The /updates/confirm page opens; select Confirm. Then use the "Manage" link in that mail or on the page to change one setting and save it.
       - The first digest arrived Monday, December 7, after the missed feed run was recovered. Edit digest and the stop link reached the correct pages, and the unsubscribe was recorded. The live confirmation was revised. You approved the synthetic email layout with the quoted excerpts starting directly. When ready to check another pilot email, sign up again. In Gmail, check for "Unsubscribe" next to the sender. In ⋮ > Show original, check that the plain-text part reads well and the links go straight to plastiverse.live or doi.org. Test Stop these updates last and check for confirmation.

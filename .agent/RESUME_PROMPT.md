@@ -5,7 +5,7 @@ You are the lead for Plastiverse Live in `C:\Users\scoff\CA_Plastics_Research_Da
 - Run `git status --short | grep -v site/data/ | head -40` and `git log --oneline -5`.
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - Check `git diff HEAD -- .agent/QUESTIONS.md`.
-- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H78 step 3c (revised pilot inbox check), H39, H28, H42, and optional H58.
+- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H84 (read Worker CPU median/P99 in the dashboard), H78 step 4 ("open updates" when ready), H39, H28, H42, and optional H58.
 
 ## Routing
 
@@ -47,7 +47,7 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
 ## Owner-triggered side tasks
 
 - After Monday 2026-12-14: confirm the first ntfy push (cron `41 * * * 1`) in Worker logs or D1 `last_published_week`, then close UPD-HUB.
-- On "test send OK", record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
+- On the owner's H84 numbers (test send OK given 2026-12-08), record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
 - On "open updates", set the approved Worker and site flags, deploy, verify live, and prepare the Buttondown note for the owner to send.
 - After any front-end deploy, run a live Playwright smoke (Haiku). Mocked tests missed four live bugs this session.
 

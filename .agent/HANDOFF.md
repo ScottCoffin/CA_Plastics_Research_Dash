@@ -41,4 +41,4 @@
 
 ## Needs owner input
 
-- H78 step 3c, H39, H28, H42, optional H58.
+- H84 (CPU numbers from the dashboard; H78 step 3c test send OK 2026-12-08), then H78 step 4 "open updates" when the owner is ready, H39, H28, H42, optional H58.
