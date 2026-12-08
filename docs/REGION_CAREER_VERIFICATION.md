@@ -65,3 +65,6 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   other six regions rebuilt with no change in author membership: 1,960 profiles, all with a
   first year, 744 of them early-career. 28 timestamp-only files were reverted.
 - R2: a plan of 2,015 PUTs was applied as 2,015 PUTs, and the replay plan shows 0.
+- Live, after Pages run 48030875847 (`#early=1` at 1440 and 390 px): the Philippines shows 186 of 267, Egypt
+  182 of 398, Ireland 95 of 315, Romania 81 of 290, Finland 113 of 387 and Argentina 87 of 303. Every count
+  matches, with no errors and no horizontal overflow.
