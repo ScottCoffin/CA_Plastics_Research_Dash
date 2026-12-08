@@ -236,6 +236,26 @@ def test_privacy_notice_is_beside_the_form_and_linked_from_the_consent() -> None
     assert "Your inbox, your rules" not in view
 
 
+def test_signup_send_status_and_turnstile_wait_are_visible_and_bounded() -> None:
+    view = _text(VIEW)
+    signup = _block(view, "function signupMarkup()", "export async function mountSignup")
+    assert signup.index('id="upd-email-hint"') < signup.index('data-status="form"')
+    assert signup.index('data-status="form"') < signup.index('id="upd-consent"')
+    assert 'data-status="form" role="status"' in signup
+    assert "export function waitForToken(getToken, subscribe, timeoutMs)" in view
+    assert "waitForToken(() => token, subscribeToken, 15000)" in view
+    assert "Finishing the security check…" in view
+    assert (
+        "The security check did not finish. Tick the box in the security check if one "
+        "appears, then send again."
+    ) in view
+    assert 'send.textContent = "Sending…"' in view
+    assert "send.textContent = sendLabel" in view
+    assert 'status.scrollIntoView?.({block: "nearest"})' in view
+    assert '.upd .upd-status[data-kind="problem"]' in _text(CSS)
+    assert "--pv-coral-ink" in _text(CSS)
+
+
 def test_page_never_prints_dropped_prefill_values_or_api_error_text() -> None:
     view = _text(VIEW)
     for use in re.findall(r"prefill\.dropped[^\n;]*", view):

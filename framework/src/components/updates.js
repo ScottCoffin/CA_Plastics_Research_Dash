@@ -8,6 +8,33 @@ import * as M from "./updates_model.js";
 import {fillRegionsPops} from "./regions_pop.js";
 import {resolveNames, searchEntities, sourceCitedness} from "./updates_lookup.js";
 
+export function waitForToken(getToken, subscribe, timeoutMs) {
+  const current = getToken();
+  if (current) return Promise.resolve(current);
+  return new Promise((resolve) => {
+    let settled = false;
+    let unsubscribe = null;
+    let timeout = null;
+    const finish = (value) => {
+      if (!value || settled) return;
+      settled = true;
+      if (timeout !== null) clearTimeout(timeout);
+      if (typeof unsubscribe === "function") unsubscribe();
+      resolve(value);
+    };
+    unsubscribe = subscribe(finish);
+    if (settled && typeof unsubscribe === "function") unsubscribe();
+    // Recheck after subscribing so a token arriving between the first read and
+    // subscription cannot be missed.
+    finish(getToken());
+    if (!settled) timeout = setTimeout(() => {
+      settled = true;
+      if (typeof unsubscribe === "function") unsubscribe();
+      resolve("");
+    }, timeoutMs);
+  });
+}
+
 export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 
 // Only settings requests include the settings cookie. Network failures come back as status 0.
@@ -488,10 +515,10 @@ function signupMarkup() {
       <button class="upd-btn primary" type="submit" data-send>Send confirmation email</button>
       <p class="upd-help" id="upd-email-hint">Weekly frequency. Change your choices any time.</p>
     </div>
+    <p class="upd-status" data-status="form" role="status"></p>
     <label class="upd-consent"><input id="upd-consent" type="checkbox" required><span>Yes, email me new research that matches the choices above. I understand I can unsubscribe at any time. <a href="#upd-privacy-notice" data-open-notice>How we handle your data</a>.</span></label>
     <div class="upd-turnstile" data-turnstile></div>
     ${PRIVACY_NOTICE}
-    <p class="upd-status" data-status="form" role="status"></p>
   </form>
   <div class="upd-panel" data-success tabindex="-1" hidden>
     <h3>Check your inbox and confirm your email.</h3>
@@ -538,16 +565,30 @@ function bindSignupForm(root, choices) {
   const send = root.querySelector("[data-send]");
   const pauseNotice = root.querySelector("[data-signups-paused]");
   const pausedMessage = "Sign-ups are paused for now. The site and its feeds are still available.";
-  const formStatus = (text) => {
-    root.querySelector('[data-status="form"]').textContent = text;
+  const sendLabel = "Send confirmation email";
+  const formStatus = (text, kind = "") => {
+    const status = root.querySelector('[data-status="form"]');
+    status.textContent = text;
+    if (kind) status.dataset.kind = kind;
+    else delete status.dataset.kind;
+    status.scrollIntoView?.({block: "nearest"});
   };
   alertsApi("/alerts/status").then((result) => {
     if (result.ok && result.data.paused && !send.disabled) pauseNotice.textContent = pausedMessage;
   });
   let token = "";
   let widgetId = null;
-  mountTurnstile(root.querySelector("[data-turnstile]"), "alerts_subscribe", (value) => {
+  const tokenListeners = new Set();
+  const updateToken = (value) => {
     token = value;
+    if (token) for (const listener of tokenListeners) listener(token);
+  };
+  const subscribeToken = (listener) => {
+    tokenListeners.add(listener);
+    return () => tokenListeners.delete(listener);
+  };
+  mountTurnstile(root.querySelector("[data-turnstile]"), "alerts_subscribe", (value) => {
+    updateToken(value);
   })
     .then((id) => {
       widgetId = id;
@@ -556,28 +597,44 @@ function bindSignupForm(root, choices) {
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (send.disabled) return;
     const state = choices.get();
     const email = form.querySelector("#upd-email").value.trim();
     const consent = form.querySelector("#upd-consent").checked;
     const problem = M.choicesProblem(state)
       || (!M.isEmail(email) && "Enter a valid email address.")
       || (!consent && "Tick the consent box to continue.")
-      || (!token && "Complete the security check, then send.")
       || "";
     if (problem) {
-      formStatus(problem);
+      formStatus(problem, "problem");
       return;
     }
     send.disabled = true;
     pauseNotice.textContent = "";
-    formStatus("Sending the confirmation email.");
-    const result = await alertsApi("/alerts/subscribe", {
-      method: "POST",
-      body: M.buildSubscribePayload({state, email, turnstileToken: token}),
-    });
+    if (!token) {
+      formStatus("Finishing the security check…");
+      token = await waitForToken(() => token, subscribeToken, 15000);
+      if (!token) {
+        send.disabled = false;
+        formStatus("The security check did not finish. Tick the box in the security check if one appears, then send again.", "problem");
+        return;
+      }
+    }
+    formStatus("Sending…");
+    send.textContent = "Sending…";
+    let result;
+    try {
+      result = await alertsApi("/alerts/subscribe", {
+        method: "POST",
+        body: M.buildSubscribePayload({state, email, turnstileToken: token}),
+      });
+    } catch {
+      result = {ok: false, status: 0, error: "network"};
+    }
     send.disabled = false;
+    send.textContent = sendLabel;
     // Each token is single use, so the widget is reset after every attempt.
-    token = "";
+    updateToken("");
     resetTurnstile(widgetId);
     if (result.ok) {
       form.hidden = true;
@@ -593,7 +650,7 @@ function bindSignupForm(root, choices) {
     }
     formStatus(M.isNotOpen(result)
       ? "Research updates open soon. Your choices are kept on this page."
-      : M.errorMessage(result.status, result.error));
+      : M.errorMessage(result.status, result.error), "problem");
   });
 }
 
@@ -663,8 +720,8 @@ const recoverMarkup = `
       <input class="upd-input" id="upd-recover-email" type="email" autocomplete="email" placeholder="you@example.org" required>
       <button class="upd-btn primary" type="submit">Send a fresh link</button>
     </div>
-    <div class="upd-turnstile" data-turnstile></div>
     <p class="upd-status" data-status="recover" role="status"></p>
+    <div class="upd-turnstile" data-turnstile></div>
   </form>
 </section>`;
 
@@ -697,10 +754,17 @@ export async function mountManage(root) {
   let recoverWidgetId = null;
   const manage = root.querySelector("[data-manage]");
   const recover = root.querySelector("[data-recover]");
+  const recoverStatus = (message, kind = "") => {
+    const status = recover.querySelector('[data-status="recover"]');
+    status.textContent = message;
+    if (kind) status.dataset.kind = kind;
+    else delete status.dataset.kind;
+    status.scrollIntoView?.({block: "nearest"});
+  };
 
   const showRecover = (message) => {
     recover.hidden = false;
-    if (message) recover.querySelector('[data-status="recover"]').textContent = message;
+    if (message) recoverStatus(message);
     if (!recoverWidget) {
       recoverWidget = mountTurnstile(recover.querySelector("[data-turnstile]"), "alerts_recover", (value) => {
         recoverToken = value;
@@ -709,7 +773,7 @@ export async function mountManage(root) {
           recoverWidgetId = id;
         })
         .catch(() => {
-          recover.querySelector('[data-status="recover"]').textContent = "The security check could not load. Reload this page to try again.";
+          recoverStatus("The security check could not load. Reload this page to try again.");
         });
     }
   };
@@ -726,18 +790,17 @@ export async function mountManage(root) {
     const problem = !M.isEmail(email) ? "Enter a valid email address."
       : !recoverToken ? "Complete the security check, then send."
       : "";
-    const status = recover.querySelector('[data-status="recover"]');
     if (problem) {
-      status.textContent = problem;
+      recoverStatus(problem, "problem");
       return;
     }
     const result = await alertsApi("/alerts/recover", {method: "POST", body: {email, turnstileToken: recoverToken}});
     recoverToken = "";
     resetTurnstile(recoverWidgetId);
-    status.textContent = result.ok
+    recoverStatus(result.ok
       ? "If this address has updates, we sent a fresh link. Check your inbox."
       : M.isNotOpen(result) ? "Research updates open soon."
-      : M.errorMessage(result.status, result.error);
+      : M.errorMessage(result.status, result.error), result.ok || M.isNotOpen(result) ? "" : "problem");
   });
 
   if (!token) {
@@ -785,6 +848,7 @@ export async function mountManage(root) {
       saveLine.textContent = text;
       if (kind) saveLine.dataset.kind = kind;
       else delete saveLine.dataset.kind;
+      saveLine.scrollIntoView?.({block: "nearest"});
     };
     const choices = mountChoices(manage.querySelector("[data-choices]"), {
       catalog,
