@@ -1,0 +1,362 @@
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+from atlas.build.scope_aggregate_views import _bounded_counts, build_scope_views
+from scripts.build_scope_views import main
+
+
+def _parquet(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pq.write_table(pa.Table.from_pylist(rows), path)
+
+
+def _global_data(root: Path) -> Path:
+    data = root / "global"
+    works = [
+        {
+            "work_id": "W0",
+            "title": "Alpha",
+            "doi": "10/x0",
+            "publication_year": 2024,
+            "publication_date": "2024-01-01",
+            "type": "article",
+            "cited_by_count": 5,
+            "primary_topic_name": "Ocean",
+        },
+        {
+            "work_id": "W1",
+            "title": "Beta",
+            "doi": "10/x1",
+            "publication_year": 2024,
+            "publication_date": "2024-01-01",
+            "type": "article",
+            "cited_by_count": 3,
+            "primary_topic_name": "Ocean",
+        },
+        {
+            "work_id": "W2",
+            "title": "Gamma",
+            "publication_year": 2020,
+            "publication_date": "2020-02-01",
+            "type": "review",
+            "cited_by_count": 1,
+            "primary_topic_name": "Policy",
+        },
+        {
+            "work_id": "W3",
+            "title": "No country",
+            "publication_year": 2019,
+            "publication_date": None,
+            "type": "article",
+            "cited_by_count": 0,
+        },
+        {
+            "work_id": "W4",
+            "title": "Unknown",
+            "publication_year": 2021,
+            "publication_date": "2021-01-01",
+            "type": "article",
+            "cited_by_count": 2,
+        },
+    ]
+    regions = [
+        {"work_id": "W0", "region_kind": "country", "region_code": "US-CA"},
+        {"work_id": "W0", "region_kind": "country", "region_code": "EG"},
+        {"work_id": "W0", "region_kind": "country", "region_code": "ZZ"},
+        {"work_id": "W1", "region_kind": "country", "region_code": "US"},
+        {"work_id": "W2", "region_kind": "country", "region_code": "CN"},
+        {"work_id": "W4", "region_kind": "other", "region_code": "ZA"},
+    ]
+    authorships = []
+    for index, work in enumerate(works):
+        authorships.append(
+            {
+                "work_id": work["work_id"],
+                "author_position": 0,
+                "author_id": f"A{index}",
+                "author_name": f"Author {index}",
+                "author_orcid": None,
+                "institution_id": f"I{index % 2}",
+                "institution_name": f"Institution {index % 2}",
+                "institution_ror": None,
+                "institution_country": "US",
+                "institution_type": "education",
+            }
+        )
+    _parquet(data / "works.parquet", works)
+    _parquet(data / "work_regions.parquet", regions)
+    _parquet(data / "authorships.parquet", authorships)
+    _parquet(
+        data / "institutions.parquet",
+        [
+            {
+                "institution_id": "I0",
+                "display_name": "Institution 0",
+                "ror": None,
+                "country_code": "US",
+                "type": "education",
+                "works_n": 3,
+                "authors_n": 3,
+                "first_year": 2019,
+                "last_year": 2024,
+            },
+            {
+                "institution_id": "I1",
+                "display_name": "Institution 1",
+                "ror": None,
+                "country_code": "US",
+                "type": "company",
+                "works_n": 2,
+                "authors_n": 2,
+                "first_year": 2020,
+                "last_year": 2021,
+            },
+        ],
+    )
+    return data
+
+
+def _json(files: dict[Path, bytes], name: str):
+    return json.loads(files[Path(name)])
+
+
+def test_scope_union_world_and_multinational_membership_determinism(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    world = build_scope_views(data, "world", partition_size=2)
+    africa = build_scope_views(data, "africa", partition_size=2)
+    north_america = build_scope_views(data, "north-america", partition_size=2)
+    asia = build_scope_views(data, "asia", partition_size=2)
+    assert _json(world, "membership.json")["workIds"] == ["W0", "W1", "W2", "W3", "W4"]
+    assert _json(africa, "membership.json")["workIds"] == ["W0"]
+    assert _json(north_america, "membership.json")["workIds"] == ["W0", "W1"]
+    assert _json(asia, "membership.json")["workIds"] == ["W2"]
+    assert _json(world, "membership.json")["authorBasis"] == "affiliation-rows"
+    assert world == build_scope_views(data, "world", partition_size=2)
+    assert (
+        _json(world, "membership.json")["membershipVersion"]
+        == _json(build_scope_views(data, "world", partition_size=2), "membership.json")[
+            "membershipVersion"
+        ]
+    )
+
+
+def test_shared_details_by_stable_id_without_scope_work_export(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    africa = build_scope_views(data, "africa", partition_size=2)
+    north_america = build_scope_views(data, "north-america", partition_size=2)
+    detail = next(path for path in africa if path.as_posix().startswith("shared/works/"))
+    shard = json.loads(africa[detail])
+    assert shard["schema"] == "shared-work-details-v1"
+    assert detail.stem == hashlib.sha256(b"W0").hexdigest()[:2]
+    assert list(shard["records"]) == ["W0"]
+    page = _json(africa, "views/evidence_detail/1.json")
+    assert page["rows"][0]["work_id"] == "W0"
+    assert "works_detail.json" not in {path.name for path in africa}
+    assert _json(north_america, "views/evidence_detail/1.json")["rows"][0]["work_id"] == "W0"
+
+
+def test_evidence_partition_completeness_ordering_paging_and_cross_shard_counts(
+    tmp_path: Path,
+) -> None:
+    data = _global_data(tmp_path)
+    files = build_scope_views(data, "world", partition_size=2)
+    manifest = _json(files, "views/evidence_manifest.json")
+    assert manifest["partitionSize"] == 2
+    partitions = [json.loads(files[Path("views") / p["file"]]) for p in manifest["partitions"]]
+    assert [(part["start"], part["end"]) for part in partitions] == [(0, 2), (2, 4), (4, 5)]
+    ids = [wid for part in partitions for wid in part["work_id"]]
+    assert ids == ["W0", "W1", "W2", "W3", "W4"]
+    assert len(ids) == sum(part["end"] - part["start"] for part in partitions) == manifest["count"]
+    facets = _json(files, "views/evidence_bundle/" + manifest["bundleVersion"] + "/facets.json")
+    assert facets["encoding"] == "posting-leb128-v1"
+    assert [(part["start"], part["end"]) for part in facets["partitions"]] == [
+        (0, 2),
+        (2, 4),
+        (4, 5),
+    ]
+    value_ids = {
+        facet: {row["label"]: row["id"] for row in values}
+        for facet, values in facets["values"].items()
+    }
+    assert "plastic" not in facets["values"]
+    assert "ca_led" not in facets["values"]
+    assert "oa" not in facets["values"]
+    assert not any(path.as_posix().endswith(".bin") for path in files)
+    decoded_by_partition = []
+    encoded_ids_by_partition = []
+    for partition in facets["partitions"]:
+        payload = _json(files, "views/" + partition["file"])
+        assert payload["schema"] == "evidence-facet-postings-v1"
+        encoded_ids_by_partition.append(payload["postings"])
+        decoded_facets = {}
+        for facet, postings in payload["postings"].items():
+            assert set(map(int, postings)) <= {
+                value_ids[facet][label] for label in value_ids[facet]
+            }
+            decoded_facets[facet] = {}
+            labels_by_id = {value: label for label, value in value_ids[facet].items()}
+            for value_id, encoded in postings.items():
+                data = __import__("base64").b64decode(encoded)
+                ordinals = []
+                value = shift = last = 0
+                for byte in data:
+                    value |= (byte & 127) << shift
+                    if byte & 128:
+                        shift += 7
+                    else:
+                        last += value
+                        ordinals.append(last)
+                        value = shift = 0
+                assert ordinals == sorted(set(ordinals))
+                assert all(
+                    0 <= ordinal < partition["end"] - partition["start"] for ordinal in ordinals
+                )
+                decoded_facets[facet][labels_by_id[int(value_id)]] = ordinals
+        decoded_by_partition.append(decoded_facets)
+    # Dense reference membership for the first partition's Ocean topic is works 0 and 1.
+    assert decoded_by_partition[0]["topic"]["Ocean"] == [0, 1]
+    assert decoded_by_partition[1]["topic"]["Policy"] == [0]
+    institution_value_id = value_ids["institution"]["I0"]
+    assert str(institution_value_id) in encoded_ids_by_partition[0]["institution"]
+    assert str(institution_value_id) in encoded_ids_by_partition[2]["institution"]
+    counts = _json(files, "views/evidence_facet_counts.json")
+    assert counts["schema"] == "evidence-facet-counts-v1"
+    assert "otherCount" in counts["facets"]["institution"]
+    assert len(files[Path("views/evidence_facet_counts.json")]) <= 150_000
+    core = _json(files, "views/evidence_core.json")
+    assert core["schema"] == "evidence-core-v1" and core["count"] == len(ids)
+    details = [
+        json.loads(files[Path(f"views/evidence_detail/{n}.json")])
+        for n in range(1, core["detailPages"] + 1)
+    ]
+    ranked = [row["work_id"] for page in details for row in page["rows"]]
+    assert ranked == ["W0", "W1", "W4", "W2", "W3"]
+    assert [len(page["rows"]) for page in details] == [5]
+    assert sum(len(part["work_id"]) for part in partitions) == len(ranked) == 5
+
+
+def test_author_and_institution_pages_filters_and_hash_partitions(tmp_path: Path) -> None:
+    files = build_scope_views(_global_data(tmp_path), "world", partition_size=3)
+    authors = _json(files, "views/authors_summary.json")
+    assert (authors["schema"], authors["count"], authors["pageSize"]) == (1, 5, 36)
+    assert len(files[Path("views/authors_summary.json")]) <= 150_000
+    assert all(len(facet["values"]) <= 100 for facet in authors["facetCounts"].values())
+    first = _json(files, "views/authors_pages/1.json")
+    assert [row["author_id"] for row in first] == ["A0", "A1", "A2", "A3", "A4"]
+    assert first[0]["work_count"] == 1
+    author_index = _json(files, "views/authors_index.json")
+    author_parts = [
+        json.loads(files[Path("views") / part["file"]]) for part in author_index["partitions"]
+    ]
+    assert [part["end"] - part["start"] for part in author_parts] == [3, 2]
+    assert author_parts[0]["postings"]["institution"]["I0"] == [0, 2]
+    assert author_parts[0]["facetCounts"]["institution"]["I0"] == 2
+    search = _json(files, "views/authors_search.json")
+    assert len(search["partitions"]) == 2
+    institution_summary = _json(files, "views/institutions_summary.json")
+    assert institution_summary["count"] == 2
+    assert len(files[Path("views/institutions_summary.json")]) <= 150_000
+    assert all(
+        len(value["values"]) <= 100
+        for value in institution_summary["facetCounts"].values()
+        if isinstance(value, dict)
+    )
+    assert institution_summary["partitions"] == sorted(institution_summary["partitions"])
+    indexed = [
+        json.loads(files[path])
+        for path in files
+        if path.as_posix().startswith("views/institutions_index/")
+    ]
+    assert sum(len(part["rows"]) for part in indexed) == 2
+    assert sum(sum(part["facetCounts"]["type"].values()) for part in indexed) == 2
+    institutions = _json(files, "views/institutions_pages/1.json")
+    assert [row["institution"]["inst_id"] for row in institutions] == ["I0", "I1"]
+    assert len(files[Path("views/authors_index.json")]) <= 100_000
+
+
+def test_summary_facet_counts_keep_top_hundred_and_other_count() -> None:
+    bounded = _bounded_counts({f"v{i:03}": 101 - i for i in range(101)})
+    assert len(bounded["values"]) == 100
+    assert bounded["values"][0] == {"label": "v000", "count": 101}
+    assert bounded["otherCount"] == 1
+    assert bounded["distinct"] == 101
+
+
+def test_single_value_aggregate_facets_are_omitted(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    files = build_scope_views(data, "africa", partition_size=1)
+    manifest = _json(files, "views/evidence_manifest.json")
+    facets = _json(files, "views/evidence_bundle/" + manifest["bundleVersion"] + "/facets.json")
+    assert facets["values"] == {}
+    assert all(
+        not part["postings"]
+        for part in (_json(files, "views/" + item["file"]) for item in facets["partitions"])
+    )
+
+
+def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    output = tmp_path / "out"
+    shared_shard = hashlib.sha256(b"W0").hexdigest()[:2]
+    retained_id = next(
+        candidate
+        for number in range(1000)
+        if (candidate := f"OLD{number}")
+        and hashlib.sha256(candidate.encode()).hexdigest()[:2] == shared_shard
+    )
+    retained_file = output / f"shared/works/{shared_shard}.json"
+    retained_file.parent.mkdir(parents=True)
+    retained_file.write_text(
+        json.dumps(
+            {
+                "schema": "shared-work-details-v1",
+                "records": {retained_id: {"work_id": retained_id, "title": "Retained"}},
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert (
+        main(
+            [
+                "--global-data",
+                str(data),
+                "--out",
+                str(output),
+                "--scope",
+                "africa",
+                "--scope",
+                "north-america",
+            ]
+        )
+        == 0
+    )
+    assert json.loads((output / "africa/membership.json").read_bytes())["workIds"] == ["W0"]
+    assert (output / "north-america/views/evidence_core.json").is_file()
+    shared = json.loads(retained_file.read_bytes())
+    assert list(shared["records"]) == sorted(["W0", retained_id])
+
+
+def test_title_partitions_cover_every_work_once_and_nest_in_core_partitions(
+    tmp_path: Path,
+) -> None:
+    files = build_scope_views(_global_data(tmp_path), "world", partition_size=8)
+    manifest = _json(files, "views/evidence_manifest.json")
+    bundle = manifest["bundleVersion"]
+    titles = _json(files, f"views/evidence_bundle/{bundle}/titles.json")
+    spans = [(part["start"], part["end"]) for part in titles["partitions"]]
+    assert spans[0][0] == 0 and spans[-1][1] == titles["count"] == manifest["count"]
+    assert all(left[1] == right[0] for left, right in zip(spans, spans[1:], strict=False))
+    core = [(part["start"], part["end"]) for part in manifest["partitions"]]
+    assert all(any(lo <= start and end <= hi for lo, hi in core) for start, end in spans)
+    total = 0
+    for part in titles["partitions"]:
+        body = _json(files, f"views/{part['file']}")
+        assert len(body["titles"]) == part["end"] - part["start"]
+        total += len(body["titles"])
+    assert total == manifest["count"]

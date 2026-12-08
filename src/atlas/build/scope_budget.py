@@ -8,14 +8,17 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Literal
 
-from atlas.build.scope_payloads import SUMMARY_LIMIT, VIEWS
 from atlas.regions.scope import DEFAULT_REGION_SLUG
 
 RAW_LIMIT = 2_000_000
 # The IA target is 500 KB brotli; gzip level 9, mtime 0, per file, is the stricter stand-in
 # because brotli is not a dependency.
 GZIP_LIMIT = 500_000
+OVERVIEW_RAW_LIMIT = 150_000
+SUMMARY_LIMIT = 150_000
+VIEWS = ("authors", "institutions")
 SCOPE_VIEWS = (*VIEWS, "evidence")
+AGGREGATE_VIEWS = ("overview", "network", *SCOPE_VIEWS)
 
 
 @dataclass(frozen=True)
@@ -30,6 +33,13 @@ class BudgetResult:
 def first_data_paths(region_folder: Path, view: str, views_dir: Path | None = None) -> list[Path]:
     """Return the files fetched to show the first data for a scope view."""
     views = views_dir if views_dir is not None else region_folder / "views"
+    if view == "overview":
+        # The registry lives beside scope folders under views-root, or beside region.json
+        # for the conventional site/data layout.
+        registry = region_folder.parent / "regions.json"
+        return [region_folder / "region.json", registry]
+    if view == "network":
+        return [views / "network.json"]
     if view in VIEWS:
         return [
             views / f"{view}_summary.json",
@@ -37,7 +47,16 @@ def first_data_paths(region_folder: Path, view: str, views_dir: Path | None = No
             views / f"{view}_index.json",
         ]
     if view == "evidence":
-        # The core names its immutable bundle folder; an unreadable core fails as a missing file.
+        manifest_path = views / "evidence_manifest.json"
+        if manifest_path.is_file():
+            json.loads(manifest_path.read_bytes())
+            return [
+                manifest_path,
+                views / "evidence_core.json",
+                views / "evidence_facet_counts.json",
+                views / "evidence_detail/1.json",
+            ]
+        # Country compatibility format: the core names its immutable bundle folder.
         try:
             version = json.loads((views / "evidence_core.json").read_bytes())["bundleVersion"]
         except (OSError, ValueError, KeyError, TypeError):
@@ -67,14 +86,27 @@ def check_region(
     *,
     views_dir: Path | None = None,
     require_evidence: bool = False,
+    aggregate: bool = False,
+    registry_path: Path | None = None,
 ) -> list[BudgetResult]:
     """Check first-load budgets for authors, institutions, and evidence."""
     views = views_dir if views_dir is not None else folder / "views"
     results: list[BudgetResult] = []
-    for view in SCOPE_VIEWS:
-        paths = first_data_paths(folder, view, views)
+    for view in AGGREGATE_VIEWS if aggregate else SCOPE_VIEWS:
+        if view == "evidence" and aggregate and not (views / "evidence_manifest.json").is_file():
+            results.append(
+                BudgetResult(view, 0, 0, "fail", "missing required evidence_manifest.json")
+            )
+            continue
+        try:
+            paths = first_data_paths(folder, view, views)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            results.append(BudgetResult(view, 0, 0, "fail", f"invalid opening manifest: {error}"))
+            continue
+        if view == "overview" and registry_path is not None:
+            paths[1] = registry_path
         if view == "evidence" and not (views / "evidence_core.json").is_file():
-            if require_evidence and slug != DEFAULT_REGION_SLUG:
+            if require_evidence and (aggregate or slug != DEFAULT_REGION_SLUG):
                 results.append(BudgetResult(view, 0, 0, "fail", "missing evidence_core.json"))
             else:
                 results.append(BudgetResult(view, 0, 0, "legacy", "evidence view not built"))
@@ -83,7 +115,11 @@ def check_region(
         missing = [path for path in paths if not path.is_file()]
         if missing:
             names = ", ".join(
-                path.relative_to(folder if folder in path.parents else views).as_posix()
+                path.relative_to(folder).as_posix()
+                if folder in path.parents
+                else path.relative_to(views).as_posix()
+                if views in path.parents
+                else path.as_posix()
                 for path in missing
             )
             results.append(BudgetResult(view, 0, 0, "fail", f"missing required files: {names}"))
@@ -99,8 +135,64 @@ def check_region(
             summary_size = paths[0].stat().st_size
             if summary_size > SUMMARY_LIMIT:
                 reasons.append(f"summary {summary_size:,} exceeds {SUMMARY_LIMIT:,}")
+        if view == "overview" and paths[0].stat().st_size > OVERVIEW_RAW_LIMIT:
+            reasons.append(
+                f"overview {paths[0].stat().st_size:,} exceeds {OVERVIEW_RAW_LIMIT:,} raw bytes"
+            )
         results.append(
             BudgetResult(view, raw, compressed, "fail" if reasons else "pass", "; ".join(reasons))
+        )
+    if aggregate:
+        shared = folder.parent / "shared"
+        candidates = sorted(
+            (
+                path
+                for base in (views, shared)
+                if base.is_dir()
+                for path in base.rglob("*")
+                if path.is_file()
+            ),
+            key=lambda path: path.as_posix(),
+        )
+        sizes = []
+        offenders = []
+        for path in candidates:
+            raw_size, gzip_size = measure([path])
+            sizes.append((raw_size, gzip_size, path))
+            if raw_size > RAW_LIMIT or gzip_size > GZIP_LIMIT:
+                offenders.append((raw_size, gzip_size, path))
+        largest = sorted(
+            sizes,
+            key=lambda item: (-max(item[0] / RAW_LIMIT, item[1] / GZIP_LIMIT), item[2].as_posix()),
+            reverse=False,
+        )[:5]
+        details = []
+        for raw_size, gzip_size, path in sorted(
+            offenders,
+            key=lambda item: (-max(item[0] / RAW_LIMIT, item[1] / GZIP_LIMIT), item[2].as_posix()),
+        )[:5]:
+            details.append(
+                f"{path.relative_to(folder.parent).as_posix()} "
+                f"({raw_size:,} raw, {gzip_size:,} gzip)"
+            )
+        reason = (
+            "oversize files: " + "; ".join(details)
+            if offenders
+            else "largest files: "
+            + "; ".join(
+                f"{path.relative_to(folder.parent).as_posix()} "
+                f"({raw_size:,} raw, {gzip_size:,} gzip)"
+                for raw_size, gzip_size, path in largest
+            )
+        )
+        results.append(
+            BudgetResult(
+                "on-demand",
+                max((raw for raw, _, _ in sizes), default=0),
+                max((compressed for _, compressed, _ in sizes), default=0),
+                "fail" if offenders else "pass",
+                reason,
+            )
         )
     return results
 

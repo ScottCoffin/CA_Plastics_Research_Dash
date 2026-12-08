@@ -511,12 +511,20 @@ def build_region_export(
     generated_at: str,
     *,
     metrics_path: str | Path = DEFAULT_AUTHOR_METRICS,
+    membership_work_ids: Iterable[str] | AbstractSet[str] | None = None,
 ) -> RegionExport:
-    """Build region payloads from partition rows and the optional author metrics cache."""
+    """Build region payloads from partition rows and the optional author metrics cache.
+
+    ``membership_work_ids`` is the aggregate-scope selection seam. When supplied, it replaces
+    country membership and intentionally bypasses the country institution filter. Omitting it
+    preserves the established single-ISO export byte-for-byte.
+    """
     code = iso.upper()
-    region_ids = {
-        w for w, codes in read_work_countries(inputs.work_regions).items() if code in codes
-    }
+    region_ids = (
+        set(membership_work_ids)
+        if membership_work_ids is not None
+        else {w for w, codes in read_work_countries(inputs.work_regions).items() if code in codes}
+    )
     works_by_id = {r["work_id"]: r for r in inputs.works if r["work_id"] in region_ids}
     inst_meta = {
         r["institution_id"]: r
@@ -539,7 +547,8 @@ def build_region_export(
     included = sorted(
         w
         for w, rows in rows_by_work.items()
-        if any(_text(r.get("institution_id")) in region_inst for r in rows)
+        if membership_work_ids is not None
+        or any(_text(r.get("institution_id")) in region_inst for r in rows)
     )
 
     # Per work: ordered distinct authors, institution ids, and a full and index record.

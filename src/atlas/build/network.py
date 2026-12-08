@@ -20,6 +20,9 @@ from typing import Any
 
 SCHEMA_VERSION = "s9.4-v1.1"
 DEFAULT_NODE_CAP = 400
+DEFAULT_EDGE_CAP = 10_000
+NETWORK_RAW_LIMIT = 2_000_000
+NETWORK_GZIP_LIMIT = 500_000
 SEED = 42
 # ForceAtlas2 settings mirror graphology's inferSettings(graph) (the page's own "Re-run layout"):
 # scaling ratio 10, strong gravity 0.05, node mass 1 + weighted degree, linear attraction.
@@ -334,6 +337,157 @@ def build_network(
         "nodes": node_rows,
         "edges": edge_rows,
     }
+
+
+def _compact_json(payload: Mapping[str, Any]) -> bytes:
+    import json
+
+    return (
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+    ).encode("utf-8")
+
+
+def _bounded_payload(
+    payload: dict[str, Any], *, edge_cap: int, raw_limit: int, gzip_limit: int
+) -> dict[str, Any]:
+    """Apply deterministic lowest-weight edge pruning until serialized limits are met."""
+    import gzip
+
+    edges = sorted(
+        payload["edges"], key=lambda row: (float(row["weight"]), row["source"], row["target"])
+    )
+    trimmed = max(0, len(edges) - edge_cap)
+    kept = edges[trimmed:]
+    if trimmed:
+        payload["edges"] = sorted(kept, key=lambda row: (row["source"], row["target"]))
+
+    def fits(count: int) -> bool:
+        removed = trimmed + count
+        payload["edges"] = sorted(
+            edges[trimmed + count :], key=lambda row: (row["source"], row["target"])
+        )
+        if removed:
+            payload["method"]["pruning"] = (
+                f"Removed {removed} lowest-weight edges; ties by (source,target)."
+            )
+        else:
+            payload["method"].pop("pruning", None)
+        body = _compact_json(payload)
+        return (
+            len(body) <= raw_limit
+            and len(gzip.compress(body, compresslevel=9, mtime=0)) <= gzip_limit
+        )
+
+    available = len(edges) - trimmed
+    if not fits(0):
+        low, high = 1, available
+        if not fits(high):
+            payload["method"]["pruning"] = (
+                "lowest-weight edges removed; node payload alone exceeds byte budget"
+            )
+            raise ValueError("network node payload exceeds raw or gzip opening budget")
+        while low < high:
+            middle = (low + high) // 2
+            if fits(middle):
+                high = middle
+            else:
+                low = middle + 1
+        # fits() slices from the current `trimmed`; apply the winning count before advancing it.
+        fits(low)
+        trimmed += low
+    else:
+        payload["edges"] = sorted(edges[trimmed:], key=lambda row: (row["source"], row["target"]))
+
+    return payload
+
+
+def build_aggregate_network(
+    membership: Mapping[str, Any],
+    works: Iterable[Mapping[str, Any]],
+    authorships: Iterable[Mapping[str, Any]],
+    author_records: Iterable[Mapping[str, Any]] = (),
+    institutions: Iterable[Mapping[str, Any]] = (),
+    *,
+    node_cap: int = DEFAULT_NODE_CAP,
+    edge_cap: int = DEFAULT_EDGE_CAP,
+    raw_limit: int = NETWORK_RAW_LIMIT,
+    gzip_limit: int = NETWORK_GZIP_LIMIT,
+    generated_at: str = "",
+) -> dict[str, Any]:
+    """Build a bounded aggregate graph using only the public membership and Parquet row shapes."""
+    node_cap = min(int(node_cap), DEFAULT_NODE_CAP)
+    edge_cap = min(int(edge_cap), DEFAULT_EDGE_CAP)
+    work_ids = membership.get("workIds")
+    if membership.get("schema") != "scope-membership-v1" or not isinstance(work_ids, list):
+        raise ValueError("invalid scope-membership-v1 membership")
+    member_ids = set(map(str, work_ids))
+    work_by_id = {
+        str(row.get("work_id")): row for row in works if str(row.get("work_id")) in member_ids
+    }
+    author_work_ids: dict[str, set[str]] = defaultdict(set)
+    author_institution_ids: dict[str, set[str]] = defaultdict(set)
+    author_institution_names: dict[str, set[str]] = defaultdict(set)
+    by_work: dict[str, set[str]] = defaultdict(set)
+    for row in authorships:
+        work_id, author_id = str(row.get("work_id") or ""), str(row.get("author_id") or "")
+        if work_id in member_ids and author_id:
+            by_work[work_id].add(author_id)
+            author_work_ids[author_id].add(work_id)
+            institution_id = str(row.get("institution_id") or "")
+            institution_name = str(row.get("institution_name") or "")
+            if institution_id:
+                author_institution_ids[author_id].add(institution_id)
+            if institution_name:
+                author_institution_names[author_id].add(institution_name)
+    records = {str(row.get("author_id")): row for row in author_records if row.get("author_id")}
+    authors = []
+    for author_id, ids in author_work_ids.items():
+        record = records.get(author_id, {})
+        authors.append(
+            {
+                "author_id": author_id,
+                "name": record.get("name") or author_id,
+                "work_count": len(ids),
+                "cited_by_count": int(record.get("cited_by_count") or 0),
+                "ca_plastic_works_count": len(ids),
+                "plastic_citations": int(record.get("cited_by_count") or 0),
+                "top_topics": list(record.get("top_topics") or []),
+                "institution_ids": sorted(author_institution_ids[author_id]),
+                "primary_affiliations": sorted(author_institution_names[author_id]),
+            }
+        )
+    graph_works = []
+    for work_id, row in work_by_id.items():
+        work = dict(row)
+        work.update({"author_ids": sorted(by_work.get(work_id, set())), "plastic_related": True})
+        work["year"] = work.get("publication_year")
+        work["domain_tags"] = (
+            [work.get("primary_topic_name")] if work.get("primary_topic_name") else []
+        )
+        graph_works.append(work)
+    index = {"authors": authors, "works": graph_works, "generated_at": generated_at}
+    base = build_network(index, institutions, cap=node_cap, generated_at=generated_at)
+    # Aggregate counts rank nodes by scoped work count; retain only authors with a collaboration.
+    base["method"]["works"] = "all member works (affiliation-row membership; unscreened)"
+    base["method"]["node_rank"] = (
+        "descending scoped work_count, descending citation count, author_id"
+    )
+    base["method"]["world_view"] = (
+        "bounded Focus/community opening view"
+        if membership.get("scope") == "world"
+        else "bounded aggregate community view"
+    )
+    base["method"]["node_cap"] = min(node_cap, DEFAULT_NODE_CAP)
+    if len(base["nodes"]) > min(node_cap, DEFAULT_NODE_CAP):
+        base["nodes"] = base["nodes"][: min(node_cap, DEFAULT_NODE_CAP)]
+    # Build helpers cap nodes already; a custom caller cannot exceed the contract cap.
+    actual_nodes = {node["id"] for node in base["nodes"]}
+    base["edges"] = [
+        edge
+        for edge in base["edges"]
+        if edge["source"] in actual_nodes and edge["target"] in actual_nodes
+    ]
+    return _bounded_payload(base, edge_cap=edge_cap, raw_limit=raw_limit, gzip_limit=gzip_limit)
 
 
 REGION_WORKS_METHOD = (
