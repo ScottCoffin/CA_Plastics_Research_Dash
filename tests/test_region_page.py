@@ -23,7 +23,7 @@ STYLE = SRC / "components" / "region_page.css"
 ATLAS = SRC / "components" / "atlas.js"
 EXPLORE = SRC / "components" / "explore.js"
 FIXTURE = ROOT / "tests" / "fixtures" / "region_v1_fixture.json"
-PAGES = {"norway": SRC / "norway" / "index.md", "belgium": SRC / "belgium" / "index.md"}
+PAGES = {"norway": SRC / "[scope]" / "index.md", "belgium": SRC / "[scope]" / "index.md"}
 POSTBUILD = ROOT / "framework" / "scripts" / "postbuild.mjs"
 HEX_COLOUR = re.compile(
     r"#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{4}|[0-9a-fA-F]{3})(?![0-9A-Za-z_-])"
@@ -224,7 +224,7 @@ def test_fixture_is_region_v1_with_six_sections() -> None:
 @pytest.mark.parametrize("slug", ["norway", "belgium"])
 def test_region_page_is_a_thin_mount_of_the_shared_component(slug: str) -> None:
     text = PAGES[slug].read_text(encoding="utf-8")
-    assert text.startswith("---\n") and f"title: {slug.capitalize()} " in text
+    assert text.startswith("---\n") and "title: ATLAS-SCOPE-NAME-TOKEN " in text
     # EM-SCOPE-3: the top bar and footer come from the Framework config; the scope bar is mounted.
     assert "header: false" not in text and "footer: false" not in text
     assert '<div data-scope-shell="index"></div>' in text
@@ -232,7 +232,7 @@ def test_region_page_is_a_thin_mount_of_the_shared_component(slug: str) -> None:
     assert "ntfy.sh" not in text
     assert '<link rel="stylesheet" href="../components/region_page.css">' in text
     assert 'import {mountRegion} from "../components/region_page.js";' in text
-    assert f'mountRegion(document.querySelector("#rg-root"), "{slug}")' in text
+    assert 'mountRegion(document.querySelector("#rg-root"), scope)' in text
     assert "Figures" not in text  # the footer note comes from region.json, not from the page
     assert not re.search(r"\bexperts?\b", text, re.IGNORECASE)
 

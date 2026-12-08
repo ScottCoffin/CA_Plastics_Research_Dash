@@ -362,8 +362,8 @@ def test_load_sources_reads_a_regional_glossary_when_present(tmp_path: Path) -> 
     labels = tmp_path / "framework" / "src" / "components" / "shared"
     labels.mkdir(parents=True)
     (labels / "labels.js").write_text("", encoding="utf-8")
-    (tmp_path / "framework" / "src" / "norway").mkdir(parents=True)
-    (tmp_path / "framework" / "src" / "norway" / "glossary.md").write_text(
+    (tmp_path / "framework" / "src" / "[scope]").mkdir(parents=True)
+    (tmp_path / "framework" / "src" / "[scope]" / "glossary.md").write_text(
         GLOSSARY_MD, encoding="utf-8"
     )
 

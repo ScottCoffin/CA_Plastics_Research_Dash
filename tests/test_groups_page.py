@@ -101,10 +101,11 @@ def test_map_has_count_legend_and_real_regional_atlas_links() -> None:
     assert 'import {siteRoot} from "./atlas.js"' in module
     assert "new URL(`${prefix}institutions`, base).href" in module
     assert "new URL(`${prefix}evidence`, base).href" in module
-    for region in ("california", "norway", "belgium"):
-        assert (ROOT / "framework" / "src" / region / "index.md").is_file()
-        assert (ROOT / "framework" / "src" / region / "institutions.md").is_file()
-        assert (ROOT / "framework" / "src" / region / "evidence.md").is_file()
+    california = ROOT / "framework" / "src" / "california"
+    shared = ROOT / "framework" / "src" / "[scope]"
+    for page in ("index", "institutions", "evidence"):
+        assert (california / f"{page}.md").is_file()
+        assert (shared / f"{page}.md").is_file()
 
 
 def test_lede_states_who_is_listed_and_what_not_yet_tagged_means() -> None:

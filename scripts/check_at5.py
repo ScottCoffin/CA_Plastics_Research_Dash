@@ -3,9 +3,9 @@
 Static checks (always; no Node needed):
   - @observablehq/framework pinned to exactly 1.13.4 in package.json and package-lock.json;
   - the config drops external stylesheets (globalStylesheets: []), and every nav page has a source;
-  - global pages (GLOBAL_PAGES) sit at the top of framework/src/; every other page sits in a
-    region folder
-    (framework/src/california/, PLAT-1); atlas.js resolves data/ from the site root;
+  - global pages (GLOBAL_PAGES) sit at the top of framework/src/; California pages remain under
+    framework/src/california/, while templated country pages resolve through framework/src/[scope]/;
+    atlas.js resolves data/ from the site root;
   - data files named in regionDataUrl("..."), globalDataUrl("..."), rootDataUrl("...") and
     loadJson("...") literals exist in the folder their helper names: site/data/california/ (the
     default for regionDataUrl and loadJson), site/data/global/, or site/data/ (rootDataUrl, or
@@ -32,7 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from atlas.regions.atlas import atlas_regions, templated_slugs  # noqa: E402
+from atlas.regions.atlas import atlas_regions, region_routes, templated_slugs  # noqa: E402
 
 FW = ROOT / "framework"
 SRC = FW / "src"
@@ -53,6 +53,9 @@ EXTERNAL_HOSTS = (
 REGIONS = tuple(region.slug for region in atlas_regions())
 # Region pages sharing components/region_page.js (REG-1); not in the nav groups.
 REGION_PAGES = tuple(f"{slug}/index" for slug in templated_slugs())
+SCOPE_ROUTES = frozenset(
+    {"index", *(route for _, route in region_routes()), "institution", "topics"}
+)
 # Data helpers in framework/src/components/atlas.js -> folder under site/data/ ("" is site/data/).
 # loadJson(path) defaults to the California folder; its {url: helper} option picks another one.
 DATA_HELPER_FOLDERS = {"regionDataUrl": "california", "globalDataUrl": "global", "rootDataUrl": ""}
@@ -110,14 +113,21 @@ def static_problems() -> list[str]:
     for page in [*pages, *EXTRA_PAGES, *REGION_PAGES, "index"]:
         if page.count("/") > 1 or ("/" in page and page.split("/")[0] not in REGIONS):
             problems.append(f"page {page!r} must be index or sit in a region folder {REGIONS}")
-        if not (SRC / f"{page}.md").is_file():
+        parts = page.split("/", 1)
+        if len(parts) == 2 and parts[0] in templated_slugs():
+            source = SRC / "[scope]" / f"{parts[1]}.md"
+        else:
+            source = SRC / f"{page}.md"
+        if not source.is_file():
             problems.append(f"missing page source framework/src/{page}.md")
     for md in SRC.glob("**/*.md"):
         rel = md.relative_to(SRC)
         in_region = len(rel.parts) == 2 and rel.parts[0] in REGIONS
-        if rel.as_posix() not in GLOBAL_PAGES and not in_region:
+        in_scope = len(rel.parts) == 2 and rel.parts[0] == "[scope]" and rel.stem in SCOPE_ROUTES
+        if rel.as_posix() not in GLOBAL_PAGES and not in_region and not in_scope:
             problems.append(
-                f"{md.relative_to(ROOT).as_posix()}: pages are {GLOBAL_PAGES} or src/<region>/*.md"
+                f"{md.relative_to(ROOT).as_posix()}: pages are global, California, or registered "
+                "src/[scope] routes"
             )
 
     referenced: set[tuple[str, str]] = set()

@@ -225,6 +225,11 @@ export default {
   home: '<span class="atlas-home-brand"><img src="' + CA_MARK + '" alt=""><span>Plastiverse Live</span></span>',  // links to the global page (/)
   // The sidebar's home link is the global page (/); the California overview is its first entry.
   pages: [{name: "California overview", path: "/california/"}, ...PAGE_GROUPS],
+  // Country routes render from one parameterised Markdown set. Dynamic paths enumerate only
+  // registry scopes that opted into the shared pages; California keeps its hand-written files.
+  dynamicPaths: ATLAS_REGIONS.filter(({templated}) => templated).flatMap(({slug}) => [
+    ...new Set(["index", ...REGION_ROUTES.map(([, route]) => route), "institution", "topics"]),
+  ].map((route) => `/${slug}/${route}`)),
   header: regionHeader,
   // Owner 2026-11-17: the footer credits the creator instead of the former disclaimer.
   footer: regionFooter

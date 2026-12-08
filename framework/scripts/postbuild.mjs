@@ -11,14 +11,18 @@ import {copyFileSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileS
 import {dirname, join, relative, sep} from "node:path";
 import {fileURLToPath} from "node:url";
 import frameworkConfig from "../observablehq.config.js";
-import {ATLAS_REGIONS} from "../src/components/region_registry.js";
+import {ATLAS_REGIONS, REGION_ROUTES} from "../src/components/region_registry.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dist = join(here, "..", process.env.ATLAS_FW_OUT || "dist");
 const siteAssets = join(here, "..", "..", "site", "assets");
 const globalData = join(siteAssets, "..", "data", "global");
 const REGION_SHELL_ASSETS = ["fonts/SchibstedGrotesk-Variable-latin.woff2", "fonts/MartianMono-Regular-latin.woff2"];
-const REGION_SLUG_ALTERNATION = ATLAS_REGIONS.map(({slug}) => slug).join("|");
+const REGION_SHELL_VIEWS = new Set([
+  "index", ...REGION_ROUTES.map(([, route]) => route), "institution", "topics",
+  // California's hand-written module/reference pages remain static.
+  "monitoring", "funding", "policy", "resources", "quality", "styleguide",
+]);
 const FONT_PRELOAD =
   '<link rel="preload" href="./assets/fonts/SchibstedGrotesk-Variable-latin.woff2" ' +
   'as="font" type="font/woff2" crossorigin>';
@@ -53,6 +57,17 @@ if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_S
 // `page` is the built file's path below dist without ".html", with "/" separators: "index" for the
 // global page, "california/authors" for a California page (PLAT-1).
 export function fixHtml(html, page) {
+  const [metadataSlug, scopeView] = page.split("/");
+  const scope = ATLAS_REGIONS.find(({slug, templated}) => templated && slug === metadataSlug);
+  if (scope && scopeView) {
+    // Framework HTML-escapes apostrophes in title text as &#x27;; keep its original title markup
+    // and suffix while substituting the scope name.
+    const titleName = scope.name.replace(/'/g, "&#x27;");
+    html = html.replace(/<title>[\s\S]*?<\/title>/, (title) =>
+      title.replaceAll("ATLAS-SCOPE-NAME-TOKEN", titleName)
+    );
+    html = html.replaceAll("ATLAS-SCOPE-NAME-TOKEN", scope.name);
+  }
   // Add stable page metadata first; fixTemplate then owns the final head ordering.
   const titled = page.includes("/") ? html : html.replace(
     /<title>([^<]+) \| CA Plastics Research Atlas<\/title>/,
@@ -62,11 +77,18 @@ export function fixHtml(html, page) {
   if (page === "about" && fixed.includes('data-coverage="works"')) {
     fixed = fillAboutCoverage(fixed);
   }
-  const sharedShellPage = page === "author" || new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
+  const [scopeSlug, view] = page.split("/");
+  const sharedShellPage = page === "author" || (
+    REGION_SHELL_VIEWS.has(view) && ATLAS_REGIONS.some(({slug}) => slug === scopeSlug)
+  );
   if (sharedShellPage && !fixed.includes("region_shell.css")) {
     fixed = fixed.replace("</head>", '<link rel="stylesheet" href="./assets/region_shell.css">\n</head>');
   }
-  return nestAssets(fixed, page);
+  const output = nestAssets(fixed, page);
+  if (output.includes("ATLAS-SCOPE-NAME-TOKEN")) {
+    throw new Error(`Unreplaced scope placeholder in ${page}`);
+  }
+  return output;
 }
 
 // data/ and assets/ stay at the site root, so a page in a subfolder needs ../assets/ where the

@@ -10,7 +10,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = ROOT / "tests" / "framework_region_notes_runtime.mjs"
-TEMPLATES = ROOT / "framework" / "region_templates"
+TEMPLATES = ROOT / "framework" / "src" / "[scope]"
 
 
 def test_region_note_runtime_and_template_mounts() -> None:

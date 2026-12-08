@@ -1,8 +1,9 @@
 """Build site/data/global/ambassador_regions.json: the regions the ambassadors page shows (AMB-1).
 
 Source of truth: regions/_registry.yml. A region is listed when its registry status is active or
-planned and it has a page at framework/src/<slug>/index.md. Owner rule (2026-11-25): real data only,
-so no proposed regions appear here. The eligible institution count comes from
+planned, the registry marks it as a templated scope, and the shared index route exists at
+framework/src/[scope]/index.md. Owner rule (2026-11-25): real data only, so no proposed regions
+appear here. The eligible institution count comes from
 site/data/<slug>/ambassador_institutions.json.
 
 It also writes site/data/global/ambassador_eligibility.json (amb-eligibility-v1): one slim entry per
@@ -30,10 +31,11 @@ from typing import Any
 
 import yaml
 
+from atlas.regions.atlas import templated_slugs
+
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "regions" / "_registry.yml"
 SITE_DATA = ROOT / "site" / "data"
-FRAMEWORK_SRC = ROOT / "framework" / "src"
 # The ambassadors page lists only the regions the live Worker accepts (GP-SCALE-2, GP-SCALE-4).
 # worker/src/regions.generated.ts may list more regions ahead of the owner's Worker deploy, so the
 # deployed list is hand-kept in worker/deployed_regions.json (HUMAN_TASKS). A region with a page
@@ -74,6 +76,11 @@ def worker_regions(path: Path = DEPLOYED_REGIONS) -> frozenset[str]:
 
 def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> dict[str, Any]:
     accepted = worker_regions() if accepted is None else accepted
+    # Dynamic country routes are represented by one shared Framework source directory; the
+    # generated region registry is the inventory of scopes that actually receive those routes.
+    page_scopes = frozenset(templated_slugs())
+    framework_src = ROOT / "framework" / "src"
+    shared_index = framework_src / "[scope]" / "index.md"
     regions: list[dict[str, Any]] = []
     for entry in registry.get("regions", []):
         slug = entry.get("slug")
@@ -81,7 +88,10 @@ def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> d
             continue
         if slug not in accepted:
             continue
-        if not (FRAMEWORK_SRC / slug / "index.md").is_file():
+        has_page = (slug in page_scopes and shared_index.is_file()) or (
+            slug == "california" and (framework_src / slug / "index.md").is_file()
+        )
+        if not has_page:
             continue
         predicate = entry.get("predicate") or {}
         institutions = json.loads(

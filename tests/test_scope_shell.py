@@ -15,7 +15,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 COMPONENT = ROOT / "framework" / "src" / "components" / "scope_shell.js"
-TEMPLATES = ROOT / "framework" / "region_templates"
+TEMPLATES = ROOT / "framework" / "src" / "[scope]"
 
 NODE_SCRIPT = r"""
 import assert from "node:assert/strict";
@@ -119,8 +119,6 @@ def test_regions_json_lists_every_atlas_region(tmp_path: Path) -> None:
         json.dumps({"iso": "KE", "stats": {"works_total": 7}}), encoding="utf-8"
     )
     (data / "index.json").write_text(json.dumps({"authors": [{}, {}]}), encoding="utf-8")
-    (tmp_path / "framework" / "src" / "kenya").mkdir(parents=True)
-    (tmp_path / "framework" / "src" / "kenya" / "funding.md").write_text("x", encoding="utf-8")
     payload = json.loads(
         module.render_regions_json(tmp_path, (AtlasRegion("kenya", "Kenya", True),))
     )
@@ -134,7 +132,7 @@ def test_regions_json_lists_every_atlas_region(tmp_path: Path) -> None:
             "works": 7,
             "authors": 2,
             "institutions": None,
-            "modules": [["Funding", "funding"]],
+            "modules": [],
         }
     ]
     assert continent_for("US-CA") == "North America"

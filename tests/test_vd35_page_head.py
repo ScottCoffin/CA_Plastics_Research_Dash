@@ -56,12 +56,12 @@ def test_region_shell_does_not_duplicate_page_head_presentation() -> None:
     assert ".atlas-page-head" not in css
 
 
-def test_california_and_region_templates_keep_head_content_contract() -> None:
+def test_california_and_parameterised_region_pages_keep_head_content_contract() -> None:
     paths = (
         SRC / "california" / "authors.md",
-        ROOT / "framework" / "region_templates" / "authors.md",
+        ROOT / "framework" / "src" / "[scope]" / "authors.md",
         SRC / "california" / "institutions.md",
-        ROOT / "framework" / "region_templates" / "institutions.md",
+        ROOT / "framework" / "src" / "[scope]" / "institutions.md",
     )
     for path in paths:
         source = path.read_text(encoding="utf-8")

@@ -76,9 +76,12 @@ function regionDataFolder(slug, base) {
   return folder;
 }
 
-// Both URL helpers use the same host decision. regionFileUrl also serves cross-region views.
+// Explicit scope loads (parameterised Framework routes, previews and cross-scope views) must name
+// a registry scope. Path-derived regionDataUrl keeps its historical California fallback.
 export function regionFileUrl(slug, file, base = pageBase()) {
-  const folder = regionDataFolder(String(slug).replace(/[^a-z0-9_-]/g, ""), base);
+  const scope = String(slug);
+  if (!REGION_HOSTING.has(scope)) throw new RangeError(`Unknown region scope: ${scope}`);
+  const folder = regionDataFolder(scope, base);
   return new URL(`./${String(file).replace(/^\/+/, "")}`, folder).href;
 }
 

@@ -2,7 +2,7 @@
 
 A region is an atlas region when it is not the root, not retired, has a ``site_data_dir`` and that
 folder holds its export. California keeps its own hand-written pages; every other atlas region
-is rendered from framework/region_templates/ by scripts/build_region_routes.py.
+uses the shared ``framework/src/[scope]`` pages enumerated by Framework ``dynamicPaths``.
 """
 
 from __future__ import annotations

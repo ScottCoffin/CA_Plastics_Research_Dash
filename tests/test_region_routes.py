@@ -1,9 +1,11 @@
-"""GP-SCALE-1: every templated regional atlas page comes from one template set and the registry."""
+"""GP-SCALE and EM-SCOPE-3 route registry and receipt generation checks."""
 
 from __future__ import annotations
 
 import importlib.util
 import json
+import shutil
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -74,9 +76,7 @@ regions:
     predicate:
       country_codes: ["ND"]
 """
-
 ROUTES = [["Authors", "authors"], ["About", "about"]]
-TEMPLATE_INDEX = "title: {{name}}\nmount({{slug}})\nlink: {{name_url}}%20atlas\n{{regions_menu}}\n"
 
 
 def make_tree(root: Path, *, with_index: tuple[str, ...] = ("california", "norway")) -> Path:
@@ -90,15 +90,16 @@ def make_tree(root: Path, *, with_index: tuple[str, ...] = ("california", "norwa
     routes = root / "framework" / "region_templates"
     routes.mkdir(parents=True)
     (routes / "routes.json").write_text(json.dumps(ROUTES), encoding="utf-8")
-    (routes / "authors.md").write_text(TEMPLATE_INDEX, encoding="utf-8", newline="\n")
+    shared = root / "framework" / "src" / "[scope]"
+    shared.mkdir(parents=True)
+    (shared / "index.md").write_text("parameterised", encoding="utf-8")
     (root / "framework" / "src" / "components").mkdir(parents=True)
     return root
 
 
 def test_atlas_regions_keeps_registry_order_and_filters(tmp_path: Path) -> None:
     root = make_tree(tmp_path)
-    regions = atlas_regions(root)
-    assert regions == (
+    assert atlas_regions(root) == (
         AtlasRegion("california", "California", templated=False),
         AtlasRegion("norway", "Norway", templated=True),
     )
@@ -118,8 +119,10 @@ def test_r2_pages_still_resolve_after_large_index_is_removed_from_git(tmp_path: 
         output.truncate(PAGES_LIMIT + 1)
     (folder / "region.json").write_text("{}", encoding="utf-8")
     assert BRR.main(["--root", str(root)]) == 0
-    receipts = json.loads((root / HOSTING_SIZES).read_bytes())
-    assert receipts["norway"] == [PAGES_LIMIT + 3, PAGES_LIMIT + 1]
+    assert json.loads((root / HOSTING_SIZES).read_bytes())["norway"] == [
+        PAGES_LIMIT + 3,
+        PAGES_LIMIT + 1,
+    ]
     assert 'hostingTier: "r2"' in (root / BRR.REGISTRY_JS).read_text(encoding="utf-8")
     index.unlink()
     assert BRR.main(["--root", str(root), "--check"]) == 0
@@ -154,107 +157,127 @@ def test_unsafe_region_names_are_rejected(name: str) -> None:
 
 
 def test_region_routes_reads_routes_json(tmp_path: Path) -> None:
-    root = make_tree(tmp_path)
-    assert region_routes(root) == (("Authors", "authors"), ("About", "about"))
+    assert region_routes(make_tree(tmp_path)) == (("Authors", "authors"), ("About", "about"))
 
 
-def test_render_marks_current_region_and_encodes_name() -> None:
-    regions = (
-        AtlasRegion("california", "California", templated=False),
-        AtlasRegion("cote", "Côte d'Ivoire", templated=True),
+def test_shared_scope_pages_and_concrete_route_inventory() -> None:
+    pages = ROOT / "framework" / "src" / "[scope]"
+    expected = {
+        "about",
+        "authors",
+        "evidence",
+        "glossary",
+        "index",
+        "institution",
+        "institutions",
+        "network",
+        "search",
+        "topics",
+    }
+    assert {path.stem for path in pages.glob("*.md")} == expected
+    for path in pages.glob("*.md"):
+        source = path.read_text(encoding="utf-8")
+        assert "const scope = observable.params.scope;" in source, path.name
+        assert "region.slug === scope && region.templated" in source, path.name
+    config = (ROOT / "framework" / "observablehq.config.js").read_text(encoding="utf-8")
+    assert "dynamicPaths: ATLAS_REGIONS.filter(({templated}) => templated)" in config
+    assert '"index", ...REGION_ROUTES.map(([, route]) => route), "institution", "topics"' in config
+    topics = (pages / "topics.md").read_text(encoding="utf-8")
+    assert "__ATLAS_SCOPE_NAME__" not in topics
+    assert "ATLAS-SCOPE-NAME-TOKEN" in topics
+
+
+def test_postbuild_preserves_framework_titles_and_replaces_all_scope_tokens() -> None:
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node is not on PATH")
+    script = r"""
+import assert from "node:assert/strict";
+import {fixHtml} from "./scripts/postbuild.mjs";
+const authorsHtml = '<html><head><title>Authors | Plastiverse Live</title></head>' +
+  '<body>ATLAS-SCOPE-NAME-TOKEN</body></html>';
+const authors = fixHtml(
+  authorsHtml,
+  "kenya/authors"
+);
+assert.ok(authors.includes("<title>Authors | Plastiverse Live</title>"));
+assert.ok(authors.includes("Kenya</body>"));
+const overviewHtml = '<html><head><title>Kenya \u00b7 Plastiverse Live | ' +
+  'Plastiverse Live</title></head><body>Kenya</body></html>';
+const overview = fixHtml(
+  overviewHtml,
+  "kenya/index"
+);
+assert.ok(overview.includes(
+  "<title>Kenya \u00b7 Plastiverse Live | Plastiverse Live</title>"
+));
+const coteHtml = '<html><head><title>ATLAS-SCOPE-NAME-TOKEN \u00b7 Plastiverse Live | ' +
+  'Plastiverse Live</title></head><body></body></html>';
+const cote = fixHtml(
+  coteHtml,
+  "cote-d-ivoire/index"
+);
+assert.ok(cote.includes(
+  "<title>C\u00f4te d&#x27;Ivoire \u00b7 Plastiverse Live | Plastiverse Live</title>"
+));
+assert.throws(
+  () => fixHtml(
+    "<html><head></head><body>" + "ATLAS-SCOPE-NAME-TOKEN</body></html>",
+    "unknown/page"
+  ),
+  /Unreplaced scope placeholder/
+);
+"""
+    result = subprocess.run(
+        [node, "--input-type=module", "-e", script],
+        cwd=ROOT / "framework",
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
     )
-    page = BRR.render_page(TEMPLATE_INDEX, regions[1], regions)
-    assert "{{" not in page and "}}" not in page
-    assert "title: Côte d'Ivoire" in page
-    assert "mount(cote)" in page
-    assert "link: C%C3%B4te%20d%27Ivoire%20atlas" in page
-    assert '        <li><a href="../california/">California</a></li>' in page
-    assert '        <li><a href="../cote/" aria-current="page">Côte d\'Ivoire</a></li>' in page
-    assert page.count("aria-current") == 1
+    assert result.returncode == 0, result.stderr[-2000:]
 
 
-def test_regions_menu_unchanged_at_or_below_threshold() -> None:
-    regions = tuple(AtlasRegion(f"r{i}", f"Region {i}", templated=True) for i in range(3))
-    menu = BRR.regions_menu(regions, "r1", search_at=3)
-    assert "rg-regions" not in menu
-    assert menu == "\n".join(
-        [
-            '        <li><a href="../r0/">Region 0</a></li>',
-            '        <li><a href="../r1/" aria-current="page">Region 1</a></li>',
-            '        <li><a href="../r2/">Region 2</a></li>',
-        ]
+def test_framework_dynamic_paths_exclude_california_and_unregistered_scopes() -> None:
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node is not on PATH")
+    script = (
+        'import config from "./observablehq.config.js";'
+        "process.stdout.write(JSON.stringify(config.dynamicPaths));"
     )
-
-
-def test_regions_menu_adds_search_above_threshold() -> None:
-    regions = tuple(AtlasRegion(f"r{i}", f"Region {i}", templated=True) for i in range(4))
-    lines = BRR.regions_menu(regions, "r2", search_at=3).split("\n")
-    assert lines[0] == BRR.MENU_FIND_ROW
-    assert lines[0].startswith('        <li class="rg-regions-find">')
-    assert "data-region-filter" in lines[0]
-    assert lines[-2:] == [
-        '        <li class="rg-regions-none" hidden>No region matches.</li>',
-        '        <li class="rg-regions-all"><a href="../explore">All countries on the map</a></li>',
-    ]
-    items = lines[1:-2]
-    assert [line.split('href="../')[1].split("/")[0] for line in items] == ["r0", "r1", "r2", "r3"]
-    assert sum("aria-current" in line for line in items) == 1
-    assert 'href="../r2/" aria-current="page"' in items[2]
-
-
-def test_regions_menu_default_threshold_is_twenty() -> None:
-    assert BRR.MENU_SEARCH_AT == 20
-    regions = tuple(AtlasRegion(f"r{i}", f"Region {i}", templated=True) for i in range(20))
-    assert "rg-regions" not in BRR.regions_menu(regions, "r0")
-    more = regions + (AtlasRegion("r20", "Region 20", templated=True),)
-    assert BRR.regions_menu(more, "r0").startswith(BRR.MENU_FIND_ROW)
-
-
-def test_render_rejects_unknown_placeholder() -> None:
-    region = AtlasRegion("norway", "Norway", templated=True)
-    with pytest.raises(ValueError, match="unknown placeholder"):
-        BRR.render_page("{{nope}}", region, (region,))
-
-
-def test_render_page_selects_california_and_region_blocks() -> None:
-    template = "{{#if california}}\nCalifornia\n{{/if}}\n{{#if region}}\n{{name}}\n{{/if}}\n"
-    california = AtlasRegion("california", "California", templated=False)
-    norway = AtlasRegion("norway", "Norway", templated=True)
-    assert BRR.render_page(template, california, (california, norway)) == "California\n"
-    assert BRR.render_page(template, norway, (california, norway)) == "Norway\n"
-
-
-def test_california_template_opt_in_is_per_page(tmp_path: Path) -> None:
-    root = make_tree(tmp_path)
-    templates = root / "framework" / "region_templates"
-    (templates / "authors.md").write_text(
-        "<!-- california-template: true -->\n"
-        "{{#if california}}\nCA\n{{/if}}\n"
-        "{{#if region}}\n{{name}}\n{{/if}}\n",
-        encoding="utf-8",
+    result = subprocess.run(
+        [node, "--input-type=module", "-e", script],
+        cwd=ROOT / "framework",
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
     )
-    (templates / "about.md").write_text("{{name}} about\n", encoding="utf-8")
-
-    outputs = BRR.expected_outputs(root)
-    california_authors = root / "framework" / "src" / "california" / "authors.md"
-    norway_authors = root / "framework" / "src" / "norway" / "authors.md"
-    california_about = root / "framework" / "src" / "california" / "about.md"
-    assert outputs[california_authors].replace("\r\n", "\n") == "CA\n"
-    assert outputs[norway_authors].replace("\r\n", "\n") == "Norway\n"
-    assert california_about not in outputs
+    assert result.returncode == 0, result.stderr[-2000:]
+    paths = json.loads(result.stdout)
+    scope_routes = {path.split("/")[1] for path in paths}
+    assert "california" not in scope_routes
+    assert "china" in scope_routes
+    assert "/china/index" in paths and "/china/institution" in paths
+    assert len(paths) == len(scope_routes) * 10
 
 
-def test_registry_js_lists_every_region_and_route() -> None:
-    regions = (
-        AtlasRegion("california", "California", templated=False),
-        AtlasRegion("norway", "Norway", templated=True),
+def test_registry_js_lists_regions_and_routes() -> None:
+    js = BRR.render_registry_js(
+        (
+            AtlasRegion("california", "California", templated=False),
+            AtlasRegion("norway", "Norway", templated=True),
+        ),
+        (("Authors", "authors"),),
     )
-    js = BRR.render_registry_js(regions, (("Authors", "authors"),))
     assert (
         'Object.freeze({slug: "norway", name: "Norway", templated: true, hostingTier: "pages"})'
         in js
     )
     assert '  Object.freeze(["Authors", "authors"]),\n' in js
+    assert "framework/src/[scope]" in js
     assert js.endswith("]);\n")
 
 
@@ -264,33 +287,27 @@ def _allowlist(root: Path, slug: str) -> None:
     (folder / "ambassador_institutions.json").write_text('{"institutions": []}', encoding="utf-8")
 
 
-def test_worker_regions_ts_skips_region_without_allowlist(tmp_path: Path) -> None:
-    root = make_tree(tmp_path)
-    _allowlist(root, "california")  # norway is an atlas region but has no allowlist file
-    ts = BRR.expected_outputs(root)[root / BRR.WORKER_REGIONS_TS]
-    assert 'export const REGIONS = ["california"] as const;\n' in ts
-    assert "norway" not in ts
-    assert '  "california": r_california,\n' in ts
-
-
-def test_worker_regions_ts_has_every_region_with_an_allowlist(tmp_path: Path) -> None:
+def test_worker_regions_ts_tracks_only_allowlist_files(tmp_path: Path) -> None:
     root = make_tree(tmp_path)
     _allowlist(root, "california")
+    assert BRR.main(["--root", str(root)]) == 0
+    ts = (root / "worker" / "src" / "regions.generated.ts").read_text(encoding="utf-8")
+    assert 'export const REGIONS = ["california"] as const;\n' in ts
+    assert ts.count('import r_california from "../../site/data/california/') == 1
+
     _allowlist(root, "norway")
     assert BRR.main(["--root", str(root)]) == 0
     ts = (root / "worker" / "src" / "regions.generated.ts").read_text(encoding="utf-8")
-    assert ts.startswith("// Generated by scripts/build_region_routes.py")
-    assert ts.count('import r_california from "../../site/data/california/') == 1
-    assert ts.count('import r_norway from "../../site/data/norway/') == 1
     assert 'export const REGIONS = ["california", "norway"] as const;\n' in ts
-    assert ts.count('  "norway": r_norway,\n') == 1
     assert BRR.main(["--check", "--root", str(root)]) == 0
 
 
 def test_worker_regions_ts_maps_hyphenated_slug_to_identifier() -> None:
     ts = BRR.render_worker_regions_ts(("south-sudan",))
-    south = '"../../site/data/south-sudan/ambassador_institutions.json"'
-    assert f"import r_south_sudan from {south};\n" in ts
+    assert (
+        'import r_south_sudan from "../../site/data/south-sudan/ambassador_institutions.json";'
+        in ts
+    )
     assert '  "south-sudan": r_south_sudan,\n' in ts
 
 
@@ -299,30 +316,20 @@ def test_worker_regions_ts_rejects_unsafe_slug() -> None:
         BRR.render_worker_regions_ts(('x"; evil',))
 
 
-def test_check_detects_drift_and_stray_files(tmp_path: Path) -> None:
+def test_registry_check_ignores_per_country_markdown(tmp_path: Path) -> None:
     root = make_tree(tmp_path)
     assert BRR.main(["--root", str(root)]) == 0
-    assert BRR.main(["--check", "--root", str(root)]) == 0
-
-    page = root / "framework" / "src" / "norway" / "authors.md"
-    page.write_text("drifted\n", encoding="utf-8")
-    assert BRR.main(["--check", "--root", str(root)]) == 1
-    assert page.read_text(encoding="utf-8") == "drifted\n"
-
-    assert BRR.main(["--root", str(root)]) == 0
-    assert BRR.main(["--check", "--root", str(root)]) == 0
     stray = root / "framework" / "src" / "norway" / "extra.md"
-    stray.write_text("x\n", encoding="utf-8")
-    assert BRR.main(["--check", "--root", str(root)]) == 1
-    assert stray.exists()
+    stray.parent.mkdir()
+    stray.write_text("old generated page", encoding="utf-8")
+    shared_page = root / "framework" / "src" / "[scope]" / "index.md"
+    shared_page.write_text("changed shared page", encoding="utf-8")
+    assert BRR.main(["--check", "--root", str(root)]) == 0
+    assert shared_page.read_text(encoding="utf-8") == "changed shared page"
 
 
-def test_check_detects_missing_registry_js(tmp_path: Path) -> None:
+def test_registry_check_detects_stale_generated_outputs(tmp_path: Path) -> None:
     root = make_tree(tmp_path)
     assert BRR.main(["--root", str(root)]) == 0
-    (root / "framework" / "src" / "components" / "region_registry.js").unlink()
+    (root / BRR.REGISTRY_JS).write_text("drifted\n", encoding="utf-8")
     assert BRR.main(["--check", "--root", str(root)]) == 1
-
-
-def test_committed_region_routes_are_current() -> None:
-    assert BRR.main(["--check"]) == 0

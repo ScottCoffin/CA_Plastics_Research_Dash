@@ -54,8 +54,8 @@ jobs:
       - name: Install development dependencies
         run: python -m pip install -c requirements/lock.txt -e ".[dev]"
 
-      # GP-SCALE-1: region pages and components/region_registry.js must match the templates and registry.
-      - name: Check generated region routes
+      # EM-SCOPE-3: generated registries and hosting receipts must match; country Markdown is parameterised.
+      - name: Check generated region registry and receipts
         run: python scripts/build_region_routes.py --check
 
       - name: Check scope payload budgets (EM-SCOPE-1)

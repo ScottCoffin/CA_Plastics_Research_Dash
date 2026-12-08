@@ -29,7 +29,7 @@ _SKIP_DIRS = {
     "scratch",
 }
 # Observable Framework page sources use clean URLs (./experts); `observable build` validates them.
-# Region templates render into framework/src/<slug>/; check_region_links.py checks the output.
+# Templated country routes live in framework/src/[scope]/; check_region_links.py checks the output.
 _SKIP_PATHS = {("framework", "src"), ("framework", "region_templates"), ("framework", "preview")}
 
 

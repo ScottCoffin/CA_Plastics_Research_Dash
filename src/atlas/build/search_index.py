@@ -294,7 +294,7 @@ def load_sources(root: Path, region: str = DEFAULT_REGION_SLUG) -> dict[str, Any
                 ("Glossary", "glossary"),
             )
         ]
-        glossary_path = framework / "src" / region / "glossary.md"
+        glossary_path = framework / "src" / "[scope]" / "glossary.md"
         glossary = (
             parse_glossary(glossary_path.read_text(encoding="utf-8"))
             if glossary_path.exists()

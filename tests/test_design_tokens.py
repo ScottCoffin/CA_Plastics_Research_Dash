@@ -164,7 +164,7 @@ def test_shared_pv_faces_are_self_hosted_once() -> None:
         ROOT / "framework/src/explore.md",
         ROOT / "framework/src/groups.md",
         ROOT / "framework/src/quality.md",
-        ROOT / "framework/region_templates/index.md",
+        ROOT / "framework/src/[scope]/index.md",
     ):
         assert "@font-face" not in path.read_text(encoding="utf-8")
     assert not (ROOT / "framework" / "src" / "assets" / "fonts").exists()

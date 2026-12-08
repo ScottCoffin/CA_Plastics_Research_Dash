@@ -18,13 +18,13 @@ RUNTIME_CHECK = ROOT / "tests" / "framework_updates_entry_runtime.mjs"
 ENTRY_PAGES = {
     SRC / "index.md": ["components/updates_entry.js", "data-updates-weekly"],
     SRC / "groups.md": ["components/updates_entry.js", 'data-updates-entry="groups"'],
-    ROOT / "framework" / "region_templates" / "index.md": [
+    ROOT / "framework" / "src" / "[scope]" / "index.md": [
         "components/updates_entry.js",
         'data-updates-entry="region"',
     ],
     SRC / "california" / "index.md": ["components/updates_entry.js", 'data-updates-entry="region"'],
     SRC / "author.md": ["components/updates_entry.js", 'data-updates-entry="author"'],
-    ROOT / "framework" / "region_templates" / "institution.md": [
+    ROOT / "framework" / "src" / "[scope]" / "institution.md": [
         "components/updates_entry.js",
         'data-updates-entry="institution"',
     ],

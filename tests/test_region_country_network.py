@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = ROOT / "tests" / "framework_region_country_network_runtime.mjs"
-TEMPLATE = ROOT / "framework" / "region_templates" / "network.md"
+TEMPLATE = ROOT / "framework" / "src" / "[scope]" / "network.md"
 NETWORK_VIEW = ROOT / "framework" / "src" / "components" / "network.js"
 
 
@@ -24,7 +24,7 @@ def test_region_network_template_has_country_toggle_and_lazy_mount() -> None:
     assert 'id="countries-network-view" class="net-countries"' in template
     assert 'graph") === "countries"' in template
     assert "if (countries && !countriesMounted)" in template
-    assert "countriesMounted = true; mountCountryNetwork(countriesView)" in template
+    assert "countriesMounted = true; mountCountryNetwork(countriesView, {slug: scope})" in template
     assert template.index("Each dot represents an author") > template.index(
         'id="authors-network-view"'
     )
