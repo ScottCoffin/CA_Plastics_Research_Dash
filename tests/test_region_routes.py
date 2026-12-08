@@ -180,8 +180,8 @@ def test_shared_scope_pages_and_concrete_route_inventory() -> None:
         assert "const scope = observable.params.scope;" in source, path.name
         assert "region.slug === scope && region.templated" in source, path.name
     config = (ROOT / "framework" / "observablehq.config.js").read_text(encoding="utf-8")
-    assert "dynamicPaths: ATLAS_REGIONS.filter(({templated}) => templated)" in config
-    assert '"index", ...REGION_ROUTES.map(([, route]) => route), "institution", "topics"' in config
+    assert "dynamicPaths: scopeDynamicPaths()" in config
+    assert '"index", ...routes.map(([, route]) => route), "institution", "topics"' in config
     topics = (pages / "topics.md").read_text(encoding="utf-8")
     assert "__ATLAS_SCOPE_NAME__" not in topics
     assert "ATLAS-SCOPE-NAME-TOKEN" in topics
@@ -202,6 +202,20 @@ const authors = fixHtml(
 );
 assert.ok(authors.includes("<title>Authors | Plastiverse Live</title>"));
 assert.ok(authors.includes("Kenya</body>"));
+const aggregate = fixHtml(
+  "<html><head></head><body>World</body></html>",
+  "world/evidence",
+  [{slug: "world", name: "World", kind: "world", templated: true}]
+);
+assert.ok(aggregate.includes(
+  '<link rel="canonical" href="https://plastiverse.live/world/evidence">'
+));
+const unknownScope = fixHtml(
+  "<html><head></head><body>Unknown</body></html>",
+  "unknown/evidence",
+  [{slug: "world", name: "World", kind: "world", templated: true}]
+);
+assert.ok(!unknownScope.includes('rel="canonical"'));
 const overviewHtml = '<html><head><title>Kenya \u00b7 Plastiverse Live | ' +
   'Plastiverse Live</title></head><body>Kenya</body></html>';
 const overview = fixHtml(
@@ -243,10 +257,16 @@ def test_framework_dynamic_paths_exclude_california_and_unregistered_scopes() ->
     node = shutil.which("node")
     if node is None:
         pytest.skip("node is not on PATH")
-    script = (
-        'import config from "./observablehq.config.js";'
-        "process.stdout.write(JSON.stringify(config.dynamicPaths));"
-    )
+    script = r"""
+import config, {scopeDynamicPaths} from "./observablehq.config.js";
+import {ATLAS_REGIONS, REGION_ROUTES} from "./src/components/region_registry.js";
+const withAggregates = scopeDynamicPaths([
+  ...ATLAS_REGIONS,
+  {slug: "world", templated: true},
+  {slug: "africa", templated: true},
+], REGION_ROUTES);
+process.stdout.write(JSON.stringify({off: config.dynamicPaths, on: withAggregates}));
+"""
     result = subprocess.run(
         [node, "--input-type=module", "-e", script],
         cwd=ROOT / "framework",
@@ -256,12 +276,18 @@ def test_framework_dynamic_paths_exclude_california_and_unregistered_scopes() ->
         check=False,
     )
     assert result.returncode == 0, result.stderr[-2000:]
-    paths = json.loads(result.stdout)
+    built = json.loads(result.stdout)
+    paths = built["off"]
     scope_routes = {path.split("/")[1] for path in paths}
     assert "california" not in scope_routes
     assert "china" in scope_routes
     assert "/china/index" in paths and "/china/institution" in paths
     assert len(paths) == len(scope_routes) * 10
+    assert not scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
+    assert "/world/index" not in built["off"] and "/africa/index" not in built["off"]
+    assert "/world/index" in built["on"] and "/world/topics" in built["on"]
+    assert "/africa/search" in built["on"] and "/africa/glossary" in built["on"]
+    assert len([path for path in built["on"] if path.startswith("/world/")]) == 10
 
 
 def test_registry_js_lists_regions_and_routes() -> None:
@@ -272,13 +298,60 @@ def test_registry_js_lists_regions_and_routes() -> None:
         ),
         (("Authors", "authors"),),
     )
-    assert (
-        'Object.freeze({slug: "norway", name: "Norway", templated: true, hostingTier: "pages"})'
-        in js
-    )
+    assert 'slug: "norway", name: "Norway", kind: "country", parent: null' in js
+    assert 'views: Object.freeze(["index", "evidence", "authors",' in js
+    assert '"network", "topics"])' in js
+    assert 'hostingTier: "pages", views: Object.freeze(' in js
+    assert "institutions: null, templated: true" in js
     assert '  Object.freeze(["Authors", "authors"]),\n' in js
     assert "framework/src/[scope]" in js
     assert js.endswith("]);\n")
+
+
+def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root(
+    tmp_path, monkeypatch
+):
+    root = make_tree(tmp_path)
+    aggregate_root = root / "aggregate-output"
+    region = aggregate_root / "world"
+    region.mkdir(parents=True)
+    (region / "region.json").write_text(
+        json.dumps(
+            {"stats": {"works_total": 136074, "authors_total": 325070, "institutions_total": 19206}}
+        ),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setenv("ATLAS_AGGREGATE_ROUTES", "1")
+    assert BRR.main(["--root", str(root), "--aggregate-root", str(aggregate_root)]) == 0
+    rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
+    aggregates = [row for row in rows if row["kind"] in {"world", "continent"}]
+    assert [row["slug"] for row in aggregates] == [slug for slug, *_ in BRR.AGGREGATES]
+    assert aggregates[0] == {
+        "slug": "world",
+        "name": "World",
+        "kind": "world",
+        "parent": None,
+        "hostingTier": "r2",
+        "views": BRR.AGGREGATE_VIEWS,
+        "works": 136074,
+        "authors": 325070,
+        "institutions": 19206,
+    }
+    assert "topics" not in aggregates[0]["views"]
+    js = (root / BRR.REGISTRY_JS).read_text(encoding="utf-8")
+    assert 'slug: "africa", name: "Africa", kind: "continent", parent: "world"' in js
+    assert "works: 136074, authors: 325070, institutions: 19206, templated: true" in js
+    assert BRR.main(["--check", "--root", str(root), "--aggregate-root", str(aggregate_root)]) == 0
+
+    assert BRR.main(["--root", str(root)]) == 0
+    rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
+    assert next(row for row in rows if row["slug"] == "world")["works"] == 136074
+
+    monkeypatch.setenv("ATLAS_AGGREGATE_ROUTES", "0")
+    assert BRR.main(["--root", str(root)]) == 0
+    rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
+    assert not any(row["slug"] in {slug for slug, *_ in BRR.AGGREGATES} for row in rows)
 
 
 def _allowlist(root: Path, slug: str) -> None:

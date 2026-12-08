@@ -8,6 +8,7 @@ scopes) a heavy file (works_detail.json, works_index.json, index.json) on first 
 Usage:
     py -3.14 scripts/smoke_scope_evidence.py --site <assembled dir> --slug thailand
     py -3.14 scripts/smoke_scope_evidence.py --base https://plastiverse.live --slug china
+    py -3.14 scripts/smoke_scope_evidence.py --site <d> --slug world --query ?regiondata=/agg/world/
 Local folders are served on 127.0.0.1 with .html page URLs; live bases use clean URLs.
 """
 
@@ -86,10 +87,12 @@ def run(base: str, slug: str, suffix: str) -> int:
         journal_rows = page.locator(".ev-journal-list .ev-option").count()
         print(f"journal rows built {journal_rows}")
         core_url = next((r for r in page_urls if r.endswith("views/evidence_core.json")), None)
+        rare = None
         if core_url:
             rare = page.evaluate(
                 "async (url) => (await (await fetch(url)).json()).lists.journal.at(-1)", core_url
             )
+        if rare:
             page.fill(".ev-journal-search", rare)
             page.wait_for_timeout(800)
             option = page.locator(".ev-journal-list .ev-option", has_text=rare).first
@@ -103,6 +106,8 @@ def run(base: str, slug: str, suffix: str) -> int:
                 option.locator("input").uncheck()
             page.fill(".ev-journal-search", "")
             page.wait_for_timeout(800)
+        else:
+            print("journal check skipped: the scope lists no journals")
         nxt = page.locator('#ev-table [data-role="next"]')
         if nxt.count() and nxt.is_enabled():
             nxt.click()
@@ -134,12 +139,19 @@ def main(argv: list[str] | None = None) -> int:
     where.add_argument("--site", type=Path, help="assembled deploy folder")
     where.add_argument("--base", help="live base URL, e.g. https://plastiverse.live")
     parser.add_argument("--slug", required=True)
+    parser.add_argument(
+        "--query",
+        default="",
+        help="query string for the page URL, e.g. ?regiondata=/agg/world/ for local R2-tier data",
+    )
     args = parser.parse_args(argv)
+    if args.query and not args.query.startswith("?"):
+        parser.error("--query must start with ?")
     if args.base:
-        return run(args.base.rstrip("/"), args.slug, "")
+        return run(args.base.rstrip("/"), args.slug, args.query)
     server, base = serve(args.site.resolve())
     try:
-        return run(base, args.slug, ".html")
+        return run(base, args.slug, ".html" + args.query)
     finally:
         server.shutdown()
 

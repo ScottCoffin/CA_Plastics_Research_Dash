@@ -8,9 +8,13 @@
   var script = document.currentScript;
   var BASE = script && script.src ? new URL("../", script.src) : new URL("./", location.href);
   var REGION = "california";
+  var REGION_ROW = null;
   var routing = import(new URL("assets/region-data/atlas.js", BASE).href).then(function (atlas) {
     REGION = atlas.regionSlug(location.href);
-    return atlas;
+    return import(new URL("assets/region-data/region_registry.js", BASE).href).then(function (registry) {
+      REGION_ROW = (registry.ATLAS_REGIONS || []).find(function (row) { return row.slug === REGION; }) || null;
+      return atlas;
+    });
   });
   routing.catch(function () {});
   var PER_GROUP = 5;
@@ -69,9 +73,13 @@
     if (!store.promise) {
       store.status = "loading";
       store.promise = routing.then(function (atlas) {
+        if (REGION_ROW && (REGION_ROW.kind === "world" || REGION_ROW.kind === "continent")) {
+          return loadAggregateSearchIndex(atlas);
+        }
         return fetch(atlas.regionDataUrl("search_index.json", location.href), {credentials: "same-origin"});
       })
         .then(function (response) {
+          if (response && response.types && response.items) return response;
           if (!response.ok) throw new Error("search index HTTP " + response.status);
           return response.json();
         })
@@ -89,6 +97,59 @@
       store.promise.catch(function () {});
     }
     return store.promise;
+  }
+
+  function loadAggregateSearchIndex(atlas) {
+    var scopeUrl = function (path) { return atlas.regionFileUrl(REGION, path, location.href); };
+    var json = function (path) {
+      return fetch(scopeUrl(path), {credentials: "omit"}).then(function (response) {
+        if (!response.ok) throw new Error(path + " returned HTTP " + response.status);
+        return response.json();
+      });
+    };
+    return Promise.all([
+      json("views/authors_summary.json"), json("views/authors_search.json"), json("views/institutions_index.json")
+    ])
+      .then(function (values) {
+        var authorsSummary = values[0];
+        var authorsPointer = values[1];
+        var institutionsPointer = values[2];
+        return Promise.all([
+          Promise.all((authorsPointer.partitions || []).map(function (part) { return json("views/" + part.file); })),
+          Promise.all((institutionsPointer.partitions || []).map(function (key) { return json("views/institutions_index/" + key + ".json"); }))
+        ]).then(function (parts) {
+            var authorParts = parts[0];
+            var institutionParts = parts[1];
+            var types = ["page", "expert", "institution", "topic", "funder", "term", "resource"];
+            var items = [];
+            var routes = [
+              ["Overview", ""], ["Evidence", "evidence"], ["Authors", "authors"],
+              ["Institutions", "institutions"], ["Collaboration network", "network"],
+              ["Topics", "topics"], ["Search", "search"], ["About", "about"], ["Glossary", "glossary"]
+            ];
+            routes.forEach(function (entry) {
+              items.push([0, entry[0], "", REGION + (entry[1] ? "/" + entry[1] : "/")]);
+            });
+            authorParts.forEach(function (part) {
+              (part.rows || []).forEach(function (row) {
+                var id = row[0];
+                if (!id || !row[1]) return;
+                items.push([1, row[1], String(row[2] || ""), REGION + "/expert.html#author=" + encodeURIComponent(id)]);
+              });
+            });
+            institutionParts.forEach(function (part) {
+              (part.rows || []).forEach(function (row) {
+                if (row[0] && row[1]) items.push([2, row[1], String(row[2] || "Institution"), REGION + "/institution#inst=" + encodeURIComponent(row[0])]);
+              });
+            });
+            var topicCounts = authorsSummary.facetCounts && authorsSummary.facetCounts.tag;
+            var topicLabels = new Set((institutionsPointer.tags || []).concat((topicCounts && topicCounts.values || []).map(function (entry) { return entry.label; })));
+            topicLabels.forEach(function (label) {
+              if (label) items.push([3, label, "Research topic", REGION + "/authors#tag=" + encodeURIComponent(label)]);
+            });
+            return {schema_version: 1, types: types, items: items};
+          });
+      });
   }
 
   function startsEach(list, terms) {
@@ -292,7 +353,9 @@
     var form = formOf(event.target);
     if (!form) return;
     headerUi(form);
-    loadIndex().catch(function () {});
+    routing.then(function () {
+      if (!REGION_ROW || (REGION_ROW.kind !== "world" && REGION_ROW.kind !== "continent")) loadIndex().catch(function () {});
+    });
   }
 
   function onFocusOut(event) {

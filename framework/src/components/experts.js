@@ -7,7 +7,7 @@ import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
 import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
-import {loadJson, regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
+import {loadJson, regionFileUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
   EMPTY_MATCH_TEXT,
@@ -49,6 +49,7 @@ const CAREER_NOT_LOADED_HTML = '<p class="expert-state-message">Career start yea
 const state = {
   data: null,
   scope: null,
+  currentScope: regionSlug(),
   page: 0,
   pageRequest: 0,
   drawerRequest: 0,
@@ -94,19 +95,61 @@ function currentAuthors() {
 
 function authorDirectory() {
   const scope = state.scope;
-  scope.directory ??= loadJson("views/authors_search.json").then(scopedAuthorDirectory).catch((error) => {
+  scope.directory ??= loadJson("views/authors_search.json", {
+    url: (path) => regionFileUrl(scope.slug, path)
+  }).then(async (pointer) => {
+    if (pointer.schema !== "authors-search-pointer-v1" && !Array.isArray(pointer.partitions)) {
+      return scopedAuthorDirectory(pointer);
+    }
+    const partitions = await Promise.all(pointer.partitions.map((partition) =>
+      loadJson(partition.file, {url: (path) => regionFileUrl(scope.slug, path)})
+    ));
+    return scopedAuthorDirectory(partitions.flatMap((partition) => partition.rows || []));
+  }).catch((error) => {
     scope.directory = null;
     throw error;
   });
   return scope.directory;
 }
 
+function aggregateAuthorIndex() {
+  const scope = state.scope;
+  scope.fullIndex ??= Promise.all(scope.index.partitions.map((partition) =>
+    loadJson(partition.file, {url: (path) => regionFileUrl(scope.slug, path)})
+  )).then((parts) => {
+    const postings = {};
+    const years = Array(scope.summary.count);
+    for (const part of parts) {
+      for (const [facet, values] of Object.entries(part.postings || {})) {
+        postings[facet] ??= {};
+        for (const [label, ordinals] of Object.entries(values)) {
+          (postings[facet][label] ??= []).push(...ordinals.map((ordinal) => ordinal + part.start));
+        }
+      }
+      (part.years || []).forEach((bounds, offset) => { years[part.start + offset] = bounds; });
+    }
+    return {...scope.index, postings, years};
+  }).catch((error) => {
+    scope.fullIndex = null;
+    throw error;
+  });
+  return scope.fullIndex;
+}
+
 async function matchingOrdinals(filters) {
   const {summary, index} = state.scope;
   const query = filters.search.trim();
-  const directory = needsAuthorDirectory(filters, summary.defaultSort) ? await authorDirectory() : null;
+  const aggregateDefault = index.schema === "authors-index-pointer-v1" && summary.defaultSort === "work_count" && filters.sort === "ca_works";
+  const needsIndex = Boolean(filters.tag || filters.institution || filters.institutionType || filters.yearFrom || filters.yearTo || filters.early || filters.caBasis || filters.oa || filters.now || (!aggregateDefault && filters.sort !== summary.defaultSort));
+  const fullIndex = index.schema === "authors-index-pointer-v1"
+    ? needsIndex ? await aggregateAuthorIndex() : index
+    : index;
+  const directory = query || (!aggregateDefault && needsAuthorDirectory(filters, summary.defaultSort))
+    ? await authorDirectory()
+    : null;
   const ranked = directory ? rankedIdsFor(query, directory.authors) : null;
-  return scopedAuthorOrdinals(summary, index, filters, directory, ranked);
+  const normalizedFilters = aggregateDefault ? {...filters, sort: summary.defaultSort} : filters;
+  return scopedAuthorOrdinals(summary, fullIndex, normalizedFilters, directory, ranked);
 }
 
 function prepareAuthor(row) {
@@ -125,8 +168,9 @@ function populateInstitutionOptions() {
 
 function populateFilters() {
   const facets = state.scope?.summary.facetCounts;
-  const tags = facets ? Object.keys(facets.tag) : state.data.index.works.flatMap((work) => [...(work.domain_tags || []), ...(work.facet_tags || [])]);
-  const types = facets ? Object.keys(facets.institutionType) : [...new Set(state.data.institutions.map((row) => row.atlas_type || "other"))];
+  const facetValues = (value) => value && Array.isArray(value.values) ? value.values.map((item) => item.label) : Object.keys(value || {});
+  const tags = facets ? facetValues(facets.tag) : state.data.index.works.flatMap((work) => [...(work.domain_tags || []), ...(work.facet_tags || [])]);
+  const types = facets ? facetValues(facets.institutionType) : [...new Set(state.data.institutions.map((row) => row.atlas_type || "other"))];
   const topics = window.AtlasTopics;
   $("institution-type-filter").innerHTML = '<option value="">All institution types</option>' + types.sort((a, b) => institutionTypeLabel(a).localeCompare(institutionTypeLabel(b))).map((type) => `<option value="${escapeHtml(type)}">${escapeHtml(institutionTypeLabel(type))}</option>`).join("");
   const sortedTags = topics.sortTags(tags);
@@ -154,7 +198,7 @@ function readHash() {
   const {filters, author} = parseExpertHash(window.location.hash);
   // EM-SCOPE-3: every scope uses the California Authors design and its URL state. Rising needs
   // citation history that region author exports do not carry.
-  state.filters = regionSlug() === "california" || !REGION_UNSORTABLE.includes(filters.sort) ? filters : {...filters, sort: DEFAULT_SORT};
+  state.filters = state.currentScope === "california" || !REGION_UNSORTABLE.includes(filters.sort) ? filters : {...filters, sort: DEFAULT_SORT};
   state.pendingAuthor = author;
   state.page = parseExpertPage(window.location.hash);
 }
@@ -235,7 +279,7 @@ function showExperts(authors, count, total) {
   $("expert-count").textContent = expertCountText(count, total) + range;
   updatePager(state.page, size ?? count, count);
   const empty = !authors.length;
-  const careerUnavailable = state.filters.early && regionSlug() !== "california" &&
+  const careerUnavailable = state.filters.early && state.currentScope !== "california" &&
     // Paged scopes: the early facet count is the only career signal in the summary (no extra key, so
     // views without career data stay byte-identical).
     !(state.scope ? Number(state.scope.summary.facetCounts?.early?.["1"]) > 0 :
@@ -289,7 +333,7 @@ function renderVirtualRows() {
     return;
   }
   const {start, end} = virtualWindow({scrollTop: list.scrollTop, clientHeight: list.clientHeight, rowHeight: state.rowHeight, count: state.filteredAuthors.length, overscan: OVERSCAN});
-  rows.innerHTML = state.filteredAuthors.slice(start, end).map((author, offset) => expertRowHtml(author, start + offset, state.rowHeight, state.filters.sort, {isCalifornia: regionSlug() === "california"})).join("");
+  rows.innerHTML = state.filteredAuthors.slice(start, end).map((author, offset) => expertRowHtml(author, start + offset, state.rowHeight, state.filters.sort, {isCalifornia: state.currentScope === "california"})).join("");
   rows.querySelectorAll(".expert-card").forEach((card) => {
     card.classList.add("atlas-card");
     card.querySelector(".expert-card-actions .chip")?.classList.add("atlas-badge", "atlas-badge--muted");
@@ -321,7 +365,10 @@ function fitExpertTopics(root) {
 // One abstracts loader per page (region), so every drawer shares a single request for the file.
 let sharedAbstractLoader = null;
 function regionAbstractLoader() {
-  if (!sharedAbstractLoader) sharedAbstractLoader = createRegionAbstractLoader(fetch, {regionSlug: regionSlug(), url: regionDataUrl});
+  if (!sharedAbstractLoader) sharedAbstractLoader = createRegionAbstractLoader(fetch, {
+    regionSlug: state.currentScope,
+    url: (path) => regionFileUrl(state.currentScope, path)
+  });
   return sharedAbstractLoader;
 }
 
@@ -335,7 +382,8 @@ async function openDrawer(authorId) {
   $("drawer-close").focus();
   try {
     const scoped = Boolean(state.scope);
-    const detailRequest = fetch(regionDataUrl(`authors/${encodeURIComponent(authorId)}.json`), {cache: "no-cache"}).catch((error) => {
+    const aggregate = Boolean(state.scope?.aggregate);
+    const detailRequest = aggregate ? Promise.resolve(null) : fetch(regionFileUrl(state.currentScope, `authors/${encodeURIComponent(authorId)}.json`), {cache: "no-cache"}).catch((error) => {
       if (scoped) return null;
       throw error;
     }).then((response) => {
@@ -344,10 +392,10 @@ async function openDrawer(authorId) {
       if (!response.ok) throw new Error(`author detail returned HTTP ${response.status}`);
       return response.json();
     });
-    const directoryRequest = state.scope ? authorDirectory() : Promise.resolve(null);
+    const directoryRequest = state.scope && !aggregate ? authorDirectory() : Promise.resolve(null);
     const [loadedDetail, directory] = await Promise.all([detailRequest, directoryRequest]);
     if (request !== state.drawerRequest) return;
-    const all = directory ? null : summaries();
+    const all = directory ? null : aggregate ? [] : summaries();
     const expertsById = directory?.byId ?? new Map(all.map((item) => [item.author_id, item]));
     const entry = expertsById.get(authorId);
     let summary = state.filteredAuthors.find((item) => item.author_id === authorId) || entry || {};
@@ -364,7 +412,7 @@ async function openDrawer(authorId) {
     const works = detail.works || [];
     $("drawer-title").textContent = author.name || "Researcher";
     $("drawer-issue-link").href = profileCorrectionUrl(author.name, author.author_id || authorId);
-    const currentRegion = regionSlug();
+    const currentRegion = state.currentScope;
     $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: withOpenPhoto(detail.profile, openPhotos[authorId]), expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: currentRegion, regionName: regionName(currentRegion)});
     applyDrawerComponents($("drawer-content"));
     const setAbstracts = (open) => $("drawer-content").querySelectorAll("details.work-abstract").forEach((node) => { node.open = open; });
@@ -372,7 +420,7 @@ async function openDrawer(authorId) {
     const collapseButton = $("abstracts-collapse");
     if (expandButton) expandButton.addEventListener("click", () => setAbstracts(true));
     if (collapseButton) collapseButton.addEventListener("click", () => setAbstracts(false));
-    if (regionSlug() !== "california") {
+    if (state.currentScope !== "california") {
       const loadRegionAbstract = regionAbstractLoader();
       $("drawer-content").querySelectorAll("details.work-abstract").forEach((section) => {
         section.addEventListener("toggle", async () => {
@@ -547,32 +595,35 @@ const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter"];
 // Region exports carry no rising citation history.
 const REGION_UNSORTABLE = ["rising"];
 function hideRegionOnlyControls() {
-  if (regionSlug() === "california") return;
+  if (state.currentScope === "california") return;
   for (const id of REGION_ONLY_HIDDEN_FILTERS) {
     const field = $(id)?.closest(".atlas-field");
     if (field) field.hidden = true;
   }
 }
 
-async function loadData() {
+async function loadData(scope = regionSlug()) {
   const signal = controller.signal;
   state.pageRequest += 1;
   $("expert-count").textContent = "Loading authors…";
   $("expert-list").hidden = true;
   setStatePanel(LOADING_HTML);
   try {
-    const summary = await loadScopeSummary("authors");
+    const summary = await loadScopeSummary("authors", scope);
     if (summary) {
-      const pages = scopePageSource("authors", summary.pageSize);
-      const [index] = await Promise.all([loadJson("views/authors_index.json"), pages.page(0)]);
+      const pages = scopePageSource("authors", summary.pageSize, scope);
+      const [index] = await Promise.all([loadJson("views/authors_index.json", {url: (path) => regionFileUrl(scope, path)}), pages.page(0)]);
       if (signal.aborted) return;
-      if (index.years.length !== summary.count) throw new Error("Authors summary and index are out of sync");
-      const institutions = index.institutions.map(([inst_id, name]) => ({inst_id, name}));
-      state.scope = {summary, pages, index};
+      const aggregate = index.schema === "authors-index-pointer-v1";
+      if (!aggregate && index.years.length !== summary.count) throw new Error("Authors summary and index are out of sync");
+      if (aggregate && index.count !== summary.count) throw new Error("Authors summary and index are out of sync");
+      const institutions = (index.institutions || []).map(([inst_id, name]) => ({inst_id, name}));
+      state.scope = {summary, pages, index, slug: scope, aggregate};
       state.data = {institutions};
       state.lookups = buildLookups(null, institutions);
+      if (aggregate && state.filters.sort === DEFAULT_SORT) state.filters = {...state.filters, sort: "ca_works"};
     } else {
-      const [index, institutions] = await Promise.all(["index.json", "institutions.json"].map((path) => loadJson(path)));
+      const [index, institutions] = await Promise.all(["index.json", "institutions.json"].map((path) => loadJson(path, {url: (file) => regionFileUrl(scope, file)})));
       if (signal.aborted) return;
       if (!index || !Array.isArray(index.authors) || !Array.isArray(index.works)) throw new Error("index.json does not match the S3.1 contract");
       state.scope = null;
@@ -618,7 +669,7 @@ function bindEvents(signal) {
     else if (event.target.closest("#expert-retry")) {
       $("expert-state").focus();
       if (state.scope) renderExperts();
-      else loadData();
+      else loadData(state.currentScope);
     }
   }, {signal});
   $("export-csv").addEventListener("click", exportCsv, {signal});
@@ -649,11 +700,12 @@ function bindEvents(signal) {
 }
 
 // Called once from experts.md. Re-running (Framework re-renders the page) aborts the previous listeners.
-export function mountExperts() {
+export function mountExperts(scope = regionSlug()) {
   if (controller) controller.abort();
   controller = new AbortController();
   state.data = null;
   state.scope = null;
+  state.currentScope = scope;
   state.page = 0;
   state.drawerRequest += 1;
   state.institutionOptionsReady = false;
@@ -669,5 +721,5 @@ export function mountExperts() {
     renderExperts().then(() => $("expert-count").focus());
   }, {id: "expert-pagination"});
   bindEvents(controller.signal);
-  loadData();
+  loadData(scope);
 }

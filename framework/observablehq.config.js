@@ -127,6 +127,14 @@ const REGION_SHELLS = {
   }])),
 };
 
+// Generated registry membership is the allowlist for concrete pages. Aggregate scopes enter this
+// list only when build_region_routes.py is run with ATLAS_AGGREGATE_ROUTES=1.
+export function scopeDynamicPaths(regions = ATLAS_REGIONS, routes = REGION_ROUTES) {
+  return regions.filter(({templated}) => templated).flatMap(({slug}) => [
+    ...new Set(["index", ...routes.map(([, route]) => route), "institution", "topics"]),
+  ].map((route) => `/${slug}/${route}`));
+}
+
 function regionShell(path) {
   const normalized = path.replace(/^\/+/, "");
   if (normalized === "author") {
@@ -227,9 +235,7 @@ export default {
   pages: [{name: "California overview", path: "/california/"}, ...PAGE_GROUPS],
   // Country routes render from one parameterised Markdown set. Dynamic paths enumerate only
   // registry scopes that opted into the shared pages; California keeps its hand-written files.
-  dynamicPaths: ATLAS_REGIONS.filter(({templated}) => templated).flatMap(({slug}) => [
-    ...new Set(["index", ...REGION_ROUTES.map(([, route]) => route), "institution", "topics"]),
-  ].map((route) => `/${slug}/${route}`)),
+  dynamicPaths: scopeDynamicPaths(),
   header: regionHeader,
   // Owner 2026-11-17: the footer credits the creator instead of the former disclaimer.
   footer: regionFooter

@@ -6,9 +6,10 @@ import Graph from "npm:graphology@0.26.0";
 import Sigma from "npm:sigma@3.0.3";
 import forceAtlas2 from "npm:graphology-layout-forceatlas2@0.10.1";
 import "./shared/topics.js";
-import {escapeHtml, formatCount, loadJson, pageUrl, regionSlug} from "./atlas.js";
+import {escapeHtml, formatCount, loadJson, pageUrl, regionFileUrl, regionSlug} from "./atlas.js";
 import {icon, injectIconSprite} from "./shared/icons.js";
 import {CHROME} from "./shared/palette.js";
+import {ATLAS_REGIONS} from "./region_registry.js";
 import {
   clusterAnchors,
   clusterName,
@@ -64,8 +65,8 @@ function expertUrl(id) {
 
 // Profile link for the side panel: the Framework experts page with the author in the hash. A
 // reference region's network opens that region's author profile (expert.html, GP-3) instead.
-function profileUrl(id) {
-  if (regionSlug() !== "california") return expertUrl(id);
+function profileUrl(id, scope = regionSlug()) {
+  if (scope !== "california") return expertUrl(id);
   return new URL(`authors#author=${encodeURIComponent(id)}`, document.baseURI).href;
 }
 
@@ -109,7 +110,7 @@ function prepareGraphButtons(buttons) {
   }
 }
 
-export async function mountNetwork() {
+export async function mountNetwork(scope = regionSlug()) {
   const chart = document.getElementById("network-chart");
   if (!chart) return;
   const stage = document.getElementById("network-stage");
@@ -160,7 +161,11 @@ export async function mountNetwork() {
 
   let data;
   try {
-    data = await loadJson("network.json");
+    const row = ATLAS_REGIONS.find((item) => item.slug === scope);
+    const aggregate = row?.kind === "world" || row?.kind === "continent";
+    data = await loadJson(aggregate ? "views/network.json" : "network.json", {
+      url: (path) => regionFileUrl(scope, path)
+    });
   } catch (error) {
     message.textContent = "The collaboration network could not be loaded. Try again later.";
     status.textContent = "Network unavailable.";
@@ -456,7 +461,7 @@ export async function mountNetwork() {
       panel.append(list);
     }
     const link = textEl("a", "Open author profile", "net-profile-link");
-    link.href = profileUrl(node.id);
+    link.href = profileUrl(node.id, scope);
     panel.append(link);
   }
 

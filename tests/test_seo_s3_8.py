@@ -425,3 +425,10 @@ def test_abstract_guard_ignores_dois_but_not_prose(tmp_path) -> None:
     strip = module.URL_OR_DOI.sub
     assert "abstract" not in strip(" ", f'<a href="{doi}">10.1164/x.abstracts.1</a>')
     assert "abstract" in strip(" ", "<p>Abstract: microplastics in soil</p>").lower()
+    venue = (
+        '<span class="muted">2026 · EGU General Assembly Conference Abstracts · 0 citations</span>'
+    )
+    title = '<span data-public-text="quoted">Book of abstracts</span>'
+    meta = module.WORK_METADATA.sub
+    assert "abstract" not in meta(" ", venue + title).lower()
+    assert "abstract" in meta(" ", venue + "<p>Abstract: leaked</p>").lower()

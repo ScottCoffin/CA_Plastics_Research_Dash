@@ -6,13 +6,17 @@
 // Pure helpers live in evidence_model.js; this file owns the DOM.
 import "./shared/facets.js";
 import "./shared/topics.js";
-import {regionDataUrl, formatCount, loadJson, regionSlug} from "./atlas.js";
+import {regionFileUrl, formatCount, loadJson, regionSlug} from "./atlas.js";
+import {ATLAS_REGIONS} from "./region_registry.js";
 import {mountV3Flow} from "./v3_flow.js";
 import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
 import {labelSummary} from "./ev_heatmap_model.js";
 import {mountWorksTable} from "./ev_table.js";
-import {bundlePath, createDetailStore, loadEvidenceCore, loadEvidenceTitles} from "./evidence_scope.js";
+import {
+  bundlePath, createAggregateIndex, createDetailStore, createSharedDetailStore, loadAggregateEvidence,
+  loadEvidenceCore, loadEvidenceTitles
+} from "./evidence_scope.js";
 import {attachJournalMetrics, isMatrixTag, normaliseRows} from "./ev_table_model.js";
 import {
   JOURNAL_FACET,
@@ -34,7 +38,33 @@ import {
 import {sectorLabel, workTypeLabel} from "./shared/labels.js";
 
 const $ = (id) => document.getElementById(id);
-const evidenceUrl = (path) => regionDataUrl(path);
+// evidenceUrl is the explicit-scope form of the former regionDataUrl(path) reader.
+const app = {
+  scope: null,
+  index: null,
+  known: null,
+  yearLabels: [],
+  state: emptyState(),
+  rows: [],
+  current: null,
+  detail: null,
+  detailStore: null,
+  coreMode: false,
+  titlesPromise: null,
+  titlesPath: null,
+  views: [],
+  lastIds: [],
+  heatIds: null,
+  heatCount: null,
+  heatLabels: [],
+  total: 0,
+  journalOf: new Map(),
+  longGroups: [],
+  matrixOf: new Map(),
+  table: null,
+  heatmap: null
+};
+const evidenceUrl = (path) => regionFileUrl(app.scope || regionSlug(), path);
 
 // Facets shown as checkbox groups. Plastic relevance is not a choice here: the page always applies it.
 // The institution facet stays valid in the hash but has no UI.
@@ -51,42 +81,13 @@ const CONTROLLED = new Set([...FACET_UI.map((ui) => ui.key), JOURNAL_FACET]);
 // GP-8: a region page (any registry slug but California) lists the works of its region. Those works have no
 // relevance review, so they are listed as unscreened query hits (plastic_related null), and California-only
 // views and facets are left out.
-const isRegion = () => regionSlug() !== "california";
+const isRegion = () => (app.scope || regionSlug()) !== "california";
+const isAggregateScope = () => ["world", "continent"].includes(
+  ATLAS_REGIONS.find((row) => row.slug === (app.scope || regionSlug()))?.kind
+);
 function listedWork(row) {
   return isRegion() ? row.plastic_related !== false : row.plastic_related === true;
 }
-
-const app = {
-  index: null,
-  known: null,
-  yearLabels: [],
-  state: emptyState(),
-  rows: [],
-  current: null,
-  detail: null,
-  detailStore: null,
-  coreMode: false,
-  titlesPromise: null,
-  // Region scopes: the core's bundle titles; the legacy path never reaches the lazy loader.
-  titlesPath: null,
-  views: [],
-  // Work ids that match the page filters, and the heatmap selection (null when nothing is selected).
-  lastIds: [],
-  heatIds: null,
-  // Works in the heatmap selection that the table shows, and one label per selected cell.
-  heatCount: null,
-  heatLabels: [],
-  // Distinct works that match the page filters (before the heatmap selection).
-  total: 0,
-  // VD-34: work_id -> journal name (from works_detail), for the journal filter and its counts.
-  journalOf: new Map(),
-  // Facet groups with a "Show all" toggle (buildFilterGroups).
-  longGroups: [],
-  // Matrix tags per work_id (facet_tags with the matrix: prefix), for the matrix filter set from the table.
-  matrixOf: new Map(),
-  table: null,
-  heatmap: null
-};
 
 function optionName(ui, label) {
   if (ui.name) return ui.name(label);
@@ -310,7 +311,9 @@ function titleBits(query) {
   if (app.index.hasTitles) return app.index.searchBits(query);
   if (!app.titlesPromise) {
     showStatus("Loading titles for search…");
-    app.titlesPromise = loadEvidenceTitles(evidenceUrl(app.titlesPath), app.index.workIds)
+    app.titlesPromise = (app.aggregateReader
+      ? app.aggregateReader.loadAllTitles()
+      : loadEvidenceTitles(evidenceUrl(app.titlesPath), app.index.workIds))
       .then((titles) => {
         app.index.setTitles(titles);
         showStatus(`Loaded ${formatCount(app.index.N)} works.`);
@@ -325,6 +328,8 @@ function titleBits(query) {
 }
 
 function render() {
+  // Aggregate scopes bind their filters only after the background index exists.
+  if (!app.index) return;
   // A region has no relevance review, so its works are not filtered by the plastic facet.
   const {sel, impossible} = selectionFor(app.state, app.yearLabels, {plastic: isRegion() ? null : undefined});
   const text = app.state.q ? titleBits(app.state.q) : undefined;
@@ -422,7 +427,7 @@ function loadJournalMetrics() {
 let detailPromise = null;
 function loadDetail() {
   if (!detailPromise) {
-    detailPromise = loadJson("works_detail.json")
+    detailPromise = loadJson("works_detail.json", {url: (path) => evidenceUrl(path)})
       .then((payload) => new Map(normaliseRows(payload).map((row) => [row.work_id, row])))
       .catch((error) => {
         detailPromise = null;
@@ -485,7 +490,69 @@ async function loadBundle() {
   let index;
   let detail = null;
   try {
-    if (isRegion()) {
+    if (isAggregateScope()) {
+      const opened = await loadAggregateEvidence(evidenceUrl(""));
+      const reader = createAggregateIndex({base: evidenceUrl(""), manifest: opened.manifest, facetCounts: opened.facetCounts});
+      app.aggregateReader = reader;
+      app.coreMode = true;
+      const rankMap = new Map();
+      app.aggregateRankMap = rankMap;
+      app.detailStore = createSharedDetailStore({
+        scopeBase: evidenceUrl(""), sharedBase: regionFileUrl(app.scope || regionSlug(), "../_shared/"),
+        initialRows: opened.firstDetail.rows, generation: opened.manifest.generation,
+        rankOf: rankMap, pageSize: opened.core.detailPageSize,
+        loadAllTitles: () => reader.loadAllTitles(), loadCoreRows: () => reader.materialize()
+      });
+      detail = new Map(opened.firstDetail.rows.map((row) => [row.work_id, row]));
+      app.detail = detail;
+      showStatus(`Loaded ${formatCount(opened.manifest.count)} works.`);
+      setAggregateFiltersLoading(true);
+      paintAggregateOpening(opened);
+      await app.table.ready;
+      // Materialize every core and facet partition after the first paint. Failure leaves the opening table intact.
+      app.materializationPromise = reader.materialize();
+      app.detailStore.setMaterializedRows(app.materializationPromise);
+      void app.materializationPromise.then(async (sparseIndex) => {
+        app.index = sparseIndex;
+        for (const [id, rank] of sparseIndex.rankOf) rankMap.set(id, rank);
+        app.known = Object.fromEntries(Object.keys(sparseIndex.facets).map((key) => [key, new Set(sparseIndex.facets[key].map((item) => item.label))]));
+        app.yearLabels = (sparseIndex.facets.year || []).map((item) => item.label);
+        const journalValues = sparseIndex.facets.journal || [];
+        const journals = journalValues.map(({label, count}) => ({label, count})).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+        app.journalOf = new Map();
+        for (const option of journals) for (const ordinal of sparseIndex.postings.journal.get(option.label) || []) app.journalOf.set(sparseIndex.workIds[ordinal], option.label);
+        app.known[JOURNAL_FACET] = new Set(journals.map((item) => item.label));
+        app.matrixOf = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, row.facet_tags.filter(isMatrixTag)]));
+        for (const row of app.aggregateOpeningRows || []) {
+          const coreRow = sparseIndex.coreRows.get(row.work_id);
+          if (coreRow?.year != null) row.year = coreRow.year;
+          if (coreRow?.pub_date) Object.assign(row, {pub_date: coreRow.pub_date, publication_date: coreRow.publication_date || coreRow.pub_date});
+        }
+        app.detail = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, {...row, ...app.detailStore.get(id)}]));
+        if (app.table) {
+          const rows = [...sparseIndex.coreRows.values()].map((row) => ({...row, ...app.detailStore.get(row.work_id)}));
+          $("ev-table").replaceChildren();
+          app.table = mountAggregateTable(normaliseRows(rows));
+          await app.table.ready;
+          if (app.lastIds.length) app.table.update(app.lastIds);
+        }
+        const matrixLabels = [...sparseIndex.coreRows.values()].flatMap((row) => row.facet_tags.filter(isMatrixTag));
+        app.known[MATRIX_FACET] = new Set([...(sparseIndex.facets.matrix || []).map((item) => item.label), ...matrixLabels]);
+        if (!bound) {
+          buildFilterGroups($("evidence-groups"), sparseIndex);
+          if (journals.length) buildJournalGroup($("evidence-groups"), journals);
+          bindFilters();
+          bound = true;
+        }
+        setAggregateFiltersLoading(false);
+        app.state = sanitizeState(parseHash(location.hash), app.known);
+        setState(app.state, {sync: true});
+        await mountViews(sparseIndex);
+      }).catch(() => {
+        setAggregateFiltersFailure();
+      });
+      return;
+    } else if (isRegion()) {
       try {
         const core = await loadEvidenceCore(evidenceUrl("views/evidence_core.json"));
         index = await window.AtlasFacets.BitmaskIndex.load(evidenceUrl(bundlePath(core.bundleVersion)), {
@@ -544,6 +611,51 @@ async function loadBundle() {
   await mountViews(index);
 }
 
+function setAggregateFiltersLoading(loading) {
+  const groups = $("evidence-groups");
+  let note = groups.querySelector("[data-role='aggregate-filter-status']");
+  if (!note) {
+    note = document.createElement("p");
+    note.dataset.role = "aggregate-filter-status";
+    groups.prepend(note);
+  }
+  note.textContent = loading ? "Loading filters…" : "";
+  note.hidden = !loading;
+  groups.querySelectorAll("input, button").forEach((control) => { control.disabled = loading; });
+}
+
+function setAggregateFiltersFailure() {
+  setAggregateFiltersLoading(false);
+  const groups = $("evidence-groups");
+  groups.querySelectorAll("input, button").forEach((control) => { control.disabled = true; });
+  const note = groups.querySelector("[data-role='aggregate-filter-status']");
+  if (note) { note.hidden = false; note.textContent = "Could not load the evidence filters."; }
+}
+
+function paintAggregateOpening(opened) {
+  const years = opened.facetCounts.facets.year?.values || [];
+  const trend = $("ev-v4");
+  if (trend && years.length) {
+    const sorted = [...years].filter((row) => /^\d{4}$/.test(String(row.label))).sort((a, b) => Number(a.label) - Number(b.label));
+    const max = Math.max(1, ...sorted.map((row) => row.count));
+    trend.innerHTML = `<p>Works per year</p><div class="ev-year-trend">${sorted.map((row) =>
+      `<span title="${row.label}: ${formatCount(row.count)} works" style="height:${Math.max(2, 100 * row.count / max)}%"><b>${row.label}</b></span>`
+    ).join("")}</div>`;
+    trend.closest("section").hidden = false;
+  }
+  const rows = normaliseRows(opened.firstDetail.rows).filter(listedWork);
+  app.aggregateOpeningRows = rows;
+  if (!app.table) app.table = mountAggregateTable(rows);
+}
+
+function mountAggregateTable(rows) {
+  return mountWorksTable($("ev-table"), {
+    initialRows: rows, detail: app.detailStore, metricsColumn: false,
+    newOnly: app.state.newOnly === true, onFilter: ({key, label}) => { if (app.index) onTableFilter({key, label}); },
+    isFilterOn: (key, label) => hasFacetLabel(app.state, key, label), onNewChange: () => {}
+  });
+}
+
 // The banner's text is filled by applyTable; its one button clears the heatmap selection.
 function mountSelectionBanner(heatmap) {
   const banner = $("ev-table-selection");
@@ -591,7 +703,7 @@ async function mountViews(index) {
   });
   mountSelectionBanner(app.heatmap);
   $("ev-heatmap").closest("section").hidden = false;
-  app.table = mountWorksTable($("ev-table"), {
+  if (!app.table) app.table = mountWorksTable($("ev-table"), {
     initialRows: attachJournalMetrics(plasticWorks, journals),
     detail: app.detailStore,
     metricsColumn: !isRegion(),
@@ -639,7 +751,8 @@ function wireChartViews() {
   }
 }
 
-export async function mountEvidence() {
+export async function mountEvidence(scope = regionSlug()) {
+  app.scope = scope;
   wireChartViews();
   // V-3 (EM-6) needs only the methods card export, so it renders independently of the bundle.
   // The pipeline flow is the California methods card; a region page has no flow section.

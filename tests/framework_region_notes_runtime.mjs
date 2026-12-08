@@ -47,7 +47,7 @@ try {
   assert.match(slot.innerHTML, /Small network: 3 authors and 2 links/);
   assert.equal(requested.length, 2);
   assert.ok(requested[0].endsWith("region.json"));
-  assert.ok(requested[1].endsWith("network.json"));
+  assert.ok(requested[1].endsWith("network.json") && !requested[1].includes("views/"));
 
   globalThis.fetch = async () => ({ok: false, status: 503});
   const failed = {dataset: {regionNote: "index"}, innerHTML: "old", replaceChildren() { this.innerHTML = ""; }};

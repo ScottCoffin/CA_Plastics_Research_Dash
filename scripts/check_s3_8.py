@@ -24,6 +24,9 @@ SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
 URL_OR_DOI = re.compile(r"(?:https?://|\b10\.\d{4,9}/)[^\s\"'<>]+")
+# Work titles and the year/venue/citations line are public metadata: a venue such as
+# "EGU General Assembly Conference Abstracts" is not leaked abstract text.
+WORK_METADATA = re.compile(r'<span (?:data-public-text="quoted"|class="muted")>[^<]*</span>')
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -116,7 +119,7 @@ def check_page(path: Path, base: str, expected_type: str) -> list[str]:
     if EMAIL.search(text):
         errors.append(f"{label}: email-like string found")
     # DOIs and URLs can contain the word (e.g. "...2025.211.abstracts.a1093"); check prose only.
-    if "abstract" in URL_OR_DOI.sub(" ", text).lower():
+    if "abstract" in URL_OR_DOI.sub(" ", WORK_METADATA.sub(" ", text)).lower():
         errors.append(f"{label}: abstract text found")
     return errors
 

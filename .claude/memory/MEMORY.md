@@ -15,3 +15,4 @@
 - [Install what is needed](install-what-is-needed.md) — owner pre-authorized installing packages/tools for quality; pin versions, record them
 - [No local machine for recurring jobs](no-local-machine-for-recurring-jobs.md) — scheduled processes run in GitHub Actions / Worker cron with a cloud watchdog, never on the owner PC
 - [Owner shell wrangler env](owner-shell-wrangler-env.md) — owner terminals export CLOUDFLARE_API_TOKEN; owner wrangler commands need `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID`
+- [agy path in Git Bash](agy-path-git-bash.md) — agy.exe is under %LOCALAPPDATA%\agy\bin, not on PATH; call by full path

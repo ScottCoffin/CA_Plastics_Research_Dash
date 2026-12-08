@@ -486,3 +486,10 @@ The slice 2 fetch and selection workers ran in parallel against a one-page contr
 EM-SCOPE-3 slice 3 deleted 2,080 generated region files. Codex's focused tests all passed, but 7 full-suite tests still
 read the deleted per-country folders (ambassador builder, AT-5, search glossary, atlas.regions, doc links). When a change
 removes or moves files, `grep` for readers of the old path and run the full suite on the stacked commits before release.
+
+## Browser-smoke a reader slice on a real build before sealing (2026-12-08)
+EM-SCOPE-3 slice 6 readers passed every Node harness test, yet the first flag-on build with real data showed 9 defects:
+a missing DOM id, author links, title search wiring, sort, dates, per-page shard fetches (~6 MB), a wrong data path,
+390 px overflow and an SEO false positive. Node harnesses have no DOM and use tiny fixtures. Before sealing a reader
+change: build the site with the change switched on, serve real payloads locally (`?regiondata=` for R2-tier scopes),
+and run the smoke scripts plus a page-error/overflow probe at 1440 and 390 px.

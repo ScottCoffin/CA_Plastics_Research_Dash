@@ -36,3 +36,11 @@ def test_region_note_runtime_and_template_mounts() -> None:
         assert 'from "../components/region_notes.js"' in source, template.name
         assert "mountRegionNote(" in source, template.name
         assert 'class="rg-note-slot" data-region-note=' in source, template.name
+
+
+def test_aggregate_scopes_read_their_network_from_views() -> None:
+    # World and continent scopes publish network.json under views/ (EM-SCOPE-3 slice 4 layout).
+    source = (ROOT / "framework" / "src" / "components" / "region_notes.js").read_text(
+        encoding="utf-8"
+    )
+    assert 'kind === "world" || kind === "continent" ? "views/network.json"' in source

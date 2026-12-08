@@ -74,6 +74,7 @@ const moduleUrl = (source) => `data:text/javascript,${encodeURIComponent(source)
 const registry = moduleUrl(`export const ATLAS_REGIONS = ${JSON.stringify([
   ...ATLAS_REGIONS,
   {slug: "sample-country", name: "Sample Country", templated: true, hostingTier: "r2"},
+  {slug: "sample-aggregate", name: "Sample Aggregate", kind: "continent", parent: "world", templated: true, hostingTier: "r2"},
 ])}`);
 const remoteAtlasUrl = moduleUrl((await readFile(atlasUrl, "utf8")).replace("./region_registry.js", registry));
 const {regionDataUrl: remoteUrl, regionFileUrl: remoteFileUrl, regionHostingTier} = await import(remoteAtlasUrl);
@@ -83,6 +84,10 @@ assert.equal(regionHostingTier("sample-country"), "r2");
 assert.equal(regionHostingTier("california"), "pages");
 assert.equal(remoteUrl("index.json", regional), `${R2}index.json`);
 assert.equal(remoteFileUrl("sample-country", "index.json", regional), `${R2}index.json`);
+assert.equal(
+  remoteFileUrl("sample-aggregate", "views/network.json", at("/evidence")),
+  "https://data.plastiverse.live/regions/sample-aggregate/views/network.json",
+);
 assert.equal(remoteUrl("bundle/", at("/app/sample-country/evidence")), `${R2}bundle/`);
 assert.equal(remoteFileUrl("sample-country", "/institutions.json", at("/ambassador-workspace")), `${R2}institutions.json`);
 assert.equal(remoteFileUrl("norway", "index.json", at("/app/sample-country/authors")), `${HOST}/data/norway/index.json`);
@@ -95,7 +100,8 @@ for (const override of ["https://evil.test/", "//evil.test/", "/\\evil.test/", "
 assert.equal(remoteUrl("index.json", at("/california/authors?regiondata=./r2-sample/")), `${HOST}/data/california/index.json`);
 assert.throws(() => remoteFileUrl("not-a-scope", "index.json", regional), /Unknown region scope/);
 
-const notesUrl = moduleUrl((await readFile(new URL("region_notes.js", atlasUrl), "utf8")).replace("./atlas.js", remoteAtlasUrl));
+const notesUrl = moduleUrl((await readFile(new URL("region_notes.js", atlasUrl), "utf8"))
+  .replace("./atlas.js", remoteAtlasUrl).replace("./region_registry.js", registry));
 const {mountRegionNote} = await import(notesUrl);
 const oldFetch = globalThis.fetch;
 const oldDocument = globalThis.document;
@@ -111,6 +117,16 @@ try {
   assert.deepEqual(requests, [`${R2}region.json`]);
   assert.match(el.innerHTML, /Data files for this region are served from data\.plastiverse\.live/);
   assert.match(el.innerHTML, /Data could not load/);
+
+  // World and continent scopes read their network note data from views/network.json.
+  const netNote = {dataset: {regionNote: "network"}, innerHTML: ""};
+  const netRequests = [];
+  globalThis.fetch = async (url) => {
+    netRequests.push(String(url));
+    return {ok: true, json: async () => (String(url).endsWith("network.json") ? {nodes: [], edges: []} : {stats: {works_total: 5}})};
+  };
+  await mountRegionNote(netNote, "sample-aggregate");
+  assert.deepEqual(netRequests, [`${R2.replace("sample-country", "sample-aggregate")}region.json`, `${R2.replace("sample-country", "sample-aggregate")}views/network.json`]);
 } finally {
   globalThis.fetch = oldFetch;
   globalThis.document = oldDocument;

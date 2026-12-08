@@ -311,6 +311,16 @@ def test_region_topics_use_unscreened_work_denominator_and_reusable_statistics(
         },
     ]
     payloads = bt.build_region_payloads({"works": works}, "norway", "now")
+    assert payloads == bt.build_region_payloads(
+        {"works": works},
+        "norway",
+        "now",
+        region_meta={
+            "name": "Norway",
+            "generated_at": "2026-01-01",
+            "works_by_year": [{"year": 2023, "count": 1, "partial": True}],
+        },
+    )
     series = payloads["topics_timeseries.json"]
     assert series["scope"] == "norway"
     assert series["plastic_related_by_year"] == [

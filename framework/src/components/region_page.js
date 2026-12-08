@@ -155,14 +155,22 @@ export function worksChartSvg(series, name) {
     bars.join("") + labels.join("") + `</svg>`;
 }
 
-function barListHtml(rows, nameOf, countOf) {
+function barListHtml(rows, nameOf, countOf, hrefOf = null) {
   const max = Math.max(0, ...rows.map(countOf));
   return `<ol class="rg-bars">` + rows.map((row) => {
     const count = countOf(row);
-    return `<li><span class="rg-bar-label">${escapeHtml(nameOf(row))}</span>` +
+    const name = nameOf(row);
+    const href = hrefOf?.(row);
+    const label = href ? `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>` : escapeHtml(name);
+    return `<li><span class="rg-bar-label">${label}</span>` +
       `<span class="rg-bar-track" aria-hidden="true"><span class="rg-bar-fill" style="width:${barPercent(count, max)}%"></span></span>` +
       `<span class="rg-bar-value">${escapeHtml(formatCount(count))}</span></li>`;
   }).join("") + `</ol>`;
+}
+
+// Evidence reads filter state from the URL hash (evidence_model.formatHash).
+export function evidenceTagHref(tag) {
+  return `./evidence#topic=${encodeURIComponent(String(tag ?? ""))}`;
 }
 
 function sectionHtml(section, ambassadorsHref) {
@@ -270,8 +278,15 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
   const partners = model.partners.slice(0, 10);
   const yearTable = tableHtml(`Works per year, ${model.name}`, ["Year", "Works", "Note"],
     yearRows.map((d) => [String(d.year), formatCount(d.count), d.partial ? "Partial year" : ""]));
-  const topicTable = tableHtml(`Top topics, ${model.name}`, ["Topic", "Works"],
-    topics.map((t) => [publicText(t.name || t.id || ""), formatCount(t.count)]));
+  const topicRows = topics.map((t) => {
+    const name = publicText(t.name || t.id || "");
+    const topic = aggregate
+      ? `<a href="${escapeHtml(evidenceTagHref(t.id || t.name || ""))}">${escapeHtml(name)}</a>`
+      : escapeHtml(name);
+    return `<tr><td>${topic}</td><td>${escapeHtml(formatCount(t.count))}</td></tr>`;
+  }).join("");
+  const topicTable = `<div class="rg-table-wrap" role="region" aria-label="Top topics, ${escapeHtml(model.name)}" tabindex="0">` +
+    `<table><caption class="rg-sr">Top topics, ${escapeHtml(model.name)}</caption><thead><tr><th scope="col">Topic</th><th scope="col">Works</th></tr></thead><tbody>${topicRows}</tbody></table></div>`;
   // California's established empty-state output stays byte-for-byte unchanged; generated region
   // pages get the richer fetch-backed invitation from region_notes.js.
   const emptyNote = model.worksTotal === 0 && scope === "california"
@@ -280,7 +295,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     const ror = safeUrl(i.ror);
     const name = escapeHtml(publicText(i.name || "Unnamed institution"));
     const id = String(i.id ?? "");
-    const page = knownIds && knownIds.has(id) ? `./institution#inst=${encodeURIComponent(id)}` : "";
+    const page = (aggregate || knownIds?.has(id)) && id ? `./institution#inst=${encodeURIComponent(id)}` : "";
     const link = page ? `<a href="${escapeHtml(page)}">${name}</a>` : ror ? `<a href="${escapeHtml(ror)}" rel="noreferrer">${name}</a>` : name;
     return `<li><span class="rg-list-name">${link}</span>` +
       `<span class="rg-list-meta">${escapeHtml(publicText(i.type || ""))}</span>` +
@@ -321,7 +336,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     `<section class="rg-block" aria-labelledby="rg-years-h"><h2 id="rg-years-h">Works per year</h2>` +
     VIEW_TOGGLE("years", worksChartSvg(years, model.name), yearTable) + partialNote + `</section>` +
     `<section class="rg-block" aria-labelledby="rg-topics-h"><h2 id="rg-topics-h">Top topics</h2>` +
-    VIEW_TOGGLE("topics", topics.length ? barListHtml(topics, (t) => publicText(t.name || t.id || ""), (t) => Number(t.count) || 0) : `<p class="rg-state">No topics yet.</p>`, topicTable) +
+    VIEW_TOGGLE("topics", topics.length ? barListHtml(topics, (t) => publicText(t.name || t.id || ""), (t) => Number(t.count) || 0, aggregate ? (t) => evidenceTagHref(t.id || t.name || "") : null) : `<p class="rg-state">No topics yet.</p>`, topicTable) +
     `</section>` +
     `<section class="rg-block" aria-labelledby="rg-inst-h"><h2 id="rg-inst-h">Top institutions</h2>${instList}</section>` +
     (extras.small ? "" : `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top authors</h2>` +
@@ -371,8 +386,9 @@ export async function mountRegion(root, slug, {loadInstitutionIds = true} = {}) 
     return;
   }
   const ambassadorsHref = new URL("ambassadors", siteRoot()).href;
+  const aggregate = model.kind === "world" || model.kind === "continent";
   const [knownIds, registry] = await Promise.all([
-    loadInstitutionIds ? regionInstitutionIds(slug) : Promise.resolve(null),
+    loadInstitutionIds && !aggregate ? regionInstitutionIds(slug) : Promise.resolve(null),
     loadRegistry().catch(() => []),
   ]);
   const entry = registry.find((r) => r.slug === slug) || null;
@@ -381,7 +397,7 @@ export async function mountRegion(root, slug, {loadInstitutionIds = true} = {}) 
     continent: entry && entry.continent !== "Other" ? entry.continent : "",
   };
   // D2: under 50 works the Overview carries the works and authors itself. Both files are small then.
-  if (model.worksTotal > 0 && model.worksTotal < SMALL_SCOPE_WORKS) {
+  if (!aggregate && model.worksTotal > 0 && model.worksTotal < SMALL_SCOPE_WORKS) {
     const [works, index] = await Promise.all([fetchOptional(slug, "works_detail.json"), fetchOptional(slug, "index.json")]);
     extras.small = {works: list(works?.works), authors: list(index?.authors)};
     // Authors with one work have no profile file; list their names from the works so no author is missing.

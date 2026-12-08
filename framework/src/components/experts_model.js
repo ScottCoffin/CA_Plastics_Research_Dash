@@ -3,7 +3,7 @@
 // profileHtml, drawerStatsHtml, renderVirtualRows, openDrawer, the CSV export and the hash
 // read/write). No DOM access at module load; the Node runtime test imports this file.
 // Topic helpers come from the global AtlasTopics (components/shared/topics.js).
-import {escapeHtml, loadJson, pageUrl, regionDataUrl} from "./atlas.js";
+import {escapeHtml, loadJson, pageUrl, regionFileUrl, regionSlug} from "./atlas.js";
 
 export const SORT_KEYS = ["ca_works", "cited_by", "h_index", "plastic_citations", "plastic_works", "m_quotient", "rising"];
 export const SORT_FIELDS = Object.freeze({cited_by: "cited_by_count", h_index: "h_index", plastic_citations: "plastic_citations", plastic_works: "plastic_works_count", m_quotient: "m_quotient", rising: "rising_score"});
@@ -17,11 +17,15 @@ export const EMPTY_MATCH_TEXT = "No authors match these filters.";
 export const RISING_TITLE = "Rising citation momentum: trend in this author's share of all Atlas authors' plastics citations over the last 5 complete years (percentile among authors with at least 10 plastics citations in that window).";
 export const CSV_HEADER = ["author_id", "name", "work_count", "ca_works_count", "first_year", "last_year", "ca_basis", "domain_tags", "institution_ids", "cited_by_count", "h_index", "plastic_works_count", "plastic_citations", "plastic_citation_share_pct", "topic_counts"];
 
+export function loadScopeJson(scope, path) {
+  return loadJson(path, {url: (file) => regionFileUrl(scope, file)});
+}
+
 // Both scope lists share this file layout. Detect older exports by the missing summary.
-export async function loadScopeSummary(view) {
+export async function loadScopeSummary(view, scope = regionSlug()) {
   const path = `views/${view}_summary.json`;
   // Only a 404 means the export predates views/. A rejected fetch or any other error propagates.
-  const response = await fetch(regionDataUrl(path), {cache: "no-cache"});
+  const response = await fetch(regionFileUrl(scope, path), {cache: "no-cache"});
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`${path} returned HTTP ${response.status}`);
   const summary = await response.json();
@@ -32,14 +36,14 @@ export async function loadScopeSummary(view) {
   return summary;
 }
 
-export function scopePageSource(view, size) {
+export function scopePageSource(view, size, scope = regionSlug()) {
   const pages = new Map();
   function page(number) {
     let pending = pages.get(number);
     if (pending) {
       pages.delete(number);
     } else {
-      pending = loadJson(`views/${view}_pages/${number + 1}.json`).catch((error) => {
+      pending = loadScopeJson(scope, `views/${view}_pages/${number + 1}.json`).catch((error) => {
         if (pages.get(number) === pending) pages.delete(number);
         throw error;
       });
@@ -126,10 +130,11 @@ export function scopedAuthorOrdinals(summary, index, filters, directory, rankedI
   const sets = facets.filter((facet) => filters[facet]).map((facet) => {
     const key = facet === "early" ? "1" : filters[facet];
     const values = index.postings[facet];
-    return decodeScopePosting(Object.hasOwn(values, key) ? values[key] : "");
+    const encoded = Object.hasOwn(values, key) ? values[key] : "";
+    return Array.isArray(encoded) ? encoded : decodeScopePosting(encoded);
   });
   sets.sort((a, b) => a.length - b.length);
-  const first = sets.shift() ?? index.years.keys();
+  const first = sets.shift() ?? (index.years.length ? index.years.keys() : Array.from({length: summary.count}, (_, ordinal) => ordinal));
   const remaining = sets.map((set) => new Set(set));
   const query = filters.search.trim().toLowerCase();
   const result = Array.from(first).filter((ordinal) => {

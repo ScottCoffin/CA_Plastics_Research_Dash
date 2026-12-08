@@ -11,7 +11,7 @@ import pyarrow.parquet as pq
 import pytest
 
 from atlas.build import global_authors, global_seo
-from atlas.build.seo import build_site
+from atlas.build.seo import _built_aggregate_paths, build_site
 from atlas.publish.r2 import parse_manifest, plan_publish
 from scripts import build_global_author_shards, build_global_seo_pages
 
@@ -27,6 +27,37 @@ def _record(aid, works, citations, year):
 
 def _locations(path):
     return [element.text for element in ET.parse(path).findall(".//s:loc", NS)]
+
+
+def test_aggregate_page_sitemap_paths_require_activated_registry_and_built_html(tmp_path):
+    (tmp_path / "data/global").mkdir(parents=True)
+    (tmp_path / "data/global/regions.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "regions-v1",
+                "regions": [
+                    {"slug": "world", "kind": "world"},
+                    {"slug": "africa", "kind": "continent"},
+                    {"slug": "unknown", "kind": "continent"},
+                    {"slug": "brazil", "kind": "country"},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (tmp_path / "world").mkdir()
+    (tmp_path / "world/index.html").write_text("world", encoding="utf-8")
+    (tmp_path / "world/evidence.html").write_text("evidence", encoding="utf-8")
+    (tmp_path / "africa").mkdir()
+    (tmp_path / "africa/authors.html").write_text("authors", encoding="utf-8")
+    assert _built_aggregate_paths(tmp_path) == ["/world/", "/world/evidence", "/africa/authors"]
+    (tmp_path / "data/global/regions.json").write_text(
+        json.dumps(
+            {"schema_version": "regions-v1", "regions": [{"slug": "brazil", "kind": "country"}]}
+        ),
+        encoding="utf-8",
+    )
+    assert _built_aggregate_paths(tmp_path) == []
 
 
 def _suppressions(path, *ids):

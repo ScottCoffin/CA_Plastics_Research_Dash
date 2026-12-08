@@ -19,7 +19,7 @@ def _read(name: str) -> str:
 def test_authors_row_receives_scope_flag_from_the_page() -> None:
     experts = _read("experts.js")
     call = "expertRowHtml(author, start + offset, state.rowHeight, state.filters.sort, "
-    assert call + '{isCalifornia: regionSlug() === "california"})' in experts
+    assert call + '{isCalifornia: state.currentScope === "california"})' in experts
 
 
 def test_region_rows_omit_california_only_facts() -> None:

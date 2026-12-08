@@ -1,4 +1,5 @@
 import {escapeHtml, regionDataUrl, regionFileUrl, regionHostingTier, regionSlug, siteRoot} from "./atlas.js";
+import {ATLAS_REGIONS} from "./region_registry.js";
 
 const VIEWS = new Set(["index", "authors", "institutions", "network", "topics", "evidence", "search"]);
 const countText = (value) => Number.isSafeInteger(Number(value)) && Number(value) >= 0
@@ -58,7 +59,10 @@ export async function mountRegionNote(el, scope = regionSlug()) {
   try {
     const baseUrl = dataUrl("region.json");
     const region = await fetchJson(baseUrl);
-    const network = view === "network" ? await fetchJson(dataUrl("network.json")) : null;
+    // World and continent scopes keep their network with the other aggregate views.
+    const kind = ATLAS_REGIONS.find((row) => row.slug === slug)?.kind;
+    const networkFile = kind === "world" || kind === "continent" ? "views/network.json" : "network.json";
+    const network = view === "network" ? await fetchJson(dataUrl(networkFile)) : null;
     // Only small regions need the author count, so large index files are never fetched for a note.
     const works = Number(region?.stats?.works_total);
     const authorCount = view === "authors" && works > 0 && works < 50

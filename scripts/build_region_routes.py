@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -53,6 +54,19 @@ JS_HEADER = (
     "// REGION_ROUTES: [label, route] for the templated region pages, in menu order "
     "(home excluded).\n"
 )
+AGGREGATES = (
+    ("world", "World", "world", None),
+    ("africa", "Africa", "continent", "world"),
+    ("asia", "Asia", "continent", "world"),
+    ("europe", "Europe", "continent", "world"),
+    ("north-america", "North America", "continent", "world"),
+    ("south-america", "South America", "continent", "world"),
+    ("oceania", "Oceania", "continent", "world"),
+)
+SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
+# World and continent works carry no topic tags yet (the global partition has no domain tags),
+# so their Topics tab stays hidden until it does.
+AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network"]
 
 
 def _json_file(path: Path) -> dict | None:
@@ -63,7 +77,45 @@ def _json_file(path: Path) -> dict | None:
     return payload if isinstance(payload, dict) else None
 
 
-def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
+def _aggregate_counts(
+    aggregate_root: Path | None, slug: str
+) -> tuple[int | None, int | None, int | None]:
+    if aggregate_root is None:
+        return None, None, None
+    payload = _json_file(aggregate_root / slug / "region.json") or {}
+    stats = payload.get("stats") if isinstance(payload.get("stats"), dict) else {}
+    counts = payload.get("counts") if isinstance(payload.get("counts"), dict) else {}
+
+    def first_int(*values: object) -> int | None:
+        return next(
+            (value for value in values if isinstance(value, int) and not isinstance(value, bool)),
+            None,
+        )
+
+    return (
+        first_int(stats.get("works_total"), counts.get("works"), payload.get("works")),
+        first_int(stats.get("authors_total"), counts.get("authors"), payload.get("authors")),
+        first_int(
+            stats.get("institutions_total"), counts.get("institutions"), payload.get("institutions")
+        ),
+    )
+
+
+def _registry_parent_map(root: Path) -> dict[str, str | None]:
+    path = root / "regions" / "_registry.yml"
+    if not path.is_file():
+        return {}
+    registry = load_registry(path)
+    return {region.slug: region.parent for region in registry.regions}
+
+
+def render_regions_json(
+    root: Path,
+    regions: tuple[AtlasRegion, ...],
+    *,
+    aggregate_root: Path | None = None,
+    aggregate_routes: bool = False,
+) -> str:
     """Registry for the scope switcher: one row per atlas region with the counts the shell shows.
 
     ``modules`` lists the California-style module pages (Monitoring, Funding, Policy, Resources)
@@ -75,6 +127,7 @@ def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
     previous = {
         row.get("slug"): row for row in committed.get("regions") or [] if isinstance(row, dict)
     }
+    parents = _registry_parent_map(root)
     rows = []
     for region in regions:
         data = root / SITE_DATA_DIR / region.slug
@@ -95,6 +148,10 @@ def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
             {
                 "slug": region.slug,
                 "name": region.name,
+                "kind": "country",
+                "parent": parents.get(region.slug),
+                "hostingTier": region.hosting_tier,
+                "views": SCOPE_VIEWS,
                 "iso": meta.get("iso"),
                 "continent": continent_for(meta.get("iso")),
                 "works": stats.get("works_total"),
@@ -105,6 +162,28 @@ def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
                 "modules": modules,
             }
         )
+    if aggregate_routes:
+        for slug, name, kind, parent in AGGREGATES:
+            if aggregate_root is None:
+                previous_aggregate = previous.get(slug) or {}
+                works = previous_aggregate.get("works")
+                authors = previous_aggregate.get("authors")
+                institutions = previous_aggregate.get("institutions")
+            else:
+                works, authors, institutions = _aggregate_counts(aggregate_root, slug)
+            rows.append(
+                {
+                    "slug": slug,
+                    "name": name,
+                    "kind": kind,
+                    "parent": parent,
+                    "hostingTier": "r2",
+                    "views": AGGREGATE_VIEWS,
+                    "works": works,
+                    "authors": authors,
+                    "institutions": institutions,
+                }
+            )
     return (
         json.dumps(
             {"schema_version": "regions-v1", "regions": rows},
@@ -120,15 +199,48 @@ def js_string(value: str) -> str:
 
 
 def render_registry_js(
-    regions: tuple[AtlasRegion, ...], routes: tuple[tuple[str, str], ...]
+    regions: tuple[AtlasRegion, ...],
+    routes: tuple[tuple[str, str], ...],
+    *,
+    root: Path | None = None,
+    aggregate_routes: bool = False,
+    scope_rows: list[dict] | None = None,
 ) -> str:
     lines = [JS_HEADER, "export const ATLAS_REGIONS = Object.freeze([\n"]
+    parents = _registry_parent_map(root) if root is not None else {}
+    rows_by_slug = {row.get("slug"): row for row in scope_rows or []}
     for region in regions:
         flag = "true" if region.templated else "false"
+        row = rows_by_slug.get(region.slug, {})
+        parent = row.get("parent", parents.get(region.slug))
+        parent_value = js_string(parent) if parent else "null"
+        views = json.dumps(row.get("views", SCOPE_VIEWS))
+        works = json.dumps(row.get("works"))
+        authors = json.dumps(row.get("authors"))
+        institutions = json.dumps(row.get("institutions"))
+        iso = json.dumps(row.get("iso"))
+        continent = json.dumps(row.get("continent"))
         lines.append(
             f"  Object.freeze({{slug: {js_string(region.slug)}, name: {js_string(region.name)}, "
-            f"templated: {flag}, hostingTier: {js_string(region.hosting_tier)}}}),\n"
+            f'kind: "country", parent: {parent_value}, '
+            f'hostingTier: "{region.hosting_tier}", views: Object.freeze({views}), '
+            f"works: {works}, authors: {authors}, institutions: {institutions}, "
+            f"templated: {flag}, iso: {iso}, continent: {continent}}}),\n"
         )
+    if aggregate_routes:
+        for slug, name, kind, parent in AGGREGATES:
+            row = rows_by_slug.get(slug, {})
+            views = json.dumps(row.get("views", SCOPE_VIEWS))
+            works = json.dumps(row.get("works"))
+            authors = json.dumps(row.get("authors"))
+            institutions = json.dumps(row.get("institutions"))
+            lines.append(
+                f"  Object.freeze({{slug: {js_string(slug)}, name: {js_string(name)}, "
+                f"kind: {js_string(kind)}, parent: {js_string(parent) if parent else 'null'}, "
+                f'hostingTier: "r2", views: Object.freeze({views}), '
+                f"works: {works}, authors: {authors}, institutions: {institutions}, "
+                "templated: true}),\n"
+            )
     lines.append("]);\n")
     lines.append("export const REGION_ROUTES = Object.freeze([\n")
     for label, route in routes:
@@ -162,12 +274,27 @@ def render_worker_regions_ts(slugs: tuple[str, ...]) -> str:
     )
 
 
-def expected_outputs(root: Path) -> dict[Path, str]:
+def expected_outputs(
+    root: Path,
+    *,
+    aggregate_root: Path | None = None,
+    aggregate_routes: bool = False,
+) -> dict[Path, str]:
     """Every generated file, keyed by absolute path, with its exact text."""
     regions = atlas_regions(root)
     outputs: dict[Path, str] = {}
-    outputs[root / REGISTRY_JS] = render_registry_js(regions, region_routes(root))
-    outputs[root / REGIONS_JSON] = render_regions_json(root, regions)
+    regions_json = render_regions_json(
+        root, regions, aggregate_root=aggregate_root, aggregate_routes=aggregate_routes
+    )
+    scope_rows = json.loads(regions_json)["regions"]
+    outputs[root / REGISTRY_JS] = render_registry_js(
+        regions,
+        region_routes(root),
+        root=root,
+        aggregate_routes=aggregate_routes,
+        scope_rows=scope_rows,
+    )
+    outputs[root / REGIONS_JSON] = regions_json
     recorded = hosting_sizes(root)
     crossed = {r.slug for r in regions if r.slug in PILOTS and r.hosting_tier == "r2"}
     for region in regions:
@@ -197,10 +324,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--root", type=Path, default=ROOT, help="repository root (default: this repo)"
     )
+    parser.add_argument(
+        "--aggregate-root",
+        type=Path,
+        help="published aggregate output root containing <slug>/region.json",
+    )
     args = parser.parse_args(argv)
     root = args.root.resolve()
 
-    outputs = expected_outputs(root)
+    aggregate_routes = os.environ.get("ATLAS_AGGREGATE_ROUTES") == "1"
+    aggregate_root = args.aggregate_root.resolve() if args.aggregate_root else None
+    outputs = expected_outputs(
+        root, aggregate_root=aggregate_root, aggregate_routes=aggregate_routes
+    )
     stale = []
     for path, text in outputs.items():
         current = path.read_bytes().decode("utf-8") if path.is_file() else None

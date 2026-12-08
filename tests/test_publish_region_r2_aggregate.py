@@ -31,6 +31,8 @@ def aggregate_tree(root: Path) -> Path:
         },
     )
     (scope / "region.json").write_text("{}\n", encoding="utf-8")
+    _json(scope / "topics_timeseries.json", {"schema": "bq4-v1", "scope": "world"})
+    _json(scope / "topic_bursts.json", {"schema": "bq4-v1", "scope": "world"})
     views = scope / "views"
     _json(views / "network.json", {})
     evidence = {

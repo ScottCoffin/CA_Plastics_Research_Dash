@@ -48,15 +48,16 @@ export function evidenceSubTabs(view, views = null) {
     {label: "Works and evidence", href: "./evidence", current: view === "evidence"},
     {label: "Topic trends", href: "./topics", current: view === "topics"},
   ];
-  return Array.isArray(views) ? tabs.filter((tab) => tab.current || views.includes("topics")) : tabs;
+  return Array.isArray(views) ? tabs.filter((tab) => views.includes("topics")) : tabs;
 }
 
 // The tab list for one scope: [{label, href, id, count, module, current}]. Small scopes get none (D2).
 export function scopeTabs(entry, view) {
   if (!entry || isSmallScope(entry)) return [];
   const current = VIEW_PARENT[view] || view;
-  const available = Array.isArray(entry.views) ? new Set(entry.views) : null;
-  const tabs = VIEW_TABS.filter(([, , id]) => !available || available.has(id)).map(([label, file, id]) => ({
+  // Views are capabilities from the registry. Missing metadata fails closed to Overview.
+  const available = new Set(Array.isArray(entry.views) ? entry.views : []);
+  const tabs = VIEW_TABS.filter(([, , id]) => id === "index" || available.has(id)).map(([label, file, id]) => ({
     label, id, href: file ? `./${file}` : "./", module: false, current: id === current,
     count: id === "evidence" ? entry.works : id === "authors" ? entry.authors : id === "institutions" ? entry.institutions : null,
   }));
@@ -66,10 +67,13 @@ export function scopeTabs(entry, view) {
   return tabs;
 }
 
-// Where the switcher sends the reader: the same view in the other scope when it has one, else its Overview.
-export function scopeHref(slug, view, root = siteRoot()) {
-  const file = VIEW_TABS.find(([, , id]) => id === (VIEW_PARENT[view] || view))?.[1] || "";
-  return new URL(`${slug}/${file}`, root).href;
+// Where the switcher sends the reader: preserve the view only when the target registry row supports it.
+export function scopeHref(slug, view, root = siteRoot(), registry = null) {
+  const file = view === "topics" ? "topics" : VIEW_TABS.find(([, , id]) => id === (VIEW_PARENT[view] || view))?.[1] || "";
+  const entry = Array.isArray(registry) ? registry.find((row) => row.slug === slug) : registry?.slug === slug ? registry : null;
+  const capability = view === "topics" ? "topics" : VIEW_PARENT[view] || view;
+  const hasView = file && Array.isArray(entry?.views) && entry.views.includes(capability);
+  return new URL(`${slug}/${hasView ? file : ""}`, root).href;
 }
 
 export function crumbsHtml(entry, root = siteRoot()) {
@@ -136,7 +140,7 @@ function mountCombo(root, regions, current, view, base) {
     input.setAttribute("aria-activedescendant", opts[n].id);
     opts[n].scrollIntoView({block: "nearest"});
   };
-  const go = (slug) => { window.location.assign(scopeHref(slug, view, base)); };
+  const go = (slug) => { window.location.assign(scopeHref(slug, view, base, regions)); };
   input.addEventListener("focus", () => { input.select(); open(""); });
   input.addEventListener("click", () => { if (list.hidden) open(""); });
   input.addEventListener("input", () => { build(input.value); list.hidden = false; input.setAttribute("aria-expanded", "true"); });

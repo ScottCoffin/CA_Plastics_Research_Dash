@@ -2,12 +2,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 
 import pyarrow as pa
 import pyarrow.parquet as pq
 
 from atlas.build.scope_aggregate_views import (
+    SCOPES,
     _bounded_counts,
     build_scope_views,
     merge_shared_details,
@@ -33,6 +35,7 @@ def _global_data(root: Path) -> Path:
             "type": "article",
             "cited_by_count": 5,
             "primary_topic_name": "Ocean",
+            "domain_tags": ["plastic_pollution", "microplastics"],
         },
         {
             "work_id": "W1",
@@ -43,6 +46,7 @@ def _global_data(root: Path) -> Path:
             "type": "article",
             "cited_by_count": 3,
             "primary_topic_name": "Ocean",
+            "domain_tags": ["microplastics"],
         },
         {
             "work_id": "W2",
@@ -52,6 +56,7 @@ def _global_data(root: Path) -> Path:
             "type": "review",
             "cited_by_count": 1,
             "primary_topic_name": "Policy",
+            "domain_tags": ["policy"],
         },
         {
             "work_id": "W3",
@@ -60,6 +65,7 @@ def _global_data(root: Path) -> Path:
             "publication_date": None,
             "type": "article",
             "cited_by_count": 0,
+            "domain_tags": [],
         },
         {
             "work_id": "W4",
@@ -68,6 +74,7 @@ def _global_data(root: Path) -> Path:
             "publication_date": "2021-01-01",
             "type": "article",
             "cited_by_count": 2,
+            "domain_tags": ["plastic_pollution"],
         },
     ]
     regions = [
@@ -143,12 +150,96 @@ def test_scope_union_world_and_multinational_membership_determinism(tmp_path: Pa
     assert _json(asia, "membership.json")["workIds"] == ["W2"]
     assert _json(world, "membership.json")["authorBasis"] == "affiliation-rows"
     assert world == build_scope_views(data, "world", partition_size=2)
+    for scope, payload in (
+        ("world", world),
+        ("africa", africa),
+        ("asia", asia),
+        ("north-america", north_america),
+    ):
+        for name in ("topics_timeseries.json", "topic_bursts.json"):
+            topic = json.loads(payload[Path(name)])
+            assert topic["schema"] == "bq4-v1"
+            assert topic["scope"] == scope
+        series = json.loads(payload[Path("topics_timeseries.json")])
+        work_counts = {row["year"]: row["count"] for row in series["plastic_related_by_year"]}
+        assert work_counts == (
+            {2020: 1, 2024: 2, 2019: 1, 2021: 1}
+            if scope == "world"
+            else {
+                "africa": {2024: 1},
+                "asia": {2020: 1},
+                "north-america": {2024: 2},
+            }[scope]
+        )
     assert (
         _json(world, "membership.json")["membershipVersion"]
         == _json(build_scope_views(data, "world", partition_size=2), "membership.json")[
             "membershipVersion"
         ]
     )
+
+
+def test_every_aggregate_scope_has_topics_with_per_year_work_totals(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    works_by_id = {
+        "W0": 2024,
+        "W1": 2024,
+        "W2": 2020,
+        "W3": 2019,
+        "W4": 2021,
+    }
+    for scope in SCOPES:
+        files = build_scope_views(data, scope, partition_size=2)
+        membership = json.loads(files[Path("membership.json")])
+        expected = Counter(works_by_id[work_id] for work_id in membership["workIds"])
+        series = json.loads(files[Path("topics_timeseries.json")])
+        bursts = json.loads(files[Path("topic_bursts.json")])
+        assert series["schema"] == bursts["schema"] == "bq4-v1"
+        assert series["scope"] == bursts["scope"] == scope
+        assert {row["year"]: row["count"] for row in series["plastic_related_by_year"]} == dict(
+            expected
+        )
+
+
+def test_countries_metadata_makes_topic_outputs_repeatable_and_marks_partial_year(
+    tmp_path: Path,
+) -> None:
+    data = _global_data(tmp_path)
+    countries_path = tmp_path / "countries.json"
+    countries_path.write_text(
+        json.dumps(
+            {
+                "generated_at": "2026-12-07T00:00:00+00:00",
+                "years": {"first": 2020, "last_complete": 2023, "partial": 2024},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    first = build_scope_views(data, "world", countries_path=countries_path)
+    second = build_scope_views(data, "world", countries_path=countries_path)
+    assert first[Path("topics_timeseries.json")] == second[Path("topics_timeseries.json")]
+    assert first[Path("topic_bursts.json")] == second[Path("topic_bursts.json")]
+
+    series = _json(first, "topics_timeseries.json")
+    assert series["as_of"] == "2026-12-07T00:00:00+00:00"
+    partial_rows = [row for row in series["plastic_related_by_year"] if row["partial"]]
+    assert partial_rows == [{"year": 2024, "count": 2, "partial": True}]
+
+
+def test_without_countries_metadata_uses_only_input_works(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    files = build_scope_views(data, "world")
+    series = _json(files, "topics_timeseries.json")
+
+    assert series["as_of"] is None
+    assert {row["year"] for row in series["plastic_related_by_year"]} == {
+        2019,
+        2020,
+        2021,
+        2024,
+    }
+    assert not any(row["partial"] for row in series["plastic_related_by_year"])
 
 
 def test_shared_details_by_stable_id_without_scope_work_export(tmp_path: Path) -> None:
@@ -377,6 +468,8 @@ def test_cli_writes_selected_scopes_and_merges_shared_records(tmp_path: Path, mo
                 str(data),
                 "--out",
                 str(output),
+                "--countries",
+                str(tmp_path / "missing-countries.json"),
                 "--scope",
                 "africa",
                 "--scope",

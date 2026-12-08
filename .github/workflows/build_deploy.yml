@@ -28,6 +28,8 @@ jobs:
     name: Build Pages artifact
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      ATLAS_AGGREGATE_ROUTES: ${{ vars.ATLAS_AGGREGATE_ROUTES || '0' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
@@ -68,9 +70,8 @@ jobs:
           python -m pip install --quiet -c requirements/lock.txt -e .
           python scripts/build_feed.py
 
-      # S3.8 static expert and institution pages plus sitemaps (deploy-only, gitignored). Best
-      # effort: a failure leaves this deploy without the SEO pages and never fails the build.
-      - name: Build SEO pages
+      # Preserve the classic-site fallback if the optional Framework build fails.
+      - name: Build SEO pages for fallback site
         continue-on-error: true
         run: |
           python -m pip install --quiet -c requirements/lock.txt -e .
@@ -82,9 +83,11 @@ jobs:
       # the root, so the site never goes down because of the app build.
       - name: Build Framework app
         id: framework
-        continue-on-error: true
+        continue-on-error: ${{ env.ATLAS_AGGREGATE_ROUTES != '1' }}
         working-directory: framework
         run: |
+          python ../scripts/build_region_routes.py
+          python ../scripts/build_region_routes.py --check
           npm ci --no-audit --no-fund
           npm run build
           python ../scripts/check_at5.py --dist dist
@@ -96,6 +99,74 @@ jobs:
       - name: Put Framework app at the site root
         if: ${{ steps.framework.outcome == 'success' }}
         run: python scripts/assemble_site.py --site site --dist framework/dist --out site
+
+      # Run after assembly so aggregate sitemap entries can only name built HTML files.
+      - name: Build SEO pages and assembled page sitemap
+        if: ${{ steps.framework.outcome == 'success' }}
+        continue-on-error: ${{ env.ATLAS_AGGREGATE_ROUTES != '1' }}
+        run: |
+          python -m pip install --quiet -c requirements/lock.txt -e .
+          python scripts/build_seo_pages.py --site site
+          python scripts/check_s3_8.py --site site
+
+      - name: Verify activated aggregate routes, sitemap, canonicals, and 404s
+        if: ${{ steps.framework.outcome == 'success' && env.ATLAS_AGGREGATE_ROUTES == '1' }}
+        run: |
+          python - <<'PY'
+          import json
+          import threading
+          from functools import partial
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.request import urlopen
+          from xml.etree import ElementTree as ET
+
+          expected_slugs = ["world", "africa", "asia", "europe", "north-america", "south-america", "oceania"]
+          registry = json.loads(Path("site/data/global/regions.json").read_text(encoding="utf-8"))
+          slugs = [row["slug"] for row in registry["regions"] if row.get("kind") in {"world", "continent"}]
+          assert slugs == expected_slugs, slugs
+          routes = ["index", "evidence", "authors", "institutions", "institution", "network", "topics", "search", "about", "glossary"]
+          expected_urls = set()
+          for slug in slugs:
+              for view in routes:
+                  html = Path("site", slug, "index.html" if view == "index" else f"{view}.html")
+                  assert html.is_file(), html
+                  canonical_path = f"{slug}/" if view == "index" else f"{slug}/{view}"
+                  canonical = f'<link rel="canonical" href="https://plastiverse.live/{canonical_path}">'
+                  assert canonical in html.read_text(encoding="utf-8"), (html, canonical)
+                  expected_urls.add(f"https://plastiverse.live/{canonical_path}")
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          sitemap = ET.parse("site/sitemap-pages.xml")
+          actual_urls = {node.text for node in sitemap.findall(".//s:loc", ns)}
+          assert expected_urls <= actual_urls
+          actual_aggregate_urls = {
+              url for url in actual_urls
+              if any(url.startswith(f"https://plastiverse.live/{slug}/") for slug in slugs)
+          }
+          assert actual_aggregate_urls == expected_urls
+
+          class QuietHandler(SimpleHTTPRequestHandler):
+              def log_message(self, *_args):
+                  pass
+
+          server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory="site"))
+          thread = threading.Thread(target=server.serve_forever, daemon=True)
+          thread.start()
+          try:
+              base = f"http://127.0.0.1:{server.server_port}"
+              for path in ("/atlas-scope-unknown/", "/world/not-a-view"):
+                  try:
+                      urlopen(base + path, timeout=5)
+                  except HTTPError as error:
+                      assert error.code == 404, (path, error.code)
+                  else:
+                      raise AssertionError(f"expected 404 for {path}")
+          finally:
+              server.shutdown()
+              thread.join()
+              server.server_close()
+          PY
 
       - name: Build global author SEO pages
         if: ${{ steps.framework.outcome == 'success' }}

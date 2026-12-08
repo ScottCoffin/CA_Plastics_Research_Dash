@@ -35,7 +35,8 @@ AGGREGATE_SCOPES = frozenset(
     {"world", "africa", "asia", "europe", "north-america", "south-america", "oceania"}
 )
 _AGGREGATE_PATH = re.compile(
-    r"(?:membership\.json|region\.json|views/(?:[a-z0-9_-]+\.json|"
+    r"(?:membership\.json|region\.json|topics_timeseries\.json|topic_bursts\.json|"
+    r"views/(?:[a-z0-9_-]+\.json|"
     r"(?:authors|institutions|evidence)_pages/[0-9]+\.json|"
     r"evidence_detail/[0-9]+\.json|"
     r"(?:authors_index|authors_search|institutions_index)/[a-z0-9_-]+\.json|"
@@ -112,6 +113,8 @@ def build_aggregate_manifest(folder: Path, slug: str) -> RegionManifest:
     required = {
         "membership.json",
         "region.json",
+        "topics_timeseries.json",
+        "topic_bursts.json",
         "views/network.json",
         "views/evidence_manifest.json",
         "views/evidence_core.json",
@@ -147,6 +150,8 @@ def build_aggregate_manifest(folder: Path, slug: str) -> RegionManifest:
         expected = {
             "membership.json",
             "region.json",
+            "topics_timeseries.json",
+            "topic_bursts.json",
             "views/network.json",
             "views/evidence_manifest.json",
             "views/evidence_core.json",

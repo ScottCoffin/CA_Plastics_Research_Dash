@@ -56,9 +56,9 @@ if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_S
 
 // `page` is the built file's path below dist without ".html", with "/" separators: "index" for the
 // global page, "california/authors" for a California page (PLAT-1).
-export function fixHtml(html, page) {
+export function fixHtml(html, page, registry = ATLAS_REGIONS) {
   const [metadataSlug, scopeView] = page.split("/");
-  const scope = ATLAS_REGIONS.find(({slug, templated}) => templated && slug === metadataSlug);
+  const scope = registry.find(({slug, templated}) => templated && slug === metadataSlug);
   if (scope && scopeView) {
     // Framework HTML-escapes apostrophes in title text as &#x27;; keep its original title markup
     // and suffix while substituting the scope name.
@@ -74,6 +74,17 @@ export function fixHtml(html, page) {
     (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
   );
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
+  const aggregate = scope?.kind === "world" || scope?.kind === "continent";
+  if (aggregate && scopeView) {
+    const canonicalPath = scopeView === "index" ? `${metadataSlug}/` : `${metadataSlug}/${scopeView}`;
+    const canonical = `https://plastiverse.live/${canonicalPath}`;
+    if (/<link\b[^>]*\brel=["']canonical["']/i.test(fixed)) {
+      fixed = fixed.replace(/<link\b[^>]*\brel=["']canonical["'][^>]*>/i,
+        `<link rel="canonical" href="${canonical}">`);
+    } else {
+      fixed = fixed.replace("</head>", `<link rel="canonical" href="${canonical}">\n</head>`);
+    }
+  }
   if (page === "about" && fixed.includes('data-coverage="works"')) {
     fixed = fillAboutCoverage(fixed);
   }
@@ -193,7 +204,7 @@ export const PAGE_DESCRIPTIONS = {
   "california/glossary": "Plain-language definitions of terms used in the California evidence map on Plastiverse Live.",
   ...Object.fromEntries(ATLAS_REGIONS.filter(({templated}) => templated).map(({slug, name}) => [
     `${slug}/index`,
-    `${name}: plastics research from the global OpenAlex corpus, with a regional evidence view being built by local collaborators.`,
+    `${name}: plastics research from the global OpenAlex corpus, with evidence, researcher, institution and topic views for this scope.`,
   ])),
   ambassadors: "Become a local ambassador: check whether your institution can join Plastiverse Live, and see which regions are open.",
   ambassador_terms: "The contribution terms for Plastiverse Live ambassadors: what you agree to, how your name is shown and what happens to your information.",

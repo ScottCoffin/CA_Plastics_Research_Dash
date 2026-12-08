@@ -49,6 +49,17 @@ PAGE_PATHS = (
     f"{REGION_PATH}/glossary",
     f"{REGION_PATH}/about",
 )
+AGGREGATE_VIEWS = (
+    "index",
+    "evidence",
+    "authors",
+    "institutions",
+    "institution",
+    "network",
+    "search",
+    "about",
+    "glossary",
+)
 SAFE_ID = re.compile(r"[A-Za-z0-9_-]+")
 TOPIC_LABEL = re.compile(r'^\s*([A-Za-z0-9_]+):\s*\{\s*label:\s*"([^"]+)"', re.MULTILINE)
 HTTPS_URL = re.compile(r"https://[^\s<>\"]+")
@@ -485,6 +496,26 @@ def _lastmod(build_meta: dict[str, Any]) -> str | None:
     return match.group(0) if match else None
 
 
+def _built_aggregate_paths(site_dir: Path) -> list[str]:
+    """Absolute URL paths for activated aggregate pages present in the assembled site.
+
+    Topics is left out: aggregate scopes do not list it in their registry views yet.
+    """
+    registry = _read_json(site_dir / "data" / "global" / "regions.json")
+    paths: list[str] = []
+    for row in registry.get("regions") or []:
+        if not isinstance(row, dict) or row.get("kind") not in {"world", "continent"}:
+            continue
+        slug = row.get("slug")
+        if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            continue
+        for view in AGGREGATE_VIEWS:
+            file_path = site_dir / slug / ("index.html" if view == "index" else f"{view}.html")
+            if file_path.is_file():
+                paths.append(f"/{slug}/" if view == "index" else f"/{slug}/{view}")
+    return paths
+
+
 def _urlset(entries: list[tuple[str, str | None]]) -> str:
     if len(entries) > MAX_URLS_PER_SITEMAP:
         raise ValueError(f"sitemap has {len(entries)} URLs; the limit is {MAX_URLS_PER_SITEMAP}")
@@ -579,7 +610,9 @@ def build_site(site_dir: Path, base_url: str = DEFAULT_BASE_URL) -> dict[str, in
 
     lastmod = _lastmod(_read_json(data_dir / "build_metadata.json"))
     sitemaps = {
-        "sitemap-pages.xml": [(f"{base}{path}", lastmod) for path in PAGE_PATHS],
+        "sitemap-pages.xml": [
+            (f"{base}{path}", lastmod) for path in [*PAGE_PATHS, *_built_aggregate_paths(site_dir)]
+        ],
         "sitemap-experts.xml": [
             (f"{base}{REGION_PATH}/experts/{aid}/", lastmod) for aid in experts
         ],

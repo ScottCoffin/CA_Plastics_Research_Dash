@@ -57,7 +57,10 @@ def test_stages_selected_country_and_aggregate_payloads(tmp_path: Path) -> None:
     registry_module = (out / "src" / "components" / "region_registry.js").read_text(
         encoding="utf-8"
     )
-    assert 'slug: "kenya", name: "Kenya", templated: true, hostingTier: "pages"' in registry_module
+    kenya_row = next(
+        line for line in registry_module.splitlines() if 'Object.freeze({slug: "kenya",' in line
+    )
+    assert 'hostingTier: "pages"' in kenya_row
     assert entries["grenada"]["works"] == 3
     assert entries["africa"]["parent"] == "world"
     assert entries["africa"]["views"] == ["index"]

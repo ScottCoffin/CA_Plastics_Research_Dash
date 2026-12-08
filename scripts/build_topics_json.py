@@ -277,13 +277,18 @@ def build_payloads(inputs: Mapping[str, Any], generated_at: str) -> dict[str, di
 
 
 def build_region_payloads(
-    index: Mapping[str, Any], region: str, generated_at: str
+    index: Mapping[str, Any],
+    region: str,
+    generated_at: str,
+    *,
+    region_meta: Mapping[str, Any] | None = None,
 ) -> dict[str, dict[str, Any]]:
     """Build the same chart schema from one region's exported, unscreened works."""
     import json
 
-    region_file = ROOT / "site" / "data" / region / "region.json"
-    region_meta = json.loads(region_file.read_text(encoding="utf-8"))
+    if region_meta is None:
+        region_file = ROOT / "site" / "data" / region / "region.json"
+        region_meta = json.loads(region_file.read_text(encoding="utf-8"))
     partial_years = {
         int(row["year"]) for row in region_meta.get("works_by_year", []) if row.get("partial")
     }

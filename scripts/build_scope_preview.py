@@ -163,7 +163,7 @@ def _stage_registry_module(path: Path, scopes: tuple[str, ...]) -> None:
     source = path.read_text(encoding="utf-8")
     for scope in scopes:
         pattern = re.compile(
-            rf'(Object\.freeze\(\{{slug: "{re.escape(scope)}",[^\n]*hostingTier: ")[^"]+("\}}\),)'
+            rf'(Object\.freeze\(\{{slug: "{re.escape(scope)}",[^\n]*?hostingTier: ")[^"]+(")'
         )
         source, replacements = pattern.subn(r"\1pages\2", source, count=1)
         if scope in COUNTRY_SCOPES and replacements != 1:

@@ -37,11 +37,17 @@ import {mountRegionTopics} from "../components/region_topics_page.js";
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="topics"]'), scope);
 const root = document.getElementById("topics-root");
-await mountRegionTopics(root, {
-  series: () => loadJson("topics_timeseries.json", {url: (file) => regionFileUrl(scope, file)}),
-  bursts: () => loadJson("topic_bursts.json", {url: (file) => regionFileUrl(scope, file)}),
-  Plot,
-});
+// A scope lists Topics in its registry views only once its works carry topic tags.
+const views = ATLAS_REGIONS.find((region) => region.slug === scope)?.views;
+if (Array.isArray(views) && !views.includes("topics")) {
+  root.innerHTML = '<p class="tp-status">Topic trends are not available for this scope yet. See <a href="./evidence">works and evidence</a>.</p>';
+} else {
+  await mountRegionTopics(root, {
+    series: () => loadJson("topics_timeseries.json", {url: (file) => regionFileUrl(scope, file)}),
+    bursts: () => loadJson("topic_bursts.json", {url: (file) => regionFileUrl(scope, file)}),
+    Plot,
+  });
+}
 import {mountScopeShell} from "../components/scope_shell.js";
 mountScopeShell(document.querySelector("[data-scope-shell]"), scope);
 ```

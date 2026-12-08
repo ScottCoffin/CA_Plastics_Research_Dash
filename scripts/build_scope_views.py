@@ -22,6 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--global-data", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--countries", type=Path, default=ROOT / "site/data/global/countries.json")
     selection = parser.add_mutually_exclusive_group(required=True)
     selection.add_argument("--scope", action="append", choices=SCOPES)
     selection.add_argument("--all", action="store_true")
@@ -29,8 +30,9 @@ def main(argv: list[str] | None = None) -> int:
 
     scopes = list(SCOPES) if args.all else list(dict.fromkeys(args.scope or []))
     payloads = []
+    countries_path = args.countries if args.countries.is_file() else None
     for scope in scopes:
-        payload = build_scope_views(args.global_data, scope)
+        payload = build_scope_views(args.global_data, scope, countries_path=countries_path)
         payloads.append(payload)
         prefix = Path(scope)
         write_scope_views(

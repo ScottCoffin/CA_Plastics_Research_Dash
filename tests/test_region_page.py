@@ -66,6 +66,7 @@ assert.equal(mod.safeUrl("https://example.org/a"), "https://example.org/a");
 assert.equal(mod.openalexAuthorUrl("A123"), "https://openalex.org/A123");
 assert.equal(mod.openalexAuthorUrl("https://openalex.org/A9"), "https://openalex.org/A9");
 assert.equal(mod.openalexAuthorUrl("x1"), null);
+assert.equal(mod.evidenceTagHref("circular economy"), "./evidence#topic=circular%20economy");
 
 // Badges: anything not confirmed is a placeholder.
 assert.equal(mod.badgeText("to_confirm"), "To be confirmed by a local researcher");
@@ -136,6 +137,18 @@ assert.ok(!africaHtml.includes("Help build this page"));
 assert.ok(!africaHtml.includes("Local sections"));
 assert.ok(!africaHtml.includes("Help confirm this section"));
 assert.ok(africaHtml.includes("Known gaps"));
+const linkedAggregate = {
+  ...continent,
+  topics: [{id: "circular economy", name: "Circular economy", count: 12}],
+  institutions: [{id: "I987", name: "Global Institute", works: 4}],
+  researchers: [{id: "A123", name: "Researcher One", works: 3}],
+};
+const aggregateLinks = mod.renderRegion(
+  linkedAggregate, "/ambassadors", null, new Date(), {}, "africa",
+);
+assert.ok(aggregateLinks.includes('href="./evidence#topic=circular%20economy"'));
+assert.ok(aggregateLinks.includes('href="./institution#inst=I987"'));
+assert.ok(/href="[^"]*author#author=A123"/.test(aggregateLinks));
 const world = mod.normalizeRegion({...payload, name: "World", kind: "world", parent: null});
 const worldHtml = mod.renderRegion(world, "/ambassadors");
 const worldCopy = [

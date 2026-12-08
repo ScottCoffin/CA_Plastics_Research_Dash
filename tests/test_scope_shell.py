@@ -22,9 +22,10 @@ import assert from "node:assert/strict";
 import {pathToFileURL} from "node:url";
 globalThis.location = new URL("http://localhost/kenya/");
 const mod = await import(pathToFileURL(process.argv[2]).href);
-const kenya = {slug: "kenya", name: "Kenya", continent: "Africa", works: 266, authors: 217, institutions: 60, modules: []};
+const kenya = {slug: "kenya", name: "Kenya", continent: "Africa", works: 266, authors: 217, institutions: 60,
+  views: ["index", "evidence", "authors", "institutions", "network", "topics"], modules: []};
 const ca = {slug: "california", name: "California", continent: "North America", works: 1972, authors: 2690, institutions: 2409,
-  modules: [["Monitoring", "monitoring"], ["Funding", "funding"]]};
+  views: ["index", "evidence", "authors", "institutions", "network", "topics"], modules: [["Monitoring", "monitoring"], ["Funding", "funding"]]};
 const tiny = {slug: "bermuda", name: "Bermuda", continent: "North America", works: 2, authors: 0, institutions: 1, modules: []};
 
 // D2: a scope under 50 works has no tabs; 50 and above does.
@@ -47,6 +48,8 @@ assert.deepEqual(tabs.filter((t) => t.current).map((t) => t.label), ["Authors"])
 // Topics and the institution page belong to a tab.
 assert.equal(mod.scopeTabs(kenya, "topics").find((t) => t.current).label, "Evidence");
 assert.equal(mod.scopeTabs(kenya, "institution").find((t) => t.current).label, "Institutions");
+assert.deepEqual(mod.scopeTabs({...kenya, views: ["index", "evidence"]}, "authors").map((t) => t.id), ["index", "evidence"]);
+assert.deepEqual(mod.evidenceSubTabs("evidence", ["index", "evidence"]), []);
 // Module tabs exist only where the registry lists the page.
 const caTabs = mod.scopeTabs(ca, "funding");
 assert.deepEqual(caTabs.filter((t) => t.module).map((t) => t.label), ["Monitoring", "Funding"]);
@@ -59,9 +62,15 @@ assert.deepEqual(mod.matchScopes(all, "ca").map((r) => r.slug), ["california"]);
 assert.equal(mod.matchScopes(all, "").length, 4);
 assert.equal(mod.matchScopes(all, "zzz").length, 0);
 const root = new URL("https://plastiverse.live/");
-assert.equal(mod.scopeHref("norway", "authors", root), "https://plastiverse.live/norway/authors");
-assert.equal(mod.scopeHref("norway", "topics", root), "https://plastiverse.live/norway/evidence");
-assert.equal(mod.scopeHref("norway", "about", root), "https://plastiverse.live/norway/");
+const registry = [
+  {slug: "norway", views: ["index", "evidence", "authors", "institutions", "network", "topics"]},
+  {slug: "africa", views: ["index", "evidence", "institutions"]},
+];
+assert.equal(mod.scopeHref("norway", "authors", root, registry), "https://plastiverse.live/norway/authors");
+assert.equal(mod.scopeHref("norway", "topics", root, registry), "https://plastiverse.live/norway/topics");
+assert.equal(mod.scopeHref("africa", "authors", root, registry), "https://plastiverse.live/africa/");
+assert.equal(mod.scopeHref("africa", "topics", root, registry), "https://plastiverse.live/africa/");
+assert.equal(mod.scopeHref("norway", "about", root, registry), "https://plastiverse.live/norway/");
 
 const crumbs = mod.crumbsHtml(kenya, root);
 assert.ok(crumbs.includes('href="https://plastiverse.live/explore">World</a>'));
@@ -127,6 +136,10 @@ def test_regions_json_lists_every_atlas_region(tmp_path: Path) -> None:
         {
             "slug": "kenya",
             "name": "Kenya",
+            "kind": "country",
+            "parent": None,
+            "hostingTier": "pages",
+            "views": list(module.SCOPE_VIEWS),
             "iso": "KE",
             "continent": "Africa",
             "works": 7,

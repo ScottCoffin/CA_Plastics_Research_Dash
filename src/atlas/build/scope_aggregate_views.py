@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import json
 import unicodedata
 from collections import Counter, defaultdict
@@ -16,6 +17,15 @@ from atlas.build.scope_payloads import _pack_posting
 from atlas.regions.continents import CONTINENT_SLUGS, continent_for
 
 SCOPES = ("world", "africa", "asia", "europe", "north-america", "south-america", "oceania")
+SCOPE_NAMES = {
+    "world": "World",
+    "africa": "Africa",
+    "asia": "Asia",
+    "europe": "Europe",
+    "north-america": "North America",
+    "south-america": "South America",
+    "oceania": "Oceania",
+}
 PARTITION_SIZE = 25_000
 # Titles are on demand but large (~110 bytes each): a quarter partition keeps every titles file
 # under the 2 MB raw / 500 KB gzip per-request budget; four title partitions nest in one
@@ -741,7 +751,12 @@ def _build_institutions(
 
 
 def build_scope_views(
-    global_data: str | Path, scope: str, *, partition_size: int = PARTITION_SIZE
+    global_data: str | Path,
+    scope: str,
+    *,
+    partition_size: int = PARTITION_SIZE,
+    region_meta: dict[str, Any] | None = None,
+    countries_path: Path | None = None,
 ) -> dict[Path, bytes]:
     """Return aggregate payloads relative to ``<out>/<scope>`` plus shared details.
 
@@ -762,6 +777,75 @@ def build_scope_views(
         if row.get("work_id") in members:
             author_rows_by_work[str(row["work_id"])].append(row)
     files: dict[Path, bytes] = {Path("membership.json"): _membership_bytes(scope, work_ids)}
+
+    if region_meta is None:
+        if countries_path is not None:
+            countries = json.loads(Path(countries_path).read_text(encoding="utf-8"))
+            last_complete = int(countries["years"]["last_complete"])
+            first_year = int(countries["years"].get("first", 1970))
+            partial_year = int(countries["years"].get("partial", last_complete + 1))
+            counts_by_year = Counter(
+                year for work in works_by_id.values() if (year := _year(work)) is not None
+            )
+            works_by_year = [
+                {"year": year, "count": counts_by_year[year]}
+                for year in range(first_year, last_complete + 1)
+            ]
+            works_by_year.append(
+                {"year": partial_year, "count": counts_by_year[partial_year], "partial": True}
+            )
+            region_meta = {
+                "name": SCOPE_NAMES[scope],
+                "generated_at": countries["generated_at"],
+                "works_by_year": works_by_year,
+            }
+        else:
+            counts_by_year = Counter(
+                _year(work) for work in works_by_id.values() if _year(work) is not None
+            )
+            region_meta = {
+                "name": SCOPE_NAMES[scope],
+                "generated_at": None,
+                "works_by_year": [
+                    {"year": year, "count": counts_by_year[year], "partial": False}
+                    for year in sorted(counts_by_year)
+                ],
+            }
+    repo_root = Path(__file__).resolve().parents[3]
+    topic_works = []
+    for work_id in work_ids:
+        work = works_by_id[work_id]
+        institution_ids = sorted(
+            {
+                str(row["institution_id"])
+                for row in author_rows_by_work.get(work_id, [])
+                if row.get("institution_id")
+            }
+        )
+        topic_works.append(
+            {
+                "work_id": work_id,
+                "year": _year(work),
+                "domain_tags": sorted({str(tag) for tag in work.get("domain_tags") or [] if tag}),
+                "institution_ids": institution_ids,
+            }
+        )
+    topics_script = repo_root / "scripts/build_topics_json.py"
+    spec = importlib.util.spec_from_file_location("_scope_build_topics_json", topics_script)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"Cannot load topic builder at {topics_script}")
+    topics_module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(topics_module)
+    generated_at = str(region_meta.get("generated_at") or "1970-01-01T00:00:00+00:00")
+    topic_payloads = topics_module.build_region_payloads(
+        {"works": topic_works}, scope, generated_at, region_meta=region_meta
+    )
+    files.update(
+        {
+            Path(name): topics_module._render(payload).encode("utf-8")
+            for name, payload in topic_payloads.items()
+        }
+    )
     evidence, shared = _build_evidence(
         list(works_by_id.values()), author_rows_by_work, partition_size
     )
