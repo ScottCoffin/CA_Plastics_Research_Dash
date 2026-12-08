@@ -1,4 +1,5 @@
-# CA Plastics Research Atlas. Everything on this site is public and may be crawled and indexed,
+# Plastiverse Live is a global plastics research evidence map, with California as one scope among many.
+# Everything on this site is public and may be crawled and indexed,
 # including by AI crawlers (owner decision, 2026-11-13). The sitemap lists every page.
 
 User-agent: *

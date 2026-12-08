@@ -89,7 +89,7 @@ assert.ok(lines.includes('# Source citation: Lab Team 2020. "Sample survey", Dat
 assert.ok(lines.includes("# Source citation: Ocean Team 2021. Report."));
 assert.ok(lines.includes("# Licence CC-BY-4.0: " + licenceGloss("CC-BY-4.0")));
 assert.ok(lines.includes("# Licence not recorded: " + licenceGlossFallback));
-assert.ok(lines.includes("# Downloaded from the CA Plastics Research Atlas on 2026-11-12."));
+assert.ok(lines.includes("# Downloaded from Plastiverse Live on 2026-11-12."));
 assert.equal(lines[headerIndex],
   "Date,Matrix,Region,Method,Particle count,Concentration (particles/L)," +
   "Deposition rate,Citation,Dataset ID,Licence");

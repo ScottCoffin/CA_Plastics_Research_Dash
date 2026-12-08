@@ -39,8 +39,8 @@ ATLAS_URL = SITE_URL + "california/"
 # Atom ids must never change; the site moved from scottcoff.in on 2026-11-10.
 FEED_ID = "https://scottcoff.in/CA_Plastics_Research_Dash/"
 FEED_URL = SITE_URL + "feed.xml"
-FEED_TITLE = "CA Plastics Research Atlas: new papers and awards"
-FEED_AUTHOR = "CA Plastics Research Atlas"
+FEED_TITLE = "Plastiverse Live: new plastics papers and awards"
+FEED_AUTHOR = "Plastiverse Live"
 TAG_ROOT = "tag:scottcoff.in,2026:ca-plastics-atlas"
 MAX_PAPERS = 30
 MAX_AWARDS = 30

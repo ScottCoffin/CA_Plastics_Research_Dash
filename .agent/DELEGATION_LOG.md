@@ -379,3 +379,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-08 | GLOBAL-CLOUD-REFRESH S2 / EM-WORDING DESIGN.md | Codex Luna (atlas17) | Re-document DESIGN.md atlas/status passages from shipped code | Accepted; Gemini pre-read (prose only, structured field empty) identified the obsolete Explore design | 1 run |
 | 2026-12-08 | EM-SCOPE-3 slice 3 fix | Codex Luna (atlas12) | Fix 7 full-suite failures from readers of the deleted per-country folders | Accepted; ambassador JSON byte-identical | 1 run |
 | 2026-12-08 | SITE-GLOBAL-LENS slice 7 | Codex Luna (atlas18) | Profile titles/copy, generic country examples, updates fallback wording | Accepted; lead moved the two synced region-data copies into the slice 3 commit | 1 run |
+| 2026-12-08 | SITE-GLOBAL-LENS metadata | Codex Luna (atlas18) | Feed/llms/robots/monitoring CSV name | Accepted; lead dropped "California" from the feed title (region-name ratchet) and fixed one llms.txt line | 1 run |

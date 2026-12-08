@@ -75,11 +75,11 @@ export function samplesCsv(rows, datasets, downloadedOn) {
   ];
   const comment = (text) => `# ${String(text).replace(/[\r\n]+/g, " ")}`;
   const lines = [
-    comment("Monitoring observations exported from the CA Plastics Research Atlas (filtered view; every row matching the current filters)."),
+    comment("Monitoring observations exported from Plastiverse Live (filtered view; every row matching the current filters)."),
     ...(citations.length ? citations : ["Citation unavailable"]).map((text) => comment(`Source citation: ${text}`)),
     ...licenceLines.map(comment),
     comment("Empty cells mean the value was not recorded; they are not evidence of a data gap."),
-    comment(`Downloaded from the CA Plastics Research Atlas on ${downloadedOn}.`),
+    comment(`Downloaded from Plastiverse Live on ${downloadedOn}.`),
     columns.map((column) => csvField(column.header)).join(","),
     ...rows.map((row) => columns.map((column) => csvField(column.value(row))).join(","))
   ];
