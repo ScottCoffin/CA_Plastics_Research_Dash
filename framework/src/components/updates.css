@@ -53,6 +53,10 @@ body:has(.upd) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); 
 .upd .upd-results button { width: 100%; min-height: 44px; padding: 7px 11px; display: flex; justify-content: space-between; gap: 10px; text-align: left; border: 0; border-bottom: 1px solid var(--pv-line); background: var(--pv-paper); font-size: 15px; }
 .upd .upd-results button:hover, .upd .upd-results button:focus-visible { background: var(--pv-wash); }
 .upd .upd-results small { color: var(--pv-ink-2); font-size: 13px; white-space: nowrap; }
+.upd .upd-reference { width: 100%; max-width: 560px; margin-top: 12px; border-collapse: collapse; font-size: 14px; }
+.upd .upd-reference caption { text-align: left; color: var(--pv-ink-2); font-size: 13px; }
+.upd .upd-reference th, .upd .upd-reference td { padding: 5px 8px; border-bottom: 1px solid var(--pv-line); text-align: left; }
+.upd .upd-reference td { width: 1%; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .upd .upd-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .upd .upd-chips:empty { margin-top: 0; }

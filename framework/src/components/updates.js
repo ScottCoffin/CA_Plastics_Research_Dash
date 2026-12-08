@@ -6,6 +6,7 @@
 import {API_BASE, TURNSTILE_SCRIPT, TURNSTILE_SITE_KEY} from "./api_config.js";
 import * as M from "./updates_model.js";
 import {fillRegionsPops} from "./regions_pop.js";
+import {resolveNames, searchEntities, sourceCitedness} from "./updates_lookup.js";
 
 export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 
@@ -130,16 +131,18 @@ function choicesMarkup() {
 
     <fieldset class="upd-fieldset">
       <legend>Follow an author or institution</legend>
-      <p class="upd-help">Paste an OpenAlex author or institution link or ID. You can follow up to ten authors and ten institutions. Matches depend on the ID appearing in OpenAlex.</p>
-      <label class="upd-label" for="upd-follow-input">OpenAlex link or ID</label>
+      <p class="upd-help">You can follow up to ten authors and ten institutions.</p>
+      <label class="upd-label" for="upd-follow-input">Search by name</label>
       <div class="upd-row">
-        <input class="upd-input" id="upd-follow-input" data-follow-input type="text" autocomplete="off" placeholder="https://openalex.org/A5023888391 or A5023888391">
-        <select class="upd-input upd-narrow" id="upd-follow-kind" data-follow-kind aria-label="Kind of ID">
+        <input class="upd-input" id="upd-follow-input" data-follow-input type="search" autocomplete="off" placeholder="Author or institution name" aria-describedby="upd-follow-help">
+        <select class="upd-input upd-narrow" id="upd-follow-kind" data-follow-kind aria-label="Search for">
           <option value="authors">Author</option>
           <option value="institutions">Institution</option>
         </select>
-        <button class="upd-btn" type="button" data-add-follow>Follow</button>
       </div>
+      <p class="upd-help" id="upd-follow-help">Type a name and pick from the list. You can also paste an OpenAlex link or ID.</p>
+      <div class="upd-results" data-follow-results hidden></div>
+      <p class="upd-status" data-status="follow-search" role="status"></p>
       <div class="upd-chips" data-follow-chips aria-label="Followed authors and institutions"></div>
       <p class="upd-status" data-status="follow" role="status"></p>
     </fieldset>
@@ -147,11 +150,13 @@ function choicesMarkup() {
     <fieldset class="upd-fieldset">
       <legend>Journal screening <span class="upd-optional">Optional</span></legend>
       <p class="upd-help">Choose journals to exclude, set a minimum citedness, or use both. Screening also applies to works from people and institutions you follow.</p>
-      <label class="upd-label" for="upd-journal-input">Journal to exclude</label>
+      <label class="upd-label" for="upd-journal-input">Search by journal name</label>
       <div class="upd-row">
-        <input class="upd-input" id="upd-journal-input" data-journal-input type="text" autocomplete="off" placeholder="https://openalex.org/S1234567 or S1234567">
-        <button class="upd-btn" type="button" data-add-journal>Exclude journal</button>
+        <input class="upd-input" id="upd-journal-input" data-journal-input type="search" autocomplete="off" placeholder="Journal name" aria-describedby="upd-journal-help">
       </div>
+      <p class="upd-help" id="upd-journal-help">Type a journal name and pick it from the list. You can also paste an OpenAlex link or source ID.</p>
+      <div class="upd-results" data-journal-results hidden></div>
+      <p class="upd-status" data-status="journal-search" role="status"></p>
       <div class="upd-chips" data-journal-chips aria-label="Excluded journals"></div>
       <p class="upd-status" data-status="journal" role="status"></p>
       <div class="upd-switch">
@@ -162,7 +167,8 @@ function choicesMarkup() {
         <label class="upd-label" for="upd-min-value">Minimum citedness</label>
         <input class="upd-input upd-narrow" id="upd-min-value" data-min-value type="number" min="0.01" step="0.01" value="${M.DEFAULT_MIN_CITEDNESS.toFixed(1)}" disabled>
       </div>
-      <p class="upd-help" id="upd-screen-help">Two-year mean citedness is an open citation measure. It is not Clarivate’s Journal Impact Factor (JIF). Works below your minimum are excluded. Unknown values stay eligible, unless you explicitly excluded the journal.</p>
+      <p class="upd-help" id="upd-screen-help">Two-year mean citedness is OpenAlex's open version of a journal impact factor: citations received last year by a journal's papers from the two years before, divided by the number of those papers. It is close to, but not the same as, Clarivate's Journal Impact Factor (JIF): OpenAlex counts citations from a larger open index and divides by every item the journal published, including editorials and news, so values often differ from a JIF. Works below your minimum are excluded. Unknown values stay eligible, unless you excluded the journal.</p>
+      <table class="upd-reference"><caption>Reference values from OpenAlex, December 2026</caption><tbody>${M.CITEDNESS_REFERENCE.journals.map((item) => `<tr><th scope="row">${esc(item.name)}</th><td>${item.citedness.toFixed(1)}</td></tr>`).join("")}</tbody></table>
       <p class="upd-status" data-status="minimum" role="status"></p>
     </fieldset>
   </div>
@@ -191,7 +197,7 @@ function browseOptionsFor(catalog) {
 // Draws the choices (topics, places, follows, journals and the summary) into host and returns a controller.
 // onChange receives the state after every change. The controller's status(key, text) writes a status line.
 export function mountChoices(host, {catalog, initial = M.emptyState(), onChange = () => {}}) {
-  let state = initial;
+  let state = {...initial, labels: {...(initial.labels || {})}};
   host.innerHTML = choicesMarkup();
   host.querySelector("[data-browse]").innerHTML = browseOptionsFor(catalog);
   const $ = (sel) => host.querySelector(sel);
@@ -210,16 +216,16 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
     $("[data-places-chips]").innerHTML = state.places.map((key) =>
       `<span class="upd-chip-item">${esc(M.placeLabel(catalog, key))}<button type="button" data-remove-place="${esc(key)}" aria-label="Remove ${esc(M.placeLabel(catalog, key))}">×</button></span>`).join("");
     $("[data-follow-chips]").innerHTML = [
-      ...state.authors.map((id) => followChip("authors", id, "Author")),
-      ...state.institutions.map((id) => followChip("institutions", id, "Institution")),
+      ...state.authors.map((id) => followChip("authors", id, state.labels[id]?.name || id)),
+      ...state.institutions.map((id) => followChip("institutions", id, state.labels[id]?.name || id)),
     ].join("");
     $("[data-journal-chips]").innerHTML = state.excludeSources.map((id) =>
-      `<span class="upd-chip-item">Journal ${esc(id)}<button type="button" data-remove-journal="${esc(id)}" aria-label="Remove journal ${esc(id)}">×</button></span>`).join("");
+      `<span class="upd-chip-item">${esc(state.labels[id]?.name || id)}${state.labels[id]?.citedness == null ? "" : ` · ${state.labels[id].citedness.toFixed(1)}`}<button type="button" data-remove-journal="${esc(id)}" aria-label="Remove ${esc(state.labels[id]?.name || id)}">×</button></span>`).join("");
     const on = state.minCitedness !== null;
     host.querySelector("[data-min-on]").checked = on;
     $("[data-min-setting]").hidden = !on;
     $("[data-min-value]").disabled = !on;
-    const rows = M.summaryRows(state, catalog);
+    const rows = M.summaryRows(state, catalog, state.labels);
     host.querySelector("[data-summary-sentence]").textContent = M.summarySentence(state, catalog);
     host.querySelector('[data-summary="topics"]').textContent = rows.topics;
     host.querySelector('[data-summary="places"]').textContent = rows.places;
@@ -233,6 +239,76 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
     state = result.state;
     status(key, result.message || "");
     render();
+  }
+
+  let followResults = [];
+  let journalResults = [];
+  let followTimer;
+  let journalTimer;
+  let followAbort;
+  let journalAbort;
+  let followSequence = 0;
+  let journalSequence = 0;
+  const remember = (id, label) => { state.labels = {...state.labels, [id]: {...state.labels[id], ...label}}; };
+
+  function addFollowId(id, name = id) {
+    const result = M.addFollow(state, $(`[data-follow-kind]`).value, id);
+    if (!result.message) remember(id, {name});
+    apply(result, "follow");
+    if (!result.message) { $(`[data-follow-input]`).value = ""; searchEntitiesFor("follow"); }
+  }
+
+  function addJournalId(id, name = id, citedness = null) {
+    const result = M.addExclusion(state, id);
+    if (!result.message) remember(id, {name, ...(citedness == null ? {} : {citedness})});
+    apply(result, "journal");
+    if (!result.message) { $(`[data-journal-input]`).value = ""; searchEntitiesFor("journal"); }
+  }
+
+  function searchEntitiesFor(which) {
+    const follow = which === "follow";
+    const input = $(follow ? "[data-follow-input]" : "[data-journal-input]");
+    const box = $(follow ? "[data-follow-results]" : "[data-journal-results]");
+    const key = follow ? "follow-search" : "journal-search";
+    const query = input.value.trim();
+    const sequence = follow ? ++followSequence : ++journalSequence;
+    if (follow) { clearTimeout(followTimer); followAbort?.abort(); followResults = []; }
+    else { clearTimeout(journalTimer); journalAbort?.abort(); journalResults = []; }
+    if (!query) { box.hidden = true; box.innerHTML = ""; status(key, ""); return; }
+    box.hidden = false;
+    box.innerHTML = "";
+    const prefix = follow ? ($(`[data-follow-kind]`).value === "institutions" ? "I" : "A") : "S";
+    if (query.length < 2 && !M.parseOpenAlexId(query, prefix)) { status(key, "Type at least two characters to search by name."); return; }
+    const controller = new AbortController();
+    if (follow) followAbort = controller; else journalAbort = controller;
+    const timer = setTimeout(async () => {
+      const kind = follow ? $(`[data-follow-kind]`).value : "sources";
+      const found = await searchEntities(kind, query, {signal: controller.signal});
+      if ((follow ? followSequence : journalSequence) !== sequence) return;
+      if (follow) followResults = found; else journalResults = found;
+      if (!found.length) { status(key, "No names found. Check the spelling, or paste an OpenAlex link or ID."); return; }
+      const draw = () => {
+        box.innerHTML = found.map((item) => {
+          const detail = follow ? [item.hint, `${item.works.toLocaleString()} works`].filter(Boolean).join(" · ")
+            : [item.hint, item.citedness == null ? "" : `2-yr citedness ${item.citedness.toFixed(1)}`].filter(Boolean).join(" · ");
+          return `<button type="button" data-pick-${follow ? "follow" : "journal"}="${esc(item.id)}"><span>${esc(item.name)}</span><small>${esc(detail)}</small></button>`;
+        }).join("");
+      };
+      draw();
+      status(key, "");
+      if (!follow) {
+        // Results show at once; citedness for the top five arrives in parallel and is drawn when ready.
+        const top = found.slice(0, 5);
+        const values = await Promise.all(top.map((item) => sourceCitedness(item.id, {signal: controller.signal})));
+        if (journalSequence !== sequence) return;
+        top.forEach((item, i) => {
+          item.citedness = values[i];
+          remember(item.id, {name: item.name, ...(values[i] == null ? {} : {citedness: values[i]})});
+        });
+        draw();
+      }
+    }, 250);
+    if (follow) followTimer = timer; else journalTimer = timer;
   }
 
   function renderResults(query) {
@@ -255,6 +331,8 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
 
   host.addEventListener("input", (event) => {
     if (event.target.matches("[data-place-search]")) renderResults(event.target.value);
+    else if (event.target.matches("[data-follow-input]")) searchEntitiesFor("follow");
+    else if (event.target.matches("[data-journal-input]")) searchEntitiesFor("journal");
   });
 
   host.addEventListener("keydown", (event) => {
@@ -270,16 +348,22 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
       }
     } else if (target.matches("[data-follow-input]")) {
       event.preventDefault();
-      $("[data-add-follow]").click();
+      const id = M.parseOpenAlexId(target.value, $("[data-follow-kind]").value === "institutions" ? "I" : "A");
+      if (id) addFollowId(id);
+      else if (followResults[0]) addFollowId(followResults[0].id, followResults[0].name);
     } else if (target.matches("[data-journal-input]")) {
       event.preventDefault();
-      $("[data-add-journal]").click();
+      const id = M.parseOpenAlexId(target.value, "S");
+      if (id) addJournalId(id);
+      else if (journalResults[0]) addJournalId(journalResults[0].id, journalResults[0].name, journalResults[0].citedness);
     }
   });
 
   host.addEventListener("change", (event) => {
     const t = event.target;
-    if (t.matches("[data-topic]")) {
+    if (t.matches("[data-follow-kind]")) {
+      searchEntitiesFor("follow");
+    } else if (t.matches("[data-topic]")) {
       apply(M.toggleTopic(state, t.dataset.topic), "topics");
     } else if (t.matches("[data-all-topics]")) {
       // Only a switch to All topics changes anything; unticking it while no topic is chosen does nothing.
@@ -318,20 +402,16 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
       const value = $("[data-browse]").value;
       if (!value) status("places", "Choose a place from the list to add it.");
       else apply(M.addPlace(state, value), "places");
-    } else if (button.hasAttribute("data-add-follow")) {
-      const input = $("[data-follow-input]");
-      const result = M.addFollow(state, $("[data-follow-kind]").value, input.value);
-      if (!result.message) input.value = "";
-      apply(result, "follow");
+    } else if (ds.pickFollow !== undefined) {
+      const item = followResults.find((result) => result.id === ds.pickFollow);
+      if (item) addFollowId(item.id, item.name);
     } else if (ds.removeFollow !== undefined) {
       state = M.removeFollow(state, ds.kind, ds.removeFollow);
       render();
       $("[data-follow-input]").focus();
-    } else if (button.hasAttribute("data-add-journal")) {
-      const input = $("[data-journal-input]");
-      const result = M.addExclusion(state, input.value);
-      if (!result.message) input.value = "";
-      apply(result, "journal");
+    } else if (ds.pickJournal !== undefined) {
+      const item = journalResults.find((result) => result.id === ds.pickJournal);
+      if (item) addJournalId(item.id, item.name, item.citedness);
     } else if (ds.removeJournal !== undefined) {
       state = M.removeExclusion(state, ds.removeJournal);
       render();
@@ -340,10 +420,18 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
   });
 
   render();
+  for (const [kind, ids] of [["authors", state.authors], ["institutions", state.institutions], ["sources", state.excludeSources]]) {
+    const missing = ids.filter((id) => !state.labels[id]?.name);
+    if (!missing.length) continue;
+    resolveNames(kind, missing).then((resolved) => {
+      for (const [id, name] of resolved) { state.labels = {...state.labels, [id]: {...state.labels[id], name}}; }
+      render();
+    });
+  }
   return {
     get: () => state,
     set(next) {
-      state = next;
+      state = {...next, labels: {...(next.labels || {})}};
       render();
     },
     status,
@@ -351,7 +439,7 @@ export function mountChoices(host, {catalog, initial = M.emptyState(), onChange 
 }
 
 function followChip(kind, id, label) {
-  return `<span class="upd-chip-item">${esc(label)} ${esc(id)}<button type="button" data-remove-follow="${esc(id)}" data-kind="${kind}" aria-label="Remove ${esc(label.toLowerCase())} ${esc(id)}">×</button></span>`;
+  return `<span class="upd-chip-item">${esc(label)}<button type="button" data-remove-follow="${esc(id)}" data-kind="${kind}" aria-label="Remove ${esc(label)}">×</button></span>`;
 }
 
 // ---- /updates (sign-up) ----
@@ -363,6 +451,7 @@ export const PRIVACY_NOTICE = `<details class="upd-notice" id="upd-privacy-notic
         <li><strong>Why.</strong> To send the weekly research-update emails you asked for, and nothing else.</li>
         <li><strong>What we hold.</strong> Your email address, your choices, the time you agreed and the wording version you saw, and delivery records.</li>
         <li><strong>Who helps us.</strong> Cloudflare runs the Worker and a database in the EU jurisdiction. Resend delivers the email. Cloudflare Turnstile does the bot check at sign-up.</li>
+        <li><strong>Name search.</strong> When you search by name, what you type goes from your browser straight to OpenAlex, an open research database, to suggest matches. We do not send your email address.</li>
         <li><strong>How long.</strong> Sign-ups you do not confirm are deleted after 48 hours. Delivery records are deleted after 30 days and weekly paper lists after 28 days. When you unsubscribe, your address and choices are deleted. For hard bounces, complaints and unsubscribes we keep only a keyed fingerprint of the address, for up to 90 days, so we can honour the stop.</li>
         <li><strong>No tracking.</strong> No open or click tracking, and no images that report back.</li>
         <li><strong>Your rights.</strong> You can ask for access, correction, a copy or deletion, and withdraw at any time. You can complain to your data-protection authority. We answer within one month.</li>

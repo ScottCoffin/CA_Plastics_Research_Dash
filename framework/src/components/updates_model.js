@@ -51,6 +51,17 @@ export const LIMITS = Object.freeze({
   minCitednessCeiling: 1000,
 });
 export const DEFAULT_MIN_CITEDNESS = 1.0;
+export const CITEDNESS_REFERENCE = Object.freeze({
+  asOf: "2026-12-08",
+  journals: Object.freeze([
+    Object.freeze({name: "Nature", citedness: 21.5}),
+    Object.freeze({name: "Water Research", citedness: 14.2}),
+    Object.freeze({name: "Environmental Science & Technology", citedness: 12.9}),
+    Object.freeze({name: "Microplastics and Nanoplastics", citedness: 10.5}),
+    Object.freeze({name: "Science of the Total Environment", citedness: 9.9}),
+    Object.freeze({name: "Microplastics (MDPI)", citedness: 6.5}),
+  ]),
+});
 export const TOKEN_RE = /^[A-Za-z0-9_-]{43}$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -188,7 +199,7 @@ export function parsePrefill(search = "", {catalog = placeCatalog(), topicIds = 
 }
 
 export function emptyState() {
-  return {topics: [], places: [], authors: [], institutions: [], excludeSources: [], minCitedness: null};
+  return {topics: [], places: [], authors: [], institutions: [], excludeSources: [], minCitedness: null, labels: {}};
 }
 
 // Builds the starting state from a prefill (see parsePrefill). Nothing else is preset.
@@ -341,6 +352,7 @@ export function stateFromPreferences(preferences) {
       institutions: [...(follows.institutions || [])],
       excludeSources: [...(journal.excludeSources || [])],
       minCitedness,
+      labels: {},
     },
     extraRules: Math.max(0, rules.length - 1),
   };
@@ -376,14 +388,15 @@ export function summarySentence(state, catalog = placeCatalog()) {
 }
 
 // Short values for the summary panel.
-export function summaryRows(state, catalog = placeCatalog()) {
+export function summaryRows(state, catalog = placeCatalog(), labels = state.labels || {}) {
   const topics = state.topics.length ? listText(state.topics.map(topicLabel)) : "All topics";
   const places = state.places.length ? listText(state.places.map((key) => placeLabel(catalog, key))) : placesAreDefault(state) ? "Worldwide (default)" : "None yet";
-  const follows = state.authors.length + state.institutions.length ? followText(state) : "None yet";
+  const followNames = [...state.authors, ...state.institutions].map((id) => labels[id]?.name || id);
+  const follows = followNames.length ? listText(followNames) : "None yet";
   const journals = state.minCitedness === null && state.excludeSources.length === 0
     ? "Off"
     : [
-        state.excludeSources.length ? `${state.excludeSources.length} excluded` : "",
+        state.excludeSources.length ? `${state.excludeSources.map((id) => labels[id]?.name || id).join(", ")} excluded` : "",
         state.minCitedness !== null ? `minimum ${state.minCitedness}` : "",
       ].filter(Boolean).join(", ");
   return {topics, places, follows, journals};

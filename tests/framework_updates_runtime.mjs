@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import {
   CONTINENTS,
+  CITEDNESS_REFERENCE,
   LIMITS,
   TOPIC_CATALOG,
   addExclusion,
@@ -34,6 +35,7 @@ import {
   tokenFromSearch,
   toggleTopic,
 } from "../framework/src/components/updates_model.js";
+import {resolveNames, searchEntities, sourceCitedness} from "../framework/src/components/updates_lookup.js";
 import {PRIVACY_NOTICE, esc, mountConfirm, mountManage, mountShellMenu, mountUnsubscribe} from "../framework/src/components/updates.js";
 
 let passed = 0;
@@ -115,6 +117,48 @@ check("OpenAlex IDs accept bare IDs and openalex.org links", () => {
   assert.equal(parseOpenAlexId("A1234567890123456", "A"), null);
 });
 
+check("OpenAlex name lookup maps autocomplete fields and short IDs", async () => {
+  const calls = [];
+  const fetch = async (url) => {
+    calls.push(String(url));
+    return {ok: true, json: async () => ({results: [
+      {id: "https://openalex.org/A123", display_name: "Chelsea M. Rochman", hint: "University of Toronto, Canada", works_count: 42},
+    ]})};
+  };
+  assert.deepEqual(await searchEntities("authors", "Chelsea", {fetch}), [
+    {id: "A123", name: "Chelsea M. Rochman", hint: "University of Toronto, Canada", works: 42},
+  ]);
+  assert.match(calls[0], /\/autocomplete\/authors\?q=Chelsea$/);
+  assert.deepEqual(await searchEntities("authors", "x", {fetch}), []);
+});
+
+check("OpenAlex lookup failures return empty results and resolve stored IDs in one batch", async () => {
+  assert.deepEqual(await searchEntities("institutions", "MIT", {fetch: async () => { throw new Error("offline"); }}), []);
+  let requestUrl = "";
+  const names = await resolveNames("authors", ["A1", "A2", "A1"], {
+    fetch: async (url) => {
+      requestUrl = String(url);
+      return {ok: true, json: async () => ({results: [
+        {id: "https://openalex.org/A1", display_name: "One Author"},
+      ]})};
+    },
+  });
+  assert.equal(names.get("A1"), "One Author");
+  assert.equal(names.size, 1);
+  assert.match(requestUrl, /filter=ids\.openalex%3AA1%7CA2/);
+  assert.match(requestUrl, /per-page=50/);
+});
+
+check("citedness lookup and reference values use OpenAlex measures in descending order", async () => {
+  const citedness = await sourceCitedness("S123", {fetch: async (url) => {
+    assert.match(String(url), /sources\/S123\?/);
+    return {ok: true, json: async () => ({summary_stats: {"2yr_mean_citedness": 6.5}})};
+  }});
+  assert.equal(citedness, 6.5);
+  assert.deepEqual(CITEDNESS_REFERENCE.journals.map(({citedness: value}) => value), [21.5, 14.2, 12.9, 10.5, 9.9, 6.5]);
+  assert.equal(CITEDNESS_REFERENCE.asOf, "2026-12-08");
+});
+
 check("topics: up to three, toggling off always works, All topics clears", () => {
   let state = emptyState();
   for (const id of ["air", "soil_and_agriculture", "litter_and_trash"]) state = toggleTopic(state, id).state;
@@ -184,11 +228,12 @@ check("topics without a place default to Worldwide; a place alone uses All topic
   assert.equal(choicesProblem({...emptyState(), places: ["world"], topics: ["air", "soil_and_agriculture"]}), "");
 });
 
-check("subscribe payload has exactly the contract keys", () => {
-  const state = {...emptyState(), topics: ["air"], places: ["KE", "world"], authors: ["A1"], minCitedness: 1};
+check("subscribe payload has exactly the contract keys and excludes display labels", () => {
+  const state = {...emptyState(), topics: ["air"], places: ["KE", "world"], authors: ["A1"], minCitedness: 1, labels: {A1: {name: "Chelsea M. Rochman"}}};
   const body = buildSubscribePayload({state, email: " reader@example.org ", turnstileToken: "tok"});
   assert.deepEqual(Object.keys(body).sort(), ["consent", "email", "follows", "journal", "rules", "turnstileToken"]);
   assert.equal(body.email, "reader@example.org");
+  assert.equal(JSON.stringify(body).includes("Chelsea M. Rochman"), false);
   assert.equal(body.consent, true);
   assert.deepEqual(body.rules, [{topics: ["air"], places: ["KE", "world"]}]);
   assert.deepEqual(body.follows, {authors: ["A1"], institutions: []});
@@ -199,6 +244,15 @@ check("settings payload contains only preferences", () => {
   const body = buildSettingsPayload({...emptyState(), places: ["NO"]});
   assert.deepEqual(Object.keys(body).sort(), ["follows", "journal", "rules"]);
   assert.deepEqual(body.journal, {excludeSources: [], minCitedness: null});
+});
+
+check("summary rows show resolved follow and excluded-journal names", () => {
+  const state = {...emptyState(), authors: ["A1"], excludeSources: ["S1"], labels: {
+    A1: {name: "Chelsea M. Rochman"}, S1: {name: "Microplastics", citedness: 6.5},
+  }};
+  const rows = summaryRows(state, CATALOG);
+  assert.equal(rows.follows, "Chelsea M. Rochman");
+  assert.equal(rows.journals, "Microplastics excluded");
 });
 
 check("preferences load into the one-rule state and warn about extra rules", () => {
@@ -232,7 +286,7 @@ check("summary sentence covers each combination in plain language", () => {
   assert.equal(summarySentence({...emptyState(), places: ["NO"]}, CATALOG), "One weekly email with new research on all topics in Norway.");
   const rows = summaryRows({...emptyState(), places: ["NO"], excludeSources: ["S1"], minCitedness: 1}, CATALOG);
   assert.equal(rows.topics, "All topics");
-  assert.equal(rows.journals, "1 excluded, minimum 1");
+  assert.equal(rows.journals, "S1 excluded, minimum 1");
 });
 
 check("API errors map to calm sentences; 503 alerts_not_open is not a crash", () => {
