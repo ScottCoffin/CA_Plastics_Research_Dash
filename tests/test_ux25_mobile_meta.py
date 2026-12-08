@@ -38,6 +38,13 @@ PAGES = {
 }
 # Every templated region index page (GP-SCALE-2: one per registry country with an export).
 PAGES |= {f"{slug}/index" for slug in templated_slugs()}
+# Aggregate scopes use the same templated index-page metadata as countries.
+REGIONS = json.loads(
+    (ROOT / "site" / "data" / "global" / "regions.json").read_text(encoding="utf-8")
+)["regions"]
+PAGES |= {
+    f"{region['slug']}/index" for region in REGIONS if region.get("kind") in {"world", "continent"}
+}
 SAMPLE = (
     '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
     '<meta name="viewport" content="width=device-width, initial-scale=1">'

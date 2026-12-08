@@ -39,7 +39,12 @@ def test_region_slugs_match_registry() -> None:
     registry = REGISTRY_JS.read_text(encoding="utf-8")
     block = re.search(r"export const ATLAS_REGIONS = Object\.freeze\(\[(.*?)\]\);", registry, re.S)
     assert block, "region_registry.js must export ATLAS_REGIONS as Object.freeze([...])"
-    slugs = sorted(re.findall(r'slug: "([a-z0-9_-]+)"', block.group(1)))
+    rows = re.findall(r"Object\.freeze\(\{([^}]*)\}\)", block.group(1))
+    slugs = sorted(
+        re.search(r'slug: "([a-z0-9_-]+)"', row).group(1)
+        for row in rows
+        if not re.search(r'kind: "(?:world|continent)"', row)
+    )
     assert slugs == _registry_region_slugs()
     assert 'DEFAULT_REGION_SLUG = "california"' in source
 

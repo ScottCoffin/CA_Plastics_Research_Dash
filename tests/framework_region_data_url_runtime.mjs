@@ -9,9 +9,12 @@ const atlas = await import(atlasUrl.href);
 const {ATLAS_REGIONS} = await import(new URL("region_registry.js", atlasUrl).href);
 const {regionDataUrl, regionFileUrl, regionSlug, REGION_SLUGS, siteRoot} = atlas;
 
-// The registry slugs, passed in by the Python runner (regions/_registry.yml, tier A).
+// The country slugs, passed in by the Python runner (regions/_registry.yml, tier A).
 const registrySlugs = process.argv[3] ? JSON.parse(process.argv[3]) : ATLAS_REGIONS.map(({slug}) => slug);
-assert.deepEqual([...REGION_SLUGS].sort(), [...registrySlugs].sort());
+const countryRegionSlugs = ATLAS_REGIONS
+  .filter(({kind}) => kind !== "world" && kind !== "continent")
+  .map(({slug}) => slug);
+assert.deepEqual([...REGION_SLUGS].filter((slug) => countryRegionSlugs.includes(slug)).sort(), [...registrySlugs].sort());
 
 const HOST = "https://example.org";
 const at = (pathname) => `${HOST}${pathname}`;

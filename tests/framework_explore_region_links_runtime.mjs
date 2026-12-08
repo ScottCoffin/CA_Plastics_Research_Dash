@@ -11,9 +11,10 @@ const here = dirname(fileURLToPath(import.meta.url));
 const regions = JSON.parse(readFileSync(join(here, "..", "site", "data", "global", "regions.json"), "utf8"));
 const explore = JSON.parse(readFileSync(join(here, "..", "site", "data", "global", "explore.json"), "utf8"));
 
-// Every listed region is keyed by its ISO2. California's "US-CA" never matches the US country.
+// Every country and California region is keyed by its ISO. Aggregate scopes have no ISO.
 const byIso = regionsByIso(regions);
-assert.equal(byIso.size, regions.regions.length);
+const isoRegions = regions.regions.filter(({kind}) => kind !== "world" && kind !== "continent");
+assert.equal(byIso.size, isoRegions.length);
 assert.equal(byIso.get("KE").slug, "kenya");
 assert.equal(byIso.get("KE").name, "Kenya");
 assert.equal(byIso.get("NO").slug, "norway");

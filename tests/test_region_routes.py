@@ -260,12 +260,11 @@ def test_framework_dynamic_paths_exclude_california_and_unregistered_scopes() ->
     script = r"""
 import config, {scopeDynamicPaths} from "./observablehq.config.js";
 import {ATLAS_REGIONS, REGION_ROUTES} from "./src/components/region_registry.js";
-const withAggregates = scopeDynamicPaths([
-  ...ATLAS_REGIONS,
-  {slug: "world", templated: true},
-  {slug: "africa", templated: true},
-], REGION_ROUTES);
-process.stdout.write(JSON.stringify({off: config.dynamicPaths, on: withAggregates}));
+const aggregateSlugs = ATLAS_REGIONS
+  .filter(({kind}) => kind === "world" || kind === "continent")
+  .map(({slug}) => slug);
+const expected = scopeDynamicPaths(ATLAS_REGIONS, REGION_ROUTES);
+process.stdout.write(JSON.stringify({actual: config.dynamicPaths, expected, aggregateSlugs}));
 """
     result = subprocess.run(
         [node, "--input-type=module", "-e", script],
@@ -277,17 +276,19 @@ process.stdout.write(JSON.stringify({off: config.dynamicPaths, on: withAggregate
     )
     assert result.returncode == 0, result.stderr[-2000:]
     built = json.loads(result.stdout)
-    paths = built["off"]
+    paths = built["actual"]
+    assert paths == built["expected"]
     scope_routes = {path.split("/")[1] for path in paths}
     assert "california" not in scope_routes
     assert "china" in scope_routes
     assert "/china/index" in paths and "/china/institution" in paths
     assert len(paths) == len(scope_routes) * 10
-    assert not scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
-    assert "/world/index" not in built["off"] and "/africa/index" not in built["off"]
-    assert "/world/index" in built["on"] and "/world/topics" in built["on"]
-    assert "/africa/search" in built["on"] and "/africa/glossary" in built["on"]
-    assert len([path for path in built["on"] if path.startswith("/world/")]) == 10
+    aggregate_slugs = set(built["aggregateSlugs"])
+    assert aggregate_slugs == scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
+    for slug in aggregate_slugs:
+        assert f"/{slug}/index" in paths and f"/{slug}/topics" in paths
+        assert len([path for path in paths if path.startswith(f"/{slug}/")]) == 10
+    assert not any("/unregistered-test-scope/" in path for path in paths)
 
 
 def test_registry_js_lists_regions_and_routes() -> None:
