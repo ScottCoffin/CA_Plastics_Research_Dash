@@ -4,6 +4,7 @@ import type { Preferences } from "../src/alerts";
 import {
   DISPLAY_LIMIT,
   HTML_BUDGET_BYTES,
+  loadCandidates,
   matchWorks,
   renderDigest,
   runAlertSends,
@@ -145,6 +146,52 @@ describe("matchWorks", () => {
     expect(text).toContain("3 papers");
     expect(text).toContain("more than one of your places");
     expect(text).toContain("Kenya 2");
+  });
+});
+
+describe("candidate loading", () => {
+  it("keeps the default lookup SQL and bindings unchanged", async () => {
+    const statements: { sql: string; binds: unknown[] }[] = [];
+    const spyingDb = {
+      prepare(sql: string) {
+        const statement = db().prepare(sql);
+        return {
+          bind(...binds: unknown[]) {
+            statements.push({ sql, binds });
+            return statement.bind(...binds);
+          },
+        };
+      },
+    } as unknown as D1Database;
+    await loadCandidates(spyingDb, weekMs(WEEK), prefs());
+    expect(statements).toEqual([{
+      sql: "SELECT w.work_id AS id, w.title AS title, w.published_at AS published_at, w.source_id AS source_id, w.abstract_excerpt AS excerpt, " +
+        "w.abstract_state AS state, w.url AS url, s.two_yr_mean_citedness AS citedness, s.name AS source_name, w.author_names_json, " +
+        "(SELECT json_group_array(k.kind || ':' || k.value) FROM alert_work_keys k WHERE k.week_start = w.week_start AND k.work_id = w.work_id) AS keys " +
+        "FROM alert_works w LEFT JOIN alert_week_sources s ON s.week_start = w.week_start AND s.source_id = w.source_id " +
+        "WHERE w.week_start = ?1 AND w.work_id IN (SELECT work_id FROM alert_work_keys WHERE week_start = ?1 AND ((kind = 'place' AND value IN (SELECT value FROM json_each(?2))))) ",
+      binds: [weekMs(WEEK), '["KE"]'],
+    }]);
+  });
+
+  it("prefilters a superset of two-rule matches while keeping follow matches independent", async () => {
+    await publishWeek(WEEK, [
+      work("W1", { topic_ids: ["t1", "t2"], country_codes: ["KE"] }),
+      work("W2", { topic_ids: ["t3"], country_codes: ["NO"] }),
+      work("W3", { topic_ids: ["t2"], country_codes: ["KE"] }),
+      work("W4", { topic_ids: ["other"], country_codes: ["DE"], author_ids: ["A1"] }),
+      work("W5", { topic_ids: ["other"], country_codes: ["DE"], institution_ids: ["I1"] }),
+    ]);
+    const selection = prefs({
+      rules: [
+        { allTopics: false, topics: ["t1", "t2"], places: ["KE"] },
+        { allTopics: false, topics: ["t3"], places: ["NO"] },
+      ],
+      follows: { authors: ["A1"], institutions: ["I1"] },
+    });
+    const candidates = await loadCandidates(db(), weekMs(WEEK), selection, undefined, { topicPrefilter: true });
+    const matchedIds = matchWorks(selection, candidates).works.map((item) => item.work.id);
+    expect(matchedIds).toEqual(["W1", "W2", "W4", "W5"]);
   });
 });
 

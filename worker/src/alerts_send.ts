@@ -592,12 +592,19 @@ async function loadPreferences(db: D1Database, subscriberId: string): Promise<Pr
 }
 
 /** One indexed lookup of every week work that could match (by place or follow), keys and source metric included. */
-export async function loadCandidates(db: D1Database, weekStart: number, prefs: Preferences, limit?: number): Promise<WorkRecord[]> {
+export async function loadCandidates(
+  db: D1Database,
+  weekStart: number,
+  prefs: Preferences,
+  limit?: number,
+  options?: { topicPrefilter?: boolean },
+): Promise<WorkRecord[]> {
   const places = [...new Set(prefs.rules.flatMap((r) => r.places.map(normalizePlace)))];
   const authors = [...new Set(prefs.follows.authors.map((a) => a.toUpperCase()))];
   const institutions = [...new Set(prefs.follows.institutions.map((i) => i.toUpperCase()))];
   const binds: (string | number)[] = [weekStart];
   const clauses: string[] = [];
+  let placeClauseIndex = -1;
   for (const [kind, values] of [
     ["place", places],
     ["author", authors],
@@ -606,6 +613,14 @@ export async function loadCandidates(db: D1Database, weekStart: number, prefs: P
     if (values.length === 0) continue;
     binds.push(JSON.stringify(values));
     clauses.push(`(kind = '${kind}' AND value IN (SELECT value FROM json_each(?${binds.length})))`);
+    if (kind === "place") placeClauseIndex = clauses.length - 1;
+  }
+  if (options?.topicPrefilter && placeClauseIndex >= 0 && !prefs.rules.some((rule) => rule.allTopics)) {
+    const topics = [...new Set(prefs.rules.flatMap((rule) => rule.topics))];
+    binds.push(JSON.stringify(topics));
+    clauses[placeClauseIndex] = `${clauses[placeClauseIndex].slice(0, -1)} AND work_id IN (` +
+      `SELECT work_id FROM alert_work_keys WHERE week_start = ?1 AND kind = 'topic' AND value IN (SELECT value FROM json_each(?${binds.length})))` +
+      ")";
   }
   if (clauses.length === 0) return [];
   const result = await db

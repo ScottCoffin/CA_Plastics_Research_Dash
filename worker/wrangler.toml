@@ -28,7 +28,7 @@ migrations_dir = "migrations_alerts"
 # Reader routes are closed by default. Use "pilot" for the secret allowlist or "true" for public sign-ups.
 # Pilot since 2026-12-01 (ALERTS-LAUNCH): only addresses in the secret ALERTS_PILOT_ALLOWLIST are enrolled.
 ALERTS_OPEN = "pilot"
-ALERTS_CHANNELS_OPEN = "false"
+ALERTS_CHANNELS_OPEN = "true"
 ALERTS_NTFY_MAX = "500"
 ALERTS_NTFY_DAILY = "100"
 ALERTS_READER_CAP = "80"

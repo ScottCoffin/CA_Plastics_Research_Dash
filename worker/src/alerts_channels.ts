@@ -6,6 +6,9 @@ import { verifyTurnstile } from "./turnstile";
 
 const DAY = 86_400_000;
 const HOUR = 3_600_000;
+export const CHANNEL_CANDIDATE_CAP = 1000;
+// One week by default keeps the worst case near 1,000 candidates on the free CPU budget; weeks=2..4 is explicit.
+export const DEFAULT_WEEKS = 1;
 type ChannelEnv = Env & {
   ALERTS_CHANNELS_OPEN?: string;
   ALERTS_NTFY_KEY?: string;
@@ -69,10 +72,10 @@ function parseChannelQuery(url: URL): { prefs: Preferences; weeks: number; canon
   });
   if (!parsed.ok) return null;
   const weeksRaw = url.searchParams.get("weeks");
-  const weeks = weeksRaw === null ? 4 : Number(weeksRaw);
+  const weeks = weeksRaw === null ? DEFAULT_WEEKS : Number(weeksRaw);
   if (!Number.isInteger(weeks) || weeks < 1 || weeks > 4) return null;
   const canonical = canonicalChannelQuery(parsed.prefs);
-  if (weeks !== 4) {
+  if (weeks !== DEFAULT_WEEKS) {
     const q = new URLSearchParams(canonical);
     q.set("weeks", String(weeks));
     return { prefs: parsed.prefs, weeks, canonical: q.toString() };
@@ -100,16 +103,16 @@ async function feedXml(db: D1Database, prefs: Preferences, weeks: number, now: n
     .bind(now - 28 * DAY, weeks).all<{ week_start: number }>();
   const works: WorkRecord[] = [];
   for (const row of rows.results) {
-    const candidates = await loadCandidates(db, row.week_start, prefs, 501);
-    if (candidates.length > 500) return error("channel_capacity", 503);
+    const candidates = await loadCandidates(db, row.week_start, prefs, CHANNEL_CANDIDATE_CAP + 1, { topicPrefilter: true });
+    if (candidates.length > CHANNEL_CANDIDATE_CAP) return error("channel_capacity", 503);
     works.push(...matchWorks(prefs, candidates).works.map((m) => m.work));
   }
   const unique = [...new Map(works.map((w) => [w.id, w])).values()]
     .sort((a, b) => (b.publishedAt ?? 0) - (a.publishedAt ?? 0) || a.id.localeCompare(b.id)).slice(0, 100);
   const hash = (await sha256Hex(canonical)).slice(0, 16);
-  const entries = unique.map((w) => `<entry><id>tag:plastiverse.live,2026:alerts/work/${xml(w.id)}</id><title>${xml(w.title)}</title>${(w.authorNames ?? []).map((n) => `<author><name>${xml(n)}</name></author>`).join("")}<published>${date(w.publishedAt)}</published>${w.sourceName ? `<source><title>${xml(w.sourceName)}</title></source>` : ""}<link rel="alternate" href="${xml(workUrl(w))}"/></entry>`).join("");
+  const entries = unique.map((w) => `<entry><id>tag:plastiverse.live,2026:alerts/work/${xml(w.id)}</id><title>${xml(w.title)}</title>${(w.authorNames ?? []).map((n) => `<author><name>${xml(n)}</name></author>`).join("")}<published>${date(w.publishedAt)}</published><updated>${date(w.publishedAt)}</updated>${w.sourceName ? `<source><title>${xml(w.sourceName)}</title></source>` : ""}<link rel="alternate" href="${xml(workUrl(w))}"/></entry>`).join("");
   const subtitle = "Research metadata from OpenAlex (CC0). Selected by your Plastiverse Live filters.";
-  const body = `<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>tag:plastiverse.live,2026:alerts/atom/${hash}</id><title>Plastiverse Live research updates</title><subtitle>${xml(subtitle)}</subtitle><rights>${xml(subtitle)}</rights><updated>${date(now)}</updated><link rel="self" href="${xml(self)}"/><link rel="alternate" href="https://plastiverse.live/updates"/>${entries}</feed>`;
+  const body = `<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>tag:plastiverse.live,2026:alerts/atom/${hash}</id><title>Plastiverse Live research updates</title><subtitle>${xml(subtitle)}</subtitle><rights>${xml(subtitle)}</rights><updated>${date(unique[0]?.publishedAt ?? now)}</updated><link rel="self" href="${xml(self)}"/><link rel="alternate" href="https://plastiverse.live/updates"/>${entries}</feed>`;
   return new Response(body, { headers: { ...CHANNEL_HEADERS, "Content-Type": "application/atom+xml; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
 }
 
@@ -204,8 +207,8 @@ export async function runNtfyPublish(env: ChannelEnv, now: number, fetcher: type
     follows: { authors: [...new Set(prefs.flatMap((p) => p?.follows.authors ?? []))], institutions: [...new Set(prefs.flatMap((p) => p?.follows.institutions ?? []))] },
     journal: { excludeSources: [], minCitedness: null },
   };
-  const candidates = await loadCandidates(db, week.week_start, union, 501);
-  if (candidates.length > 500) return summary;
+  const candidates = await loadCandidates(db, week.week_start, union, CHANNEL_CANDIDATE_CAP + 1, { topicPrefilter: true });
+  if (candidates.length > CHANNEL_CANDIDATE_CAP) return summary;
   const day = Math.floor(now / DAY);
   const max = Number(env.ALERTS_NTFY_DAILY ?? "100");
   const processed: string[] = [];

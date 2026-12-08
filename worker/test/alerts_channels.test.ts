@@ -1,7 +1,7 @@
 import { env } from "cloudflare:test";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { handle } from "../src/index";
-import { canonicalChannelQuery, handleAtom, purgeExpiredNtfy, runNtfyPublish } from "../src/alerts_channels";
+import { canonicalChannelQuery, CHANNEL_CANDIDATE_CAP, handleAtom, purgeExpiredNtfy, runNtfyPublish } from "../src/alerts_channels";
 import { countD1, type D1Counts } from "./d1_counter";
 import { clearAlerts, publishWeek, work, DAY } from "./alerts_fixtures";
 
@@ -11,6 +11,26 @@ const query = new URLSearchParams();
 query.set("rule", JSON.stringify({ allTopics: false, topics: ["t1"], places: ["world"] }));
 const canonical = query.toString();
 const withVars = (overrides: Record<string, unknown> = {}) => ({ ...env, ALERTS_CHANNELS_OPEN: "true", ALERTS_NTFY_KEY: "ntfy-test-key-0123456789", ...overrides });
+
+async function seedCandidateWeek(count: number, topicEvery = 0) {
+  const week = Date.UTC(2026, 11, 7);
+  await env.ALERTS_DB.prepare("INSERT INTO alert_weeks(week_start,build_id,checksum,expected_works,expected_keys,expected_chunks,state,created_at,ready_at) VALUES(?1,'b','b',?2,?3,1,'ready',?4,?4)")
+    .bind(week, count, count + (topicEvery ? Math.ceil(count / topicEvery) : 0), now).run();
+  await env.ALERTS_DB.prepare("WITH RECURSIVE n(x) AS (VALUES(1) UNION ALL SELECT x+1 FROM n WHERE x<?2) INSERT INTO alert_works(week_start,work_id,title,published_at) SELECT ?1,'W'||x,'Candidate '||x,?1+x FROM n")
+    .bind(week, count).run();
+  await env.ALERTS_DB.prepare("INSERT INTO alert_work_keys(week_start,work_id,kind,value) SELECT week_start,work_id,'place','world' FROM alert_works WHERE week_start=?1")
+    .bind(week).run();
+  if (topicEvery) {
+    await env.ALERTS_DB.prepare("INSERT INTO alert_work_keys(week_start,work_id,kind,value) SELECT week_start,work_id,'topic','air' FROM alert_works WHERE week_start=?1 AND CAST(SUBSTR(work_id,2) AS INTEGER) % ?2 = 0")
+      .bind(week, topicEvery).run();
+  }
+}
+
+function atomUrl(rule: Record<string, unknown>) {
+  const q = new URLSearchParams();
+  q.set("rule", JSON.stringify(rule));
+  return `https://x/alerts/atom?${q}`;
+}
 
 async function ntfyRegister(q = canonical, token = "ok") {
   return handle(new Request("https://api.plastiverse.live/alerts/ntfy/register", {
@@ -23,7 +43,7 @@ describe("filtered public channels", () => {
   it("canonicalizes rule ordering and redirects valid non-canonical Atom URLs", async () => {
     const prefs = { rules: [{ allTopics: false, topics: ["t2", "t1", "t1"], places: ["US", "world"] }], follows: { authors: [], institutions: [] }, journal: { excludeSources: [], minCitedness: null } };
     expect(canonicalChannelQuery(prefs)).toContain("%7B%22allTopics%22%3Afalse%2C%22topics%22%3A%5B%22t1%22%2C%22t2%22%5D");
-    const res = await handle(new Request(`https://api.plastiverse.live/alerts/atom?${canonical}&weeks=4`), withVars(), now);
+    const res = await handle(new Request(`https://api.plastiverse.live/alerts/atom?${canonical}&weeks=1`), withVars(), now);
     expect(res.status).toBe(301);
     expect(res.headers.get("Location")).toBe(`https://api.plastiverse.live/alerts/atom?${canonical}`);
   });
@@ -66,21 +86,40 @@ describe("filtered public channels", () => {
     expect((await handleAtom(new Request(`https://x/alerts/atom?${canonical}`), withVars({ ALERTS_DB: undefined }), now)).status).toBe(503);
   });
 
-  it("fails closed when any week's indexed candidate set exceeds 500", async () => {
-    const week = Date.UTC(2026, 11, 7);
-    await env.ALERTS_DB.prepare("INSERT INTO alert_weeks(week_start,build_id,checksum,expected_works,expected_keys,expected_chunks,state,created_at,ready_at) VALUES(?1,'b','b',501,501,1,'ready',?2,?2)").bind(week, now).run();
-    await env.ALERTS_DB.prepare("WITH RECURSIVE n(x) AS (VALUES(1) UNION ALL SELECT x+1 FROM n WHERE x<501) INSERT INTO alert_works(week_start,work_id,title) SELECT ?1,'W'||x,'candidate '||x FROM n").bind(week).run();
-    await env.ALERTS_DB.prepare("INSERT INTO alert_work_keys(week_start,work_id,kind,value) SELECT week_start,work_id,'place','world' FROM alert_works WHERE week_start=?1").bind(week).run();
-    expect((await handleAtom(new Request(`https://x/alerts/atom?${canonical}`), withVars(), now)).status).toBe(503);
+  it("prefilters topic plus world before applying the channel capacity limit", async () => {
+    await seedCandidateWeek(600, 10);
+    const res = await handleAtom(new Request(atomUrl({ allTopics: false, topics: ["air"], places: ["world"] })), withVars(), now);
+    expect(res.status).toBe(200);
+    const text = await res.text();
+    expect([...text.matchAll(/<entry>/g)]).toHaveLength(60);
+    expect(text).toContain("W600");
+    expect(text).not.toContain("W599");
   });
 
-  it("keeps entry IDs stable across filters and reads at most four recent ready weeks", async () => {
+  it("allows all-topics worldwide feeds with 600 candidates and caps output at 100 entries", async () => {
+    await seedCandidateWeek(600);
+    const res = await handleAtom(new Request(atomUrl({ allTopics: true, topics: [], places: ["world"] })), withVars(), now);
+    expect(res.status).toBe(200);
+    expect([...((await res.text()).matchAll(/<entry>/g))]).toHaveLength(100);
+    expect(CHANNEL_CANDIDATE_CAP).toBe(1000);
+  });
+
+  it("fails closed when the indexed candidate set exceeds 1000", async () => {
+    await seedCandidateWeek(CHANNEL_CANDIDATE_CAP + 1);
+    const unique = new URL(atomUrl({ allTopics: true, topics: [], places: ["world"] }));
+    unique.searchParams.set("min_citedness", "1");
+    expect((await handleAtom(new Request(unique), withVars(), now)).status).toBe(503);
+  });
+
+  it("keeps entry IDs stable across filters and reads the latest week by default and at most four recent ready weeks", async () => {
     const recent = ["2026-11-16", "2026-11-23", "2026-11-30", "2026-12-07"];
     for (const [i, week] of recent.entries()) await publishWeek(week, [work(`W${i + 1}`, { author_ids: ["A123"] })]);
     const oneRule = new URLSearchParams(canonical);
     oneRule.append("author", "A123");
-    const a = await handleAtom(new Request(`https://x/alerts/atom?${canonical}`), withVars(), now);
-    const b = await handleAtom(new Request(`https://x/alerts/atom?${oneRule}`), withVars(), now);
+    const latestOnly = await handleAtom(new Request(`https://x/alerts/atom?${canonical}`), withVars(), now);
+    expect([...(await latestOnly.text()).matchAll(/alerts\/work\/W\d+/g)]).toHaveLength(1);
+    const a = await handleAtom(new Request(`https://x/alerts/atom?${canonical}&weeks=4`), withVars(), now);
+    const b = await handleAtom(new Request(`https://x/alerts/atom?${oneRule}&weeks=4`), withVars(), now);
     const aXml = await a.text();
     const bXml = await b.text();
     expect([...aXml.matchAll(/alerts\/work\/W\d+/g)].map((m) => m[0])).toHaveLength(4);
