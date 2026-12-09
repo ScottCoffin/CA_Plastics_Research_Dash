@@ -379,3 +379,4 @@
 | 2026-12-09 | FUND-GLOBAL slice 4E | Weekly national awards job + review hold (130 published, 112 held); full gate in a clean worktree |
 | 2026-12-09 | FUND-GLOBAL slice 4F | National awards carry-forward + backfill dispatch input; full gate in a clean worktree |
 | 2026-12-09 | FUND-GLOBAL slice 5a | /funding awards section (130 national awards); local build + browser check at 1440/390 |
+| 2026-12-09 | AMB-PARENT-REGION contract | Design contract for derived parent-region ambassador access; LESSON: Sol needs -m gpt-6-sol |

@@ -1,5 +1,9 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-09 — "Sol" dispatches without -m ran Luna
+
+`~/.codex/config.toml` sets `model = "gpt-6-luna"`, but CLAUDE.md and the routing memory called Sol the config default. Every Sol contract or review dispatched without `-m` since then ran on Luna (for example the FUND-GLOBAL slice 4 contract; its log header says `model: gpt-6-luna`). Gemini second reviews covered the outward-facing ones. Name the model: `codex exec -m gpt-6-sol ...` (probe passed 2026-12-09), and check the `model:` line at the top of the log after every dispatch.
+
 ## 2026-12-08 — Mocked browser APIs hid live failures (UPD-PICKERS)
 - An injectable `fetch` stored on an object and called as `obj.fetcher(url)` throws "Illegal invocation" in browsers; Node mocks never do. Call injected natives unbound (`fetcher.call(globalThis, ...)`) and give the mock a `this` check.
 - A ```js fence right after an HTML block (no blank line) renders as literal text in Framework; the page builds and tests that read the source still pass. Grep the built HTML for the fence or the module import.

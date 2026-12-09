@@ -423,3 +423,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | FUND-GLOBAL slice 4E | Codex Luna (atlas69), Gemini review | Weekly national awards job with review hold | Accepted after lead fixes (caps headroom, pending-key hold, notify after push); Gemini history-window finding becomes slice 4F |
 | 2026-12-09 | FUND-GLOBAL slice 4F | Codex Luna (atlas72) | Carry-forward of older national awards + backfill dispatch | Accepted; lead checked real data (identical rows) and empty tables (64 carried) |
 | 2026-12-09 | FUND-GLOBAL slice 5a | Codex Luna (atlas71), Gemini review | Federal awards section on /funding | Accepted after lead fixes (front-matter title, a11y live region and focus, amount formatting) |
+| 2026-12-09 | AMB-PARENT-REGION contract | Codex Luna (atlas74; meant Sol, config default is Luna) | Design contract | Accepted as draft; Sol review before implementation |
