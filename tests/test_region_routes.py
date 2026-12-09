@@ -367,18 +367,15 @@ const overview = fixHtml(
   overviewHtml,
   "kenya/index"
 );
-assert.ok(overview.includes(
-  "<title>Kenya \u00b7 Plastiverse Live | Plastiverse Live</title>"
-));
+// The brand is named once: the Framework " | Plastiverse Live" suffix is dropped.
+assert.ok(overview.includes("<title>Kenya \u00b7 Plastiverse Live</title>"));
 const coteHtml = '<html><head><title>ATLAS-SCOPE-NAME-TOKEN \u00b7 Plastiverse Live | ' +
   'Plastiverse Live</title></head><body></body></html>';
 const cote = fixHtml(
   coteHtml,
   "cote-d-ivoire/index"
 );
-assert.ok(cote.includes(
-  "<title>C\u00f4te d&#x27;Ivoire \u00b7 Plastiverse Live | Plastiverse Live</title>"
-));
+assert.ok(cote.includes("<title>C\u00f4te d&#x27;Ivoire \u00b7 Plastiverse Live</title>"));
 assert.throws(
   () => fixHtml(
     "<html><head></head><body>" + "ATLAS-SCOPE-NAME-TOKEN</body></html>",

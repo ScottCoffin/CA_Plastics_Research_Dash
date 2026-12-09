@@ -69,10 +69,14 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
     html = html.replaceAll("ATLAS-SCOPE-NAME-TOKEN", scope.name);
   }
   // Add stable page metadata first; fixTemplate then owns the final head ordering.
-  const titled = page.includes("/") ? html : html.replace(
-    /<title>([^<]+) \| CA Plastics Research Atlas<\/title>/,
-    (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
-  );
+  // Framework appends " | <config title>". Top-level pages get the brand suffix once; on every page
+  // (scope pages such as "Kenya · Plastiverse Live" too) a title that already names the brand drops it.
+  const titled = page.includes("/")
+    ? html.replace(/<title>([^<]*Plastiverse Live[^<]*) \| Plastiverse Live<\/title>/, "<title>$1</title>")
+    : html.replace(
+      /<title>([^<]+) \| (?:CA Plastics Research Atlas|Plastiverse Live)<\/title>/,
+      (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
+    );
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
   const aggregate = scope?.kind === "world" || scope?.kind === "continent";
   const country = scope?.kind === "country" && metadataSlug !== "california";
