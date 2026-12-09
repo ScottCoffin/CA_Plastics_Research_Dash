@@ -1,0 +1,65 @@
+{
+  "fixture": "usaspending_zero_rows",
+  "source": "usaspending",
+  "capture_date": "2026-12-09",
+  "fiscal_year": 2027,
+  "row_count": 0,
+  "request": {
+    "filters": {
+      "keywords": [
+        "microplastic",
+        "nanoplastic",
+        "plastic pollution",
+        "marine debris",
+        "tire wear particle"
+      ],
+      "time_period": [
+        {
+          "start_date": "2026-10-01",
+          "end_date": "2027-09-30"
+        }
+      ],
+      "award_type_codes": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "recipient_locations": [
+        {
+          "country": "USA"
+        }
+      ]
+    },
+    "fields": [
+      "Award ID",
+      "Recipient Name",
+      "Start Date",
+      "End Date",
+      "Award Amount",
+      "Awarding Agency",
+      "Awarding Sub Agency",
+      "Description",
+      "Place of Performance State Code",
+      "Recipient State Code"
+    ],
+    "page": 1,
+    "limit": 100,
+    "sort": "Award ID",
+    "order": "asc"
+  },
+  "response": {
+    "spending_level": "awards",
+    "limit": 100,
+    "results": [],
+    "page_metadata": {
+      "page": 1,
+      "hasNext": false,
+      "last_record_unique_id": null,
+      "last_record_sort_value": "None"
+    },
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ]
+  }
+}

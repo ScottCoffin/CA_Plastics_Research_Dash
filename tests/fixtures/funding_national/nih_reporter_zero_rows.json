@@ -1,0 +1,38 @@
+{
+  "fixture": "nih_reporter_zero_rows",
+  "source": "nih_reporter",
+  "capture_date": "2026-12-09",
+  "fiscal_year": 2013,
+  "row_count": 0,
+  "request": {
+    "criteria": {
+      "fiscal_years": [
+        2013
+      ],
+      "advanced_text_search": {
+        "operator": "advanced",
+        "search_field": "projecttitle,abstracttext,terms",
+        "search_text": "\"microplastic\" OR \"microplastics\" OR \"nanoplastic\" OR \"nanoplastics\" OR \"micro-plastic\" OR \"micro-plastics\" OR \"nano-plastic\" OR \"nano-plastics\" OR \"micro-sized plastic\" OR \"micro-sized plastics\" OR \"microsized plastics\" OR \"plastic pollution\" OR \"plastic pollutions\" OR \"plastic debris\" OR \"plastic litter\" OR \"plastic litters\" OR \"marine debris\" OR \"marine litter\" OR \"marine litters\" OR \"plastic particles\" OR \"plastic fragments\" OR \"plastic ingestion\" OR \"plastic ingestions\" OR \"resin pellet\" OR \"resin pellets\" OR \"plastic pellet\" OR \"plastic pellets\" OR \"macroplastic\" OR \"macroplastics\" OR \"mesoplastic\" OR \"mesoplastics\" OR \"plastics pollution\" OR \"plastics pollutions\" OR \"plastic pollutants\" OR \"plastic trash\" OR \"plastic trashs\" OR \"anthropogenic litter\" OR \"anthropogenic litters\" OR \"anthropogenic debris\" OR \"anthropogenic microparticles\" OR \"anthropogenic microparticle\" OR \"ingested plastic\" OR \"ingested plastics\" OR \"eat plastic\" OR \"eat plastics\" OR \"consuming plastic\""
+      }
+    },
+    "offset": 0,
+    "limit": 1,
+    "sort_field": "appl_id",
+    "sort_order": "asc"
+  },
+  "response": {
+    "meta": {
+      "search_id": "k2IVirrRTEuFrctO6cXL_A",
+      "total": 0,
+      "offset": 0,
+      "limit": 1,
+      "sort_field": "appl_id",
+      "sort_order": "asc",
+      "sorted_by_relevance": true,
+      "properties": {
+        "URL": "https:/reporter.nih.gov/search/k2IVirrRTEuFrctO6cXL_A/projects"
+      }
+    },
+    "results": []
+  }
+}

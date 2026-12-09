@@ -1,0 +1,90 @@
+{
+  "fixture": "nsf_awards_few_rows",
+  "source": "nsf_awards",
+  "capture_date": "2026-12-09",
+  "fiscal_year": 2026,
+  "row_count": 1,
+  "request": {
+    "keyword": "microplastic OR microplastics OR nanoplastic OR nanoplastics OR macroplastic OR macroplastics OR mesoplastic OR mesoplastics",
+    "dateStart": "10/01/2025",
+    "dateEnd": "09/30/2026",
+    "offset": 0,
+    "rpp": 1,
+    "printFields": "id,title,abstractText,piFirstName,piLastName,pdPIName,awardeeName,awardeeStateCode,perfStateCode,startDate,expDate,estimatedTotalAmt,fundsObligatedAmt,agency,fundProgramName,date"
+  },
+  "response": {
+    "response": {
+      "award": [
+        {
+          "abstractText": "The National Science Foundation (NSF), NSF EPSCoR Graduate Fellowship Program (EGFP) supports EGFP designated institutions/programs in EPSCoR jurisdictions by providing funding for graduate fellowships for eligible applicants. Institutions receive a total of three years of stipend and associated cost-of-education (COE) allowance for each NSF EPSCoR Graduate Fellow.\r\n\r\nThis award at the University of Rhode Island (URI) seeks to enhance research competitiveness and capacity through an investment in talent development. Research topics and activities will focus on use-inspired research on coastal resilience, sustainable fisheries, microplastics pollution, and ocean exploration. Anchored at URI, the Program will cultivate the next generation of interdisciplinary scientists and engineers prepared to lead.   By combining cutting-edge research with structured mentoring, science communication training, and partnerships across federal agencies, industry, and community organizations, the Program will advance scientific progress, graduate STEM education, and strengthen Rhode Island’s innovation ecosystem. Fellows will complete an EPSCoR Fellowship Professional Training Certificate and will engage in site visits, micro-internships, and an annual research symposium. Expected outcomes include peer-reviewed publications, new use-inspired partnerships with Blue Economy employers, and placement of Fellows into STEM careers that strengthen Rhode Island’s jurisdictional research capacity. A multi-tiered evaluation framework that includes the Mentoring Competency Assessment, annual cohort surveys, exit interviews, and five-year post-graduation tracking will ensure continuous improvement and accountability.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+          "activeAwd": "true",
+          "agency": "NSF",
+          "awardAgencyCode": "4900",
+          "awardee": "UNIVERSITY OF RHODE ISLAND",
+          "awardeeAddress": "75 LOWER COLLEGE RD RM 103",
+          "awardeeCity": "KINGSTON",
+          "awardeeCountryCode": "US",
+          "awardeeDistrict": "02",
+          "awardeeDistrictCode": "RI02",
+          "awardeeName": "University of Rhode Island",
+          "awardeeStateCode": "RI",
+          "awardeeZipCode": "028811974",
+          "cfdaNumber": "47.076, 47.083, 47.084",
+          "coPDPI": "REDACTED",
+          "date": "09/08/2026",
+          "dirAbbr": "EDU",
+          "divAbbr": "SFT",
+          "estimatedTotalAmt": "954000",
+          "expDate": "02/28/2030",
+          "fundAgencyCode": "4900",
+          "fundProgramName": "EGF-EPSCoR Graduate Fellowship",
+          "fundsObligated": [
+            "FY 2026 = $954,000.00"
+          ],
+          "fundsObligatedAmt": "954000",
+          "histAwd": "false",
+          "id": "2535408",
+          "initAmendmentDate": "09/08/2026",
+          "latestAmendmentDate": "09/08/2026",
+          "managingPec": "321Y00",
+          "orgCodeDir": "11000000",
+          "orgCodeDiv": "11220000",
+          "orgLongName": "Directorate for STEM Education",
+          "orgLongName2": "Scholarships, Fellowships, and Traineeships Section",
+          "orgUrl": "https://www.nsf.gov/edu",
+          "parentUeiNumber": "",
+          "pdPIName": "REDACTED",
+          "perfAddress": "75 LOWER COLLEGE RD RM 103",
+          "perfCity": "KINGSTON",
+          "perfCountryCode": "US",
+          "perfDistrict": "02",
+          "perfDistrictCode": "RI02",
+          "perfLocation": "University of Rhode Island",
+          "perfStateCode": "RI",
+          "perfZipCode": "028811974",
+          "pi": "REDACTED",
+          "piFirstName": "REDACTED",
+          "piId": "REDACTED",
+          "piLastName": "REDACTED",
+          "poName": "REDACTED",
+          "primaryProgram": [
+            "01002627DB NSF RESEARCH & RELATED ACTIVIT"
+          ],
+          "progEleCode": "321Y00",
+          "program": "INTERDISCIPLINARY PROPOSALS, GRADUATE FELLOWSHIPS, EXP PROG TO STIM COMP RES, GRADUATE INVOLVEMENT, SCIENCE, MATH, ENG & TECH EDUCATION",
+          "progRefCode": "4444, 7172, 9150, 9179, SMET",
+          "publicAccessMandate": "1",
+          "startDate": "03/15/2027",
+          "title": "EPSCoR Research Fellowship Program (EGFP): Enhancing Research Excellence in the Ocean State at the University of Rhode Island",
+          "transType": "Standard Grant",
+          "ueiNumber": "CJDNG9D14MW7"
+        }
+      ],
+      "metadata": {
+        "offset": 0,
+        "rpp": 1,
+        "totalCount": 22
+      }
+    }
+  }
+}

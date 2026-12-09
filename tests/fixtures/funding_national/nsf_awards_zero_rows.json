@@ -1,0 +1,26 @@
+{
+  "fixture": "nsf_awards_zero_rows",
+  "source": "nsf_awards",
+  "capture_date": "2026-12-09",
+  "fiscal_year": 2026,
+  "row_count": 0,
+  "request": {
+    "keyword": "\"micro-plastic\"",
+    "dateStart": "10/01/2025",
+    "dateEnd": "09/30/2026",
+    "offset": 0,
+    "rpp": 1,
+    "printFields": "id,title,abstractText,piFirstName,piLastName,pdPIName,awardeeName,awardeeStateCode,perfStateCode,startDate,expDate,estimatedTotalAmt,fundsObligatedAmt,agency,fundProgramName,date"
+  },
+  "response": {
+    "response": {
+      "award": [],
+      "metadata": {
+        "offset": 0,
+        "rpp": 1,
+        "suggestion": "metro plastic",
+        "totalCount": 0
+      }
+    }
+  }
+}

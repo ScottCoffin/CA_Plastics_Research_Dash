@@ -1,0 +1,164 @@
+{
+  "fixture": "nih_reporter_few_rows",
+  "source": "nih_reporter",
+  "capture_date": "2026-12-09",
+  "fiscal_year": 2018,
+  "row_count": 1,
+  "request": {
+    "criteria": {
+      "fiscal_years": [
+        2018
+      ],
+      "advanced_text_search": {
+        "operator": "advanced",
+        "search_field": "projecttitle,abstracttext,terms",
+        "search_text": "\"microplastic\" OR \"microplastics\" OR \"nanoplastic\" OR \"nanoplastics\" OR \"micro-plastic\" OR \"micro-plastics\" OR \"nano-plastic\" OR \"nano-plastics\" OR \"micro-sized plastic\" OR \"micro-sized plastics\" OR \"microsized plastics\" OR \"plastic pollution\" OR \"plastic pollutions\" OR \"plastic debris\" OR \"plastic litter\" OR \"plastic litters\" OR \"marine debris\" OR \"marine litter\" OR \"marine litters\" OR \"plastic particles\" OR \"plastic fragments\" OR \"plastic ingestion\" OR \"plastic ingestions\" OR \"resin pellet\" OR \"resin pellets\" OR \"plastic pellet\" OR \"plastic pellets\" OR \"macroplastic\" OR \"macroplastics\" OR \"mesoplastic\" OR \"mesoplastics\" OR \"plastics pollution\" OR \"plastics pollutions\" OR \"plastic pollutants\" OR \"plastic trash\" OR \"plastic trashs\" OR \"anthropogenic litter\" OR \"anthropogenic litters\" OR \"anthropogenic debris\" OR \"anthropogenic microparticles\" OR \"anthropogenic microparticle\" OR \"ingested plastic\" OR \"ingested plastics\" OR \"eat plastic\" OR \"eat plastics\" OR \"consuming plastic\""
+      }
+    },
+    "offset": 0,
+    "limit": 1,
+    "sort_field": "appl_id",
+    "sort_order": "asc"
+  },
+  "response": {
+    "meta": {
+      "search_id": "5pi5n1qiGky6FmXD_rtPjA",
+      "total": 5,
+      "offset": 0,
+      "limit": 1,
+      "sort_field": "appl_id",
+      "sort_order": "asc",
+      "sorted_by_relevance": true,
+      "properties": {
+        "URL": "https:/reporter.nih.gov/search/5pi5n1qiGky6FmXD_rtPjA/projects"
+      }
+    },
+    "results": [
+      {
+        "appl_id": 9449922,
+        "subproject_id": null,
+        "fiscal_year": 2018,
+        "project_num": "1P01ES028942-01",
+        "project_serial_num": "ES028942",
+        "organization": {
+          "org_name": "UNIVERSITY OF SOUTH CAROLINA AT COLUMBIA",
+          "city": null,
+          "country": null,
+          "org_city": "COLUMBIA",
+          "org_country": "UNITED STATES",
+          "org_state": "SC",
+          "org_state_name": null,
+          "dept_type": "PUBLIC HEALTH & PREV MEDICINE",
+          "fips_country_code": null,
+          "org_duns": [
+            "041387846"
+          ],
+          "org_ueis": [
+            "J22LNTMEDP73"
+          ],
+          "primary_duns": "041387846",
+          "primary_uei": "J22LNTMEDP73",
+          "org_fips": "US",
+          "org_ipf_code": "1524302",
+          "org_zipcode": "292080001",
+          "external_org_id": 1524302
+        },
+        "award_type": "1",
+        "activity_code": "P01",
+        "award_amount": 1148013,
+        "is_active": false,
+        "project_num_split": {
+          "appl_type_code": "1",
+          "activity_code": "P01",
+          "ic_code": "ES",
+          "serial_num": "028942",
+          "support_year": "01",
+          "full_support_year": "01",
+          "suffix_code": ""
+        },
+        "principal_investigators": [
+          {
+            "profile_id": 0,
+            "first_name": "REDACTED",
+            "middle_name": "REDACTED",
+            "last_name": "REDACTED",
+            "is_contact_pi": true,
+            "full_name": "REDACTED",
+            "title": ""
+          }
+        ],
+        "contact_pi_name": "REDACTED",
+        "program_officers": [
+          {
+            "first_name": "REDACTED",
+            "middle_name": "REDACTED",
+            "last_name": "REDACTED",
+            "full_name": "REDACTED"
+          }
+        ],
+        "agency_ic_admin": {
+          "code": "ES",
+          "abbreviation": "NIEHS",
+          "name": "National Institute of Environmental Health Sciences",
+          "admin_org_id": "12500022",
+          "admin_funding_url": ""
+        },
+        "agency_ic_fundings": [
+          {
+            "fy": 2018,
+            "code": "ES",
+            "name": "National Institute of Environmental Health Sciences",
+            "abbreviation": "NIEHS",
+            "total_cost": 1148013.0,
+            "direct_cost_ic": 864765.0,
+            "indirect_cost_ic": 283248.0
+          }
+        ],
+        "cong_dist": "SC-06",
+        "spending_categories": null,
+        "project_start_date": "2018-09-30T00:00:00",
+        "project_end_date": "2023-06-30T00:00:00",
+        "organization_type": {
+          "name": "SCHOOLS OF PUBLIC HEALTH",
+          "code": "10",
+          "is_other": false
+        },
+        "geo_lat_lon": {
+          "lon": -81.028249,
+          "lat": 33.999623
+        },
+        "opportunity_number": "RFA-ES-16-009",
+        "full_study_section": {
+          "srg_code": "ZES1",
+          "srg_flex": null,
+          "sra_designator_code": "LKB",
+          "sra_flex_code": "K",
+          "group_code": "P",
+          "name": "Special Emphasis Panel[ZES1 LKB-K (P)]"
+        },
+        "award_notice_date": "2018-09-20T00:00:00",
+        "is_new": false,
+        "mechanism_code_dc": "RP",
+        "core_project_num": "P01ES028942",
+        "terms": "<Acidity><Adverse effects><Affect><Anabaena flos-aquae><Anabaena toxin><Antibiotic Resistance><Bacteria><Bacterial Infections><Blue-Green Algae><Blue-Green Bacteria><Cause of Death><Chemicals><Chemistry><Climate><Collaborations><Communities><Consumption><Cyanobacterium><Cyanophyceae><Cyanophyta><Cylindrospermopsis><Development><Disease><Disorder><Ecologic Systems><Ecological Systems><Ecosystem><Exposure to><Fresh Water><Freshwater><Generalized Growth><Goals><Growth><Health><Human><Hydrogen Oxide><Individual><Infectious Agent><Inflammation><Institution><Investigation><Kinetics><Knowledge><Lead><Marines><Maryland><Meteorological Climate><Microbe><Microbial Biofilms><Microcystis aeruginosa><Minority><Modeling><Modern Man><N element><N2 element><NAFLD><Nitrogen><Nutrient><Oceans><Organ><P element><Pathogenicity><Pb element><Phosphorous><Phosphorus><Play><Population><Preventative strategy><Prevention strategy><Preventive strategy><Process><Production><Public Health><Public Health Schools><R-Series Research Projects><R01 Mechanism><R01 Program><Radioactive Isotopes><Radioisotopes><Radionuclides><Recreation><Research><Research Grants><Research Project Grants><Research Projects><Resistance to antibiotics><Resistant to antibiotics><Risk><Role><Safety><Saline><Saline Solution><Sanitation><Sea-Food><Seafood><Shellfish><South Carolina><Surface><Temperature><Tissue Growth><Toxicology><Toxin><Translating><Treatment Side Effects><Universities><Urbanization><V parahaemolyticus><V vulnificus><V. parahaemolyticus><V. vulnificus><Vibrio><Vibrio Infections><Vibrio parahaemolyticus><Vibrio parahemolyticus><Vibrio vulnificus><Virulence><Virulent><Water><Wound Infection><Writing><antibiotic drug resistance><antibiotic resistant><bacterial disease><biofilm><blue-green algae toxin><brown tide><climate change><climatic><college><collegiate><computer based prediction><conference><convention><cyanobacteria toxin><cyanobacterial toxin><design><designing><developmental><drinking water><environmental justice><experiment><experimental research><experimental study><exposed human population><field based data><field learning><field study><field test><future climate scenario><global climate change><harmful algal blooms><hazard><health assessment><heavy metal Pb><heavy metal lead><human exposure><infectious organism><innovate><innovation><innovative><lab assignment><lab experiment><laboratory activity><laboratory assignment><laboratory exercise><laboratory experiment><microbial><non-alcohol fatty liver disease><non-alcoholic><non-alcoholic fatty liver disease><non-alcoholic liver disease><nonalcoholic><nonalcoholic fatty liver disease><novel><ontogeny><oxidation><prediction model><predictive modeling><prognostic model><quorum sensing><risk prediction model><sea level rise><side effect><social role><stressor><summit><symposia><symposium><therapy adverse effect><tool><treatment adverse effect><vibriosis>",
+        "pref_terms": "Acidity;Adverse effects;Affect;Anabaena flos-aquae;Antibiotic Resistance;Bacteria;Bacterial Infections;Cause of Death;Chemicals;Chemistry;Climate;Collaborations;Communities;Consumption;Cyanobacterium;Cylindrospermopsis;Development;Disease;Ecosystem;Exposure to;Fresh Water;Goals;Growth;Health;Human;Individual;Infectious Agent;Inflammation;Institution;Investigation;Kinetics;Knowledge;Lead;Marines;Maryland;Microbe;Microbial Biofilms;Microcystis aeruginosa;Minority;Modeling;Nitrogen;Nutrient;Oceans;Organ;Pathogenicity;Phosphorus;Play;Population;Prevention strategy;Process;Production;Public Health;Public Health Schools;Radioisotopes;Recreation;Research;Research Project Grants;Risk;Role;Safety;Saline;Sanitation;Seafood;Shellfish;South Carolina;Surface;Temperature;Toxicology;Toxin;Translating;Universities;Urbanization;Vibrio;Vibrio Infections;Vibrio parahaemolyticus;Vibrio vulnificus;Virulence;Virulent;Water;Wound Infection;Writing;climate change;college;cyanobacterial toxin;design;drinking water;environmental justice;experimental study;exposed human population;field study;future climate scenario;harmful algal blooms;hazard;health assessment;innovation;laboratory experiment;microbial;non-alcoholic;non-alcoholic fatty liver disease;novel;oxidation;predictive modeling;quorum sensing;sea level rise;stressor;symposium;tool",
+        "abstract_text": "PROJECT SUMMARY\nThe overall goal of the Center for the Assessment and Prediction of the Interactions of Climate Change on\nOceans and Human Health (CAPICCOHH or the Center) is to “Enhance our knowledge of the role climate\nchange may play in affecting Vibrio bacterial infections and Cyanobacterial toxin production to develop tools\nthat will inform the public of the associated risks and reduce hazards to risk adverse populations that may be\nadversely affected”. The effects of climate change including both the individual and interactive effects of\nincreased temperature, altered salinity, and reduced pH (increasing acidity) on Vibrio bacteria (V. vulnificus\nand V. parahaemolyticus) and Cyanobacteria will be assessed to determine if there are increased in biofilm\nformation virulence and antibiotic resistance in Vibrio bacteria and increased growth, bloom dynamics and\ntoxin production in Cyanaobacteria that may affect human health and seafood safety in molluscan shellfish.\nThis will involve a combination of multi-factorial lab experiments and field studies to identify climate change-\nrelated mechanisms that may increase the virulence and antibiotic resistance of Vibrio bacteria, V. vulnificus\nand V. parahaemolyticus and bloom dynamics and toxin production of Microcyctin aeruginosa,\nCylindrospermopsis raciborkskii and Anabaena flos-aquae. Specifc focus on how salinity alternations may\naffect Cyanobacterial toxins will be a major focus of these experiments. Chemical studies will focus on\ndetermining the role of climate change in moderating microbial quorum sensing and harmful algal bloom toxin\nproduction in cultures and natural waters and in development of comprehensive multifactorial models of\nclimate change driven alterations in surface water composition on the kinetics and by-products of harmful algal\nbloom toxin oxidation in sunlit waters and on sediment surfaces. Also sediment cores from lake bottoms will be\nanalyzed for relic levels of Cyanobacterial toxins and will be dated using radio-isotope to and compared to\nhistorical changes in climate. Toxicological investigation of novel biogeochemical transport and transformation\nof these important infectious agents, Cyanobacterial toxins and microplastics, alone and in mixtures will also\nbe studied, along with potential exposure mechanisms and resulting toxicology in mammalian models and in\nmolluscan shellfish. The interactive effects of both individual and mixture exposures to highly virulent and\nantibiotic resistant Vibrio bacteria, highly toxic Cyanobacterial toxins and microplastics in water and seafood\n(molluscan shellfish) will be investigated for adverse effects on organs, inflammation and disease using\nmammalian models to indicate effects of climate change on human health. These projects will be managed by\nan Administrative Core (Director and Deputy Director) who will operate the Center on a daily basis and oversee\nthe collaboration and integration of the projects and a Community Engagement Core which will translate\ntechnical findings into informational products and forecast that alert the public and better protect public health.",
+        "project_title": "Interactions of Climate Change on Oceans and Human Health: Assessment of Effects on Ocean Health Related Illness and Disease and Development of Prevention Strategies to Better Protect Public Health",
+        "phr_text": "PROJECT NARRATIVE\nThe proposed project would create an Ocean and Human Health Research Center at the Arnold School of\nPublic Health at the University of South Carolina which would focus on 4 highly collaborative and integrated\nresearch projects (Vibrio Bacteria, Cyanobacteria, Chemistry and Toxicology) which will conduct research that\ngreatly enhance our knowledge of the climate change effects on two major ocean health issues – Vibrio\nbacterial infections (leading cause of death from seafood consumption) and Cyanobacteria toxin (most\nfrequently detected HAB toxin in US waters) exposure, primarily in brackish and freshwater, an ecological\necotone that may be most affected by sea level rise in coastal ecosystems. A multi-factorial design will\nexamine how changes in temperature, salinity, and pH associated with climate change and gradient of nitrogen\nand phosphorous, approximating eutrophic conditions will affect changes in virulence and antibiotic resistance\nin Vibrio bacteria (V. vulnificus and V. parahaemolyticus) and increased growth, bloom and toxin production in\nselect Cyanobacteria (Microcyctin aeruginosa, Cylindrospermopsis raciborkii and Anaebaena flor-aquae). The\nChemistry Project will further evaluate the role of climate change in moderating microbial quorum sensing and\nharmful algal bloom toxin production as well as increasing the potential for alterations of the kinetics and by-\nproducts of harmful algal bloom toxin oxidation products while the Toxicology Project will assess the individual\nand cumulative effects of highly virulent Vibrio bacteria, Microcyctin toxins and microplastics (a Contaminant of\nEmerging Concern) on mammalian exposure models, assessing effects on critical organs, inflammation and\ndisease (non-alcoholic liver disease) providing critical information for the Community Engagement Core to use\nin its forecasts/alerts and participatory research with minority and Environmental Justice communities and with\nthe Administrative Core to help better integrate and coordinate research across the Center.",
+        "spending_categories_desc": null,
+        "agency_code": "NIH",
+        "covid_response": null,
+        "arra_funded": "N",
+        "budget_start": "2018-09-30T00:00:00",
+        "budget_end": "2019-06-30T00:00:00",
+        "cfda_code": "93.113",
+        "funding_mechanism": "Non-SBIR/STTR",
+        "direct_cost_amt": 864765,
+        "indirect_cost_amt": 283248,
+        "project_detail_url": "https://reporter.nih.gov/project-details/9449922",
+        "date_added": "2018-10-02T14:06:41",
+        "multiyear_award_flag": "N"
+      }
+    ]
+  }
+}
