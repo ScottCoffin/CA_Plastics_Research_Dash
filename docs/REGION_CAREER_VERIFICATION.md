@@ -68,3 +68,14 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
 - Live, after Pages run 48030875847 (`#early=1` at 1440 and 390 px): the Philippines shows 186 of 267, Egypt
   182 of 398, Ireland 95 of 315, Romania 81 of 290, Finland 113 of 387 and Argentina 87 of 303. Every count
   matches, with no errors and no horizontal overflow.
+
+## Batch 3 (2026-12-09)
+
+- Fetch: 2,361 credits for Czechia, Vietnam, South Africa, Singapore, Denmark and Hong Kong (the free
+  `/rate-limit` showed 10,000 credits left on each key before the run).
+- Rebuild: `build_region_batch.py --jobs 3` (the new parallel mode) finished all six regions in 255 s, exit 0.
+  24 timestamp-only files were reverted. Author membership is unchanged: 2,541 profiles, all with a first
+  year, 906 early-career (Czechia 127 of 417, Vietnam 224 of 404, South Africa 149 of 423, Singapore 133 of
+  403, Denmark 140 of 481, Hong Kong 133 of 413).
+- R2: a plan of 2,545 PUTs was applied as 2,545 PUTs, and the replay plan shows 0. The five tracked
+  `index.json` files are in the commit (Denmark's is R2-only).
