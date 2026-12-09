@@ -156,3 +156,25 @@ again). Dispatched 06:34 UTC; the job failed at 07:49 UTC after 74 min (4,443 s)
 Cause: in `delta` and `replay` modes the `@affected-aggregate-scopes@` marker expansion kept only the arguments
 before the marker, so `build_scope_overviews.py` lost its trailing `--out`. Fixed by keeping the arguments after the
 marker, with a regression test. The phases after `aggregate_views` did not run, so the full time is still unmeasured.
+
+## Fourth hosted delta dry run, with the raw-fields side table (2026-12-09)
+
+Run 48270810486, mode `delta`, commit `46a04b568`, same CURRENT revision (157 regions). Dispatched 09:26 UTC;
+failed at 11:00 UTC after 92 min (5,515 s) in the `checks` phase. Every build phase passed.
+
+| Phase | Seconds | Note |
+|---|---:|---|
+| restore_parent + partition_before + restore + partition | 747 | each partition now also writes `work_raw_fields.parquet` |
+| affected + countries + california_page | 25 | |
+| regions | 3,503 | `--jobs 4`, region export reads the side table |
+| scope_overviews + global_flow | 44 | |
+| aggregate_views | 592 | views, author records, network, overviews, budget check: all PASS |
+| graphs + works_graph + graph_exports | 555 | |
+| checks | 49 | **failed**: `build_region_pages.py --check` |
+| total | 5,515 | peak RSS 3.22 GB |
+
+Cause: the `countries` phase rebuilds `countries.json` with a new `generated_at`, and every `region.json` copies
+that value. The 157 rebuilt regions matched; the 51 regions the delta did not touch kept their committed copy, so
+the staleness check failed on the timestamp alone (reproduced locally by rebuilding `countries.json` and checking
+Seychelles). By design an unaffected region keeps its published copy, so the freshness check now passes when only
+`generated_at` differs and still fails on any other change. The parity and publish-plan phases did not run.

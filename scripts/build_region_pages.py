@@ -357,6 +357,20 @@ def main(argv: list[str] | None = None) -> int:
     return 0
 
 
+def same_except_generated_at(current: str, rendered: str) -> bool:
+    """True when two region.json texts differ only in ``generated_at``."""
+
+    try:
+        left, right = json.loads(current), json.loads(rendered)
+    except ValueError:
+        return False
+    if not isinstance(left, dict) or not isinstance(right, dict):
+        return False
+    left.pop("generated_at", None)
+    right.pop("generated_at", None)
+    return left == right
+
+
 def _check(regions: list[Region], countries: dict) -> int:
     failed = False
     available = (
@@ -389,11 +403,17 @@ def _check(regions: list[Region], countries: dict) -> int:
             f"({len(flagged)} items to confirm)"
         )
         if inputs is not None:
-            if out.read_text(encoding="utf-8") != _render(region, countries, inputs):
+            current = out.read_text(encoding="utf-8")
+            rendered = _render(region, countries, inputs)
+            if current == rendered:
+                print(f"PASS: {label}: freshness")
+            elif same_except_generated_at(current, rendered):
+                # A delta refresh rebuilds countries.json (new generated_at) but only the
+                # affected regions; an unaffected region keeps its published copy.
+                print(f"PASS: {label}: freshness (only generated_at differs)")
+            else:
                 print(f"FAIL: {label}: region.json is stale; rerun scripts/build_region_pages.py")
                 failed = True
-            else:
-                print(f"PASS: {label}: freshness")
     if inputs is None:
         print(f"SKIP: staleness; no partition or raw pages under {PARTITION} and {DEFAULT_RAW}")
     return 1 if failed else 0

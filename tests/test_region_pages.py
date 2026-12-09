@@ -664,3 +664,13 @@ def series_block_of(entry: dict[str, Any]) -> list[dict[str, Any]]:
         {"year": row["year"], "count": row["count"], "partial": bool(row.get("partial", False))}
         for row in entry["works_by_year"]
     ]
+
+
+def test_freshness_tolerates_only_a_generated_at_difference() -> None:
+    script = _script()
+    base = {"schema_version": "region-v1", "generated_at": "2026-11-26T01:15:33Z", "slug": "x"}
+    newer = {**base, "generated_at": "2026-12-09T16:06:58Z"}
+    changed = {**newer, "slug": "y"}
+    assert script.same_except_generated_at(json.dumps(base), json.dumps(newer))
+    assert not script.same_except_generated_at(json.dumps(base), json.dumps(changed))
+    assert not script.same_except_generated_at("not json", json.dumps(base))
