@@ -18,6 +18,19 @@ Last updated: 2026-12-09.
 
 ## Do now
 
+### H86. Add the public-bucket R2 secrets to GitHub Actions (GLOBAL-CLOUD-REFRESH slice 3, 5 minutes)
+The cloud refresh can now build every region in GitHub Actions (first green run 2026-12-09, 1 h 48 m). To try a
+publish into a hidden test folder of the public data bucket (nothing on the live site changes), Actions needs the
+same four values your machine uses for `scripts/publish_region_r2.py`.
+1. Cloudflare dashboard > R2 > Manage API tokens > Create API token: permission **Object Read & Write**, limited
+   to the public data bucket only (not the private `plastiverse-global-private`). Copy the Access Key ID and
+   Secret Access Key.
+2. In a terminal in the repo, run each line and paste the value when asked (nothing is echoed):
+   `gh secret set R2_ACCOUNT_ID`, `gh secret set R2_ACCESS_KEY_ID`, `gh secret set R2_SECRET_ACCESS_KEY`,
+   `gh secret set R2_BUCKET` (the public bucket's name).
+3. Tell the agent "H86 done". It then runs the first shadow trial (plan only first; the upload waits for the
+   measured write count, which it reports to you).
+
 ### H78 is done (2026-12-08): research updates are open to everyone (Worker f338e42f, site entry points on); test send, data notice, webhook and Buttondown switchover all finished.
 
 ### H85 is done (2026-12-08): no Buttondown readers; `weekly_digest.yml` is manual-only. Optional: delete the Buttondown list and the `BUTTONDOWN_API_KEY` secret.
