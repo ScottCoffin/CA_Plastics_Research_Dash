@@ -1,0 +1,126 @@
+name: Global refresh Pages PR
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Shadow run ID containing the Pages candidate artifact"
+        required: true
+        type: string
+      release_id:
+        description: "Release ID expected in the candidate metadata"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: global-publish
+  cancel-in-progress: false
+
+jobs:
+  pages-pr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download Pages candidate from shadow run
+        uses: actions/download-artifact@v4
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+        with:
+          name: global-pages-candidate-${{ env.RUN_ID }}
+          run-id: ${{ env.RUN_ID }}
+          github-token: ${{ github.token }}
+          path: candidate
+
+      - name: Read and validate candidate identity
+        id: candidate
+        env:
+          RELEASE_ID: ${{ inputs.release_id }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          meta = json.loads(Path("candidate/release_meta.json").read_text(encoding="utf-8"))
+          if meta.get("schema") != "global-pages-candidate.v1":
+              raise SystemExit("unsupported candidate metadata schema")
+          if str(meta.get("release_id")) != os.environ["RELEASE_ID"]:
+              raise SystemExit("release_id input does not match candidate metadata")
+          if str(meta.get("run_id")) != os.environ["RUN_ID"]:
+              raise SystemExit("run_id input does not match candidate metadata")
+          if not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", os.environ["RELEASE_ID"]):
+              raise SystemExit("release_id contains unsupported branch characters")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"base_sha={meta['base_sha']}\n")
+              output.write(f"branch=global-refresh/pages-{os.environ['RELEASE_ID']}\n")
+          PY
+
+      - name: Fetch current main and existing candidate branch
+        env:
+          BRANCH: ${{ steps.candidate.outputs.branch }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git fetch origin "+refs/heads/${BRANCH}:refs/heads/${BRANCH}" || true
+          # --force-with-lease compares against the remote-tracking ref, so record it too.
+          git fetch origin "+refs/heads/${BRANCH}:refs/remotes/origin/${BRANCH}" || true
+
+      - name: Prepare bot branch
+        env:
+          BASE_SHA: ${{ steps.candidate.outputs.base_sha }}
+          BRANCH: ${{ steps.candidate.outputs.branch }}
+        run: |
+          set -euo pipefail
+          python scripts/global_pages_handoff.py \
+            --candidate candidate \
+            --repo . \
+            --expected-base "$BASE_SHA" \
+            --branch "$BRANCH"
+
+      - name: Push branch and create or update pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.candidate.outputs.branch }}
+          RELEASE_ID: ${{ inputs.release_id }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet origin/main...HEAD; then
+            pr=$(gh pr list --state open --head "$BRANCH" --base main --json number --jq '.[0].number')
+            if [[ -n "$pr" ]]; then
+              gh pr close "$pr" --comment "The candidate payload now matches main; closing this unchanged Pages handoff."
+            fi
+            echo "Candidate equals current main; no pull request changes."
+            exit 0
+          fi
+          git push --force-with-lease origin "HEAD:refs/heads/${BRANCH}"
+          title="Global refresh Pages data: ${RELEASE_ID}"
+          # Quoted heredoc: the Markdown backticks must not run as shell commands.
+          body_template=$(cat <<'EOF'
+          This pull request contains the Pages-tier data candidate for release `RELEASE_ID_PLACEHOLDER`.
+
+          Review the generated data and release metadata before merging. Merging this pull request by a human triggers the existing Pages workflow through its `push` on `main`.
+
+          The workflow push uses `GITHUB_TOKEN`; a push made with that token does not trigger downstream workflows, and checks do not run on this pull request automatically. The reviewed pull request merge does trigger Pages.
+
+          Auto-merge is disabled. Do not merge until the candidate is reviewed.
+          EOF
+          )
+          body="${body_template//RELEASE_ID_PLACEHOLDER/$RELEASE_ID}"
+          pr=$(gh pr list --state open --head "$BRANCH" --base main --json number --jq '.[0].number')
+          if [[ -n "$pr" ]]; then
+            gh pr edit "$pr" --title "$title" --body "$body"
+            echo "Updated pull request #$pr"
+          else
+            gh pr create --base main --head "$BRANCH" --title "$title" --body "$body"
+          fi

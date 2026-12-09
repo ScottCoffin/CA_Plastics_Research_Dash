@@ -52,6 +52,12 @@ from atlas.publish.region_retire import (  # noqa: E402
     apply_retirement,
     prepare_retirement,
 )
+from atlas.publish.shadow import (  # noqa: E402
+    LeaseConflict,
+    ShadowPublisher,
+    validate_namespace,
+)
+from atlas.publish.shadow import Scope as ShadowScope  # noqa: E402
 from atlas.regions.atlas import REGISTRY_RELPATH, atlas_regions  # noqa: E402
 from atlas.regions.hosting import PILOTS  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
@@ -227,6 +233,127 @@ def _validate_evidence_snapshot(folder: Path, manifest, slug: str) -> None:
         raise PublishError(f"Unexpected evidence file for {slug}: {min(extra)}.")
 
 
+def _publish_shadow(args) -> int:
+    """Build validated candidate manifests and dispatch the isolated shadow publisher."""
+    validate_namespace(args.shadow_namespace)
+    if args.apply and not args.allow_shadow_apply:
+        raise PublishError("Shadow --apply requires --allow-shadow-apply.")
+    if not (args.remote or args.apply):
+        raise PublishError("Shadow publishing requires --remote or --apply.")
+    if (
+        args.run_id is None
+        or args.run_attempt is None
+        or not args.revision_id
+        or not args.input_digest
+    ):
+        raise PublishError(
+            "Shadow publishing requires run ID, attempt, revision ID and input digest."
+        )
+    root = args.root.resolve()
+    exported = {region.slug: region for region in atlas_regions(root)}
+    slugs = (
+        [slug for slug, region in exported.items() if region.hosting_tier == "r2"]
+        if args.all
+        else list(dict.fromkeys(args.region or []))
+    )
+    aggregate_slugs = (
+        sorted(AGGREGATE_SCOPES)
+        if args.aggregate_all
+        else list(dict.fromkeys(args.aggregate or []))
+    )
+    if invalid := sorted(set(aggregate_slugs) - AGGREGATE_SCOPES):
+        raise PublishError(f"Unknown aggregate scope(s): {', '.join(invalid)}.")
+    if not slugs and not aggregate_slugs:
+        raise PublishError("No shadow scopes selected.")
+    registry = load_registry(root / REGISTRY_RELPATH)
+    scopes = []
+    for slug in slugs:
+        region = exported.get(slug)
+        if region is None or region.hosting_tier != "r2":
+            raise PublishError(f"{slug} is not an exported R2 region.")
+        data_dir = registry.get(slug).site_data_dir
+        if data_dir is None:
+            raise PublishError(f"No export directory for {slug}.")
+        folder = root / data_dir
+        _check_scope_views(folder, slug)
+        manifest = build_manifest(folder, slug)
+        _validate_evidence_snapshot(folder, manifest, slug)
+        if problems := validate_structure(folder):
+            raise PublishError(f"Invalid export for {slug}: {problems[0]}")
+        scopes.append(ShadowScope(slug, folder, manifest))
+    if aggregate_slugs:
+        if args.aggregate_root is None:
+            raise PublishError("--aggregate-root is required with --aggregate-all.")
+        aggregate_root = args.aggregate_root.resolve()
+        shared = aggregate_root / "shared"
+        scopes.append(ShadowScope("shared", shared, build_aggregate_shared_manifest(shared), True))
+        for slug in aggregate_slugs:
+            folder = aggregate_root / slug
+            scopes.append(ShadowScope(slug, folder, build_aggregate_manifest(folder, slug), True))
+    client = R2Client(load_credentials(root / ".env"), "")
+    publisher = ShadowPublisher(
+        client,
+        args.shadow_namespace,
+        scopes,
+        run_id=args.run_id,
+        run_attempt=args.run_attempt,
+        revision_id=args.revision_id,
+        input_digest=args.input_digest,
+        baseline=args.shadow_baseline,
+        max_writes=args.max_writes,
+    )
+    try:
+        result = publisher.run(apply=args.apply)
+    except Exception as exc:
+        result = publisher._report("failed")
+        result["error"] = str(exc)
+        if args.report_json:
+            args.report_json.parent.mkdir(parents=True, exist_ok=True)
+            args.report_json.write_text(
+                json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            )
+            args._shadow_report_written = True
+        raise
+    if args.report_json:
+        args.report_json.parent.mkdir(parents=True, exist_ok=True)
+        args.report_json.write_text(
+            json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+        )
+    print(
+        f"Shadow {result['status']}: {result['puts']['objects']} object PUTs, "
+        f"{result['puts']['manifests']} manifest PUTs."
+    )
+    return 3 if result["status"] == "quota_stop" else 0
+
+
+def _write_shadow_error_report(args, error: str) -> None:
+    if (
+        args.shadow_namespace is None
+        or args.report_json is None
+        or getattr(args, "_shadow_report_written", False)
+    ):
+        return
+    value = {
+        "schema": "global-shadow-plan.v1",
+        "namespace": args.shadow_namespace,
+        "release_id": None,
+        "idempotency_key": None,
+        "baseline": bool(args.shadow_baseline),
+        "status": "failed",
+        "puts": {"objects": 0, "manifests": 0, "release_index": 0, "ledger": 0, "head": 0},
+        "class_a_attempts": 0,
+        "class_b_reads": 0,
+        "upload_bytes": 0,
+        "live_keys_touched": 0,
+        "error": error,
+    }
+    args.report_json.parent.mkdir(parents=True, exist_ok=True)
+    args.report_json.write_text(
+        json.dumps(value, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+    )
+    args._shadow_report_written = True
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     selection = parser.add_mutually_exclusive_group()
@@ -260,6 +387,15 @@ def main(argv: list[str] | None = None) -> int:
         help="GET public manifests into this directory, then use them as the dry-run baseline",
     )
     parser.add_argument("--report-json", type=Path, help="write the per-slug PUT plan as JSON")
+    parser.add_argument("--shadow-namespace", help="publish to an isolated global shadow namespace")
+    parser.add_argument(
+        "--shadow-baseline", action="store_true", help="upload every baseline object"
+    )
+    parser.add_argument("--allow-shadow-apply", action="store_true", help="authorize shadow writes")
+    parser.add_argument("--run-id")
+    parser.add_argument("--run-attempt", type=int)
+    parser.add_argument("--revision-id")
+    parser.add_argument("--input-digest")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--counter", type=Path, help="default: data/interim/r2_writes.json")
     parser.add_argument("--ceiling", type=int, default=DEFAULT_CEILING)
@@ -271,12 +407,19 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--full-rewrite", action="store_true", help="republish all current objects")
     args = parser.parse_args(argv)
+    if args.shadow_namespace is not None:
+        try:
+            validate_namespace(args.shadow_namespace)
+        except PublishError as exc:
+            print(f"Publish stopped: {exc}", file=sys.stderr)
+            return 1
     if not (args.region or args.all or args.aggregate or args.aggregate_all):
         parser.error("select --region/--all and/or --aggregate/--aggregate-all")
     if (args.aggregate or args.aggregate_all) and args.aggregate_root is None:
         parser.error("--aggregate-root is required with aggregate selection")
     if args.apply and (args.aggregate or args.aggregate_all) and not args.allow_aggregate_apply:
-        parser.error("aggregate --apply requires --allow-aggregate-apply (Slice 6 gate)")
+        if args.shadow_namespace is None:
+            parser.error("aggregate --apply requires --allow-aggregate-apply (Slice 6 gate)")
     if args.retire_older_than is not None and not (args.apply or args.remote):
         parser.error("--retire-older-than requires --apply or --remote.")
     if args.capture_previous_manifests and (args.apply or args.remote or args.previous_manifests):
@@ -294,6 +437,8 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     try:
+        if args.shadow_namespace is not None:
+            return _publish_shadow(args)
         root = args.root.resolve()
         counter = args.counter if args.counter is not None else root / "data/interim/r2_writes.json"
         exported = {region.slug: region for region in atlas_regions(root)}
@@ -515,7 +660,7 @@ def main(argv: list[str] | None = None) -> int:
             workers=args.workers,
             after_publish=retire if args.retire_older_than is not None else None,
         )
-        if args.report_json:
+        if args.report_json and args.shadow_namespace is None:
             args.report_json.parent.mkdir(parents=True, exist_ok=True)
             report_data = {
                 "complete": True,
@@ -531,8 +676,13 @@ def main(argv: list[str] | None = None) -> int:
             args.report_json.write_text(
                 json.dumps(report_data, indent=2, sort_keys=True) + "\n", encoding="utf-8"
             )
+    except LeaseConflict as exc:
+        _write_shadow_error_report(args, str(exc))
+        print(f"Publish stopped: {exc}", file=sys.stderr)
+        return 4
     except (PublishError, ValueError) as exc:
-        if args.report_json:
+        _write_shadow_error_report(args, str(exc))
+        if args.report_json and args.shadow_namespace is None:
             args.report_json.parent.mkdir(parents=True, exist_ok=True)
             args.report_json.write_text(
                 json.dumps(
@@ -552,6 +702,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{prefix}{exc}", file=sys.stderr)
         return 1
     except OSError:
+        _write_shadow_error_report(args, "could not read or update publish data")
         print("Publish stopped: could not read or update publish data.", file=sys.stderr)
         return 1
     action = "Published" if args.apply else "Dry run"

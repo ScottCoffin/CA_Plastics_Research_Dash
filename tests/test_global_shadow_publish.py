@@ -1,0 +1,245 @@
+from __future__ import annotations
+
+import json
+import subprocess
+from pathlib import Path
+from typing import Any
+
+import pytest
+import yaml
+
+from scripts import global_shadow_publish as shadow
+
+
+def _write(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+
+
+def test_input_digest_is_stable_and_order_independent(tmp_path: Path) -> None:
+    paths = tmp_path / "site-data"
+    aggregates = tmp_path / "aggregate"
+    _write(paths / "global" / "regions.json", b"registry")
+    _write(paths / "kenya" / "manifest.json", b"region")
+    _write(aggregates / "world" / "manifest.json", b"aggregate")
+    first = shadow.input_digest(paths, aggregates)
+    assert first == shadow.input_digest(paths, aggregates)
+    moved_paths = tmp_path / "other" / "site-data"
+    moved_aggregates = tmp_path / "other" / "aggregate"
+    for source in sorted(paths.rglob("*")):
+        if source.is_file():
+            _write(moved_paths / source.relative_to(paths), source.read_bytes())
+    for source in sorted(aggregates.rglob("*"), reverse=True):
+        if source.is_file():
+            _write(moved_aggregates / source.relative_to(aggregates), source.read_bytes())
+    assert first == shadow.input_digest(moved_paths, moved_aggregates)
+
+
+def test_pack_pages_uses_registry_and_tracked_global_allowlist(tmp_path: Path) -> None:
+    candidate = tmp_path / "candidate"
+    data = candidate / "site" / "data"
+    _write(
+        data / "global" / "regions.json",
+        json.dumps(
+            [
+                {"slug": "kenya", "kind": "country", "hostingTier": "pages"},
+                {"slug": "costa-rica", "kind": "country", "hostingTier": "r2"},
+                {"slug": "california", "kind": "country", "hostingTier": "pages"},
+                {"slug": "world", "kind": "scope", "hostingTier": "pages"},
+            ]
+        ).encode(),
+    )
+    _write(data / "kenya" / "manifest.json", b"kenya")
+    _write(data / "costa-rica" / "manifest.json", b"r2")
+    _write(data / "california" / "manifest.json", b"california")
+    _write(
+        data / "global" / "regions.json",
+        json.dumps([{"slug": "kenya", "kind": "country", "hostingTier": "pages"}]).encode(),
+    )
+    _write(data / "global" / "new-generated.json", b"untracked")
+
+    repo = Path(__file__).parents[1]
+    tracked = shadow._tracked_global(repo)
+    _write(data / "global" / "new-generated.json", b"untracked")
+    with pytest.raises(ValueError, match="Untracked global"):
+        shadow.pack_pages(
+            candidate,
+            tmp_path / "artifact",
+            base_sha="abc",
+            run_id="1",
+            revision_id="rev",
+            input_digest_value="d" * 64,
+            namespace="trial-1-rev",
+            release_id="release",
+            repo_root=repo,
+        )
+    (data / "global" / "new-generated.json").unlink()
+    # The registry itself is tracked and the Pages-only region is included.
+    assert "site/data/global/regions.json" in tracked
+    artifact = tmp_path / "artifact"
+    shadow.pack_pages(
+        candidate,
+        artifact,
+        base_sha="abc",
+        run_id="1",
+        revision_id="rev",
+        input_digest_value="d" * 64,
+        namespace="trial-1-rev",
+        release_id="release",
+        repo_root=repo,
+    )
+    assert (artifact / "site/data/kenya/manifest.json").read_bytes() == b"kenya"
+    assert (artifact / "site/data/global/regions.json").is_file()
+    assert not (artifact / "site/data/costa-rica").exists()
+    assert not (artifact / "site/data/california").exists()
+    assert json.loads((artifact / "release_meta.json").read_text()) == {
+        "schema": "global-pages-candidate.v1",
+        "release_id": "release",
+        "namespace": "trial-1-rev",
+        "revision_id": "rev",
+        "input_digest": "d" * 64,
+        "base_sha": "abc",
+        "run_id": "1",
+    }
+
+
+def _fake_runner(calls: list[list[str]], status: str = "planned", code: int = 0):
+    def run(command: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[str]:
+        calls.append(command)
+        report = Path(command[command.index("--report-json") + 1])
+        report.write_text(
+            json.dumps(
+                {
+                    "status": status,
+                    "release_id": "release-1",
+                    "puts": {
+                        "objects": 2,
+                        "manifests": 1,
+                        "release_index": 1,
+                        "ledger": 1,
+                        "head": 1,
+                    },
+                    "class_a_attempts": 6,
+                    "class_b_reads": 4,
+                    "live_keys_touched": 0,
+                }
+            ),
+            encoding="utf-8",
+        )
+        return subprocess.CompletedProcess(command, code, "", "")
+
+    return run
+
+
+def test_publish_runs_remote_then_apply_with_same_idempotency_inputs(tmp_path: Path) -> None:
+    calls: list[list[str]] = []
+    report = tmp_path / "report.json"
+    summary = tmp_path / "summary.md"
+    result = shadow.publish(
+        namespace="trial-77-rev-abc",
+        run_id="77",
+        run_attempt="2",
+        revision_id="rev-abc",
+        digest="f" * 64,
+        apply=True,
+        baseline=True,
+        aggregate_root=tmp_path / "aggregates",
+        report_path=report,
+        summary_path=summary,
+        runner=_fake_runner(calls),
+    )
+    assert result == 0
+    assert len(calls) == 2
+    assert "--remote" in calls[0]
+    assert "--apply" not in calls[0]
+    assert "--apply" in calls[1] and "--allow-shadow-apply" in calls[1]
+    for option in ("--shadow-namespace", "--revision-id", "--input-digest", "--run-id"):
+        assert calls[0][calls[0].index(option) + 1] == calls[1][calls[1].index(option) + 1]
+    assert "--shadow-baseline" in calls[0] and "--shadow-baseline" in calls[1]
+    assert "Class A attempts: 6" in summary.read_text()
+    assert "Live keys touched: 0" in summary.read_text()
+
+
+def test_publish_skips_apply_and_propagates_quota_stop(tmp_path: Path) -> None:
+    calls: list[list[str]] = []
+    code = shadow.publish(
+        namespace="trial-77-rev-abc",
+        run_id="77",
+        run_attempt="3",
+        revision_id="rev-abc",
+        digest="f" * 64,
+        apply=True,
+        baseline=False,
+        aggregate_root=tmp_path,
+        report_path=tmp_path / "report.json",
+        summary_path=tmp_path / "summary.md",
+        runner=_fake_runner(calls, status="quota_stop", code=3),
+    )
+    assert code == 3
+    assert len(calls) == 1
+    assert "--remote" in calls[0]
+    assert "--apply" not in calls[0]
+
+
+def test_retried_attempt_reuses_namespace_and_idempotency_inputs(tmp_path: Path) -> None:
+    calls: list[list[str]] = []
+    for attempt in ("1", "2"):
+        code = shadow.publish(
+            namespace="trial-77-rev-abc",
+            run_id="77",
+            run_attempt=attempt,
+            revision_id="rev-abc",
+            digest="f" * 64,
+            apply=False,
+            baseline=False,
+            aggregate_root=tmp_path,
+            report_path=tmp_path / f"report-{attempt}.json",
+            summary_path=tmp_path / f"summary-{attempt}.md",
+            runner=_fake_runner(calls),
+        )
+        assert code == 0
+    assert len(calls) == 2
+    for option in ("--shadow-namespace", "--revision-id", "--input-digest", "--run-id"):
+        assert calls[0][calls[0].index(option) + 1] == calls[1][calls[1].index(option) + 1]
+    assert calls[0][calls[0].index("--run-attempt") + 1] == "1"
+    assert calls[1][calls[1].index("--run-attempt") + 1] == "2"
+
+
+def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
+    root = Path(__file__).parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/global_refresh_shadow.yml").read_text(),
+        Loader=yaml.BaseLoader,
+    )
+    assert set(workflow["on"]) == {"workflow_dispatch"}
+    assert set(workflow["on"]["workflow_dispatch"]["inputs"]) == {"mode", "apply", "baseline"}
+    assert workflow["permissions"] == {"contents": "read"}
+    assert workflow["concurrency"] == {"group": "global-refresh", "cancel-in-progress": "false"}
+    job = workflow["jobs"]["publish"]
+    assert job["concurrency"] == {"group": "global-publish", "cancel-in-progress": "false"}
+    publish_step = next(step for step in job["steps"] if step.get("id") == "shadow")
+    assert {key for key in publish_step["env"] if key.startswith("R2_")} == {
+        "R2_ACCOUNT_ID",
+        "R2_ACCESS_KEY_ID",
+        "R2_SECRET_ACCESS_KEY",
+        "R2_BUCKET",
+    }
+    for step in job["steps"]:
+        if step.get("id") != "shadow":
+            assert not any(key.startswith("R2_") for key in step.get("env", {}))
+    artifacts = [
+        step["with"]["name"]
+        for step in job["steps"]
+        if step.get("uses", "").startswith("actions/upload-artifact")
+    ]
+    assert "global-pages-candidate-${{ github.run_id }}" in artifacts
+    assert "global-refresh-shadow-${{ github.run_id }}" in artifacts
+
+    dryrun_path = root / ".github/workflows/global_refresh_dryrun.yml"
+    dryrun = yaml.load(dryrun_path.read_text(), Loader=yaml.BaseLoader)
+    assert set(dryrun["on"]) == {"workflow_dispatch"}
+    for step in dryrun["jobs"]["dryrun"]["steps"]:
+        command = step.get("run", "")
+        assert "--apply" not in command
+        if "publish" in step.get("name", "").lower():
+            assert not any(key.startswith("R2_") for key in step.get("env", {}))
