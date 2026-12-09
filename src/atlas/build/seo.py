@@ -61,6 +61,9 @@ AGGREGATE_VIEWS = (
     "about",
     "glossary",
 )
+COUNTRY_SITEMAP_VIEWS = ("index", "evidence", "authors", "institutions", "network")
+COUNTRY_AGGREGATE_EXTRA_VIEWS = ("institution", "search", "about", "glossary")
+COUNTRY_MODULES = ("monitoring", "funding", "policy", "resources")
 SAFE_ID = re.compile(r"[A-Za-z0-9_-]+")
 TOPIC_LABEL = re.compile(r'^\s*([A-Za-z0-9_]+):\s*\{\s*label:\s*"([^"]+)"', re.MULTILINE)
 HTTPS_URL = re.compile(r"https://[^\s<>\"]+")
@@ -498,16 +501,37 @@ def _lastmod(build_meta: dict[str, Any]) -> str | None:
 
 
 def _built_aggregate_paths(site_dir: Path) -> list[str]:
-    """Absolute URL paths for activated aggregate pages present in the assembled site."""
+    """Absolute URL paths for built aggregate and country scope pages."""
     registry = _read_json(site_dir / "data" / "global" / "regions.json")
     paths: list[str] = []
     for row in registry.get("regions") or []:
-        if not isinstance(row, dict) or row.get("kind") not in {"world", "continent"}:
+        if not isinstance(row, dict):
             continue
         slug = row.get("slug")
         if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
             continue
-        for view in AGGREGATE_VIEWS:
+        kind = row.get("kind")
+        if kind in {"world", "continent"}:
+            views = AGGREGATE_VIEWS
+        elif kind == "country" and f"/{slug}" != REGION_PATH:
+            declared_views = row.get("views")
+            declared_views = declared_views if isinstance(declared_views, list) else []
+            modules = row.get("modules")
+            module_routes = []
+            for module in modules if isinstance(modules, list) else []:
+                route = module[1] if isinstance(module, list) and len(module) == 2 else module
+                if isinstance(route, str) and route in COUNTRY_MODULES:
+                    module_routes.append(route)
+            views = COUNTRY_SITEMAP_VIEWS
+            if "topics" in declared_views:
+                views += ("topics",)
+            # Aggregate sitemap rules currently include these thin utility pages; mirror them
+            # for countries when their HTML exists, while keeping Topics capability-gated.
+            views += COUNTRY_AGGREGATE_EXTRA_VIEWS
+            views += tuple(view for view in COUNTRY_MODULES if view in module_routes)
+        else:
+            continue
+        for view in views:
             file_path = site_dir / slug / ("index.html" if view == "index" else f"{view}.html")
             if file_path.is_file():
                 paths.append(f"/{slug}/" if view == "index" else f"/{slug}/{view}")

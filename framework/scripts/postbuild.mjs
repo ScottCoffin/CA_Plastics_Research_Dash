@@ -75,7 +75,8 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
   );
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
   const aggregate = scope?.kind === "world" || scope?.kind === "continent";
-  if (aggregate && scopeView) {
+  const country = scope?.kind === "country" && metadataSlug !== "california";
+  if ((aggregate || country) && scopeView) {
     const canonicalPath = scopeView === "index" ? `${metadataSlug}/` : `${metadataSlug}/${scopeView}`;
     const canonical = `https://plastiverse.live/${canonicalPath}`;
     if (/<link\b[^>]*\brel=["']canonical["']/i.test(fixed)) {

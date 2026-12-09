@@ -287,6 +287,28 @@ const aggregate = fixHtml(
 assert.ok(aggregate.includes(
   '<link rel="canonical" href="https://plastiverse.live/world/evidence">'
 ));
+const countryIndex = fixHtml(
+  "<html><head></head><body>Kenya</body></html>",
+  "kenya/index",
+  [{slug: "kenya", name: "Kenya", kind: "country", templated: true}]
+);
+assert.ok(countryIndex.includes(
+  '<link rel="canonical" href="https://plastiverse.live/kenya/">'
+));
+const countryModule = fixHtml(
+  "<html><head></head><body>Kenya monitoring</body></html>",
+  "kenya/monitoring",
+  [{slug: "kenya", name: "Kenya", kind: "country", templated: true}]
+);
+assert.ok(countryModule.includes(
+  '<link rel="canonical" href="https://plastiverse.live/kenya/monitoring">'
+));
+const california = fixHtml(
+  "<html><head></head><body>California</body></html>",
+  "california/index",
+  [{slug: "california", name: "California", kind: "country", templated: false}]
+);
+assert.ok(!california.includes('rel="canonical"'));
 const unknownScope = fixHtml(
   "<html><head></head><body>Unknown</body></html>",
   "unknown/evidence",

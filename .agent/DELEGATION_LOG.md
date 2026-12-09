@@ -409,3 +409,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | EM-SCOPE-4 slice 1 | Codex Luna (atlas47) | scope-module-v1 payload builder + check | Accepted; lead dropped two unused constants |
 | 2026-12-09 | EM-SCOPE-4 slice 2 | Codex Luna x2 (atlas48 registry, atlas49 Framework) | Module presence in registry + routes + generic module page | Accepted; lead updated two route-inventory tests and ran a local end-to-end build with a sample payload |
 | 2026-12-09 | EM-SCOPE-4 slice 2 review | Gemini (agy, gemini-4-hydrogen-medium) | Diff review: fail-closed, XSS, registry consistency | 3 findings (1 medium, 2 low) accepted and fixed by the lead |
+| 2026-12-09 | SCOPE-SEO | Codex Luna (atlas50); Gemini review (ship, 0 findings) | Country scope canonicals + sitemap entries | Accepted; lead replaced a hard-coded California slug with REGION_PATH (region-name ratchet) |

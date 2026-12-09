@@ -312,6 +312,78 @@ def test_sitemap_includes_activated_aggregate_topics(tmp_path: Path) -> None:
     assert f"{BASE}/world/topics" in locs
 
 
+def test_sitemap_includes_built_country_views_and_modules_but_not_utility_or_california_duplicates(
+    tmp_path: Path,
+) -> None:
+    site = _make_site(tmp_path)
+    _write_json(
+        site / "data" / "global" / "regions.json",
+        {
+            "regions": [
+                {
+                    "slug": "kenya",
+                    "kind": "country",
+                    "views": ["index", "evidence", "authors", "institutions", "network", "topics"],
+                    "modules": [
+                        ["Monitoring", "monitoring"],
+                        ["Funding", "funding"],
+                        ["Resources", "resources"],
+                    ],
+                },
+                {
+                    "slug": "california",
+                    "kind": "country",
+                    "views": ["index", "evidence", "topics"],
+                    "modules": [["Monitoring", "monitoring"]],
+                },
+            ]
+        },
+    )
+    built = (
+        "index",
+        "evidence",
+        "authors",
+        "institutions",
+        "network",
+        "topics",
+        "monitoring",
+        "resources",
+        "institution",
+        "search",
+        "about",
+        "glossary",
+    )
+    for slug in ("kenya", "california"):
+        (site / slug).mkdir(parents=True)
+        for view in built:
+            filename = "index.html" if view == "index" else f"{view}.html"
+            (site / slug / filename).write_text(view, encoding="utf-8")
+
+    build_site(site, BASE)
+    pages = ET.parse(site / "sitemap-pages.xml").getroot()
+    locs = [element.text for element in pages.iter(f"{SITEMAP_NS}loc")]
+    kenya_urls = [
+        f"{BASE}/kenya/",
+        f"{BASE}/kenya/evidence",
+        f"{BASE}/kenya/authors",
+        f"{BASE}/kenya/institutions",
+        f"{BASE}/kenya/network",
+        f"{BASE}/kenya/topics",
+        f"{BASE}/kenya/institution",
+        f"{BASE}/kenya/search",
+        f"{BASE}/kenya/about",
+        f"{BASE}/kenya/glossary",
+        f"{BASE}/kenya/monitoring",
+        f"{BASE}/kenya/resources",
+    ]
+    assert all(url in locs for url in kenya_urls)
+    assert locs[-len(kenya_urls) :] == kenya_urls
+    assert f"{BASE}/kenya/funding" not in locs
+    assert locs.count(f"{BASE}/california/") == 1
+    assert locs.count(f"{BASE}/california/evidence") == 1
+    assert locs.count(f"{BASE}/california/monitoring") == 1
+
+
 def test_rejects_non_https_base(tmp_path: Path) -> None:
     site = _make_site(tmp_path)
     with pytest.raises(ValueError):
