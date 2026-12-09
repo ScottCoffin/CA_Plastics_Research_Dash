@@ -228,9 +228,12 @@ def fetch_unit(
     sweep: str,
     groups: Sequence[str],
     page_size: int = PAGE_SIZE,
+    strict_pages: bool = False,
 ) -> list[dict[str, Any]]:
     """Fetch every page of one sweep for one fiscal year."""
 
+    if sweep not in SWEEPS:
+        raise ValueError(f"unknown NIH RePORTER sweep: {sweep!r}")
     records: list[dict[str, Any]] = []
     for search_text in groups:
         offset = 0
@@ -244,9 +247,18 @@ def fetch_unit(
             page = payload.get("results")
             if not isinstance(page, list):
                 raise ReporterResponseError("results is missing or not a list")
+            if strict_pages:
+                expected = min(page_size, max(0, total - offset))
+                if len(page) != expected:
+                    raise ReporterResponseError(
+                        f"{fiscal_year}:{sweep} returned {len(page)} rows at offset {offset}; "
+                        f"expected {expected}"
+                    )
             records.extend(page)
-            offset += len(page)
-            if not page or offset >= total:
+            offset += page_size if strict_pages else len(page)
+            if (strict_pages and offset >= total) or (
+                not strict_pages and (not page or offset >= total)
+            ):
                 break
     return records
 
@@ -418,9 +430,12 @@ def dry_run_plan(
     max_requests: int,
     page_size: int = PAGE_SIZE,
     max_chars: int = MAX_SEARCH_TEXT_CHARS,
+    scope: str = "ca",
 ) -> dict[str, Any]:
     """Describe the planned requests without contacting the API or writing files."""
 
+    if scope not in {"ca", "national"}:
+        raise ValueError(f"unknown scope: {scope!r}")
     groups = search_text_groups(list(query_config.get("core_terms") or []), max_chars)
     state = load_state(state_path)
     completed = (state.get("completed") or {}) if state.get("search_groups") == groups else {}
@@ -433,7 +448,7 @@ def dry_run_plan(
         for fiscal_year, sweep in units
         for group in groups
     ]
-    return {
+    plan = {
         "mode": mode,
         "fiscal_years": fiscal_years_for(mode, today),
         "units": len(units),
@@ -442,6 +457,16 @@ def dry_run_plan(
         "planned_requests_at_least": len(requests),
         "requests": requests[:max_requests],
     }
+    if scope == "national":
+        plan.update(
+            scope=scope,
+            planned_first_page_requests=len(requests),
+            request_count_minimum=len(requests),
+            page_size=page_size,
+            max_records_per_unit=MAX_RECORDS,
+            requests=requests,
+        )
+    return plan
 
 
 def run_ingest(
@@ -459,6 +484,7 @@ def run_ingest(
     sleep: Callable[[float], None] = time.sleep,
     clock: Callable[[], float] = time.monotonic,
     max_chars: int = MAX_SEARCH_TEXT_CHARS,
+    scope: str = "ca",
 ) -> dict[str, Any]:
     """Fetch planned units and apply the completed ones.
 
@@ -470,6 +496,8 @@ def run_ingest(
 
     if mode not in {"backfill", "incremental"}:
         raise ValueError(f"unknown mode: {mode!r}")
+    if scope not in {"ca", "national"}:
+        raise ValueError(f"unknown scope: {scope!r}")
     groups = search_text_groups(list(query_config.get("core_terms") or []), max_chars)
     state = load_state(state_path)
     same_terms = state.get("search_groups") == groups
@@ -488,13 +516,41 @@ def run_ingest(
         "max_requests": max_requests,
         "rows_written": None,
     }
+    if scope == "national":
+        summary["scope"] = scope
     results: list[UnitResult] = []
+    ca_parity: dict[str, dict[str, int]] = {}
+    parity_keys = {
+        str(fiscal_year): set(keys)
+        for fiscal_year, keys in (state.get("ca_parity_keys") or {}).items()
+        if isinstance(keys, list)
+    }
     try:
         for fiscal_year, sweep in units:
             records = fetch_unit(
-                client, fiscal_year=fiscal_year, sweep=sweep, groups=groups, page_size=page_size
+                client,
+                fiscal_year=fiscal_year,
+                sweep=sweep,
+                groups=groups,
+                page_size=page_size,
+                strict_pages=scope == "national",
             )
             rows, skipped = normalize_records(records, query_config=query_config, taxonomy=taxonomy)
+            if scope == "national":
+                # Keep the canonical schema while ensuring this new national artifact
+                # contains no PI names, abstracts, or embedded email addresses.
+                rows = {key: {**row, "pi_names": [], "abstract": None} for key, row in rows.items()}
+                if sweep == "ca":
+                    parity_keys[str(fiscal_year)] = set(rows)
+                    ca_parity[str(fiscal_year)] = {
+                        "ca_rows": len(rows),
+                        "overlap_rows": 0,
+                    }
+                elif sweep == "terms":
+                    ca_keys = parity_keys.get(str(fiscal_year), set())
+                    ca_parity.setdefault(
+                        str(fiscal_year), {"ca_rows": len(ca_keys), "overlap_rows": 0}
+                    )["overlap_rows"] = len(ca_keys & set(rows))
             results.append(UnitResult(f"{fiscal_year}:{sweep}", rows, skipped))
     except BudgetExhausted as error:
         summary["status"] = "partial"
@@ -510,7 +566,12 @@ def run_ingest(
         return summary
 
     prior = read_prior_rows(output)
-    rows, provenance = merge_units(prior, state.get("provenance") or {}, results)
+    applied_results = (
+        [unit for unit in results if unit.tag.endswith(":terms")]
+        if scope == "national"
+        else results
+    )
+    rows, provenance = merge_units(prior, state.get("provenance") or {}, applied_results)
     write_grants_parquet(rows, output)
     stamp = (now or datetime.now(UTC)).isoformat()
     for unit in results:
@@ -529,10 +590,22 @@ def run_ingest(
                 "requests": client.requests,
                 "units_completed": len(results),
                 "rows_written": len(rows),
+                **({"ca_parity": ca_parity} if scope == "national" else {}),
             },
+            **(
+                {
+                    "ca_parity_keys": {
+                        fiscal_year: sorted(keys) for fiscal_year, keys in parity_keys.items()
+                    }
+                }
+                if scope == "national"
+                else {}
+            ),
         },
     )
     summary["rows_written"] = len(rows)
+    if scope == "national":
+        summary["ca_parity"] = ca_parity
     return summary
 
 

@@ -18,6 +18,7 @@ from atlas.ingest.grants import usaspending as us
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = ROOT / "tests/fixtures/s8_4_usaspending.json"
+NATIONAL_FIXTURE = ROOT / "tests/fixtures/funding_national/usaspending_zero_rows.json"
 QUERIES = ROOT / "config/queries.yml"
 TAXONOMY = ROOT / "config/taxonomy.yml"
 TODAY = date(2026, 11, 9)
@@ -334,3 +335,145 @@ def test_bulk_budget_counts_download(tmp_path, configs) -> None:
     )
     assert summary["status"] == "partial"
     assert summary["requests"] == 3
+
+
+def test_national_filters_and_saved_zero_fixture_match() -> None:
+    saved = json.loads(NATIONAL_FIXTURE.read_text(encoding="utf-8"))
+    assert saved["request"] == us.build_national_body("us_recipient", 2027, 1)
+    recipient = us.build_national_filters("us_recipient", 2026)
+    pop = us.build_national_filters("us_pop", 2026)
+    contracts = us.build_national_filters("us_contracts", 2026, contracts=True)
+    assert recipient["recipient_locations"] == [{"country": "USA"}]
+    assert pop["place_of_performance_locations"] == [{"country": "USA"}]
+    assert recipient["award_type_codes"] == ["02", "03", "04", "05"]
+    assert contracts["award_type_codes"] == ["A", "B", "C", "D"]
+    assert contracts["recipient_locations"] == [{"country": "USA"}]
+    for query in (recipient, pop, contracts):
+        assert query["keywords"] == list(us.USASPENDING_TERMS)
+        assert query["time_period"] == [{"start_date": "2025-10-01", "end_date": "2026-09-30"}]
+        assert "plastic" not in query["keywords"] and "polymer" not in query["keywords"]
+
+
+def test_national_pages_follow_has_next_and_ceiling_fails_closed() -> None:
+    records = [
+        {
+            "generated_internal_id": f"ASST_NAT_{idx}",
+            "Award ID": str(idx),
+            "Description": "Microplastic monitoring",
+        }
+        for idx in range(191)
+    ]
+    calls: list[dict[str, Any]] = []
+    client = us.UsaspendingClient(
+        _paged_transport(records, calls), max_requests=10, sleep=_no_sleep
+    )
+    fetched = us.fetch_national_unit(client, fiscal_year=2026, sweep="us_recipient", page_size=100)
+    assert len(fetched) == 191
+    assert [call["page"] for call in calls] == [1, 2]
+
+    capped = us.UsaspendingClient(_paged_transport(records), max_requests=10, sleep=_no_sleep)
+    with pytest.raises(us.PageCapExceeded):
+        us.fetch_national_unit(
+            capped,
+            fiscal_year=2026,
+            sweep="us_recipient",
+            page_size=100,
+            max_pages=1,
+        )
+
+
+def test_national_contract_classifier_and_email_scrub(configs, tmp_path) -> None:
+    contracts = [
+        {
+            "generated_internal_id": f"ASST_CON_{idx}",
+            "Award ID": f"CON-{idx}",
+            "Description": "Microplastic study contact pi@example.org",
+            "Awarding Agency": (
+                "Department of Defense"
+                if idx < 4
+                else "Department of the Army"
+                if idx == 4
+                else "Department of Energy"
+            ),
+        }
+        for idx in range(26)
+    ]
+    assert sum(us.is_dod_agency(record) for record in contracts) == 5
+    query_config, taxonomy = configs
+    rows, skipped = us.normalize_records(
+        contracts[:1], query_config=query_config, taxonomy=taxonomy, strip_emails=True
+    )
+    assert skipped == 0
+    assert "pi@example.org" not in next(iter(rows.values()))["abstract"]
+
+
+def test_national_runner_writes_dod_contracts_to_separate_c3_output(configs, tmp_path) -> None:
+    contracts = [
+        {
+            "generated_internal_id": f"ASST_NATCON_{idx}",
+            "Award ID": f"NATCON-{idx}",
+            "Description": f"Microplastic study {idx}",
+            "Awarding Agency": (
+                "Department of Defense"
+                if idx < 4
+                else "Department of the Army"
+                if idx == 4
+                else "Department of Energy"
+            ),
+        }
+        for idx in range(26)
+    ]
+
+    def transport(_path, body):
+        is_contract = body["filters"]["award_type_codes"] == ["A", "B", "C", "D"]
+        payload = contracts if is_contract else []
+        return 200, json.dumps(
+            {"results": payload, "page_metadata": {"page": body["page"], "hasNext": False}}
+        )
+
+    query_config, taxonomy = configs
+    output = tmp_path / "national" / "usaspending.parquet"
+    state_path = tmp_path / "national" / "state.json"
+    summary = us.run_national_ingest(
+        mode="incremental",
+        output=output,
+        state_path=state_path,
+        query_config=query_config,
+        taxonomy=taxonomy,
+        transport=transport,
+        max_requests=10,
+        today=TODAY,
+        sleep=_no_sleep,
+        clock=lambda: 0.0,
+    )
+    assert summary["status"] == "ok"
+    assert summary["requests"] == 6
+    table = pq.read_table(output)
+    assert table.schema.equals(GRANT_SCHEMA)
+    assert table.num_rows == 5
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    contract_meta = [
+        metadata
+        for metadata in state["unit_metadata"].values()
+        if metadata["record_type"] == "contract"
+    ]
+    assert len(contract_meta) == 2
+    assert all(item["award_category"] == "contract" for item in contract_meta)
+
+
+def test_national_dry_run_lists_separate_units_and_request_count(tmp_path) -> None:
+    plan = us.national_dry_run_plan(
+        mode="incremental",
+        today=TODAY,
+        state_path=tmp_path / "national-state.json",
+        max_requests=20,
+    )
+    assert plan["scope"] == "national"
+    assert plan["include_contracts"] is True
+    assert plan["units"] == plan["planned_first_page_requests"] == 6
+    assert {request["unit"].split(":", 1)[1] for request in plan["requests"]} == {
+        "us_recipient",
+        "us_pop",
+        "us_contracts",
+    }
+    assert not (tmp_path / "national-state.json").exists()

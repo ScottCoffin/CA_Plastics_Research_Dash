@@ -1,4 +1,4 @@
-"""Ingest NSF Award Search grants into ``data/interim/grants/nsf_awards.parquet`` (S8.3).
+"""Ingest NSF Award Search grants (S8.3).
 
 ``--backfill`` walks the last 15 fiscal years (newest first) and stops at the request
 cap; rerun it to resume.  ``--incremental`` refetches the current and previous fiscal
@@ -34,21 +34,33 @@ def main(argv: list[str] | None = None) -> int:
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--backfill", action="store_true", help="last 15 fiscal years, resumable")
     mode.add_argument("--incremental", action="store_true", help="current and previous FY")
+    parser.add_argument(
+        "--scope",
+        choices=("ca", "national"),
+        default="ca",
+        help="CA-compatible legacy output (default) or isolated national output",
+    )
     parser.add_argument("--dry-run", action="store_true", help="print planned requests only")
     parser.add_argument("--max-requests", type=int, default=25)
     parser.add_argument("--config", type=Path, default=Path("config/queries.yml"))
     parser.add_argument("--taxonomy", type=Path, default=Path("config/taxonomy.yml"))
-    parser.add_argument(
-        "--output", type=Path, default=Path("data/interim/grants/nsf_awards.parquet")
-    )
-    parser.add_argument(
-        "--state", type=Path, default=Path("data/interim/grants/nsf_awards_state.json")
-    )
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--state", type=Path)
     args = parser.parse_args(argv)
     if args.max_requests < 1:
         parser.error("--max-requests must be at least 1")
 
     mode_name = "backfill" if args.backfill else "incremental"
+    output = args.output or (
+        Path("data/interim/funding_national/nsf_awards.parquet")
+        if args.scope == "national"
+        else Path("data/interim/grants/nsf_awards.parquet")
+    )
+    state_path = args.state or (
+        Path("data/interim/funding_national/nsf_awards_state.json")
+        if args.scope == "national"
+        else Path("data/interim/grants/nsf_awards_state.json")
+    )
     query_config = _load_yaml(args.config)
     today = datetime.now(UTC).date()
     if args.dry_run:
@@ -56,21 +68,23 @@ def main(argv: list[str] | None = None) -> int:
             mode=mode_name,
             today=today,
             query_config=query_config,
-            state_path=args.state,
+            state_path=state_path,
             max_requests=args.max_requests,
+            scope=args.scope,
         )
         print(json.dumps(plan, indent=1, sort_keys=True))
         return 0
 
     summary = run_ingest(
         mode=mode_name,
-        output=args.output,
-        state_path=args.state,
+        output=output,
+        state_path=state_path,
         query_config=query_config,
         taxonomy=_load_yaml(args.taxonomy),
         transport=urllib_transport,
         max_requests=args.max_requests,
         today=today,
+        scope=args.scope,
     )
     print(json.dumps(summary, sort_keys=True))
     return 0

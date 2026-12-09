@@ -31,9 +31,11 @@ from atlas.ingest.grants.usaspending import (
     PROGRAM_NUMBER_PATTERN,
     PROGRAM_START_FY,
     dry_run_plan,
+    national_dry_run_plan,
     program_dry_run_plan,
     run_bulk_ingest,
     run_ingest,
+    run_national_ingest,
     run_program_ingest,
     urllib_transport,
 )
@@ -57,15 +59,26 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--bulk", action="store_true", help="backfill via bulk archive (off)")
     parser.add_argument("--dry-run", action="store_true", help="print planned requests only")
     parser.add_argument("--max-requests", type=int, default=25)
+    parser.add_argument(
+        "--scope",
+        choices=("ca", "national"),
+        default="ca",
+        help="national writes to its own interim table",
+    )
+    parser.add_argument(
+        "--no-contracts",
+        action="store_true",
+        help="national scope only: omit the DoD contract unit",
+    )
     parser.add_argument("--config", type=Path, default=Path("config/queries.yml"))
     parser.add_argument("--taxonomy", type=Path, default=Path("config/taxonomy.yml"))
-    parser.add_argument(
-        "--output", type=Path, default=Path("data/interim/grants/usaspending.parquet")
-    )
-    parser.add_argument(
-        "--state", type=Path, default=Path("data/interim/grants/usaspending_state.json")
-    )
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--state", type=Path)
     args = parser.parse_args(argv)
+    if args.scope == "national" and (args.program is not None or args.bulk):
+        parser.error("--program and --bulk are available only with --scope ca")
+    if args.scope == "ca" and args.no_contracts:
+        parser.error("--no-contracts requires --scope national")
     if args.max_requests < 1:
         parser.error("--max-requests must be at least 1")
     if args.bulk and not args.backfill:
@@ -82,6 +95,47 @@ def main(argv: list[str] | None = None) -> int:
 
     mode_name = "backfill" if args.backfill else "incremental"
     today = datetime.now(UTC).date()
+    output = args.output or Path(
+        "data/interim/funding_national/usaspending.parquet"
+        if args.scope == "national"
+        else "data/interim/grants/usaspending.parquet"
+    )
+    state_path = args.state or Path(
+        "data/interim/funding_national/usaspending_state.json"
+        if args.scope == "national"
+        else "data/interim/grants/usaspending_state.json"
+    )
+    if args.scope == "national":
+        if args.dry_run:
+            print(
+                json.dumps(
+                    national_dry_run_plan(
+                        mode=mode_name,
+                        today=today,
+                        state_path=state_path,
+                        max_requests=args.max_requests,
+                        include_contracts=not args.no_contracts,
+                    ),
+                    indent=1,
+                    sort_keys=True,
+                )
+            )
+            return 0
+        query_config = _load_yaml(args.config)
+        taxonomy = _load_yaml(args.taxonomy)
+        summary = run_national_ingest(
+            mode=mode_name,
+            output=output,
+            state_path=state_path,
+            query_config=query_config,
+            taxonomy=taxonomy,
+            transport=urllib_transport,
+            max_requests=args.max_requests,
+            today=today,
+            include_contracts=not args.no_contracts,
+        )
+        print(json.dumps(summary, sort_keys=True))
+        return 0
     if args.program is not None:
         start_fy = PROGRAM_START_FY if args.start_fy is None else args.start_fy
         end_fy = fiscal_year_of(today) if args.end_fy is None else args.end_fy
@@ -100,8 +154,8 @@ def main(argv: list[str] | None = None) -> int:
         taxonomy = _load_yaml(args.taxonomy)
         summary = run_program_ingest(
             program_number=args.program,
-            output=args.output,
-            state_path=args.state,
+            output=output,
+            state_path=state_path,
             query_config=query_config,
             taxonomy=taxonomy,
             transport=urllib_transport,
@@ -116,7 +170,7 @@ def main(argv: list[str] | None = None) -> int:
         plan = dry_run_plan(
             mode=mode_name,
             today=today,
-            state_path=args.state,
+            state_path=state_path,
             max_requests=args.max_requests,
         )
         print(json.dumps(plan, indent=1, sort_keys=True))
@@ -127,8 +181,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.bulk:
         summary = run_bulk_ingest(
             fiscal_years=fiscal_years_for("backfill", today),
-            output=args.output,
-            state_path=args.state,
+            output=output,
+            state_path=state_path,
             query_config=query_config,
             taxonomy=taxonomy,
             transport=urllib_transport,
@@ -138,8 +192,8 @@ def main(argv: list[str] | None = None) -> int:
     else:
         summary = run_ingest(
             mode=mode_name,
-            output=args.output,
-            state_path=args.state,
+            output=output,
+            state_path=state_path,
             query_config=query_config,
             taxonomy=taxonomy,
             transport=urllib_transport,

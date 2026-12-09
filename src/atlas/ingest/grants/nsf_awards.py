@@ -61,9 +61,11 @@ STATE_VERSION = 1
 SWEEP_FILTERS: dict[str, tuple[dict[str, str], ...]] = {
     "ca": ({"awardeeStateCode": "CA"}, {"perfStateCode": "CA"}),
     "terms": ({},),
+    "national": ({},),
 }
 SWEEPS: tuple[str, ...] = tuple(SWEEP_FILTERS)
 _PLAIN_WORD = re.compile(r"[A-Za-z]+")
+_EMAIL_ADDRESS = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 _US_DATE = "%m/%d/%Y"
 
 Transport = Callable[[Mapping[str, Any]], tuple[int, str]]
@@ -120,13 +122,22 @@ def fiscal_window(fiscal_year: int) -> tuple[str, str]:
 
 
 def plan_units(
-    mode: str, today: date, completed: Mapping[str, Any], backfill_years: int = BACKFILL_YEARS
+    mode: str,
+    today: date,
+    completed: Mapping[str, Any],
+    backfill_years: int = BACKFILL_YEARS,
+    *,
+    scope: str = "ca",
 ) -> list[tuple[int, str]]:
-    """Return ``(fiscal_year, sweep)`` units.  Backfill skips units already completed."""
+    """Return ``(fiscal_year, sweep)`` units. National runs are isolated from CA state."""
+
+    if scope not in {"ca", "national"}:
+        raise ValueError(f"unknown scope: {scope!r}")
 
     units: list[tuple[int, str]] = []
     for fiscal_year in fiscal_years_for(mode, today, backfill_years):
-        for sweep in SWEEPS:
+        sweeps = ("national",) if scope == "national" else ("ca", "terms")
+        for sweep in sweeps:
             if mode == "backfill" and f"{fiscal_year}:{sweep}" in completed:
                 continue
             units.append((fiscal_year, sweep))
@@ -255,6 +266,7 @@ def fetch_unit(
     for state_filter in SWEEP_FILTERS[sweep]:
         for keyword in groups:
             offset = 0
+            query_total: int | None = None
             while True:
                 params = build_params(
                     keyword=keyword,
@@ -265,6 +277,12 @@ def fetch_unit(
                 )
                 body = _response_body(client.get(params))
                 total = _total(body)
+                if query_total is None:
+                    query_total = total
+                elif total != query_total:
+                    raise NsfResponseError(
+                        f"inconsistent totalCount: changed from {query_total} to {total}"
+                    )
                 if total >= MAX_TOTAL:
                     raise CeilingExceeded(
                         f"{fiscal_year}:{sweep} query reports {total} records; "
@@ -272,11 +290,29 @@ def fetch_unit(
                     )
                 if total == 0:
                     break
+                metadata = body.get("metadata")
+                echoed_offset = metadata.get("offset") if isinstance(metadata, Mapping) else None
+                if echoed_offset is not None and echoed_offset != offset:
+                    raise NsfResponseError(
+                        "metadata.offset "
+                        f"{echoed_offset!r} does not match requested offset {offset}"
+                    )
                 page = body.get("award")
                 if not isinstance(page, list):
                     raise NsfResponseError("award is missing or not a list")
+                if len(page) > page_size or not page:
+                    raise NsfResponseError(
+                        "award page is empty or larger than the requested page size"
+                    )
                 records.extend(page)
                 offset += len(page)
+                if offset > total:
+                    raise NsfResponseError(f"page returned {offset} records for totalCount {total}")
+                if offset < total and len(page) != page_size:
+                    raise NsfResponseError(
+                        f"inconsistent page size: received {len(page)} of {total} records "
+                        f"at offset {offset - len(page)}"
+                    )
                 if not page or offset >= total:
                     break
     return records
@@ -341,6 +377,7 @@ def normalize_records(
     *,
     query_config: Mapping[str, Any],
     taxonomy: Mapping[str, Any],
+    omit_personal_data: bool = False,
 ) -> tuple[dict[str, dict[str, Any]], int]:
     """Return rows keyed by ``grant_key`` (first occurrence wins) and the skip count."""
 
@@ -351,6 +388,12 @@ def normalize_records(
         if raw is None:
             skipped += 1
             continue
+        if omit_personal_data:
+            raw["abstract"] = None
+            raw["pi_names"] = []
+            for field, value in raw.items():
+                if isinstance(value, str):
+                    raw[field] = _EMAIL_ADDRESS.sub("[REDACTED]", value)
         try:
             row = normalize_grant(raw, source=SOURCE, query_config=query_config, taxonomy=taxonomy)
         except ValueError:
@@ -400,13 +443,14 @@ def dry_run_plan(
     state_path: Path,
     max_requests: int,
     page_size: int = PAGE_SIZE,
+    scope: str = "ca",
 ) -> dict[str, Any]:
     """Describe the planned first-page requests without contacting the API or writing."""
 
     groups = keyword_groups(list(query_config.get("core_terms") or []))
     state = load_state(state_path)
     completed = (state.get("completed") or {}) if state.get("search_groups") == groups else {}
-    units = plan_units(mode, today, completed)
+    units = plan_units(mode, today, completed, scope=scope)
     requests = [
         build_params(
             keyword=keyword,
@@ -422,12 +466,16 @@ def dry_run_plan(
     ]
     return {
         "mode": mode,
+        "scope": scope,
         "fiscal_years": fiscal_years_for(mode, today),
         "units": len(units),
         "keyword_queries": len(groups),
         "max_requests": max_requests,
+        "planned_requests": len(requests),
         "planned_requests_at_least": len(requests),
-        "requests": requests[:max_requests],
+        # National plans enumerate every first-page query, including requests beyond
+        # max_requests; this makes the required work reviewable before execution.
+        "requests": requests if scope == "national" else requests[:max_requests],
     }
 
 
@@ -445,6 +493,7 @@ def run_ingest(
     page_size: int = PAGE_SIZE,
     sleep: Callable[[float], None] = time.sleep,
     clock: Callable[[], float] = time.monotonic,
+    scope: str = "ca",
 ) -> dict[str, Any]:
     """Fetch planned units and apply the completed ones.
 
@@ -456,14 +505,17 @@ def run_ingest(
 
     if mode not in {"backfill", "incremental"}:
         raise ValueError(f"unknown mode: {mode!r}")
+    if scope not in {"ca", "national"}:
+        raise ValueError(f"unknown scope: {scope!r}")
     groups = keyword_groups(list(query_config.get("core_terms") or []))
     state = load_state(state_path)
     same_terms = state.get("search_groups") == groups
     completed: dict[str, str] = dict(state.get("completed") or {}) if same_terms else {}
-    units = plan_units(mode, today, completed)
+    units = plan_units(mode, today, completed, scope=scope)
     client = NsfClient(transport, max_requests=max_requests, sleep=sleep, clock=clock)
     summary: dict[str, Any] = {
         "mode": mode,
+        "scope": scope,
         "status": "ok",
         "reason": "",
         "fiscal_years": fiscal_years_for(mode, today),
@@ -480,7 +532,12 @@ def run_ingest(
             records = fetch_unit(
                 client, fiscal_year=fiscal_year, sweep=sweep, groups=groups, page_size=page_size
             )
-            rows, skipped = normalize_records(records, query_config=query_config, taxonomy=taxonomy)
+            rows, skipped = normalize_records(
+                records,
+                query_config=query_config,
+                taxonomy=taxonomy,
+                omit_personal_data=scope == "national",
+            )
             results.append(UnitResult(f"{fiscal_year}:{sweep}", rows, skipped))
     except BudgetExhausted as error:
         summary["status"] = "partial"

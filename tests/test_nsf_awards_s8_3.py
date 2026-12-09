@@ -17,6 +17,9 @@ from atlas.ingest.grants import nsf_awards as ns
 FIXTURE = Path("tests/fixtures/s8_3_nsf_awards.json")
 QUERIES = Path("config/queries_v2.yml")  # fixture: request counts pinned to v2 terms
 TAXONOMY = Path("config/taxonomy.yml")
+NATIONAL_QUERIES = Path("config/queries.yml")
+NATIONAL_FEW = Path("tests/fixtures/funding_national/nsf_awards_few_rows.json")
+NATIONAL_ZERO = Path("tests/fixtures/funding_national/nsf_awards_zero_rows.json")
 TODAY = date(2026, 11, 9)
 
 
@@ -61,7 +64,16 @@ def fake_transport(records: list[dict[str, Any]], *, page_limit: int | None = No
     return transport
 
 
-def _run(tmp_path, transport, query_config, taxonomy, *, mode="incremental", max_requests=5000):
+def _run(
+    tmp_path,
+    transport,
+    query_config,
+    taxonomy,
+    *,
+    mode="incremental",
+    max_requests=5000,
+    scope="ca",
+):
     return ns.run_ingest(
         mode=mode,
         output=tmp_path / "nsf_awards.parquet",
@@ -74,6 +86,7 @@ def _run(tmp_path, transport, query_config, taxonomy, *, mode="incremental", max
         now=datetime(2026, 11, 9, tzinfo=UTC),
         sleep=lambda _seconds: None,
         clock=lambda: 0.0,
+        scope=scope,
     )
 
 
@@ -249,6 +262,157 @@ def test_dry_run_plan_makes_no_requests_or_writes(tmp_path, query_config):
     assert plan["units"] == 4
     assert len(plan["requests"]) == 3
     assert not (tmp_path / "missing.json").exists()
+
+
+def test_national_query_groups_and_dry_run_are_exactly_nationwide(tmp_path):
+    current = yaml.safe_load(NATIONAL_QUERIES.read_text(encoding="utf-8"))
+    groups = ns.keyword_groups(current["core_terms"])
+    assert len(groups) == 52
+    plan = ns.dry_run_plan(
+        mode="incremental",
+        today=TODAY,
+        query_config=current,
+        state_path=tmp_path / "national-state.json",
+        max_requests=1,
+        scope="national",
+    )
+    assert plan["scope"] == "national"
+    assert plan["keyword_queries"] == 52
+    assert plan["units"] == 2
+    assert plan["planned_requests"] == 104
+    assert len(plan["requests"]) == 104
+    assert {request["unit"] for request in plan["requests"]} == {"2027:national", "2026:national"}
+    assert all(
+        "awardeeStateCode" not in request and "perfStateCode" not in request
+        for request in plan["requests"]
+    )
+    assert all(request["rpp"] == 1000 for request in plan["requests"])
+    assert all(
+        request["dateStart"] == "10/01/2025"
+        if request["unit"].startswith("2026")
+        else request["dateStart"] == "10/01/2026"
+        for request in plan["requests"]
+    )
+
+
+def test_saved_national_fixtures_replay_offline(query_config, taxonomy):
+    few = json.loads(NATIONAL_FEW.read_text(encoding="utf-8"))["response"]
+    zero = json.loads(NATIONAL_ZERO.read_text(encoding="utf-8"))["response"]
+    few_body = ns._response_body(few)
+    zero_body = ns._response_body(zero)
+    assert ns._total(few_body) == 22
+    assert len(few_body["award"]) == 1
+    assert ns._total(zero_body) == 0
+    rows, skipped = ns.normalize_records(
+        few_body["award"], query_config=query_config, taxonomy=taxonomy, omit_personal_data=True
+    )
+    assert skipped == 0 and len(rows) == 1
+    row = next(iter(rows.values()))
+    assert row["pi_names"] == [] and row["abstract"] is None
+
+
+def test_national_mapping_removes_pi_names_and_email_addresses(query_config, taxonomy):
+    records = [
+        {
+            "id": "test-1",
+            "title": "Contact pi.person@example.org about microplastics",
+            "abstractText": "PI: Private Person <private@example.org>",
+            "piFirstName": "Private",
+            "piLastName": "Person",
+            "awardeeName": "University <office@example.org>",
+        }
+    ]
+    rows, skipped = ns.normalize_records(
+        records, query_config=query_config, taxonomy=taxonomy, omit_personal_data=True
+    )
+    assert skipped == 0
+    row = next(iter(rows.values()))
+    assert row["pi_names"] == [] and row["abstract"] is None
+    assert "@" not in json.dumps(row)
+
+
+def test_national_paging_and_inconsistent_totals_fail_closed():
+    def paged(params):
+        offset = params["offset"]
+        total = 5
+        awards = [{"id": str(index)} for index in range(offset, min(offset + 2, total))]
+        return 200, json.dumps(
+            {"response": {"metadata": {"totalCount": total, "offset": offset}, "award": awards}}
+        )
+
+    client = ns.NsfClient(paged, max_requests=5, sleep=lambda _seconds: None, clock=lambda: 0.0)
+    rows = ns.fetch_unit(
+        client, fiscal_year=2026, sweep="national", groups=["microplastic"], page_size=2
+    )
+    assert [record["id"] for record in rows] == ["0", "1", "2", "3", "4"]
+    assert client.requests == 3
+
+    def inconsistent(params):
+        total = 5 if params["offset"] == 0 else 6
+        return 200, json.dumps(
+            {
+                "response": {
+                    "metadata": {"totalCount": total, "offset": params["offset"]},
+                    "award": [{"id": str(params["offset"])}] * 2,
+                }
+            }
+        )
+
+    client = ns.NsfClient(
+        inconsistent, max_requests=5, sleep=lambda _seconds: None, clock=lambda: 0.0
+    )
+    with pytest.raises(ns.NsfResponseError, match="inconsistent totalCount"):
+        ns.fetch_unit(
+            client, fiscal_year=2026, sweep="national", groups=["microplastic"], page_size=2
+        )
+
+
+def test_national_run_writes_to_isolated_output_and_defers_ceiling(
+    tmp_path, query_config, taxonomy
+):
+    output = tmp_path / "funding_national" / "nsf.parquet"
+    state = tmp_path / "funding_national" / "state.json"
+
+    def zero(params):
+        return 200, json.dumps({"response": {"metadata": {"totalCount": 0}, "award": []}})
+
+    summary = ns.run_ingest(
+        mode="incremental",
+        output=output,
+        state_path=state,
+        query_config={"core_terms": ["microplastic"]},
+        taxonomy=taxonomy,
+        transport=zero,
+        max_requests=10,
+        today=TODAY,
+        scope="national",
+        sleep=lambda _seconds: None,
+        clock=lambda: 0.0,
+    )
+    assert summary["status"] == "ok" and summary["requests"] == 2
+    assert output.parent.name == "funding_national"
+    assert not (tmp_path / "nsf_awards.parquet").exists()
+
+    before = state.read_bytes()
+
+    def ceiling(params):
+        return 200, json.dumps({"response": {"metadata": {"totalCount": 10_000}, "award": []}})
+
+    summary = ns.run_ingest(
+        mode="incremental",
+        output=output,
+        state_path=state,
+        query_config={"core_terms": ["microplastic"]},
+        taxonomy=taxonomy,
+        transport=ceiling,
+        max_requests=10,
+        today=TODAY,
+        scope="national",
+        sleep=lambda _seconds: None,
+        clock=lambda: 0.0,
+    )
+    assert summary["status"] == "deferred"
+    assert state.read_bytes() == before
 
 
 def test_output_schema_matches_c3(tmp_path, records, query_config, taxonomy):

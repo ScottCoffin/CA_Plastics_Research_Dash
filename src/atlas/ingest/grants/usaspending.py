@@ -76,6 +76,18 @@ SWEEP_LOCATION_FILTERS: Mapping[str, str] = {
     "ca_pop": "place_of_performance_locations",
 }
 SWEEPS: tuple[str, ...] = tuple(SWEEP_LOCATION_FILTERS)
+NATIONAL_SWEEP_LOCATION_FILTERS: Mapping[str, str] = {
+    "us_recipient": "recipient_locations",
+    "us_pop": "place_of_performance_locations",
+}
+NATIONAL_SWEEPS: tuple[str, ...] = tuple(NATIONAL_SWEEP_LOCATION_FILTERS)
+CONTRACT_SWEEP = "us_contracts"
+CONTRACT_TYPE_CODES: tuple[str, ...] = ("A", "B", "C", "D")
+US_LOCATION: Mapping[str, str] = {"country": "USA"}
+NATIONAL_STATE_VERSION = 1
+NATIONAL_OUTPUT = Path("data/interim/funding_national/usaspending.parquet")
+NATIONAL_STATE = Path("data/interim/funding_national/usaspending_state.json")
+EMAIL_PATTERN = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.IGNORECASE)
 # Curated set.  "plastic" and "polymer" are excluded: they match inside "plasticity"
 # and "polymerization" and were too noisy (see docs/api_notes/usaspending.md).
 USASPENDING_TERMS: tuple[str, ...] = (
@@ -157,6 +169,38 @@ def build_filters(
         "award_type_codes": list(AWARD_TYPE_CODES),
         SWEEP_LOCATION_FILTERS[sweep]: [dict(CA_LOCATION)],
     }
+
+
+def build_national_filters(
+    sweep: str,
+    fiscal_year: int,
+    *,
+    contracts: bool = False,
+    terms: Sequence[str] = USASPENDING_TERMS,
+) -> dict[str, Any]:
+    """Build a nationwide FY filter, optionally for the separate contract pass."""
+
+    if sweep not in (*NATIONAL_SWEEPS, CONTRACT_SWEEP):
+        raise ValueError(f"unknown national sweep: {sweep!r}")
+    if (sweep == CONTRACT_SWEEP) != contracts:
+        raise ValueError("contract sweep and contracts flag must agree")
+    start, end = fiscal_year_bounds(fiscal_year)
+    location_unit = "us_recipient" if sweep == CONTRACT_SWEEP else sweep
+    return {
+        "keywords": list(terms),
+        "time_period": [{"start_date": start.isoformat(), "end_date": end.isoformat()}],
+        "award_type_codes": list(CONTRACT_TYPE_CODES if contracts else AWARD_TYPE_CODES),
+        NATIONAL_SWEEP_LOCATION_FILTERS[location_unit]: [dict(US_LOCATION)],
+    }
+
+
+def build_national_body(
+    sweep: str, fiscal_year: int, page: int, page_size: int = PAGE_SIZE
+) -> dict[str, Any]:
+    contracts = sweep == CONTRACT_SWEEP
+    return _search_body(
+        build_national_filters(sweep, fiscal_year, contracts=contracts), page, page_size
+    )
 
 
 def _search_body(filters: Mapping[str, Any], page: int, page_size: int) -> dict[str, Any]:
@@ -317,6 +361,25 @@ def fetch_unit(
     )
 
 
+def fetch_national_unit(
+    client: UsaspendingClient,
+    *,
+    fiscal_year: int,
+    sweep: str,
+    page_size: int = PAGE_SIZE,
+    max_pages: int = MAX_PAGES,
+) -> list[dict[str, Any]]:
+    if sweep not in (*NATIONAL_SWEEPS, CONTRACT_SWEEP):
+        raise ValueError(f"unknown national sweep: {sweep!r}")
+    return _fetch_pages(
+        client,
+        lambda page, size: build_national_body(sweep, fiscal_year, page, size),
+        label=f"{fiscal_year}:{sweep}",
+        page_size=page_size,
+        max_pages=max_pages,
+    )
+
+
 _DATE_TEXT = re.compile(r"(\d{4}-\d{2}-\d{2})")
 
 
@@ -379,6 +442,7 @@ def normalize_records(
     *,
     query_config: Mapping[str, Any],
     taxonomy: Mapping[str, Any],
+    strip_emails: bool = False,
 ) -> tuple[dict[str, dict[str, Any]], int]:
     """Return rows keyed by ``grant_key`` (first occurrence wins) and the skip count."""
 
@@ -389,6 +453,9 @@ def normalize_records(
         if raw is None:
             skipped += 1
             continue
+        if strip_emails and raw["abstract"]:
+            raw["abstract"] = EMAIL_PATTERN.sub("[redacted]", raw["abstract"])
+            raw["title"] = EMAIL_PATTERN.sub("[redacted]", raw["title"])
         try:
             row = normalize_grant(raw, source=SOURCE, query_config=query_config, taxonomy=taxonomy)
         except ValueError:
@@ -515,6 +582,209 @@ def dry_run_plan(
         "planned_requests_at_least": len(requests),
         "requests": requests[:max_requests],
     }
+
+
+def national_unit_tag(fiscal_year: int, sweep: str) -> str:
+    return f"{fiscal_year}:{sweep}"
+
+
+def national_dry_run_plan(
+    *,
+    mode: str,
+    today: date,
+    state_path: Path,
+    max_requests: int,
+    include_contracts: bool = True,
+    page_size: int = PAGE_SIZE,
+) -> dict[str, Any]:
+    """List exact first-page calls and request bounds without network or file writes."""
+
+    state = load_state(state_path)
+    completed = _completed_for_terms(state)
+    sweeps = (*NATIONAL_SWEEPS, *((CONTRACT_SWEEP,) if include_contracts else ()))
+    units = [
+        (year, sweep)
+        for year in fiscal_years_for(mode, today)
+        for sweep in sweeps
+        if mode != "backfill" or national_unit_tag(year, sweep) not in completed
+    ]
+    requests = [
+        {
+            "unit": national_unit_tag(year, sweep),
+            "path": SEARCH_PATH,
+            "first_page": build_national_body(sweep, year, 1, page_size),
+            "max_pages": MAX_PAGES,
+        }
+        for year, sweep in units
+    ]
+    return {
+        "mode": "national_" + mode,
+        "scope": "national",
+        "include_contracts": include_contracts,
+        "fiscal_years": fiscal_years_for(mode, today),
+        "units": len(units),
+        "planned_first_page_requests": len(requests),
+        "planned_request_count": len(requests),
+        "max_pages_per_unit": MAX_PAGES,
+        "max_unit_requests": len(units) * MAX_PAGES,
+        "max_requests": max_requests,
+        "requests": requests,
+    }
+
+
+_DOD_COMPONENTS = (
+    "department of the army",
+    "department of the navy",
+    "department of the air force",
+    "department of the space force",
+    "defense logistics agency",
+    "missile defense agency",
+    "defense advanced research projects agency",
+    "defense threat reduction agency",
+    "defense contract management agency",
+    "defense finance and accounting service",
+    "defense information systems agency",
+    "national security agency",
+)
+
+
+def is_dod_agency(record: Mapping[str, Any]) -> bool:
+    """Keep DoD and named military/component awarding agencies from contract hits."""
+
+    agency_fields = (
+        (_text(record.get("Awarding Agency")) or "").casefold(),
+        (_text(record.get("Awarding Sub Agency")) or "").casefold(),
+    )
+    return any(
+        agency == "department of defense"
+        or any(component in agency for component in _DOD_COMPONENTS)
+        for agency in agency_fields
+    )
+
+
+def _apply_national_results(
+    *,
+    results: Sequence[UnitResult],
+    output: Path,
+    state_path: Path,
+    state: Mapping[str, Any],
+    completed: dict[str, str],
+    stamp: str,
+    mode: str,
+    requests: int,
+    unit_metadata: Mapping[str, Mapping[str, str]],
+) -> int:
+    prior = read_prior_rows(output)
+    rows, provenance = merge_units(prior, state.get("provenance") or {}, results)
+    write_grants_parquet(rows, output)
+    for unit in results:
+        completed[unit.tag] = stamp
+    metadata = dict(state.get("unit_metadata") or {})
+    metadata.update({unit.tag: dict(unit_metadata[unit.tag]) for unit in results})
+    _write_json_atomic(
+        state_path,
+        {
+            "schema_version": NATIONAL_STATE_VERSION,
+            "terms": list(USASPENDING_TERMS),
+            "completed": completed,
+            "provenance": provenance,
+            "unit_metadata": metadata,
+            "last_run_utc": stamp,
+            "last_run": {
+                "mode": mode,
+                "status": "ok",
+                "requests": requests,
+                "units_completed": len(results),
+                "rows_written": len(rows),
+            },
+        },
+    )
+    return len(rows)
+
+
+def run_national_ingest(
+    *,
+    mode: str,
+    output: Path = NATIONAL_OUTPUT,
+    state_path: Path = NATIONAL_STATE,
+    query_config: Mapping[str, Any],
+    taxonomy: Mapping[str, Any],
+    transport: Transport,
+    max_requests: int,
+    today: date,
+    include_contracts: bool = True,
+    now: datetime | None = None,
+    page_size: int = PAGE_SIZE,
+    max_pages: int = MAX_PAGES,
+    sleep: Callable[[float], None] = time.sleep,
+    clock: Callable[[], float] = time.monotonic,
+) -> dict[str, Any]:
+    """Run national recipient/performance grant sweeps and optional DoD contracts."""
+
+    if mode not in {"backfill", "incremental"}:
+        raise ValueError(f"unknown mode: {mode!r}")
+    state = load_state(state_path)
+    completed = _completed_for_terms(state)
+    sweeps = (*NATIONAL_SWEEPS, *((CONTRACT_SWEEP,) if include_contracts else ()))
+    units = [
+        (year, sweep)
+        for year in fiscal_years_for(mode, today)
+        for sweep in sweeps
+        if mode != "backfill" or national_unit_tag(year, sweep) not in completed
+    ]
+    client = UsaspendingClient(transport, max_requests=max_requests, sleep=sleep, clock=clock)
+    summary = _summary("national_" + mode, fiscal_years_for(mode, today), len(units), max_requests)
+    results: list[UnitResult] = []
+    metadata: dict[str, Mapping[str, str]] = {}
+    try:
+        for year, sweep in units:
+            tag = national_unit_tag(year, sweep)
+            contracts = sweep == CONTRACT_SWEEP
+            records = fetch_national_unit(
+                client,
+                fiscal_year=year,
+                sweep=sweep,
+                page_size=page_size,
+                max_pages=max_pages,
+            )
+            if contracts:
+                records = [record for record in records if is_dod_agency(record)]
+            rows, skipped = normalize_records(
+                records,
+                query_config=query_config,
+                taxonomy=taxonomy,
+                strip_emails=True,
+            )
+            results.append(UnitResult(tag, rows, skipped))
+            metadata[tag] = {
+                "query_unit": sweep,
+                "award_category": "contract" if contracts else "grant",
+                "record_type": "contract" if contracts else "grant",
+            }
+    except BudgetExhausted as error:
+        summary.update(status="partial", reason=str(error))
+    except UsaspendingError as error:
+        summary.update(status="deferred", reason=str(error), requests=client.requests)
+        return summary
+
+    summary["requests"] = client.requests
+    summary["units_completed"] = len(results)
+    summary["skipped_invalid"] = sum(unit.skipped for unit in results)
+    if not results:
+        return summary
+    stamp = (now or datetime.now(UTC)).isoformat()
+    summary["rows_written"] = _apply_national_results(
+        results=results,
+        output=output,
+        state_path=state_path,
+        state=state,
+        completed=completed,
+        stamp=stamp,
+        mode=summary["mode"],
+        requests=client.requests,
+        unit_metadata=metadata,
+    )
+    return summary
 
 
 def run_ingest(
