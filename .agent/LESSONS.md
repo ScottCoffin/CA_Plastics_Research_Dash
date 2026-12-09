@@ -513,3 +513,13 @@ Non-pilot addresses are dropped with no row. Browser autofill can submit a diffe
 - `scripts/check_at5.py` keeps its own allowlist of `framework/src/[scope]/*.md` routes (`SCOPE_ROUTES`). A new `[scope]` page fails the deploy's Framework step until it is listed.
 - Run the full gate in a clean worktree even for a "small" registry or route slice: both slipped past focused tests on 2026-12-09.
 - The deploy's "Verify activated aggregate routes" step is not part of pytest. For a `postbuild.mjs` or route change, extract it (`scratch/deploy_verify.py` from `.github/workflows/build_deploy.yml`) and run it after a local `npm run build` + `assemble_site.py` + `build_seo_pages.py` with `ATLAS_AGGREGATE_ROUTES=1` (6831e7fac broke it: noindex aggregate search pages lost their canonical).
+
+## 2026-12-09: A one-pass raw scan for many regions is not faster than parallel per-region scans
+- Tried twice (Codex Luna) for the ambassador corpus: one gzip pass over the global raw pages feeding every
+  country collector. Output was byte-identical, but 10 regions took 466 s against 321 s for the old per-region
+  scans. Decompression and `findall` are a small share of a region's cost; the per-line, per-region work (needle,
+  place-name check, place regex, JSON, `affiliation_acronyms`) still scales with the number of regions, and a
+  pure-Python per-character matcher (Aho-Corasick) over 50 KB lines is far slower than C-level `in` scans.
+- Faster region builds come from side tables in the partition (as `work_raw_fields.parquet` and
+  `authorships.parquet` did for region export and pages), not from merging raw scans. Profile one real region
+  before briefing a speed change, and time old and new on the same real regions before accepting it.
