@@ -59,6 +59,33 @@
         "value": "arial",
         "createdAt": "2026-11-28T22:30:34.792Z",
         "reason": "lead: email clients cannot load the site web fonts; AMB-MAIL-STYLE requires an email-safe system stack (worker/src/templates.ts only)"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "tests/fixtures/funding_global/serdp_solicitation_callforproposal_5822fe58.html"
+        ],
+        "createdAt": "2026-12-09T18:33:36.125Z",
+        "reason": "lead: verbatim third-party page captured as a FUND-GLOBAL parser fixture, never served"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "tests/fixtures/funding_global/epa_research_funding_opportunities.html"
+        ],
+        "createdAt": "2026-12-09T18:33:36.325Z",
+        "reason": "lead: verbatim third-party page captured as a FUND-GLOBAL parser fixture, never served"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "tests/fixtures/funding_global/epa_research_funding_opportunities.html"
+        ],
+        "createdAt": "2026-12-09T18:33:36.529Z",
+        "reason": "lead: verbatim third-party page captured as a FUND-GLOBAL parser fixture, never served"
       }
     ]
   }
