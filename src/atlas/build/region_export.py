@@ -60,6 +60,7 @@ from atlas.build.global_graphs import (  # _iter_works is re-exported for other 
     _short_id,
 )
 from atlas.build.region_pages import SCREENING_STATUS, read_work_countries
+from atlas.ingest import global_partition
 from atlas.ingest.abstract_qc import misattached_abstract_ids
 from atlas.ingest.global_delta import (
     active_work,
@@ -402,6 +403,19 @@ def _raw_fields(record: Mapping[str, Any]) -> RawWorkFields:
     )
 
 
+def raw_fields_from_row(values: Mapping[str, Any]) -> RawWorkFields:
+    """Convert one ``work_raw_fields.parquet`` row (see global_partition) to ``RawWorkFields``."""
+    return RawWorkFields(
+        abstract=values.get("abstract"),
+        topic_names=tuple(values.get("topic_names") or ()),
+        primary_topic_name=values.get("primary_topic_name") or "",
+        journal=values.get("journal"),
+        is_oa=bool(values.get("is_oa", False)),
+        oa_url=values.get("oa_url"),
+        first_seen=values.get("first_seen") or "",
+    )
+
+
 def read_raw_fields(raw_dir: str | Path, work_ids: AbstractSet[str]) -> dict[str, RawWorkFields]:
     """Read latest fields and earliest post-baseline fetch time for the wanted works."""
     wanted = set(work_ids)
@@ -453,14 +467,23 @@ def read_inputs(
     iso: str,
     *,
     raw_dir: str | Path = DEFAULT_RAW_DIR,
+    raw_fields_path: str | Path | None = None,
     config_dir: str | Path = DEFAULT_CONFIG_DIR,
 ) -> RegionInputs:
     """Read the partition files for one country code, filtering works and authorships by region.
 
-    Also reads each region work's raw-page fields (abstract, topic names) and the rule configs
-    (``queries.yml``, ``taxonomy.yml``) that the reference labeller uses.
+    Also reads each region work's raw-field side-table values and the rule configs
+    (``queries.yml``, ``taxonomy.yml``) that the reference labeller uses. ``raw_dir`` remains in
+    the signature for callers of the former page-scanning implementation; it is not read here.
     """
     folder = Path(partition_dir)
+    side_table = (
+        Path(raw_fields_path) if raw_fields_path is not None else folder / "work_raw_fields.parquet"
+    )
+    if not side_table.is_file():
+        raise FileNotFoundError(
+            f"Missing work raw-fields side table: {side_table}. Rebuild the global partition first."
+        )
     work_regions = pq.read_table(folder / "work_regions.parquet").to_pylist()
     region_ids = sorted(
         work_id
@@ -483,7 +506,10 @@ def read_inputs(
         for row in pq.read_table(folder / "institutions.parquet").to_pylist()
         if _country(row.get("country_code")) == iso.upper()
     ]
-    raw = read_raw_fields(raw_dir, {w["work_id"] for w in works}) if works else {}
+    raw_rows = global_partition.read_work_raw_fields(
+        side_table, work_ids={w["work_id"] for w in works}
+    )
+    raw = {work_id: raw_fields_from_row(values) for work_id, values in raw_rows.items()}
     return RegionInputs(
         works=works,
         work_regions=work_regions,

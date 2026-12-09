@@ -56,6 +56,7 @@ AGGREGATE_VIEWS = (
     "institutions",
     "institution",
     "network",
+    "topics",
     "search",
     "about",
     "glossary",
@@ -497,10 +498,7 @@ def _lastmod(build_meta: dict[str, Any]) -> str | None:
 
 
 def _built_aggregate_paths(site_dir: Path) -> list[str]:
-    """Absolute URL paths for activated aggregate pages present in the assembled site.
-
-    Topics is left out: aggregate scopes do not list it in their registry views yet.
-    """
+    """Absolute URL paths for activated aggregate pages present in the assembled site."""
     registry = _read_json(site_dir / "data" / "global" / "regions.json")
     paths: list[str] = []
     for row in registry.get("regions") or []:

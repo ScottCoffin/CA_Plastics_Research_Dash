@@ -267,7 +267,12 @@ def build_phase_plan(
             (Path("data/raw"), Path("data/interim")),
         ),
         "partition": Phase(
-            "partition", ((py, "scripts/partition_global.py"),), (Path("data/processed/global"),)
+            "partition",
+            ((py, "scripts/partition_global.py"),),
+            (
+                Path("data/processed/global"),
+                Path("data/processed/global/work_raw_fields.parquet"),
+            ),
         ),
         "countries": Phase(
             "countries",
@@ -354,7 +359,10 @@ def build_phase_plan(
                 "partition_before": Phase(
                     "partition_before",
                     ((py, "scripts/partition_global.py"),),
-                    (Path("data/processed/global"),),
+                    (
+                        Path("data/processed/global"),
+                        Path("data/processed/global/work_raw_fields.parquet"),
+                    ),
                 ),
                 "save_before": Phase(
                     "save_before",
@@ -583,14 +591,20 @@ def _measure_outputs(paths: Sequence[Path]) -> dict[str, Any]:
     total_bytes = 0
     file_count = 0
     measured: dict[str, dict[str, int]] = {}
+    counted_files: set[str] = set()
     for path in paths:
         target = ROOT / path
         files = [target] if target.is_file() else list(target.rglob("*")) if target.is_dir() else []
         files = [item for item in files if item.is_file()]
         size = sum(item.stat().st_size for item in files)
+        for item in files:
+            key = item.resolve().as_posix()
+            if key in counted_files:
+                continue
+            counted_files.add(key)
+            total_bytes += item.stat().st_size
+            file_count += 1
         measured[path.as_posix()] = {"bytes": size, "files": len(files)}
-        total_bytes += size
-        file_count += len(files)
     return {"bytes": total_bytes, "files": file_count, "paths": measured}
 
 
@@ -768,9 +782,11 @@ def execute(
                     commands.append(command)
                     continue
                 option = "--scope"
-                expanded = list(command[: command.index("@affected-aggregate-scopes@") - 1])
+                marker_index = command.index("@affected-aggregate-scopes@")
+                expanded = list(command[: marker_index - 1])
                 for scope in scopes:
                     expanded.extend((option, scope))
+                expanded.extend(command[marker_index + 1 :])
                 commands.append(tuple(expanded))
             phase = Phase(phase.name, tuple(commands), phase.outputs)
         if name == "publish_plan" and mode in {"delta", "replay"}:

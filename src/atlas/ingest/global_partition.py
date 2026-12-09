@@ -35,7 +35,8 @@ import re
 import tempfile
 from collections import Counter
 from collections.abc import Iterable, Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -54,6 +55,7 @@ WORKS_FILE = "works.parquet"
 WORK_REGIONS_FILE = "work_regions.parquet"
 AUTHORSHIPS_FILE = "authorships.parquet"
 INSTITUTIONS_FILE = "institutions.parquet"
+WORK_RAW_FIELDS_FILE = "work_raw_fields.parquet"
 # Rows are collected per batch so the authorship table never sits in Python memory whole.
 AUTHORSHIP_FLUSH_ROWS = 100_000
 
@@ -135,6 +137,18 @@ INSTITUTIONS_SCHEMA = pa.schema(
         ("last_year", pa.int32()),
     ]
 )
+WORK_RAW_FIELDS_SCHEMA = pa.schema(
+    [
+        pa.field("work_id", pa.string(), nullable=False),
+        pa.field("abstract", pa.string()),
+        pa.field("topic_names", pa.list_(pa.string())),
+        pa.field("primary_topic_name", pa.string()),
+        pa.field("journal", pa.string()),
+        pa.field("is_oa", pa.bool_()),
+        pa.field("oa_url", pa.string()),
+        pa.field("first_seen", pa.string()),
+    ]
+)
 
 _PMID_TAIL = re.compile(r"(\d+)$")
 _RAW_BOUNDARY = r"(?<![A-Za-z]){}(?![A-Za-z])"
@@ -155,6 +169,7 @@ class PartitionResult:
     institutions: int = 0
     authorships_path: Path | None = None
     institutions_path: Path | None = None
+    work_raw_fields_path: Path | None = None
 
 
 def raw_page_paths(raw_dir: str | Path) -> list[Path]:
@@ -514,18 +529,21 @@ def build_partition(
     authorships = _authorship_table(headers, winner, tombstones)
     works_table = pa.Table.from_pylist(works, schema=WORKS_SCHEMA)
     institutions = institutions_table(authorships, works_table)
+    raw_fields = _work_raw_fields_table(headers, (row["work_id"] for row in works), tombstones)
 
     out = Path(out_dir)
     works_path = out / WORKS_FILE
     regions_path = out / WORK_REGIONS_FILE
     authorships_path = out / AUTHORSHIPS_FILE
     institutions_path = out / INSTITUTIONS_FILE
+    raw_fields_path = out / WORK_RAW_FIELDS_FILE
     _atomic_write_parquet(works_table, works_path)
     _atomic_write_parquet(
         pa.Table.from_pylist(region_rows, schema=WORK_REGIONS_SCHEMA), regions_path
     )
     _atomic_write_parquet(authorships, authorships_path)
     _atomic_write_parquet(institutions, institutions_path)
+    _atomic_write_parquet(raw_fields, raw_fields_path)
     return PartitionResult(
         len(works),
         len(region_rows),
@@ -536,6 +554,7 @@ def build_partition(
         institutions=institutions.num_rows,
         authorships_path=authorships_path,
         institutions_path=institutions_path,
+        work_raw_fields_path=raw_fields_path,
     )
 
 
@@ -567,19 +586,82 @@ def _authorship_table(
     return pa.concat_tables(batches)
 
 
+def _work_raw_fields_table(
+    pages: Sequence[tuple[Mapping[str, Any], Path]],
+    wanted_ids: Iterable[str],
+    tombstones: Mapping[str, Mapping[str, Any]],
+) -> pa.Table:
+    """Raw-field oracle order: fetch-time header order, independent of partition winners."""
+    wanted = set(wanted_ids)
+    # Lazy import avoids the global_graphs -> global_partition dependency cycle.
+    from atlas.build.region_export import _GLOBAL_TRACKING_START, _raw_fields
+    from atlas.build.region_export import _text as _raw_text
+
+    found: dict[str, Any] = {}
+    earliest: dict[str, tuple[datetime, str]] = {}
+    ordered = sorted(
+        pages,
+        key=lambda item: (str(item[0].get("fetched_utc") or ""), item[1].name),
+    )
+    for header, path in ordered:
+        fetched_utc = str(header.get("fetched_utc") or "")
+        try:
+            fetched_at = datetime.fromisoformat(fetched_utc.replace("Z", "+00:00"))
+        except ValueError:
+            fetched_at = datetime.min.replace(tzinfo=UTC)
+        if fetched_at.tzinfo is None:
+            fetched_at = fetched_at.replace(tzinfo=UTC)
+        for raw_work in _read_works(path):
+            work = active_work(raw_work, tombstones)
+            if work is None:
+                continue
+            work_id = _short_id(work.get("id"))
+            if work_id not in wanted:
+                continue
+            found[work_id] = _raw_fields(work)
+            previous = earliest.get(work_id)
+            if previous is None or fetched_at < previous[0]:
+                earliest[work_id] = (fetched_at, fetched_utc)
+
+    rows: list[dict[str, Any]] = []
+    for work_id in sorted(found):
+        fields = found[work_id]
+        earliest_at, fetched_utc = earliest[work_id]
+        first_seen = fetched_utc if earliest_at >= _GLOBAL_TRACKING_START else ""
+        fields = replace(fields, first_seen=first_seen)
+        rows.append(
+            {
+                "work_id": work_id,
+                "abstract": _raw_text(fields.abstract),
+                "topic_names": list(fields.topic_names),
+                "primary_topic_name": _raw_text(fields.primary_topic_name) or "",
+                "journal": _raw_text(fields.journal),
+                "is_oa": fields.is_oa,
+                "oa_url": _raw_text(fields.oa_url),
+                "first_seen": fields.first_seen,
+            }
+        )
+    return pa.Table.from_pylist(rows, schema=WORK_RAW_FIELDS_SCHEMA)
+
+
 def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
-    """Schema, uniqueness, label and referential problems in the two tables (empty = pass)."""
+    """Schema, uniqueness, label and referential problems in partition tables (empty = pass)."""
     out = Path(out_dir)
     problems: list[str] = []
     works_path, regions_path = out / WORKS_FILE, out / WORK_REGIONS_FILE
     authorships_path, institutions_path = out / AUTHORSHIPS_FILE, out / INSTITUTIONS_FILE
-    for path in (works_path, regions_path, authorships_path, institutions_path):
+    raw_fields_path = out / WORK_RAW_FIELDS_FILE
+    for path in (works_path, regions_path, authorships_path, institutions_path, raw_fields_path):
         if not path.exists():
             return [f"missing {path}"]
-    works = pq.read_table(works_path)
-    regions = pq.read_table(regions_path)
-    authorships = pq.read_table(authorships_path)
-    institutions = pq.read_table(institutions_path)
+    try:
+        works = pq.read_table(works_path)
+        regions = pq.read_table(regions_path)
+        authorships = pq.read_table(authorships_path)
+        institutions = pq.read_table(institutions_path)
+        raw_fields = pq.read_table(raw_fields_path)
+    except (OSError, pa.ArrowException) as error:
+        return [f"cannot read partition output: {error}"]
     if not works.schema.equals(WORKS_SCHEMA, check_metadata=False):
         problems.append("works.parquet schema differs from WORKS_SCHEMA")
     if not regions.schema.equals(WORK_REGIONS_SCHEMA, check_metadata=False):
@@ -588,6 +670,8 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         problems.append("authorships.parquet schema differs from AUTHORSHIPS_SCHEMA")
     if not institutions.schema.equals(INSTITUTIONS_SCHEMA, check_metadata=False):
         problems.append("institutions.parquet schema differs from INSTITUTIONS_SCHEMA")
+    if not raw_fields.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False):
+        problems.append("work_raw_fields.parquet schema differs from WORK_RAW_FIELDS_SCHEMA")
     if problems:
         return problems
     work_ids = works.column("work_id").to_pylist()
@@ -595,6 +679,13 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         problems.append("works.work_id has empty values")
     if len(set(work_ids)) != len(work_ids):
         problems.append("works.work_id is not unique")
+    raw_work_ids = raw_fields.column("work_id").to_pylist()
+    if any(not value for value in raw_work_ids):
+        problems.append("work_raw_fields.work_id has empty values")
+    if len(set(raw_work_ids)) != len(raw_work_ids):
+        problems.append("work_raw_fields.work_id is not unique")
+    if set(raw_work_ids) != set(work_ids):
+        problems.append("work_raw_fields work IDs differ from works.work_id")
     statuses = set(works.column("screening_status").to_pylist())
     if statuses - {SCREENING_UNSCREENED}:
         problems.append(f"works with a screening label other than unscreened: {sorted(statuses)}")
@@ -619,6 +710,22 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         problems.append(f"work_regions rows point at {len(orphans)} unknown works")
     problems.extend(_check_authorships(works, authorships, institutions))
     return problems
+
+
+def read_work_raw_fields(
+    path: str | Path, work_ids: Iterable[str] | None = None
+) -> dict[str, dict[str, Any]]:
+    """Read side-table rows, optionally restricting the result to canonical work IDs."""
+    table = pq.read_table(path)
+    if not table.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False):
+        raise ValueError(f"{path}: schema differs from WORK_RAW_FIELDS_SCHEMA")
+    wanted = None if work_ids is None else set(work_ids)
+    result: dict[str, dict[str, Any]] = {}
+    for row in table.to_pylist():
+        work_id = row["work_id"]
+        if wanted is None or work_id in wanted:
+            result[work_id] = row
+    return result
 
 
 def _check_authorships(works: pa.Table, authorships: pa.Table, institutions: pa.Table) -> list[str]:

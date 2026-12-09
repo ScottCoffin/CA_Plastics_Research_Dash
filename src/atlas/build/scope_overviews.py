@@ -120,6 +120,18 @@ def build_scope_payloads(
     for slug, scope_name in SCOPE_NAMES.items():
         member_ids = work_ids_by_scope[slug]
         selected = [work_by_id[work_id] for work_id in sorted(member_ids) if work_id in work_by_id]
+        authors_total = {
+            str(row["author_id"])
+            for work_id in member_ids
+            for row in author_rows.get(work_id, [])
+            if row.get("author_id")
+        }
+        institutions_total = {
+            str(row["institution_id"])
+            for work_id in member_ids
+            for row in author_rows.get(work_id, [])
+            if row.get("institution_id")
+        }
         by_year: Counter[int] = Counter()
         topics: Counter[str] = Counter()
         topic_names: dict[str, str] = {}
@@ -289,6 +301,8 @@ def build_scope_payloads(
             "what_this_is_and_is_not": {"is": WHAT_THIS_IS, "is_not": WHAT_THIS_IS_NOT},
             "stats": {
                 "works_total": len(member_ids),
+                "authors_total": len(authors_total),
+                "institutions_total": len(institutions_total),
                 "first_year": min(years) if years else None,
                 "last_complete_year": last_complete,
                 "works_with_pmid": pmid_count,

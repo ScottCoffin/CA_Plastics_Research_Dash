@@ -138,3 +138,21 @@ so the aggregate phase must build it first.
   new code (older career data, unrelated). Norway's ambassadors step stays near 96 s because journal
   `listed_in` tags such as `norway-1` match `\bNorway\b`, so about 73,000 lines still need parsing (unchanged
   semantics).
+
+## Third hosted delta dry run, after the speed fix (2026-12-09)
+
+Run 48244766686, mode `delta`, commit `f6d9d14b2`, same CURRENT revision as run 48152192746 (157 regions selected
+again). Dispatched 06:34 UTC; the job failed at 07:49 UTC after 74 min (4,443 s), in the aggregate phase.
+
+| Phase | Seconds | Note |
+|---|---:|---|
+| restore_parent + partition_before + restore + partition | 569 | 137,150 works |
+| affected + countries + california_page | 20 | 157 regions selected |
+| regions | 3,680 | `--jobs 4`; was 11,768 s (3.2x faster); user CPU 13,274 s; peak RSS 1.31 GB |
+| scope_overviews + global_flow | 33 | `flow.json` rebuilt |
+| aggregate_views | 141 | views, author records and network passed; **failed** at `build_scope_overviews.py` (exit 2) |
+| total | 4,443 | peak RSS 2.14 GB |
+
+Cause: in `delta` and `replay` modes the `@affected-aggregate-scopes@` marker expansion kept only the arguments
+before the marker, so `build_scope_overviews.py` lost its trailing `--out`. Fixed by keeping the arguments after the
+marker, with a regression test. The phases after `aggregate_views` did not run, so the full time is still unmeasured.

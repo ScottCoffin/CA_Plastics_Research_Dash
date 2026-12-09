@@ -18,7 +18,7 @@ OVERVIEW_RAW_LIMIT = 150_000
 SUMMARY_LIMIT = 150_000
 VIEWS = ("authors", "institutions")
 SCOPE_VIEWS = (*VIEWS, "evidence")
-AGGREGATE_VIEWS = ("overview", "network", *SCOPE_VIEWS)
+AGGREGATE_VIEWS = ("overview", "network", *SCOPE_VIEWS, "topics")
 
 
 @dataclass(frozen=True)
@@ -40,6 +40,11 @@ def first_data_paths(region_folder: Path, view: str, views_dir: Path | None = No
         return [region_folder / "region.json", registry]
     if view == "network":
         return [views / "network.json"]
+    if view == "topics":
+        return [
+            region_folder / "topics_timeseries.json",
+            region_folder / "topic_bursts.json",
+        ]
     if view in VIEWS:
         return [
             views / f"{view}_summary.json",
@@ -92,7 +97,28 @@ def check_region(
     """Check first-load budgets for authors, institutions, and evidence."""
     views = views_dir if views_dir is not None else folder / "views"
     results: list[BudgetResult] = []
-    for view in AGGREGATE_VIEWS if aggregate else SCOPE_VIEWS:
+    aggregate_views = AGGREGATE_VIEWS
+    topics_built = any(
+        (folder / filename).is_file()
+        for filename in ("topics_timeseries.json", "topic_bursts.json")
+    )
+    if aggregate and registry_path is not None and registry_path.is_file():
+        try:
+            registry = json.loads(registry_path.read_bytes())
+            registry_rows = registry.get("regions", []) if isinstance(registry, dict) else []
+            topics_built = topics_built or any(
+                isinstance(row, dict)
+                and row.get("slug") == slug
+                and "topics" in (row.get("views") or [])
+                for row in registry_rows
+            )
+        except (OSError, ValueError, TypeError):
+            pass
+    if aggregate and not topics_built:
+        # Older staged scope fixtures and pre-Topics snapshots have no Topics artifacts or
+        # registry route yet. Once activated or built, require and budget both first-load files.
+        aggregate_views = tuple(view for view in AGGREGATE_VIEWS if view != "topics")
+    for view in aggregate_views if aggregate else SCOPE_VIEWS:
         if view == "evidence" and aggregate and not (views / "evidence_manifest.json").is_file():
             results.append(
                 BudgetResult(view, 0, 0, "fail", "missing required evidence_manifest.json")

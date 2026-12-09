@@ -64,9 +64,7 @@ AGGREGATES = (
     ("oceania", "Oceania", "continent", "world"),
 )
 SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
-# World and continent works carry no topic tags yet (the global partition has no domain tags),
-# so their Topics tab stays hidden until it does.
-AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network"]
+AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
 
 
 def _json_file(path: Path) -> dict | None:

@@ -8,12 +8,14 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from atlas.build import region_export
 from atlas.build.scope_aggregate_views import (
     SCOPES,
     _bounded_counts,
     build_scope_views,
     merge_shared_details,
 )
+from atlas.ingest import global_partition
 from scripts import build_scope_views as scope_builder
 from scripts.build_scope_views import main
 
@@ -102,6 +104,25 @@ def _global_data(root: Path) -> Path:
             }
         )
     _parquet(data / "works.parquet", works)
+    raw_fields = [
+        {
+            "work_id": work["work_id"],
+            "abstract": None,
+            "topic_names": [
+                "wastewater" if work["work_id"] == "W2" else work.get("primary_topic_name") or ""
+            ],
+            "primary_topic_name": work.get("primary_topic_name") or "",
+            "journal": f"Journal {work['work_id']}" if work["work_id"] in {"W0", "W2"} else None,
+            "is_oa": None,
+            "oa_url": None,
+            "first_seen": "",
+        }
+        for work in works
+    ]
+    pq.write_table(
+        pa.Table.from_pylist(raw_fields, schema=global_partition.WORK_RAW_FIELDS_SCHEMA),
+        data / "work_raw_fields.parquet",
+    )
     _parquet(data / "work_regions.parquet", regions)
     _parquet(data / "authorships.parquet", authorships)
     _parquet(
@@ -199,6 +220,47 @@ def test_every_aggregate_scope_has_topics_with_per_year_work_totals(tmp_path: Pa
         assert {row["year"]: row["count"] for row in series["plastic_related_by_year"]} == dict(
             expected
         )
+
+
+def test_raw_journals_and_domain_tags_fill_evidence_and_topics(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    files = build_scope_views(data, "world", partition_size=8)
+    core_meta = _json(files, "views/evidence_core.json")
+    core_manifest = _json(files, "views/evidence_manifest.json")
+    core = _json(files, "views/" + core_manifest["partitions"][0]["file"])
+    journals = core_meta["lists"]["journal"]
+    tag_names = core_meta["lists"]["tag"]
+    index = {work_id: n for n, work_id in enumerate(core["work_id"])}
+    assert journals == ["Journal W0", "Journal W2"]
+    assert core["journal"][index["W0"]] == journals.index("Journal W0")
+    assert core["journal"][index["W2"]] == journals.index("Journal W2")
+    assert core["journal"][index["W1"]] == -1
+    assert core["domain_tags"][index["W0"]]
+    assert "primary_topic_name" not in core_meta["lists"]
+    raw_row = next(
+        row
+        for row in pq.read_table(data / "work_raw_fields.parquet").to_pylist()
+        if row["work_id"] == "W0"
+    )
+    raw_row["topic_names"] = tuple(raw_row["topic_names"])
+    expected_tags, _ = region_export._work_tags(
+        "Alpha",
+        None,
+        region_export.RawWorkFields(
+            **{key: value for key, value in raw_row.items() if key != "work_id"}
+        ),
+        region_export._load_yaml(Path(__file__).resolve().parents[1] / "config/queries.yml"),
+        region_export._load_yaml(Path(__file__).resolve().parents[1] / "config/taxonomy.yml"),
+    )
+    assert [tag_names[ordinal] for ordinal in core["domain_tags"][index["W0"]]] == expected_tags
+    topic_series = _json(files, "topics_timeseries.json")
+    observed = tag_names[core["domain_tags"][index["W0"]][0]]
+    topic_entry = next(row for row in topic_series["tags"] if row["tag"] == observed)
+    assert {row["year"]: row["count"] for row in topic_entry["by_year"]}[2024] == 2
+    facets = _json(files, "views/evidence_bundle/" + core_meta["bundleVersion"] + "/facets.json")
+    assert "journal" in facets["values"]
+    assert "topic" in facets["values"]
+    assert "Journal W0" in {row["label"] for row in facets["values"]["journal"]}
 
 
 def test_countries_metadata_makes_topic_outputs_repeatable_and_marks_partial_year(
@@ -337,8 +399,12 @@ def test_evidence_partition_completeness_ordering_paging_and_cross_shard_counts(
                 decoded_facets[facet][labels_by_id[int(value_id)]] = ordinals
         decoded_by_partition.append(decoded_facets)
     # Dense reference membership for the first partition's Ocean topic is works 0 and 1.
-    assert decoded_by_partition[0]["topic"]["Ocean"] == [0, 1]
-    assert decoded_by_partition[1]["topic"]["Policy"] == [0]
+    core_meta = _json(files, "views/evidence_core.json")
+    topic_ids = core_meta["lists"]["tag"]
+    shared_topic = topic_ids[partitions[0]["domain_tags"][0][0]]
+    assert decoded_by_partition[0]["topic"][shared_topic] == [0, 1]
+    second_topic = topic_ids[partitions[1]["domain_tags"][0][0]]
+    assert decoded_by_partition[1]["topic"][second_topic] == [0]
     institution_value_id = value_ids["institution"]["I0"]
     assert str(institution_value_id) in encoded_ids_by_partition[0]["institution"]
     assert str(institution_value_id) in encoded_ids_by_partition[2]["institution"]

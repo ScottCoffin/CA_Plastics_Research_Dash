@@ -226,3 +226,63 @@ def test_institution_ids_are_compacted_from_openalex_urls():
         ]
     )
     assert mapping == {"W1": frozenset({"I9"})}
+
+
+def test_leave_one_institution_out_matches_a_brute_force_recount():
+    import random
+
+    from atlas.analytics import rising_share
+
+    def brute(works, tag, years, window, institutions):
+        window_set = set(window)
+        names = sorted(
+            {
+                i
+                for w in works
+                if w.plastic_related and w.year in window_set and tag in w.topic_sources
+                for i in institutions.get(w.work_id, ())
+            }
+        )
+        worst_p, worst_name, all_pass = -1.0, None, True
+        for name in names:
+            kept = [w for w in works if name not in institutions.get(w.work_id, ())]
+            counts = rising_share._variant_counts(kept, tag, years)["all_sources"]
+            result = rising_share._trend(counts, rising_share._denominators(kept, years), years)
+            all_pass = all_pass and result.passes
+            effective = result.p if result.z > 0 else 1.0
+            if effective > worst_p:
+                worst_p, worst_name = effective, name
+        return round(worst_p, 6), worst_name, all_pass, len(names)
+
+    rng = random.Random(20261209)
+    for _ in range(25):
+        works = []
+        institutions = {}
+        for n in range(rng.randint(40, 160)):
+            year = rng.choice([None, 2009, *range(2012, 2027)])
+            tagged = rng.random() < (0.15 if (year or 0) < 2023 else 0.5)
+            source = rng.choice(["rule", "owner", "model"]) if tagged else None
+            work = CaWork(
+                work_id=f"W{n:05d}",
+                year=year,
+                plastic_related=rng.random() < 0.9,
+                topic_sources={TAG: source} if source else {"other": "rule"},
+            )
+            works.append(work)
+            if rng.random() < 0.85:
+                institutions[work.work_id] = frozenset(
+                    f"I{rng.randint(1, 12)}" for _ in range(rng.randint(1, 3))
+                )
+        years = complete_years(works, LAST_COMPLETE)
+        window = window_years(LAST_COMPLETE)
+        got = rising_share._leave_one_institution_out(works, TAG, years, window, institutions)
+        expected = brute(works, TAG, years, window, institutions)
+        if got["reason"] is not None:
+            assert expected[3] == 0
+            continue
+        assert (
+            got["worst_p"],
+            got["worst_institution"],
+            got["pass"],
+            got["institutions_tested"],
+        ) == expected

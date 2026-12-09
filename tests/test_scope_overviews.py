@@ -202,6 +202,10 @@ def test_membership_deduplication_and_multi_continent_work(tmp_path: Path) -> No
     assert africa["stats"]["works_total"] == 2  # W1's two African countries count once
     assert north_america["stats"]["works_total"] == 2  # W1 belongs to both continents; W4 is US
     assert world["stats"]["works_total"] == 4  # includes countryless W3? W3 has no country
+    assert world["stats"]["authors_total"] == 5
+    assert world["stats"]["institutions_total"] == 6
+    assert africa["stats"]["authors_total"] == 3
+    assert africa["stats"]["institutions_total"] == 4
     assert "ZZ" in world["countries"]  # unmapped codes remain visible in World coverage
     assert {row["id"] for row in world["top_researchers"]} >= {"A4", "A5"}
     assert africa["countries"] == ["KE", "NG"]

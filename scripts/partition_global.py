@@ -1,7 +1,6 @@
 """PLAT-4b: partition the global raw store locally (unpublished).
 
-Writes ``works.parquet``, ``work_regions.parquet``, ``authorships.parquet`` and
-``institutions.parquet`` under ``--out-dir`` from the gzip pages in ``--raw-dir``.
+Writes the partition Parquet tables under ``--out-dir`` from the gzip pages in ``--raw-dir``.
 ``--check`` validates existing outputs and exits 0 with SKIP when no raw store exists.
 Nothing here touches the network or the site.
 """
@@ -41,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
             for problem in problems:
                 print(f"FAIL: {problem}")
             return 1
-        print("PASS: partition schema, uniqueness and unscreened labels")
+        print("PASS: partition schemas, key uniqueness and labels (including raw fields)")
         return 0
 
     try:
@@ -67,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"institutions: {counts['institutions']}")
     print(f"wrote {result.authorships_path} ({result.authorships} rows)")
     print(f"wrote {result.institutions_path} ({result.institutions} rows)")
+    print(f"wrote {result.work_raw_fields_path}")
     return 0
 
 

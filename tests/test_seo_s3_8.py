@@ -290,6 +290,28 @@ def test_sitemap_escapes_and_stays_absolute(built) -> None:
             assert loc.text is not None and loc.text.startswith(f"{BASE}/")
 
 
+def test_sitemap_includes_activated_aggregate_topics(tmp_path: Path) -> None:
+    site = _make_site(tmp_path)
+    _write_json(
+        site / "data" / "global" / "regions.json",
+        {
+            "regions": [
+                {
+                    "slug": "world",
+                    "kind": "world",
+                    "views": ["index", "topics"],
+                }
+            ]
+        },
+    )
+    (site / "world").mkdir(parents=True)
+    (site / "world" / "topics.html").write_text("topics", encoding="utf-8")
+    build_site(site, BASE)
+    pages = ET.parse(site / "sitemap-pages.xml").getroot()
+    locs = [el.text for el in pages.iter(f"{SITEMAP_NS}loc")]
+    assert f"{BASE}/world/topics" in locs
+
+
 def test_rejects_non_https_base(tmp_path: Path) -> None:
     site = _make_site(tmp_path)
     with pytest.raises(ValueError):

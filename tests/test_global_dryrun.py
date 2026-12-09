@@ -101,6 +101,9 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
     ]
     assert "PARENT" in plan["restore_parent"].commands[0]
     assert plan["partition_before"].commands[0][-1] == "scripts/partition_global.py"
+    side_table = Path("data/processed/global/work_raw_fields.parquet")
+    assert side_table in plan["partition_before"].outputs
+    assert side_table in plan["partition"].outputs
     assert "--revision" in plan["restore"].commands[0]
     assert "CURRENT" in plan["restore"].commands[0]
     assert "work_regions_before.parquet" in plan["save_before"].commands[0][-1]
@@ -265,6 +268,47 @@ def test_replay_publish_plan_includes_aggregate_and_reports_zero_puts(tmp_path: 
     assert "world" in result["commands"][0]["argv"]
 
 
+def test_delta_aggregate_expansion_keeps_arguments_after_marker(tmp_path: Path) -> None:
+    affected = tmp_path / "data/interim/global_refresh/affected.json"
+    affected.parent.mkdir(parents=True, exist_ok=True)
+    affected.write_text(json.dumps({"slugs": ["norway"]}), encoding="utf-8")
+    for scope in dryrun.AGGREGATE_SCOPE_SLUGS:
+        member = tmp_path / "data/interim/global_refresh/aggregate" / scope / "membership.json"
+        member.parent.mkdir(parents=True, exist_ok=True)
+        member.write_text("{}", encoding="utf-8")
+    phase = dryrun.build_phase_plan(mode="delta")["aggregate_views"]
+    seen: list[list[str]] = []
+
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        seen.append(list(command))
+        return subprocess.CompletedProcess(command, 0, "PASS\n", "")
+
+    with patch.object(dryrun, "ROOT", tmp_path):
+        report = dryrun.execute(
+            ["aggregate_views"],
+            report_path=tmp_path / "dryrun.json",
+            log_dir=tmp_path / "logs",
+            runner=fake_runner,
+            phase_plan={"aggregate_views": phase},
+            mode="delta",
+        )
+    assert report["exit_code"] == 0
+    argv = [
+        command for command in seen if any("build_scope_overviews.py" in part for part in command)
+    ]
+    assert argv, seen
+    overviews = argv[0]
+    assert "@affected-aggregate-scopes@" not in overviews
+    assert overviews[-2] == "--out"
+    assert Path(overviews[-1]) == Path("data/interim/global_refresh/aggregate")
+    assert ["--scope", "world"] == overviews[
+        overviews.index("--scope") : overviews.index("--scope") + 2
+    ]
+    assert ["--scope", "europe"] == overviews[
+        overviews.index("europe") - 1 : overviews.index("europe") + 1
+    ]
+
+
 def test_apply_refusal() -> None:
     with pytest.raises(ValueError, match="--apply"):
         dryrun._safe_command(["python", "publisher.py", "--apply"])
@@ -314,6 +358,20 @@ def test_default_runner_runs_a_real_command(tmp_path: Path) -> None:
         )
     assert report["exit_code"] == 0
     assert "ok" in (tmp_path / "logs" / "01-echo-01.log").read_text(encoding="utf-8")
+
+
+def test_output_measure_deduplicates_file_inside_reported_directory(tmp_path: Path) -> None:
+    folder = tmp_path / "data"
+    folder.mkdir()
+    side_table = folder / "side.parquet"
+    side_table.write_bytes(b"side")
+    (folder / "other.parquet").write_bytes(b"other")
+    with patch.object(dryrun, "ROOT", tmp_path):
+        measured = dryrun._measure_outputs((Path("data"), Path("data/side.parquet")))
+    assert measured["bytes"] == len(b"sideother")
+    assert measured["files"] == 2
+    assert measured["paths"]["data"]["bytes"] == len(b"sideother")
+    assert measured["paths"]["data/side.parquet"]["bytes"] == len(b"side")
 
 
 def test_stops_at_first_failure(tmp_path: Path, tiny_plan: dict[str, dryrun.Phase]) -> None:

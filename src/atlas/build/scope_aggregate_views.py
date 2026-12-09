@@ -5,15 +5,19 @@ from __future__ import annotations
 import hashlib
 import importlib.util
 import json
+import os
 import unicodedata
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from typing import Any
 
 import pyarrow.parquet as pq
 
+from atlas.build import region_export
 from atlas.build.bundle import FACET_ORDER, work_labels
 from atlas.build.scope_payloads import _pack_posting
+from atlas.ingest import abstract_qc, global_partition
 from atlas.regions.continents import CONTINENT_SLUGS, continent_for
 
 SCOPES = ("world", "africa", "asia", "europe", "north-america", "south-america", "oceania")
@@ -152,10 +156,14 @@ def _build_evidence(
     journals = sorted({str(row["journal"]) for row in works if row.get("journal")}, key=_name_key)
     types = sorted({str(row["type"]) for row in works if row.get("type")})
     tags = sorted(
-        {str(row["primary_topic_name"]) for row in works if row.get("primary_topic_name")},
-        key=_name_key,
+        {str(tag) for row in works for tag in row.get("domain_tags") or [] if tag}, key=_name_key
     )
-    lists = {"journal": journals, "type": types, "tag": tags, "first_seen": []}
+    lists = {
+        "journal": journals,
+        "type": types,
+        "tag": tags,
+        "first_seen": [],
+    }
     journal_ord = {value: index for index, value in enumerate(journals)}
     type_ord = {value: index for index, value in enumerate(types)}
     tag_ord = {value: index for index, value in enumerate(tags)}
@@ -192,7 +200,13 @@ def _build_evidence(
         "flags": [0] * len(works),
         "facet_tags": [[] for _ in works],
         "domain_tags": [
-            [tag_ord[str(row["primary_topic_name"])]] if row.get("primary_topic_name") else []
+            sorted(
+                {
+                    tag_ord[str(tag)]
+                    for tag in row.get("domain_tags") or []
+                    if tag and str(tag) in tag_ord
+                }
+            )
             for row in works
         ],
         "rank": ranks,
@@ -206,8 +220,9 @@ def _build_evidence(
     manifest_partitions = []
     title_partitions: list[dict[str, int]] = []
     files: dict[Path, bytes] = {}
-    facet_value_labels: dict[str, set[str]] = {facet: set() for facet in FACET_ORDER}
-    facet_totals: dict[str, Counter[str]] = {facet: Counter() for facet in FACET_ORDER}
+    facets = (*FACET_ORDER, "journal")
+    facet_value_labels: dict[str, set[str]] = {facet: set() for facet in facets}
+    facet_totals: dict[str, Counter[str]] = {facet: Counter() for facet in facets}
     raw_facet_partitions: list[tuple[int, int, dict[str, dict[str, list[int]]]]] = []
     omitted_facets = {"plastic", "ca_led", "oa"}
     for start in range(0, count, partition_size):
@@ -241,13 +256,15 @@ def _build_evidence(
                             "atlas_type": authorship.get("institution_type") or "other",
                         },
                     )
-            topic = str(row["primary_topic_name"]) if row.get("primary_topic_name") else None
             facet_works.append(
                 {
                     "work_id": wid,
                     "year": _year(row),
                     "type": row.get("type"),
-                    "domain_tags": [topic] if topic else [],
+                    "domain_tags": sorted(
+                        {str(tag) for tag in row.get("domain_tags") or [] if tag}
+                    ),
+                    "journal": row.get("journal"),
                     "institution_ids": institution_ids,
                 }
             )
@@ -263,6 +280,12 @@ def _build_evidence(
                     facet_value_labels[facet].add(label)
                     facet_totals[facet][label] += 1
                     label_ordinals[facet].setdefault(label, []).append(local)
+            journal = item.get("journal")
+            if journal:
+                label = str(journal)
+                facet_value_labels["journal"].add(label)
+                facet_totals["journal"][label] += 1
+                label_ordinals["journal"].setdefault(label, []).append(local)
         raw_facet_partitions.append((start, end, label_ordinals))
         title_size = -(-(end - start) // TITLES_PER_PARTITION)
         for title_start in range(start, end, title_size):
@@ -750,6 +773,50 @@ def _build_institutions(
     return files
 
 
+_TAG_CONFIG: tuple[Any, Any] | None = None
+TAG_PARALLEL_MIN = 2_000
+
+
+def _init_tag_worker(config_dir: Path) -> None:
+    global _TAG_CONFIG
+    _TAG_CONFIG = (
+        region_export._load_yaml(config_dir / "queries.yml"),
+        region_export._load_yaml(config_dir / "taxonomy.yml"),
+    )
+
+
+def _tag_chunk(
+    items: list[tuple[tuple[str, bool], str, str | None, Any]],
+) -> list[tuple[tuple[str, bool], list[str]]]:
+    assert _TAG_CONFIG is not None
+    query_config, taxonomy = _TAG_CONFIG
+    return [
+        (key, region_export._work_tags(title, abstract, raw, query_config, taxonomy)[0])
+        for key, title, abstract, raw in items
+    ]
+
+
+def _tag_works(
+    jobs: list[tuple[tuple[str, bool], str, str | None, Any]], config_dir: Path
+) -> dict[tuple[str, bool], list[str]]:
+    """Domain tags exactly as country exports compute them (``region_export._work_tags``)."""
+    if not jobs:
+        return {}
+    workers = min(4, os.cpu_count() or 1)
+    if len(jobs) < TAG_PARALLEL_MIN or workers < 2:
+        _init_tag_worker(config_dir)
+        return dict(_tag_chunk(jobs))
+    size = max(500, -(-len(jobs) // (workers * 8)))
+    chunks = [jobs[start : start + size] for start in range(0, len(jobs), size)]
+    result: dict[tuple[str, bool], list[str]] = {}
+    with ProcessPoolExecutor(
+        max_workers=workers, initializer=_init_tag_worker, initargs=(config_dir,)
+    ) as pool:
+        for pairs in pool.map(_tag_chunk, chunks):
+            result.update(pairs)
+    return result
+
+
 def build_scope_views(
     global_data: str | Path,
     scope: str,
@@ -757,14 +824,19 @@ def build_scope_views(
     partition_size: int = PARTITION_SIZE,
     region_meta: dict[str, Any] | None = None,
     countries_path: Path | None = None,
+    tag_cache: dict[tuple[str, bool], list[str]] | None = None,
 ) -> dict[Path, bytes]:
     """Return aggregate payloads relative to ``<out>/<scope>`` plus shared details.
+
+    ``tag_cache`` (shared across scopes by the CLI) keeps each work's domain tags so World and
+    the continents tag a work once; tagging is the slow step (~9 ms per work).
 
     Membership and author/institution counts are based on distinct IDs on affiliation rows.
     """
     if partition_size < 1:
         raise ValueError("partition_size must be positive")
     root = Path(global_data)
+    repo_root = Path(__file__).resolve().parents[3]
     works = _read(root / "works.parquet", "works")
     region_rows = _read(root / "work_regions.parquet", "work_regions")
     authorships = _read(root / "authorships.parquet", "authorships")
@@ -776,6 +848,35 @@ def build_scope_views(
     for row in authorships:
         if row.get("work_id") in members:
             author_rows_by_work[str(row["work_id"])].append(row)
+
+    # The partition side table is the only aggregate source for raw metadata. Keep its
+    # configured reference labeler and abstract QC in lockstep with country exports.
+    raw_values = global_partition.read_work_raw_fields(root / "work_raw_fields.parquet", members)
+    raw_by_id = {
+        work_id: region_export.raw_fields_from_row(value) for work_id, value in raw_values.items()
+    }
+    abstract_shared = abstract_qc.misattached_abstract_ids(
+        {
+            "work_id": work_id,
+            "title": work.get("title"),
+            "doi": work.get("doi"),
+            "abstract": raw_by_id.get(work_id, region_export.RawWorkFields()).abstract,
+        }
+        for work_id, work in works_by_id.items()
+    )
+    cache: dict[tuple[str, bool], list[str]] = {} if tag_cache is None else tag_cache
+    jobs: list[tuple[tuple[str, bool], str, str | None, region_export.RawWorkFields]] = []
+    for work_id, work in works_by_id.items():
+        raw = raw_by_id.get(work_id, region_export.RawWorkFields())
+        work["journal"] = raw.journal
+        # Abstract QC is per scope, so a work is cached once with and once without its abstract.
+        masked = work_id in abstract_shared
+        key = (work_id, masked)
+        if key not in cache:
+            jobs.append((key, str(work.get("title") or ""), None if masked else raw.abstract, raw))
+    cache.update(_tag_works(jobs, repo_root / "config"))
+    for work_id, work in works_by_id.items():
+        work["domain_tags"] = cache[(work_id, work_id in abstract_shared)]
     files: dict[Path, bytes] = {Path("membership.json"): _membership_bytes(scope, work_ids)}
 
     if region_meta is None:
@@ -811,7 +912,6 @@ def build_scope_views(
                     for year in sorted(counts_by_year)
                 ],
             }
-    repo_root = Path(__file__).resolve().parents[3]
     topic_works = []
     for work_id in work_ids:
         work = works_by_id[work_id]

@@ -339,7 +339,7 @@ def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root
         "authors": 325070,
         "institutions": 19206,
     }
-    assert "topics" not in aggregates[0]["views"]
+    assert "topics" in aggregates[0]["views"]
     js = (root / BRR.REGISTRY_JS).read_text(encoding="utf-8")
     assert 'slug: "africa", name: "Africa", kind: "continent", parent: "world"' in js
     assert "works: 136074, authors: 325070, institutions: 19206, templated: true" in js

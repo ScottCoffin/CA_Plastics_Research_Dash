@@ -188,13 +188,40 @@ def _leave_one_institution_out(
             "institutions_tested": 0,
             "reason": REASON_LOIO_NOT_TESTABLE,
         }
+    # Each rerun drops one institution's works. Subtracting that institution's
+    # contributions from the full totals gives the same integers as recounting
+    # the kept works, in time proportional to the affiliations instead of
+    # institutions x works.
+    index = {year: i for i, year in enumerate(years)}
+    base_counts = _variant_counts(works, tag, years)["all_sources"]
+    base_denominators = _denominators(works, years)
+    wanted = set(names)
+    dropped: dict[str, tuple[list[int], list[int]]] = {}
+    for work in works:
+        if not work.plastic_related or work.year not in index:
+            continue
+        i = index[work.year]  # type: ignore[index]
+        tagged = work.topic_sources.get(tag) is not None
+        for institution in institutions.get(work.work_id, ()):
+            if institution not in wanted:
+                continue
+            counts_out, denominators_out = dropped.setdefault(
+                institution, ([0] * len(years), [0] * len(years))
+            )
+            denominators_out[i] += 1
+            if tagged:
+                counts_out[i] += 1
     worst_p = -1.0
     worst_name = None
     all_pass = True
+    zeros = [0] * len(years)
     for name in names:
-        kept = [w for w in works if name not in institutions.get(w.work_id, ())]
-        counts = _variant_counts(kept, tag, years)["all_sources"]
-        result = _trend(counts, _denominators(kept, years), years)
+        counts_out, denominators_out = dropped.get(name, (zeros, zeros))
+        counts = [total - out for total, out in zip(base_counts, counts_out, strict=True)]
+        denominators = [
+            total - out for total, out in zip(base_denominators, denominators_out, strict=True)
+        ]
+        result = _trend(counts, denominators, years)
         all_pass = all_pass and result.passes
         effective = result.p if result.z > 0 else 1.0
         if effective > worst_p:

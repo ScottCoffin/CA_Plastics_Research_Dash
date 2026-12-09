@@ -6,7 +6,14 @@ import subprocess
 import sys
 from pathlib import Path
 
-from atlas.build.scope_budget import GZIP_LIMIT, RAW_LIMIT, check_region, measure
+from atlas.build.scope_budget import (
+    AGGREGATE_VIEWS,
+    GZIP_LIMIT,
+    RAW_LIMIT,
+    check_region,
+    first_data_paths,
+    measure,
+)
 from atlas.build.scope_payloads import SUMMARY_LIMIT
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +58,21 @@ def test_measure_and_pass(tmp_path: Path) -> None:
     write_scope(folder)
     assert measure([folder / "views/authors_summary.json"]) == (2, 22)
     assert all(result.status == "pass" for result in check_region(folder, "region"))
+
+
+def test_aggregate_topics_first_load_files_are_budgeted(tmp_path: Path) -> None:
+    folder = tmp_path / "world"
+    folder.mkdir()
+    (folder / "topics_timeseries.json").write_bytes(b"{}")
+    (folder / "topic_bursts.json").write_bytes(b"{}")
+    assert "topics" in AGGREGATE_VIEWS
+    assert first_data_paths(folder, "topics") == [
+        folder / "topics_timeseries.json",
+        folder / "topic_bursts.json",
+    ]
+    raw, compressed = measure(first_data_paths(folder, "topics"))
+    assert raw <= RAW_LIMIT
+    assert compressed <= GZIP_LIMIT
 
 
 def test_raw_budget_fails(tmp_path: Path) -> None:

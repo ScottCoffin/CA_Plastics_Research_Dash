@@ -481,7 +481,7 @@ def test_validate_structure_flags_a_changed_key(tmp_path):
     assert any("work W" in p and "keys" in p for p in rx.validate_structure(out))
 
 
-def test_read_inputs_filters_partition_files(tmp_path):
+def test_read_inputs_filters_partition_files(tmp_path, monkeypatch):
     part = tmp_path / "global"
     part.mkdir()
     inputs = _region_inputs()
@@ -534,12 +534,128 @@ def test_read_inputs_filters_partition_files(tmp_path):
         part / "institutions.parquet",
     )
     raw_dir = _write_raw_pages(tmp_path / "raw", [])
+    side_table = part / "work_raw_fields.parquet"
+    side_table.touch()
+    requested = {}
+
+    def read_side_table(path, work_ids=None):
+        requested["path"] = Path(path)
+        requested["work_ids"] = set(work_ids or ())
+        return {}
+
+    monkeypatch.setattr(rx.global_partition, "read_work_raw_fields", read_side_table, raising=False)
     loaded = rx.read_inputs(part, "NO", raw_dir=raw_dir)
+    assert requested == {"path": side_table, "work_ids": {"W1", "W2", "W5"}}
     assert sorted(w["work_id"] for w in loaded.works) == ["W1", "W2", "W5"]
     assert {a["work_id"] for a in loaded.authorships} == {"W1", "W2", "W5"}
     assert sorted(i["institution_id"] for i in loaded.institutions) == ["I1", "I2", "I3"]
     built = rx.build_region_export("norway", "NO", loaded, "2026-11-26T00:00:00+00:00")
     assert [w["work_id"] for w in built.index["works"]] == ["W1", "W2"]
+
+
+def test_read_inputs_requires_raw_fields_side_table(tmp_path):
+    part = tmp_path / "global"
+    part.mkdir()
+    with pytest.raises(
+        FileNotFoundError, match="work raw-fields side table.*Rebuild the global partition"
+    ):
+        rx.read_inputs(part, "NO")
+
+
+def test_side_table_and_raw_oracle_produce_identical_country_files(tmp_path, monkeypatch):
+    part = tmp_path / "global"
+    part.mkdir()
+    inputs = _region_inputs()
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {**w, "screening_status": "unscreened_query_hit", "is_retracted": False}
+                for w in inputs.works
+            ]
+        ),
+        part / "works.parquet",
+    )
+    pq.write_table(pa.Table.from_pylist(inputs.work_regions), part / "work_regions.parquet")
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {
+                    **a,
+                    "author_orcid": None,
+                    "institution_name": "x",
+                    "is_corresponding": False,
+                    "raw_affiliation": None,
+                    "institution_ror": None,
+                    "institution_country": None,
+                    "institution_type": None,
+                    "author_countries": [],
+                }
+                for a in inputs.authorships
+            ]
+        ),
+        part / "authorships.parquet",
+    )
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {**i, "works_n": 1, "authors_n": 1, "first_year": 2020, "last_year": 2022}
+                for i in inputs.institutions
+            ]
+        ),
+        part / "institutions.parquet",
+    )
+    raw_dir = _write_raw_pages(
+        tmp_path / "raw",
+        [
+            {
+                "id": "https://openalex.org/W1",
+                "abstract_inverted_index": {"polymer": [0]},
+                "topics": [{"display_name": "Marine litter"}],
+                "primary_location": {"source": {"display_name": "Journal One"}},
+                "open_access": {"is_oa": True, "oa_url": "https://oa.example/one"},
+            },
+            {"id": "https://openalex.org/W2", "abstract_inverted_index": {"recycled": [0]}},
+            {"id": "https://openalex.org/W5"},
+        ],
+        fetched="2026-11-27T00:00:00Z",
+    )
+    oracle = rx.read_raw_fields(raw_dir, {"W1", "W2", "W5"})
+    side_values = {
+        work_id: {
+            "abstract": value.abstract,
+            "topic_names": list(value.topic_names),
+            "primary_topic_name": value.primary_topic_name,
+            "journal": value.journal,
+            "is_oa": value.is_oa,
+            "oa_url": value.oa_url,
+            "first_seen": value.first_seen,
+        }
+        for work_id, value in oracle.items()
+    }
+    side_table = part / "work_raw_fields.parquet"
+    side_table.touch()
+    monkeypatch.setattr(
+        rx.global_partition,
+        "read_work_raw_fields",
+        lambda path, work_ids=None: {
+            wid: side_values[wid] for wid in (work_ids or ()) if wid in side_values
+        },
+        raising=False,
+    )
+    side_inputs = rx.read_inputs(part, "NO", raw_dir=tmp_path / "unused-raw")
+    legacy_inputs = rx.replace(side_inputs, raw=oracle)
+    side_export = rx.build_region_export("norway", "NO", side_inputs, "2026-11-27T00:00:00+00:00")
+    legacy_export = rx.build_region_export(
+        "norway", "NO", legacy_inputs, "2026-11-27T00:00:00+00:00"
+    )
+    assert set(side_export.files()) == set(legacy_export.files())
+    assert {name: rx.encode(payload) for name, payload in side_export.files().items()} == {
+        name: rx.encode(payload) for name, payload in legacy_export.files().items()
+    }
+    details = {row["work_id"]: row for row in side_export.works_detail["works"]}
+    assert details["W1"]["journal"] == "Journal One"
+    assert details["W1"]["domain_tags"] == legacy_export.works_detail["works"][0]["domain_tags"]
+    assert details["W1"]["first_seen"] == "2026-11-27T00:00:00Z"
 
 
 def test_cli_rejects_california_and_checks_without_partition(tmp_path, capsys):
@@ -618,6 +734,25 @@ def test_cli_writes_and_checks_with_sys_executable(tmp_path):
             ]
         ),
         part / "institutions.parquet",
+    )
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {
+                    "work_id": work_id,
+                    "abstract": None,
+                    "topic_names": [],
+                    "primary_topic_name": "",
+                    "journal": None,
+                    "is_oa": False,
+                    "oa_url": None,
+                    "first_seen": "",
+                }
+                for work_id in ("W1", "W2", "W5")
+            ],
+            schema=rx.global_partition.WORK_RAW_FIELDS_SCHEMA,
+        ),
+        part / "work_raw_fields.parquet",
     )
     out = tmp_path / "norway"
     base = [
