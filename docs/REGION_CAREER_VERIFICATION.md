@@ -79,3 +79,6 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   403, Denmark 140 of 481, Hong Kong 133 of 413).
 - R2: a plan of 2,545 PUTs was applied as 2,545 PUTs, and the replay plan shows 0. The five tracked
   `index.json` files are in the commit (Denmark's is R2-only).
+- Live, after Pages run 48247135519 for 072a0a95d (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
+  390 px): all six regions show the expected early-career counts, with no "not loaded" panel, no errors and no
+  horizontal overflow.
