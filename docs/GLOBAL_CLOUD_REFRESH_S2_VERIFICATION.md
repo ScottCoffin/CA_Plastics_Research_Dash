@@ -178,3 +178,31 @@ that value. The 157 rebuilt regions matched; the 51 regions the delta did not to
 the staleness check failed on the timestamp alone (reproduced locally by rebuilding `countries.json` and checking
 Seychelles). By design an unaffected region keeps its published copy, so the freshness check now passes when only
 `generated_at` differs and still fails on any other change. The parity and publish-plan phases did not run.
+
+## Fifth hosted delta dry run: first green end to end (2026-12-09)
+
+Run 48345286472, mode `delta`, commit `560a99bae`, same CURRENT revision (157 regions). Dispatched 16:08 UTC;
+**succeeded** at 17:59 UTC: 6,490 s (1 h 48 m) for the harness, every phase passed, peak RSS 3.24 GB.
+
+| Phase | Seconds | Note |
+|---|---:|---|
+| restore_parent + partition_before + restore + partition | 809 | |
+| affected + countries + california_page | 25 | |
+| regions | 3,583 | `--jobs 4`; 55% of the run; peak RSS 1.82 GB |
+| scope_overviews + global_flow | 43 | |
+| aggregate_views | 643 | includes Topics and the subtraction-based leave-one-out |
+| graphs + works_graph + graph_exports | 607 | |
+| checks | 671 | all PASS, including `build_region_pages.py --check` with the `generated_at` tolerance |
+| parity + publish_plan | 108 | 53,487 planned PUTs (no shadow baseline yet; see the slice 3 contract) |
+| total | 6,490 | output 5.0 GB, 266,207 files |
+
+Skipped by design: `check_region_links.py` (needs an assembled Framework site). The compare step against the
+committed PC release lists 2,830 changed tracked files and 32 new ones; the counts per scope are Norway 561,
+Kenya 135, Belgium 132, Thailand 107, Iceland 48, Fiji 34, global 28 and 15 for most other rebuilt regions. The
+15-file pattern fits timestamp-only rebuilds; the larger counts are the regions whose works changed in this
+revision. Not classified file by file.
+
+Next speed targets: the regions phase. After this run, `build_region_pages.py` reads authorships from the
+partition side table (commit 62de510b0: all 209 regions `--check` in 21 s instead of one raw scan per region), and
+a one-pass ambassador corpus load is in progress (the first version was slower than the per-region scan and
+went back for a fix).
