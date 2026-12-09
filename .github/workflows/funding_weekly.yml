@@ -1,0 +1,104 @@
+name: Weekly federal funding calls
+
+on:
+  schedule:
+    - cron: "23 9 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: funding-weekly
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh federal open calls
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            requirements/lock.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install -c requirements/lock.txt -e .
+
+      - name: Fetch, check, and install the feed
+        env:
+          OUTPUT_PATH: site/data/global/funding_calls.json
+        run: |
+          set -euo pipefail
+          temporary_output="$RUNNER_TEMP/funding_calls.json"
+          # The builder keeps each call's first_seen from the file at --out, so start from the committed feed.
+          if [[ -f "$OUTPUT_PATH" ]]; then cp "$OUTPUT_PATH" "$temporary_output"; fi
+          python scripts/build_federal_calls.py --live --out "$temporary_output"
+          python -m json.tool "$temporary_output" >/dev/null
+          cp "$temporary_output" "$OUTPUT_PATH"
+          cmp --silent "$temporary_output" "$OUTPUT_PATH"
+
+      - name: Commit the checked funding feed
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          path="site/data/global/funding_calls.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          git diff --cached --quiet && echo "No funding call changes" && exit 0
+          git commit -m "chore: weekly federal funding calls"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$DEFAULT_BRANCH"; then
+              exit 0
+            fi
+            if (( attempt == 3 )); then
+              echo "Push failed after $attempt attempts."
+              exit 1
+            fi
+            git fetch origin "$DEFAULT_BRANCH"
+            git rebase FETCH_HEAD
+          done
+
+      - name: Report failed funding feed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          issue_title="Funding feed: must-catch call missing"
+          body="$(cat <<EOF
+          The weekly federal funding feed failed while fetching or checking the live feed. No feed commit was made by the failed refresh.
+
+          Run details: $RUN_URL
+
+          Open the run log to inspect the failed fetch or missing must-catch canary.
+          EOF
+          )"
+          open_issues="$(gh -R "$REPOSITORY" issue list \
+            --state open \
+            --search "in:title Funding feed must-catch call missing" \
+            --limit 100 \
+            --json number,title)"
+          issue_number="$(jq -r --arg title "$issue_title" '.[] | select(.title == $title) | .number' <<<"$open_issues" | head -n 1)"
+          if [[ -n "$issue_number" ]]; then
+            gh -R "$REPOSITORY" issue comment "$issue_number" --body "$body"
+            echo "Commented on open issue #$issue_number."
+          else
+            gh -R "$REPOSITORY" issue create --title "$issue_title" --body "$body"
+            echo "Opened an issue for the federal funding feed."
+          fi

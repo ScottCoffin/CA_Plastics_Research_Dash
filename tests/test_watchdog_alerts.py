@@ -35,6 +35,12 @@ def test_watchdog_monitors_weekly_alert_feed() -> None:
     pages_script = "\n".join(step.get("run", "") for step in pages_job["steps"])
     assert 'workflow="build_deploy.yml"' in pages_script
 
+    assert "funding-feed" in jobs
+    funding_script = "\n".join(step.get("run", "") for step in jobs["funding-feed"]["steps"])
+    assert 'workflow="funding_weekly.yml"' in funding_script
+    assert "age_hours < 192" in funding_script
+    assert '"in_progress" || "$status" == "queued"' in funding_script
+
 
 def test_weekly_feed_always_uploads_status_artifact() -> None:
     workflow_text = ALERTS_PATH.read_text(encoding="utf-8")
