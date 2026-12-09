@@ -407,3 +407,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | EM-SCOPE-AGG-FIELDS live smoke | Haiku (haiku-developer) | Playwright: aggregate Topics, Evidence journal filter, overview totals, Kenya control at 1440/390 | Accepted; 14/14 loads clean |
 | 2026-12-09 | EM-SCOPE-4 contract | Codex Sol (atlas43) | Module inventory, presence rule, scope-module-v1 payloads, routes/SEO, 4 slices | Accepted as written; implementation not started |
 | 2026-12-09 | EM-SCOPE-4 slice 1 | Codex Luna (atlas47) | scope-module-v1 payload builder + check | Accepted; lead dropped two unused constants |
+| 2026-12-09 | EM-SCOPE-4 slice 2 | Codex Luna x2 (atlas48 registry, atlas49 Framework) | Module presence in registry + routes + generic module page | Accepted; lead updated two route-inventory tests and ran a local end-to-end build with a sample payload |

@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from atlas.build.scope_modules import validate_payload  # noqa: E402
 from atlas.regions.atlas import AtlasRegion, atlas_regions, region_routes  # noqa: E402
 from atlas.regions.continents import continent_for  # noqa: E402
 from atlas.regions.hosting import HOSTING_SIZES, PILOTS, hosting_sizes, measure_payload  # noqa: E402
@@ -50,7 +51,7 @@ JS_HEADER = (
     "// framework/region_templates/routes.json. Do not edit by hand; rerun the script.\n"
     "// ATLAS_REGIONS: every region with an atlas folder, in registry order. `templated` marks\n"
     "// scopes whose concrete routes use framework/src/[scope].\n"
-    "// hostingTier selects the data host.\n"
+    "// hostingTier selects the data host; modules lists validated scope-module-v1 routes.\n"
     "// REGION_ROUTES: [label, route] for the templated region pages, in menu order "
     "(home excluded).\n"
 )
@@ -116,8 +117,7 @@ def render_regions_json(
 ) -> str:
     """Registry for the scope switcher: one row per atlas region with the counts the shell shows.
 
-    ``modules`` lists the California-style module pages (Monitoring, Funding, Policy, Resources)
-    that exist for the region, so a tab appears only where its page does.
+    ``modules`` lists California module pages and validated module payloads for other scopes.
     """
     # R2-tier regions keep index.json and institutions.json off Git, so a clean checkout cannot
     # recount them; keep the committed counts for those instead of writing nulls (stable --check).
@@ -136,12 +136,47 @@ def render_regions_json(
         institutions = _json_file(data / "institutions.json")
         authors = index.get("authors") if index else None
         insts = institutions.get("institutions") if institutions else None
-        modules = [
-            [label, key]
-            for key, label in CALIFORNIA_MODULE_PAGES
-            if region.slug == "california"
-            and (root / SRC_DIR / "california" / f"{key}.md").is_file()
-        ]
+        if region.slug == "california":
+            modules = [
+                [label, key]
+                for key, label in CALIFORNIA_MODULE_PAGES
+                if (root / SRC_DIR / "california" / f"{key}.md").is_file()
+            ]
+        else:
+            module_dir = data / "modules"
+            if region.hosting_tier == "r2" and not module_dir.exists():
+                modules = before.get("modules", [])
+            else:
+                modules = []
+                for key, label in CALIFORNIA_MODULE_PAGES:
+                    path = module_dir / f"{key}.json"
+                    if not path.exists():
+                        continue
+                    try:
+                        payload = json.loads(path.read_text(encoding="utf-8"))
+                    except (OSError, ValueError) as exc:
+                        print(
+                            f"{path.relative_to(root).as_posix()}: invalid JSON ({exc})",
+                            file=sys.stderr,
+                        )
+                        continue
+                    problems = validate_payload(payload)
+                    if problems:
+                        print(
+                            f"{path.relative_to(root).as_posix()}: invalid scope module: "
+                            + "; ".join(problems),
+                            file=sys.stderr,
+                        )
+                        continue
+                    scope = payload.get("scope")
+                    if scope.get("slug") != region.slug or payload.get("module") != key:
+                        print(
+                            f"{path.relative_to(root).as_posix()}: scope/module mismatch "
+                            f"(expected {region.slug}/{key})",
+                            file=sys.stderr,
+                        )
+                        continue
+                    modules.append([label, key])
         rows.append(
             {
                 "slug": region.slug,
@@ -218,12 +253,20 @@ def render_registry_js(
         institutions = json.dumps(row.get("institutions"))
         iso = json.dumps(row.get("iso"))
         continent = json.dumps(row.get("continent"))
+        modules = json.dumps(
+            [
+                item[1]
+                for item in row.get("modules", [])
+                if isinstance(item, list) and len(item) == 2
+            ]
+        )
         lines.append(
             f"  Object.freeze({{slug: {js_string(region.slug)}, name: {js_string(region.name)}, "
             f'kind: "country", parent: {parent_value}, '
             f'hostingTier: "{region.hosting_tier}", views: Object.freeze({views}), '
             f"works: {works}, authors: {authors}, institutions: {institutions}, "
-            f"templated: {flag}, iso: {iso}, continent: {continent}}}),\n"
+            f"templated: {flag}, iso: {iso}, continent: {continent}, "
+            f"modules: Object.freeze({modules})}}),\n"
         )
     if aggregate_routes:
         for slug, name, kind, parent in AGGREGATES:
@@ -232,12 +275,19 @@ def render_registry_js(
             works = json.dumps(row.get("works"))
             authors = json.dumps(row.get("authors"))
             institutions = json.dumps(row.get("institutions"))
+            modules = json.dumps(
+                [
+                    item[1]
+                    for item in row.get("modules", [])
+                    if isinstance(item, list) and len(item) == 2
+                ]
+            )
             lines.append(
                 f"  Object.freeze({{slug: {js_string(slug)}, name: {js_string(name)}, "
                 f"kind: {js_string(kind)}, parent: {js_string(parent) if parent else 'null'}, "
                 f'hostingTier: "r2", views: Object.freeze({views}), '
                 f"works: {works}, authors: {authors}, institutions: {institutions}, "
-                "templated: true}),\n"
+                f"modules: Object.freeze({modules}), templated: true}}),\n"
             )
     lines.append("]);\n")
     lines.append("export const REGION_ROUTES = Object.freeze([\n")

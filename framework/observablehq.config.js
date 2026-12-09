@@ -130,8 +130,12 @@ const REGION_SHELLS = {
 // Generated registry membership is the allowlist for concrete pages. Aggregate scopes enter this
 // list only when build_region_routes.py is run with ATLAS_AGGREGATE_ROUTES=1.
 export function scopeDynamicPaths(regions = ATLAS_REGIONS, routes = REGION_ROUTES) {
-  return regions.filter(({templated}) => templated).flatMap(({slug}) => [
-    ...new Set(["index", ...routes.map(([, route]) => route), "institution", "topics"]),
+  const moduleKeys = new Set(["monitoring", "funding", "policy", "resources"]);
+  return regions.filter(({templated}) => templated).flatMap(({slug, modules}) => [
+    ...new Set([
+      "index", ...routes.map(([, route]) => route), "institution", "topics",
+      ...(Array.isArray(modules) ? modules.filter((module) => moduleKeys.has(module)) : []),
+    ]),
   ].map((route) => `/${slug}/${route}`));
 }
 

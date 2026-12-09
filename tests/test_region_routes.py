@@ -160,17 +160,94 @@ def test_region_routes_reads_routes_json(tmp_path: Path) -> None:
     assert region_routes(make_tree(tmp_path)) == (("Authors", "authors"), ("About", "about"))
 
 
+def _module_payload(slug="norway", module="policy"):
+    return {
+        "schema_version": "scope-module-v1",
+        "scope": {"slug": slug, "name": "Norway", "kind": "country"},
+        "module": module,
+        "generated_at": "2026-12-09T12:00:00Z",
+        "items": [
+            {
+                "id": "item-1",
+                "title": "Example",
+                "url": "https://example.org/",
+                "kind": "policy",
+                "note": None,
+                "jurisdiction": "Norway",
+                "source_ids": ["source-1"],
+            }
+        ],
+        "provenance": [
+            {
+                "source_id": "source-1",
+                "name": "Example source",
+                "url": None,
+                "checked_at": None,
+                "basis": "curated",
+                "citation": None,
+            }
+        ],
+        "privacy": {"public_only": True, "contains_personal_data": False},
+    }
+
+
+def test_country_modules_require_valid_matching_payloads_and_ca_stays_file_based(tmp_path, capsys):
+    root = make_tree(tmp_path)
+    module_dir = root / "site/data/norway/modules"
+    module_dir.mkdir()
+    (module_dir / "policy.json").write_text(json.dumps(_module_payload()), encoding="utf-8")
+    (module_dir / "funding.json").write_text("not json", encoding="utf-8")
+    (module_dir / "resources.json").write_text(
+        json.dumps(_module_payload(slug="brazil", module="resources")), encoding="utf-8"
+    )
+    # California's four tabs continue to follow its existing page files, regardless of payloads.
+    california = root / "framework/src/california"
+    california.mkdir()
+    for key, _ in BRR.CALIFORNIA_MODULE_PAGES:
+        (california / f"{key}.md").write_text("page", encoding="utf-8")
+
+    rendered = BRR.render_regions_json(root, atlas_regions(root))
+    rows = {row["slug"]: row for row in json.loads(rendered)["regions"]}
+    assert rows["norway"]["modules"] == [["Policy", "policy"]]
+    assert rows["california"]["modules"] == [
+        [label, key] for key, label in BRR.CALIFORNIA_MODULE_PAGES
+    ]
+    errors = capsys.readouterr().err
+    assert "norway/modules/funding.json: invalid JSON" in errors
+    assert "norway/modules/resources.json: scope/module mismatch" in errors
+    assert BRR.main(["--root", str(root)]) == 0
+    assert BRR.main(["--check", "--root", str(root)]) == 0
+
+
+def test_r2_missing_modules_directory_preserves_committed_presence(tmp_path):
+    root = make_tree(tmp_path)
+    norway = next(region for region in atlas_regions(root) if region.slug == "norway")
+    r2_norway = AtlasRegion(norway.slug, norway.name, templated=True, hosting_tier="r2")
+    (root / BRR.REGIONS_JSON).parent.mkdir(parents=True, exist_ok=True)
+    (root / BRR.REGIONS_JSON).write_text(
+        json.dumps({"regions": [{"slug": "norway", "modules": [["Policy", "policy"]]}]}),
+        encoding="utf-8",
+    )
+    rendered = BRR.render_regions_json(root, (r2_norway,))
+    row = json.loads(rendered)["regions"][0]
+    assert row["modules"] == [["Policy", "policy"]]
+
+
 def test_shared_scope_pages_and_concrete_route_inventory() -> None:
     pages = ROOT / "framework" / "src" / "[scope]"
     expected = {
         "about",
         "authors",
         "evidence",
+        "funding",
         "glossary",
         "index",
         "institution",
         "institutions",
+        "monitoring",
         "network",
+        "policy",
+        "resources",
         "search",
         "topics",
     }
@@ -298,12 +375,17 @@ def test_registry_js_lists_regions_and_routes() -> None:
             AtlasRegion("norway", "Norway", templated=True),
         ),
         (("Authors", "authors"),),
+        scope_rows=[
+            {"slug": "california", "modules": [["Policy", "policy"]]},
+            {"slug": "norway", "modules": [["Policy", "policy"]]},
+        ],
     )
     assert 'slug: "norway", name: "Norway", kind: "country", parent: null' in js
     assert 'views: Object.freeze(["index", "evidence", "authors",' in js
     assert '"network", "topics"])' in js
     assert 'hostingTier: "pages", views: Object.freeze(' in js
     assert "institutions: null, templated: true" in js
+    assert 'modules: Object.freeze(["policy"])' in js
     assert '  Object.freeze(["Authors", "authors"]),\n' in js
     assert "framework/src/[scope]" in js
     assert js.endswith("]);\n")
@@ -342,7 +424,10 @@ def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root
     assert "topics" in aggregates[0]["views"]
     js = (root / BRR.REGISTRY_JS).read_text(encoding="utf-8")
     assert 'slug: "africa", name: "Africa", kind: "continent", parent: "world"' in js
-    assert "works: 136074, authors: 325070, institutions: 19206, templated: true" in js
+    assert (
+        "works: 136074, authors: 325070, institutions: 19206, "
+        "modules: Object.freeze([]), templated: true"
+    ) in js
     assert BRR.main(["--check", "--root", str(root), "--aggregate-root", str(aggregate_root)]) == 0
 
     assert BRR.main(["--root", str(root)]) == 0
