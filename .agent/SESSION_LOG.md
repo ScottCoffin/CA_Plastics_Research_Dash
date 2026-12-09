@@ -364,3 +364,4 @@
 | 2026-12-09 | REGION-CAREER batch 3 | 6 regions, 2,361 credits, 906 early-career; R2 2,545 PUTs, replay 0 |
 | 2026-12-09 | REGION-CAREER batch 4 | 5 regions, 2,224 credits, 798 early-career; R2 2,426 PUTs, replay 0 |
 | 2026-12-09 | EM-SCOPE-AGG-FIELDS | Journal, domain tags, Topics and totals for World + 6 continents; R2 153 PUTs, replay 0; deploy 48346516673; live smoke 14/14 clean |
+| 2026-12-09 | EM-SCOPE-4 slice 1 | Module payload builder from confirmed region.yml items; 0 payloads today; 10 tests |
