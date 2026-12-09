@@ -12,7 +12,7 @@ metadata:
 
 Route bounded worker tasks to Codex first (owner 2026-11-28: "ensure Codex can run anything needed for our work and delegate to Codex models as much as possible"):
 - **Default: Codex `gpt-6-luna`** for Python, JS, Framework, CSS and Worker TypeScript alike (`codex exec --sandbox workspace-write -m gpt-6-luna -C 'C:\codexws\atlas'`). Keep up to 5 workers busy on disjoint files (owner raised the cap from 3 to 5 on 2026-11-28).
-- **Codex Sol (the config default, `gpt-6.2-sol`)** for security or data-rights work (Worker auth, sign-up, membership, D1 migrations), cross-cutting design, a Luna job that failed one retry, and pre-deploy reviews of outward-facing changes. Its 2026-11-28 mail review found 2 real pre-existing auth issues and 1 Outlook issue.
+- **Codex Sol (name it: `-m gpt-6-sol`; verified 2026-12-09 that `~/.codex/config.toml` defaults to `gpt-6-luna`, so a dispatch without `-m` runs Luna)** for security or data-rights work (Worker auth, sign-up, membership, D1 migrations), cross-cutting design, a Luna job that failed one retry, and pre-deploy reviews of outward-facing changes. Its 2026-11-28 mail review found 2 real pre-existing auth issues and 1 Outlook issue.
 - **Haiku (`haiku-developer`)** only as a fallback: when a step needs network (OpenAlex/API fetches; the Codex sandbox is offline) or the ignored local data a worktree lacks.
 - **Discovery before a brief** -> an Explore/Haiku scout or a read-only Luna run, not the lead reading files on Opus.
 - Small edits, `.agent/*`, gates, commits, pushes and deploys stay with the lead.
