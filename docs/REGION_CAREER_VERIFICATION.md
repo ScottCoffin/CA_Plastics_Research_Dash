@@ -94,3 +94,15 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
 - R2: a plan of 2,426 PUTs was applied as 2,426 PUTs, and the replay plan shows 0.
 - Live, after the Pages run for 2e1246055 (`#early=1` at 1440 and 390 px): all five regions show the expected
   early-career counts, with no errors and no horizontal overflow.
+
+## Batch 5 (2026-12-09)
+
+- Fetch: 2,765 credits for Greece, Belgium, Russia, Nigeria and Bangladesh (the free `/rate-limit` showed 5,415
+  credits left at 19:45 UTC, after the day's scheduled ingest; nothing else spends credits before the 00:00 UTC
+  reset).
+- Rebuild: `build_region_batch.py --jobs 3` in 171 s, exit 0; 20 timestamp-only files reverted. 3,011 profiles,
+  all with a first year, 1,244 early-career (Greece 162 of 504, Belgium 217 of 680, Russia 197 of 614, Nigeria
+  330 of 606, Bangladesh 338 of 607). Belgium is Pages-tier (676 author files in the commit); Greece's tracked
+  `index.json` is in the commit; the other three are R2-only.
+- R2: a plan of 2,386 PUTs (Greece, Russia, Nigeria, Bangladesh) was applied as 2,386 PUTs, and the replay plan
+  shows 0.
