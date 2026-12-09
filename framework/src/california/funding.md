@@ -74,6 +74,7 @@ title: Funding
 <section aria-labelledby="open-calls-heading" class="open-calls">
 <h2 id="open-calls-heading">Open funding calls</h2>
 <p class="data-note">Source: California Grants Portal (public domain), refreshed daily; calls are opportunities, not awards. <a href="https://data.ca.gov/dataset/california-grants-portal" target="_blank" rel="noreferrer">Dataset</a></p>
+<p class="data-note"><a href="../funding">Federal calls across the United States</a></p>
 <p id="open-calls-status" class="result-count" role="status" aria-live="polite"></p>
 <div id="open-calls"></div>
 </section>

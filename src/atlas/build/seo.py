@@ -35,6 +35,7 @@ PAGE_PATHS = (
     "/",
     "/explore",
     "/about",
+    "/funding",
     "/methods",
     f"{REGION_PATH}/",
     f"{REGION_PATH}/authors",
