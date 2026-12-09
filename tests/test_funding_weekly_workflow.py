@@ -50,3 +50,37 @@ def test_feed_step_seeds_the_previous_feed_so_first_seen_survives() -> None:
     seed = text.index('cp "$OUTPUT_PATH" "$temporary_output"')
     build = text.index("python scripts/build_federal_calls.py --live")
     assert seed < build
+
+
+def test_national_awards_job_is_independent_bounded_and_commits_only_checked_files() -> None:
+    workflow = yaml.safe_load(WORKFLOW_PATH.read_text(encoding="utf-8"))
+    job = workflow["jobs"]["national"]
+    steps = {step["name"]: step for step in job["steps"]}
+
+    sweep = steps["Sweep and validate national awards"]["run"]
+    assert "run_sweep scripts/ingest_usaspending.py 60" in sweep
+    assert "run_sweep scripts/ingest_nih_reporter.py 40" in sweep
+    assert "run_sweep scripts/ingest_nsf_awards.py 300" in sweep
+    assert '"$status" == "partial"' in sweep
+    assert '"$status" == "deferred"' in sweep
+    assert "scripts/build_national_relevance_queue.py" in sweep
+    assert 'cp "$output_path" "$temporary_output"' in sweep
+    assert 'python -m json.tool "$temporary_output"' in sweep
+
+    notify = steps["Notify owner about queued relevance reviews"]
+    assert "env.queue_added != '0'" == notify["if"]
+    assert "Funding: national awards to review" in notify["run"]
+    assert "There are $pending pending awards" in notify["run"]
+    assert (
+        "py -3.14 -m streamlit run scripts/review_grant_relevance_app.py -- --grants"
+        in notify["run"]
+    )
+
+    commit = steps["Commit checked awards and review queue"]["run"]
+    assert 'git add -- "$output_path" curation/grant_relevance.csv' in commit
+    assert "git rebase FETCH_HEAD" in commit
+    assert "site/data/global/funding_calls.json" not in commit
+    failure = steps["Report failed national awards feed"]
+    assert failure["if"] == "failure()"
+    assert 'issue_title="Funding feed: national awards sweep failed"' in failure["run"]
+    assert "needs:" not in job

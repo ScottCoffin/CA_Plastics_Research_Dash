@@ -439,8 +439,14 @@ def build_national_payload(
     query_config: Mapping[str, Any] | None = None,
     relevance: Mapping[str, bool] | None = None,
     owner_reviewed: Collection[str] | None = None,
+    pending_review: Collection[str] | None = None,
 ) -> dict[str, Any]:
-    """Build the national federal awards index from any available source tables."""
+    """Build the national federal awards index from any available source tables.
+
+    Rows that pass only on a strong abstract term, and rows still queued for owner
+    review (``pending_review``), are held back and counted in ``held_for_review``.
+    """
+    pending = frozenset(pending_review or ())
     checked_dates = checked_dates or {}
     state_metadata = state_metadata or {}
     rows: list[dict[str, Any]] = []
@@ -461,7 +467,15 @@ def build_national_payload(
         # Existing normalized plastic_related is the classifier result when no
         # query configuration is provided (fixture/library use).
         pass
-    reps = [row for row in reps if row.get("plastic_related") is True]
+
+    def held(row: Mapping[str, Any]) -> bool:
+        return (
+            row.get("_plastic_basis") == "abstract_strong_term"
+            or str(row.get("grant_key")) in pending
+        )
+
+    held_for_review = sum(row.get("plastic_related") is True and held(row) for row in reps)
+    reps = [row for row in reps if row.get("plastic_related") is True and not held(row)]
     by_ror, by_name = build_institution_index(institutions)
     local_matches: dict[str, set[str]] = {}
     local_ror_by_id: dict[str, tuple[str, str]] = {}
@@ -541,6 +555,7 @@ def build_national_payload(
             "input_rows": len(rows),
             "deduplicated_rows": len(representatives),
             "exported_rows": len(exported),
+            "held_for_review": held_for_review,
             "unassigned_rows": sum(row["scope_basis"] == "unassigned" for row in exported),
             "contract_rows": sum(row["record_type"] == "contract" for row in exported),
         },
@@ -602,7 +617,7 @@ def apply_plastic_decisions(
     """
 
     for row in rows:
-        row["plastic_related"], _basis = grant_plastic_decision(
+        row["plastic_related"], row["_plastic_basis"] = grant_plastic_decision(
             row.get("title"),
             row.get("abstract"),
             query_config,

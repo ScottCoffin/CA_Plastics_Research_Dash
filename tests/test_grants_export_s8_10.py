@@ -12,6 +12,7 @@ import pytest
 
 from atlas.build import grants_export as ge
 from atlas.ingest.grants.schema import GRANT_SCHEMA
+from atlas.query import load_query_config
 
 GENERATED = "2026-11-09T00:00:00Z"
 SECRET = "SYNTHETIC SECRET ABSTRACT TEXT"
@@ -366,6 +367,103 @@ def test_national_payload_privacy_geography_contract_and_size(tmp_path: Path) ->
     rows["1000000000000002"]["title"] = "Contact person@private.example"
     with pytest.raises(ValueError, match="email-like"):
         ge.write_national_payload(payload, tmp_path / "bad.json")
+
+
+def test_national_abstract_strong_term_is_held_until_owner_approves() -> None:
+    rows = [
+        _grant(
+            grant_key="3000000000000001",
+            source_award_id="TITLE",
+            title="Microplastic monitoring project",
+            abstract="A brief program description.",
+        ),
+        _grant(
+            grant_key="3000000000000002",
+            source_award_id="PENDING",
+            title="Pending water monitoring project",
+            abstract="Microplastics are measured in the watershed.",
+            org="Pending Research Institute",
+            amount=200000.0,
+        ),
+        _grant(
+            grant_key="3000000000000003",
+            source_award_id="APPROVED",
+            title="Approved water monitoring project",
+            abstract="Microplastics are measured in the watershed.",
+            org="Approved Research Institute",
+            amount=300000.0,
+        ),
+        _grant(
+            grant_key="3000000000000004",
+            source_award_id="DECLINED",
+            title="Declined water monitoring project",
+            abstract="Microplastics are measured in the watershed.",
+            org="Declined Research Institute",
+            amount=400000.0,
+        ),
+    ]
+    payload = ge.build_national_payload(
+        {"nih_reporter": rows},
+        generated_at=GENERATED,
+        query_config=load_query_config(Path("config/queries.yml")),
+        relevance={
+            "3000000000000003": True,
+            "3000000000000004": False,
+        },
+        owner_reviewed={"3000000000000003", "3000000000000004"},
+    )
+
+    assert {row["id"] for row in payload["rows"]} == {
+        "3000000000000001",
+        "3000000000000003",
+    }
+    assert payload["counts"]["held_for_review"] == 1
+
+
+def test_pending_queue_override_is_held_even_without_a_strong_term() -> None:
+    rows = [
+        _grant(
+            grant_key="3000000000000005",
+            source_award_id="QUEUED",
+            title="Queued water monitoring project",
+            abstract="A brief program description.",
+            org="Queued Research Institute",
+        )
+    ]
+    common = {
+        "generated_at": GENERATED,
+        "query_config": load_query_config(Path("config/queries.yml")),
+        "relevance": {"3000000000000005": True},
+        "owner_reviewed": set(),
+    }
+    published = ge.build_national_payload({"nih_reporter": rows}, **common)
+    held = ge.build_national_payload(
+        {"nih_reporter": rows}, pending_review={"3000000000000005"}, **common
+    )
+
+    assert [row["id"] for row in published["rows"]] == ["3000000000000005"]
+    assert held["rows"] == []
+    assert held["counts"]["held_for_review"] == 1
+
+
+def test_pending_review_loader_reads_only_undecided_national_rows(tmp_path: Path) -> None:
+    from atlas.build.curation import GRANT_RELEVANCE_HEADER, load_grant_pending_review
+
+    rows = {
+        "a": ("national: strong term in description only", "pending"),
+        "b": ("national: strong term in description only", "confirmed"),
+        "c": ("assisted call", ""),
+        "d": ("national: strong term in description only", ""),
+    }
+    lines = [",".join(GRANT_RELEVANCE_HEADER)]
+    for key, (reason, review) in rows.items():
+        values = {"grant_key": key, "plastic_related": "true", "reason": reason}
+        values["owner_review"] = review
+        lines.append(",".join(values.get(column, "") for column in GRANT_RELEVANCE_HEADER))
+    path = tmp_path / "grant_relevance.csv"
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    assert load_grant_pending_review(path) == {"a", "d"}
 
 
 def test_missing_national_source_is_reported_without_blocking_others() -> None:

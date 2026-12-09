@@ -376,3 +376,4 @@
 | 2026-12-09 | FUND-GLOBAL slice 4A-C | National sweeps for USAspending (with DoD contracts), NIH, NSF; gate 4,732 passed |
 | 2026-12-09 | FUND-GLOBAL slice 4D | National awards export (funding-awards-v1) + national email scrub fix; gate 4,739 passed; not published (relevance follow-up) |
 | 2026-12-09 | FUND-GLOBAL relevance queue | 113 national strong-term-only awards queued for owner review (H87); relevance tests 87 passed |
+| 2026-12-09 | FUND-GLOBAL slice 4E | Weekly national awards job + review hold (130 published, 112 held); full gate in a clean worktree |

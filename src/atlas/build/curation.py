@@ -223,6 +223,18 @@ def load_grant_owner_reviewed(path: str | Path) -> frozenset[str]:
     )
 
 
+def load_grant_pending_review(path: str | Path, reason_prefix: str = "national:") -> frozenset[str]:
+    """Grant keys queued for owner review (reason prefix) that the owner has not yet decided."""
+    if not Path(path).exists():
+        return frozenset()
+    return frozenset(
+        row["grant_key"]
+        for _number, row in _read(path, GRANT_RELEVANCE_HEADER)
+        if (row.get("reason") or "").startswith(reason_prefix)
+        and (row.get("owner_review") or "").strip() in {"", "pending"}
+    )
+
+
 def load_work_relevance(path: str | Path) -> dict[str, bool]:
     """Return ``{work_id: plastic_related}`` from ``work_relevance.csv``.
 

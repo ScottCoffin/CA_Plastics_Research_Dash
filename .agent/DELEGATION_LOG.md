@@ -420,3 +420,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | FUND-GLOBAL slice 4A-C | Codex Luna x3 (atlas63-65) | National USAspending/NIH/NSF sweeps | Accepted; lead ran each live once (196/66/29 rows) and audited privacy |
 | 2026-12-09 | FUND-GLOBAL slice 4D + correction | Codex Luna (atlas66, atlas67), Gemini review | National funding-awards-v1 export; national email scrub + partial status | Accepted; output not published until national relevance is tightened |
 | 2026-12-09 | FUND-GLOBAL relevance queue | Codex Luna (atlas68) | National review queue + app --grants | Accepted; lead ran the queue builder (113 pending rows) and added owner task H87 |
+| 2026-12-09 | FUND-GLOBAL slice 4E | Codex Luna (atlas69), Gemini review | Weekly national awards job with review hold | Accepted after lead fixes (caps headroom, pending-key hold, notify after push); Gemini history-window finding becomes slice 4F |

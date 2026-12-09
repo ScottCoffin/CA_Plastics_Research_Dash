@@ -102,3 +102,137 @@ jobs:
             gh -R "$REPOSITORY" issue create --title "$issue_title" --body "$body"
             echo "Opened an issue for the federal funding feed."
           fi
+
+  national:
+    name: Refresh national federal awards
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            requirements/lock.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install -c requirements/lock.txt -e .
+
+      - name: Sweep and validate national awards
+        run: |
+          set -euo pipefail
+          run_sweep() {
+            local output status
+            output="$(python "$1" --incremental --scope national --max-requests "$2")"
+            echo "$output"
+            status="$(python -c 'import json,sys; print(json.loads(sys.stdin.read()).get("status", "ok"))' <<<"$output")"
+            if [[ "$status" == "partial" || "$status" == "deferred" ]]; then
+              echo "National awards sweep $1 ended $status."
+              return 1
+            fi
+          }
+          # Caps leave headroom over the measured weekly need (8, 8 and 104 requests on 2026-12-09).
+          run_sweep scripts/ingest_usaspending.py 60
+          run_sweep scripts/ingest_nih_reporter.py 40
+          run_sweep scripts/ingest_nsf_awards.py 300
+
+          queue_output="$(python scripts/build_national_relevance_queue.py)"
+          echo "$queue_output"
+          echo "queue_added=$(python -c 'import json,sys; print(json.loads(sys.stdin.read())["missing"])' <<<"$queue_output")" >> "$GITHUB_ENV"
+
+          output_path="site/data/global/funding_awards.json"
+          temporary_output="$RUNNER_TEMP/funding_awards.json"
+          if [[ -f "$output_path" ]]; then cp "$output_path" "$temporary_output"; fi
+          python scripts/build_grants_export.py --scope national --output "$temporary_output"
+          python -m json.tool "$temporary_output" >/dev/null
+
+      - name: Commit checked awards and review queue
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          output_path="site/data/global/funding_awards.json"
+          temporary_output="$RUNNER_TEMP/funding_awards.json"
+          cp "$temporary_output" "$output_path"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$output_path" curation/grant_relevance.csv
+          git diff --cached --quiet && echo "No national funding award or review queue changes" && exit 0
+          git commit -m "chore: weekly national funding awards"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$DEFAULT_BRANCH"; then
+              exit 0
+            fi
+            if (( attempt == 3 )); then
+              echo "Push failed after $attempt attempts."
+              exit 1
+            fi
+            git fetch origin "$DEFAULT_BRANCH"
+            git rebase FETCH_HEAD
+          done
+
+      - name: Notify owner about queued relevance reviews
+        if: env.queue_added != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          pending="$(python -c 'import csv; rows=list(csv.DictReader(open("curation/grant_relevance.csv", newline="", encoding="utf-8"))); print(sum(row.get("reason", "").startswith("national:") and row.get("owner_review", "").strip() in {"", "pending"} for row in rows))')"
+          issue_title="Funding: national awards to review"
+          body="$(cat <<EOF
+          The national awards sweep added $queue_added new awards to the relevance review queue. There are $pending pending awards in the queue.
+
+          On your PC, pull main, refresh the local national tables (about 2.5 minutes, free public APIs), then run the review app from the repository root:
+
+          \`\`\`powershell
+          py -3.14 scripts/ingest_usaspending.py --incremental --scope national --max-requests 60
+          py -3.14 scripts/ingest_nih_reporter.py --incremental --scope national --max-requests 40
+          py -3.14 scripts/ingest_nsf_awards.py --incremental --scope national --max-requests 300
+          \`\`\`
+
+          \`\`\`powershell
+          py -3.14 -m streamlit run scripts/review_grant_relevance_app.py -- --grants data/interim/funding_national/usaspending.parquet --grants data/interim/funding_national/nih_reporter.parquet --grants data/interim/funding_national/nsf_awards.parquet
+          \`\`\`
+
+          Run details: $RUN_URL
+          EOF
+          )"
+          open_issues="$(gh -R "$REPOSITORY" issue list --state open --search "in:title Funding national awards to review" --limit 100 --json number,title)"
+          issue_number="$(jq -r --arg title "$issue_title" '.[] | select(.title == $title) | .number' <<<"$open_issues" | head -n 1)"
+          if [[ -n "$issue_number" ]]; then
+            gh -R "$REPOSITORY" issue comment "$issue_number" --body "$body"
+          else
+            gh -R "$REPOSITORY" issue create --title "$issue_title" --body "$body"
+          fi
+
+      - name: Report failed national awards feed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          issue_title="Funding feed: national awards sweep failed"
+          body="$(cat <<EOF
+          The weekly national awards sweep failed, so this run did not commit its awards export or relevance queue.
+
+          Run details: $RUN_URL
+          EOF
+          )"
+          open_issues="$(gh -R "$REPOSITORY" issue list --state open --search "in:title Funding feed national awards sweep failed" --limit 100 --json number,title)"
+          issue_number="$(jq -r --arg title "$issue_title" '.[] | select(.title == $title) | .number' <<<"$open_issues" | head -n 1)"
+          if [[ -n "$issue_number" ]]; then
+            gh -R "$REPOSITORY" issue comment "$issue_number" --body "$body"
+          else
+            gh -R "$REPOSITORY" issue create --title "$issue_title" --body "$body"
+          fi

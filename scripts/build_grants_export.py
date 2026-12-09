@@ -16,7 +16,11 @@ from pathlib import Path
 import pyarrow.parquet as pq
 import yaml
 
-from atlas.build.curation import load_grant_owner_reviewed, load_grant_relevance
+from atlas.build.curation import (
+    load_grant_owner_reviewed,
+    load_grant_pending_review,
+    load_grant_relevance,
+)
 from atlas.build.grants_export import (
     build_from_paths,
     build_national_payload,
@@ -101,6 +105,7 @@ def main(argv: list[str] | None = None) -> int:
             query_config=query_config,
             relevance=relevance,
             owner_reviewed=owner_reviewed,
+            pending_review=load_grant_pending_review(args.relevance),
         )
         try:
             sizes = write_national_payload(payload, output, check=args.check)

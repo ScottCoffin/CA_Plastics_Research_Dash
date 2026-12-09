@@ -63,3 +63,23 @@ export in slice D omits it, as section 4 of the contract requires. A weekly nati
   water revolving-fund capitalization grants. Before slice 5 shows awards: judge USAspending descriptions with the
   abstract rules in the national export and send the remaining uncertain rows through the grant relevance review
   app (`scripts/review_grant_relevance_app.py`).
+
+## Slice E: weekly national awards and review hold
+
+The weekly workflow now runs the national award sweep in its own job, alongside the existing federal calls job.
+It incrementally refreshes USAspending, NIH RePORTER and NSF Award Search with request caps of 8, 8 and 104,
+respectively. Those caps match the measured current and prior fiscal year workload. A source status of `partial`
+or `deferred` fails the national job before it commits anything. The existing calls job can still complete and
+commit its calls feed independently.
+
+The job adds newly found description-only awards to `curation/grant_relevance.csv`, builds and validates a
+temporary copy of the national awards JSON, and commits only that checked JSON and the review CSV. When new
+review rows are added, it comments on or opens one `Funding: national awards to review` issue with the pending
+count and the review app command. A failed national run opens or comments on the separate
+`Funding feed: national awards sweep failed` issue. The watchdog remains unchanged because it already dispatches
+this workflow when the funding feed is stale.
+
+National awards whose strong plastic term appears only in the long description are held out of the public export
+while `owner_review` is pending or empty. The export reports their number as `held_for_review`. A plastic-related
+owner decision releases a row; a not-plastic-related owner decision keeps it out. Title-basis awards continue to
+publish under the existing rule, and California export bytes are unchanged.
