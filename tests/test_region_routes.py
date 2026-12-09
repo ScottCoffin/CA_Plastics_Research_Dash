@@ -346,6 +346,15 @@ const expert = fixHtml(
   [{slug: "california", name: "California", kind: "country", templated: false}]
 );
 assert.ok(!expert.includes('rel="canonical"'));
+// Noindex aggregate utility pages (search) keep their canonical: the deploy check requires it.
+const worldSearch = fixHtml(
+  '<html><head><meta name="robots" content="noindex, nofollow"></head><body>Search</body></html>',
+  "world/search",
+  [{slug: "world", name: "World", kind: "world", templated: true}]
+);
+assert.ok(worldSearch.includes(
+  '<link rel="canonical" href="https://plastiverse.live/world/search">'
+));
 const unknownScope = fixHtml(
   "<html><head></head><body>Unknown</body></html>",
   "unknown/evidence",
