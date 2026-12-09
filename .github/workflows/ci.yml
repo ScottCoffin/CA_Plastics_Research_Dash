@@ -58,6 +58,10 @@ jobs:
       - name: Check generated region registry and receipts
         run: python scripts/build_region_routes.py --check
 
+      # EM-SCOPE-4: committed scope module payloads must match the confirmed region.yml items.
+      - name: Check scope module payloads
+        run: python scripts/build_scope_modules.py --check
+
       - name: Check scope payload budgets (EM-SCOPE-1)
         run: python scripts/check_scope_payload_budget.py --committed --require-evidence
 
