@@ -1,0 +1,9 @@
+User-agent: usasearch  
+Crawl-delay: 2
+
+User-agent: *
+Crawl-delay: 10
+
+Sitemap: https://serdp-estcp.mil/sitemap/contentsitemapindex.xml
+Sitemap: https://serdp-estcp.mil/sitemap/taxonomysitemapindex.xml
+Sitemap: https://serdp-estcp.mil/sitemap/filesitemapindex.xml

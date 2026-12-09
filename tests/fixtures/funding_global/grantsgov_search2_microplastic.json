@@ -1,0 +1,313 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.Ik5SKzdSZldDVXVqMkJiSldLUzR0ZUZlaTZXa3BPa1BBVlRPT2x6M1NMS1k9Ig.ITMU4GizfP7zeG-n7IMRlG62c6Td0gt3nzA1YlSBQL4",
+  "data": {
+    "searchParams": {
+      "resultType": "json",
+      "searchOnly": false,
+      "oppNum": "",
+      "cfda": "",
+      "sortBy": "",
+      "oppStatuses": "forecasted|posted",
+      "startRecordNum": 0,
+      "eligibilities": "",
+      "fundingInstruments": "",
+      "fundingCategories": "",
+      "agencies": "",
+      "rows": 25,
+      "keyword": "microplastic",
+      "keywordEncoded": true
+    },
+    "hitCount": 5,
+    "startRecord": 0,
+    "oppHits": [
+      {
+        "id": "364344",
+        "number": "EPA-OA-OASES-26-11",
+        "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+        "agencyCode": "EPA",
+        "agency": "Environmental Protection Agency",
+        "openDate": "12/04/2026",
+        "closeDate": "02/03/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "66.511"
+        ]
+      },
+      {
+        "id": "363917",
+        "number": "CDC-RFA-EH-27-0074",
+        "title": "State Biomonitoring Cooperative Agreement",
+        "agencyCode": "HHS-CDC-NCEH",
+        "agency": "Centers for Disease Control - NCEH",
+        "openDate": "09/22/2026",
+        "closeDate": "",
+        "oppStatus": "forecasted",
+        "docType": "forecast",
+        "cfdaList": [
+          "93.070"
+        ]
+      },
+      {
+        "id": "362996",
+        "number": "RFA-ES-27-003",
+        "title": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
+        "agencyCode": "HHS-NIH11",
+        "agency": "National Institutes of Health",
+        "openDate": "06/29/2026",
+        "closeDate": "",
+        "oppStatus": "forecasted",
+        "docType": "forecast",
+        "cfdaList": [
+          "93.113"
+        ]
+      },
+      {
+        "id": "361438",
+        "number": "PAR-28-014",
+        "title": "Early-Onset Cancers: Investigating Etiology, Mechanisms, and Early Detection Strategies (RP1 Clinical Trials Optional)",
+        "agencyCode": "HHS-NIH11",
+        "agency": "National Institutes of Health",
+        "openDate": "10/14/2026",
+        "closeDate": "10/11/2029",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.113",
+          "93.393"
+        ]
+      },
+      {
+        "id": "356612",
+        "number": "HDTRA1-25-S-0001",
+        "title": "Fundamental Research to Counter Weapons of Mass Destruction",
+        "agencyCode": "DOD-DTRA",
+        "agency": "Defense Threat Reduction Agency",
+        "openDate": "10/01/2024",
+        "closeDate": "09/30/2034",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.351"
+        ]
+      }
+    ],
+    "oppStatusOptions": [
+      {
+        "label": "posted",
+        "value": "posted",
+        "count": 3
+      },
+      {
+        "label": "closed",
+        "value": "closed",
+        "count": 1
+      },
+      {
+        "label": "archived",
+        "value": "archived",
+        "count": 60
+      },
+      {
+        "label": "forecasted",
+        "value": "forecasted",
+        "count": 2
+      }
+    ],
+    "dateRangeOptions": [
+      {
+        "label": "Posted Date - Last 1 Week",
+        "value": "7",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 2 Weeks",
+        "value": "14",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 3 Weeks",
+        "value": "21",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 4 Weeks",
+        "value": "28",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 5 Weeks",
+        "value": "35",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 6 Weeks",
+        "value": "42",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 7 Weeks",
+        "value": "49",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 8 Weeks",
+        "value": "56",
+        "count": 1
+      }
+    ],
+    "suggestion": "",
+    "eligibilities": [
+      {
+        "label": "City or township governments",
+        "value": "02",
+        "count": 3
+      },
+      {
+        "label": "County governments",
+        "value": "01",
+        "count": 3
+      },
+      {
+        "label": "For profit organizations other than small businesses",
+        "value": "22",
+        "count": 2
+      },
+      {
+        "label": "Independent school districts",
+        "value": "05",
+        "count": 3
+      },
+      {
+        "label": "Native American tribal governments (Federally recognized)",
+        "value": "07",
+        "count": 3
+      },
+      {
+        "label": "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "value": "11",
+        "count": 3
+      },
+      {
+        "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "12",
+        "count": 3
+      },
+      {
+        "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "13",
+        "count": 3
+      },
+      {
+        "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "value": "25",
+        "count": 3
+      },
+      {
+        "label": "Private institutions of higher education",
+        "value": "20",
+        "count": 3
+      },
+      {
+        "label": "Public and State controlled institutions of higher education",
+        "value": "06",
+        "count": 3
+      },
+      {
+        "label": "Public housing authorities/Indian housing authorities",
+        "value": "08",
+        "count": 3
+      },
+      {
+        "label": "Small businesses",
+        "value": "23",
+        "count": 2
+      },
+      {
+        "label": "Special district governments",
+        "value": "04",
+        "count": 3
+      },
+      {
+        "label": "State governments",
+        "value": "00",
+        "count": 3
+      },
+      {
+        "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+        "value": "99",
+        "count": 2
+      }
+    ],
+    "fundingCategories": [
+      {
+        "label": "Environment",
+        "value": "ENV",
+        "count": 1
+      },
+      {
+        "label": "Health",
+        "value": "HL",
+        "count": 3
+      },
+      {
+        "label": "Science and Technology and other Research and Development",
+        "value": "ST",
+        "count": 1
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "label": "Cooperative Agreement",
+        "value": "CA",
+        "count": 4
+      },
+      {
+        "label": "Grant",
+        "value": "G",
+        "count": 3
+      }
+    ],
+    "agencies": [
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Defense Threat Reduction Agency",
+            "value": "DOD-DTRA",
+            "count": 1
+          }
+        ],
+        "label": "Department of Defense",
+        "value": "DOD",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Centers for Disease Control - NCEH",
+            "value": "HHS-CDC-NCEH",
+            "count": 1
+          },
+          {
+            "label": "National Institutes of Health",
+            "value": "HHS-NIH11",
+            "count": 2
+          }
+        ],
+        "label": "Department of Health and Human Services",
+        "value": "HHS",
+        "count": 3
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Environmental Protection Agency",
+        "value": "EPA",
+        "count": 1
+      }
+    ],
+    "accessKey": "",
+    "errorMsgs": []
+  }
+}

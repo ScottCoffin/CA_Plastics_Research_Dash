@@ -1,0 +1,413 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IlNuZVRCbCtVaFAxbDlaZ09GNVpyUG9RUXMvSzBId2cwQm5IdnovLzlaZDQ9Ig.1GEtuqUP7KvyB4FAf6v5C6w-wOgeb5wUWVgJM74_zx4",
+  "data": {
+    "searchParams": {
+      "resultType": "json",
+      "searchOnly": false,
+      "oppNum": "",
+      "cfda": "",
+      "sortBy": "",
+      "oppStatuses": "forecasted|posted",
+      "startRecordNum": 0,
+      "eligibilities": "",
+      "fundingInstruments": "",
+      "fundingCategories": "",
+      "agencies": "",
+      "rows": 25,
+      "keyword": "tire wear",
+      "keywordEncoded": true
+    },
+    "hitCount": 9,
+    "startRecord": 0,
+    "oppHits": [
+      {
+        "id": "363936",
+        "number": "EPA-OAR-OTAQ-26-01",
+        "title": "2026 Diesel Emissions Reduction Act (DERA) National Program",
+        "agencyCode": "EPA",
+        "agency": "Environmental Protection Agency",
+        "openDate": "09/25/2026",
+        "closeDate": "01/22/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "66.039"
+        ]
+      },
+      {
+        "id": "356612",
+        "number": "HDTRA1-25-S-0001",
+        "title": "Fundamental Research to Counter Weapons of Mass Destruction",
+        "agencyCode": "DOD-DTRA",
+        "agency": "Defense Threat Reduction Agency",
+        "openDate": "10/01/2024",
+        "closeDate": "09/30/2034",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.351"
+        ]
+      },
+      {
+        "id": "363861",
+        "number": "RFA-ES-27-009",
+        "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+        "agencyCode": "HHS-NIH11",
+        "agency": "National Institutes of Health",
+        "openDate": "12/04/2026",
+        "closeDate": "02/03/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.NS1",
+          "93.ESR",
+          "93.8RP",
+          "93.AR1",
+          "93.HDR"
+        ]
+      },
+      {
+        "id": "325932",
+        "number": "W911NF-20-S-0008",
+        "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
+        "agencyCode": "DOD-AMC",
+        "agency": "Dept of the Army -- Materiel Command",
+        "openDate": "04/01/2020",
+        "closeDate": "03/31/2029",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.431"
+        ]
+      },
+      {
+        "id": "364134",
+        "number": "HHS-2027-ACF-ORR-ZU-0045",
+        "title": "Residential Services for Unaccompanied Alien Children",
+        "agencyCode": "HHS-ACF-ORR",
+        "agency": "Administration for Children and Families - ORR",
+        "openDate": "10/30/2026",
+        "closeDate": "01/04/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.676"
+        ]
+      },
+      {
+        "id": "363745",
+        "number": "FA955026S0002",
+        "title": "Air Force Basic Research Sciences Conference and Workshop Support",
+        "agencyCode": "DOD-AFOSR",
+        "agency": "Air Force Office of Scientific Research",
+        "openDate": "08/31/2026",
+        "closeDate": "08/31/2029",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.800"
+        ]
+      },
+      {
+        "id": "364098",
+        "number": "20261209-GE-GI-BP-BR-GGX",
+        "title": "Public Humanities Projects",
+        "agencyCode": "NEH",
+        "agency": "National Endowment for the Humanities",
+        "openDate": "10/16/2026",
+        "closeDate": "12/16/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "45.041"
+        ]
+      },
+      {
+        "id": "349554",
+        "number": "FA2391-23-S-2403",
+        "title": "Pioneering Aerospace Capabilities, Engineering and Research (PACER)",
+        "agencyCode": "DOD-AFRL",
+        "agency": "Air Force -- Research Lab",
+        "openDate": "07/26/2023",
+        "closeDate": "05/10/2043",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.800"
+        ]
+      },
+      {
+        "id": "362681",
+        "number": "FA955026S0001",
+        "title": "Research Interests of the Air Force Office of Scientific Research",
+        "agencyCode": "DOD-AFOSR",
+        "agency": "Air Force Office of Scientific Research",
+        "openDate": "06/04/2026",
+        "closeDate": "",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.800"
+        ]
+      }
+    ],
+    "oppStatusOptions": [
+      {
+        "label": "posted",
+        "value": "posted",
+        "count": 9
+      },
+      {
+        "label": "closed",
+        "value": "closed",
+        "count": 51
+      },
+      {
+        "label": "archived",
+        "value": "archived",
+        "count": 915
+      },
+      {
+        "label": "forecasted",
+        "value": "forecasted",
+        "count": 0
+      }
+    ],
+    "dateRangeOptions": [
+      {
+        "label": "Posted Date - Last 1 Week",
+        "value": "7",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 2 Weeks",
+        "value": "14",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 3 Weeks",
+        "value": "21",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 4 Weeks",
+        "value": "28",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 5 Weeks",
+        "value": "35",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 6 Weeks",
+        "value": "42",
+        "count": 2
+      },
+      {
+        "label": "Posted Date - Last 7 Weeks",
+        "value": "49",
+        "count": 2
+      },
+      {
+        "label": "Posted Date - Last 8 Weeks",
+        "value": "56",
+        "count": 3
+      }
+    ],
+    "suggestion": "",
+    "eligibilities": [
+      {
+        "label": "City or township governments",
+        "value": "02",
+        "count": 3
+      },
+      {
+        "label": "County governments",
+        "value": "01",
+        "count": 3
+      },
+      {
+        "label": "For profit organizations other than small businesses",
+        "value": "22",
+        "count": 2
+      },
+      {
+        "label": "Independent school districts",
+        "value": "05",
+        "count": 2
+      },
+      {
+        "label": "Native American tribal governments (Federally recognized)",
+        "value": "07",
+        "count": 3
+      },
+      {
+        "label": "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "value": "11",
+        "count": 2
+      },
+      {
+        "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "12",
+        "count": 4
+      },
+      {
+        "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "13",
+        "count": 3
+      },
+      {
+        "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "value": "25",
+        "count": 5
+      },
+      {
+        "label": "Private institutions of higher education",
+        "value": "20",
+        "count": 4
+      },
+      {
+        "label": "Public and State controlled institutions of higher education",
+        "value": "06",
+        "count": 4
+      },
+      {
+        "label": "Public housing authorities/Indian housing authorities",
+        "value": "08",
+        "count": 2
+      },
+      {
+        "label": "Small businesses",
+        "value": "23",
+        "count": 2
+      },
+      {
+        "label": "Special district governments",
+        "value": "04",
+        "count": 3
+      },
+      {
+        "label": "State governments",
+        "value": "00",
+        "count": 3
+      },
+      {
+        "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+        "value": "99",
+        "count": 2
+      }
+    ],
+    "fundingCategories": [
+      {
+        "label": "Environment",
+        "value": "ENV",
+        "count": 1
+      },
+      {
+        "label": "Health",
+        "value": "HL",
+        "count": 1
+      },
+      {
+        "label": "Humanities",
+        "value": "HU",
+        "count": 1
+      },
+      {
+        "label": "Income Security and Social Services",
+        "value": "ISS",
+        "count": 1
+      },
+      {
+        "label": "Science and Technology and other Research and Development",
+        "value": "ST",
+        "count": 5
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "label": "Cooperative Agreement",
+        "value": "CA",
+        "count": 6
+      },
+      {
+        "label": "Grant",
+        "value": "G",
+        "count": 8
+      },
+      {
+        "label": "Other",
+        "value": "O",
+        "count": 3
+      },
+      {
+        "label": "Procurement Contract",
+        "value": "PC",
+        "count": 3
+      }
+    ],
+    "agencies": [
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Air Force -- Research Lab",
+            "value": "DOD-AFRL",
+            "count": 1
+          },
+          {
+            "label": "Air Force Office of Scientific Research",
+            "value": "DOD-AFOSR",
+            "count": 2
+          },
+          {
+            "label": "Defense Threat Reduction Agency",
+            "value": "DOD-DTRA",
+            "count": 1
+          },
+          {
+            "label": "Dept of the Army -- Materiel Command",
+            "value": "DOD-AMC",
+            "count": 1
+          }
+        ],
+        "label": "Department of Defense",
+        "value": "DOD",
+        "count": 5
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Administration for Children and Families - ORR",
+            "value": "HHS-ACF-ORR",
+            "count": 1
+          },
+          {
+            "label": "National Institutes of Health",
+            "value": "HHS-NIH11",
+            "count": 1
+          }
+        ],
+        "label": "Department of Health and Human Services",
+        "value": "HHS",
+        "count": 2
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Environmental Protection Agency",
+        "value": "EPA",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "National Endowment for the Humanities",
+        "value": "NEH",
+        "count": 1
+      }
+    ],
+    "accessKey": "",
+    "errorMsgs": []
+  }
+}

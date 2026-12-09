@@ -1,0 +1,142 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.Ik5SKzdSZldDVXVqMkJiSldLUzR0ZU9CS3lPc2FlemVrSmRrM0t3Q2tJRGs9Ig.ioLwLVMijNyALbBFg3QCcH7LDvlknsgEjyEkPIr2LZw",
+  "data": {
+    "searchParams": {
+      "resultType": "json",
+      "searchOnly": false,
+      "oppNum": "",
+      "cfda": "",
+      "sortBy": "",
+      "oppStatuses": "forecasted|posted",
+      "startRecordNum": 0,
+      "eligibilities": "",
+      "fundingInstruments": "",
+      "fundingCategories": "",
+      "agencies": "",
+      "rows": 25,
+      "keyword": "nanoplastic",
+      "keywordEncoded": true
+    },
+    "hitCount": 1,
+    "startRecord": 0,
+    "oppHits": [
+      {
+        "id": "364344",
+        "number": "EPA-OA-OASES-26-11",
+        "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+        "agencyCode": "EPA",
+        "agency": "Environmental Protection Agency",
+        "openDate": "12/04/2026",
+        "closeDate": "02/03/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "66.511"
+        ]
+      }
+    ],
+    "oppStatusOptions": [
+      {
+        "label": "posted",
+        "value": "posted",
+        "count": 1
+      },
+      {
+        "label": "closed",
+        "value": "closed",
+        "count": 0
+      },
+      {
+        "label": "archived",
+        "value": "archived",
+        "count": 7
+      },
+      {
+        "label": "forecasted",
+        "value": "forecasted",
+        "count": 0
+      }
+    ],
+    "dateRangeOptions": [
+      {
+        "label": "Posted Date - Last 1 Week",
+        "value": "7",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 2 Weeks",
+        "value": "14",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 3 Weeks",
+        "value": "21",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 4 Weeks",
+        "value": "28",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 5 Weeks",
+        "value": "35",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 6 Weeks",
+        "value": "42",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 7 Weeks",
+        "value": "49",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 8 Weeks",
+        "value": "56",
+        "count": 1
+      }
+    ],
+    "suggestion": "",
+    "eligibilities": [
+      {
+        "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "value": "25",
+        "count": 1
+      }
+    ],
+    "fundingCategories": [
+      {
+        "label": "Environment",
+        "value": "ENV",
+        "count": 1
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "label": "Cooperative Agreement",
+        "value": "CA",
+        "count": 1
+      },
+      {
+        "label": "Grant",
+        "value": "G",
+        "count": 1
+      }
+    ],
+    "agencies": [
+      {
+        "subAgencyOptions": [],
+        "label": "Environmental Protection Agency",
+        "value": "EPA",
+        "count": 1
+      }
+    ],
+    "accessKey": "",
+    "errorMsgs": []
+  }
+}

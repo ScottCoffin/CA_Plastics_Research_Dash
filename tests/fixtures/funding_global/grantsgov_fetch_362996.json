@@ -1,0 +1,169 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IlNuZVRCbCtVaFAxbDlaZ09GNVpyUHNnbE1UNGtFeGpkRkUxRk8vNEpieU09Ig.tTMy6SIM08PNHm1xd4pJnhWYX05bd07HlakvXtxZlpM",
+  "data": {
+    "id": 362996,
+    "revision": 0,
+    "opportunityNumber": "RFA-ES-27-003",
+    "opportunityTitle": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
+    "owningAgencyCode": "HHS-NIH11",
+    "publisherUid": "1643657692",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "agencyDetails": {
+      "code": "NIH",
+      "seed": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyCode": "HHS-NIH11",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "forecast": {
+      "opportunityId": 362996,
+      "version": 1,
+      "postingDate": "Jun 29, 2026 12:00:00 AM EDT",
+      "forecastDesc": "<p>The goal of the Micro/Nanoplastics&nbsp;(M/NPs) Research and Resource Coordination Center initiative is to establish a robust center that will coordinate and advance multidisciplinary efforts among biomedical and material science researchers to gain a comprehensive understanding of the health effects of M/NPs.&nbsp;This coordination center will accelerate the development and dissemination of sampling and analytical standardization, data harmonization, and distribution of experimental standards across the field of M/NPs research.&nbsp; The established coordination&nbsp;center will&nbsp;provide leadership and guidance that fosters collaboration across the M/NPs research community and promotes best practices that enhance the reliability and validity of research findings in this area. NIEHS will provide support (U24) to an eligible institution to launch a new coordination center to address the above-mentioned goals.</p>",
+      "costSharing": false,
+      "numberOfAwards": "1",
+      "estimatedFunding": "2000000",
+      "agencyContactName": "NOFO.Information@niehs.nih.gov",
+      "agencyContactPhone": "Please contact via e-mail",
+      "agencyContactEmail": "NOFO.Information@niehs.nih.gov",
+      "agencyContactEmailDesc": "NOFO.Information@niehs.nih.gov",
+      "agencyCode": "HHS-NIH11",
+      "applicantEligibilityDesc": "Indian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;",
+      "estSynopsisPostingDate": "Oct 01, 2026 12:00:00 AM EDT",
+      "estApplicationResponseDate": "Dec 01, 2026 12:00:00 AM EST",
+      "estAwardDate": "Sep 01, 2027 12:00:00 AM EDT",
+      "estProjectStartDate": "Sep 01, 2027 12:00:00 AM EDT",
+      "fiscalYear": 2027,
+      "createTimeStamp": "Jun 29, 2026 01:16:47 PM EDT",
+      "createdDate": "Jun 29, 2026 01:16:47 PM EDT",
+      "lastUpdatedDate": "Jun 29, 2026 01:16:47 PM EDT",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "estimatedFundingFormatted": "2,000,000",
+      "applicantTypes": [
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "22",
+          "description": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "04",
+          "description": "Special district governments"
+        },
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "23",
+          "description": "Small businesses"
+        },
+        {
+          "id": "02",
+          "description": "City or township governments"
+        },
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "CA",
+          "description": "Cooperative Agreement"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "postingDateStr": "2026-06-29-00-00-00",
+      "estSynopsisPostingDateStr": "2026-10-01-00-00-00",
+      "estApplicationResponseDateStr": "2026-12-01-00-00-00",
+      "estAwardDateStr": "2027-09-01-00-00-00",
+      "estProjectStartDateStr": "2027-09-01-00-00-00",
+      "createTimeStampStr": "2026-06-29-13-16-47"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 434341,
+        "opportunityId": 362996,
+        "cfdaNumber": "93.113",
+        "programTitle": "Environmental Health"
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [],
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "forecast",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "FORECASTED"
+  }
+}

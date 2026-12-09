@@ -1,0 +1,191 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IlNuZVRCbCtVaFAxbDlaZ09GNVpyUG9zK2VuK2praHU5RVV0V1VRMjhxM0U9Ig.heH6teI9iFpxDDva91ydkkNF2nqyeR09c_PdxpuOMjA",
+  "data": {
+    "id": 364344,
+    "revision": 1,
+    "opportunityNumber": "EPA-OA-OASES-26-11",
+    "opportunityTitle": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+    "owningAgencyCode": "EPA",
+    "listed": "L",
+    "publisherUid": "ejanuary",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 364344,
+      "version": 1,
+      "agencyCode": "EPA",
+      "agencyName": "Elizabeth  January\nProgram Analyst",
+      "agencyPhone": "202-564-1584",
+      "agencyAddressDesc": "gallagher.sarah@epa.gov",
+      "agencyDetails": {
+        "code": "EPA",
+        "seed": "EPA",
+        "agencyName": "Environmental Protection Agency",
+        "agencyCode": "EPA",
+        "topAgencyCode": "EPA"
+      },
+      "topAgencyDetails": {
+        "code": "EPA",
+        "seed": "EPA",
+        "agencyName": "Environmental Protection Agency",
+        "agencyCode": "EPA",
+        "topAgencyCode": "EPA"
+      },
+      "agencyContactPhone": "202-564-1584",
+      "agencyContactName": "Elizabeth  January\nProgram Analyst",
+      "agencyContactDesc": "Sarah Gallagher\r\n202-564-3262",
+      "agencyContactEmail": "gallagher.sarah@epa.gov",
+      "agencyContactEmailDesc": "gallagher.sarah@epa.gov",
+      "synopsisDesc": "<p>The U.S. Environmental Protection Agency (EPA), through its National Priorities Water Research Grant Program, is announcing this funding opportunity to strengthen the scientific understanding of the occurrence and characteristics of micro- and nanoplastics (MNPs) in drinking water across the United States. </p>\n<p>On April 2, 2026, the EPA Administrator and U.S. Department of Health and Human Services (HHS) announced <a href=\"https://www.epa.gov/newsreleases/epa-hhs-announce-historic-actions-protect-americans-microplastics-and-safeguard\" target=\"_blank\">coordinated actions to address microplastics contamination</a>. At that time, EPA released the <a href=\"https://www.epa.gov/ccl/draft-contaminant-candidate-list-6-ccl-6\" target=\"_blank\">draft Sixth Contaminant Candidate List (CCL 6)</a>, which identified microplastics as a priority contaminant group for evaluation under the Safe Drinking Water Act (SDWA). However, citing the lack of validated drinking water analytical methods for microplastics, EPA announced on July 1, 2026, that microplastics would not be included on the Sixth Unregulated Contaminant Monitoring Rule (UCMR 6) list. </p>\n<p>Despite growing public concern about the potential health impacts of these emerging contaminants, significant gaps remain in understanding the real-world occurrence and characteristics of MNPs in public drinking water systems, including how these vary across geographic regions and drinking water infrastructure. To inform the broader scientific and regulatory community’s understanding of human exposure and identify meaningful risk-mitigation opportunities, this funding opportunity seeks to fund research on analytical workflows for the detection, quantification, and characterization of MNPs in drinking water samples, as well as the application of those methods to generate data on the occurrence and characteristics of MNPs in U.S. drinking water.&nbsp;</p>",
+      "responseDate": "Feb 03, 2027 12:00:00 AM EST",
+      "responseDateDesc": "",
+      "postingDate": "Dec 04, 2026 12:00:00 AM EST",
+      "archiveDate": "Mar 05, 2027 12:00:00 AM EST",
+      "costSharing": true,
+      "numberOfAwards": "3",
+      "awardCeiling": "3166667",
+      "awardCeilingFormatted": "3,166,667",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "Section Section 2 of the Notice of Funding Opportunity for eligibility information.",
+      "createTimeStamp": "Dec 04, 2026 10:41:12 AM EST",
+      "createdDate": "Dec 04, 2026 10:40:38 AM EST",
+      "lastUpdatedDate": "Dec 04, 2026 10:40:38 AM EST",
+      "applicantTypes": [
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "CA",
+          "description": "Cooperative Agreement"
+        },
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ENV",
+          "description": "Environment"
+        }
+      ],
+      "responseDateStr": "2027-02-03-00-00-00",
+      "postingDateStr": "2026-12-04-00-00-00",
+      "archiveDateStr": "2027-03-05-00-00-00",
+      "createTimeStampStr": "2026-12-04-10-41-12"
+    },
+    "agencyDetails": {
+      "code": "EPA",
+      "seed": "EPA",
+      "agencyName": "Environmental Protection Agency",
+      "agencyCode": "EPA",
+      "topAgencyCode": "EPA"
+    },
+    "topAgencyDetails": {
+      "code": "EPA",
+      "seed": "EPA",
+      "agencyName": "Environmental Protection Agency",
+      "agencyCode": "EPA",
+      "topAgencyCode": "EPA"
+    },
+    "synopsisAttachmentFolders": [
+      {
+        "id": 81694,
+        "opportunityId": 364344,
+        "folderType": "Full Announcement",
+        "folderName": "Full Announcement",
+        "zipLobSize": 664727,
+        "createdDate": "Dec 04, 2026 10:40:55 AM EST",
+        "lastUpdatedDate": "Dec 04, 2026 10:41:12 AM EST",
+        "synopsisAttachments": [
+          {
+            "id": 355811,
+            "opportunityId": 364344,
+            "mimeType": "application/pdf",
+            "fileName": "EPA-OA-OASES-26-11.pdf",
+            "fileDescription": "Full Announcement",
+            "fileLobSize": 765969,
+            "createdDate": "Dec 04, 2026 10:41:12 AM EST",
+            "synopsisAttFolderId": 81694
+          }
+        ]
+      }
+    ],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 436459,
+        "opportunityId": 364344,
+        "cfdaNumber": "66.511",
+        "programTitle": "Office of Research and Development Consolidated Research/Training/Fellowships"
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [
+      {
+        "id": 294670,
+        "topportunityId": 364344,
+        "familyId": 15,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "EPA-OA-OASES-26-11",
+        "opportunityTitle": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+        "cfdaNumber": "66.511",
+        "openingDate": "2026-12-04",
+        "closingDate": "2027-02-03",
+        "owningAgencyCode": "EPA",
+        "agencyDetails": {
+          "code": "EPA",
+          "seed": "EPA",
+          "agencyName": "Environmental Protection Agency",
+          "agencyCode": "EPA",
+          "topAgencyCode": "EPA"
+        },
+        "topAgencyDetails": {
+          "code": "EPA",
+          "seed": "EPA",
+          "agencyName": "Environmental Protection Agency",
+          "agencyCode": "EPA",
+          "topAgencyCode": "EPA"
+        },
+        "programTitle": "Office of Research and Development Consolidated Research/Training/Fellowships",
+        "contactInfo": "Sarah Gallagher\r\n202-564-3262\r\ngallagher.sarah@epa.gov",
+        "electronicRequired": "Y",
+        "expectedApplicationCount": 9,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Dec 04, 2026 10:36:23 AM EST",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00294670",
+        "openingDateStr": "2026-12-04-00-00-00",
+        "closingDateStr": "2027-02-03-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Feb 03, 2027 12:00:00 AM EST",
+    "originalDueDateDesc": "",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "POSTED"
+  }
+}

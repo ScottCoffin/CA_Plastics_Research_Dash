@@ -1,0 +1,168 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IlNuZVRCbCtVaFAxbDlaZ09GNVpyUGhaM1pYei9yZnF0TnhSUnQ3OVMyY2c9Ig.Z4M8LjuJvCtMyEILBzps8AK6o1C9yO-KJ3Rq2B5hngw",
+  "data": {
+    "id": 363917,
+    "revision": 0,
+    "opportunityNumber": "CDC-RFA-EH-27-0074",
+    "opportunityTitle": "State Biomonitoring Cooperative Agreement",
+    "owningAgencyCode": "HHS-CDC-NCEH",
+    "publisherUid": "43330429251687981342441628389023466959",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "agencyDetails": {
+      "code": "NCEH",
+      "seed": "HHS-CDC-NCEH",
+      "agencyName": "Centers for Disease Control - NCEH",
+      "agencyCode": "HHS-CDC-NCEH",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "forecast": {
+      "opportunityId": 363917,
+      "version": 1,
+      "postingDate": "Sep 22, 2026 12:00:00 AM EDT",
+      "archiveDate": "May 19, 2027 12:00:00 AM EDT",
+      "forecastDesc": "<p>The purpose of this Notice of Funding Opportunity is to support state, local, tribal, and territorial public health laboratories in conducting high-quality biomonitoring and assessing human exposure to environmental chemicals within their jurisdictions. Strengthened laboratory capacity for exposure assessment will help jurisdictions identify and reduce harmful exposures and evaluate the effectiveness of interventions.</p><p>&nbsp;</p><p>Applicants may propose biomonitoring activities under one of the following components to be completed during a 3-year funding period:</p><ol style=\"list-style-type:upper-latin;\"><li data-list-item-id=\"ed2b940faf1b1c8b04e640059f3c8c24e\">Community biomonitoring investigations in a targeted area for metals, pesticides, or PFAS.</li><li data-list-item-id=\"e8d3ec4f096d8b29892a8ae9e08b66a2a\">State- or regional-level biomonitoring studies.</li><li data-list-item-id=\"ea0cb724d180f1331a0023b667c537074\">Measurement of chemicals of emerging concern that are not included in the National Exposure Report (examples include, but are not limited to, radiobioassay, nontargeted analysis,&nbsp;microplastics, nutritional biomarkers, ethylene oxide or assessment of secondhand smoke exposure to cannabis).</li></ol><p style=\"margin-left:.5in;\">&nbsp;</p><p>Proposed recipient activities should include biomonitoring to assess exposures of concern, enhancement of laboratory capacity and technical expertise, coordination, and collaboration with partners to strengthen exposure investigations, and clear reporting of findings to relevant audiences.</p>",
+      "costSharing": false,
+      "numberOfAwards": "6",
+      "estimatedFunding": "15000000",
+      "awardCeiling": "900000",
+      "awardFloor": "750000",
+      "agencyContactName": "Kristin Dortch",
+      "agencyContactPhone": "770-488-0346",
+      "agencyContactEmail": "iop2@cdc.gov",
+      "agencyContactEmailDesc": "iop2@cdc.gov",
+      "agencyCode": "HHS-CDC-NCEH",
+      "applicantEligibilityDesc": "N/A",
+      "estSynopsisPostingDate": "Feb 16, 2027 12:00:00 AM EST",
+      "estApplicationResponseDate": "Apr 19, 2027 12:00:00 AM EDT",
+      "estApplicationResponseDateDesc": "Electronically submitted applications must be submitted no later than 11:59 pm ET on the listed application due date.",
+      "estAwardDate": "Sep 01, 2027 12:00:00 AM EDT",
+      "estProjectStartDate": "Sep 01, 2027 12:00:00 AM EDT",
+      "fiscalYear": 2027,
+      "createTimeStamp": "Sep 22, 2026 11:55:50 AM EDT",
+      "createdDate": "Sep 22, 2026 11:55:50 AM EDT",
+      "lastUpdatedDate": "Sep 22, 2026 11:55:50 AM EDT",
+      "agencyDetails": {
+        "code": "NCEH",
+        "seed": "HHS-CDC-NCEH",
+        "agencyName": "Centers for Disease Control - NCEH",
+        "agencyCode": "HHS-CDC-NCEH",
+        "topAgencyCode": "HHS"
+      },
+      "estimatedFundingFormatted": "15,000,000",
+      "awardCeilingFormatted": "900,000",
+      "awardFloorFormatted": "750,000",
+      "applicantTypes": [
+        {
+          "id": "04",
+          "description": "Special district governments"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "02",
+          "description": "City or township governments"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "99",
+          "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        },
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "CA",
+          "description": "Cooperative Agreement"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "postingDateStr": "2026-09-22-00-00-00",
+      "archiveDateStr": "2027-05-19-00-00-00",
+      "estSynopsisPostingDateStr": "2027-02-16-00-00-00",
+      "estApplicationResponseDateStr": "2027-04-19-00-00-00",
+      "estAwardDateStr": "2027-09-01-00-00-00",
+      "estProjectStartDateStr": "2027-09-01-00-00-00",
+      "createTimeStampStr": "2026-09-22-11-55-50"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 435468,
+        "opportunityId": 363917,
+        "cfdaNumber": "93.070",
+        "programTitle": "Environmental Public Health and Emergency Response"
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [],
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "forecast",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "FORECASTED"
+  }
+}

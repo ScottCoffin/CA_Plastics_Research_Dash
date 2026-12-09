@@ -1,0 +1,807 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.Ik5SKzdSZldDVXVqMkJiSldLUzR0ZU9TOVd4TkVjSUVueW1WVVZGZjBQZXM9Ig.OdCH7YjlXopIBeXGvzxZebqkjvhoeI9sht7Ywao2RvM",
+  "data": {
+    "searchParams": {
+      "resultType": "json",
+      "searchOnly": false,
+      "oppNum": "",
+      "cfda": "",
+      "sortBy": "",
+      "oppStatuses": "forecasted|posted",
+      "startRecordNum": 0,
+      "eligibilities": "",
+      "fundingInstruments": "",
+      "fundingCategories": "",
+      "agencies": "",
+      "rows": 25,
+      "keyword": "marine debris",
+      "keywordEncoded": true
+    },
+    "hitCount": 53,
+    "startRecord": 0,
+    "oppHits": [
+      {
+        "id": "364302",
+        "number": "NNH25ZDA001N-HFORT",
+        "title": "ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology",
+        "agencyCode": "NASA-HQ",
+        "agency": "NASA Headquarters",
+        "openDate": "11/23/2026",
+        "closeDate": "06/25/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "43.001"
+        ]
+      },
+      {
+        "id": "362034",
+        "number": "NOAA-NMFS-AK-2026-33268",
+        "title": "2026 Alaska Marine Education and Training Mini-Grant Program",
+        "agencyCode": "DOC-DOCNOAAERA",
+        "agency": "DOC NOAA - ERA Production",
+        "openDate": "04/23/2026",
+        "closeDate": "05/01/2028",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.455"
+        ]
+      },
+      {
+        "id": "364194",
+        "number": "G27AS00090",
+        "title": "Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit",
+        "agencyCode": "DOI-USGS1",
+        "agency": "Geological Survey",
+        "openDate": "11/02/2026",
+        "closeDate": "12/23/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "15.808"
+        ]
+      },
+      {
+        "id": "362871",
+        "number": "N0001426SF001",
+        "title": "Fiscal Year (FY) 2027 Department of the Navy (DoN) Historically Black Colleges and Universities/Minority Institutions (HBCU/MI) Program",
+        "agencyCode": "DOD-ONR",
+        "agency": "Office of Naval Research",
+        "openDate": "06/18/2026",
+        "closeDate": "12/11/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.300"
+        ]
+      },
+      {
+        "id": "358672",
+        "number": "N6852025RFPREQJC000000135",
+        "title": "STARBASE Cherry Point",
+        "agencyCode": "DOD-ONR-AIR",
+        "agency": "NAVAIR",
+        "openDate": "04/16/2025",
+        "closeDate": "",
+        "oppStatus": "forecasted",
+        "docType": "forecast",
+        "cfdaList": [
+          "12.330"
+        ]
+      },
+      {
+        "id": "356605",
+        "number": "N0001425SB001",
+        "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
+        "agencyCode": "DOD-ONR",
+        "agency": "Office of Naval Research",
+        "openDate": "10/01/2024",
+        "closeDate": "12/31/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.300"
+        ]
+      },
+      {
+        "id": "330296",
+        "number": "21-544",
+        "title": "Long Term Research in Environmental Biology",
+        "agencyCode": "NSF",
+        "agency": "U.S. National Science Foundation",
+        "openDate": "12/10/2020",
+        "closeDate": "",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "47.074"
+        ]
+      },
+      {
+        "id": "254073",
+        "number": "PD-14-5720",
+        "title": "Ocean Drilling Program",
+        "agencyCode": "NSF",
+        "agency": "U.S. National Science Foundation",
+        "openDate": "04/18/2014",
+        "closeDate": "",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "47.050"
+        ]
+      },
+      {
+        "id": "356561",
+        "number": "GR-RDC-25-002",
+        "title": "RESTORE Act Direct Component - Non-Construction Activities",
+        "agencyCode": "USDOT-GCR",
+        "agency": "U.S. Dept. of Treasury RESTORE Act Program",
+        "openDate": "09/26/2024",
+        "closeDate": "10/31/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "21.015"
+        ]
+      },
+      {
+        "id": "356562",
+        "number": "GR-RDC-25-001",
+        "title": "RESTORE Act Direct Component &ndash; Construction and Real Property Acquisition Activities",
+        "agencyCode": "USDOT-GCR",
+        "agency": "U.S. Dept. of Treasury RESTORE Act Program",
+        "openDate": "09/26/2024",
+        "closeDate": "10/31/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "21.015"
+        ]
+      },
+      {
+        "id": "363692",
+        "number": "NOAA-NMFS-FHQ-2027-33398",
+        "title": "National Bycatch Reduction Engineering Program (BREP) - FY2026/27",
+        "agencyCode": "DOC-DOCNOAAERA",
+        "agency": "DOC NOAA - ERA Production",
+        "openDate": "08/24/2026",
+        "closeDate": "01/22/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.452"
+        ]
+      },
+      {
+        "id": "103313",
+        "number": "NOAA-OAR-CPO-2012-2003041",
+        "title": "Climate Program Office for FY 2012",
+        "agencyCode": "DOC",
+        "agency": "Department of Commerce",
+        "openDate": "07/06/2011",
+        "closeDate": "",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.431"
+        ]
+      },
+      {
+        "id": "334972",
+        "number": "RFA-OH-22-006",
+        "title": "Commercial Fishing Occupational Safety Training Project Grants (T03)",
+        "agencyCode": "HHS-CDC-HHSCDCERA",
+        "agency": "Centers for Disease Control and Prevention - ERA",
+        "openDate": "07/11/2022",
+        "closeDate": "01/31/2028",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.262"
+        ]
+      },
+      {
+        "id": "364160",
+        "number": "NOAA-OAR-CPO-2027-33392",
+        "title": "Climate Program Office FY 2027 - Super Intelligence/Machine Learning Innovation to Advance NOAA's Earth System Science and Support Hazard Resilience",
+        "agencyCode": "DOC-DOCNOAAERA",
+        "agency": "DOC NOAA - ERA Production",
+        "openDate": "10/27/2026",
+        "closeDate": "02/09/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.431"
+        ]
+      },
+      {
+        "id": "344715",
+        "number": "23-525",
+        "title": "Oceanographic Facilities and Equipment Support",
+        "agencyCode": "NSF",
+        "agency": "U.S. National Science Foundation",
+        "openDate": "12/01/2022",
+        "closeDate": "01/11/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "47.050"
+        ]
+      },
+      {
+        "id": "347679",
+        "number": "23-580",
+        "title": "Infrastructure Capacity for Biological Research (Capacity)",
+        "agencyCode": "NSF",
+        "agency": "U.S. National Science Foundation",
+        "openDate": "04/21/2023",
+        "closeDate": "10/30/2076",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "47.074"
+        ]
+      },
+      {
+        "id": "364099",
+        "number": "NOAA-NMFS-FHQ-2027-33600",
+        "title": "FY 2027 &ndash; 2029 Broad Agency Announcement (BAA), National Marine Fisheries Service",
+        "agencyCode": "DOC-DOCNOAAERA",
+        "agency": "DOC NOAA - ERA Production",
+        "openDate": "10/16/2026",
+        "closeDate": "09/30/2028",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.015"
+        ]
+      },
+      {
+        "id": "363526",
+        "number": "NOFOAFRLAFOSR20260004",
+        "title": "FY26 DEFENSE ESTABLISHED PROGRAM TO STIMULATE COMPETITIVE RESEARCH (DEPSCoR) &ndash; RESEARCH COLLABORATION (RC)",
+        "agencyCode": "DOD-AFOSR",
+        "agency": "Air Force Office of Scientific Research",
+        "openDate": "08/10/2026",
+        "closeDate": "04/05/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.431"
+        ]
+      },
+      {
+        "id": "364196",
+        "number": "G27AS00381",
+        "title": "USGS Cooperative Landslide Hazard Mapping and Assessment Program Announcement for Fiscal Year 2027",
+        "agencyCode": "DOI-USGS1",
+        "agency": "Geological Survey",
+        "openDate": "11/02/2026",
+        "closeDate": "02/01/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "15.821"
+        ]
+      },
+      {
+        "id": "363936",
+        "number": "EPA-OAR-OTAQ-26-01",
+        "title": "2026 Diesel Emissions Reduction Act (DERA) National Program",
+        "agencyCode": "EPA",
+        "agency": "Environmental Protection Agency",
+        "openDate": "09/25/2026",
+        "closeDate": "01/22/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "66.039"
+        ]
+      },
+      {
+        "id": "363861",
+        "number": "RFA-ES-27-009",
+        "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+        "agencyCode": "HHS-NIH11",
+        "agency": "National Institutes of Health",
+        "openDate": "12/04/2026",
+        "closeDate": "02/03/2027",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.NS1",
+          "93.ESR",
+          "93.8RP",
+          "93.AR1",
+          "93.HDR"
+        ]
+      },
+      {
+        "id": "352741",
+        "number": "N00173-24-S-BA01",
+        "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+        "agencyCode": "DOD-ONR-NRL",
+        "agency": "Naval Research Laboratory",
+        "openDate": "03/01/2024",
+        "closeDate": "12/30/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.300"
+        ]
+      },
+      {
+        "id": "363729",
+        "number": "NOAA-NMFS-SE-2027-33642",
+        "title": "SEFSC Bluefin Tuna Research Program",
+        "agencyCode": "DOC-DOCNOAAERA",
+        "agency": "DOC NOAA - ERA Production",
+        "openDate": "08/27/2026",
+        "closeDate": "12/31/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "11.058"
+        ]
+      },
+      {
+        "id": "330175",
+        "number": "FA7000-21-S-0001",
+        "title": "Research Interests of the United States Air Force Academy (formerly USAFA-BAA-2021)",
+        "agencyCode": "DOD-USAFA",
+        "agency": "Air Force Academy",
+        "openDate": "12/02/2020",
+        "closeDate": "",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "12.800"
+        ]
+      },
+      {
+        "id": "364288",
+        "number": "G27AS00063",
+        "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
+        "agencyCode": "DOI-USGS1",
+        "agency": "Geological Survey",
+        "openDate": "11/18/2026",
+        "closeDate": "12/18/2026",
+        "oppStatus": "posted",
+        "docType": "synopsis",
+        "cfdaList": [
+          "15.808"
+        ]
+      }
+    ],
+    "oppStatusOptions": [
+      {
+        "label": "posted",
+        "value": "posted",
+        "count": 50
+      },
+      {
+        "label": "closed",
+        "value": "closed",
+        "count": 374
+      },
+      {
+        "label": "archived",
+        "value": "archived",
+        "count": 5229
+      },
+      {
+        "label": "forecasted",
+        "value": "forecasted",
+        "count": 3
+      }
+    ],
+    "dateRangeOptions": [
+      {
+        "label": "Posted Date - Last 3 Days",
+        "value": "3",
+        "count": 1
+      },
+      {
+        "label": "Posted Date - Last 1 Week",
+        "value": "7",
+        "count": 4
+      },
+      {
+        "label": "Posted Date - Last 2 Weeks",
+        "value": "14",
+        "count": 4
+      },
+      {
+        "label": "Posted Date - Last 3 Weeks",
+        "value": "21",
+        "count": 6
+      },
+      {
+        "label": "Posted Date - Last 4 Weeks",
+        "value": "28",
+        "count": 7
+      },
+      {
+        "label": "Posted Date - Last 5 Weeks",
+        "value": "35",
+        "count": 7
+      },
+      {
+        "label": "Posted Date - Last 6 Weeks",
+        "value": "42",
+        "count": 11
+      },
+      {
+        "label": "Posted Date - Last 7 Weeks",
+        "value": "49",
+        "count": 12
+      },
+      {
+        "label": "Posted Date - Last 8 Weeks",
+        "value": "56",
+        "count": 14
+      }
+    ],
+    "suggestion": "",
+    "eligibilities": [
+      {
+        "label": "City or township governments",
+        "value": "02",
+        "count": 14
+      },
+      {
+        "label": "County governments",
+        "value": "01",
+        "count": 16
+      },
+      {
+        "label": "For profit organizations other than small businesses",
+        "value": "22",
+        "count": 9
+      },
+      {
+        "label": "Independent school districts",
+        "value": "05",
+        "count": 5
+      },
+      {
+        "label": "Individuals",
+        "value": "21",
+        "count": 3
+      },
+      {
+        "label": "Native American tribal governments (Federally recognized)",
+        "value": "07",
+        "count": 14
+      },
+      {
+        "label": "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "value": "11",
+        "count": 8
+      },
+      {
+        "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "12",
+        "count": 14
+      },
+      {
+        "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "13",
+        "count": 10
+      },
+      {
+        "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "value": "25",
+        "count": 34
+      },
+      {
+        "label": "Private institutions of higher education",
+        "value": "20",
+        "count": 11
+      },
+      {
+        "label": "Public and State controlled institutions of higher education",
+        "value": "06",
+        "count": 14
+      },
+      {
+        "label": "Public housing authorities/Indian housing authorities",
+        "value": "08",
+        "count": 4
+      },
+      {
+        "label": "Small businesses",
+        "value": "23",
+        "count": 9
+      },
+      {
+        "label": "Special district governments",
+        "value": "04",
+        "count": 11
+      },
+      {
+        "label": "State governments",
+        "value": "00",
+        "count": 14
+      },
+      {
+        "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+        "value": "99",
+        "count": 13
+      }
+    ],
+    "fundingCategories": [
+      {
+        "label": "Agriculture",
+        "value": "AG",
+        "count": 1
+      },
+      {
+        "label": "Business and Commerce",
+        "value": "BC",
+        "count": 3
+      },
+      {
+        "label": "Community Development",
+        "value": "CD",
+        "count": 1
+      },
+      {
+        "label": "Disaster Prevention and Relief",
+        "value": "DPR",
+        "count": 1
+      },
+      {
+        "label": "Education",
+        "value": "ED",
+        "count": 3
+      },
+      {
+        "label": "Environment",
+        "value": "ENV",
+        "count": 8
+      },
+      {
+        "label": "Food and Nutrition",
+        "value": "FN",
+        "count": 1
+      },
+      {
+        "label": "Health",
+        "value": "HL",
+        "count": 4
+      },
+      {
+        "label": "Natural Resources",
+        "value": "NR",
+        "count": 7
+      },
+      {
+        "label": "Opportunity Zone Benefits",
+        "value": "OZ",
+        "count": 1
+      },
+      {
+        "label": "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)",
+        "value": "O",
+        "count": 4
+      },
+      {
+        "label": "Regional Development",
+        "value": "RD",
+        "count": 1
+      },
+      {
+        "label": "Science and Technology and other Research and Development",
+        "value": "ST",
+        "count": 39
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "label": "Cooperative Agreement",
+        "value": "CA",
+        "count": 31
+      },
+      {
+        "label": "Grant",
+        "value": "G",
+        "count": 41
+      },
+      {
+        "label": "Other",
+        "value": "O",
+        "count": 9
+      },
+      {
+        "label": "Procurement Contract",
+        "value": "PC",
+        "count": 8
+      }
+    ],
+    "agencies": [
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Department of Commerce",
+            "value": "DOC",
+            "count": 1
+          },
+          {
+            "label": "DOC NOAA - ERA Production",
+            "value": "DOC-DOCNOAAERA",
+            "count": 9
+          },
+          {
+            "label": "Economic Development Administration",
+            "value": "DOC-EDA",
+            "count": 3
+          }
+        ],
+        "label": "Department of Commerce",
+        "value": "DOC",
+        "count": 13
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "ACC-APG-Aberdeen Division A",
+            "value": "DOD-AMC-ACCAPGADA",
+            "count": 1
+          },
+          {
+            "label": "Air Force -- Research Lab",
+            "value": "DOD-AFRL",
+            "count": 4
+          },
+          {
+            "label": "Air Force Academy",
+            "value": "DOD-USAFA",
+            "count": 1
+          },
+          {
+            "label": "Air Force Office of Scientific Research",
+            "value": "DOD-AFOSR",
+            "count": 2
+          },
+          {
+            "label": "Defense Health Agency Contracting Activity - DHACA",
+            "value": "DOD-AMRAA",
+            "count": 2
+          },
+          {
+            "label": "Defense Threat Reduction Agency",
+            "value": "DOD-DTRA",
+            "count": 1
+          },
+          {
+            "label": "National Geospatial-Intelligence Agency ",
+            "value": "DOD-NGIA",
+            "count": 1
+          },
+          {
+            "label": "NAVAIR",
+            "value": "DOD-ONR-AIR",
+            "count": 1
+          },
+          {
+            "label": "Naval Research Laboratory",
+            "value": "DOD-ONR-NRL",
+            "count": 1
+          },
+          {
+            "label": "NSWC CRANE - N00164",
+            "value": "DOD-ONR-SEA-CRANE",
+            "count": 1
+          },
+          {
+            "label": "NSWC Dahlgren",
+            "value": "DOD-ONR-SEA-N00178",
+            "count": 1
+          },
+          {
+            "label": "Office of Naval Research",
+            "value": "DOD-ONR",
+            "count": 2
+          },
+          {
+            "label": "Washington Headquarters Services",
+            "value": "DOD-WHS",
+            "count": 4
+          }
+        ],
+        "label": "Department of Defense",
+        "value": "DOD",
+        "count": 22
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Advanced Research Projects Agency Energy ",
+            "value": "DOE-ARPAE",
+            "count": 1
+          }
+        ],
+        "label": "Department of Energy",
+        "value": "DOE",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Centers for Disease Control and Prevention - ERA",
+            "value": "HHS-CDC-HHSCDCERA",
+            "count": 1
+          },
+          {
+            "label": "National Institutes of Health",
+            "value": "HHS-NIH11",
+            "count": 3
+          }
+        ],
+        "label": "Department of Health and Human Services",
+        "value": "HHS",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Fish and Wildlife Service",
+            "value": "DOI-FWS",
+            "count": 1
+          },
+          {
+            "label": "Geological Survey",
+            "value": "DOI-USGS1",
+            "count": 3
+          }
+        ],
+        "label": "Department of the Interior",
+        "value": "DOI",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "U.S. Dept. of Treasury RESTORE Act Program",
+            "value": "USDOT-GCR",
+            "count": 2
+          }
+        ],
+        "label": "Department of the Treasury",
+        "value": "USDOT",
+        "count": 2
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Environmental Protection Agency",
+        "value": "EPA",
+        "count": 2
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "NASA Headquarters",
+            "value": "NASA-HQ",
+            "count": 1
+          }
+        ],
+        "label": "National Aeronautics and Space Administration",
+        "value": "NASA",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "U.S. National Science Foundation",
+        "value": "NSF",
+        "count": 4
+      }
+    ],
+    "accessKey": "",
+    "errorMsgs": []
+  }
+}

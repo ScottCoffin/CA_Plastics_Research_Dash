@@ -367,3 +367,4 @@
 | 2026-12-09 | EM-SCOPE-4 slice 1 | Module payload builder from confirmed region.yml items; 0 payloads today; 10 tests |
 | 2026-12-09 | EM-SCOPE-4 slice 2 | Registry module presence, module routes and generic page; local e2e with sample Belgium payload clean |
 | 2026-12-09 | SCOPE-SEO | Canonical links and sitemap entries for every built country scope page (~2,000 URLs) |
+| 2026-12-09 | FUND-GLOBAL slices 1-2 | Federal calls feed (Grants.gov, EPA page, SERDP) + canaries; live run 2 plastics calls |

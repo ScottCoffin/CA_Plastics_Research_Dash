@@ -27,3 +27,6 @@ framework/src/components/region_registry.js text eol=lf
 worker/src/regions.generated.ts text eol=lf
 # Generated runtime copies compared byte-for-byte by build_region_profiles.py --check (GP-SCALE-3).
 site/assets/region-data/*.js text eol=lf
+
+# Captured third-party responses: keep the source bytes (FUND-GLOBAL fixtures).
+tests/fixtures/funding_global/** -whitespace

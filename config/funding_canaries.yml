@@ -1,0 +1,11 @@
+canaries:
+  - id: epa-mnp-drinking-water
+    number_pattern: "EPA-OA-OASES-26-11"
+    title_keywords: [micro, nanoplastics, drinking, water]
+    until: "2027-02-03"
+    status: active
+  - id: serdp-microplastics-pfas-son
+    source: serdp
+    title_keywords: [microplastics, pfas]
+    until: "2026-11-30"
+    status: watch
