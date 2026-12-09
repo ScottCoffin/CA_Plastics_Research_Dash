@@ -331,6 +331,33 @@ def test_national_mapping_removes_pi_names_and_email_addresses(query_config, tax
     assert "@" not in json.dumps(row)
 
 
+def test_national_rows_scrub_emails_while_california_rows_stay_unchanged(query_config, taxonomy):
+    record = {
+        "id": "NSF-EMAIL-1",
+        "title": "Microplastics contact title@example.org",
+        "abstractText": "Private abstract",
+        "awardeeName": "Recipient office@example.org",
+    }
+    national, skipped = ns.normalize_records(
+        [record],
+        query_config=query_config,
+        taxonomy=taxonomy,
+        omit_personal_data=True,
+    )
+    california, ca_skipped = ns.normalize_records(
+        [record], query_config=query_config, taxonomy=taxonomy
+    )
+    assert skipped == ca_skipped == 0
+    national_row = next(iter(national.values()))
+    california_row = next(iter(california.values()))
+    assert "title@example.org" not in json.dumps(national_row)
+    assert "office@example.org" not in json.dumps(national_row)
+    assert "[redacted]" in national_row["title"] and "[redacted]" in national_row["org"]
+    assert national_row["abstract"] is None and national_row["pi_names"] == []
+    assert california_row["title"].endswith("title@example.org")
+    assert california_row["org"].endswith("office@example.org")
+
+
 def test_national_paging_and_inconsistent_totals_fail_closed():
     def paged(params):
         offset = params["offset"]

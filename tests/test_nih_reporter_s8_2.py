@@ -427,6 +427,34 @@ def test_national_scope_is_separate_and_removes_personal_fields(
     assert state.exists()
 
 
+def test_national_rows_scrub_emails_while_california_rows_stay_unchanged(query_config, taxonomy):
+    record = {
+        "appl_id": "NAT-EMAIL-1",
+        "project_title": "Microplastics contact title@example.org",
+        "abstract_text": "Private abstract",
+        "organization": {"org_name": "Recipient office@example.org", "org_state": "CA"},
+        "principal_investigators": [],
+    }
+    national, skipped = nr.normalize_records(
+        [record],
+        query_config=query_config,
+        taxonomy=taxonomy,
+        omit_personal_data=True,
+    )
+    california, ca_skipped = nr.normalize_records(
+        [record], query_config=query_config, taxonomy=taxonomy
+    )
+    assert skipped == ca_skipped == 0
+    national_row = next(iter(national.values()))
+    california_row = next(iter(california.values()))
+    assert "title@example.org" not in json.dumps(national_row)
+    assert "office@example.org" not in json.dumps(national_row)
+    assert "[redacted]" in national_row["title"] and "[redacted]" in national_row["org"]
+    assert national_row["abstract"] is None and national_row["pi_names"] == []
+    assert california_row["title"].endswith("title@example.org")
+    assert california_row["org"].endswith("office@example.org")
+
+
 def test_output_schema_matches_c3(tmp_path, records, query_config, taxonomy):
     _run(tmp_path, FakeTransport(records), query_config, taxonomy, mode="incremental")
     table = pq.read_table(tmp_path / "nih_reporter.parquet")

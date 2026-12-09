@@ -46,3 +46,20 @@ Privacy audit of the three national tables: 0 PI names, 0 email-like strings, no
 USAspending table keeps the award description in its `abstract` column (an internal, ignored table); the public
 export in slice D omits it, as section 4 of the contract requires. A weekly national run is therefore about
 2.5 minutes and 120 requests.
+
+## Slice D export and the privacy correction (2026-12-09)
+
+- Gemini reviewed the committed sweeps and found that national rows were only partly scrubbed of email addresses
+  (NIH: no scrub outside PI names and abstracts; USAspending: scrub ran only when an abstract existed) and that a
+  partial USAspending national run recorded `ok`. A Codex Luna correction added one shared recursive email
+  redactor for national rows in all three sources and records the real run status; California output unchanged.
+- Slice D (Codex Luna): `build_grants_export.py --scope national` writes `funding-awards-v1` (default output
+  `site/data/global/funding_awards.json`); the California export stays byte-identical (test). From the live
+  national tables: 291 inputs, 277 after dedupe, 242 plastics-related rows exported (USAspending 180 awards and 5
+  DoD contracts, NIH 40, NSF 17); 236 assigned to the United States on recipient evidence, 6 unassigned; 250,706
+  bytes raw, 33,321 gzip. The owner's SERDP microplastics and PFAS canary (ER25-C1-4916) is present.
+- Not published yet. Relevance uses the California export's rule, which treats USAspending's award description
+  as the title; 92 of the 185 USAspending rows show no plastics term in the visible text, including 15 state
+  water revolving-fund capitalization grants. Before slice 5 shows awards: judge USAspending descriptions with the
+  abstract rules in the national export and send the remaining uncertain rows through the grant relevance review
+  app (`scripts/review_grant_relevance_app.py`).

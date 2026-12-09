@@ -330,6 +330,7 @@ def normalize_records(
     *,
     query_config: Mapping[str, Any],
     taxonomy: Mapping[str, Any],
+    omit_personal_data: bool = False,
 ) -> tuple[dict[str, dict[str, Any]], int]:
     """Return rows keyed by ``grant_key`` (first occurrence wins) and the skip count."""
 
@@ -345,6 +346,11 @@ def normalize_records(
         except ValueError:
             skipped += 1
             continue
+        if omit_personal_data:
+            # Imported lazily because USAspending uses this module's shared paging helpers.
+            from atlas.ingest.grants.usaspending import redact_email_values
+
+            row = redact_email_values({**row, "pi_names": [], "abstract": None})
         rows.setdefault(row["grant_key"], row)
     return rows, skipped
 
@@ -535,11 +541,15 @@ def run_ingest(
                 page_size=page_size,
                 strict_pages=scope == "national",
             )
-            rows, skipped = normalize_records(records, query_config=query_config, taxonomy=taxonomy)
+            rows, skipped = normalize_records(
+                records,
+                query_config=query_config,
+                taxonomy=taxonomy,
+                omit_personal_data=scope == "national",
+            )
             if scope == "national":
                 # Keep the canonical schema while ensuring this new national artifact
                 # contains no PI names, abstracts, or embedded email addresses.
-                rows = {key: {**row, "pi_names": [], "abstract": None} for key, row in rows.items()}
                 if sweep == "ca":
                     parity_keys[str(fiscal_year)] = set(rows)
                     ca_parity[str(fiscal_year)] = {

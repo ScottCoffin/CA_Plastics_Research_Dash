@@ -88,6 +88,20 @@ NATIONAL_STATE_VERSION = 1
 NATIONAL_OUTPUT = Path("data/interim/funding_national/usaspending.parquet")
 NATIONAL_STATE = Path("data/interim/funding_national/usaspending_state.json")
 EMAIL_PATTERN = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.IGNORECASE)
+
+
+def redact_email_values(value: Any) -> Any:
+    """Redact email addresses from strings nested in normalized row values."""
+
+    if isinstance(value, str):
+        return EMAIL_PATTERN.sub("[redacted]", value)
+    if isinstance(value, list):
+        return [redact_email_values(item) for item in value]
+    if isinstance(value, dict):
+        return {key: redact_email_values(item) for key, item in value.items()}
+    return value
+
+
 # Curated set.  "plastic" and "polymer" are excluded: they match inside "plasticity"
 # and "polymerization" and were too noisy (see docs/api_notes/usaspending.md).
 USASPENDING_TERMS: tuple[str, ...] = (
@@ -453,14 +467,13 @@ def normalize_records(
         if raw is None:
             skipped += 1
             continue
-        if strip_emails and raw["abstract"]:
-            raw["abstract"] = EMAIL_PATTERN.sub("[redacted]", raw["abstract"])
-            raw["title"] = EMAIL_PATTERN.sub("[redacted]", raw["title"])
         try:
             row = normalize_grant(raw, source=SOURCE, query_config=query_config, taxonomy=taxonomy)
         except ValueError:
             skipped += 1
             continue
+        if strip_emails:
+            row = redact_email_values(row)
         rows.setdefault(row["grant_key"], row)
     return rows, skipped
 
@@ -671,6 +684,7 @@ def _apply_national_results(
     completed: dict[str, str],
     stamp: str,
     mode: str,
+    status: str,
     requests: int,
     unit_metadata: Mapping[str, Mapping[str, str]],
 ) -> int:
@@ -692,7 +706,7 @@ def _apply_national_results(
             "last_run_utc": stamp,
             "last_run": {
                 "mode": mode,
-                "status": "ok",
+                "status": status,
                 "requests": requests,
                 "units_completed": len(results),
                 "rows_written": len(rows),
@@ -781,6 +795,7 @@ def run_national_ingest(
         completed=completed,
         stamp=stamp,
         mode=summary["mode"],
+        status=summary["status"],
         requests=client.requests,
         unit_metadata=metadata,
     )

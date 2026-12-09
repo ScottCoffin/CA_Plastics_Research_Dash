@@ -407,6 +407,56 @@ def test_national_contract_classifier_and_email_scrub(configs, tmp_path) -> None
     assert "pi@example.org" not in next(iter(rows.values()))["abstract"]
 
 
+def test_national_rows_scrub_emails_while_california_rows_stay_unchanged(configs):
+    query_config, taxonomy = configs
+    record = {
+        "generated_internal_id": "ASST_EMAIL_1",
+        "Award ID": "EMAIL-1",
+        "Description": "Microplastics contact title@example.org",
+        "Recipient Name": "Recipient office@example.org",
+    }
+    national, skipped = us.normalize_records(
+        [record], query_config=query_config, taxonomy=taxonomy, strip_emails=True
+    )
+    california, ca_skipped = us.normalize_records(
+        [record], query_config=query_config, taxonomy=taxonomy
+    )
+    assert skipped == ca_skipped == 0
+    national_row = next(iter(national.values()))
+    california_row = next(iter(california.values()))
+    assert "title@example.org" not in json.dumps(national_row)
+    assert "office@example.org" not in json.dumps(national_row)
+    assert "[redacted]" in national_row["title"] and "[redacted]" in national_row["org"]
+    assert california_row["title"].endswith("title@example.org")
+    assert california_row["org"].endswith("office@example.org")
+
+
+def test_national_budget_exhaustion_is_recorded_as_partial(configs, tmp_path) -> None:
+    query_config, taxonomy = configs
+
+    def transport(_path, body):
+        return 200, json.dumps(
+            {"results": [], "page_metadata": {"page": body["page"], "hasNext": False}}
+        )
+
+    state_path = tmp_path / "national" / "state.json"
+    summary = us.run_national_ingest(
+        mode="incremental",
+        output=tmp_path / "national" / "usaspending.parquet",
+        state_path=state_path,
+        query_config=query_config,
+        taxonomy=taxonomy,
+        transport=transport,
+        max_requests=1,
+        today=TODAY,
+        sleep=_no_sleep,
+        clock=lambda: 0.0,
+    )
+    assert summary["status"] == "partial"
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    assert state["last_run"]["status"] == "partial"
+
+
 def test_national_runner_writes_dod_contracts_to_separate_c3_output(configs, tmp_path) -> None:
     contracts = [
         {

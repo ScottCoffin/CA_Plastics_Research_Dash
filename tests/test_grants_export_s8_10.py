@@ -312,3 +312,79 @@ def test_build_from_paths_writes_compact_file_with_small_gzip(tmp_path: Path) ->
         generated_at=GENERATED,
     )
     assert again.read_bytes() == data
+
+
+def test_national_payload_privacy_geography_contract_and_size(tmp_path: Path) -> None:
+    national_rows = [
+        _grant(
+            grant_key="1000000000000001",
+            source="usaspending",
+            source_award_id="US-1",
+            org_state="VA",
+            start=date(2024, 10, 1),
+            title="DoD microplastic research",
+            url="http://example.test/unsafe",
+        ),
+        _grant(
+            grant_key="1000000000000002",
+            source="nsf_awards",
+            source_award_id="NSF-2",
+            org_state=None,
+            title="Unknown plastic research",
+        ),
+        _grant(
+            grant_key="1000000000000003",
+            source="nih_reporter",
+            source_award_id="NIH-3",
+            title="US performance nanoplastic research",
+        ),
+    ]
+    payload = ge.build_national_payload(
+        {
+            "usaspending": [national_rows[0]],
+            "nsf_awards": [national_rows[1]],
+            "nih_reporter": [national_rows[2]],
+        },
+        generated_at=GENERATED,
+        state_metadata={
+            "usaspending": {
+                "provenance": {"1000000000000001": ["2025:us_contracts", "2025:us_recipient"]}
+            }
+        },
+    )
+    rows = {row["id"]: row for row in payload["rows"]}
+    assert payload["schema_version"] == "funding-awards-v1"
+    assert rows["1000000000000001"]["record_type"] == "contract"
+    assert rows["1000000000000001"]["scope_basis"] == "united-states:recipient"
+    assert rows["1000000000000001"]["geography_basis"] == "recipient"
+    assert rows["1000000000000001"]["url"] is None
+    assert rows["1000000000000002"]["scope_basis"] == "unassigned"
+    assert "pi_names" not in rows["1000000000000001"]
+    assert "abstract" not in rows["1000000000000001"]
+    assert payload["privacy"] == {"public_only": True, "contains_personal_data": False}
+    assert ge.write_national_payload(payload, tmp_path / "national.json")["raw_bytes"] < 2_000_000
+    rows["1000000000000002"]["title"] = "Contact person@private.example"
+    with pytest.raises(ValueError, match="email-like"):
+        ge.write_national_payload(payload, tmp_path / "bad.json")
+
+
+def test_missing_national_source_is_reported_without_blocking_others() -> None:
+    payload = ge.build_national_payload(
+        {"nsf_awards": [_grant(grant_key="1000000000000004", source="nsf_awards")]},
+        generated_at=GENERATED,
+    )
+    assert payload["sources"]["usaspending"]["available"] is False
+    assert payload["sources"]["nih_reporter"]["available"] is False
+    assert payload["sources"]["nsf_awards"]["exported_rows"] == 1
+
+
+def test_california_payload_bytes_ignore_national_only_rows() -> None:
+    california_rows = _synthetic_rows()
+    before = ge.serialize(ge.build_payload(california_rows, INSTITUTIONS, generated_at=GENERATED))
+    national_only_rows = [_grant(grant_key="2000000000000001", org_state="NY")]
+    national_payload = ge.build_national_payload(
+        {"nih_reporter": national_only_rows}, generated_at=GENERATED
+    )
+    assert national_payload["counts"]["input_rows"] == 1
+    after = ge.serialize(ge.build_payload(california_rows, INSTITUTIONS, generated_at=GENERATED))
+    assert before == after

@@ -38,6 +38,7 @@ from atlas.ingest.grants.nih_reporter import (
     search_phrases,
 )
 from atlas.ingest.grants.normalize import normalize_grant, write_grants_parquet
+from atlas.ingest.grants.usaspending import redact_email_values
 
 SOURCE = "nsf_awards"
 FUNDER = "NSF"
@@ -65,7 +66,6 @@ SWEEP_FILTERS: dict[str, tuple[dict[str, str], ...]] = {
 }
 SWEEPS: tuple[str, ...] = tuple(SWEEP_FILTERS)
 _PLAIN_WORD = re.compile(r"[A-Za-z]+")
-_EMAIL_ADDRESS = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 _US_DATE = "%m/%d/%Y"
 
 Transport = Callable[[Mapping[str, Any]], tuple[int, str]]
@@ -391,14 +391,13 @@ def normalize_records(
         if omit_personal_data:
             raw["abstract"] = None
             raw["pi_names"] = []
-            for field, value in raw.items():
-                if isinstance(value, str):
-                    raw[field] = _EMAIL_ADDRESS.sub("[REDACTED]", value)
         try:
             row = normalize_grant(raw, source=SOURCE, query_config=query_config, taxonomy=taxonomy)
         except ValueError:
             skipped += 1
             continue
+        if omit_personal_data:
+            row = redact_email_values({**row, "pi_names": [], "abstract": None})
         rows.setdefault(row["grant_key"], row)
     return rows, skipped
 

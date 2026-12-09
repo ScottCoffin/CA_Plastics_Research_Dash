@@ -374,3 +374,4 @@
 | 2026-12-09 | GLOBAL-CLOUD-REFRESH slice 3 | Shadow publish code (publisher shadow mode, dispatch-only shadow workflow, Pages bot-PR handoff); gate 4,715 passed; live trial waits for H86 |
 | 2026-12-09 | REGION-CAREER batch 5 | Greece, Belgium, Russia, Nigeria, Bangladesh: 2,765 credits, 3,011 profiles, 1,244 early-career; R2 2,386 PUTs, replay 0 |
 | 2026-12-09 | FUND-GLOBAL slice 4A-C | National sweeps for USAspending (with DoD contracts), NIH, NSF; gate 4,732 passed |
+| 2026-12-09 | FUND-GLOBAL slice 4D | National awards export (funding-awards-v1) + national email scrub fix; gate 4,739 passed; not published (relevance follow-up) |

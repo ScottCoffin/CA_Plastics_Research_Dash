@@ -29,6 +29,7 @@ from typing import Any
 import pyarrow.parquet as pq
 
 from atlas.build.grant_sectors import SectorRules, load_sector_rules
+from atlas.ingest.grants.dedupe import cluster_rows
 from atlas.ingest.grants.normalize import grant_plastic_decision
 from atlas.nlp.labels import _taxonomy_tags
 
@@ -99,6 +100,42 @@ ROW_KEYS: tuple[str, ...] = (
 )
 INSTITUTION_COLUMNS: tuple[str, ...] = ("display_name", "ror_id", "atlas_type")
 ROR_PREFIX = "https://ror.org/"
+NATIONAL_SCHEMA_VERSION = "funding-awards-v1"
+NATIONAL_CAVEAT = (
+    "National federal awards are a partial source-reported index, not a complete funding record. "
+    "Coverage and geography vary by source. Amount bases are source-specific and must not be "
+    "compared or added across sources or fiscal years. Relevance labels are provisional rules."
+)
+NATIONAL_SOURCES: dict[str, dict[str, str]] = {
+    "usaspending": {
+        "name": "USAspending.gov",
+        "url": "https://www.usaspending.gov/",
+        "citation": "USAspending award records",
+        "query_basis": (
+            "National recipient and place-of-performance searches; "
+            "DoD contracts labelled separately."
+        ),
+    },
+    "nih_reporter": {
+        "name": "NIH RePORTER",
+        "url": "https://reporter.nih.gov/",
+        "citation": "NIH RePORTER project records",
+        "query_basis": "National terms search; source recipient state retained when reported.",
+    },
+    "nsf_awards": {
+        "name": "NSF Award Search",
+        "url": "https://www.nsf.gov/awardsearch/",
+        "citation": "NSF Award Search records",
+        "query_basis": "National keyword searches; source recipient state retained when reported.",
+    },
+}
+EMAIL_RE = re.compile(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b")
+US_STATES_AND_TERRITORIES = frozenset(
+    (
+        "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV"
+        " NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC AS GU MP PR VI UM"
+    ).split()
+)
 
 
 def funder_type(source: str) -> str:
@@ -326,6 +363,210 @@ def build_payload(
         },
         "sector_labels": dict((sector_rules or rules).labels),
     }
+
+
+def _national_geography(
+    row: Mapping[str, Any], usaspending_units: Collection[str]
+) -> tuple[str, str, str | None]:
+    """Return scope basis, geography basis, and recipient country from explicit evidence."""
+    state = str(row.get("org_state") or "").strip().upper()
+    has_us_recipient = "us_recipient" in usaspending_units or state in US_STATES_AND_TERRITORIES
+    has_us_performance = "us_pop" in usaspending_units
+    if has_us_recipient:
+        basis = "both" if has_us_performance else "recipient"
+        return "united-states:recipient", basis, "US"
+    if has_us_performance:
+        return "united-states:place_of_performance", "place_of_performance", None
+    return "unassigned", "unknown", None
+
+
+def _national_row(
+    row: Mapping[str, Any],
+    *,
+    by_ror: Mapping[str, str],
+    by_name: Mapping[str, str],
+    usaspending_units: Collection[str],
+    record_type: str,
+    local_org_ror: str | None,
+) -> dict[str, Any]:
+    source = str(row["source"])
+    scope_basis, geography_basis, country = _national_geography(row, usaspending_units)
+    url = row.get("url")
+    if not isinstance(url, str) or not url.startswith("https://"):
+        url = None
+    return {
+        "id": str(row["grant_key"]),
+        "record_type": record_type,
+        "source": source,
+        "title": str(row.get("title") or "").strip(),
+        "funder": row.get("funder") or None,
+        "program": row.get("program") or None,
+        "recipient": row.get("org") or None,
+        "recipient_country": country,
+        "recipient_state": row.get("org_state") or None,
+        "recipient_county": None,
+        "org_ror": local_org_ror,
+        "institution_type": by_ror.get(_ror_id(local_org_ror), UNKNOWN)
+        if local_org_ror
+        else UNKNOWN,
+        "start": _iso(row.get("start")),
+        "end": _iso(row.get("end")),
+        "fiscal_year": fiscal_year(row.get("start"), source),
+        "amount": round(float(row["amount"]), 2) if row.get("amount") is not None else None,
+        "currency": row.get("currency") or None,
+        "amount_basis": (
+            "USAspending reported contract award value; source-specific obligation basis."
+            if record_type == "contract"
+            else amount_basis(source)
+        ),
+        "funder_chain": _strings(row.get("funder_chain")),
+        "url": url,
+        "plastic_related": row.get("plastic_related"),
+        "domain_tags": _strings(row.get("domain_tags")),
+        "scope_basis": scope_basis,
+        "geography_basis": geography_basis,
+        "source_ids": [str(row.get("source_award_id") or row["grant_key"])],
+    }
+
+
+def build_national_payload(
+    source_rows: Mapping[str, Sequence[Mapping[str, Any]]],
+    *,
+    generated_at: str,
+    checked_dates: Mapping[str, str | None] | None = None,
+    state_metadata: Mapping[str, Mapping[str, Any]] | None = None,
+    institutions: Iterable[Mapping[str, Any]] = (),
+    query_config: Mapping[str, Any] | None = None,
+    relevance: Mapping[str, bool] | None = None,
+    owner_reviewed: Collection[str] | None = None,
+) -> dict[str, Any]:
+    """Build the national federal awards index from any available source tables."""
+    checked_dates = checked_dates or {}
+    state_metadata = state_metadata or {}
+    rows: list[dict[str, Any]] = []
+    for source in NATIONAL_SOURCES:
+        for raw in source_rows.get(source, ()):
+            rows.append({**raw, "_table": source})
+    # Source rows are keyed uniquely per table. The established cross-table matcher
+    # selects one representative and preserves the input table's ranking policy.
+    dedupe = cluster_rows(rows)
+    representatives = {
+        item["grant_key"] for item in dedupe.assignments if item["is_representative"]
+    }
+    by_key = {str(row["grant_key"]): row for row in rows}
+    reps = [by_key[key] for key in representatives]
+    if query_config is not None:
+        apply_plastic_decisions(reps, query_config, relevance, owner_reviewed)
+    else:
+        # Existing normalized plastic_related is the classifier result when no
+        # query configuration is provided (fixture/library use).
+        pass
+    reps = [row for row in reps if row.get("plastic_related") is True]
+    by_ror, by_name = build_institution_index(institutions)
+    local_matches: dict[str, set[str]] = {}
+    local_ror_by_id: dict[str, tuple[str, str]] = {}
+    for institution in institutions:
+        if str(institution.get("country_code") or "").upper() != "US":
+            continue
+        ror = _ror_id(institution.get("ror_id"))
+        region = str(institution.get("region") or "").strip().upper()
+        name = normalize_name(institution.get("display_name"))
+        if ror and region:
+            local_ror_by_id[ror] = (region, ror)
+            if name:
+                local_matches.setdefault(name + "|" + region, set()).add(ror)
+    exported: list[dict[str, Any]] = []
+    contract_keys: set[str] = set()
+    us_units_by_key: dict[str, set[str]] = {}
+    contract_state = state_metadata.get("usaspending", {})
+    for key, units in (contract_state.get("provenance") or {}).items():
+        units = units if isinstance(units, list) else []
+        us_units_by_key[str(key)] = {str(unit).split(":", 1)[-1] for unit in units}
+        if any(str(unit).endswith(":us_contracts") for unit in units):
+            contract_keys.add(str(key))
+    for row in reps:
+        source = str(row["source"])
+        recipient_state = str(row.get("org_state") or "").strip().upper()
+        local_ror: str | None = None
+        supplied_ror = _ror_id(row.get("org_ror"))
+        if supplied_ror in local_ror_by_id:
+            region, matched_ror = local_ror_by_id[supplied_ror]
+            if recipient_state == region:
+                local_ror = matched_ror
+        if local_ror is None and recipient_state:
+            matches = local_matches.get(
+                normalize_name(row.get("org")) + "|" + recipient_state, set()
+            )
+            if len(matches) == 1:
+                local_ror = next(iter(matches))
+        exported.append(
+            _national_row(
+                row,
+                by_ror=by_ror,
+                by_name=by_name,
+                usaspending_units=us_units_by_key.get(str(row["grant_key"]), set())
+                if source == "usaspending"
+                else set(),
+                record_type="contract"
+                if source == "usaspending" and str(row["grant_key"]) in contract_keys
+                else "award",
+                local_org_ror=(f"{ROR_PREFIX}{local_ror}" if local_ror else None),
+            )
+        )
+    ids = [row["id"] for row in exported]
+    if len(set(ids)) != len(ids):
+        raise ValueError("national award identifiers must be unique after deduplication")
+    exported.sort(key=lambda row: (row["start"] or "9999-12-31", row["id"]))
+    if EMAIL_RE.search(json.dumps(exported, ensure_ascii=True)):
+        raise ValueError("email-like string found in national public awards payload")
+    sources: dict[str, dict[str, Any]] = {}
+    for source, metadata in NATIONAL_SOURCES.items():
+        row_count = sum(1 for row in exported if row["source"] == source)
+        checked = checked_dates.get(source)
+        sources[source] = {
+            "source_id": source,
+            **metadata,
+            "checked_date": checked,
+            "available": source in source_rows,
+            "input_rows": len(source_rows.get(source, ())),
+            "exported_rows": row_count,
+        }
+    return {
+        "schema_version": NATIONAL_SCHEMA_VERSION,
+        "generated_at": generated_at,
+        "caveat": NATIONAL_CAVEAT,
+        "rows": exported,
+        "sources": sources,
+        "counts": {
+            "input_rows": len(rows),
+            "deduplicated_rows": len(representatives),
+            "exported_rows": len(exported),
+            "unassigned_rows": sum(row["scope_basis"] == "unassigned" for row in exported),
+            "contract_rows": sum(row["record_type"] == "contract" for row in exported),
+        },
+        "privacy": {"public_only": True, "contains_personal_data": False},
+    }
+
+
+def write_national_payload(
+    payload: Mapping[str, Any], output: Path, *, check: bool = False
+) -> dict[str, int]:
+    data = serialize(payload)
+    raw_bytes, compressed_bytes = len(data), gzip_size(data)
+    if raw_bytes > 2_000_000 or compressed_bytes > 500_000:
+        raise ValueError(
+            "national awards payload exceeds size budget "
+            f"({raw_bytes} raw, {compressed_bytes} gzip)"
+        )
+    if EMAIL_RE.search(data.decode("ascii")):
+        raise ValueError("email-like string found in national public awards payload")
+    if check:
+        if not output.exists() or output.read_bytes() != data:
+            raise ValueError(f"output differs: {output}")
+    else:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_bytes(data)
+    return {"raw_bytes": raw_bytes, "gzip_bytes": compressed_bytes}
 
 
 def serialize(payload: Mapping[str, Any]) -> bytes:
