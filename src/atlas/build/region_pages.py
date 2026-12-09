@@ -24,6 +24,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+import pyarrow as pa
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
 import yaml
 
 from atlas.ingest.global_delta import (
@@ -367,6 +370,81 @@ def scan_authorships(
                     for a in work.get("authorships") or []
                     if isinstance(a, Mapping)
                 ]
+    return found
+
+
+def authorships_from_partition(
+    path: Path, work_ids: Iterable[str]
+) -> dict[str, list[dict[str, Any]]]:
+    """Read slim authorships for wanted works from the global authorship partition.
+
+    The raw reader keeps duplicate author countries and names as stored in the raw page, while
+    the partition de-duplicates countries and redacts emails from author and institution names.
+    The partition contains only each work's winning record and has tombstones applied; the raw
+    reader instead applies the same tombstones and lets later pages win. Partition order retains
+    author_position and the source institution list order. Duplicate country entries cannot affect
+    region.json: researchers_block tests country membership, counts an author at most once per
+    work, and serializes only that author's id, name, and work count. Redacted names can differ
+    from names produced by raw pages, and the winning record is whichever the partition selected.
+    An institution whose exposed fields are all null is indistinguishable from the partition's
+    no-institution row; the raw reader would retain that all-null institution object.
+    """
+    wanted = set(work_ids)
+    if not wanted:
+        return {}
+    columns = [
+        "work_id",
+        "author_position",
+        "author_id",
+        "author_name",
+        "author_countries",
+        "institution_id",
+        "institution_name",
+        "institution_ror",
+        "institution_type",
+        "institution_country",
+    ]
+    table = pq.read_table(path, columns=columns)
+    mask = pc.is_in(table["work_id"], value_set=pa.array(sorted(wanted), type=pa.string()))
+    rows = table.filter(mask).to_pylist()
+
+    found: dict[str, list[dict[str, Any]]] = {}
+    authors: dict[tuple[str, int], dict[str, Any]] = {}
+    for row in rows:
+        work_id = row["work_id"]
+        position = row["author_position"]
+        key = (work_id, position)
+        authorship = authors.get(key)
+        if authorship is None:
+            authorship = {
+                "author_id": _short(row["author_id"]),
+                "author_name": _text(row["author_name"]),
+                "countries": [
+                    code
+                    for code in (_country(value) for value in row["author_countries"] or [])
+                    if code
+                ],
+                "institutions": [],
+            }
+            authors[key] = authorship
+            found.setdefault(work_id, []).append(authorship)
+        institution_fields = (
+            "institution_id",
+            "institution_name",
+            "institution_ror",
+            "institution_type",
+            "institution_country",
+        )
+        if any(row[field] is not None for field in institution_fields):
+            authorship["institutions"].append(
+                {
+                    "id": _short(row["institution_id"]),
+                    "name": _text(row["institution_name"]),
+                    "ror": _text(row["institution_ror"]),
+                    "type": _text(row["institution_type"]),
+                    "country_code": _country(row["institution_country"]),
+                }
+            )
     return found
 
 

@@ -11,6 +11,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
 
+import pyarrow.parquet as pq
 import pytest
 import yaml
 
@@ -20,6 +21,7 @@ from atlas.build.region_pages import (
     SECTION_IDS,
     RegionConfigError,
     added_by_day_from_detail,
+    authorships_from_partition,
     build_region_payload,
     default_config,
     encode,
@@ -30,6 +32,8 @@ from atlas.build.region_pages import (
     validate_config,
     validate_payload,
 )
+from atlas.ingest.global_partition import build_partition, raw_page_paths
+from atlas.regions.registry import Predicate, Region
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SCRIPT_PATH = REPO_ROOT / "scripts" / "build_region_pages.py"
@@ -340,6 +344,108 @@ def test_scan_reads_only_wanted_works_and_slims_authorships(synthetic) -> None:
     assert list(found) == ["W3"]
     assert found["W3"][0]["author_id"] == "A4"
     assert set(found["W3"][0]) == {"author_id", "author_name", "countries", "institutions"}
+
+
+def test_partition_authorships_match_raw_region_json_and_filter_work_ids(tmp_path, monkeypatch):
+    # Nest the raw store so the tombstone file (raw_dir.parent.parent / interim) stays in tmp_path.
+    raw_dir = tmp_path / "data" / "raw" / "openalex_global"
+    pages = raw_dir / "pages"
+    pages.mkdir(parents=True)
+    old = {
+        "id": "https://openalex.org/W1",
+        "authorships": [_authorship("A0", "Old Name", ["NO"], [])],
+    }
+    current = {
+        "id": "https://openalex.org/W1",
+        "authorships": [
+            _authorship(
+                "A1",
+                "Ada Test",
+                ["NO", "NO"],
+                [_institution("I1", "Uni Oslo", "NO", "https://ror.org/1")],
+            ),
+            _authorship("A2", "Bo Test", ["NO"], []),
+        ],
+    }
+    no_institution = {
+        "id": "https://openalex.org/W2",
+        "authorships": [_authorship("A3", "Cy Test", ["NO"], [])],
+    }
+    deleted = {
+        "id": "https://openalex.org/W3",
+        "authorships": [_authorship("A4", "Deleted Author", ["NO"], [])],
+    }
+    unrelated = {
+        "id": "https://openalex.org/W4",
+        "authorships": [_authorship("A5", "Other Author", ["SE"], [])],
+    }
+    header = {"record_type": "page_header", "query_version": "v", "query_hash": "h"}
+    for filename, works in (
+        ("0001.jsonl.gz", [old, deleted]),
+        ("0002.jsonl.gz", [current, no_institution, unrelated]),
+    ):
+        with gzip.open(pages / filename, "wt", encoding="utf-8") as handle:
+            handle.write(json.dumps(header) + "\n")
+            handle.writelines(json.dumps(work) + "\n" for work in works)
+    tombstones = raw_dir.parent.parent / "interim" / "global_refresh" / "tombstones.json"
+    tombstones.parent.mkdir(parents=True)
+    tombstones.write_text(
+        json.dumps(
+            {
+                "schema": "global-tombstones.v1",
+                "revision_id": "r1",
+                "removed": {"W3": {"reason": "deleted", "alias_of": None}},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    partition = tmp_path / "partition"
+    region = Region(
+        slug="norway",
+        name="Norway",
+        tier="A",
+        parent=None,
+        status="active",
+        predicate=Predicate(country_codes=("NO",)),
+    )
+    build_partition(raw_dir, partition, regions=[region])
+    partition_rows = pq.read_table(
+        partition / "work_regions.parquet", columns=["work_id", "region_kind", "region_code"]
+    ).to_pylist()
+    work_countries = read_work_countries(partition_rows)
+    wanted = {work_id for work_id, codes in work_countries.items() if "NO" in codes}
+    partition_authorships = authorships_from_partition(partition / "authorships.parquet", wanted)
+    assert set(partition_authorships) == {"W1", "W2"}
+    assert [a["author_id"] for a in partition_authorships["W1"]] == ["A1", "A2"]
+    assert partition_authorships["W2"][0]["institutions"] == []
+    assert set(authorships_from_partition(partition / "authorships.parquet", {"W1"})) == {"W1"}
+
+    script = _script()
+    monkeypatch.setattr(script, "PARTITION", partition)
+    monkeypatch.setattr(script, "DEFAULT_REGIONS", partition / "work_regions.parquet")
+    monkeypatch.setattr(script, "DEFAULT_RAW", raw_dir)
+    inputs = script._partition_inputs([region])
+    raw_authorships = scan_authorships(raw_page_paths(raw_dir), wanted)
+    raw_payload = build_region_payload(
+        slug="norway",
+        name="Norway",
+        iso="NO",
+        config=_config(),
+        countries_payload=_countries_payload(),
+        work_countries=inputs.work_countries,
+        authorships=raw_authorships,
+    )
+    partition_payload = build_region_payload(
+        slug="norway",
+        name="Norway",
+        iso="NO",
+        config=_config(),
+        countries_payload=_countries_payload(),
+        work_countries=inputs.work_countries,
+        authorships=inputs.authorships,
+    )
+    assert encode(partition_payload) == encode(raw_payload)
 
 
 def test_encode_is_deterministic_lf_and_round_trips(synthetic) -> None:

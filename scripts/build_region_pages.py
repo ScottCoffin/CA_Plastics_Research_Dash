@@ -41,6 +41,7 @@ from atlas.build.region_pages import (  # noqa: E402
     WHAT_THIS_IS,
     WHAT_THIS_IS_NOT,
     added_by_day_from_detail,
+    authorships_from_partition,
     build_region_payload,
     build_sections,
     default_config,
@@ -182,7 +183,7 @@ class _Inputs(NamedTuple):
 
 
 def _partition_inputs(regions: list[Region]) -> _Inputs:
-    """Country and registry work sets from the partition; authorships from raw pages."""
+    """Read region inputs from the partition, falling back to raw authorships if absent."""
     rows = _read_regions_rows(DEFAULT_REGIONS)
     work_countries = read_work_countries(rows)
     registry_works = frozenset(
@@ -199,7 +200,11 @@ def _partition_inputs(regions: list[Region]) -> _Inputs:
         else:
             code = _iso(region)
             wanted |= {w for w, codes in work_countries.items() if code in codes}
-    authorships = scan_authorships(raw_page_paths(DEFAULT_RAW), wanted)
+    authorship_path = PARTITION / "authorships.parquet"
+    if authorship_path.is_file():
+        authorships = authorships_from_partition(authorship_path, wanted)
+    else:
+        authorships = scan_authorships(raw_page_paths(DEFAULT_RAW), wanted)
     return _Inputs(work_countries, authorships, registry_works, registry_institutions)
 
 
