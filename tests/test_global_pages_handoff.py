@@ -66,6 +66,7 @@ def make_candidate(tmp_path: Path, base: str, *, paths: dict[str, str] | None = 
         "input_digest": "a" * 64,
         "base_sha": base,
         "run_id": "123",
+        "shadow_release_verified": True,
     }
     (candidate / "release_meta.json").write_text(json.dumps(metadata), encoding="utf-8")
     defaults = {
@@ -167,6 +168,75 @@ def test_refuses_to_overwrite_existing_branch_with_non_bot_commit(tmp_path: Path
     assert "non-bot commits" in result.stderr
 
 
+@pytest.mark.parametrize("slug", [".", "..", "a..b", "bad slug"])
+def test_rejects_crafted_pages_slug_before_deletion(tmp_path: Path, slug: str) -> None:
+    repo, base = init_repo(tmp_path)
+    candidate = make_candidate(tmp_path, base)
+    registry = candidate / "site/data/global/regions.json"
+    data = json.loads(registry.read_text(encoding="utf-8"))
+    data["regions"][0]["slug"] = slug
+    registry.write_text(json.dumps(data), encoding="utf-8")
+    result = invoke(candidate, repo, base)
+    assert result.returncode == 2
+    assert "invalid Pages slug" in result.stderr
+    assert (repo / "site/data/global/regions.json").is_file()
+
+
+def test_matching_main_refuses_non_bot_existing_branch(tmp_path: Path) -> None:
+    repo, base = init_repo(tmp_path)
+    candidate = make_candidate(tmp_path, base)
+    # Make the candidate payload identical to main, then leave human work on the PR branch.
+    (repo / "site/data/norway/old.json").unlink()
+    (repo / "site/data/norway/index.json").write_text('{"release":1}\n', encoding="utf-8")
+    run_git(repo, "add", ".")
+    run_git(repo, "commit", "-m", "candidate already merged")
+    main = run_git(repo, "rev-parse", "HEAD")
+    run_git(repo, "update-ref", "refs/remotes/origin/main", main)
+    meta = json.loads((candidate / "release_meta.json").read_text(encoding="utf-8"))
+    meta["base_sha"] = main
+    (candidate / "release_meta.json").write_text(json.dumps(meta), encoding="utf-8")
+    run_git(repo, "checkout", "-b", "global-refresh/pages-test")
+    (repo / "README.md").write_text("human work\n", encoding="utf-8")
+    run_git(repo, "commit", "-am", "human change")
+    run_git(repo, "checkout", "--detach", main)
+    result = invoke(candidate, repo, main)
+    assert result.returncode == 2
+    assert "non-bot commits" in result.stderr
+
+
+def test_matching_main_retains_changed_bot_branch(tmp_path: Path) -> None:
+    repo, base = init_repo(tmp_path)
+    candidate = make_candidate(tmp_path, base)
+    (repo / "site/data/norway/old.json").unlink()
+    (repo / "site/data/norway/index.json").write_text('{"release":1}\n', encoding="utf-8")
+    run_git(repo, "add", ".")
+    run_git(repo, "commit", "-m", "candidate already merged")
+    main = run_git(repo, "rev-parse", "HEAD")
+    run_git(repo, "update-ref", "refs/remotes/origin/main", main)
+    meta = json.loads((candidate / "release_meta.json").read_text(encoding="utf-8"))
+    meta["base_sha"] = main
+    (candidate / "release_meta.json").write_text(json.dumps(meta), encoding="utf-8")
+    run_git(repo, "checkout", "-b", "global-refresh/pages-test")
+    (repo / "README.md").write_text("bot work\n", encoding="utf-8")
+    run_git(repo, "add", "README.md")
+    run_git(
+        repo,
+        "-c",
+        "user.name=github-actions[bot]",
+        "-c",
+        "user.email=41898282+github-actions[bot]@users.noreply.github.com",
+        "commit",
+        "-m",
+        "bot change",
+    )
+    branch_sha = run_git(repo, "rev-parse", "HEAD")
+    run_git(repo, "checkout", "--detach", main)
+    result = invoke(candidate, repo, main)
+    assert result.returncode == 0, result.stderr
+    assert "retaining existing bot branch" in result.stdout
+    assert run_git(repo, "rev-parse", "HEAD") == branch_sha
+
+
 def test_no_change_exits_zero_when_candidate_matches_main(tmp_path: Path) -> None:
     repo, base = init_repo(tmp_path)
     metadata = {
@@ -177,6 +247,7 @@ def test_no_change_exits_zero_when_candidate_matches_main(tmp_path: Path) -> Non
         "input_digest": "a" * 64,
         "base_sha": base,
         "run_id": "123",
+        "shadow_release_verified": True,
     }
     (repo / "site/data/global/release_meta.json").write_text(
         json.dumps(metadata, indent=2, sort_keys=True) + "\n", encoding="utf-8"
@@ -205,9 +276,10 @@ def test_no_change_exits_zero_when_candidate_matches_main(tmp_path: Path) -> Non
         {"schema": "wrong"},
         {"drop": "base_sha"},
         {"base_sha": "bad"},
+        {"shadow_release_verified": False},
     ],
 )
-def test_validates_release_metadata(tmp_path: Path, mutation: dict[str, str]) -> None:
+def test_validates_release_metadata(tmp_path: Path, mutation: dict[str, object]) -> None:
     repo, base = init_repo(tmp_path)
     candidate = make_candidate(tmp_path, base)
     meta_path = candidate / "release_meta.json"

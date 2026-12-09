@@ -17,6 +17,7 @@ class MemoryR2:
         self.etags: dict[str, str] = {}
         self.put_keys: list[str] = []
         self.fail_after_first_object = False
+        self.fail_head_put = False
 
     def get(self, key):
         return self.values.get(key)
@@ -48,6 +49,8 @@ class MemoryR2:
             return {"etag": self.etags[key]}
         if method != "PUT":
             raise AssertionError(method)
+        if self.fail_head_put and key.endswith("/HEAD"):
+            raise OSError("simulated HEAD failure")
         headers = extra_headers or {}
         if headers.get("If-None-Match") == "*" and key in self.values:
             raise PublishError("R2 PUT failed with HTTP 412.")
@@ -93,13 +96,13 @@ def test_baseline_uses_namespace_keys_and_publishes_head_last(tmp_path):
         "objects": 1,
         "manifests": 1,
         "release_index": 1,
-        "ledger": 3,
+        "ledger": 4,
         "head": 1,
     }
     assert all(
         key.startswith("global-refresh/shadow/trial-1234-rev-abc/") for key in client.put_keys
     )
-    assert client.put_keys[-1].endswith("/HEAD")
+    assert client.put_keys[-2].endswith("/HEAD")
     manifest_key = next(key for key in client.put_keys if "/manifests/" in key)
     release_key = next(key for key in client.put_keys if "/releases/" in key)
     assert client.put_keys.index(manifest_key) < client.put_keys.index(release_key)
@@ -136,7 +139,7 @@ def test_changed_object_writes_new_object_and_release_chain(tmp_path):
     assert result["puts"]["objects"] == 1
     assert result["puts"]["manifests"] == 1
     assert result["puts"]["release_index"] == 1
-    assert client.put_keys[-1].endswith("/HEAD")
+    assert client.put_keys[-2].endswith("/HEAD")
     indexes = [value for key, value in client.values.items() if "/releases/" in key]
     assert len(indexes) == 2
     first_index, second_index = (json.loads(body) for body in indexes)
@@ -169,6 +172,59 @@ def test_rollback_restores_prior_release_and_retained_manifest_set(tmp_path):
     for row in index["manifests"]:
         assert row["key"] in client.values
         assert hashlib.sha256(client.values[row["key"]]).hexdigest() == row["sha256"]
+
+
+def test_failed_head_keeps_prior_ledger_until_retry(tmp_path):
+    client = MemoryR2()
+    first = publisher(client, candidate(tmp_path, b"alpha")).run(apply=True)
+    client.fail_head_put = True
+    with pytest.raises(OSError, match="HEAD failure"):
+        publisher(client, candidate(tmp_path, b"beta"), digest="b" * 64).run(apply=True)
+    ledger_key = "global-refresh/shadow/trial-1234-rev-abc/ledger.json"
+    ledger = json.loads(client.values[ledger_key])
+    assert ledger["current_release_id"] == first["release_id"]
+    assert ledger["prior_verified_release_id"] is None
+    assert ledger["runs"][-1]["status"] != "verified"
+    # Emulate a ledger written by the previous ordering before HEAD advanced.
+    stale_release = publisher(client, candidate(tmp_path, b"beta"), digest="b" * 64).release_id
+    ledger["current_release_id"] = stale_release
+    ledger["prior_verified_release_id"] = first["release_id"]
+    client.values[ledger_key] = json.dumps(ledger).encode()
+    client.fail_head_put = False
+    second = publisher(client, candidate(tmp_path, b"beta"), digest="b" * 64).run(apply=True)
+    ledger = json.loads(client.values[ledger_key])
+    assert ledger["current_release_id"] == second["release_id"]
+    assert ledger["prior_verified_release_id"] == first["release_id"]
+
+
+def test_rollback_updates_ledger_and_next_publish_chain(tmp_path):
+    client = MemoryR2()
+    first = publisher(client, candidate(tmp_path, b"alpha")).run(apply=True)
+    publisher(client, candidate(tmp_path, b"beta"), digest="b" * 64).run(apply=True)
+    publisher(client, candidate(tmp_path, b"beta"), digest="b" * 64).rollback()
+    ledger_key = "global-refresh/shadow/trial-1234-rev-abc/ledger.json"
+    ledger = json.loads(client.values[ledger_key])
+    assert ledger["current_release_id"] == first["release_id"]
+    third = publisher(client, candidate(tmp_path, b"gamma"), digest="c" * 64).run(apply=True)
+    ledger = json.loads(client.values[ledger_key])
+    assert ledger["prior_verified_release_id"] == first["release_id"]
+    assert ledger["current_release_id"] == third["release_id"]
+
+
+def test_baseline_ledger_writes_are_bounded(tmp_path, monkeypatch):
+    root = tmp_path / "bulk"
+    objects = {}
+    for index in range(28_000):
+        body = f"{index}".encode()
+        name = f"{index:05}.json"
+        objects[name] = ObjectInfo(hashlib.sha256(body).hexdigest(), len(body))
+    monkeypatch.setattr(Path, "read_bytes", lambda path: str(int(path.stem)).encode())
+    scope = Scope("sample-country", root, _manifest("sample-country", objects))
+    client = MemoryR2()
+    result = publisher(client, scope, baseline=True).run(apply=True)
+    assert result["status"] == "verified"
+    assert result["puts"]["objects"] == 28_000
+    assert result["puts"]["ledger"] <= 65
 
 
 def test_interrupted_object_upload_resumes_without_reupload_and_no_early_head(tmp_path):

@@ -114,7 +114,7 @@ jobs:
       - name: Package Pages candidate artifact
         id: pages
         # Only a successful shadow publish may produce a Pages handoff candidate.
-        if: steps.identity.outcome == 'success' && steps.shadow.outcome == 'success'
+        if: inputs.apply == true && steps.identity.outcome == 'success' && steps.shadow.outcome == 'success'
         env:
           BASE_SHA: ${{ steps.identity.outputs.base_sha }}
           REVISION_ID: ${{ steps.identity.outputs.revision_id }}
@@ -124,7 +124,7 @@ jobs:
         run: |
           set -euo pipefail
           release_id="$(python -c 'import json; print(json.load(open("global_shadow_plan.json"))["release_id"])')"
-          python scripts/global_shadow_publish.py pack-pages --candidate-root . --out global-pages-candidate --base-sha "$BASE_SHA" --run-id "$RUN_ID" --revision-id "$REVISION_ID" --input-digest "$INPUT_DIGEST" --namespace "$SHADOW_NAMESPACE" --release-id "$release_id"
+          python scripts/global_shadow_publish.py pack-pages --candidate-root . --out global-pages-candidate --publish-report global_shadow_plan.json --base-sha "$BASE_SHA" --run-id "$RUN_ID" --revision-id "$REVISION_ID" --input-digest "$INPUT_DIGEST" --namespace "$SHADOW_NAMESPACE" --release-id "$release_id"
 
       - name: Write job summary
         if: always()

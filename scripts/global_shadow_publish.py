@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -14,6 +15,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHER = ROOT / "scripts" / "publish_region_r2.py"
+PAGES_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
 def _files(root: Path) -> list[Path]:
@@ -64,9 +66,20 @@ def pack_pages(
     input_digest_value: str,
     namespace: str,
     release_id: str,
+    publish_report: Path,
     repo_root: Path = ROOT,
 ) -> dict[str, Any]:
     """Build the Pages artifact tree from the candidate and Git tracked allowlist."""
+    report = _read_report(publish_report)
+    if (
+        report.get("status") not in {"verified", "noop"}
+        or report.get("verified_applied_release") is not True
+        or report.get("release_id") != release_id
+        or report.get("namespace") != namespace
+        or report.get("revision_id") != revision_id
+        or report.get("input_digest") != input_digest_value
+    ):
+        raise ValueError("Pages candidate requires a verified applied shadow release")
     data_root = candidate_root / "site" / "data"
     if not data_root.is_dir():
         raise ValueError(f"Candidate site/data is missing: {data_root}")
@@ -86,13 +99,7 @@ def pack_pages(
             slug = row.get("slug")
             if slug == "california":
                 continue
-            if (
-                not isinstance(slug, str)
-                or not slug
-                or "/" in slug
-                or "\\" in slug
-                or slug in {".", ".."}
-            ):
+            if not isinstance(slug, str) or PAGES_SLUG_RE.fullmatch(slug) is None:
                 raise ValueError(f"Invalid Pages region slug: {slug!r}")
             slugs.add(slug)
     if "california" in slugs:
@@ -119,13 +126,7 @@ def pack_pages(
 
     selected: set[Path] = set()
     for slug in sorted(slugs):
-        if (
-            not isinstance(slug, str)
-            or not slug
-            or "/" in slug
-            or "\\" in slug
-            or slug in {".", ".."}
-        ):
+        if not isinstance(slug, str) or PAGES_SLUG_RE.fullmatch(slug) is None:
             raise ValueError(f"Invalid Pages region slug: {slug!r}")
         region_path = data_root / slug
         if region_path.exists():
@@ -151,6 +152,7 @@ def pack_pages(
         "input_digest": input_digest_value,
         "base_sha": base_sha,
         "run_id": str(run_id),
+        "shadow_release_verified": True,
     }
     output_root.mkdir(parents=True, exist_ok=True)
     (output_root / "release_meta.json").write_text(
@@ -274,6 +276,7 @@ def main(argv: list[str] | None = None) -> int:
         pack_parser.add_argument(f"--{option}", required=True)
     pack_parser.add_argument("--candidate-root", type=Path, required=True)
     pack_parser.add_argument("--out", type=Path, required=True)
+    pack_parser.add_argument("--publish-report", type=Path, required=True)
     pub_parser = sub.add_parser("publish")
     pub_parser.add_argument("--namespace", required=True)
     pub_parser.add_argument("--run-id", required=True)
@@ -300,6 +303,7 @@ def main(argv: list[str] | None = None) -> int:
                 input_digest_value=args.input_digest,
                 namespace=args.namespace,
                 release_id=args.release_id,
+                publish_report=args.publish_report,
             )
             print(json.dumps(meta, sort_keys=True))
             return 0

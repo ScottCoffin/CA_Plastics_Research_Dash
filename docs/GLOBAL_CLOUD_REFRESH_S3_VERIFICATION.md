@@ -81,3 +81,16 @@ Open risks to check on the first live run:
   approve pull requests" (enabled; checked 2026-12-09), and checks do not run on a PR opened with that token; a
   human merge still deploys Pages.
 - Live publish needs the public-bucket `R2_*` Actions secrets (owner task H86).
+
+## Pre-deploy review fixes (2026-12-09)
+
+The six offline findings were repaired before any hosted shadow release:
+
+1. Pages slugs now use a strict lowercase hyphenated pattern in packaging and handoff. Candidate and checkout deletion targets must resolve inside their Pages data roots. Crafted `.`/`..`/invalid slug artifacts are rejected before deletion (`test_rejects_crafted_pages_slug_before_deletion`).
+2. The shadow workflow packages only applied runs. Packaging checks the publish report's verified applied release and identity, then records `shadow_release_verified` in the candidate manifest; the PR workflow and handoff reject missing or false verification (`test_pack_pages_rejects_planned_shadow_release`, `test_validates_release_metadata`).
+3. Object verification checkpoints the v1 ledger every 500 objects or 30 seconds, at the object phase end, and on upload failure. A 28,000-object fake R2 baseline used at most 65 ledger writes (`test_baseline_ledger_writes_are_bounded`).
+4. `HEAD` advances before the ledger marks a run verified or changes its current and prior release IDs. Retry reconciles the ledger to `HEAD`, including a legacy forward ledger with a failed pointer write (`test_failed_head_keeps_prior_ledger_until_retry`).
+5. Rollback updates the ledger after the conditional `HEAD` write, so the next publish retains the restored release as its prior ID (`test_rollback_updates_ledger_and_next_publish_chain`).
+6. A candidate matching main now inspects the existing branch. The PR workflow closes it only when its exact diff against main is empty and all branch commits have the bot author name and email (`test_matching_main_refuses_non_bot_existing_branch`, `test_matching_main_retains_changed_bot_branch`).
+
+Offline acceptance: 65 focused/publisher tests passed. Ruff check, Ruff format check, `git diff --check`, and both workflow YAML parses passed. No hosted release was attempted; live verification cases above remain open.

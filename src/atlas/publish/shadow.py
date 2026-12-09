@@ -19,6 +19,8 @@ PREFIX = "global-refresh/shadow/"
 CLASS_A_LIMIT = 800_000
 CLASS_B_LIMIT = 8_000_000
 STORAGE_LIMIT = int(9.5 * 1_000_000_000)
+LEDGER_BATCH_SIZE = 500
+LEDGER_BATCH_SECONDS = 30
 
 
 def validate_namespace(namespace: str) -> None:
@@ -230,6 +232,10 @@ class ShadowPublisher:
             except (ValueError, AttributeError):
                 raise PublishError("Malformed shadow HEAD.") from None
         ledger, ledger_etag = self._load_ledger()
+        # HEAD is authoritative after an interrupted pointer or ledger write.
+        ledger_needs_reconciliation = ledger.get("current_release_id") != existing_release
+        if ledger_needs_reconciliation:
+            ledger["current_release_id"] = existing_release
         oldrun = next(
             (
                 row
@@ -250,7 +256,13 @@ class ShadowPublisher:
             except (ValueError, AttributeError):
                 raise PublishError("Malformed shadow release index.") from None
         if unchanged:
-            return self._report("noop")
+            if oldrun is not None and oldrun.get("status") != "verified":
+                oldrun["status"] = "verified"
+                oldrun["completed_at"] = self.clock().astimezone(UTC).isoformat()
+                ledger_needs_reconciliation = True
+            if ledger_needs_reconciliation:
+                ledger_etag = self._save_ledger(ledger, ledger_etag)
+            return self._report("noop", verified_applied_release=True)
         pending_object_keys = []
         for key, (body, digest, _) in objects.items():
             actual = self._head(key)
@@ -287,13 +299,15 @@ class ShadowPublisher:
         if existing_release_index is not None and existing_release_index != release:
             raise PublishError("Shadow release index conflicts with this candidate.")
         release_puts = int(existing_release_index is None)
-        planned_a = 2 * len(pending_object_keys) + manifest_puts + release_puts + 3
+        ledger_writes = 3 + (len(pending_object_keys) + LEDGER_BATCH_SIZE - 1) // LEDGER_BATCH_SIZE
+        planned_a = len(pending_object_keys) + manifest_puts + release_puts + ledger_writes + 1
         planned_b = (
             self.class_b
             + 3 * len(pending_object_keys)
             + len(objects)
             + len(manifests)
-            + 3  # two fixed ledger verification HEADs and release verification GET
+            + ledger_writes
+            + 1  # ledger verification HEADs and release verification GET
         )
         added_storage = (
             sum(len(objects[key][0]) for key in pending_object_keys)
@@ -304,7 +318,7 @@ class ShadowPublisher:
         projected_gb_month = storage / 1_000_000_000
         planned_upload_bytes = (
             added_storage
-            + (len(canonical(ledger)) + 256 * len(objects)) * (len(pending_object_keys) + 2)
+            + (len(canonical(ledger)) + 256 * len(objects)) * ledger_writes
             + len(canonical({"release_id": self.release_id}))
         )
         if (
@@ -319,7 +333,7 @@ class ShadowPublisher:
                     "objects": len(pending_object_keys),
                     "manifests": manifest_puts,
                     "release_index": release_puts,
-                    "ledger": len(pending_object_keys) + 2,
+                    "ledger": ledger_writes,
                     "head": 1,
                 },
                 class_a=planned_a,
@@ -333,7 +347,7 @@ class ShadowPublisher:
                     "objects": len(pending_object_keys),
                     "manifests": manifest_puts,
                     "release_index": release_puts,
-                    "ledger": len(pending_object_keys) + 2,
+                    "ledger": ledger_writes,
                     "head": 1,
                 },
                 class_a=planned_a,
@@ -366,35 +380,56 @@ class ShadowPublisher:
         for key, (body, digest, _) in objects.items():
             run["expected"][self._key(key)] = {"sha256": digest, "bytes": len(body)}
         ledger_etag = self._save_ledger(ledger, ledger_etag)
-        for key in pending_object_keys:
-            body, digest, _ = objects[key]
-            actual = self._head(key)
-            if actual:
-                current = self._get(key)
-                if current is not None and hashlib.sha256(current).hexdigest() == digest:
-                    if self._key(key) not in run["verified_keys"]:
-                        run["verified_keys"].append(self._key(key))
-                    continue
-                quarantine = f"failed/{self.run_id}-{self.run_attempt}/{key.rsplit('/', 1)[-1]}"
-                self._put(quarantine, current or b"", absent=True)
-                run["status"] = "failed"
-                run["last_error_code"] = "checksum_mismatch"
-                self._save_ledger(ledger, ledger_etag)
-                raise PublishError("Shadow object checksum mismatch quarantined; publish stopped.")
-            self._put(key, body, absent=True)
-            check = self._get(key)
-            if check is None or hashlib.sha256(check).hexdigest() != digest:
-                raise PublishError("Uploaded shadow object checksum verification failed.")
-            run["verified_keys"].append(self._key(key))
-            run["put_attempts"]["class_a"] += 1
+        checkpoint_at = self.clock()
+        since_checkpoint = 0
+        verified_set = set(run["verified_keys"])
+        try:
+            for key in pending_object_keys:
+                body, digest, _ = objects[key]
+                actual = self._head(key)
+                if actual:
+                    current = self._get(key)
+                    if current is None or hashlib.sha256(current).hexdigest() != digest:
+                        quarantine = (
+                            f"failed/{self.run_id}-{self.run_attempt}/{key.rsplit('/', 1)[-1]}"
+                        )
+                        self._put(quarantine, current or b"", absent=True)
+                        run["last_error_code"] = "checksum_mismatch"
+                        raise PublishError(
+                            "Shadow object checksum mismatch quarantined; publish stopped."
+                        )
+                else:
+                    self._put(key, body, absent=True)
+                    check = self._get(key)
+                    if check is None or hashlib.sha256(check).hexdigest() != digest:
+                        raise PublishError("Uploaded shadow object checksum verification failed.")
+                    run["put_attempts"]["class_a"] += 1
+                if self._key(key) not in verified_set:
+                    run["verified_keys"].append(self._key(key))
+                    verified_set.add(self._key(key))
+                since_checkpoint += 1
+                if (
+                    since_checkpoint >= LEDGER_BATCH_SIZE
+                    or (self.clock() - checkpoint_at).total_seconds() >= LEDGER_BATCH_SECONDS
+                ):
+                    ledger_etag = self._save_ledger(ledger, ledger_etag)
+                    checkpoint_at = self.clock()
+                    since_checkpoint = 0
+        except (OSError, PublishError):
+            run["status"] = "failed"
+            run["last_error_code"] = run.get("last_error_code") or "upload_failed"
+            self._save_ledger(ledger, ledger_etag)
+            raise
+        if since_checkpoint:
             ledger_etag = self._save_ledger(ledger, ledger_etag)
         # Verify every object, including resume objects, before writing any manifest.
         for key, (body, digest, _) in objects.items():
             check = self._get(key)
             if check is None or hashlib.sha256(check).hexdigest() != digest:
                 raise PublishError("Shadow object checksum verification failed.")
-            if self._key(key) not in run["verified_keys"]:
+            if self._key(key) not in verified_set:
                 run["verified_keys"].append(self._key(key))
+                verified_set.add(self._key(key))
         for key, body in manifests.items():
             existing, prior = manifest_meta[key]
             if existing is None:
@@ -409,26 +444,33 @@ class ShadowPublisher:
             self._put(release_key, release, absent=True)
         if self._get(release_key) != release:
             raise PublishError("Shadow release index verification failed.")
-        ledger["prior_verified_release_id"] = ledger.get("current_release_id")
+        ledger["storage_bytes"] = storage
+        ledger_etag = self._save_ledger(ledger, ledger_etag)
+        try:
+            self._put(
+                "HEAD",
+                canonical({"release_id": self.release_id}),
+                etag=(initial_head_meta or {}).get("etag"),
+                absent=initial_head_meta is None,
+            )
+        except (OSError, PublishError):
+            run["status"] = "failed"
+            run["last_error_code"] = "pointer_advance_failed"
+            self._save_ledger(ledger, ledger_etag)
+            raise
+        ledger["prior_verified_release_id"] = existing_release
         ledger["current_release_id"] = self.release_id
         ledger["retention_deadline"] = (
             self.clock().astimezone(UTC) + timedelta(days=30)
         ).isoformat()
-        ledger["storage_bytes"] = storage
         run["status"] = "verified"
         run["completed_at"] = self.clock().astimezone(UTC).isoformat()
-        ledger_etag = self._save_ledger(ledger, ledger_etag)
-        self._put(
-            "HEAD",
-            canonical({"release_id": self.release_id}),
-            etag=(initial_head_meta or {}).get("etag"),
-            absent=initial_head_meta is None,
-        )
-        return self._report("verified")
+        self._save_ledger(ledger, ledger_etag)
+        return self._report("verified", verified_applied_release=True)
 
     def rollback(self, release_id_to_restore: str | None = None) -> dict[str, Any]:
         """Verify a retained release and conditionally point shadow HEAD back to it."""
-        ledger, _ = self._load_ledger()
+        ledger, ledger_etag = self._load_ledger()
         target = release_id_to_restore or ledger.get("prior_verified_release_id")
         if not isinstance(target, str) or not re.fullmatch(r"[0-9a-f]{64}", target):
             raise PublishError("No valid prior verified release is available for rollback.")
@@ -483,6 +525,13 @@ class ShadowPublisher:
             etag=(prior_head or {}).get("etag"),
             absent=prior_head is None,
         )
+        previous = ledger.get("current_release_id")
+        ledger["current_release_id"] = target
+        ledger["prior_verified_release_id"] = previous
+        ledger["retention_deadline"] = (
+            self.clock().astimezone(UTC) + timedelta(days=30)
+        ).isoformat()
+        self._save_ledger(ledger, ledger_etag)
         return self._report("verified")
 
     def _report(
@@ -493,14 +542,18 @@ class ShadowPublisher:
         class_a: int | None = None,
         class_b: int | None = None,
         upload_bytes: int | None = None,
+        verified_applied_release: bool = False,
     ) -> dict[str, Any]:
         return {
             "schema": "global-shadow-plan.v1",
             "namespace": self.namespace,
             "release_id": self.release_id,
+            "revision_id": self.revision_id,
+            "input_digest": self.input_digest,
             "idempotency_key": self.idempotency,
             "baseline": self.baseline,
             "status": status,
+            "verified_applied_release": verified_applied_release,
             "puts": dict(planned if planned is not None else self.puts),
             "class_a_attempts": self.class_a if class_a is None else class_a,
             "class_b_reads": self.class_b if class_b is None else class_b,

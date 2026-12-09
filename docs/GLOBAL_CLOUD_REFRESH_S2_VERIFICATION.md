@@ -221,3 +221,17 @@ and rebuilt payloads). A zero-write replay against live keys is therefore not re
 says (section 2), the zero-PUT replay gate applies against the shadow baseline: the first shadow publish uploads
 a baseline, and the replay after it must plan 0 object, manifest and release-index PUTs (slice 3 verification
 case 2). Slice 2's remaining hosted case is cold recovery; the representative weekly delta needs a real fetch.
+
+## Cold recovery (2026-12-09)
+
+Run 48405772864, mode `full`, commit `1743b68ef`: a fresh runner restored the private seed and rebuilt everything
+with no prior output. Every build and check phase passed in 5,674 s (95 min; peak RSS 3.19 GB in
+`aggregate_views`; 311,900 output files, 4.85 GB). Phase times: restore 17 s, partition 382 s, regions 3,360 s,
+aggregate views 653 s, graphs 401 s, works graph 182 s, checks 611 s. `check_region_links.py` stays skipped (it
+needs an assembled Framework site).
+
+The run then failed in `publish_plan` after 0.6 s: in `full` mode the plan compares against live keys with
+`--remote`, which needs the `R2_*` credentials ("Publish stopped: Set R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
+R2_SECRET_ACCESS_KEY, R2_BUCKET."). Those Actions secrets are owner task H86. Cold recovery therefore passes for the
+build path; its publish plan, like the zero-PUT replay, moves to the slice 3 shadow trial once H86 is done. Slice 2's
+hosted cases are complete except the representative weekly delta, which needs a real fetch.

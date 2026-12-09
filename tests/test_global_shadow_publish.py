@@ -36,6 +36,20 @@ def test_input_digest_is_stable_and_order_independent(tmp_path: Path) -> None:
 
 
 def test_pack_pages_uses_registry_and_tracked_global_allowlist(tmp_path: Path) -> None:
+    report = tmp_path / "report.json"
+    report.write_text(
+        json.dumps(
+            {
+                "status": "verified",
+                "verified_applied_release": True,
+                "release_id": "release",
+                "namespace": "trial-1-rev",
+                "revision_id": "rev",
+                "input_digest": "d" * 64,
+            }
+        ),
+        encoding="utf-8",
+    )
     candidate = tmp_path / "candidate"
     data = candidate / "site" / "data"
     _write(
@@ -71,6 +85,7 @@ def test_pack_pages_uses_registry_and_tracked_global_allowlist(tmp_path: Path) -
             input_digest_value="d" * 64,
             namespace="trial-1-rev",
             release_id="release",
+            publish_report=report,
             repo_root=repo,
         )
     (data / "global" / "new-generated.json").unlink()
@@ -86,6 +101,7 @@ def test_pack_pages_uses_registry_and_tracked_global_allowlist(tmp_path: Path) -
         input_digest_value="d" * 64,
         namespace="trial-1-rev",
         release_id="release",
+        publish_report=report,
         repo_root=repo,
     )
     assert (artifact / "site/data/kenya/manifest.json").read_bytes() == b"kenya"
@@ -100,6 +116,7 @@ def test_pack_pages_uses_registry_and_tracked_global_allowlist(tmp_path: Path) -
         "input_digest": "d" * 64,
         "base_sha": "abc",
         "run_id": "1",
+        "shadow_release_verified": True,
     }
 
 
@@ -234,6 +251,9 @@ def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
     ]
     assert "global-pages-candidate-${{ github.run_id }}" in artifacts
     assert "global-refresh-shadow-${{ github.run_id }}" in artifacts
+    package_step = next(step for step in job["steps"] if step.get("id") == "pages")
+    assert "--publish-report global_shadow_plan.json" in package_step["run"]
+    assert "inputs.apply == true" in package_step["if"]
 
     dryrun_path = root / ".github/workflows/global_refresh_dryrun.yml"
     dryrun = yaml.load(dryrun_path.read_text(), Loader=yaml.BaseLoader)
@@ -243,3 +263,24 @@ def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
         assert "--apply" not in command
         if "publish" in step.get("name", "").lower():
             assert not any(key.startswith("R2_") for key in step.get("env", {}))
+
+
+def test_pack_pages_rejects_planned_shadow_release(tmp_path: Path) -> None:
+    candidate = tmp_path / "candidate"
+    data = candidate / "site/data/global"
+    data.mkdir(parents=True)
+    (data / "regions.json").write_text('{"regions": []}', encoding="utf-8")
+    report = tmp_path / "report.json"
+    report.write_text(json.dumps({"status": "planned", "release_id": "release"}), encoding="utf-8")
+    with pytest.raises(ValueError, match="verified applied"):
+        shadow.pack_pages(
+            candidate,
+            tmp_path / "artifact",
+            base_sha="abc",
+            run_id="1",
+            revision_id="rev",
+            input_digest_value="d" * 64,
+            namespace="trial-1-rev",
+            release_id="release",
+            publish_report=report,
+        )

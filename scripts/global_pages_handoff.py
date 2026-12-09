@@ -20,9 +20,11 @@ META_FIELDS = {
     "input_digest",
     "base_sha",
     "run_id",
+    "shadow_release_verified",
 }
 NAMESPACE_RE = re.compile(r"^(trial|test)-[0-9]+-[A-Za-z0-9._-]{1,64}$")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+PAGES_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 BOT_NAMES = {"github-actions[bot]", "GitHub Actions"}
 BOT_EMAILS = {"41898282+github-actions[bot]@users.noreply.github.com"}
 
@@ -62,6 +64,8 @@ def read_metadata(candidate: Path, expected_base: str) -> dict[str, Any]:
         raise HandoffError("release_meta.json has unexpected fields or is missing required fields")
     if metadata["schema"] != META_SCHEMA:
         raise HandoffError(f"release_meta.json schema must be {META_SCHEMA}")
+    if metadata["shadow_release_verified"] is not True:
+        raise HandoffError("release_meta.json requires a verified applied shadow release")
     for key in ("release_id", "namespace", "revision_id", "input_digest", "run_id"):
         if not isinstance(metadata[key], (str, int)) or not str(metadata[key]).strip():
             raise HandoffError(f"release_meta.json {key} must be a non-empty value")
@@ -99,7 +103,7 @@ def _pages_slugs(candidate: Path) -> set[str]:
             and row.get("hostingTier") == "pages"
             and slug != "california"
         ):
-            if not isinstance(slug, str) or not slug or "/" in slug or "\\" in slug:
+            if not isinstance(slug, str) or PAGES_SLUG_RE.fullmatch(slug) is None:
                 raise HandoffError("candidate regions.json contains an invalid Pages slug")
             pages_slugs.add(slug)
     return pages_slugs
@@ -116,11 +120,15 @@ def candidate_allowlist(candidate: Path, repo: Path, expected_base: str) -> set[
     )
     allowed = set(tracked)
     for slug in pages_slugs:
+        region = data_root / slug
+        if (
+            not region.resolve().is_relative_to(data_root.resolve())
+            or region.resolve() == data_root.resolve()
+        ):
+            raise HandoffError("candidate Pages region resolves outside site/data")
         prefix = f"site/data/{slug}/"
         allowed.update(
-            path.relative_to(candidate).as_posix()
-            for path in (data_root / slug).rglob("*")
-            if path.is_file()
+            path.relative_to(candidate).as_posix() for path in region.rglob("*") if path.is_file()
         )
         if not any(name.startswith(prefix) for name in allowed):
             continue
@@ -162,7 +170,7 @@ def _existing_branch_is_bot_only(repo: Path, branch: str, main_sha: str) -> bool
     for commit in commits:
         name = git(repo, "show", "-s", "--format=%an", commit)
         email = git(repo, "show", "-s", "--format=%ae", commit)
-        if name not in BOT_NAMES and email not in BOT_EMAILS:
+        if name not in BOT_NAMES or email not in BOT_EMAILS:
             return False
     return True
 
@@ -232,10 +240,6 @@ def prepare_handoff(
     if main_sha != expected:
         print(f"Rebasing candidate onto unrelated origin/main changes at {main_sha}")
 
-    if _candidate_matches_main(candidate, repo, main_sha, allowed, pages_slugs):
-        print("no changes")
-        return False
-
     branch_exists = (
         subprocess.run(
             ["git", "-C", str(repo), "show-ref", "--verify", "--quiet", f"refs/heads/{branch}"],
@@ -246,6 +250,15 @@ def prepare_handoff(
     )
     if branch_exists and not _existing_branch_is_bot_only(repo, branch, main_sha):
         raise HandoffError("existing branch contains non-bot commits; refusing to overwrite it")
+
+    if _candidate_matches_main(candidate, repo, main_sha, allowed, pages_slugs):
+        if branch_exists and _changed_paths(repo, main_sha, branch):
+            if not dry_run:
+                git(repo, "checkout", "--force", branch)
+            print("candidate matches main; retaining existing bot branch with changes")
+            return True
+        print("no changes")
+        return False
 
     # A checkout used by Actions is disposable. The explicit clean-worktree check above prevents
     # this operation from discarding local work in a developer checkout.
@@ -258,10 +271,21 @@ def prepare_handoff(
     git(repo, "checkout", "--force", "--detach", main_sha)
     git(repo, "checkout", "-B", branch, main_sha)
     target_data = repo / "site" / "data"
+    if (
+        (repo / "site").is_symlink()
+        or target_data.is_symlink()
+        or not target_data.resolve().is_relative_to(repo)
+    ):
+        raise HandoffError("Pages data directory resolves outside the checkout")
     # Remove prior files only inside candidate Pages trees so the bot branch reflects the artifact.
     candidate_pages = pages_slugs
     for slug in candidate_pages:
         target = target_data / slug
+        if (
+            not target.resolve().is_relative_to(target_data.resolve())
+            or target.resolve() == target_data.resolve()
+        ):
+            raise HandoffError("Pages deletion target resolves outside site/data")
         if target.exists():
             shutil.rmtree(target)
 

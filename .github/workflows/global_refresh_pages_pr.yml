@@ -55,6 +55,8 @@ jobs:
           meta = json.loads(Path("candidate/release_meta.json").read_text(encoding="utf-8"))
           if meta.get("schema") != "global-pages-candidate.v1":
               raise SystemExit("unsupported candidate metadata schema")
+          if meta.get("shadow_release_verified") is not True:
+              raise SystemExit("candidate does not record a verified applied shadow release")
           if str(meta.get("release_id")) != os.environ["RELEASE_ID"]:
               raise SystemExit("release_id input does not match candidate metadata")
           if str(meta.get("run_id")) != os.environ["RUN_ID"]:
@@ -98,6 +100,20 @@ jobs:
           if git diff --quiet origin/main...HEAD; then
             pr=$(gh pr list --state open --head "$BRANCH" --base main --json number --jq '.[0].number')
             if [[ -n "$pr" ]]; then
+              if ! git show-ref --verify --quiet "refs/heads/${BRANCH}"; then
+                echo "Existing PR branch is unavailable; refusing to close it." >&2
+                exit 1
+              fi
+              if ! git diff --quiet origin/main "refs/heads/${BRANCH}"; then
+                echo "Existing PR branch differs from main; refusing to close it." >&2
+                exit 1
+              fi
+              while IFS='|' read -r author email; do
+                if [[ ( "$author" != 'github-actions[bot]' && "$author" != 'GitHub Actions' ) || "$email" != '41898282+github-actions[bot]@users.noreply.github.com' ]]; then
+                  echo "Existing PR branch contains a non-bot commit; refusing to close it." >&2
+                  exit 1
+                fi
+              done < <(git log --format='%an|%ae' "origin/main..refs/heads/${BRANCH}")
               gh pr close "$pr" --comment "The candidate payload now matches main; closing this unchanged Pages handoff."
             fi
             echo "Candidate equals current main; no pull request changes."
