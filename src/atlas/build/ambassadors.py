@@ -43,7 +43,12 @@ from urllib.parse import urlsplit
 import pyarrow.parquet as pq
 import yaml
 
-from atlas.ingest.global_delta import active_work, load_tombstones, tombstone_path_for
+from atlas.ingest.global_delta import (
+    active_work,
+    canonical_work_id,
+    load_tombstones,
+    tombstone_path_for,
+)
 from atlas.ingest.global_partition import raw_page_paths
 from atlas.ingest.openalex import OPENALEX_BASE, _request_json
 from atlas.ingest.openalex import chunks as openalex_chunks
@@ -139,6 +144,7 @@ TWO_LEVEL_SUFFIXES = frozenset({"ca.gov", "ac.uk", "gov.uk", "co.uk", "org.uk", 
 _HOST_RE = re.compile(r"^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")
 _ROR_DUMP_NAME = re.compile(r"(?:^|[^a-z])ror(?:[^a-z]|$)")
 _OPENALEX_INSTITUTION = re.compile(r"^I\d+$")
+_PLACE_CASE_TRANSLATION = str.maketrans({"İ": "i", "ı": "i"})
 _TEXT_LIMIT = 160
 _TITLE_LIMIT = 1000
 
@@ -778,18 +784,35 @@ def _collect_country(
     iso = predicate.country_codes[0]
     names = sorted({region.name, *places}, key=len, reverse=True)
     place = re.compile(r"\b(?:" + "|".join(re.escape(n) for n in names) + r")\b", re.IGNORECASE)
+    folded_names = tuple(name.translate(_PLACE_CASE_TRANSLATION).casefold() for name in names)
     corpus = set(_languages(root / GLOBAL_WORKS))
     needle = f'"{iso}"'
     facts: dict[str, Facts] = {}
     local_titles: dict[str, str | None] = {}
     page_paths = raw_page_paths(root / RAW_PAGES)
     tombstones = load_tombstones(tombstone_path_for(root / RAW_PAGES))
+    wanted_ids = set(corpus)
+    wanted_ids.update(
+        removed_id
+        for removed_id in tombstones
+        if canonical_work_id(removed_id, tombstones) in corpus
+    )
+    work_id_pattern = re.compile(r"https://openalex[.]org/([^\"/]+)")
     for path in page_paths:
         with gzip.open(path, "rt", encoding="utf-8") as handle:
             handle.readline()  # page_header
             for line in handle:
-                if needle not in line and not place.search(line):
+                if not any(work_id in wanted_ids for work_id in work_id_pattern.findall(line)):
                     continue
+                if needle not in line:
+                    # Necessary condition for the case-insensitive regex: every re.IGNORECASE
+                    # equivalent folds equally after the dotted/dotless i translation, so a line
+                    # without a folded name cannot match and skips the slow regex.
+                    folded_line = line.translate(_PLACE_CASE_TRANSLATION).casefold()
+                    if not any(name in folded_line for name in folded_names):
+                        continue
+                    if not place.search(line):
+                        continue
                 work = json.loads(line)
                 work = active_work(work, tombstones)
                 if work is None:

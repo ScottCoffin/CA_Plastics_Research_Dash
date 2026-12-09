@@ -803,6 +803,53 @@ def test_read_raw_fields_keeps_earliest_post_baseline_time_and_latest_metadata(t
     assert found["W3"].first_seen == "2026-11-26T00:00:00+00:00"
 
 
+def test_read_raw_fields_canonicalizes_tombstones_and_keeps_page_semantics(tmp_path):
+    raw_dir = tmp_path / "data" / "raw" / "openalex_global"
+    _write_raw_pages(
+        raw_dir,
+        [
+            {
+                "id": "https://openalex.org/W1",
+                "primary_location": {"source": {"display_name": "Alias journal"}},
+            },
+            {"id": "https://openalex.org/W9", "abstract_inverted_index": {"gone": [0]}},
+        ],
+        fetched="2026-11-26T00:00:00Z",
+    )
+    _write_raw_pages(
+        raw_dir,
+        [
+            {
+                "id": "https://openalex.org/W2",
+                "primary_location": {"source": {"display_name": "Latest journal"}},
+                "abstract_inverted_index": {"latest": [0]},
+            }
+        ],
+        fetched="2026-11-27T00:00:00Z",
+    )
+    tombstone_dir = tmp_path / "data" / "interim" / "global_refresh"
+    tombstone_dir.mkdir(parents=True)
+    (tombstone_dir / "tombstones.json").write_text(
+        json.dumps(
+            {
+                "schema": "global-tombstones.v1",
+                "removed": {"W1": {"alias_of": "W2"}, "W9": {"reason": "deleted"}},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    found = rx.read_raw_fields(raw_dir, {"W2"})
+
+    assert found == {
+        "W2": rx.RawWorkFields(
+            abstract="latest",
+            journal="Latest journal",
+            first_seen="2026-11-26T00:00:00Z",
+        )
+    }
+
+
 def test_post_baseline_first_seen_reaches_region_detail_rows():
     raw = {
         "W1": rx.RawWorkFields(

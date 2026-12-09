@@ -28,6 +28,10 @@ def test_default_and_explicit_phase_plan() -> None:
         plan = dryrun.build_phase_plan()
     assert len(plan["regions"].commands) == 1
     assert "--region" in plan["regions"].commands[0]
+    assert "--jobs" in plan["regions"].commands[0]
+    assert plan["regions"].commands[0][plan["regions"].commands[0].index("--jobs") + 1] == str(
+        dryrun._default_region_jobs()
+    )
     assert "california" not in plan["regions"].commands[0]
 
 
@@ -48,6 +52,7 @@ def test_full_default_selection_stays_unchanged_and_delta_builds_california() ->
         "region_pages",
         "regions",
         "scope_overviews",
+        "global_flow",
         "aggregate_views",
         "graphs",
         "works_graph",
@@ -85,6 +90,7 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
         "california_page",
         "regions",
         "scope_overviews",
+        "global_flow",
         "aggregate_views",
         "graphs",
         "works_graph",
@@ -99,6 +105,11 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
     assert "CURRENT" in plan["restore"].commands[0]
     assert "work_regions_before.parquet" in plan["save_before"].commands[0][-1]
     assert "--regions-file" in plan["regions"].commands[0]
+    assert plan["regions"].commands[0][1:4] == (
+        "scripts/build_region_batch.py",
+        "--jobs",
+        str(dryrun._default_region_jobs()),
+    )
     assert "--capture-previous-manifests" in plan["publish_plan"].commands[0]
     assert all(
         "--apply" not in " ".join(command) for phase in plan.values() for command in phase.commands
@@ -119,12 +130,40 @@ def test_aggregate_phase_in_every_mode_and_affected_continents() -> None:
             assert "aggregate_views" in plan
             assert "aggregate_views" in selected
             assert selected.index("aggregate_views") > selected.index("scope_overviews")
+            assert plan["global_flow"].outputs == (Path("site/data/global/flow.json"),)
+            assert selected.index("scope_overviews") < selected.index("global_flow")
+            aggregate_scripts = [command[1] for command in plan["aggregate_views"].commands]
+            assert aggregate_scripts.index(
+                "scripts/build_global_author_records.py"
+            ) < aggregate_scripts.index("scripts/build_network.py")
+            assert (
+                Path("data/processed/global/author_records.parquet")
+                in plan["aggregate_views"].outputs
+            )
     assert dryrun.affected_aggregate_scopes({"slugs": ["norway", "kenya"]}) == [
         "world",
         "africa",
         "europe",
     ]
     assert dryrun.affected_aggregate_scopes({"slugs": [], "full_rebuild": False}) == ["world"]
+
+
+def test_region_jobs_override_applies_to_full_and_regions_file() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        full = dryrun.build_phase_plan(region_jobs=2)
+        delta = dryrun.build_phase_plan(mode="delta", region_jobs=3)
+    assert full["regions"].commands[0][1:4] == (
+        "scripts/build_region_batch.py",
+        "--jobs",
+        "2",
+    )
+    assert delta["regions"].commands[0][1:4] == (
+        "scripts/build_region_batch.py",
+        "--jobs",
+        "3",
+    )
+    with pytest.raises(ValueError, match="region_jobs"):
+        dryrun.build_phase_plan(region_jobs=0)
 
 
 def test_warm_runner_skips_parent_restore_and_partition() -> None:

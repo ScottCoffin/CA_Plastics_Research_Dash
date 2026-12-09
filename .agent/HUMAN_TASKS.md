@@ -12,27 +12,13 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in Git Bash:
 `cd ~/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-08.
+Last updated: 2026-12-09.
 
 ---
 
 ## Do now
 
-### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
-The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
-Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording approved).
-1. (Done) Now, in the Resend dashboard (Domains > plastiverse.live): confirm open tracking and click tracking are OFF, and that your plan covers about 80 emails a week. Skim the Resend and Cloudflare data processing agreements (links in `docs/ALERTS_GLOBAL_DESIGN.md` section 6). Tell the agent "H78 step 1 done" or what you found.
-2. (Done) Read the data notice on the sign-up page (open https://plastiverse.live/updates, select "How we handle your data"). Tell the agent any wording to change.
-3. Pilot mode limits sign-up and delivery to members of a private list. Enrollment for the first digest closed Monday, December 7 at 05:00 Pacific (13:00 UTC).
-   a. (Done 2026-12-02) Test address on the pilot list (secrets ALERTS_PILOT_KEY and ALERTS_PILOT_ALLOWLIST). Tip: in your own terminals start every wrangler command with `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID` (a token there blocks wrangler).
-   b. (Done 2026-12-02) Resend webhook for bounces and complaints connected (secret RESEND_WEBHOOK_SECRET).
-   c. (Done 2026-12-08: owner "test send OK" after the gmail confirm, already-subscribed and manage checks.) (Sign-up, confirm and manage done 2026-12-02; owner found that Save choices showed no confirmation, fixed the same day: a "Saved at <time>" box now appears. Only the Monday digest check below is left.) **Sign up as the only reader.** Open https://plastiverse.live/updates. Pick a topic and a place that get new papers every week, for example Microplastics x World. Enter your test address, complete the security check and select Send. Within a minute a "Confirm" mail should arrive. Check it:
-      - In Gmail: the "from" address is @plastiverse.live. Open the small arrow under the sender: "signed-by" says plastiverse.live (DKIM works).
-      - Select the confirm button. The /updates/confirm page opens; select Confirm. Then use the "Manage" link in that mail or on the page to change one setting and save it.
-      - The first digest arrived Monday, December 7, after the missed feed run was recovered. Edit digest and the stop link reached the correct pages, and the unsubscribe was recorded. The live confirmation was revised. You approved the synthetic email layout with the quoted excerpts starting directly. When ready to check another pilot email, sign up again. In Gmail, check for "Unsubscribe" next to the sender. In ⋮ > Show original, check that the plain-text part reads well and the links go straight to plastiverse.live or doi.org. Test Stop these updates last and check for confirmation.
-      Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
-4. (Done 2026-12-08: owner said "open updates"; Worker f338e42f open, site entry points on.) Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
-5. (Done 2026-12-08: owner "no Buttondown readers"; the old weekly send is retired. You can delete the Buttondown list and the `BUTTONDOWN_API_KEY` GitHub secret whenever convenient.) California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+### H78 is done (2026-12-08): research updates are open to everyone (Worker f338e42f, site entry points on); test send, data notice, webhook and Buttondown switchover all finished.
 
 ### H85 is done (2026-12-08): no Buttondown readers; `weekly_digest.yml` is manual-only. Optional: delete the Buttondown list and the `BUTTONDOWN_API_KEY` secret.
 

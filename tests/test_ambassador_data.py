@@ -22,6 +22,7 @@ from atlas.build.ambassadors import (
     MIN_WORKS,
     FetchLimitError,
     RorValues,
+    _collect_country,
     additions_problems,
     affiliation_acronyms,
     build_from_corpus,
@@ -104,7 +105,7 @@ def _write_global(root: Path, works: list[dict], languages: dict[str, str]) -> N
     with gzip.open(pages / "0001.jsonl.gz", "wt", encoding="utf-8") as handle:
         handle.write('{"page_header": true}\n')
         for work in works:
-            handle.write(json.dumps(work) + "\n")
+            handle.write(json.dumps(work, ensure_ascii=False) + "\n")
 
 
 @pytest.fixture()
@@ -289,6 +290,26 @@ def test_affiliation_signal_case_drops_contact_text(country_root: Path) -> None:
     assert foreign[0]["current_value"] == "not in region"
     assert foreign[0]["evidence"]["affiliation_examples"] == ["Bergen, Norway"]
     assert 'affiliation mentions "Norway"' in foreign[0]["evidence"]["signals"]
+
+
+def test_country_place_prefilter_preserves_unicode_case_matches(tmp_path: Path) -> None:
+    names = ("München", "ΟΣ", "Ålesund")
+    variants = ("MÜNCHEN", "ος", "ålesund")
+    works = [
+        _work(
+            f"W{index}",
+            "en",
+            [_inst("I1", "Foreign Institute", "education", "SE")],
+            countries=["SE"],
+            affiliations=[f"Research group, {variant}"],
+        )
+        for index, variant in enumerate(variants, start=1)
+    ]
+    _write_global(tmp_path, works, {f"W{index}": "en" for index in range(1, 4)})
+
+    facts, _ = _collect_country(_norway(), tmp_path, names)
+
+    assert facts["I1"].signals == {f'affiliation mentions "{variant}"' for variant in variants}
 
 
 def test_case_ids_are_stable_across_rebuilds(country_root: Path) -> None:

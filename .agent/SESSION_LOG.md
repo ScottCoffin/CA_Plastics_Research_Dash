@@ -360,3 +360,4 @@
 | 2026-12-08 | H83 | Owner redeploy; phone test message OK; gmail added to pilot list (key rotated); confirm + already-subscribed manage mail verified in D1 |
 | 2026-12-08 | ALERTS-OPEN | Test send OK; CPU P50 2.36/P99 10.33 ms recorded; Worker f338e42f + site opened for all readers; Buttondown note drafted (H85) |
 | 2026-12-08 | ALERTS-GLOBAL close | Owner: no Buttondown readers; weekly_digest.yml schedule removed (manual only); ALERTS-GLOBAL closed |
+| 2026-12-09 | GLOBAL-CLOUD-REFRESH speed fix | Run 48152192746 recorded (3 h 25 m, failed in aggregate_views); prefilters, --jobs regions, author records + global_flow phases; 4,651 passed |

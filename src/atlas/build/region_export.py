@@ -38,7 +38,9 @@ separators, LF, trailing newline), as ``export_site._atomic_json`` writes it.
 
 from __future__ import annotations
 
+import gzip
 import json
+import re
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping, Sequence
 from collections.abc import Set as AbstractSet
@@ -51,14 +53,20 @@ import pyarrow.parquet as pq
 
 from atlas.build import expert_metrics
 from atlas.build.export_site import _redact_contacts
-from atlas.build.global_graphs import (
+from atlas.build.global_graphs import (  # _iter_works is re-exported for other raw readers
     _abstract_text,
-    _iter_works,
+    _iter_works,  # noqa: F401
     _ordered_pages,
     _short_id,
 )
 from atlas.build.region_pages import SCREENING_STATUS, read_work_countries
 from atlas.ingest.abstract_qc import misattached_abstract_ids
+from atlas.ingest.global_delta import (
+    active_work,
+    canonical_work_id,
+    load_tombstones,
+    tombstone_path_for,
+)
 from atlas.nlp.labels import (
     PLASTIC_CHEMICALS_TAG,
     _load_yaml,
@@ -80,6 +88,7 @@ DEFAULT_RAW_DIR = REPO_ROOT / "data" / "raw" / "openalex_global"
 # Optional career metrics for region authors (scripts/fetch_region_author_metrics.py; ignored).
 DEFAULT_AUTHOR_METRICS = REPO_ROOT / "data" / "interim" / "region_author_metrics.json"
 DEFAULT_CONFIG_DIR = REPO_ROOT / "config"
+_OPENALEX_WORK = re.compile(r"https://openalex[.]org/([^\"/]+)")
 # The initial global backfill established the living map; later fetches count as additions.
 GLOBAL_TRACKING_START_UTC = "2026-11-26T00:00:00+00:00"
 _GLOBAL_TRACKING_START = datetime.fromisoformat(GLOBAL_TRACKING_START_UTC)
@@ -399,6 +408,13 @@ def read_raw_fields(raw_dir: str | Path, work_ids: AbstractSet[str]) -> dict[str
     found: dict[str, RawWorkFields] = {}
     earliest_by_work: dict[str, tuple[datetime, str]] = {}
     headers, _, _ = _ordered_pages(raw_dir)
+    tombstones = load_tombstones(tombstone_path_for(raw_dir))
+    wanted_ids = set(wanted)
+    wanted_ids.update(
+        removed_id
+        for removed_id in tombstones
+        if canonical_work_id(removed_id, tombstones) in wanted
+    )
     for header, path in headers:
         fetched_utc = str(header.get("fetched_utc") or "")
         try:
@@ -408,13 +424,24 @@ def read_raw_fields(raw_dir: str | Path, work_ids: AbstractSet[str]) -> dict[str
             fetched_at = datetime.min.replace(tzinfo=UTC)
         if fetched_at.tzinfo is None:
             fetched_at = fetched_at.replace(tzinfo=UTC)
-        for record in _iter_works(path):
-            work_id = _short_id(record.get("id"))
-            if work_id in wanted:
-                found[work_id] = _raw_fields(record)
-                prior = earliest_by_work.get(work_id)
-                if prior is None or fetched_at < prior[0]:
-                    earliest_by_work[work_id] = (fetched_at, fetched_utc)
+        with gzip.open(path, "rt", encoding="utf-8") as handle:
+            handle.readline()  # page_header
+            records = (
+                json.loads(line)
+                for line in handle
+                if line.strip()
+                and any(work_id in wanted_ids for work_id in _OPENALEX_WORK.findall(line))
+            )
+            for record in records:
+                record = active_work(record, tombstones)
+                if record is None:
+                    continue
+                work_id = _short_id(record.get("id"))
+                if work_id in wanted:
+                    found[work_id] = _raw_fields(record)
+                    prior = earliest_by_work.get(work_id)
+                    if prior is None or fetched_at < prior[0]:
+                        earliest_by_work[work_id] = (fetched_at, fetched_utc)
     for work_id, (fetched_at, fetched_utc) in earliest_by_work.items():
         first_seen = fetched_utc if fetched_at >= _GLOBAL_TRACKING_START else ""
         found[work_id] = replace(found[work_id], first_seen=first_seen)

@@ -21,6 +21,7 @@ import json
 import os
 import subprocess
 import sys
+from concurrent.futures import FIRST_COMPLETED, Future, ThreadPoolExecutor, wait
 from pathlib import Path
 from typing import Any
 
@@ -80,6 +81,104 @@ def _run(command: list[str], check: bool) -> bool:
     return True
 
 
+def _run_region_steps(
+    slug: str, steps: list[list[str]], check: bool
+) -> tuple[str, list[tuple[str, str]], tuple[int, str] | None]:
+    """Run one region's data steps sequentially, keeping its output together."""
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    output: list[tuple[str, str]] = []
+    for step in steps:
+        full_command = [sys.executable, *step]
+        if check:
+            full_command.append("--check")
+        try:
+            result = subprocess.run(
+                full_command,
+                cwd=ROOT,
+                check=False,
+                env=env,
+                text=True,
+                capture_output=True,
+                encoding="utf-8",
+            )
+        except OSError as error:
+            result = subprocess.CompletedProcess(full_command, 127, "", str(error))
+        output.append((result.stdout or "", result.stderr or ""))
+        if result.returncode:
+            return slug, output, (result.returncode, " ".join(full_command))
+    return slug, output, None
+
+
+def _print_region_output(slug: str, output: list[tuple[str, str]]) -> None:
+    if not any(stdout or stderr for stdout, stderr in output):
+        return
+    print(f"--- {slug} ---")
+    for stdout, stderr in output:
+        if stdout:
+            print(stdout, end="" if stdout.endswith("\n") else "\n")
+        if stderr:
+            print(stderr, end="" if stderr.endswith("\n") else "\n", file=sys.stderr)
+
+
+def _run_region_batch(regions: list[Any], check: bool, jobs: int) -> bool:
+    """Build per-region data, limiting concurrency and stopping submissions on failure."""
+    steps_by_slug = {
+        region.slug: [
+            ["scripts/build_region_export.py", "--region", region.slug],
+            ["scripts/build_region_pages.py", "--slug", region.slug],
+            ["scripts/build_topics_json.py", "--region", region.slug],
+            ["scripts/build_network.py", "--region", region.slug],
+            ["scripts/build_ambassador_data.py", "--slug", region.slug],
+            ["scripts/build_scope_payloads.py", "--region", region.slug],
+        ]
+        for region in regions
+    }
+    if jobs == 1:
+        for region in regions:
+            for step in steps_by_slug[region.slug]:
+                if not _run(step, check):
+                    return False
+        return True
+
+    pending_regions = iter(regions)
+    failures: list[tuple[int, str]] = []
+    with ThreadPoolExecutor(max_workers=jobs) as executor:
+        running: dict[Future[tuple[str, list[tuple[str, str]], tuple[int, str] | None]], str] = {}
+
+        def submit_next() -> bool:
+            try:
+                region = next(pending_regions)
+            except StopIteration:
+                return False
+            future = executor.submit(
+                _run_region_steps, region.slug, steps_by_slug[region.slug], check
+            )
+            running[future] = region.slug
+            return True
+
+        for _ in range(min(jobs, len(regions))):
+            submit_next()
+        while running:
+            completed, _ = wait(running, return_when=FIRST_COMPLETED)
+            for future in completed:
+                running.pop(future)
+                slug, output, failure = future.result()
+                _print_region_output(slug, output)
+                if failure:
+                    failures.append(failure)
+            if not failures:
+                for _ in completed:
+                    submit_next()
+        if failures:
+            code, command = failures[0]
+            print(
+                f"ERROR: stopped after failure (exit {code}): {command}",
+                file=sys.stderr,
+            )
+            return False
+    return True
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     selection = parser.add_mutually_exclusive_group(required=True)
@@ -91,7 +190,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--check", action="store_true", help="check rather than write outputs")
     parser.add_argument("--report", type=Path, help="write the size table as JSON")
+    parser.add_argument(
+        "--jobs", type=int, default=1, help="regions to build concurrently (default: 1)"
+    )
     args = parser.parse_args(argv)
+    if args.jobs < 1:
+        parser.error("--jobs must be at least 1")
 
     selected = args.region
     if args.regions_file:
@@ -122,18 +226,8 @@ def main(argv: list[str] | None = None) -> int:
 
     # 1. Data per region. index.json from the export is what makes a region an atlas region.
     for offset in range(0, len(regions), 25):
-        for region in regions[offset : offset + 25]:
-            slug = region.slug
-            for step in (
-                ["scripts/build_region_export.py", "--region", slug],
-                ["scripts/build_region_pages.py", "--slug", slug],
-                ["scripts/build_topics_json.py", "--region", slug],
-                ["scripts/build_network.py", "--region", slug],
-                ["scripts/build_ambassador_data.py", "--slug", slug],
-                ["scripts/build_scope_payloads.py", "--region", slug],
-            ):
-                if not _run(step, args.check):
-                    return 1
+        if not _run_region_batch(regions[offset : offset + 25], args.check, args.jobs):
+            return 1
     # 2. Pages: the search index reads the generated region pages (glossary terms), so routes come
     #    first; a new country's search index would otherwise miss them.
     for step in (["scripts/build_region_routes.py"], ["scripts/build_region_profiles.py"]):

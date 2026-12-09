@@ -88,3 +88,53 @@ Findings:
 - **The first delta behaves like a full rebuild.** Seeding the delta made almost every work "updated", so every
   region was rebuilt (about 4 h). A routine weekly delta should touch far fewer regions. The aggregate phase,
   added later, needs a few minutes more. Re-measure on the next delta, which also heals the first revision.
+
+## Second hosted delta dry run, same revision (2026-12-08/09)
+
+Run 48152192746, `global_refresh_dryrun.yml`, mode `delta`, commit `141356d55` (with the `california_page` phase and
+the aggregate phase). No new delta was fetched after the first live revision, so CURRENT was still
+`r20261208T0855Z-852362dc` and the input matched run 48025260851. Dispatched 2026-12-08 20:18 UTC; the job failed at
+23:45 UTC after 3 h 25 min (12,326 s), against the 120 min target.
+
+| Phase | Seconds | Note |
+|---|---:|---|
+| restore_parent + partition_before + restore + partition | 466 | 137,150 works |
+| affected | 0.7 | 157 regions selected |
+| countries + california_page | 15 | California now rebuilt from the refreshed `countries.json` |
+| regions | 11,768 | 157 regions one at a time (~75 s each), peak RSS 1.35 GB |
+| scope_overviews | 8 | World + 6 continents |
+| aggregate_views | 68 | **failed**: `build_network.py --views-root` could not read `data/processed/global/author_records.parquet` |
+| total | 12,326 | peak RSS 2.39 GB; output 3.19 GB in 151,350 files |
+
+The phases after `aggregate_views` (graphs, works graph, checks, parity, publish plan) did not run. The compare
+step found 2,813 changed and 32 new tracked files under `site/data` (Norway 561, Kenya 135, Belgium 132, Thailand
+107; most other regions 15 each).
+
+Diagnosis (local profile of one 28-work region, `--check` mode, 2026-12-09): per region, three builders each read
+all ~137,000 raw records. `build_ambassador_data.py` took 64 s, 52 s of it a case-insensitive place-name regex on
+every raw line; `build_region_export.py` took 38 s, 20 s of it parsing every record as JSON although it needs only
+the region's works; `build_region_pages.py` took 13 s. The other four steps took about 1 s each. The cost is fixed
+per region, not per work, and the batch ran regions strictly one after another.
+
+`author_records.parquet` is a rebuilt output of `build_global_author_records.py` and is not in the private store,
+so the aggregate phase must build it first.
+
+## Speed fix after run 48152192746 (2026-12-09)
+
+- `build_ambassador_data.py`: a line is parsed only if it names a corpus work (tombstone aliases included) and,
+  without the country needle, only if a case-folded place name occurs in it before the slow regex runs. The fold
+  (with dotted and dotless i mapped to i) is a necessary condition: a check of every Unicode case pair that Python's
+  `re.IGNORECASE` treats as equal found 0 pairs that fold differently.
+- `build_region_export.py` `read_raw_fields`: only lines that name a wanted work (aliases included) are parsed;
+  latest-page fields and the earliest fetch time are unchanged.
+- `build_region_batch.py --jobs N` (default 1, unchanged) builds up to N regions at once, prints each region's
+  output as one block and stops scheduling after the first failure. The six per-region steps write only
+  slug-specific outputs; the shared route, profile, group and eligibility steps stay serial.
+  `global_dryrun.py --region-jobs` (default min(4, CPUs)) passes it on.
+- The aggregate phase builds `author_records.parquet` (offline; a missing metrics cache counts as empty) before
+  `build_network.py`. A new `global_flow` phase after `scope_overviews` keeps `/about`'s `flow.json` current.
+- Real data, `--check` against the committed outputs (2026-12-09): Afghanistan export 38 s → 18 s and ambassadors
+  64 s → 22 s; Norway, Kenya and Afghanistan pass; Greece reports the same 14 stale author files with the old and
+  new code (older career data, unrelated). Norway's ambassadors step stays near 96 s because journal
+  `listed_in` tags such as `norway-1` match `\bNorway\b`, so about 73,000 lines still need parsing (unchanged
+  semantics).

@@ -33,6 +33,7 @@ PHASE_ORDER = (
     "california_page",
     "regions",
     "scope_overviews",
+    "global_flow",
     "aggregate_views",
     "graphs",
     "works_graph",
@@ -49,6 +50,7 @@ DEFAULT_PHASES = (
     "region_pages",
     "regions",
     "scope_overviews",
+    "global_flow",
     "aggregate_views",
     "graphs",
     "works_graph",
@@ -100,6 +102,10 @@ def _registry_slugs() -> list[str]:
     from atlas.regions.atlas import atlas_regions
 
     return [region.slug for region in atlas_regions(ROOT) if region.slug != "california"]
+
+
+def _default_region_jobs() -> int:
+    return min(4, os.cpu_count() or 1)
 
 
 def _batches(values: Sequence[str], size: int = 25) -> list[tuple[str, ...]]:
@@ -206,8 +212,15 @@ def _aggregate_views_phase(py: str, mode: str) -> Phase:
     )
     return Phase(
         "aggregate_views",
-        (build_views, build_network, build_overviews, copy_registry, check),
-        (output,),
+        (
+            build_views,
+            (py, "scripts/build_global_author_records.py"),
+            build_network,
+            build_overviews,
+            copy_registry,
+            check,
+        ),
+        (output, Path("data/processed/global/author_records.parquet")),
     )
 
 
@@ -216,16 +229,26 @@ def build_phase_plan(
     mode: str = "full",
     *,
     before_membership_exists: bool | None = None,
+    region_jobs: int | None = None,
 ) -> dict[str, Phase]:
     """Build commands from the checked-in registry and each builder's CLI."""
     py = sys.executable
+    region_jobs = _default_region_jobs() if region_jobs is None else region_jobs
+    if region_jobs < 1:
+        raise ValueError("region_jobs must be at least 1")
     slugs = _registry_slugs()
     if repeat_export and repeat_export not in slugs:
         raise ValueError(
             f"--repeat-export must name a registry export (excluding california): {repeat_export}"
         )
     region_batches = tuple(
-        (py, "scripts/build_region_batch.py", *sum((["--region", slug] for slug in batch), []))
+        (
+            py,
+            "scripts/build_region_batch.py",
+            "--jobs",
+            str(region_jobs),
+            *sum((["--region", slug] for slug in batch), []),
+        )
         for batch in _batches(slugs)
     )
     checks = (
@@ -264,6 +287,11 @@ def build_phase_plan(
             "scope_overviews",
             ((py, "scripts/build_scope_overviews.py", "--scope", "all", "--site"),),
             (Path("site/data/global/scopes"),),
+        ),
+        "global_flow": Phase(
+            "global_flow",
+            ((py, "scripts/build_global_flow.py"),),
+            (Path("site/data/global/flow.json"),),
         ),
         "aggregate_views": _aggregate_views_phase(py, mode),
         "graphs": Phase(
@@ -379,6 +407,8 @@ def build_phase_plan(
                         (
                             py,
                             "scripts/build_region_batch.py",
+                            "--jobs",
+                            str(region_jobs),
                             "--regions-file",
                             str(refresh / "affected.json"),
                             "--report",
@@ -448,9 +478,13 @@ def parse_phase_selection(
     repeat_export: str | None = None,
     mode: str = "full",
     before_membership_exists: bool | None = None,
+    region_jobs: int | None = None,
 ) -> list[str]:
     available = build_phase_plan(
-        repeat_export, mode, before_membership_exists=before_membership_exists
+        repeat_export,
+        mode,
+        before_membership_exists=before_membership_exists,
+        region_jobs=region_jobs,
     )
     requested = (
         _parse_names(phases, "--phases")
@@ -467,6 +501,7 @@ def parse_phase_selection(
                 "california_page",
                 "regions",
                 "scope_overviews",
+                "global_flow",
                 "aggregate_views",
                 "graphs",
                 "works_graph",
@@ -500,6 +535,7 @@ def parse_phase_selection(
             "california_page",
             "regions",
             "scope_overviews",
+            "global_flow",
             "aggregate_views",
             "graphs",
             "works_graph",
@@ -884,6 +920,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--report", type=Path, default=Path("dryrun_report.json"))
     parser.add_argument("--mode", choices=("full", "delta", "replay"), default="full")
     parser.add_argument(
+        "--region-jobs",
+        type=int,
+        default=_default_region_jobs(),
+        help="regions to build concurrently (default: min(4, CPU count))",
+    )
+    parser.add_argument(
         "--repeat-export", metavar="SLUG", help="rerun one region export and measure byte churn"
     )
     parser.add_argument(
@@ -891,9 +933,13 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     try:
-        phase_plan = build_phase_plan(args.repeat_export, args.mode)
+        phase_plan = build_phase_plan(args.repeat_export, args.mode, region_jobs=args.region_jobs)
         selected = parse_phase_selection(
-            args.phases, args.skip, repeat_export=args.repeat_export, mode=args.mode
+            args.phases,
+            args.skip,
+            repeat_export=args.repeat_export,
+            mode=args.mode,
+            region_jobs=args.region_jobs,
         )
     except (ValueError, OSError) as error:
         parser.error(str(error))
