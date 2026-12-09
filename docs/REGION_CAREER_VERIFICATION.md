@@ -92,3 +92,5 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   496, Austria 210 of 513, Saudi Arabia 172 of 521). Membership is unchanged in the three regions with tracked
   `index.json` files (Sweden and Saudi Arabia are R2-only).
 - R2: a plan of 2,426 PUTs was applied as 2,426 PUTs, and the replay plan shows 0.
+- Live, after the Pages run for 2e1246055 (`#early=1` at 1440 and 390 px): all five regions show the expected
+  early-career counts, with no errors and no horizontal overflow.
