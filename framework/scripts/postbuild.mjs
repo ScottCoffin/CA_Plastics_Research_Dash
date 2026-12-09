@@ -76,7 +76,12 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
   const aggregate = scope?.kind === "world" || scope?.kind === "continent";
   const country = scope?.kind === "country" && metadataSlug !== "california";
-  if ((aggregate || country) && scopeView) {
+  const registeredScope = registry.find(({slug}) => slug === metadataSlug);
+  const staticCaliforniaPage = registeredScope?.kind === "country" &&
+    !registeredScope.templated && REGION_SHELL_VIEWS.has(scopeView) && scopeView !== "quality" &&
+    scopeView !== "index"; // the static home gets its canonical from src/atlas/build/assemble.py
+  const hasNoindex = /<meta\b(?=[^>]*\bname=["']robots["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(fixed);
+  if ((aggregate || country || staticCaliforniaPage) && scopeView && !hasNoindex) {
     const canonicalPath = scopeView === "index" ? `${metadataSlug}/` : `${metadataSlug}/${scopeView}`;
     const canonical = `https://plastiverse.live/${canonicalPath}`;
     if (/<link\b[^>]*\brel=["']canonical["']/i.test(fixed)) {

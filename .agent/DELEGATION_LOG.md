@@ -411,3 +411,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | EM-SCOPE-4 slice 2 review | Gemini (agy, gemini-4-hydrogen-medium) | Diff review: fail-closed, XSS, registry consistency | 3 findings (1 medium, 2 low) accepted and fixed by the lead |
 | 2026-12-09 | SCOPE-SEO | Codex Luna (atlas50); Gemini review (ship, 0 findings) | Country scope canonicals + sitemap entries | Accepted; lead replaced a hard-coded California slug with REGION_PATH (region-name ratchet) |
 | 2026-12-09 | GLOBAL-CLOUD-REFRESH slice 3 contract | Codex Sol (atlas51) | Shadow publish design: namespace, ledger, Pages PR handoff, verification matrix | Accepted with the lead's tier-count correction (196 R2 / 12 Pages) |
+| 2026-12-09 | S3.8 California canonicals | Codex Luna (atlas52) | Self-canonicals for California sub-pages | Accepted; lead excluded the California home (assemble.py adds its canonical) to avoid a duplicate |

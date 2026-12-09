@@ -308,7 +308,44 @@ const california = fixHtml(
   "california/index",
   [{slug: "california", name: "California", kind: "country", templated: false}]
 );
+// The static California home gets its canonical from assemble.py, not postbuild.
 assert.ok(!california.includes('rel="canonical"'));
+for (const route of ["policy", "evidence", "authors"]) {
+  const page = fixHtml(
+    "<html><head></head><body>California</body></html>",
+    `california/${route}`,
+    [{slug: "california", name: "California", kind: "country", templated: false}]
+  );
+  assert.ok(page.includes(
+    `<link rel="canonical" href="https://plastiverse.live/california/${route}">`
+  ));
+}
+const californiaHomeWithCanonical = fixHtml(
+  '<html><head><link rel="canonical" href="https://plastiverse.live/california/"></head>' +
+    '<body>California</body></html>',
+  "california/index",
+  [{slug: "california", name: "California", kind: "country", templated: false}]
+);
+assert.equal((californiaHomeWithCanonical.match(/rel="canonical"/g) || []).length, 1);
+const styleguide = fixHtml(
+  '<html><head><meta name="robots" content="noindex, nofollow"></head>' +
+    '<body>Internal</body></html>',
+  "california/styleguide",
+  [{slug: "california", name: "California", kind: "country", templated: false}]
+);
+assert.ok(!styleguide.includes('rel="canonical"'));
+const quality = fixHtml(
+  "<html><head></head><body>Internal dashboard</body></html>",
+  "california/quality",
+  [{slug: "california", name: "California", kind: "country", templated: false}]
+);
+assert.ok(!quality.includes('rel="canonical"'));
+const expert = fixHtml(
+  "<html><head></head><body>Expert</body></html>",
+  "california/expert",
+  [{slug: "california", name: "California", kind: "country", templated: false}]
+);
+assert.ok(!expert.includes('rel="canonical"'));
 const unknownScope = fixHtml(
   "<html><head></head><body>Unknown</body></html>",
   "unknown/evidence",
