@@ -4,7 +4,7 @@
 import {REGION_SLUGS, escapeHtml, globalDataUrl, loadJson, siteRoot} from "./atlas.js";
 
 // Owner go/no-go: flip to true together with the Worker's ALERTS_OPEN, never before.
-export const UPDATES_OPEN = false;
+export const UPDATES_OPEN = true;
 
 export const CONTINENT_KEYS = Object.freeze(["africa", "asia", "europe", "north-america", "south-america", "oceania", "antarctica"]);
 export const WORLD_KEY = "world";

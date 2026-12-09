@@ -35,9 +35,10 @@ ENTRY_PAGES = {
 }
 
 
-def test_switch_is_declared_off() -> None:
+def test_switch_is_declared_on() -> None:
+    # Owner said "open updates" on 2026-12-08; the Worker ALERTS_OPEN is "true" in the same commit.
     js = MODULE.read_text(encoding="utf-8")
-    assert re.search(r"^export const UPDATES_OPEN = false;$", js, re.MULTILINE)
+    assert re.search(r"^export const UPDATES_OPEN = true;$", js, re.MULTILINE)
     assert "ALERTS_OPEN" in js  # the go/no-go comment names the Worker switch
 
 

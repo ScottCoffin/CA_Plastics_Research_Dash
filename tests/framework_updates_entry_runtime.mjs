@@ -13,8 +13,8 @@ const REGIONS = [
   {slug: "norway", name: "Norway", iso: "NO"},
 ];
 
-check("the switch ships OFF", () => {
-  assert.equal(UPDATES_OPEN, false);
+check("the switch is ON since the owner opened updates (2026-12-08)", () => {
+  assert.equal(UPDATES_OPEN, true);
 });
 
 check("updatesUrl builds a prefilled /updates URL under the root", () => {
@@ -75,11 +75,11 @@ check("author and institution IDs are cleaned", () => {
 });
 
 check("every helper renders nothing while the switch is off", () => {
-  assert.equal(UPDATES_OPEN, false);
-  assert.equal(updatesLinkHtml("Get updates", {places: ["KE"]}, {root: ROOT}), "");
-  assert.equal(updatesBlockHtml("Lead.", "Follow", {authors: ["A1"]}, {root: ROOT}), "");
+  assert.equal(updatesLinkHtml("Get updates", {places: ["KE"]}, {root: ROOT, open: false}), "");
+  assert.equal(updatesBlockHtml("Lead.", "Follow", {authors: ["A1"]}, {root: ROOT, open: false}), "");
+  assert.notEqual(updatesLinkHtml("Get updates", {places: ["KE"]}, {root: ROOT}), "");
   const slot = fakeSlot();
-  assert.equal(fillUpdatesSlot(slot, updatesLinkHtml("x", {}, {root: ROOT})), false);
+  assert.equal(fillUpdatesSlot(slot, updatesLinkHtml("x", {}, {root: ROOT, open: false})), false);
   assert.equal(slot.innerHTML, "");
   assert.equal(slot.hidden, true);
 });
@@ -117,7 +117,7 @@ const regionChecks = async () => {
   console.log("ok - region overview link uses the ISO2 code for a country and the slug for California");
 
   const closed = fakeSlot();
-  assert.equal(await mountRegionUpdatesLink(closed, "norway", {entries: REGIONS, root: ROOT}), false);
+  assert.equal(await mountRegionUpdatesLink(closed, "norway", {open: false, entries: REGIONS, root: ROOT}), false);
   assert.equal(closed.innerHTML, "x");
   assert.equal(await mountRegionUpdatesLink(fakeSlot(), "norway", {open: true, entries: [], root: ROOT}), false);
   assert.equal(await mountRegionUpdatesLink(null, "norway", {open: true, entries: REGIONS, root: ROOT}), false);
