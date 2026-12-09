@@ -1,0 +1,44 @@
+{
+  "calls": [
+    {
+      "agency": "Environmental Protection Agency",
+      "award_ceiling": 3166667.0,
+      "close_date": "2027-02-03",
+      "currency": "USD",
+      "first_seen": "2026-12-09",
+      "id": "grants_gov:364344",
+      "matched_terms": [
+        "PFAS plastic",
+        "microplastic",
+        "nanoplastic",
+        "plastic pollution",
+        "plastic waste"
+      ],
+      "number": "EPA-OA-OASES-26-11",
+      "open_date": "2026-12-04",
+      "source": "grants_gov",
+      "status": "posted",
+      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "url": "https://www.grants.gov/search-results-detail/364344"
+    },
+    {
+      "agency": "National Institutes of Health",
+      "award_ceiling": null,
+      "close_date": null,
+      "currency": "USD",
+      "first_seen": "2026-12-09",
+      "id": "grants_gov:362996",
+      "matched_terms": [
+        "microplastic"
+      ],
+      "number": "RFA-ES-27-003",
+      "open_date": "2026-06-29",
+      "source": "grants_gov",
+      "status": "forecasted",
+      "title": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
+      "url": "https://www.grants.gov/search-results-detail/362996"
+    }
+  ],
+  "generated_at": "2026-12-09T18:39:18Z",
+  "schema": "funding-calls-v1"
+}
