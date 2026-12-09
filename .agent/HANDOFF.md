@@ -10,6 +10,10 @@
 
 ## Done
 
+- ALERTS open (2026-12-08):
+  - The owner gave test send OK and the CPU reading (P50 2.36 ms, P99 10.33 ms, no exceeded-CPU errors), then said "open updates".
+  - Worker f338e42f runs with `ALERTS_OPEN="true"` and the site with `UPDATES_OPEN=true` (dca3d57ff). Live `/alerts/status` reports open.
+  - The Buttondown switchover note is ready in `docs/ALERTS_BUTTONDOWN_NOTE.md` (owner H85).
 - UPD-RESUB-NTFY-WELCOME (owner request; live and owner-verified after H83 on 2026-12-08; pilot list rotated to the test address + owner gmail): already-subscribed manage-link email; ntfy welcome/test push with a "Send a test message" button. Sol: no blockers. Evidence in `docs/UPD_HUB_VERIFICATION.md`.
 - UPD-PICKERS: `/updates` finds authors, institutions and journals by name (anonymous OpenAlex autocomplete in the browser, 0 credits). The citedness explainer plus reference table (OpenAlex values from 2026-12-08) is in place, along with the privacy line.
 - ABOUT-FLOW-GLOBAL: `site/data/global/flow.json` (`scripts/build_global_flow.py --check`, local data) renders on `/about`.
@@ -41,4 +45,4 @@
 
 ## Needs owner input
 
-- H84 (CPU numbers from the dashboard; H78 step 3c test send OK 2026-12-08), then H78 step 4 "open updates" when the owner is ready, H39, H28, H42, optional H58.
+- H85 (send the Buttondown switchover note, or say "no Buttondown readers"), H39, H28, H42, optional H58.

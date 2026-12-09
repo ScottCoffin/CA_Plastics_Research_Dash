@@ -18,8 +18,11 @@ Last updated: 2026-12-08.
 
 ## Do now
 
-### H84. Read the Worker CPU time for the pilot send (2 minutes)
-Step 3c of H78 is done (owner "test send OK", 2026-12-08). The free plan allows about 10 ms CPU per run, and tests cannot measure real CPU. Open the Cloudflare dashboard > Workers & Pages > `plastiverse-ambassadors` > Metrics. Set the range to the last 7 days. Read **CPU time** (median and P99), and note any "Exceeded CPU" errors. Tell the agent the two numbers, or send a screenshot. The send ticks ran Monday, December 7.
+### H85. Send the switchover note to California Buttondown readers (5 minutes now, 5 minutes in two weeks)
+Research updates are open to everyone since 2026-12-08. If your Buttondown list has readers besides you:
+1. Open `docs/ALERTS_BUTTONDOWN_NOTE.md`. Put the date two weeks from today in place of `[date]`, then send the note from Buttondown to the list.
+2. On that date, tell the agent "close Buttondown". The agent turns off the old weekly Buttondown send. You then export or delete the list in Buttondown.
+If the list has only you, tell the agent "no Buttondown readers". The agent turns off the old send now, and you can delete the list.
 
 ### H78. Get research updates ready to open (about 20 minutes now, 10 minutes after the test send)
 The `/updates` pages, the cleanup job and the entry points are built but switched off. Before anyone can sign up:
@@ -34,8 +37,10 @@ Steps 1 and 2 are done (owner 2026-12-01: Resend checked; data notice wording ap
       - Select the confirm button. The /updates/confirm page opens; select Confirm. Then use the "Manage" link in that mail or on the page to change one setting and save it.
       - The first digest arrived Monday, December 7, after the missed feed run was recovered. Edit digest and the stop link reached the correct pages, and the unsubscribe was recorded. The live confirmation was revised. You approved the synthetic email layout with the quoted excerpts starting directly. When ready to check another pilot email, sign up again. In Gmail, check for "Unsubscribe" next to the sender. In ⋮ > Show original, check that the plain-text part reads well and the links go straight to plastiverse.live or doi.org. Test Stop these updates last and check for confirmation.
       Then tell the agent "test send OK" or what is wrong. The agent then reads the real Worker CPU per send from Cloudflare into the verification note.
-4. Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
+4. (Done 2026-12-08: owner said "open updates"; Worker f338e42f open, site entry points on.) Say "open updates" to open sign-ups to 80 readers (ALERTS-HARDEN, the last pre-opening fixes, is live since 2026-12-02, Worker c41fbc9b). The agent then sets `ALERTS_OPEN = "true"`, shows the site's "Get updates" entry points (`UPDATES_OPEN`), deploys, and runs a live check.
 5. California switchover, only after step 4, so the new sign-up works when readers arrive. The agent gives you a short note for your Buttondown readers asking them to sign up again at /updates. You send it from Buttondown, wait two weeks, then close the Buttondown list (export or delete it under Buttondown's own retention).
+
+### H84 is done (2026-12-08): Worker CPU over 7 days P50 2.36 ms, P99 10.33 ms, no exceeded-CPU errors (recorded in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`).
 
 ### H83 is done (2026-12-08): Worker redeployed; the phone test message works; gmail added to the pilot list (pilot key rotated by the agent at the owner's request); the gmail sign-up confirmed, and a repeat sign-up sent the "already subscribed" email whose Manage link worked.
 

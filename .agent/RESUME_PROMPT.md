@@ -5,7 +5,7 @@ You are the lead for Plastiverse Live in `C:\Users\scoff\CA_Plastics_Research_Da
 - Run `git status --short | grep -v site/data/ | head -40` and `git log --oneline -5`.
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - Check `git diff HEAD -- .agent/QUESTIONS.md`.
-- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H84 (read Worker CPU median/P99 in the dashboard), H78 step 4 ("open updates" when ready), H39, H28, H42, and optional H58.
+- Remind the owner of `.agent/HUMAN_TASKS.md` "Do now" items in order: H85 (send the California Buttondown switchover note from `docs/ALERTS_BUTTONDOWN_NOTE.md`, or say "no Buttondown readers"), H39, H28, H42, and optional H58.
 
 ## Routing
 
@@ -31,7 +31,9 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
   - Evidence: `docs/UPD_HUB_VERIFICATION.md`.
 - GLOBAL-CLOUD-REFRESH: delta dry run 48152192746 was dispatched 2026-12-08 20:18 UTC and was still running at 22:57 UTC, past the 120 min target. Read its result first and record the overrun.
 - EM-SCOPE-3 complete. REGION-CAREER batches 1-2 live (162 of 208 regions). About 6,926 OpenAlex credits spent on 2026-12-08.
-- Alerts: `UPDATES_OPEN = false`, `ALERTS_OPEN = "pilot"`, `ALERTS_CHANNELS_OPEN = "true"` (committed and live).
+- Alerts are OPEN since 2026-12-08 (owner "open updates"):
+  - `UPDATES_OPEN = true`, `ALERTS_OPEN = "true"` (Worker f338e42f), `ALERTS_CHANNELS_OPEN = "true"`, reader cap 80.
+  - Real CPU over 7 days: P50 2.36 ms, P99 10.33 ms, no exceeded-CPU errors. Re-read after Monday 2026-12-14; if "Exceeded CPU" appears, cut `BATCH_SIZE` to 2 in `worker/src/alerts_send.ts`.
 
 ## Next logical batch
 
@@ -47,8 +49,8 @@ Review every diff, gate it in a clean worktree, and commit, push and live-verify
 ## Owner-triggered side tasks
 
 - After Monday 2026-12-14: confirm the first ntfy push (cron `41 * * * 1`) in Worker logs or D1 `last_published_week`, then close UPD-HUB.
-- On the owner's H84 numbers (test send OK given 2026-12-08), record the real Worker CPU per send tick in `docs/ALERTS_GLOBAL_S1_VERIFICATION.md`.
-- On "open updates", set the approved Worker and site flags, deploy, verify live, and prepare the Buttondown note for the owner to send.
+- On "close Buttondown" (two weeks after the owner sends the H85 note) or "no Buttondown readers": disable the `weekly_digest.yml` cron, live-check that California entry points go to `/updates?place=california`, and close ALERTS-GLOBAL. Then the owner deletes or exports the list in Buttondown.
+- After Monday 2026-12-14: ask the owner to re-read the Worker CPU P99 and exceeded-CPU errors.
 - After any front-end deploy, run a live Playwright smoke (Haiku). Mocked tests missed four live bugs this session.
 
 Finish with a committed, pushed, clean worktree and live verification of every change. Then overwrite `.agent/RESUME_PROMPT.md` with the prompt for the next orchestrator in the same shape, including entry reads, routing, state, the next logical batch, owner-triggered side tasks, and this closing instruction. End your final message with that prompt verbatim.

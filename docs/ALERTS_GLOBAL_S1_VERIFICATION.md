@@ -255,3 +255,23 @@ The normal and stress fixtures still show 40 of 87 and 14 of 540 papers and fit 
 Chromium checks passed at 1440 and 390 px. Typechecking passed. The first full Worker run passed
 412 of 415 checks, with three group integration timeouts under concurrent load. All three passed
 on serial replay, and the 30 digest tests passed on a dedicated run.
+
+## Real Worker CPU and opening (2026-12-08)
+
+The owner read the Cloudflare dashboard (Workers & Pages > `plastiverse-ambassadors` > Metrics, last 7 days, which covers the pilot send ticks of Monday 2026-12-07 and the H83 checks):
+
+- CPU time P50 is 2.36 ms and P99 is 10.33 ms. There were no "Exceeded CPU" errors.
+- These figures cover all invocations, not only send ticks. Each send tick handles at most `BATCH_SIZE = 3` digests, so cost per tick does not grow with the number of readers.
+- The P99 sits at the free plan's nominal 10 ms. Cloudflare allows short overruns, and none failed. Re-read the metrics after the first open Monday (2026-12-14); if "Exceeded CPU" appears, cut `BATCH_SIZE` to 2.
+
+The owner then said "open updates":
+
+- Commit dca3d57ff sets Worker `ALERTS_OPEN = "true"` and site `UPDATES_OPEN = true`; the reader cap stays 80.
+- The lead deployed Worker version `f338e42f-f00b-44f6-b1d5-80f4e38b232b`, and live `/alerts/status` returns `{"ok":true,"open":true,"paused":false}`.
+- The site deploy, CI and the accessibility audit all succeeded, and the live `updates_entry` module serves `UPDATES_OPEN = true`.
+- Live Playwright smoke by Haiku at 1440 and 390 px, read-only with nothing submitted:
+  - Get updates links are visible and return 200 on `/`, `/norway/`, `/california/` and `/groups`.
+  - `/updates` shows the email field, the pickers and the Send button, with no closed or paused text.
+  - `/updates?place=california` preselects California.
+  - No page overflows horizontally and no request failed.
+  - The only console entries are the security-check widget's hidden `%c` probes (Cloudflare Turnstile), not site code.
