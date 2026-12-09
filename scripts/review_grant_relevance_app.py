@@ -4,7 +4,9 @@ Run from the repository root:
 
     py -3.14 -m streamlit run scripts/review_grant_relevance_app.py
 
-Pass ``-- --csv PATH`` to review a different copy of the CSV. Each decision writes
+Pass ``-- --csv PATH`` to review a different copy of the CSV and repeat ``--grants
+PATH`` to load additional parquet detail tables (shown as the National queue).
+Each decision writes
 straight to curation/grant_relevance.csv (atomic save). Grant details are read
 from the local data/interim/grants/grants_merged.parquet when it exists and are
 only displayed here; abstracts are never printed or committed. Nothing is sent
@@ -93,8 +95,17 @@ def _csv_path() -> Path:
     return path if path.is_absolute() else ROOT / path
 
 
+def _national_grants_paths() -> list[Path]:
+    """Repeatable ``-- --grants PATH`` inputs for national parquet details."""
+    parser = argparse.ArgumentParser(add_help=False)
+    parser.add_argument("--grants", action="append", default=[])
+    args, _ = parser.parse_known_args()
+    return [path if path.is_absolute() else ROOT / path for path in map(Path, args.grants)]
+
+
 CSV_PATH = _csv_path()
 GRANTS_PATH = ROOT / GRANTS_PARQUET
+NATIONAL_GRANTS_PATHS = _national_grants_paths()
 OWNER_STATES = {
     "pending": "Pending",
     "confirmed": "Owner confirmed Haiku",
@@ -186,7 +197,9 @@ def main() -> None:
     st.set_page_config(page_title="Atlas grant relevance review", layout="wide")
     st.markdown("### Grant relevance: is this grant about plastic pollution?")
     table = load_grant_reviews(CSV_PATH)
-    details = load_grant_details(GRANTS_PATH)
+    details = load_grant_details(
+        [GRANTS_PATH, *NATIONAL_GRANTS_PATHS], national_paths=NATIONAL_GRANTS_PATHS
+    )
     try:
         query_config = load_query_config(ROOT / "config" / "queries.yml")
     except Exception:  # noqa: BLE001 - the app still works without the rule view
@@ -252,11 +265,11 @@ def main() -> None:
     # sit in the same place for every grant.
     nav = st.columns([1, 1.3, 1.7, 1])
     at_start = focus is None and position == 0
-    if nav[0].button("◀ Previous", use_container_width=True, disabled=at_start):
+    if nav[0].button("◀ Previous", width="stretch", disabled=at_start):
         _go(0 if focus else -1)
     if nav[1].button(
         "↩ Back to last reviewed",
-        use_container_width=True,
+        width="stretch",
         disabled=not st.session_state.history,
         help="Reopen the grant you decided most recently (repeat to step further back).",
     ):
@@ -268,7 +281,7 @@ def main() -> None:
         else f"Grant **{position + 1}** of **{len(shown)}** in this view"
     )
     if nav[3].button(
-        "Next ▶", use_container_width=True, disabled=focus is None and position >= len(shown) - 1
+        "Next ▶", width="stretch", disabled=focus is None and position >= len(shown) - 1
     ):
         _go(0 if focus else 1)
 
@@ -285,7 +298,12 @@ def main() -> None:
     buttons = st.columns(4)
     recorded = state in ("confirmed", "changed")
     decisions = (
-        ("decide_true", "Plastic-related ✓", True, recorded and item["plastic_related"] == "true"),
+        (
+            "decide_true",
+            "Plastic-related ✓",
+            True,
+            recorded and item["plastic_related"] == "true",
+        ),
         (
             "decide_false",
             "Not plastic-related ✗",
@@ -298,7 +316,7 @@ def main() -> None:
         if column.button(
             text,
             key=key,
-            use_container_width=True,
+            width="stretch",
             type="primary" if current else "secondary",
         ):
             if not reviewer.strip():
@@ -308,7 +326,7 @@ def main() -> None:
     if buttons[3].button(
         "Reset to pending",
         key="reset_pending",
-        use_container_width=True,
+        width="stretch",
         disabled=state == "pending",
         help="Return this grant to the pending queue. The current plastic-related value is kept.",
     ):
@@ -337,7 +355,7 @@ def main() -> None:
             {
                 key: "" if value is None else str(value)
                 for key, value in item.items()
-                if key not in ("abstract", "haiku")
+                if key not in ("abstract", "haiku", "_review_scope")
             }
         )
 

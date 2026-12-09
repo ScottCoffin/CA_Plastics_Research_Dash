@@ -22,6 +22,7 @@ import io
 import os
 import tempfile
 from collections import Counter
+from collections.abc import Collection, Sequence
 from dataclasses import dataclass
 from datetime import UTC, date, datetime
 from pathlib import Path
@@ -68,6 +69,7 @@ VIEWS = (
     "All",
     "Owner-confirmed",
     "Owner-changed",
+    "National queue",
 )
 # Rule bases that decide a grant without the owner (title match or the owner's
 # strong abstract terms, 2026-11-11); see atlas.ingest.grants.normalize.
@@ -174,17 +176,38 @@ def reset_to_pending(table: GrantReviewTable, grant_key: str) -> None:
     row["owner_review"] = "pending"
 
 
-def load_grant_details(path: Path = GRANTS_PARQUET) -> dict[str, dict[str, Any]]:
-    """Grant details keyed by ``grant_key``; a missing or unusable file gives an empty dict."""
-    if not Path(path).exists():
-        return {}
-    names = pq.read_schema(path).names
-    if "grant_key" not in names:
-        return {}
-    columns = [name for name in DETAIL_FIELDS if name in names]
+def load_grant_details(
+    paths: Path | Sequence[Path] = GRANTS_PARQUET,
+    *,
+    national_paths: Collection[Path] = (),
+) -> dict[str, dict[str, Any]]:
+    """Load display-only details from one or more parquet files.
+
+    Records from ``national_paths`` are tagged for the National queue view. If a
+    key appears in both the regional and the national tables, the national record wins.
+    Missing files and files without ``grant_key`` are skipped.
+    """
+    materialized = [paths] if isinstance(paths, (str, Path)) else list(paths)
+    national = {Path(path).resolve() for path in national_paths}
     details: dict[str, dict[str, Any]] = {}
-    for record in pq.read_table(path, columns=columns).to_pylist():
-        details.setdefault(str(record["grant_key"]), record)
+    for path in materialized:
+        path = Path(path)
+        if not path.exists():
+            continue
+        names = pq.read_schema(path).names
+        if "grant_key" not in names:
+            continue
+        columns = [name for name in DETAIL_FIELDS if name in names]
+        is_national = path.resolve() in national
+        for record in pq.read_table(path, columns=columns).to_pylist():
+            key = str(record["grant_key"])
+            prior = details.get(key)
+            if prior is None or (is_national and prior.get("_review_scope") != "national"):
+                scope = "national" if is_national else "regional"
+                details[key] = {
+                    **record,
+                    "_review_scope": scope,
+                }
     return details
 
 
@@ -197,6 +220,8 @@ def merged_view(
 
 def in_view(item: dict[str, Any], view: str, search: str = "") -> bool:
     state = item["owner_review"]
+    if view == "National queue" and (state != "pending" or item.get("_review_scope") != "national"):
+        return False
     if view == "Pending" and state != "pending":
         return False
     if view == "Pending, not settled by rule" and (

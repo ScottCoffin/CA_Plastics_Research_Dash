@@ -18,6 +18,17 @@ Last updated: 2026-12-09.
 
 ## Do now
 
+### H87. Review 113 national federal awards for plastics relevance (FUND-GLOBAL, about 10 minutes)
+The new national awards list (all US federal grants on plastics, for the United States scope and the /funding page)
+is built but not published. 113 USAspending awards match only because their long description mentions a term such
+as microplastics once (for example state water-fund grants that list microplastics among emerging contaminants).
+Your decision on each one sets what goes public.
+1. On this PC, in the repo folder, run:
+   `py -3.14 -m streamlit run scripts/review_grant_relevance_app.py -- --grants data/interim/funding_national/usaspending.parquet --grants data/interim/funding_national/nih_reporter.parquet --grants data/interim/funding_national/nsf_awards.parquet`
+2. Choose the **National queue** view. One award per screen, search terms highlighted; click **Plastic-related ✓**,
+   **Not plastic-related ✗** or **Unsure (skip)** (unsure counts as not related). Each click saves at once.
+3. Tell the agent "H87 done". It then publishes the reviewed list on /funding and the United States scope.
+
 ### H86. Add the public-bucket R2 secrets to GitHub Actions (GLOBAL-CLOUD-REFRESH slice 3, 5 minutes)
 The cloud refresh can now build every region in GitHub Actions (first green run 2026-12-09, 1 h 48 m). To try a
 publish into a hidden test folder of the public data bucket (nothing on the live site changes), Actions needs the

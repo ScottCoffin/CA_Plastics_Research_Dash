@@ -184,6 +184,26 @@ def test_parquet_details_join_and_csv_fields_win(csv_copy: Path, tmp_path: Path)
     assert format_years(None, None) == ""
 
 
+def test_multiple_parquet_details_mark_national_and_prefer_it(tmp_path: Path) -> None:
+    california = tmp_path / "grants_merged.parquet"
+    national = tmp_path / "usaspending.parquet"
+    pq.write_table(
+        pa.table({"grant_key": ["same", "ca"], "title": ["CA duplicate", "CA only"]}),
+        california,
+    )
+    pq.write_table(
+        pa.table({"grant_key": ["same", "national"], "title": ["US duplicate", "US only"]}),
+        national,
+    )
+
+    details = load_grant_details([california, national], national_paths=[national])
+
+    assert details["same"]["title"] == "US duplicate"
+    assert details["same"]["_review_scope"] == "national"
+    assert details["ca"]["_review_scope"] == "regional"
+    assert details["national"]["_review_scope"] == "national"
+
+
 def test_output_loads_with_curation_loader(csv_copy: Path) -> None:
     table = load_grant_reviews(csv_copy)
     record_decision(table, "aaa1", False, "SC", today=TODAY)
@@ -244,3 +264,19 @@ def test_views_sort_low_confidence_first_and_search(csv_copy: Path, tmp_path: Pa
     assert [item["grant_key"] for item in select_view(items, "All", "marine")] == ["ccc3"]
     assert [item["grant_key"] for item in select_view(items, "All", "STATE WATER")] == ["bbb2"]
     assert [item["grant_key"] for item in select_view(items, "All", "mercury")] == ["eee5"]
+
+
+def test_national_queue_shows_only_national_pending(csv_copy: Path, tmp_path: Path) -> None:
+    national = tmp_path / "national.parquet"
+    pq.write_table(
+        pa.table(
+            {
+                "grant_key": ["bbb2", "ccc3", "national1"],
+                "title": ["Overlapping pending", "Overlapping reviewed", "Description only"],
+            }
+        ),
+        national,
+    )
+    details = load_grant_details(national, national_paths=[national])
+    items = merged_view(load_grant_reviews(csv_copy).rows, details)
+    assert [item["grant_key"] for item in select_view(items, "National queue")] == ["bbb2"]
