@@ -82,3 +82,13 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
 - Live, after Pages run 48247135519 for 072a0a95d (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
   390 px): all six regions show the expected early-career counts, with no "not loaded" panel, no errors and no
   horizontal overflow.
+
+## Batch 4 (2026-12-09)
+
+- Fetch: 2,224 credits for Switzerland, Taiwan, Sweden, Austria and Saudi Arabia (7,639 credits left on the
+  primary key before the run; about half the day stays free for CI).
+- Rebuild: `build_region_batch.py --jobs 3` in 203 s, exit 0; 20 timestamp-only files reverted. 2,418
+  profiles, all with a first year, 798 early-career (Switzerland 151 of 439, Taiwan 149 of 449, Sweden 116 of
+  496, Austria 210 of 513, Saudi Arabia 172 of 521). Membership is unchanged in the three regions with tracked
+  `index.json` files (Sweden and Saudi Arabia are R2-only).
+- R2: a plan of 2,426 PUTs was applied as 2,426 PUTs, and the replay plan shows 0.

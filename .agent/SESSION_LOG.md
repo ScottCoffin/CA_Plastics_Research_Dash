@@ -362,3 +362,4 @@
 | 2026-12-08 | ALERTS-GLOBAL close | Owner: no Buttondown readers; weekly_digest.yml schedule removed (manual only); ALERTS-GLOBAL closed |
 | 2026-12-09 | GLOBAL-CLOUD-REFRESH speed fix | Run 48152192746 recorded (3 h 25 m, failed in aggregate_views); prefilters, --jobs regions, author records + global_flow phases; 4,651 passed |
 | 2026-12-09 | REGION-CAREER batch 3 | 6 regions, 2,361 credits, 906 early-career; R2 2,545 PUTs, replay 0 |
+| 2026-12-09 | REGION-CAREER batch 4 | 5 regions, 2,224 credits, 798 early-career; R2 2,426 PUTs, replay 0 |
