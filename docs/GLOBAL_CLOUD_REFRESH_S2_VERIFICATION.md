@@ -206,3 +206,18 @@ Next speed targets: the regions phase. After this run, `build_region_pages.py` r
 partition side table (commit 62de510b0: all 209 regions `--check` in 21 s instead of one raw scan per region), and
 a one-pass ambassador corpus load is in progress (the first version was slower than the per-region scan and
 went back for a fix).
+
+## Identical replay (2026-12-09)
+
+Run 48369618378, mode `replay`, commit `958d1e67d` (includes the partition-authorships change for region pages),
+same CURRENT revision. Every build and check phase passed in 4,397 s (73 min; peak RSS 3.23 GB, 266,207 output
+files, the same count as the delta run). The regions phase took 2,106 s, down from 3,583 s in run 48345286472,
+because `build_region_pages.py` now reads `authorships.parquet` instead of scanning raw pages.
+
+The run failed only at the replay assertion in `publish_plan`: it planned 53,487 PUTs, not 0. The planned count is
+identical to the delta run's, so two cloud builds of the same revision produce the same plan. The plan compares
+with the live R2 manifests, which the owner's PC wrote, and the cloud build's bytes differ from them (timestamps
+and rebuilt payloads). A zero-write replay against live keys is therefore not reachable. As the slice 3 contract
+says (section 2), the zero-PUT replay gate applies against the shadow baseline: the first shadow publish uploads
+a baseline, and the replay after it must plan 0 object, manifest and release-index PUTs (slice 3 verification
+case 2). Slice 2's remaining hosted case is cold recovery; the representative weekly delta needs a real fetch.
