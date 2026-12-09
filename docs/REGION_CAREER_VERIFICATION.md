@@ -106,3 +106,6 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   `index.json` is in the commit; the other three are R2-only.
 - R2: a plan of 2,386 PUTs (Greece, Russia, Nigeria, Bangladesh) was applied as 2,386 PUTs, and the replay plan
   shows 0.
+- Live, after Pages run 48402430726 for 0ba6fed46 (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
+  390 px): all five regions show the expected early-career counts, with no "not loaded" panel, no errors and no
+  horizontal overflow. CI 48402430948 passed.
