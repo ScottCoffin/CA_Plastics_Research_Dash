@@ -1,5 +1,7 @@
 # Note for California Buttondown readers (H78 step 5)
 
+**Not sent:** on 2026-12-08 the owner confirmed there are no Buttondown readers. The weekly Buttondown send is retired, and `weekly_digest.yml` is manual-only. The note is kept for reference.
+
 Send this once from Buttondown to the existing California list. Replace `[date]` with the date two weeks after you send it. The design is in [ALERTS_GLOBAL_DESIGN.md](ALERTS_GLOBAL_DESIGN.md) section 8: readers opt in again themselves, and the old list closes after the overlap.
 
 **Subject:** Plastiverse Live updates have moved: choose what you get

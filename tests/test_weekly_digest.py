@@ -565,11 +565,11 @@ def test_topic_table_matches_the_site_palette():
         assert (site[key][0], site[key][1].lower()) == (label, colour), key
 
 
-def test_workflow_schedules_monday_and_sends_only_with_the_secret():
+def test_workflow_is_manual_only_and_sends_only_with_the_secret():
     data = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
     triggers = data.get(True) or data.get("on")  # PyYAML reads the bare key "on" as True
-    crons = [entry["cron"] for entry in triggers["schedule"]]
-    assert crons == ["0 14 * * 1"]
+    # Retired 2026-12-08 (no Buttondown readers; updates moved to the Worker): no schedule.
+    assert "schedule" not in triggers
     assert "week_ending" in triggers["workflow_dispatch"]["inputs"]
     steps = data["jobs"]["digest"]["steps"]
     gate = next(step for step in steps if step.get("id") == "secret")

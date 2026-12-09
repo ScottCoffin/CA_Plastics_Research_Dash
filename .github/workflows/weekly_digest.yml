@@ -1,9 +1,8 @@
 name: Weekly digest
 
 on:
-  # Without the BUTTONDOWN_API_KEY secret the scheduled run is a no-op that succeeds.
-  schedule:
-    - cron: "0 14 * * 1"   # Monday 14:00 UTC (about 6-7 a.m. Pacific)
+  # Retired 2026-12-08: the owner confirmed no Buttondown readers, and research updates now go out from
+  # the Worker (/updates). Manual runs only; without BUTTONDOWN_API_KEY they are a no-op that succeeds.
   workflow_dispatch:
     inputs:
       week_ending:

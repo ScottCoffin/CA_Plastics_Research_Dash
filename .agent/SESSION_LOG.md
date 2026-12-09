@@ -359,3 +359,4 @@
 | 2026-12-08 | UPD-RESUB-NTFY-WELCOME | Already-subscribed manage-link email and ntfy welcome/test push built and Sol-reviewed; owner redeploy H83; delta dry run 48152192746 still running past 120 min at 22:57 UTC |
 | 2026-12-08 | H83 | Owner redeploy; phone test message OK; gmail added to pilot list (key rotated); confirm + already-subscribed manage mail verified in D1 |
 | 2026-12-08 | ALERTS-OPEN | Test send OK; CPU P50 2.36/P99 10.33 ms recorded; Worker f338e42f + site opened for all readers; Buttondown note drafted (H85) |
+| 2026-12-08 | ALERTS-GLOBAL close | Owner: no Buttondown readers; weekly_digest.yml schedule removed (manual only); ALERTS-GLOBAL closed |
