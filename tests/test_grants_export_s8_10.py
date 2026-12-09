@@ -369,6 +369,145 @@ def test_national_payload_privacy_geography_contract_and_size(tmp_path: Path) ->
         ge.write_national_payload(payload, tmp_path / "bad.json")
 
 
+def test_national_payload_carries_only_eligible_older_rows() -> None:
+    previous_rows = []
+    for key, year in (
+        ("4000000000000001", 2020),
+        ("4000000000000002", 2026),
+        ("4000000000000003", 2022),
+        ("4000000000000004", 2023),
+    ):
+        prior = ge.build_national_payload(
+            {
+                "nih_reporter": [
+                    _grant(
+                        grant_key=key,
+                        source_award_id=key,
+                        start=date(year - 1, 10, 1),
+                    )
+                ]
+            },
+            generated_at=GENERATED,
+        )
+        previous_rows.extend(prior["rows"])
+
+    current = _grant(
+        grant_key="4000000000000005",
+        source_award_id="CURRENT",
+        start=date(2025, 10, 1),
+    )
+    payload = ge.build_national_payload(
+        {"nih_reporter": [current]},
+        generated_at=GENERATED,
+        previous_rows=previous_rows,
+        window_start_fy=2026,
+        pending_review={"4000000000000003"},
+        relevance={"4000000000000004": False},
+        owner_reviewed={"4000000000000004"},
+    )
+
+    ids = {row["id"] for row in payload["rows"]}
+    assert ids == {"4000000000000001", "4000000000000005"}
+    assert payload["counts"]["carried_forward_rows"] == 1
+    carried = next(row for row in payload["rows"] if row["id"] == "4000000000000001")
+    assert carried == previous_rows[0]
+
+
+def test_national_carry_forward_is_idempotent() -> None:
+    current_rows = [
+        _grant(grant_key="4100000000000001", source_award_id="CURRENT", start=date(2025, 10, 1))
+    ]
+    older_payload = ge.build_national_payload(
+        {
+            "nih_reporter": [
+                _grant(
+                    grant_key="4100000000000002",
+                    source_award_id="OLD",
+                    start=date(2020, 10, 1),
+                )
+            ]
+        },
+        generated_at=GENERATED,
+    )
+    first = ge.build_national_payload(
+        {"nih_reporter": current_rows},
+        generated_at=GENERATED,
+        previous_rows=older_payload["rows"],
+        window_start_fy=2026,
+    )
+    second = ge.build_national_payload(
+        {"nih_reporter": current_rows},
+        generated_at=GENERATED,
+        previous_rows=first["rows"],
+        window_start_fy=2026,
+    )
+    assert ge.serialize(first) == ge.serialize(second)
+
+
+def test_national_export_cli_rejects_schema_mismatch_and_defaults_window(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import scripts.build_grants_export as cli
+
+    invalid = tmp_path / "other-schema.json"
+    invalid.write_text(json.dumps({"schema_version": "other"}), encoding="utf-8")
+    assert (
+        cli.main(
+            [
+                "--scope",
+                "national",
+                "--carry-forward",
+                str(invalid),
+                "--output",
+                str(tmp_path / "out.json"),
+                "--national-dir",
+                str(tmp_path / "empty"),
+            ]
+        )
+        == 1
+    )
+
+    old_payload = ge.build_national_payload(
+        {
+            "nih_reporter": [
+                _grant(
+                    grant_key="4200000000000001",
+                    source_award_id="OLD",
+                    start=date(2020, 10, 1),
+                )
+            ]
+        },
+        generated_at=GENERATED,
+    )
+    valid = tmp_path / "valid.json"
+    valid.write_bytes(ge.serialize(old_payload))
+    observed: dict[str, int | None] = {}
+    original = cli.build_national_payload
+
+    def capture_window(*args: object, **kwargs: object) -> dict:
+        observed["window_start_fy"] = kwargs.get("window_start_fy")
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(cli, "build_national_payload", capture_window)
+    result = tmp_path / "default-window.json"
+    assert (
+        cli.main(
+            [
+                "--scope",
+                "national",
+                "--carry-forward",
+                str(valid),
+                "--output",
+                str(result),
+                "--national-dir",
+                str(tmp_path / "empty"),
+            ]
+        )
+        == 0
+    )
+    assert observed["window_start_fy"] == 2026
+
+
 def test_national_abstract_strong_term_is_held_until_owner_approves() -> None:
     rows = [
         _grant(

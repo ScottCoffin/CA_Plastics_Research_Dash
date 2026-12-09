@@ -58,9 +58,17 @@ def test_national_awards_job_is_independent_bounded_and_commits_only_checked_fil
     steps = {step["name"]: step for step in job["steps"]}
 
     sweep = steps["Sweep and validate national awards"]["run"]
-    assert "run_sweep scripts/ingest_usaspending.py 60" in sweep
-    assert "run_sweep scripts/ingest_nih_reporter.py 40" in sweep
-    assert "run_sweep scripts/ingest_nsf_awards.py 300" in sweep
+    assert 'run_sweep scripts/ingest_usaspending.py "$usa_cap" "$sweep_mode"' in sweep
+    assert 'run_sweep scripts/ingest_nih_reporter.py "$nih_cap" "$sweep_mode"' in sweep
+    assert 'run_sweep scripts/ingest_nsf_awards.py "$nsf_cap" "$sweep_mode"' in sweep
+    assert "usa_cap=400" in sweep and "nih_cap=250" in sweep and "nsf_cap=1800" in sweep
+    assert "usa_cap=60" in sweep and "nih_cap=40" in sweep and "nsf_cap=300" in sweep
+    assert steps["Sweep and validate national awards"]["env"]["NATIONAL_MODE"] == (
+        "${{ github.event.inputs.national_mode || 'incremental' }}"
+    )
+    assert '--carry-forward "$temporary_output"' in sweep
+    assert "--window-start-fy 2013" in sweep
+    assert "${{" not in sweep
     assert '"$status" == "partial"' in sweep
     assert '"$status" == "deferred"' in sweep
     assert "scripts/build_national_relevance_queue.py" in sweep
@@ -84,3 +92,13 @@ def test_national_awards_job_is_independent_bounded_and_commits_only_checked_fil
     assert failure["if"] == "failure()"
     assert 'issue_title="Funding feed: national awards sweep failed"' in failure["run"]
     assert "needs:" not in job
+
+
+def test_national_dispatch_exposes_incremental_and_backfill_modes() -> None:
+    workflow = yaml.safe_load(WORKFLOW_PATH.read_text(encoding="utf-8"))
+    dispatch = workflow[True]["workflow_dispatch"]
+    mode = dispatch["inputs"]["national_mode"]
+    assert mode["type"] == "choice"
+    assert mode["default"] == "incremental"
+    assert mode["options"] == ["incremental", "backfill"]
+    assert workflow["jobs"]["national"]["timeout-minutes"] >= 60

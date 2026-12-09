@@ -440,6 +440,8 @@ def build_national_payload(
     relevance: Mapping[str, bool] | None = None,
     owner_reviewed: Collection[str] | None = None,
     pending_review: Collection[str] | None = None,
+    previous_rows: Sequence[Mapping[str, Any]] | None = None,
+    window_start_fy: int | None = None,
 ) -> dict[str, Any]:
     """Build the national federal awards index from any available source tables.
 
@@ -447,6 +449,7 @@ def build_national_payload(
     review (``pending_review``), are held back and counted in ``held_for_review``.
     """
     pending = frozenset(pending_review or ())
+    reviewed = frozenset(owner_reviewed or ())
     checked_dates = checked_dates or {}
     state_metadata = state_metadata or {}
     rows: list[dict[str, Any]] = []
@@ -530,6 +533,26 @@ def build_national_payload(
     ids = [row["id"] for row in exported]
     if len(set(ids)) != len(ids):
         raise ValueError("national award identifiers must be unique after deduplication")
+    carried = 0
+    if previous_rows is not None:
+        current_ids = set(ids)
+        for previous in previous_rows:
+            key = previous.get("id")
+            year = previous.get("fiscal_year")
+            if (
+                key is None
+                or key in current_ids
+                or not isinstance(year, int)
+                or isinstance(year, bool)
+                or window_start_fy is None
+                or year >= window_start_fy
+                or key in pending
+                or (key in reviewed and relevance is not None and relevance.get(key) is False)
+            ):
+                continue
+            exported.append(dict(previous))
+            current_ids.add(key)
+            carried += 1
     exported.sort(key=lambda row: (row["start"] or "9999-12-31", row["id"]))
     if EMAIL_RE.search(json.dumps(exported, ensure_ascii=True)):
         raise ValueError("email-like string found in national public awards payload")
@@ -545,20 +568,24 @@ def build_national_payload(
             "input_rows": len(source_rows.get(source, ())),
             "exported_rows": row_count,
         }
+    counts = {
+        "input_rows": len(rows),
+        "deduplicated_rows": len(representatives),
+        "exported_rows": len(exported),
+        "held_for_review": held_for_review,
+        "unassigned_rows": sum(row["scope_basis"] == "unassigned" for row in exported),
+        "contract_rows": sum(row["record_type"] == "contract" for row in exported),
+    }
+    # Keep the legacy no-carry payload byte-for-byte stable.
+    if previous_rows is not None:
+        counts["carried_forward_rows"] = carried
     return {
         "schema_version": NATIONAL_SCHEMA_VERSION,
         "generated_at": generated_at,
         "caveat": NATIONAL_CAVEAT,
         "rows": exported,
         "sources": sources,
-        "counts": {
-            "input_rows": len(rows),
-            "deduplicated_rows": len(representatives),
-            "exported_rows": len(exported),
-            "held_for_review": held_for_review,
-            "unassigned_rows": sum(row["scope_basis"] == "unassigned" for row in exported),
-            "contract_rows": sum(row["record_type"] == "contract" for row in exported),
-        },
+        "counts": counts,
         "privacy": {"public_only": True, "contains_personal_data": False},
     }
 

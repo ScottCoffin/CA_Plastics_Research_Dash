@@ -83,3 +83,10 @@ National awards whose strong plastic term appears only in the long description a
 while `owner_review` is pending or empty. The export reports their number as `held_for_review`. A plastic-related
 owner decision releases a row; a not-plastic-related owner decision keeps it out. Title-basis awards continue to
 publish under the existing rule, and California export bytes are unchanged.
+
+## Slice 4F: preserve older awards and dispatch backfill
+
+National exports can carry forward prior published rows older than the selected FY window, subject to pending
+review and owner relevance decisions. The CLI accepts a funding-awards-v1 carry-forward file and defaults the
+window to the previous federal FY. The national workflow keeps scheduled runs incremental and offers an explicit
+15-FY backfill with higher request caps; its export carries prior rows and uses FY2013 as the backfill cutoff.

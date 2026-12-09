@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "23 9 * * 2"
   workflow_dispatch:
+    inputs:
+      national_mode:
+        description: National awards sweep window
+        type: choice
+        options:
+          - incremental
+          - backfill
+        default: incremental
+        required: false
 
 permissions:
   contents: write
@@ -106,12 +115,12 @@ jobs:
   national:
     name: Refresh national federal awards
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - name: Check out the default branch
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          ref: "${{ github.event.repository.default_branch }}"
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -126,11 +135,24 @@ jobs:
         run: python -m pip install -c requirements/lock.txt -e .
 
       - name: Sweep and validate national awards
+        env:
+          NATIONAL_MODE: "${{ github.event.inputs.national_mode || 'incremental' }}"
         run: |
           set -euo pipefail
+          if [[ "$NATIONAL_MODE" == "backfill" ]]; then
+            sweep_mode="--backfill"
+            usa_cap=400
+            nih_cap=250
+            nsf_cap=1800
+          else
+            sweep_mode="--incremental"
+            usa_cap=60
+            nih_cap=40
+            nsf_cap=300
+          fi
           run_sweep() {
             local output status
-            output="$(python "$1" --incremental --scope national --max-requests "$2")"
+            output="$(python "$1" "$3" --scope national --max-requests "$2")"
             echo "$output"
             status="$(python -c 'import json,sys; print(json.loads(sys.stdin.read()).get("status", "ok"))' <<<"$output")"
             if [[ "$status" == "partial" || "$status" == "deferred" ]]; then
@@ -138,10 +160,10 @@ jobs:
               return 1
             fi
           }
-          # Caps leave headroom over the measured weekly need (8, 8 and 104 requests on 2026-12-09).
-          run_sweep scripts/ingest_usaspending.py 60
-          run_sweep scripts/ingest_nih_reporter.py 40
-          run_sweep scripts/ingest_nsf_awards.py 300
+          # Incremental caps leave headroom over measured weekly need; backfill allows the 15-FY census.
+          run_sweep scripts/ingest_usaspending.py "$usa_cap" "$sweep_mode"
+          run_sweep scripts/ingest_nih_reporter.py "$nih_cap" "$sweep_mode"
+          run_sweep scripts/ingest_nsf_awards.py "$nsf_cap" "$sweep_mode"
 
           queue_output="$(python scripts/build_national_relevance_queue.py)"
           echo "$queue_output"
@@ -150,12 +172,16 @@ jobs:
           output_path="site/data/global/funding_awards.json"
           temporary_output="$RUNNER_TEMP/funding_awards.json"
           if [[ -f "$output_path" ]]; then cp "$output_path" "$temporary_output"; fi
-          python scripts/build_grants_export.py --scope national --output "$temporary_output"
+          if [[ "$NATIONAL_MODE" == "backfill" ]]; then
+            python scripts/build_grants_export.py --scope national --output "$temporary_output" --carry-forward "$temporary_output" --window-start-fy 2013
+          else
+            python scripts/build_grants_export.py --scope national --output "$temporary_output" --carry-forward "$temporary_output"
+          fi
           python -m json.tool "$temporary_output" >/dev/null
 
       - name: Commit checked awards and review queue
         env:
-          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          DEFAULT_BRANCH: "${{ github.event.repository.default_branch }}"
         run: |
           set -euo pipefail
           output_path="site/data/global/funding_awards.json"
@@ -181,9 +207,9 @@ jobs:
       - name: Notify owner about queued relevance reviews
         if: env.queue_added != '0'
         env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GH_TOKEN: "${{ github.token }}"
+          REPOSITORY: "${{ github.repository }}"
+          RUN_URL: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
         run: |
           set -euo pipefail
           pending="$(python -c 'import csv; rows=list(csv.DictReader(open("curation/grant_relevance.csv", newline="", encoding="utf-8"))); print(sum(row.get("reason", "").startswith("national:") and row.get("owner_review", "").strip() in {"", "pending"} for row in rows))')"
@@ -217,9 +243,9 @@ jobs:
       - name: Report failed national awards feed
         if: failure()
         env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GH_TOKEN: "${{ github.token }}"
+          REPOSITORY: "${{ github.repository }}"
+          RUN_URL: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
         run: |
           set -euo pipefail
           issue_title="Funding feed: national awards sweep failed"
