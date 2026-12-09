@@ -18,16 +18,28 @@ Last updated: 2026-12-09.
 
 ## Do now
 
-### H87. Review 113 national federal awards for plastics relevance (FUND-GLOBAL, about 10 minutes)
-The new national awards list (all US federal grants on plastics, for the United States scope and the /funding page)
-is built but not published. 113 USAspending awards match only because their long description mentions a term such
-as microplastics once (for example state water-fund grants that list microplastics among emerging contaminants).
-Your decision on each one sets what goes public.
+### H88. Approve the "United States (through California)" ambassador workspace (AMB-PARENT-REGION, 2 minutes)
+You asked that California ambassadors also work on United States tasks. The Worker code and the workspace are ready
+and tested (457 Worker tests); they go live only when the Worker is deployed, which needs your go-ahead.
+What changes for ambassadors: a California member sees a second region chip, "United States (through California)",
+and can answer US cases, submit US items and tag US community groups. Those answers never count toward US
+consensus or QA sampling, their items stay pending for moderators, and they get no moderation rights. One side
+effect: the 25-group lease cap becomes one cap per person across all their regions (it was per region).
+1. Read the defaults in `.agent/QUESTIONS.md` row AMB-PARENT-DEFAULTS (or `docs/AMB_PARENT_REGION_CONTRACT.md`).
+2. Tell the agent "H88 go" to deploy the Worker (or say what to change). Optional: "H88 nav" also links California
+   under the United States in the public region menus (a registry change the agent then builds and checks).
+
+### H87. Review 483 national federal awards for plastics relevance (FUND-GLOBAL, about 40 minutes; can be done in sittings)
+The national awards list (US federal grants on plastics, 15 fiscal years) is live on /funding with 721 awards.
+483 more are held back: they match only because a long description mentions a term such as microplastics once
+(for example state water-fund grants that list microplastics among emerging contaminants). Your decision on each
+one sets what goes public. GitHub issue #24 tracks the queue. The agent already refreshed the local tables on this PC.
 1. On this PC, in the repo folder, run:
    `py -3.14 -m streamlit run scripts/review_grant_relevance_app.py -- --grants data/interim/funding_national/usaspending.parquet --grants data/interim/funding_national/nih_reporter.parquet --grants data/interim/funding_national/nsf_awards.parquet`
 2. Choose the **National queue** view. One award per screen, search terms highlighted; click **Plastic-related ✓**,
-   **Not plastic-related ✗** or **Unsure (skip)** (unsure counts as not related). Each click saves at once.
-3. Tell the agent "H87 done". It then publishes the reviewed list on /funding and the United States scope.
+   **Not plastic-related ✗** or **Unsure (skip)** (unsure counts as not related). Each click saves at once; you can stop
+   and resume later.
+3. Tell the agent "H87 done" (or "H87 partly done"). It commits your decisions; the next weekly run publishes the approved awards.
 
 ### H86. Add the public-bucket R2 secrets to GitHub Actions (GLOBAL-CLOUD-REFRESH slice 3, 5 minutes)
 The cloud refresh can now build every region in GitHub Actions (first green run 2026-12-09, 1 h 48 m). To try a

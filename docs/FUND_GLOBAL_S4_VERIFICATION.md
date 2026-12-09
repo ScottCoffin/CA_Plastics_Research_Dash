@@ -90,3 +90,12 @@ National exports can carry forward prior published rows older than the selected 
 review and owner relevance decisions. The CLI accepts a funding-awards-v1 carry-forward file and defaults the
 window to the previous federal FY. The national workflow keeps scheduled runs incremental and offers an explicit
 15-FY backfill with higher request caps; its export carries prior rows and uses FY2013 as the backfill cutoff.
+
+## Live runs (2026-12-09)
+
+| Run | Mode | Wall time | Requests (USAspending / NIH / NSF) | Rows written | Exported | Held | Queue added |
+|---|---|---|---|---|---|---|---|
+| 48416067090 | incremental | 3 min | within 60 / 40 / 300 caps | 196 / 66 / 29 | 130 | 112 | 0 |
+| 48418382150 | backfill (FY2013-FY2027) | 19 min | 71 / 60 / 780 | 936 / 216 / 408 | 721 | 367 | 370 |
+
+Both runs finished every planned unit (`status: ok`). The backfill payload is 693,698 raw bytes (87,876 gzip); it carries 0 email-like strings, 0 PI names and 0 abstracts (lead scan of the committed file). The backfill run opened issue #24 ("Funding: national awards to review") with 483 pending rows. The issue text now names the same refresh window as the run (`--backfill` after a backfill), because the review app reads the local tables.

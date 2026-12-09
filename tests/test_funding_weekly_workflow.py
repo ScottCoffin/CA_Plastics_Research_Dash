@@ -102,3 +102,15 @@ def test_national_dispatch_exposes_incremental_and_backfill_modes() -> None:
     assert mode["default"] == "incremental"
     assert mode["options"] == ["incremental", "backfill"]
     assert workflow["jobs"]["national"]["timeout-minutes"] >= 60
+
+
+def test_review_issue_refresh_matches_the_run_window() -> None:
+    workflow = yaml.safe_load(WORKFLOW_PATH.read_text(encoding="utf-8"))
+    steps = {step["name"]: step for step in workflow["jobs"]["national"]["steps"]}
+    notify = steps["Notify owner about queued relevance reviews"]
+    mode = "${{ github.event.inputs.national_mode || 'incremental' }}"
+    assert notify["env"]["NATIONAL_MODE"] == mode
+    run = notify["run"]
+    assert 'refresh_flag="--backfill"; usa_cap=400; nih_cap=250; nsf_cap=1800' in run
+    assert 'refresh_flag="--incremental"; usa_cap=60; nih_cap=40; nsf_cap=300' in run
+    assert "ingest_nsf_awards.py $refresh_flag --scope national --max-requests $nsf_cap" in run

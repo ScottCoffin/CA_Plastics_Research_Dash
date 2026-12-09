@@ -210,19 +210,26 @@ jobs:
           GH_TOKEN: "${{ github.token }}"
           REPOSITORY: "${{ github.repository }}"
           RUN_URL: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          NATIONAL_MODE: "${{ github.event.inputs.national_mode || 'incremental' }}"
         run: |
           set -euo pipefail
           pending="$(python -c 'import csv; rows=list(csv.DictReader(open("curation/grant_relevance.csv", newline="", encoding="utf-8"))); print(sum(row.get("reason", "").startswith("national:") and row.get("owner_review", "").strip() in {"", "pending"} for row in rows))')"
+          # The review app reads the local tables, so the refresh must cover the same window as this run.
+          if [[ "$NATIONAL_MODE" == "backfill" ]]; then
+            refresh_flag="--backfill"; usa_cap=400; nih_cap=250; nsf_cap=1800; refresh_time="about 20 minutes"
+          else
+            refresh_flag="--incremental"; usa_cap=60; nih_cap=40; nsf_cap=300; refresh_time="about 2.5 minutes"
+          fi
           issue_title="Funding: national awards to review"
           body="$(cat <<EOF
           The national awards sweep added $queue_added new awards to the relevance review queue. There are $pending pending awards in the queue.
 
-          On your PC, pull main, refresh the local national tables (about 2.5 minutes, free public APIs), then run the review app from the repository root:
+          On your PC, pull main, refresh the local national tables ($refresh_time, free public APIs), then run the review app from the repository root:
 
           \`\`\`powershell
-          py -3.14 scripts/ingest_usaspending.py --incremental --scope national --max-requests 60
-          py -3.14 scripts/ingest_nih_reporter.py --incremental --scope national --max-requests 40
-          py -3.14 scripts/ingest_nsf_awards.py --incremental --scope national --max-requests 300
+          py -3.14 scripts/ingest_usaspending.py $refresh_flag --scope national --max-requests $usa_cap
+          py -3.14 scripts/ingest_nih_reporter.py $refresh_flag --scope national --max-requests $nih_cap
+          py -3.14 scripts/ingest_nsf_awards.py $refresh_flag --scope national --max-requests $nsf_cap
           \`\`\`
 
           \`\`\`powershell
