@@ -9,3 +9,22 @@
   .upd .federal-calls-list dl { grid-template-columns: 1fr; gap: 0; }
   .upd .federal-calls-list dd { margin-bottom: 8px; }
 }
+
+.upd .federal-awards-list .upd-work { padding-block: 20px; }
+.upd .federal-awards-list .upd-work h3 { margin: 0 0 10px; font-size: 20px; font-weight: 700; line-height: 1.3; }
+.upd .federal-awards-list .upd-work h3 a { color: var(--pv-ink); text-decoration: underline; text-underline-offset: 3px; }
+.upd .federal-awards-list dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; font-size: 14px; }
+.upd .federal-awards-list dt { color: var(--pv-ink-2); }
+.upd .federal-awards-list dd { margin: 0; color: var(--pv-ink); }
+.upd .federal-awards-amount { font-weight: 600; }
+.upd .federal-awards-basis { display: block; color: var(--pv-ink-2); font-size: 12px; font-weight: 400; }
+.upd .federal-awards-controls { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-block: 18px; }
+.upd .federal-awards-controls label { display: grid; gap: 4px; color: var(--pv-ink-2); font-size: 13px; }
+.upd .federal-awards-controls select { min-width: 190px; min-height: 40px; padding: 6px 10px; border: 1px solid var(--pv-ink-2); border-radius: 0; background: transparent; color: var(--pv-ink); font: inherit; }
+.upd .federal-awards-tag { display: inline-block; margin-bottom: 8px; padding: 2px 6px; border: 1px solid var(--pv-ink-2); color: var(--pv-ink-2); font-size: 12px; }
+.upd .federal-awards-controls select:focus-visible,
+.upd .federal-awards-list + .btn:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+@media (max-width: 480px) {
+  .upd .federal-awards-list dl { grid-template-columns: 1fr; gap: 0; }
+  .upd .federal-awards-list dd { margin-bottom: 8px; }
+}

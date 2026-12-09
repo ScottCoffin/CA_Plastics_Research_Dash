@@ -1,5 +1,5 @@
 ---
-title: Open federal funding calls on plastics · Plastiverse Live
+title: "Federal funding on plastics: open calls and awards · Plastiverse Live"
 sidebar: false
 header: false
 footer: false
@@ -50,11 +50,17 @@ head: |
 <div class="upd">
 <main id="main" tabindex="-1">
 <section class="upd-hero upd-wrap" aria-labelledby="funding-title">
-  <h1 id="funding-title">Open federal funding calls on plastics</h1>
+  <h1 id="funding-title">Federal funding on plastics: open calls and awards</h1>
   <p class="upd-lede">This list brings together open and forecast calls from <a href="https://www.grants.gov/" target="_blank" rel="noopener noreferrer">Grants.gov</a>, the <a href="https://www.epa.gov/research-grants/research-funding-opportunities" target="_blank" rel="noopener noreferrer">EPA research funding page</a>, and <a href="https://serdp-estcp.mil/workwithus/" target="_blank" rel="noopener noreferrer">SERDP-ESTCP</a>. It is refreshed weekly. The feed was generated <span id="federal-calls-date">when the data loads</span>. Calls are filtered for plastics relevance and may miss relevant opportunities.</p>
 </section>
-<section class="upd-wrap" aria-label="Federal funding calls">
+<section class="upd-wrap" aria-labelledby="federal-calls-heading">
+  <h2 id="federal-calls-heading">Open federal funding calls</h2>
   <div id="federal-calls" aria-live="polite"><p class="upd-status" role="status">Loading federal funding calls.</p></div>
+</section>
+<section class="upd-wrap" aria-labelledby="federal-awards-heading">
+  <h2 id="federal-awards-heading">Federal awards on plastics</h2>
+  <p class="upd-lede">Federal awards and contracts identified as plastics-related. The feed was generated <span id="federal-awards-date">when the data loads</span>.</p>
+  <div id="federal-awards"><p class="upd-status" role="status">Loading federal awards.</p></div>
 </section>
 </main>
 <footer class="foot" id="updates">
@@ -67,7 +73,11 @@ head: |
 
 ```js
 import {mountFederalCalls} from "./components/federal_calls.js";
+import {mountFederalAwards} from "./components/federal_awards.js";
 const federalCallsContainer = document.getElementById("federal-calls");
 const federalCallsPayload = await mountFederalCalls(federalCallsContainer);
 if (federalCallsPayload) document.getElementById("federal-calls-date").textContent = String(federalCallsPayload.generated_at || "date not available").slice(0, 10);
+const federalAwardsContainer = document.getElementById("federal-awards");
+const federalAwardsPayload = await mountFederalAwards(federalAwardsContainer);
+document.getElementById("federal-awards-date").textContent = federalAwardsPayload ? String(federalAwardsPayload.generated_at || "date not available").slice(0, 10) : "date not available";
 ```

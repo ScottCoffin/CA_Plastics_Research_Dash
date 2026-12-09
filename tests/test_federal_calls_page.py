@@ -27,7 +27,7 @@ def test_federal_funding_page_shell_and_metadata() -> None:
     )
     assert '<link rel="stylesheet" href="./components/explore.css">' in page
     assert '<style>@import url("./assets/region_shell.css");</style>' in page
-    assert '<h1 id="funding-title">Open federal funding calls on plastics</h1>' in page
+    assert '<h1 id="funding-title">Federal funding on plastics: open calls and awards</h1>' in page
     for source_url in (
         "https://www.grants.gov/",
         "https://www.epa.gov/research-grants/research-funding-opportunities",
