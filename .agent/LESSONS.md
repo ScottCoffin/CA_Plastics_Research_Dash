@@ -507,3 +507,8 @@ Sign-up answers the same for everyone. Before suspecting the Worker, check in D1
 - whether a token was issued and claimed.
 
 Non-pilot addresses are dropped with no row. Browser autofill can submit a different address than the owner thinks.
+
+## 2026-12-09: A registry or `[scope]` page change has two hidden followers
+- `build_region_profiles.py` copies `framework/src/components/region_registry.js` to `site/assets/region-data/region_registry.js`. Any change to the generated registry (counts, a new field) needs `py -3.14 scripts/build_region_profiles.py`; `tests/test_region_profiles.py` fails in CI otherwise.
+- `scripts/check_at5.py` keeps its own allowlist of `framework/src/[scope]/*.md` routes (`SCOPE_ROUTES`). A new `[scope]` page fails the deploy's Framework step until it is listed.
+- Run the full gate in a clean worktree even for a "small" registry or route slice: both slipped past focused tests on 2026-12-09.

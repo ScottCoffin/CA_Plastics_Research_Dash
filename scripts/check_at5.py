@@ -53,8 +53,16 @@ EXTERNAL_HOSTS = (
 REGIONS = tuple(region.slug for region in atlas_regions())
 # Region pages sharing components/region_page.js (REG-1); not in the nav groups.
 REGION_PAGES = tuple(f"{slug}/index" for slug in templated_slugs())
+# EM-SCOPE-4 module templates; a scope builds one only when its registry row lists it.
+SCOPE_MODULE_ROUTES = ("monitoring", "funding", "policy", "resources")
 SCOPE_ROUTES = frozenset(
-    {"index", *(route for _, route in region_routes()), "institution", "topics"}
+    {
+        "index",
+        *(route for _, route in region_routes()),
+        "institution",
+        "topics",
+        *SCOPE_MODULE_ROUTES,
+    }
 )
 # Data helpers in framework/src/components/atlas.js -> folder under site/data/ ("" is site/data/).
 # loadJson(path) defaults to the California folder; its {url: helper} option picks another one.

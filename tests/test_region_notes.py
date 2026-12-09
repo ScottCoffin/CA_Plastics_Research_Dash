@@ -30,7 +30,16 @@ def test_region_note_runtime_and_template_mounts() -> None:
 
     for template in TEMPLATES.glob("*.md"):
         # EM-SCOPE-3: About and Glossary became short pages that point at the global ones.
-        if template.name in {"routes.json", "about.md", "glossary.md"}:
+        # EM-SCOPE-4 module pages carry their own caveat instead of a data-view note.
+        if template.name in {
+            "routes.json",
+            "about.md",
+            "glossary.md",
+            "monitoring.md",
+            "funding.md",
+            "policy.md",
+            "resources.md",
+        }:
             continue
         source = template.read_text(encoding="utf-8")
         assert 'from "../components/region_notes.js"' in source, template.name
