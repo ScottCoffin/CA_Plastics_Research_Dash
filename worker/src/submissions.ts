@@ -3,6 +3,7 @@ import type { Env } from "./env";
 import { REGIONS, type Region, isRegion } from "./eligibility";
 import { qaStatements } from "./group_qa";
 import { json } from "./http";
+import { memberAccess } from "./region_membership";
 import { accountWithinLimit, err, plainText, readBody } from "./moderation";
 import {
   type PayloadResult,
@@ -102,15 +103,6 @@ export function validatePayload(spec: KindSpec, payload: unknown): { ok: true; j
   return { ok: true, json: stored };
 }
 
-/** Active membership of the region (ambassador_regions, status active). */
-async function isActiveMember(db: D1Database, ambassadorId: string, region: Region): Promise<boolean> {
-  const row = await db
-    .prepare("SELECT 1 AS ok FROM ambassador_regions WHERE ambassador_id = ?1 AND region = ?2 AND status = 'active'")
-    .bind(ambassadorId, region)
-    .first();
-  return row !== null;
-}
-
 interface ConsensusRow {
   case_id: string;
   answer: string;
@@ -144,6 +136,8 @@ async function consensusRows(
   const statement = db.prepare(
     "SELECT ca.region, ca.case_id, ca.answer, ca.correct_value, COUNT(*) AS n " +
       "FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
+      "JOIN ambassador_regions ar ON ar.ambassador_id = ca.ambassador_id AND ar.region = ca.region " +
+      "AND ar.status = 'active' AND ar.joined_at <= ca.answered_at " +
       `WHERE ca.answer <> 'unsure' AND a.status = 'active'${regionClause} ` +
       "GROUP BY ca.region, ca.case_id, ca.answer, ca.correct_value HAVING COUNT(*) >= 2",
   );
@@ -186,7 +180,11 @@ export async function handleCaseAnswer(request: Request, env: Env, ctx: Ctx): Pr
   } else if (body.correct_value !== undefined && body.correct_value !== null) {
     return err("correct_value_not_allowed", 400);
   }
-  if (!(await isActiveMember(env.DB, a.id, region))) return err("not_region_member", 403);
+  const access = await memberAccess(env.DB, a.id, region);
+  if (!access) {
+    await audit(env.DB, ctx.now, "region.access_denied", a.id, { action: "case.answer", region });
+    return err("not_region_member", 403);
+  }
   if (!(await accountWithinLimit(env.DB, "answer", a.id, ANSWER_LIMIT.limit, ANSWER_LIMIT.windowMs, ctx.now))) {
     return err("rate_limited", 429);
   }
@@ -198,7 +196,8 @@ export async function handleCaseAnswer(request: Request, env: Env, ctx: Ctx): Pr
   )
     .bind(a.id, region, caseId, answer, correctValue, ctx.now)
     .run();
-  await audit(env.DB, ctx.now, "case.answer", a.id, { region, answer });
+  await audit(env.DB, ctx.now, "case.answer", a.id, access.access === "derived"
+    ? { region, derived_from: access.derivedFrom } : { region, answer });
 
   // The caller sees the consensus for this case only once it exists (single answers stay private).
   const consensus = (await consensusByCase(env.DB, region)).get(caseId) ?? null;
@@ -211,7 +210,10 @@ export async function handleCaseAnswers(request: Request, env: Env, ctx: Ctx): P
   if (!a) return err("not_signed_in", 401);
   const regionParam = new URL(request.url).searchParams.get("region");
   if (!isRegion(regionParam)) return err("invalid_region", 400, { regions: REGIONS });
-  if (!(await isActiveMember(env.DB, a.id, regionParam))) return err("not_region_member", 403);
+  if (!(await memberAccess(env.DB, a.id, regionParam))) {
+    await audit(env.DB, ctx.now, "region.access_denied", a.id, { action: "case.answers", region: regionParam });
+    return err("not_region_member", 403);
+  }
   const own = await env.DB.prepare(
     "SELECT case_id, answer, correct_value, answered_at FROM case_answers WHERE ambassador_id = ?1 AND region = ?2 ORDER BY case_id LIMIT ?3",
   )
@@ -245,7 +247,11 @@ export async function handleSubmit(request: Request, env: Env, ctx: Ctx): Promis
   if (body.stream !== kind.stream) return err("stream_kind_mismatch", 400);
   const checked = validatePayload(kind, body.payload);
   if (!checked.ok) return err("invalid_payload", 400, { field: checked.field });
-  if (!(await isActiveMember(env.DB, a.id, region))) return err("not_region_member", 403);
+  const access = await memberAccess(env.DB, a.id, region);
+  if (!access) {
+    await audit(env.DB, ctx.now, "region.access_denied", a.id, { action: "submission.create", region });
+    return err("not_region_member", 403);
+  }
   if (!(await accountWithinLimit(env.DB, "submit", a.id, SUBMIT_LIMIT.limit, SUBMIT_LIMIT.windowMs, ctx.now))) {
     return err("rate_limited", 429);
   }
@@ -284,11 +290,13 @@ export async function handleSubmit(request: Request, env: Env, ctx: Ctx): Promis
     ).bind(a.id, groupId);
     // CG-7b: sample and review selection for a usable primary, the pair record for a usable second tag.
     const [inserted, , existing] = await env.DB.batch<{ id: number; status: string; second_tag_for: number | null }>(
-      [conditional, clearHold, receipt, ...qaStatements(env.DB, a.id, groupId, ctx.now)],
+      [conditional, clearHold, receipt, ...(access.access === "direct" ? qaStatements(env.DB, a.id, groupId, ctx.now) : [])],
     );
     const saved = inserted.results[0] ?? existing.results[0];
     if (!saved) return err("tag_save_failed", 500);
-    if (inserted.results[0]) await audit(env.DB, ctx.now, "submission.create", a.id, { region, stream: kind.stream, kind: body.kind });
+    if (inserted.results[0]) await audit(env.DB, ctx.now, "submission.create", a.id, access.access === "derived"
+      ? { region, stream: kind.stream, kind: body.kind, derived_from: access.derivedFrom }
+      : { region, stream: kind.stream, kind: body.kind });
     return json({ ok: true, id: saved.id, status: saved.status, ...(saved.second_tag_for !== null ? { second_tag: true } : {}) }, 201);
   }
 
@@ -296,7 +304,9 @@ export async function handleSubmit(request: Request, env: Env, ctx: Ctx): Promis
     "INSERT INTO submissions (ambassador_id, region, stream, kind, payload, status, created_at) " +
       "VALUES (?1, ?2, ?3, ?4, ?5, 'pending', ?6) RETURNING id",
   ).bind(a.id, region, kind.stream, body.kind, checked.json, ctx.now).first<{ id: number }>();
-  await audit(env.DB, ctx.now, "submission.create", a.id, { region, stream: kind.stream, kind: body.kind });
+  await audit(env.DB, ctx.now, "submission.create", a.id, access.access === "derived"
+    ? { region, stream: kind.stream, kind: body.kind, derived_from: access.derivedFrom }
+    : { region, stream: kind.stream, kind: body.kind });
   return json({ ok: true, id: row?.id ?? null, status: "pending" }, 201);
 }
 

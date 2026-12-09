@@ -1,7 +1,8 @@
-import { currentAmbassador, type Ctx } from "./auth";
+import { audit, currentAmbassador, type Ctx } from "./auth";
 import type { Env } from "./env";
 import { REGIONS, type Region, isRegion } from "./eligibility";
 import { HELD_SAMPLES_SQL, claimSamples, refreshSampleHold } from "./group_qa";
+import { memberAccess } from "./region_membership";
 import { json } from "./http";
 import { err, plainText } from "./moderation";
 import type { Fetch } from "./outbound";
@@ -48,7 +49,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
  * A region's roster country. A subnational ambassador works on the country's groups (see TODO AMB-PARENT-REGION).
  * A region with no entry gets no groups.
  */
-export const REGION_COUNTRY: Partial<Record<Region, string>> = { california: "US", norway: "NO", belgium: "BE" };
+export const REGION_COUNTRY: Partial<Record<Region, string>> = { california: "US", "united-states": "US", norway: "NO", belgium: "BE" };
 
 /** Result of a payload check: the stored JSON, or the first failing field. */
 export type PayloadResult = { ok: true; json: string } | { ok: false; field: string };
@@ -136,15 +137,6 @@ export async function loadRoster(env: Env, fetchImpl: Fetch): Promise<RosterGrou
 // ---------------------------------------------------------------------------------------------------------------
 // Leases
 
-/** Active membership of the region (ambassador_regions, status active). Same rule as submissions.ts. */
-async function isActiveMember(db: D1Database, ambassadorId: string, region: Region): Promise<boolean> {
-  const row = await db
-    .prepare("SELECT 1 AS ok FROM ambassador_regions WHERE ambassador_id = ?1 AND region = ?2 AND status = 'active'")
-    .bind(ambassadorId, region)
-    .first();
-  return row !== null;
-}
-
 /** The caller's active holds: ordinary leases on untagged groups, plus sampled groups held for a blind second tag. */
 async function activeLeases(db: D1Database, ambassadorId: string, region: Region, now: number): Promise<LeaseRow[]> {
   const rows = await db
@@ -190,8 +182,8 @@ const UPSERT_LEASE =
   "INSERT INTO group_leases (group_id, ambassador_id, region, leased_at, expires_at, renewals) " +
   "SELECT ?1, ?2, ?3, ?4, ?5, 0 WHERE NOT EXISTS (SELECT 1 FROM submissions s WHERE s.kind='group_tag' " +
   "AND json_extract(s.payload,'$.group_id')=?1) AND (SELECT COUNT(*) FROM group_leases l WHERE l.ambassador_id=?2 " +
-  "AND l.region=?3 AND MIN(l.expires_at,l.leased_at + ?6) > ?4) + (SELECT COUNT(*) FROM group_tag_samples t " +
-  "WHERE t.assigned_to=?2 AND t.region=?3 AND t.hold_until > ?4) < ?7 " +
+  "AND MIN(l.expires_at,l.leased_at + ?6) > ?4) + (SELECT COUNT(*) FROM group_tag_samples t " +
+  "WHERE t.assigned_to=?2 AND t.hold_until > ?4) < ?7 " +
   "ON CONFLICT (group_id) DO UPDATE SET ambassador_id = excluded.ambassador_id, region = excluded.region, " +
   "leased_at = excluded.leased_at, expires_at = excluded.expires_at, renewals = 0 " +
   "WHERE MIN(group_leases.expires_at, group_leases.leased_at + ?6) <= ?4";
@@ -221,31 +213,45 @@ export async function handleGroupBatch(request: Request, env: Env, ctx: Ctx): Pr
   const params = new URL(request.url).searchParams;
   const param = params.get("region");
   if (!isRegion(param)) return err("invalid_region", 400, { regions: REGIONS });
-  if (!(await isActiveMember(env.DB, a.id, param))) return err("not_region_member", 403);
+  const access = await memberAccess(env.DB, a.id, param);
+  if (!access) {
+    await audit(env.DB, ctx.now, "region.access_denied", a.id, { action: "groups.batch", region: param });
+    return err("not_region_member", 403);
+  }
   const groupId = params.get("group_id");
   if (groupId !== null) {
     if (!GROUP_ID_RE.test(groupId)) return err("invalid_group_id", 400);
-    await env.DB.batch([
+    const roster = await loadRoster(env, ctx.fetch);
+    if (roster === null) return err("upstream_unavailable", 502);
+    if (!roster.some((g) => g.group_id === groupId && g.country === REGION_COUNTRY[param])) {
+      return err("group_not_in_region", 403);
+    }
+    const refreshed = await env.DB.batch([
       env.DB.prepare("UPDATE group_leases SET leased_at = ?1, expires_at = ?2 WHERE group_id = ?3 AND ambassador_id = ?4 AND region = ?5 AND MIN(expires_at, leased_at + ?6) > ?1 AND NOT EXISTS (SELECT 1 FROM submissions s WHERE s.kind='group_tag' AND json_extract(s.payload,'$.group_id')=?3)")
         .bind(ctx.now, ctx.now + LEASE_MS, groupId, a.id, param, LEASE_MS),
       refreshSampleHold(env.DB, a.id, param, groupId, ctx.now, LEASE_MS),
     ]);
+    if (access.access === "derived" && refreshed.some((r) => r.meta.changes > 0)) {
+      await audit(env.DB, ctx.now, "groups.lease_refresh", a.id, { region: param, derived_from: access.derivedFrom });
+    }
     return json({ ok: true });
   }
   const roster = await loadRoster(env, ctx.fetch);
   if (roster === null) return err("upstream_unavailable", 502);
 
   const country = REGION_COUNTRY[param];
-  if (country !== undefined && (await activeLeases(env.DB, a.id, param, ctx.now)).length === 0) {
+  const initialLeases = await activeLeases(env.DB, a.id, param, ctx.now);
+  if (country !== undefined && initialLeases.length === 0) {
     // Sampled groups first (blind second tags by a different ambassador), then untagged groups up to the cap.
-    await claimSamples(env.DB, a.id, param, ctx.now, LEASE_MS);
+    if (access.access === "direct") await claimSamples(env.DB, a.id, param, ctx.now, LEASE_MS);
     await claimBatch(env.DB, a.id, param, roster, country, ctx.now);
   }
-  const byId = new Map((await activeLeases(env.DB, a.id, param, ctx.now)).map((l) => [l.group_id, l]));
+  const finalLeases = await activeLeases(env.DB, a.id, param, ctx.now);
+  const byId = new Map(finalLeases.map((l) => [l.group_id, l]));
   const leases = [];
   for (const g of roster) {
     const lease = byId.get(g.group_id);
-    if (lease) {
+    if (lease && g.country === country) {
       leases.push({
         group_id: g.group_id,
         name: g.name,
@@ -255,6 +261,9 @@ export async function handleGroupBatch(request: Request, env: Env, ctx: Ctx): Pr
     }
   }
   const remaining = country === undefined ? 0 : (await unclaimedGroups(env.DB, roster, country, ctx.now)).length;
+  if (access.access === "derived" && finalLeases.length > initialLeases.length) {
+    await audit(env.DB, ctx.now, "groups.lease_claim", a.id, { region: param, derived_from: access.derivedFrom });
+  }
   return json({ ok: true, region: param, leases, remaining_in_region: remaining });
 }
 

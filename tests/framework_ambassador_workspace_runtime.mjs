@@ -3,6 +3,9 @@
 import assert from "node:assert/strict";
 import {
   activeRegions,
+  derivedFrom,
+  regionName,
+  selectedRegion,
   regionMapHTML,
   regionPlace,
   admittingTerms,
@@ -258,7 +261,7 @@ check("stream B choice text names the choice and the review state", () => {
   assert.equal(choiceText(undefined), "");
 });
 
-check("active regions only, in order", () => {
+check("active regions without effective-region data retain the existing list", () => {
   const ambassador = {
     regions: [
       {region: "norway", status: "active"},
@@ -268,6 +271,43 @@ check("active regions only, in order", () => {
   };
   assert.deepEqual(activeRegions(ambassador), ["norway", "california"]);
   assert.deepEqual(activeRegions({}), []);
+});
+
+check("California members see the derived US workspace after their direct region", () => {
+  const ambassador = {
+    regions: [{region: "california", status: "active"}],
+    effective_regions: [
+      {region: "california", access: "direct", derived_from: null},
+      {region: "united-states", access: "derived", derived_from: "california"},
+    ],
+  };
+  assert.deepEqual(activeRegions(ambassador), ["california", "united-states"]);
+  assert.equal(selectedRegion(ambassador), "california");
+  assert.equal(derivedFrom(ambassador, "united-states"), "california");
+  assert.equal(regionName(ambassador, "united-states"), "United States (through California)");
+  assert.equal(regionName(ambassador, "california"), "California");
+});
+
+check("a region present as both direct and derived appears once with direct access", () => {
+  const ambassador = {
+    regions: [{region: "united-states", status: "active"}, {region: "california", status: "active"}],
+    effective_regions: [
+      {region: "united-states", access: "derived", derived_from: "california"},
+      {region: "california", access: "direct", derived_from: null},
+    ],
+  };
+  assert.deepEqual(activeRegions(ambassador), ["united-states", "california"]);
+  assert.equal(derivedFrom(ambassador, "united-states"), null);
+  assert.equal(regionName(ambassador, "united-states"), "United States");
+});
+
+check("a deep link can select an available derived region", () => {
+  const ambassador = {
+    regions: [{region: "california", status: "active"}],
+    effective_regions: [{region: "united-states", access: "derived", derived_from: "california"}],
+  };
+  assert.equal(selectedRegion(ambassador, "united-states"), "united-states");
+  assert.equal(selectedRegion(ambassador, "norway"), "california");
 });
 
 check("error text: workspace codes first, then the shared sign-up map, then the generic line", () => {

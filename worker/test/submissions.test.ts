@@ -40,6 +40,39 @@ function submission(extra: Record<string, unknown> = {}): Record<string, unknown
 }
 
 describe("case answers and consensus", () => {
+  it("derived California member may answer US cases but never counts in US quorum", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    const direct = await seedAmbassador({ region: "united-states" });
+    const post = (cookie: string, value: string) => req("POST", "/cases/answer", { region: "united-states", case_id: CASE, answer: value }, cookie);
+    expect((await post(ca.cookie, "agree")).status).toBe(200);
+    const response = await post(direct.cookie, "agree");
+    expect(((await response.json()) as { consensus: unknown }).consensus).toBeNull();
+    const direct2 = await seedAmbassador({ region: "united-states" });
+    const quorum = await post(direct2.cookie, "agree");
+    expect(((await quorum.json()) as { consensus: unknown }).consensus).toEqual({ answer: "agree", correct_value: null });
+    const audit = await env.DB.prepare("SELECT detail FROM audit_log WHERE action = 'case.answer' AND subject = ?1")
+      .bind(ca.id).first<{ detail: string }>();
+    expect(JSON.parse(audit?.detail ?? "{}")).toEqual({ region: "united-states", derived_from: "california" });
+  });
+
+  it("parent case answers are private to their submitting ambassador", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    const b = await seedAmbassador({ region: "california" });
+    await req("POST", "/cases/answer", { region: "united-states", case_id: CASE, answer: "disagree", correct_value: "Private" }, a.cookie);
+    const own = (await (await req("GET", "/cases/answers?region=united-states", undefined, a.cookie)).json()) as { answers: unknown[] };
+    const other = (await (await req("GET", "/cases/answers?region=united-states", undefined, b.cookie)).json()) as { answers: unknown[] };
+    expect(own.answers).toHaveLength(1);
+    expect(other.answers).toEqual([]);
+  });
+
+  it("parent and child answers share the account limit bucket", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    expect((await req("POST", "/cases/answer", { region: "california", case_id: CASE, answer: "agree" }, ca.cookie)).status).toBe(200);
+    expect((await req("POST", "/cases/answer", { region: "united-states", case_id: CASE, answer: "agree" }, ca.cookie)).status).toBe(200);
+    const rows = await env.DB.prepare("SELECT count FROM rate_limits WHERE bucket LIKE ?1")
+      .bind(`account:answer:${ca.id}:%`).all<{ count: number }>();
+    expect(rows.results).toEqual([{ count: 2 }]);
+  });
   it("one answer is not consensus; the caller sees only their own answer", async () => {
     const [a, b] = await members(2);
     const res = await answer(a.cookie, CASE, "disagree", "Oslo");
@@ -129,6 +162,33 @@ describe("case answers and consensus", () => {
 });
 
 describe("submissions", () => {
+  it("derived parent member may submit US confirmation and knowledge items", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    const confirm = await req("POST", "/submissions", submission({ region: "united-states", stream: "confirm", kind: "confirm", payload: { item_id: "united-states:page:1" } }), ca.cookie);
+    const knowledge = await req("POST", "/submissions", submission({ region: "united-states" }), ca.cookie);
+    expect([confirm.status, knowledge.status]).toEqual([201, 201]);
+    const rows = await env.DB.prepare("SELECT region, status FROM submissions WHERE ambassador_id = ?1 ORDER BY id")
+      .bind(ca.id).all<{ region: string; status: string }>();
+    expect(rows.results).toEqual([{ region: "united-states", status: "pending" }, { region: "united-states", status: "pending" }]);
+    const audit = await env.DB.prepare("SELECT detail FROM audit_log WHERE action = 'submission.create' AND subject = ?1 ORDER BY id")
+      .bind(ca.id).all<{ detail: string }>();
+    expect(audit.results).toHaveLength(2);
+    expect(JSON.parse(audit.results[0].detail)).toMatchObject({ region: "united-states", derived_from: "california" });
+  });
+
+  it("parent submissions remain subject to the account rate limit", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    for (let i = 0; i < 15; i++) expect((await req("POST", "/submissions", submission({ region: "california" }), ca.cookie)).status).toBe(201);
+    for (let i = 0; i < 15; i++) expect((await req("POST", "/submissions", submission({ region: "united-states" }), ca.cookie)).status).toBe(201);
+    expect((await req("POST", "/submissions", submission({ region: "united-states" }), ca.cookie)).status).toBe(429);
+  });
+
+  it("non-child member cannot answer or submit to US", async () => {
+    const other = await seedAmbassador({ region: "norway" });
+    expect((await req("POST", "/cases/answer", { region: "united-states", case_id: CASE, answer: "agree" }, other.cookie)).status).toBe(403);
+    expect((await req("GET", "/cases/answers?region=united-states", undefined, other.cookie)).status).toBe(403);
+    expect((await req("POST", "/submissions", submission({ region: "united-states" }), other.cookie)).status).toBe(403);
+  });
   it("accepts a valid knowledge submission as pending and lists it for the submitter", async () => {
     const [a] = await members(1);
     const res = await req("POST", "/submissions", submission(), a.cookie);
@@ -254,9 +314,10 @@ describe("export feed", () => {
         seedAmbassador({ region: "california" }), seedAmbassador({ region: "california" }),
         seedAmbassador({ region: "norway" }), seedAmbassador({ region: "norway" }),
       ]);
+      const base = Date.now() + 1000;
       const data = [
-        [ca1.id, "california", CASE, "agree", null, 101], [ca2.id, "california", CASE, "agree", null, 102],
-        [no1.id, "norway", OTHER_CASE, "disagree", "different", 201], [no2.id, "norway", OTHER_CASE, "disagree", "different", 202],
+        [ca1.id, "california", CASE, "agree", null, base + 101], [ca2.id, "california", CASE, "agree", null, base + 102],
+        [no1.id, "norway", OTHER_CASE, "disagree", "different", base + 201], [no2.id, "norway", OTHER_CASE, "disagree", "different", base + 202],
       ];
       for (const [id, region, caseId, value, correct, at] of data) {
         await env.DB.prepare(

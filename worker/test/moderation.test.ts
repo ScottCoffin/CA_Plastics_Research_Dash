@@ -38,6 +38,13 @@ async function insertProposal(ambassadorId: string): Promise<number> {
 }
 
 describe("moderator roles", () => {
+  it("derived parent member cannot review or moderate", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    const other = await seedAmbassador({ region: "united-states" });
+    const id = await insertSubmission(other.id, "united-states");
+    expect((await req("GET", "/moderation/queue?region=united-states", undefined, ca.cookie)).status).toBe(403);
+    expect((await req("POST", "/moderation/decide", { type: "submission", id, decision: "approve" }, ca.cookie)).status).toBe(403);
+  });
   it("refuses an ordinary ambassador on every moderation route", async () => {
     const amb = await seedAmbassador({ region: "norway", email: "amb@niva.no" });
     const other = await seedAmbassador({ region: "norway", email: "other@niva.no" });
@@ -156,6 +163,15 @@ describe("decisions", () => {
 });
 
 describe("leads", () => {
+  it("derived parent membership cannot promote a lead or satisfy direct-member checks", async () => {
+    const owner = await seedAmbassador({ orcid: OWNER_ORCID });
+    const ca = await seedAmbassador({ region: "california" });
+    expect((await req("POST", "/moderation/leads", { ambassador_id: ca.id, region: "united-states" }, ca.cookie)).status).toBe(403);
+    const response = await req("POST", "/moderation/leads", { ambassador_id: ca.id, region: "united-states" }, owner.cookie);
+    expect(response.status).toBe(409);
+    expect(await env.DB.prepare("SELECT 1 AS ok FROM region_leads WHERE ambassador_id = ?1 AND region = 'united-states'")
+      .bind(ca.id).first()).toBeNull();
+  });
   it("lets the owner promote an active region member to lead, and audits it", async () => {
     const owner = await seedAmbassador({ orcid: OWNER_ORCID });
     const member = await seedAmbassador({ region: "belgium", email: "m@ugent.be" });

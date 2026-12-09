@@ -49,20 +49,27 @@ function primary(x: string): string {
   return `${x}.kind = 'group_tag' AND json_extract(${x}.payload, '$.second_tag_for') IS NULL`;
 }
 
+/** A tag qualifies for QA only when its author already had active direct membership in that region. */
+function directAtTag(x: string): string {
+  return `EXISTS (SELECT 1 FROM ambassador_regions ar WHERE ar.ambassador_id = ${x}.ambassador_id ` +
+    `AND ar.region = ${x}.region AND ar.status = 'active' AND ar.joined_at <= ${x}.created_at)`;
+}
+
 /** The caller's own tag of the group (?1 ambassador, ?2 group) when it is a usable primary. */
 const OWN_PRIMARY =
   "own AS (SELECT s.id, s.region FROM submissions s WHERE s.kind = 'group_tag' AND s.ambassador_id = ?1 " +
-  `AND json_extract(s.payload, '$.group_id') = ?2 AND json_extract(s.payload, '$.second_tag_for') IS NULL AND ${usable("s")})`;
+  `AND json_extract(s.payload, '$.group_id') = ?2 AND json_extract(s.payload, '$.second_tag_for') IS NULL ` +
+  `AND ${usable("s")} AND ${directAtTag("s")})`;
 
 /** Ordinal of that primary among the region's usable primaries (ids are monotonic, so the ordinal is stable). */
 const REGION_ORDINAL =
   `WITH ${OWN_PRIMARY}, ord AS (SELECT own.id, own.region, (SELECT COUNT(*) FROM submissions c WHERE ${primary("c")} ` +
-  `AND c.region = own.region AND c.id <= own.id AND ${usable("c")}) AS n FROM own) `;
+  `AND c.region = own.region AND c.id <= own.id AND ${usable("c")} AND ${directAtTag("c")}) AS n FROM own) `;
 
 /** Ordinal of that primary among the ambassador's own usable primaries, in every region. */
 const AMBASSADOR_ORDINAL =
   `WITH ${OWN_PRIMARY}, ord AS (SELECT own.id, (SELECT COUNT(*) FROM submissions c WHERE ${primary("c")} ` +
-  `AND c.ambassador_id = ?1 AND c.id <= own.id AND ${usable("c")}) AS n FROM own) `;
+  `AND c.ambassador_id = ?1 AND c.id <= own.id AND ${usable("c")} AND ${directAtTag("c")}) AS n FROM own) `;
 
 /** A uniform integer in [0, n). */
 function randomBelow(n: number): number {
@@ -101,11 +108,13 @@ export function qaStatements(db: D1Database, ambassadorId: string, groupId: stri
     db.prepare(
       "WITH mine AS (SELECT s.id, json_extract(s.payload, '$.second_tag_for') AS primary_id FROM submissions s " +
         "WHERE s.kind = 'group_tag' AND s.ambassador_id = ?1 AND json_extract(s.payload, '$.group_id') = ?2 " +
-        `AND json_extract(s.payload, '$.second_tag_for') IS NOT NULL AND ${usable("s")}) ` +
+        `AND json_extract(s.payload, '$.second_tag_for') IS NOT NULL AND ${usable("s")} AND ${directAtTag("s")}) ` +
         "INSERT OR IGNORE INTO group_tag_pairs (primary_id, second_id, basis, paired_at) " +
         "SELECT mine.primary_id, mine.id, CASE WHEN EXISTS (SELECT 1 FROM group_tag_samples t " +
         "WHERE t.primary_id = mine.primary_id AND t.assigned_to = ?1) THEN 'sample' ELSE 'overlap' END, ?3 " +
-        `FROM mine JOIN submissions p ON p.id = mine.primary_id WHERE ${usable("p")}`,
+        `FROM mine JOIN submissions p ON p.id = mine.primary_id ` +
+        "JOIN ambassador_regions ar ON ar.ambassador_id = p.ambassador_id AND ar.region = p.region " +
+        `AND ar.status = 'active' AND ar.joined_at <= p.created_at WHERE ${usable("p")}`,
     ).bind(ambassadorId, groupId, now),
     // The caller's hold ends with any tag; a completed sample also releases another ambassador's hold.
     db.prepare(
@@ -139,10 +148,13 @@ export async function claimSamples(db: D1Database, ambassadorId: string, region:
   const res = await db.prepare(
     "UPDATE group_tag_samples SET assigned_to = ?1, hold_until = ?4 WHERE primary_id IN (" +
       "SELECT t.primary_id FROM group_tag_samples t JOIN submissions p ON p.id = t.primary_id " +
-      "WHERE t.region = ?2 AND p.ambassador_id <> ?1 AND p.status <> 'rejected' " +
+      `WHERE t.region = ?2 AND p.ambassador_id <> ?1 AND p.status <> 'rejected' AND ${directAtTag("p")} ` +
       `AND (t.assigned_to IS NULL OR t.hold_until IS NULL OR t.hold_until <= ?3) AND ${SAMPLE_OPEN_FOR_CALLER} ` +
-      "ORDER BY t.primary_id LIMIT ?5) AND (assigned_to IS NULL OR hold_until IS NULL OR hold_until <= ?3)",
-  ).bind(ambassadorId, region, now, now + holdMs, SAMPLE_BATCH_MAX).run();
+      "ORDER BY t.primary_id LIMIT MIN(?5, MAX(0, ?6 - (SELECT COUNT(*) FROM group_leases l " +
+      "WHERE l.ambassador_id = ?1 AND MIN(l.expires_at, l.leased_at + ?7) > ?3) - " +
+      "(SELECT COUNT(*) FROM group_tag_samples h WHERE h.assigned_to = ?1 AND h.hold_until > ?3)))) " +
+      "AND (assigned_to IS NULL OR hold_until IS NULL OR hold_until <= ?3)",
+  ).bind(ambassadorId, region, now, now + holdMs, SAMPLE_BATCH_MAX, 25, holdMs).run();
   return res.meta.changes;
 }
 

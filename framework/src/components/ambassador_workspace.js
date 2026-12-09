@@ -75,7 +75,29 @@ export function cleanText(value, max) {
 
 /** Active regions (slugs) of the signed-in ambassador, in the order the Worker returns them. */
 export function activeRegions(ambassador) {
-  return (ambassador?.regions || []).filter((r) => r.status === "active").map((r) => r.region);
+  const direct = (ambassador?.regions || []).filter((r) => r.status === "active").map((r) => r.region);
+  const listed = new Set(direct);
+  const derived = [];
+  for (const row of ambassador?.effective_regions || []) {
+    if (row.access !== "derived" || typeof row.region !== "string" || listed.has(row.region)) continue;
+    listed.add(row.region);
+    derived.push(row.region);
+  }
+  return [...direct, ...derived];
+}
+
+/** Child region that grants the derived workspace, or null for a direct or unavailable region. */
+export function derivedFrom(ambassador, slug) {
+  const direct = (ambassador?.regions || []).some((r) => r.status === "active" && r.region === slug);
+  if (direct) return null;
+  const entry = (ambassador?.effective_regions || []).find((r) => r.region === slug && r.access === "derived");
+  return typeof entry?.derived_from === "string" ? entry.derived_from : null;
+}
+
+/** A deep link may select any region in the active direct/effective list; otherwise default to its first item. */
+export function selectedRegion(ambassador, requested) {
+  const regions = activeRegions(ambassador);
+  return requested && regions.includes(requested) ? requested : regions[0] || "";
 }
 
 /** "about N minutes" for a number of minutes; "nothing left" for zero. */
@@ -261,7 +283,11 @@ export function choiceText(row) {
 
 // ---- DOM ----------------------------------------------------------------------------------------------------
 const esc = (value) => escapeHtml(value);
-const regionName = (slug) => REGION_NAMES[slug] || slug;
+const baseRegionName = (slug) => REGION_NAMES[slug] || slug;
+export function regionName(ambassador, slug) {
+  const child = derivedFrom(ambassador, slug);
+  return child ? `${baseRegionName(slug)} (through ${baseRegionName(child)})` : baseRegionName(slug);
+}
 // A check mark shown inside the button the person chose (colour is never the only cue).
 const CHECK = '<svg class="ws-check" width="12" height="10" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5l3.2 3.2L11 1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
 const chosenMark = (on) => (on ? CHECK : "");
@@ -335,7 +361,7 @@ export function mountWorkspace(root, ambassador, {focus = true, announce = null}
     pendingCase: deep.caseId,
     name: ambassador.display_name || "",
     regions,
-    region: deep.region && regions.includes(deep.region) ? deep.region : regions[0] || "",
+    region: selectedRegion(ambassador, deep.region),
     screen: deep.screen || "home",
     loading: regions.length > 0,
     loadError: "",
@@ -399,21 +425,21 @@ function mountModule(main) {
   if (state.screen === "D") return mountGroups(host, {
     ...ctx,
     region: state.region,
-    regionName: regionName(state.region),
+    regionName: regionName(state.ambassador, state.region),
     submissions: state.submissions,
     onSubmitted: (row) => state.submissions.unshift(row),
   });
   if (state.screen === "E") return mountGroupSuggest(host, {
     ...ctx,
     region: state.region,
-    regionName: regionName(state.region),
+    regionName: regionName(state.ambassador, state.region),
     submissions: state.submissions,
     onSubmitted: (row) => state.submissions.unshift(row),
   });
   return mountKnowledge(host, {
     ...ctx,
     region: state.region,
-    regionName: regionName(state.region),
+    regionName: regionName(state.ambassador, state.region),
     submissions: state.submissions,
     onSubmitted: (row) => state.submissions.unshift(row),
   });
@@ -422,7 +448,7 @@ function mountModule(main) {
 const crumb = '<p class="ws-crumb"><button type="button" class="link-btn" data-ws-action="home">Back to your tasks</button></p>';
 
 function loadingHTML() {
-  return `<h2 tabindex="-1">Your tasks</h2><p class="status">Loading your tasks for ${esc(regionName(state.region))}.</p>`;
+  return `<h2 tabindex="-1">Your tasks</h2><p class="status">Loading your tasks for ${esc(regionName(state.ambassador, state.region))}.</p>`;
 }
 
 /** The dashboard header: greeting with the display name, the region's badge, the region switcher and sign out. */
@@ -432,11 +458,11 @@ function headerHTML() {
       ? `<div class="ws-chips" role="group" aria-label="Choose a region">${state.regions
           .map(
             (slug) =>
-              `<button type="button" class="ws-chip" data-ws-action="region" data-region="${esc(slug)}" aria-pressed="${slug === state.region}">${esc(regionName(slug))}</button>`,
+              `<button type="button" class="ws-chip" data-ws-action="region" data-region="${esc(slug)}" aria-pressed="${slug === state.region}">${esc(regionName(state.ambassador, slug))}</button>`,
           )
           .join("")}</div>`
       : "";
-  const badge = state.region ? badgeHTML(regionName(state.region)) : "";
+  const badge = state.region ? badgeHTML(regionName(state.ambassador, state.region)) : "";
   return `<div class="ws-hello"><h1 tabindex="-1">Welcome back${state.name ? `, ${esc(state.name)}` : ""}</h1>${badge}</div>
     <div class="ws-top-end">${switcher}<button type="button" class="link-btn" data-action="signout">Sign out</button></div>`;
 }
@@ -515,7 +541,7 @@ function homeHTML() {
     </section>
     <div class="ws-side">
       <section class="ws-regionhead" aria-labelledby="ws-region-h">
-        <h2 id="ws-region-h" tabindex="-1">${esc(regionName(state.region))}</h2>
+        <h2 id="ws-region-h" tabindex="-1">${esc(regionName(state.ambassador, state.region))}</h2>
         <p class="hint">Your tasks for this region. Each answer is saved as soon as you give it.</p>
         ${figure}
       </section>
@@ -549,7 +575,7 @@ function mapFigureHTML(geo, slug) {
   const svg = regionMapHTML(geo, slug);
   if (!svg || !world) return "";
   const [, , w, h] = mapFrame(world);
-  return `<figure class="ws-map" style="aspect-ratio: ${w} / ${h}">${svg}<figcaption class="sr">Map of ${esc(regionName(slug))}, highlighted.</figcaption></figure>`;
+  return `<figure class="ws-map" style="aspect-ratio: ${w} / ${h}">${svg}<figcaption class="sr">Map of ${esc(regionName(state.ambassador, slug))}, highlighted.</figcaption></figure>`;
 }
 
 function evidenceRows(item) {

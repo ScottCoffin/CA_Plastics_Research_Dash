@@ -7,6 +7,7 @@ import { chooseSender } from "./mail";
 import { BRAND_LOGO_URL, transactionalMailHtml, verifyLinkHtml } from "./templates";
 import { countInvitationSignup, inviteHashOf } from "./invitations";
 import { markSignedIn, queueWelcome } from "./notifications";
+import { PARENT_REGION } from "./region_membership";
 import { EMAIL_LIMIT, IP_LIMIT, withinRateLimit } from "./rate_limit";
 import { verifyTurnstile } from "./turnstile";
 
@@ -354,6 +355,17 @@ export async function handleMe(request: Request, env: Env, ctx: Ctx): Promise<Re
   )
     .bind(a.id)
     .all<{ region: string; status: string; joined_at: number }>();
+  const direct = regions.results.filter((r): r is typeof r & { region: Region } => r.status === "active" && isRegion(r.region));
+  const effectiveRegions: { region: Region; access: "direct" | "derived"; derived_from: Region | null }[] =
+    direct.map((r) => ({ region: r.region, access: "direct", derived_from: null }));
+  const seen = new Set(effectiveRegions.map((r) => r.region));
+  for (const child of direct) {
+    const parent = PARENT_REGION[child.region];
+    if (parent && !seen.has(parent)) {
+      effectiveRegions.push({ region: parent, access: "derived", derived_from: child.region });
+      seen.add(parent);
+    }
+  }
   const homeRegion = a.region && isRegion(a.region) ? a.region : null;
   return json({
     ok: true,
@@ -374,6 +386,7 @@ export async function handleMe(request: Request, env: Env, ctx: Ctx): Promise<Re
         eligible: r.eligible === 1,
       })),
       regions: regions.results.map((r) => ({ region: r.region, status: r.status, joined_at: r.joined_at })),
+      effective_regions: effectiveRegions,
       display_name: a.display_name,
       public_credit: a.credit_public === 1,
       consent_given: a.consent_at !== null,

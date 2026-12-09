@@ -424,3 +424,6 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | FUND-GLOBAL slice 4F | Codex Luna (atlas72) | Carry-forward of older national awards + backfill dispatch | Accepted; lead checked real data (identical rows) and empty tables (64 carried) |
 | 2026-12-09 | FUND-GLOBAL slice 5a | Codex Luna (atlas71), Gemini review | Federal awards section on /funding | Accepted after lead fixes (front-matter title, a11y live region and focus, amount formatting) |
 | 2026-12-09 | AMB-PARENT-REGION contract | Codex Luna (atlas74; meant Sol, config default is Luna) | Design contract | Accepted as draft; Sol review before implementation |
+| 2026-12-09 | GLOBAL-CLOUD-REFRESH slice 3 review + fixes | Codex Sol (atlas75, -m gpt-6-sol) | Real pre-deploy review (the earlier one ran on Luna); fix all six findings | Accepted after lead review of the handoff, workflow and ledger diffs |
+| 2026-12-09 | AMB-PARENT-REGION slices 1-4 | Codex Sol (atlas76) | Worker derived parent access | Accepted; 457 Vitest + tsc in main; deploy owner-gated (H88) |
+| 2026-12-09 | AMB-PARENT-REGION slice 5 | Codex Luna (atlas78) | Workspace parent chip | Accepted; 25 runtime checks |

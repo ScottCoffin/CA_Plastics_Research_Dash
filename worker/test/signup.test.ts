@@ -2,6 +2,7 @@ import { SELF, env } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { keyedHash, sha256Hex } from "../src/crypto";
 import norway from "../../site/data/norway/ambassador_institutions.json";
+import { isRegion, matchInstitution } from "../src/eligibility";
 import { latestToken, network, outboxCount, previewVerify, seedAmbassador, verify } from "./helpers";
 
 // ORCID-first sign-up (AMB-1 slice 2a). ORCID, OpenAlex and Turnstile are answered by the fake network in
@@ -14,6 +15,41 @@ const NONCE = "__Host-plastiverse_orcid";
 const SESSION = "__Host-plastiverse_session";
 const ORCID = "0000-0002-1825-0097";
 const OTHER_ORCID = "0000-0001-5109-3700";
+
+describe("parent workspace access", () => {
+  it("GET /me marks derived US access and keeps it distinct from direct membership", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    const profile = (await (await send("GET", "/me", undefined, a.cookie)).json()) as {
+      ambassador: { regions: { region: string }[]; effective_regions: unknown[] };
+    };
+    expect(profile.ambassador.regions.map((r) => r.region)).toEqual(["california"]);
+    expect(profile.ambassador.effective_regions).toEqual([
+      { region: "california", access: "direct", derived_from: null },
+      { region: "united-states", access: "derived", derived_from: "california" },
+    ]);
+    expect(await env.DB.prepare("SELECT region FROM ambassador_regions WHERE ambassador_id = ?1")
+      .bind(a.id).all()).toMatchObject({ results: [{ region: "california" }] });
+  });
+
+  it("pending, removed-child, and suspended accounts have no effective US access", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    await env.DB.prepare("UPDATE ambassador_regions SET status = 'pending_email' WHERE ambassador_id = ?1")
+      .bind(a.id).run();
+    const pending = (await (await send("GET", "/me", undefined, a.cookie)).json()) as { ambassador: { effective_regions: unknown[] } };
+    expect(pending.ambassador.effective_regions).toEqual([]);
+    await env.DB.prepare("DELETE FROM ambassador_regions WHERE ambassador_id = ?1").bind(a.id).run();
+    const removed = (await (await send("GET", "/me", undefined, a.cookie)).json()) as { ambassador: { effective_regions: unknown[] } };
+    expect(removed.ambassador.effective_regions).toEqual([]);
+    await env.DB.prepare("UPDATE ambassadors SET status = 'suspended' WHERE id = ?1").bind(a.id).run();
+    expect((await send("GET", "/me", undefined, a.cookie)).status).toBe(401);
+  });
+
+  it("US parent access does not make California claims eligible for US signup", () => {
+    expect(isRegion("united-states")).toBe(true);
+    expect(matchInstitution("california", "npu.edu")).not.toBeNull();
+    expect(matchInstitution("united-states", "npu.edu")).toBeNull();
+  });
+});
 
 // Real allowlist ids (norway amb-v1): NIVA (nonprofit, niva.no), NTNU (education, ntnu.no).
 const NIVA = "I2802939387";

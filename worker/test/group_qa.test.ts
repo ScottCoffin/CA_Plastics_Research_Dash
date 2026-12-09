@@ -766,6 +766,33 @@ describe("retries", () => {
   });
 });
 
+describe("derived parent QA boundaries", () => {
+  it("derived parent member cannot review or moderate", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    expect((await req("GET", "/groups/reviews?region=united-states", undefined, ca.cookie)).status).toBe(403);
+    expect((await req("POST", "/groups/reviews", { submission_id: 1, facets: {} }, ca.cookie)).status).toBe(403);
+  });
+
+  it("derived votes and memberships do not satisfy sampling or quorum thresholds", async () => {
+    const ca = await seedAmbassador({ region: "california" });
+    await leaseTo(ca.id, [1], "united-states");
+    expect((await submitKind(ca.cookie, "group_tag", tag({}, 1), "united-states")).status).toBe(201);
+    expect(await count("group_review_picks")).toBe(0);
+    expect(await count("group_tag_samples")).toBe(0);
+    expect(await count("group_qa_blocks")).toBe(0);
+
+    const direct = await seedAmbassador({ region: "united-states" });
+    await leaseTo(direct.id, [1, 2], "united-states");
+    expect((await submitKind(direct.cookie, "group_tag", tag({}, 1), "united-states")).status).toBe(201);
+    expect(await count("group_tag_pairs")).toBe(0);
+    await env.DB.prepare("INSERT INTO group_qa_blocks (kind, scope, block_no, pick) VALUES ('sample', 'united-states', 0, 0)").run();
+    expect((await submitKind(direct.cookie, "group_tag", tag({}, 2), "united-states")).status).toBe(201);
+    expect(await count("group_review_picks")).toBe(1);
+    const sample = await env.DB.prepare("SELECT group_id FROM group_tag_samples").first<{ group_id: string }>();
+    expect(sample?.group_id).toBe(gid(2));
+  });
+});
+
 describe("roster QC answers (AMB-ROSTER-QC)", () => {
   it("validates same_as: up to three distinct other groups, answers same, different or unsure", () => {
     const ok = validateGroupTag(tag({ same_as: [{ group_id: gid(2), answer: "same" }, { group_id: gid(3), answer: "unsure" }] }, 1));

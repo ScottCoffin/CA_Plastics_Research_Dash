@@ -380,3 +380,6 @@
 | 2026-12-09 | FUND-GLOBAL slice 4F | National awards carry-forward + backfill dispatch input; full gate in a clean worktree |
 | 2026-12-09 | FUND-GLOBAL slice 5a | /funding awards section (130 national awards); local build + browser check at 1440/390 |
 | 2026-12-09 | AMB-PARENT-REGION contract | Design contract for derived parent-region ambassador access; LESSON: Sol needs -m gpt-6-sol |
+| 2026-12-09 | GLOBAL-CLOUD-REFRESH | Cold recovery recorded (95 min build green; publish plan needs H86); Sol review fixes for slice 3 |
+| 2026-12-09 | FUND-GLOBAL backfill | Backfill run 48418382150 (721 published, 483 queued for H87); review issue names the run window; SEO: page titles name the brand once |
+| 2026-12-09 | AMB-PARENT-REGION | Worker + workspace code for "United States (through California)"; deploy waits on H88 |

@@ -154,6 +154,48 @@ const tagField = (p: unknown): string | undefined => failField(p, validateGroupT
 const suggestField = (p: unknown): string | undefined => failField(p, validateGroupSuggest);
 
 describe("batch claims", () => {
+  it("California member can claim only US country groups through derived membership", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    const body = await batchBody(a.cookie, "united-states");
+    expect(body.ok).toBe(true);
+    expect(body.leases).toHaveLength(25);
+    expect(body.leases.every((g) => g.country === "US")).toBe(true);
+    const stored = await env.DB.prepare("SELECT DISTINCT region FROM group_leases WHERE ambassador_id = ?1").bind(a.id).all();
+    expect(stored.results).toEqual([{ region: "united-states" }]);
+    const audit = await env.DB.prepare("SELECT detail FROM audit_log WHERE subject = ?1 AND action = 'groups.lease_claim'")
+      .bind(a.id).first<{ detail: string }>();
+    expect(JSON.parse(audit?.detail ?? "{}")).toEqual({ region: "united-states", derived_from: "california" });
+  });
+
+  it("derived access cannot claim another country or use a forged group id", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    expect((await batch(a.cookie, "norway")).status).toBe(403);
+    expect((await req("GET", `/groups/batch?region=united-states&group_id=${gid(201)}`, undefined, a.cookie)).status).toBe(403);
+    expect((await req("GET", `/groups/batch?region=united-states&group_id=${gid(999)}`, undefined, a.cookie)).status).toBe(403);
+    expect((await submitKind(a.cookie, "group_tag", tag({}, 201), "united-states")).status).toBe(403);
+    expect((await env.DB.prepare("SELECT COUNT(*) AS n FROM group_leases WHERE ambassador_id = ?1").bind(a.id).first<{ n: number }>())?.n).toBe(0);
+  });
+
+  it("child membership revocation immediately blocks US lease refresh and group tag", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    await batch(a.cookie, "united-states");
+    await env.DB.prepare("DELETE FROM ambassador_regions WHERE ambassador_id = ?1 AND region = 'california'").bind(a.id).run();
+    expect((await req("GET", `/groups/batch?region=united-states&group_id=${gid(1)}`, undefined, a.cookie)).status).toBe(403);
+    expect((await submitKind(a.cookie, "group_tag", tag(), "united-states")).status).toBe(403);
+    expect((await batch(a.cookie, "united-states")).status).toBe(403);
+    const denial = await env.DB.prepare("SELECT detail FROM audit_log WHERE subject = ?1 AND action = 'region.access_denied' ORDER BY id LIMIT 1")
+      .bind(a.id).first<{ detail: string }>();
+    expect(JSON.parse(denial?.detail ?? "{}")).toEqual({ action: "groups.batch", region: "united-states" });
+  });
+
+  it("parent and child traffic share the account group cap", async () => {
+    const a = await seedAmbassador({ region: "california" });
+    expect((await batchBody(a.cookie, "california")).leases).toHaveLength(25);
+    expect((await batchBody(a.cookie, "united-states")).leases).toHaveLength(0);
+    expect((await env.DB.prepare("SELECT COUNT(*) AS n FROM group_leases WHERE ambassador_id = ?1").bind(a.id).first<{ n: number }>())?.n).toBe(25);
+    expect((await submitKind(a.cookie, "group_tag", tag())).status).toBe(201);
+    expect((await batchBody(a.cookie, "united-states")).leases).toHaveLength(1);
+  });
   it("claims 25 California groups in roster order and reports the remainder", async () => {
     const a = await seedAmbassador({ region: "california", email: "a@example.org" });
     const body = await batchBody(a.cookie);
