@@ -78,5 +78,6 @@ Open risks to check on the first live run:
 - The ledger is read with a GET and then a HEAD for its ETag; the `global-publish` concurrency group is what
   prevents a writer from slipping between them.
 - Opening the pull request with `GITHUB_TOKEN` needs the repository setting "Allow GitHub Actions to create and
-  approve pull requests", and checks do not run on a PR opened with that token; a human merge still deploys Pages.
+  approve pull requests" (enabled; checked 2026-12-09), and checks do not run on a PR opened with that token; a
+  human merge still deploys Pages.
 - Live publish needs the public-bucket `R2_*` Actions secrets (owner task H86).
