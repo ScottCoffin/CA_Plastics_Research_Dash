@@ -44,6 +44,10 @@ for (const invalid of [
   {...payload, schema_version: "wrong"},
   {...payload, scope: {...payload.scope, slug: "kenya"}},
   {...payload, module: "funding"},
+  {...payload, items: []},
+  {...payload, provenance: []},
+  {...payload, items: [null]},
+  {...payload, provenance: [null]},
 ]) {
   assert.equal(validateScopeModule(invalid, "brazil", "monitoring"), false);
   const container = new TestNode("div");

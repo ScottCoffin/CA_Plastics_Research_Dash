@@ -145,7 +145,7 @@ def render_regions_json(
         else:
             module_dir = data / "modules"
             if region.hosting_tier == "r2" and not module_dir.exists():
-                modules = before.get("modules", [])
+                modules = before.get("modules") or []
             else:
                 modules = []
                 for key, label in CALIFORNIA_MODULE_PAGES:
@@ -256,7 +256,7 @@ def render_registry_js(
         modules = json.dumps(
             [
                 item[1]
-                for item in row.get("modules", [])
+                for item in row.get("modules") or []
                 if isinstance(item, list) and len(item) == 2
             ]
         )
@@ -278,7 +278,7 @@ def render_registry_js(
             modules = json.dumps(
                 [
                     item[1]
-                    for item in row.get("modules", [])
+                    for item in row.get("modules") or []
                     if isinstance(item, list) and len(item) == 2
                 ]
             )

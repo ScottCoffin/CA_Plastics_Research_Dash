@@ -18,7 +18,7 @@ title: Related resources in ATLAS-SCOPE-NAME-TOKEN
 ```js
 import {ATLAS_REGIONS} from "../components/region_registry.js";
 const scope = observable.params.scope;
-if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated)) throw new Error(`Unknown scope: ${scope}`);
+if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated && (region.modules || []).includes("resources"))) throw new Error(`Unknown scope: ${scope}`);
 import {mountScopeShell} from "../components/scope_shell.js";
 import {mountScopeModule} from "../components/scope_module.js";
 mountScopeShell(document.querySelector("[data-scope-shell]"), scope);

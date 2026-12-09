@@ -13,7 +13,10 @@ export function validateScopeModule(payload, slug, module) {
   return Boolean(payload && typeof payload === "object" &&
     payload.schema_version === "scope-module-v1" &&
     payload.scope?.slug === slug && payload.module === module &&
-    Array.isArray(payload.items) && Array.isArray(payload.provenance));
+    Array.isArray(payload.items) && payload.items.length > 0 &&
+    payload.items.every((item) => item && typeof item === "object") &&
+    Array.isArray(payload.provenance) && payload.provenance.length > 0 &&
+    payload.provenance.every((source) => source && typeof source === "object"));
 }
 
 function element(documentImpl, tag, className, text) {
