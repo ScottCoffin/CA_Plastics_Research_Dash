@@ -123,3 +123,6 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   are now found by comparing parsed JSON without `generated_at` (LESSONS 2026-12-10).
 - R2: a plan of 3,726 PUTs (Mexico, Pakistan, Iran, Türkiye, Poland) was applied as 3,726 PUTs, and the replay plan
   shows 0. 189 of 208 regions now have complete career caches.
+- Live, after Pages run 48447004724 for 80d60eccf (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
+  390 px): all six regions show the expected early-career counts, with no "not loaded" panel, no errors and no
+  horizontal overflow.
