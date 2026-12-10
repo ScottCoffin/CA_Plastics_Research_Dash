@@ -369,6 +369,25 @@ def test_national_payload_privacy_geography_contract_and_size(tmp_path: Path) ->
         ge.write_national_payload(payload, tmp_path / "bad.json")
 
 
+def test_national_row_joins_institution_type_by_name_and_adds_sector() -> None:
+    row = _grant(
+        grant_key="1000000000000006",
+        source_award_id="NAME-JOIN",
+        org="Synthetic University",
+        org_ror=None,
+    )
+    payload = ge.build_national_payload(
+        {"nih_reporter": [row]},
+        generated_at=GENERATED,
+        institutions=[{"display_name": "Synthetic University", "ror_id": None, "atlas_type": "UC"}],
+    )
+    exported = payload["rows"][0]
+    assert exported["institution_type"] == "UC"
+    assert exported["sector"] == "academia"
+    assert exported["sector_detail"] == "university"
+    assert payload["sector_labels"]["academia"] == "Academia"
+
+
 def test_national_payload_carries_only_eligible_older_rows() -> None:
     previous_rows = []
     for key, year in (
@@ -410,7 +429,12 @@ def test_national_payload_carries_only_eligible_older_rows() -> None:
     assert ids == {"4000000000000001", "4000000000000005"}
     assert payload["counts"]["carried_forward_rows"] == 1
     carried = next(row for row in payload["rows"] if row["id"] == "4000000000000001")
-    assert carried == previous_rows[0]
+    assert {key: value for key, value in carried.items() if key != "institution_type"} == {
+        key: value for key, value in previous_rows[0].items() if key != "institution_type"
+    }
+    assert carried["institution_type"] == "unknown"
+    assert carried["sector"] == "academia"
+    assert carried["sector_detail"] == "university"
 
 
 def test_national_carry_forward_is_idempotent() -> None:

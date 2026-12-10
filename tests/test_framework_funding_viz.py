@@ -14,6 +14,7 @@ SRC = ROOT / "framework" / "src"
 COMP = SRC / "components"
 FUNDING_MD = SRC / "california" / "funding.md"
 FUNDING_JS = COMP / "funding.js"
+SCOPE_JS = COMP / "funding_scope.js"
 VIZ_JS = COMP / "funding_viz.js"
 MODEL_JS = COMP / "funding_viz_model.js"
 VIZ_CSS = COMP / "funding_viz.css"
@@ -41,9 +42,10 @@ def test_funding_page_has_no_classic_link_or_inline_style() -> None:
 
 def test_funding_page_loads_viz_stylesheet_and_mount_point() -> None:
     md = _read(FUNDING_MD)
+    scope = _read(SCOPE_JS)
     assert '<link rel="stylesheet" href="../components/funding_viz.css">' in md
     assert (COMP / "funding_viz.css").is_file()
-    assert 'id="grants-viz"' in md
+    assert 'id="grants-viz"' in scope
     assert "grants-chart" not in md
 
 
@@ -52,12 +54,13 @@ def test_old_charts_removed_and_viz_follows_filter_form() -> None:
     assert "svgBarChartYears" not in js
     assert "svgBarChartInstitutions" not in js
     assert 'import {mountFundingViz} from "./funding_viz.js";' in js
-    assert 'state.viz = mountFundingViz($("grants-viz"));' in js
+    assert 'mountFundingViz($("grants-viz"), {geography:' in js
+    assert "geography.kpi" in js
     assert "state.viz.update(state.grantsFiltered, sectorLabelsOf());" in js
 
 
 def test_views_render_in_the_requested_order_before_the_table() -> None:
-    md = _read(FUNDING_MD)
+    md = _read(SCOPE_JS)
     viz = _read(VIZ_JS)
     order = [
         'data-fv-section="tiles"',
@@ -70,9 +73,9 @@ def test_views_render_in_the_requested_order_before_the_table() -> None:
     positions = [viz.index(token) for token in order]
     assert positions == sorted(positions)
     # The visualizations sit between the status line and the awards table.
-    assert (
-        md.index('id="grants-status"') < md.index('id="grants-viz"') < md.index('id="grants-table"')
-    )
+    identifiers = ("grants-status", "grants-viz", "grants-table")
+    positions = [md.index(f'id="{identifier}"') for identifier in identifiers]
+    assert positions == sorted(positions)
 
 
 def test_views_keep_table_alternatives_and_accessible_names() -> None:
@@ -102,7 +105,7 @@ def test_viz_has_no_second_filter_form() -> None:
 
 
 def test_viz_text_has_no_summed_total_or_internal_ids() -> None:
-    combined = _read(VIZ_JS) + _read(MODEL_JS) + _read(FUNDING_MD) + _read(VIZ_CSS)
+    combined = _read(VIZ_JS) + _read(MODEL_JS) + _read(SCOPE_JS) + _read(VIZ_CSS)
     assert "summing to" not in combined
     for pattern in (r"\bUX-\d+", r"\bS\d+\.\d+\b", r"\bEM-\d+\b"):
         assert not re.search(pattern, combined), pattern
@@ -195,4 +198,4 @@ def test_heatmap_selection_styles_use_tokens_and_respect_reduced_motion() -> Non
 
 
 def test_funding_lead_mentions_the_heatmap_selection() -> None:
-    assert "click heatmap cells to narrow it further" in _read(FUNDING_MD)
+    assert "click heatmap cells to narrow it further" in _read(SCOPE_JS)

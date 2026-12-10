@@ -388,12 +388,17 @@ def _national_row(
     usaspending_units: Collection[str],
     record_type: str,
     local_org_ror: str | None,
+    sector_rules: SectorRules,
 ) -> dict[str, Any]:
     source = str(row["source"])
     scope_basis, geography_basis, country = _national_geography(row, usaspending_units)
     url = row.get("url")
     if not isinstance(url, str) or not url.startswith("https://"):
         url = None
+    org = row.get("org")
+    type_ror = local_org_ror or row.get("org_ror")
+    recipient_type = institution_type(org, type_ror, by_ror, by_name)
+    sector, sector_detail = sector_rules.sector(org, recipient_type)
     return {
         "id": str(row["grant_key"]),
         "record_type": record_type,
@@ -406,9 +411,9 @@ def _national_row(
         "recipient_state": row.get("org_state") or None,
         "recipient_county": None,
         "org_ror": local_org_ror,
-        "institution_type": by_ror.get(_ror_id(local_org_ror), UNKNOWN)
-        if local_org_ror
-        else UNKNOWN,
+        "institution_type": recipient_type,
+        "sector": sector,
+        "sector_detail": sector_detail,
         "start": _iso(row.get("start")),
         "end": _iso(row.get("end")),
         "fiscal_year": fiscal_year(row.get("start"), source),
@@ -436,6 +441,7 @@ def build_national_payload(
     checked_dates: Mapping[str, str | None] | None = None,
     state_metadata: Mapping[str, Mapping[str, Any]] | None = None,
     institutions: Iterable[Mapping[str, Any]] = (),
+    sector_rules: SectorRules | None = None,
     query_config: Mapping[str, Any] | None = None,
     relevance: Mapping[str, bool] | None = None,
     owner_reviewed: Collection[str] | None = None,
@@ -480,6 +486,7 @@ def build_national_payload(
     held_for_review = sum(row.get("plastic_related") is True and held(row) for row in reps)
     reps = [row for row in reps if row.get("plastic_related") is True and not held(row)]
     by_ror, by_name = build_institution_index(institutions)
+    rules = sector_rules or load_sector_rules()
     local_matches: dict[str, set[str]] = {}
     local_ror_by_id: dict[str, tuple[str, str]] = {}
     for institution in institutions:
@@ -528,6 +535,7 @@ def build_national_payload(
                 if source == "usaspending" and str(row["grant_key"]) in contract_keys
                 else "award",
                 local_org_ror=(f"{ROR_PREFIX}{local_ror}" if local_ror else None),
+                sector_rules=rules,
             )
         )
     ids = [row["id"] for row in exported]
@@ -550,7 +558,15 @@ def build_national_payload(
                 or (key in reviewed and relevance is not None and relevance.get(key) is False)
             ):
                 continue
-            exported.append(dict(previous))
+            carried_row = dict(previous)
+            carried_type = institution_type(
+                carried_row.get("recipient"), carried_row.get("org_ror"), by_ror, by_name
+            )
+            carried_row["institution_type"] = carried_type
+            carried_row["sector"], carried_row["sector_detail"] = rules.sector(
+                carried_row.get("recipient"), carried_type
+            )
+            exported.append(carried_row)
             current_ids.add(key)
             carried += 1
     exported.sort(key=lambda row: (row["start"] or "9999-12-31", row["id"]))
@@ -586,6 +602,7 @@ def build_national_payload(
         "rows": exported,
         "sources": sources,
         "counts": counts,
+        "sector_labels": dict(rules.labels),
         "privacy": {"public_only": True, "contains_personal_data": False},
     }
 

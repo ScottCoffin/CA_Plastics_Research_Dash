@@ -5,19 +5,16 @@
 // - the page hash has no "funding?" tab prefix (legacy "#funding?..." hashes are still read);
 // - nothing touches the DOM at module top level, so Node tests can import the pure helpers.
 // funding.md imports components/shared/topics.js (AtlasTopics) before this module runs.
-import {regionDataUrl, escapeHtml} from "./atlas.js";
+import {escapeHtml} from "./atlas.js";
 import {mountFundingViz} from "./funding_viz.js";
+import {fundingFilterVisibility, fundingScopeConfig} from "./funding_scope.js";
 import {institutionTypeLabel} from "./shared/labels.js";
-import {OTHER, SECONDARY} from "./shared/palette.js";
 import {injectIconSprite} from "./shared/icons.js";
 
 const $ = (id) => document.getElementById(id);
 const iconUse = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-${name}"></use></svg>`;
 
-const GRANT_FUNDER_ORDER = ["federal", "state", "other"];
-const GRANT_FUNDER_COLORS = {federal: SECONDARY[0], state: SECONDARY[1], other: OTHER};
 const GRANT_FUNDER_LABELS = {federal: "Federal", state: "State", other: "Other"};
-const GRANT_SOURCE_LABELS = {nih_reporter: "NIH RePORTER", nsf_awards: "NSF Awards", usaspending: "USAspending.gov", ca_sea_grant: "California Sea Grant", opc_council: "Ocean Protection Council"};
 export const GRANT_FILTERS = [
   {key: "q", id: "grants-search"}, {key: "sc", id: "grants-sector"}, {key: "fa", id: "grants-agency"},
   {key: "ft", id: "grants-funder-type"}, {key: "fn", id: "grants-funder"}, {key: "pg", id: "grants-program"},
@@ -33,6 +30,11 @@ export const GRANT_COLUMNS = [
   {key: "end", label: "End"}, {key: "amount", label: "Amount", num: true}, {key: "ca", label: "CA-led"}, {key: "plastic", label: "Plastic-related"}
 ];
 
+function activeGrantFilters() {
+  if (!state.config?.geography) return GRANT_FILTERS;
+  return [...GRANT_FILTERS.filter((filter) => filter.key !== "ca"), {key: state.config.geography.key, id: state.config.geography.id}];
+}
+
 // Mutable view state (the classic page kept these as top-level let variables).
 const state = {
   openCallsRequest: null,
@@ -47,18 +49,15 @@ const state = {
   viz: null,
   grantsSort: {key: null, dir: "asc"},
   grantsSearchTimer: 0,
-  listening: false
+  listening: false,
+  config: null
 };
 
 // ---- Open calls -------------------------------------------------------------------------------
 
 function loadOpenCalls() {
   if (!state.openCallsRequest) {
-    state.openCallsRequest = fetch(regionDataUrl("open_calls.json"), {cache: "no-cache"})
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
-      })
+    state.openCallsRequest = state.config.calls.load()
       .catch((error) => {
         state.openCallsRequest = null;
         throw error;
@@ -68,18 +67,11 @@ function loadOpenCalls() {
 }
 
 export function openCallsHtml(payload) {
-  const calls = Array.isArray(payload.calls) ? payload.calls : [];
-  return calls.length
-    ? `<ul class="open-calls-list" aria-label="Open plastic-related funding calls">${calls.map((call) => {
-        const title = call.url ? `<a href="${escapeHtml(call.url)}" target="_blank" rel="noreferrer">${escapeHtml(call.title)}</a>` : escapeHtml(call.title);
-        return `<li>${title}<br><small>${escapeHtml(call.agency)} · Deadline: ${escapeHtml(call.deadline)} · Status: ${escapeHtml(call.status)}</small></li>`;
-      }).join("")}</ul>`
-    : '<p class="empty">No open plastic-related calls right now</p>';
+  return state.config.calls.render(payload);
 }
 
 function renderOpenCalls(payload) {
-  const calls = Array.isArray(payload.calls) ? payload.calls : [];
-  $("open-calls-status").textContent = `${calls.length} open ${calls.length === 1 ? "call" : "calls"} in the latest snapshot`;
+  $("open-calls-status").textContent = state.config.calls.status(payload);
   $("open-calls").innerHTML = openCallsHtml(payload);
 }
 
@@ -89,7 +81,7 @@ function showOpenCalls() {
     .then(renderOpenCalls)
     .catch(() => {
       $("open-calls-status").textContent = "";
-      $("open-calls").innerHTML = '<p class="empty">Open calls could not be loaded right now.</p>';
+      $("open-calls").innerHTML = state.config.calls.error;
     });
 }
 
@@ -164,6 +156,7 @@ export function grantMatches(row, filters) {
   if (filters.institutionType && row.institution_type !== filters.institutionType) return false;
   if (filters.tag && !row.domain_tags.includes(filters.tag)) return false;
   if (filters.caLed && grantCaLedState(row) !== filters.caLed) return false;
+  if (filters.recipientState && String(row.org_state || "").toUpperCase() !== filters.recipientState) return false;
   return true;
 }
 
@@ -176,9 +169,9 @@ export function fundingParamsFromHash(hash) {
   return new URLSearchParams(legacy ? text.slice(legacy[0].length) : text);
 }
 
-export function fundingFromParams(params) {
+export function fundingFromParams(params, filters = GRANT_FILTERS) {
   const controls = {};
-  GRANT_FILTERS.forEach(({key, id}) => {
+  filters.forEach(({key, id}) => {
     controls[id] = params.get(key) || "";
   });
   const sortKey = params.get("sort");
@@ -188,9 +181,9 @@ export function fundingFromParams(params) {
   return {controls, plastic: params.get("pl") !== "0", sort};
 }
 
-export function fundingToParams({controls, plastic, sort}) {
+export function fundingToParams({controls, plastic, sort}, filters = GRANT_FILTERS) {
   const params = new URLSearchParams();
-  GRANT_FILTERS.forEach(({key, id}) => {
+  filters.forEach(({key, id}) => {
     if (controls[id]) params.set(key, controls[id]);
   });
   if (!plastic) params.set("pl", "0");
@@ -207,7 +200,7 @@ export function fundingHashFor(params) {
 }
 
 function readFundingHash() {
-  const {controls, plastic, sort} = fundingFromParams(fundingParamsFromHash(window.location.hash));
+  const {controls, plastic, sort} = fundingFromParams(fundingParamsFromHash(window.location.hash), activeGrantFilters());
   Object.entries(controls).forEach(([id, value]) => {
     $(id).value = value;
   });
@@ -217,10 +210,10 @@ function readFundingHash() {
 
 function writeFundingHash() {
   const controls = {};
-  GRANT_FILTERS.forEach(({id}) => {
+  activeGrantFilters().forEach(({id}) => {
     controls[id] = $(id).value;
   });
-  const next = fundingHashFor(fundingToParams({controls, plastic: $("grants-plastic").checked, sort: state.grantsSort}));
+  const next = fundingHashFor(fundingToParams({controls, plastic: $("grants-plastic").checked, sort: state.grantsSort}, activeGrantFilters()));
   if (window.location.hash !== next) window.history.replaceState(null, "", next || window.location.pathname + window.location.search);
 }
 
@@ -228,11 +221,7 @@ function writeFundingHash() {
 
 function loadGrants() {
   if (!state.grantsRequest) {
-    state.grantsRequest = fetch(regionDataUrl("grants.json"), {cache: "no-cache"})
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
-      })
+    state.grantsRequest = state.config.loadAwards()
       .catch((error) => {
         state.grantsRequest = null;
         throw error;
@@ -255,6 +244,13 @@ function fillGrantSelect(id, values, allLabel, labelFor = (value) => value) {
 
 function populateGrantFilters(payload) {
   const rows = payload.rows;
+  const hiddenFilters = fundingFilterVisibility(rows, state.config);
+  document.querySelectorAll("#grants-filters .atlas-field").forEach((field) => {
+    const select = field.querySelector("select");
+    if (!select) return;
+    field.hidden = hiddenFilters.has(select.id);
+    if (field.hidden) select.value = "";
+  });
   prepareGrantRows(rows, payload.sector_labels || {});
   const countBy = (getter) => {
     const m = new Map();
@@ -275,6 +271,9 @@ function populateGrantFilters(payload) {
   fillGrantSelect("grants-program", grantUniqueSorted(rows.map((row) => row.program)), "All programs");
   fillGrantSelect("grants-institution-type", grantUniqueSorted(rows.map((row) => row.institution_type)), "All institution types", institutionTypeLabel);
   fillGrantSelect("grants-tag", grantUniqueSorted(rows.flatMap((row) => row.domain_tags)), "All topic tags", (tag) => AtlasTopics.label(tag));
+  if (state.config.geography?.key === "state") {
+    fillGrantSelect("grants-recipient-state", grantUniqueSorted(rows.map((row) => row.org_state).filter(Boolean).map((value) => String(value).toUpperCase())), "Any recipient state");
+  }
   const years = rows.map((row) => row.fiscal_year).filter((year) => year !== null);
   if (years.length) {
     ["grants-year-from", "grants-year-to"].forEach((id) => {
@@ -286,9 +285,10 @@ function populateGrantFilters(payload) {
   const subtotalRows = Object.entries(payload.sources).map(([name, info]) => {
     const amounts = rows.filter((row) => row.source === name && row.amount !== null);
     const subtotal = amounts.reduce((sum, row) => sum + row.amount, 0);
-    return `<tr><th scope="row">${escapeHtml(GRANT_SOURCE_LABELS[name] || name)} (${escapeHtml(GRANT_FUNDER_LABELS[info.funder_type] || info.funder_type)})</th>`
+    const sourceLabel = state.config.sourceLabel(name, info);
+    return `<tr><th scope="row">${escapeHtml(sourceLabel)} (${escapeHtml(GRANT_FUNDER_LABELS[info.funder_type] || info.funder_type)})</th>`
       + `<td class="num">${amounts.length}</td><td class="num">${amounts.length ? USD_FORMAT.format(subtotal) : "None reported"}</td>`
-      + `<td>${escapeHtml(info.amount_basis)}</td></tr>`;
+      + `<td>${escapeHtml(info.amount_basis || amounts[0]?.amount_basis || "Source-reported basis.")}</td></tr>`;
   });
   $("grants-basis").innerHTML = `<table class="grants-subtotals"><caption>Per-source subtotals, as reported. These are not a total: sources use different amount bases and cannot be added.</caption>`
     + `<thead><tr><th scope="col">Source</th><th scope="col" class="num">Awards with an amount</th><th scope="col" class="num">Reported amount (USD)</th><th scope="col">Amount basis</th></tr></thead>`
@@ -310,7 +310,8 @@ function readGrantFilterValues() {
     amountMax: number("grants-amount-max"),
     institutionType: $("grants-institution-type").value,
     tag: $("grants-tag").value,
-    caLed: $("grants-ca-led").value,
+    caLed: state.config.geography?.key === "ca" ? $("grants-ca-led").value : "",
+    recipientState: state.config.geography?.key === "state" ? $("grants-recipient-state").value : "",
     plastic: $("grants-plastic").checked
   };
 }
@@ -323,7 +324,7 @@ export function grantFlagBadge(value) {
   return `<span class="atlas-badge ${value === true ? "atlas-badge--good" : "atlas-badge--muted"}">${iconUse(icon)}${text}</span>`;
 }
 
-export function grantRowHtml(row, sectorLabels = {}) {
+export function grantRowHtml(row, sectorLabels = {}, geography = {key: "ca", value: (item) => item.ca_led === true ? "Yes" : item.ca_led === false ? "No" : "Unknown"}) {
   const title = row.url
     ? `<a href="${escapeHtml(row.url)}" target="_blank" rel="noreferrer">${escapeHtml(row.title)}</a>`
     : escapeHtml(row.title);
@@ -338,16 +339,17 @@ export function grantRowHtml(row, sectorLabels = {}) {
     + `<td>${row.fiscal_year ?? "unknown"}<br><small>${escapeHtml(row.start || "start not reported")}</small></td>`
     + `<td>${escapeHtml(row.end || "not reported")}</td>`
     + `<td class="num"><span title="${escapeHtml(row.amount_basis)}">${formatGrantAmount(row)}</span></td>`
-    + `<td>${grantFlagBadge(row.ca_led)}</td>`
+    + `<td>${geography.key === "ca" ? grantFlagBadge(row.ca_led) : escapeHtml(geography.value(row))}</td>`
     + `<td>${grantFlagBadge(row.plastic_related)}</td></tr>`;
 }
 
-export function grantsHeadHtml(sort = {key: null, dir: "asc"}) {
+export function grantsHeadHtml(sort = {key: null, dir: "asc"}, geography = {label: "CA-led"}) {
   return "<tr>" + GRANT_COLUMNS.map((column) => {
     const active = sort.key === column.key;
     const aria = active ? (sort.dir === "desc" ? "descending" : "ascending") : "none";
     const arrow = active ? (sort.dir === "desc" ? "▼" : "▲") : "⇅";
-    return `<th scope="col" aria-sort="${aria}"${column.num ? ' class="num"' : ""}><button type="button" class="grants-sort" data-sort="${column.key}">${column.label}<span class="grants-arrow" aria-hidden="true">${arrow}</span></button></th>`;
+    const label = column.key === "ca" ? geography.label : column.label;
+    return `<th scope="col" aria-sort="${aria}"${column.num ? ' class="num"' : ""}><button type="button" class="grants-sort" data-sort="${column.key}">${escapeHtml(label)}<span class="grants-arrow" aria-hidden="true">${arrow}</span></button></th>`;
   }).join("") + "</tr>";
 }
 
@@ -356,8 +358,8 @@ function renderGrantsTable(rows) {
   state.grantsPage = Math.min(state.grantsPage, pages - 1);
   const slice = rows.slice(state.grantsPage * state.grantsPageSize, (state.grantsPage + 1) * state.grantsPageSize);
   const labels = sectorLabelsOf();
-  const body = slice.length ? slice.map((row) => grantRowHtml(row, labels)).join("") : `<tr><td colspan="${GRANT_COLUMNS.length}" class="empty">No awards match these filters. Try resetting one of the selections.</td></tr>`;
-  $("grants-table").innerHTML = `<table class="grants-table"><caption class="grants-sr-only">Awards matching the filters; column headers sort the table</caption><thead>${grantsHeadHtml(state.grantsSort)}</thead><tbody>${body}</tbody></table>`;
+  const body = slice.length ? slice.map((row) => grantRowHtml(row, labels, state.config.geography)).join("") : `<tr><td colspan="${GRANT_COLUMNS.length}" class="empty">No awards match these filters. Try resetting one of the selections.</td></tr>`;
+  $("grants-table").innerHTML = `<table class="grants-table"><caption class="grants-sr-only">Awards matching the filters; column headers sort the table</caption><thead>${grantsHeadHtml(state.grantsSort, state.config.geography)}</thead><tbody>${body}</tbody></table>`;
   $("grants-page").textContent = rows.length ? `Page ${state.grantsPage + 1} of ${pages}` : "";
   $("grants-prev").disabled = state.grantsPage === 0;
   $("grants-next").disabled = state.grantsPage >= pages - 1;
@@ -365,7 +367,7 @@ function renderGrantsTable(rows) {
 
 function renderGrantChips() {
   const chips = [];
-  GRANT_FILTERS.forEach(({id}) => {
+  activeGrantFilters().forEach(({id}) => {
     const control = $(id);
     if (!control.value) return;
     const field = document.querySelector(`label[for="${id}"]`).textContent;
@@ -379,7 +381,7 @@ function renderGrantChips() {
 }
 
 function resetGrantFilters() {
-  GRANT_FILTERS.forEach(({id}) => {
+  activeGrantFilters().forEach(({id}) => {
     $(id).value = "";
   });
   $("grants-plastic").checked = true;
@@ -412,7 +414,7 @@ function downloadGrantsCsv() {
   const blob = new Blob([buildGrantsCsv(shownRows())], {type: "text/csv;charset=utf-8"});
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "ca_plastics_awards_filtered.csv";
+  link.download = state.config.csvFilename;
   document.body.appendChild(link);
   link.click();
   link.remove();
@@ -422,13 +424,16 @@ function downloadGrantsCsv() {
 // ---- Awards: render and bind ------------------------------------------------------------------
 
 // Filters that sit under "More filters". The disclosure opens by itself while one of them is set.
-const HIDDEN_FILTER_IDS = ["grants-sector", "grants-funder-type", "grants-funder", "grants-program", "grants-amount-min", "grants-amount-max", "grants-institution-type", "grants-ca-led"];
+const HIDDEN_FILTER_IDS = ["grants-sector", "grants-funder-type", "grants-funder", "grants-program", "grants-amount-min", "grants-amount-max", "grants-institution-type"];
 
 function renderFilterSummary() {
   const plasticOff = !$("grants-plastic").checked;
-  const active = GRANT_FILTERS.filter(({id}) => $(id).value).length + (plasticOff ? 1 : 0);
+  const geographyId = state.config.geography?.id;
+  const active = activeGrantFilters().filter(({id}) => $(id).value).length + (plasticOff ? 1 : 0);
+  const visibleMoreFields = document.querySelectorAll(".grants-more-grid > .atlas-field:not([hidden])").length;
+  $("grants-more-filters").querySelector("summary span").textContent = `(${visibleMoreFields})`;
   $("grants-filter-count").textContent = `${active} on`;
-  if (plasticOff || HIDDEN_FILTER_IDS.some((id) => $(id).value)) $("grants-more-filters").open = true;
+  if (plasticOff || HIDDEN_FILTER_IDS.some((id) => $(id).value) || (geographyId && $(geographyId).value)) $("grants-more-filters").open = true;
 }
 
 // The awards the table and the CSV show: the filtered awards, narrowed to the heatmap selection when one exists.
@@ -548,11 +553,13 @@ function showFunding() {
 
 // Mounts the whole Funding view: open calls, then awards (same order as the classic selectTab).
 // Call once from the page's js block, after the panel markup has been rendered.
-export function mountFunding() {
+export function mountFunding(_root = document, {scope = "california"} = {}) {
+  state.config = fundingScopeConfig(scope);
   injectIconSprite();
   // The charts follow the filter form: update() runs on every change to the awards (renderFunding).
   if (!state.viz) {
-    state.viz = mountFundingViz($("grants-viz"));
+    const geography = state.config.geography;
+    state.viz = mountFundingViz($("grants-viz"), {geography: geography.key === "state" ? {...geography, label: geography.kpi} : geography});
     state.viz.onSelect(onHeatSelect);
   }
   showOpenCalls();

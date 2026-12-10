@@ -4,23 +4,28 @@ title: Funding in ATLAS-SCOPE-NAME-TOKEN
 
 <link rel="stylesheet" href="../components/scope_shell.css">
 <link rel="stylesheet" href="../components/scope_module.css">
-
+<link rel="stylesheet" href="../components/funding.css">
+<link rel="stylesheet" href="../components/funding_viz.css">
 <div data-scope-shell="funding"></div>
-
-<header class="atlas-page-head">
-<p class="atlas-page-head__eyebrow">Funding</p>
-<h1>Funding in ATLAS-SCOPE-NAME-TOKEN</h1>
-<p class="atlas-page-head__lead">Funding sources and opportunities related to ATLAS-SCOPE-NAME-TOKEN.</p>
-</header>
-
-<section id="scope-module-content" aria-label="Funding sources"></section>
+<div id="funding-page"></div>
 
 ```js
+import "../components/shared/topics.js";
 import {ATLAS_REGIONS} from "../components/region_registry.js";
-const scope = observable.params.scope;
-if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated && (region.modules || []).includes("funding"))) throw new Error(`Unknown scope: ${scope}`);
+import {fundingScopeConfig, renderFundingMarkup} from "../components/funding_scope.js";
+import {mountFunding} from "../components/funding.js";
 import {mountScopeShell} from "../components/scope_shell.js";
 import {mountScopeModule} from "../components/scope_module.js";
+import {initTooltips} from "../components/shared/tooltip.js";
+const scope = observable.params.scope;
+if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated && (region.modules || []).includes("funding"))) throw new Error(`Unknown scope: ${scope}`);
+const config = fundingScopeConfig(scope);
+document.querySelector("#funding-page").innerHTML = renderFundingMarkup(scope);
 mountScopeShell(document.querySelector("[data-scope-shell]"), scope);
-mountScopeModule(document.querySelector("#scope-module-content"), "funding", scope);
+if (config.hasAwards) {
+  initTooltips(document);
+  mountFunding(document.querySelector("#funding-root"), {scope});
+} else {
+  mountScopeModule(document.querySelector("#scope-module-content"), "funding", scope);
+}
 ```

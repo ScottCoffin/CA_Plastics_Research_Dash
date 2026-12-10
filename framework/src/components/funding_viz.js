@@ -137,14 +137,14 @@ function emptyText(text) {
 // ---- Markup builders (pure) -------------------------------------------------------------------
 
 // Stat tiles: the <dl class="atlas-kpis"> host is already in the page; these are its children.
-export function tilesHtml(m) {
-  const tile = (icon, title, value, note) => `<div class="atlas-kpi"><dt class="atlas-kpi__label">${iconHtml(icon)}${title}</dt>`
+export function tilesHtml(m, geography = {key: "ca", label: "California-led", note: "share of awards led from California"}) {
+  const tile = (icon, title, value, note, attrs = "") => `<div class="atlas-kpi"${attrs}><dt class="atlas-kpi__label">${iconHtml(icon)}${title}</dt>`
     + `<dd class="atlas-kpi__value">${value}</dd>${note ? `<dd class="atlas-kpi__note">${note}</dd>` : ""}</div>`;
   return tile("coins", "Awards", fmtInt(m.awards))
     + tile("scale", "Funder agencies", fmtInt(m.funders))
     + tile("building", "Recipient organisations", fmtInt(m.orgs))
-    + tile("grid", "Sectors", fmtInt(m.sectors))
-    + tile("home", "California-led", m.awards ? `${Math.round(m.caShare * 100)}%` : "n/a", "share of awards led from California");
+    + tile("grid", "Sectors", fmtInt(m.sectors), "", m.hideSectors ? ' data-kpi="sectors" hidden' : ' data-kpi="sectors"')
+    + tile("home", geography.label, m.awards ? `${Math.round((geography.share ?? m.caShare) * 100)}%` : "n/a", geography.note);
 }
 
 function kindLabel(n) {
@@ -354,7 +354,7 @@ export function matrixTableHtml(m, labels, T, {plain = false, selected = new Set
 // ---- Mount ------------------------------------------------------------------------------------
 
 // Mounts the visualizations into container once. update(rows, sectorLabels) redraws every view.
-export function mountFundingViz(container) {
+export function mountFundingViz(container, {geography = {key: "ca", label: "California-led", note: "share of awards led from California"}} = {}) {
   if (!container) throw new Error("mountFundingViz needs a container element");
   const T = globalThis.AtlasTopics || null;
   container.classList.add("fv-root");
@@ -475,7 +475,10 @@ export function mountFundingViz(container) {
   }
 
   function renderAll() {
-    host("tiles").innerHTML = tilesHtml(tileMetrics(state.vrows));
+    const metrics = tileMetrics(state.vrows);
+    metrics.hideSectors = new Set(state.raw.map((row) => String(row.sector || "").trim()).filter((value) => value && value.toLowerCase() !== "unknown")).size < 2;
+    if (geography.key === "state") metrics.geoShare = state.raw.length ? state.raw.filter((row) => Boolean(row.org_state)).length / state.raw.length : 0;
+    host("tiles").innerHTML = tilesHtml(metrics, {...geography, share: geography.key === "state" ? metrics.geoShare : metrics.caShare});
     renderSankey();
     renderYears();
     const orgs = topOrgs(state.vrows, 12);
