@@ -315,6 +315,7 @@ class RawWorkFields:
     is_oa: bool = False
     oa_url: str | None = None
     first_seen: str = ""
+    cited_by_year: tuple[tuple[int, int], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -389,6 +390,17 @@ def _raw_fields(record: Mapping[str, Any]) -> RawWorkFields:
     source = _mapping(_mapping(record.get("primary_location")).get("source"))
     location = _mapping(record.get("best_oa_location") or record.get("primary_location"))
     open_access = _mapping(record.get("open_access"))
+    cited_by_year = tuple(
+        sorted(
+            (entry["year"], entry["cited_by_count"])
+            for entry in record.get("counts_by_year") or ()
+            if isinstance(entry, Mapping)
+            and isinstance(entry.get("year"), int)
+            and not isinstance(entry.get("year"), bool)
+            and isinstance(entry.get("cited_by_count"), int)
+            and not isinstance(entry.get("cited_by_count"), bool)
+        )
+    )
     return RawWorkFields(
         abstract=_text(_abstract_text(record.get("abstract_inverted_index"))),
         topic_names=tuple(topic_names.values()),
@@ -400,6 +412,7 @@ def _raw_fields(record: Mapping[str, Any]) -> RawWorkFields:
             or _text(location.get("landing_page_url"))
             or _text(location.get("pdf_url"))
         ),
+        cited_by_year=cited_by_year,
     )
 
 
@@ -413,6 +426,15 @@ def raw_fields_from_row(values: Mapping[str, Any]) -> RawWorkFields:
         is_oa=bool(values.get("is_oa", False)),
         oa_url=values.get("oa_url"),
         first_seen=values.get("first_seen") or "",
+        cited_by_year=tuple(
+            (entry["year"], entry["count"])
+            for entry in values.get("cited_by_year") or ()
+            if isinstance(entry, Mapping)
+            and isinstance(entry.get("year"), int)
+            and not isinstance(entry.get("year"), bool)
+            and isinstance(entry.get("count"), int)
+            and not isinstance(entry.get("count"), bool)
+        ),
     )
 
 
@@ -683,7 +705,13 @@ def build_region_export(
 
     author_metrics = _read_region_author_metrics(metrics_path)
     author_rows = _index_authors(
-        included, code, works_by_id, names, rows_by_work, author_metrics=author_metrics
+        included,
+        code,
+        works_by_id,
+        names,
+        rows_by_work,
+        author_metrics=author_metrics,
+        raw=inputs.raw,
     )
     indexed = {a["author_id"] for a in author_rows if a["work_count"] >= MIN_AUTHOR_WORKS}
     authors = [a for a in author_rows if a["author_id"] in indexed]
@@ -950,6 +978,7 @@ def _index_authors(
     rows_by_work: Mapping[str, list[Mapping[str, Any]]],
     *,
     author_metrics: Mapping[str, Mapping[str, Any]] | None = None,
+    raw: Mapping[str, RawWorkFields] | None = None,
 ) -> list[dict[str, Any]]:
     """Region authors on included works, with all their included works and institutions."""
     work_ids: defaultdict[str, set[str]] = defaultdict(set)
@@ -978,6 +1007,18 @@ def _index_authors(
                 years[aid].append(year)
     authors = []
     author_metrics = author_metrics or {}
+    raw = raw or {}
+    current_year = datetime.now(UTC).year
+    plastic_by_year: dict[str, dict[int, int]] = {}
+    for aid in work_ids.keys() & in_region:
+        if len(work_ids[aid]) < MIN_AUTHOR_WORKS:
+            continue
+        yearly: defaultdict[int, int] = defaultdict(int)
+        for wid in work_ids[aid]:
+            for year, count in raw.get(wid, RawWorkFields()).cited_by_year:
+                yearly[year] += count
+        plastic_by_year[aid] = dict(yearly)
+    rising = expert_metrics.rising_scores(plastic_by_year, current_year)
     for aid in sorted(work_ids.keys() & in_region):
         ys = years.get(aid, [])
         first = min(ys) if ys else None
@@ -992,7 +1033,7 @@ def _index_authors(
         if not isinstance(career_year, int) or isinstance(career_year, bool):
             career_year = None
         h_index = metrics.get("h_index")
-        current_year = datetime.now(UTC).year
+        rising_score, rising_pct = rising.get(aid, (None, None))
         authors.append(
             {
                 "author_id": aid,
@@ -1019,8 +1060,8 @@ def _index_authors(
                 "plastic_citations": plastic_citations,
                 "plastic_works_count": len(work_ids[aid]),
                 "primary_affiliations": None,
-                "rising_pct": None,
-                "rising_score": None,
+                "rising_pct": rising_pct,
+                "rising_score": rising_score,
                 "work_count": len(work_ids[aid]),
                 "work_ids": sorted(work_ids[aid]),
             }

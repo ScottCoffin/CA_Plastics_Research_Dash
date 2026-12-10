@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 from typing import Any
 
+import pyarrow as pa
 import pyarrow.parquet as pq
 
-from atlas.build.region_export import read_raw_fields
+from atlas.build.region_export import raw_fields_from_row, read_raw_fields
 from atlas.ingest.global_partition import (
     WORK_RAW_FIELDS_FILE,
     WORK_RAW_FIELDS_SCHEMA,
@@ -38,6 +39,12 @@ def _record(work_id: str, marker: str) -> dict[str, Any]:
         "primary_location": {"source": {"display_name": f"journal {marker}"}},
         "best_oa_location": {"landing_page_url": f"https://example.org/{marker}"},
         "open_access": {"is_oa": True, "oa_url": f"https://oa.example/{marker}"},
+        "counts_by_year": [
+            {"year": 2024, "cited_by_count": 4},
+            {"year": 2022, "cited_by_count": 2},
+            {"year": "2023", "cited_by_count": 3},
+            {"year": 2025, "cited_by_count": "5"},
+        ],
     }
 
 
@@ -110,11 +117,19 @@ def test_raw_fields_table_matches_fetch_order_oracle_with_aliases_and_tombstones
             "is_oa": fields.is_oa,
             "oa_url": fields.oa_url,
             "first_seen": fields.first_seen,
+            "cited_by_year": [
+                {"year": year, "count": count} for year, count in fields.cited_by_year
+            ],
         }
 
     assert set(actual) == {row["work_id"] for row in pq.read_table(result.works_path).to_pylist()}
     assert actual["W2"]["journal"] == "journal fetch-latest"
     assert actual["W2"]["first_seen"] == "2026-12-01T00:00:00-05:00"
+    assert actual["W2"]["cited_by_year"] == [
+        {"year": 2022, "count": 2},
+        {"year": 2024, "count": 4},
+    ]
+    assert raw_fields_from_row(actual["W2"]).cited_by_year == ((2022, 2), (2024, 4))
     assert actual["W4"]["first_seen"] == ""
     assert actual["W5"]["first_seen"] == ""
     assert actual["W6"]["first_seen"] == ""
@@ -150,3 +165,27 @@ def test_partition_check_rejects_missing_or_invalid_raw_fields_table(tmp_path: P
     )
     raw_fields.write_bytes(b"not parquet")
     assert any("work_raw_fields" in problem for problem in check_outputs(out))
+
+
+def test_reader_accepts_legacy_eight_column_raw_fields_parquet(tmp_path: Path) -> None:
+    legacy_schema = pa.schema(list(WORK_RAW_FIELDS_SCHEMA)[:-1])
+    path = tmp_path / "legacy.parquet"
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {
+                    "work_id": "W1",
+                    "abstract": None,
+                    "topic_names": [],
+                    "primary_topic_name": "",
+                    "journal": None,
+                    "is_oa": False,
+                    "oa_url": None,
+                    "first_seen": "",
+                }
+            ],
+            schema=legacy_schema,
+        ),
+        path,
+    )
+    assert read_work_raw_fields(path)["W1"]["cited_by_year"] is None

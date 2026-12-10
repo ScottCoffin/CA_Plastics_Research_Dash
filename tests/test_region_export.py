@@ -8,6 +8,7 @@ import json
 import random
 import subprocess
 import sys
+from datetime import datetime
 from pathlib import Path
 
 import pyarrow as pa
@@ -141,6 +142,77 @@ def _export(
     )
 
 
+def test_region_rising_scores_use_region_work_citations_and_threshold(monkeypatch):
+    class FixedDateTime:
+        @staticmethod
+        def now(tz):
+            return datetime(2026, 7, 1, tzinfo=tz)
+
+    monkeypatch.setattr(rx, "datetime", FixedDateTime)
+    years = range(2021, 2026)
+    citation_series = {
+        "A1": [0, 1, 2, 3, 4],
+        "A2": [4, 3, 2, 1, 0],
+        "A3": [1, 0, 0, 0, 0],
+    }
+    works_by_id = {}
+    rows_by_work = {}
+    raw = {}
+    names = {}
+    for author_id, counts in citation_series.items():
+        names[author_id] = author_id
+        for index, (year, count) in enumerate(zip(years, counts, strict=True)):
+            work_id = f"{author_id}-W{index}"
+            works_by_id[work_id] = _work(work_id, year, work_id)
+            rows_by_work[work_id] = [_auth(work_id, 1, author_id, author_id, "I1")]
+            raw[work_id] = rx.RawWorkFields(cited_by_year=((year, count),))
+        # The export's minimum is two works per author.
+        second_id = f"{author_id}-W5"
+        works_by_id[second_id] = _work(second_id, 2025, second_id)
+        rows_by_work[second_id] = [_auth(second_id, 1, author_id, author_id, "I1")]
+        raw[second_id] = rx.RawWorkFields(cited_by_year=((2025, 0),))
+
+    authors = rx._index_authors(
+        list(works_by_id),
+        "NO",
+        works_by_id,
+        names,
+        rows_by_work,
+        raw=raw,
+    )
+    by_id = {author["author_id"]: author for author in authors}
+    # Five-year field shares yield slopes of +25 and -21 percentage points/year.
+    assert by_id["A1"]["rising_score"] == 25.0
+    assert by_id["A1"]["rising_pct"] == 100
+    assert by_id["A2"]["rising_score"] == -21.0
+    assert by_id["A2"]["rising_pct"] == 0
+    assert by_id["A3"]["rising_score"] is None
+    assert by_id["A3"]["rising_pct"] is None
+
+
+def test_region_rising_stays_null_without_yearly_citation_data(monkeypatch):
+    class FixedDateTime:
+        @staticmethod
+        def now(tz):
+            return datetime(2026, 7, 1, tzinfo=tz)
+
+    monkeypatch.setattr(rx, "datetime", FixedDateTime)
+    works = {f"W{i}": _work(f"W{i}", 2024, f"Work {i}") for i in (1, 2)}
+    authors = rx._index_authors(
+        ["W1", "W2"],
+        "NO",
+        works,
+        {"A1": "Author"},
+        {
+            "W1": [_auth("W1", 1, "A1", "Author", "I1")],
+            "W2": [_auth("W2", 1, "A1", "Author", "I1")],
+        },
+        raw={},
+    )
+    assert authors[0]["rising_score"] is None
+    assert authors[0]["rising_pct"] is None
+
+
 def test_schema_version_matches_california_builder():
     assert rx.SCHEMA_VERSION == CA_SCHEMA_VERSION
 
@@ -255,6 +327,7 @@ def test_region_author_metrics_and_work_based_plastics_counts(tmp_path):
     assert indexed["A1"]["early_career"] is None
     assert indexed["A1"]["m_quotient"] is None
     assert indexed["A1"]["rising_pct"] is None
+    assert indexed["A1"]["rising_score"] is None
     file_author = export.author_files["A1"]["author"]
     assert file_author["h_index"] == 8 and file_author["cited_by_count"] == 91
     assert file_author["plastic_works_count"] == 2 and file_author["plastic_citations"] == 6

@@ -7,6 +7,10 @@ import {escapeHtml, loadJson, pageUrl, regionFileUrl, regionSlug} from "./atlas.
 
 export const SORT_KEYS = ["ca_works", "cited_by", "h_index", "plastic_citations", "plastic_works", "m_quotient", "rising"];
 export const SORT_FIELDS = Object.freeze({cited_by: "cited_by_count", h_index: "h_index", plastic_citations: "plastic_citations", plastic_works: "plastic_works_count", m_quotient: "m_quotient", rising: "rising_score"});
+
+export function hasNumericRisingPct(authors) {
+  return authors.some((author) => typeof author.rising_pct === "number" && Number.isFinite(author.rising_pct));
+}
 // Owner request 2026-11-12: experts default to plastics citations.
 export const DEFAULT_SORT = "plastic_citations";
 const OA_VALUES = ["", "oa", "closed"];

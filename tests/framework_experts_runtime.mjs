@@ -2,6 +2,7 @@
 // (framework/src/components/experts_model.js) and asserts the classic-site behaviour it ports:
 // filters, default sort with nulls last, hash round trip (incl. legacy #experts?), CSV rows.
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import "../framework/src/components/shared/topics.js";
 import {
   buildLookups,
@@ -10,6 +11,7 @@ import {
   expertMetricsHtml,
   filterAuthors,
   formatExpertHash,
+  hasNumericRisingPct,
   formatExpertQuery,
   loadScopeSummary,
   needsAuthorDirectory,
@@ -54,6 +56,8 @@ const institutions = [
 ];
 
 const lookups = buildLookups(index, institutions);
+assert.equal(hasNumericRisingPct([{rising_pct: null}, {rising_pct: "90"}]), false, "region rising stays locked without a numeric percentile");
+assert.equal(hasNumericRisingPct([{rising_pct: 90}]), true, "region rising unlocks when an author has a numeric percentile");
 const summaries = index.authors.map((author) => summarizeAuthor(author, lookups.worksById, lookups.institutionsById));
 const byId = new Map(summaries.map((author) => [author.author_id, author]));
 const run = (overrides, rankedIds = null) => filterAuthors(summaries, {...defaultFilters(), ...overrides}, rankedIds).map((author) => author.author_id);
@@ -249,5 +253,28 @@ try {
 } finally {
   globalThis.fetch = realFetch;
 }
+
+// Region rising sort stays disabled without a loaded percentile, then unlocks with one.
+const expertsSource = readFileSync(new URL("../framework/src/components/experts.js", import.meta.url), "utf8");
+const risingAvailabilitySource = expertsSource.match(/function updateRisingSortAvailability\(authors\) \{[\s\S]*?\n\}/)?.[0];
+assert.ok(risingAvailabilitySource, "experts page exposes its rising-sort availability logic");
+const checkRisingAvailability = new Function(
+  "state", "$", "document", "DEFAULT_SORT", "writeHash", "hasNumericRisingPct",
+  `${risingAvailabilitySource}; return updateRisingSortAvailability;`
+);
+const risingOption = {disabled: false};
+const select = {
+  querySelector: () => risingOption,
+  append: () => assert.fail("the sort option already exists in this test"),
+};
+const optionState = {currentScope: "norway", risingAvailable: false, filters: {...defaultFilters(), sort: "plastic_citations"}};
+checkRisingAvailability(optionState, () => select, {}, "plastic_citations", () => {}, hasNumericRisingPct)([
+  {author_id: "A1", rising_pct: null},
+]);
+assert.equal(risingOption.disabled, true);
+checkRisingAvailability(optionState, () => select, {}, "plastic_citations", () => {}, hasNumericRisingPct)([
+  {author_id: "A2", rising_pct: 75},
+]);
+assert.equal(risingOption.disabled, false);
 
 console.log("framework_experts_runtime: all assertions passed");

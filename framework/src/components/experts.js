@@ -21,6 +21,7 @@ import {
   expertRowHtml,
   filterAuthors,
   formatExpertHash,
+  hasNumericRisingPct,
   loadScopeSummary,
   needsAuthorDirectory,
   orderTopicWeights,
@@ -50,6 +51,7 @@ const state = {
   data: null,
   scope: null,
   currentScope: regionSlug(),
+  risingAvailable: false,
   page: 0,
   pageRequest: 0,
   drawerRequest: 0,
@@ -196,9 +198,9 @@ function applyControls() {
 
 function readHash() {
   const {filters, author} = parseExpertHash(window.location.hash);
-  // EM-SCOPE-3: every scope uses the California Authors design and its URL state. Rising needs
-  // citation history that region author exports do not carry.
-  state.filters = state.currentScope === "california" || !REGION_UNSORTABLE.includes(filters.sort) ? filters : {...filters, sort: DEFAULT_SORT};
+  state.filters = state.currentScope === "california" || !state.data || state.risingAvailable || filters.sort !== "rising"
+    ? filters
+    : {...filters, sort: DEFAULT_SORT};
   state.pendingAuthor = author;
   state.page = parseExpertPage(window.location.hash);
 }
@@ -312,6 +314,7 @@ async function renderExperts() {
     state.page = page;
     updatePager(page, summary.pageSize, ordinals.length);
     const rows = await pages.rows(ordinals.slice(page * summary.pageSize, (page + 1) * summary.pageSize));
+    updateRisingSortAvailability(rows);
     if (request === state.pageRequest) showExperts(rows.map(prepareAuthor), ordinals.length, summary.count);
   } catch (error) {
     if (request === state.pageRequest) showLoadFailure(error);
@@ -592,8 +595,25 @@ async function exportCsv() {
 
 // Region author lists have no California basis or current-affiliation data.
 const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter"];
-// Region exports carry no rising citation history.
-const REGION_UNSORTABLE = ["rising"];
+function updateRisingSortAvailability(authors) {
+  if (state.currentScope === "california") return;
+  const select = $("expert-sort");
+  let option = select.querySelector('option[value="rising"]');
+  if (!option) {
+    option = document.createElement("option");
+    option.value = "rising";
+    option.textContent = "Rising (percentile)";
+    select.append(option);
+  }
+  if (hasNumericRisingPct(authors)) {
+    state.risingAvailable = true;
+  }
+  option.disabled = !state.risingAvailable;
+  if (!state.risingAvailable && state.filters.sort === "rising") {
+    state.filters = {...state.filters, sort: DEFAULT_SORT};
+    writeHash();
+  }
+}
 function hideRegionOnlyControls() {
   if (state.currentScope === "california") return;
   for (const id of REGION_ONLY_HIDDEN_FILTERS) {
@@ -612,7 +632,7 @@ async function loadData(scope = regionSlug()) {
     const summary = await loadScopeSummary("authors", scope);
     if (summary) {
       const pages = scopePageSource("authors", summary.pageSize, scope);
-      const [index] = await Promise.all([loadJson("views/authors_index.json", {url: (path) => regionFileUrl(scope, path)}), pages.page(0)]);
+      const [index, firstPage] = await Promise.all([loadJson("views/authors_index.json", {url: (path) => regionFileUrl(scope, path)}), pages.page(0)]);
       if (signal.aborted) return;
       const aggregate = index.schema === "authors-index-pointer-v1";
       if (!aggregate && index.years.length !== summary.count) throw new Error("Authors summary and index are out of sync");
@@ -621,6 +641,7 @@ async function loadData(scope = regionSlug()) {
       state.scope = {summary, pages, index, slug: scope, aggregate};
       state.data = {institutions};
       state.lookups = buildLookups(null, institutions);
+      updateRisingSortAvailability(firstPage);
       if (aggregate && state.filters.sort === DEFAULT_SORT) state.filters = {...state.filters, sort: "ca_works"};
     } else {
       const [index, institutions] = await Promise.all(["index.json", "institutions.json"].map((path) => loadJson(path, {url: (file) => regionFileUrl(scope, file)})));
@@ -629,6 +650,7 @@ async function loadData(scope = regionSlug()) {
       state.scope = null;
       state.data = {index, institutions: institutions.institutions || []};
       state.lookups = buildLookups(index, state.data.institutions);
+      updateRisingSortAvailability(index.authors);
     }
     state.summaries = null;
     state.rankSearch = null;
@@ -706,6 +728,7 @@ export function mountExperts(scope = regionSlug()) {
   state.data = null;
   state.scope = null;
   state.currentScope = scope;
+  state.risingAvailable = false;
   state.page = 0;
   state.drawerRequest += 1;
   state.institutionOptionsReady = false;

@@ -432,3 +432,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | NAV-COLLAPSE review | Gemini (agy, gemini-4-hydrogen-medium) | Second opinion on the header diff | Partial answer before a 429 quota stop (resets in about 115 h); its two findings (lost Regions picker, no landmark) were fixed |
 | 2026-12-10 | GX-6 Wikidata batching | Codex Luna (atlas81) | Query Wikidata in 200-ORCID batches instead of one author per request | Accepted; 27 tests |
 | 2026-12-10 | GX-6 credit order | Lead (inline) | Photo captions read "Own work"; credit the Commons Artist first like build_author_photos.py | Fixed, republished 254 PUTs |
+| 2026-12-10 | GP-SCALE-6 slice 4 (region rising) | Codex Luna (atlas84) | Rising score for region authors from raw counts_by_year | Accepted after lead guard for a null counts_by_year; Thailand rebuilt |

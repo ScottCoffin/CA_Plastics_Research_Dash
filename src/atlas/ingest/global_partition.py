@@ -147,8 +147,13 @@ WORK_RAW_FIELDS_SCHEMA = pa.schema(
         pa.field("is_oa", pa.bool_()),
         pa.field("oa_url", pa.string()),
         pa.field("first_seen", pa.string()),
+        pa.field(
+            "cited_by_year",
+            pa.list_(pa.struct([("year", pa.int32()), ("count", pa.int32())])),
+        ),
     ]
 )
+_LEGACY_WORK_RAW_FIELDS_SCHEMA = pa.schema(list(WORK_RAW_FIELDS_SCHEMA)[:-1])
 
 _PMID_TAIL = re.compile(r"(\d+)$")
 _RAW_BOUNDARY = r"(?<![A-Za-z]){}(?![A-Za-z])"
@@ -639,6 +644,9 @@ def _work_raw_fields_table(
                 "is_oa": fields.is_oa,
                 "oa_url": _raw_text(fields.oa_url),
                 "first_seen": fields.first_seen,
+                "cited_by_year": [
+                    {"year": year, "count": count} for year, count in fields.cited_by_year
+                ],
             }
         )
     return pa.Table.from_pylist(rows, schema=WORK_RAW_FIELDS_SCHEMA)
@@ -670,7 +678,10 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         problems.append("authorships.parquet schema differs from AUTHORSHIPS_SCHEMA")
     if not institutions.schema.equals(INSTITUTIONS_SCHEMA, check_metadata=False):
         problems.append("institutions.parquet schema differs from INSTITUTIONS_SCHEMA")
-    if not raw_fields.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False):
+    if not (
+        raw_fields.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False)
+        or raw_fields.schema.equals(_LEGACY_WORK_RAW_FIELDS_SCHEMA, check_metadata=False)
+    ):
         problems.append("work_raw_fields.parquet schema differs from WORK_RAW_FIELDS_SCHEMA")
     if problems:
         return problems
@@ -717,7 +728,13 @@ def read_work_raw_fields(
 ) -> dict[str, dict[str, Any]]:
     """Read side-table rows, optionally restricting the result to canonical work IDs."""
     table = pq.read_table(path)
-    if not table.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False):
+    legacy_schema = table.schema.equals(_LEGACY_WORK_RAW_FIELDS_SCHEMA, check_metadata=False)
+    if legacy_schema:
+        table = table.append_column(
+            "cited_by_year",
+            pa.nulls(table.num_rows, type=WORK_RAW_FIELDS_SCHEMA.field("cited_by_year").type),
+        )
+    elif not table.schema.equals(WORK_RAW_FIELDS_SCHEMA, check_metadata=False):
         raise ValueError(f"{path}: schema differs from WORK_RAW_FIELDS_SCHEMA")
     wanted = None if work_ids is None else set(work_ids)
     result: dict[str, dict[str, Any]] = {}
