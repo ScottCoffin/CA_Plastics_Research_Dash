@@ -39,6 +39,7 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
   continuous Goal-mode run may seal multiple checkpoints sequentially.
 
 ## Key decisions (links to DECISIONS.md IDs)
+- Remaining work and owner gates: `.agent/ROADMAP_STATUS.md` (one overwritten snapshot; 2026-12-10: 78 open, ~44 owner-gated, H9/H39 labels gate the ~30-task classifier chain; PUBLIC-LAUNCH then MANUSCRIPT-NC come last).
 - ADR-001: use official Pages actions, a daily off-peak deploy, a stale-run
   watchdog, and an opt-in monthly keepalive commit.
 - ADR-002: keep the repository public, use GitHub Actions Pages, enable guarded
