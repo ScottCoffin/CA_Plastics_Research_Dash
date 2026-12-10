@@ -1,5 +1,11 @@
 /* Shared search surfaces for the shell combobox and regional/global result pages. */
 
+.plv-nav a[aria-label="Search all regions and authors"] {
+  display: inline-flex;
+  min-height: 24px;
+  align-items: center;
+}
+
 @media (min-width: 52.01rem) {
   .atlas-header__search[data-atlas-site-search] {
     position: relative;

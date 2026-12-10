@@ -33,7 +33,11 @@ from atlas.regions.atlas import atlas_regions  # noqa: E402
 
 BASELINE = ROOT / "config" / "a11y_baseline.json"
 AXE_JS = ROOT / "framework" / "node_modules" / "axe-core" / "axe.min.js"
-VIEWPORTS = {"desktop": {"width": 1440, "height": 900}, "mobile": {"width": 390, "height": 844}}
+VIEWPORTS = {
+    "desktop": {"width": 1440, "height": 900},
+    "tablet": {"width": 1024, "height": 768},
+    "mobile": {"width": 390, "height": 844},
+}
 REGION_VIEWS = (
     "",
     "authors",
@@ -45,11 +49,31 @@ REGION_VIEWS = (
     "about",
     "glossary",
 )
+OPTIONAL_PAGE_SOURCES = {
+    "/funding": "funding.md",
+    "/updates": "updates.md",
+    "/updates/confirm": "updates/confirm.md",
+    "/updates/manage": "updates/manage.md",
+    "/updates/unsubscribe": "updates/unsubscribe.md",
+    "/author": "author.md",
+    "/united-states/funding": "[scope]/funding.md",
+}
+
+
+def optional_page_routes(framework_src: Path) -> list[str]:
+    """Return optional routes whose static or dynamic Framework page source exists."""
+    return [
+        route
+        for route, source in OPTIONAL_PAGE_SOURCES.items()
+        if (framework_src / source).is_file()
+    ]
 
 
 def discover_routes(repo: Path = ROOT) -> list[str]:
     """Return global, GP-1 California, and region size-band routes in stable order."""
     routes = ["/", "/explore", "/groups", "/ambassadors", "/about", "/methods"]
+    framework_src = repo / "framework" / "src"
+    routes.extend(optional_page_routes(framework_src))
     contract = json.loads(
         (repo / "config" / "gp1_california_contract.json").read_text(encoding="utf-8")
     )

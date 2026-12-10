@@ -74,12 +74,13 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p scratch/lighthouse
-          for page in landing explore groups california; do
+          for page in landing explore groups california funding; do
             case "$page" in
               landing) path="" ;;
               explore) path="explore" ;;
               groups) path="groups" ;;
               california) path="california/" ;;
+              funding) path="funding" ;;
             esac
             npx --yes lighthouse@12.8.2 "http://127.0.0.1:8765/CA_Plastics_Research_Dash/$path" \
               --output=json --output-path="scratch/lighthouse/$page.json" \

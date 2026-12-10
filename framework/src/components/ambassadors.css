@@ -45,10 +45,10 @@ body:has(.am) #observablehq-footer { display: none; }
 .am .pv-region-menu ul, .am .pv-region-footer ul { margin: 0; padding: 0; list-style: none; }
 .am .pv-region-menu nav a { display: block; padding: 10px; }
 .am .pv-region-menu nav a:hover { background: var(--pv-wash); }
-.am .pv-region-search { display: flex; min-width: 170px; max-width: 250px; flex: 1 1 210px; gap: 6px; }
+.am .pv-region-search { display: flex; min-width: 0; max-width: 250px; flex: 1 1 210px; gap: 6px; }
 .am .pv-region-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .am .pv-region-search input { width: 100%; min-width: 0; height: 40px; padding: 8px 10px; border: 1px solid var(--pv-ink-2); background: var(--pv-paper); color: var(--pv-ink); font: 400 14px/1.3 var(--pv-sans); }
-.am .pv-region-search button { min-width: 70px; }
+.am .pv-region-search button { height: 40px; min-height: 40px; min-width: 70px; flex: none; white-space: nowrap; }
 .am .pv-region-main-links { display: flex; flex: 0 0 auto; gap: 14px; white-space: nowrap; }
 .am .pv-region-main-links a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .am .pv-region-header :focus-visible, .am .pv-region-footer :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }

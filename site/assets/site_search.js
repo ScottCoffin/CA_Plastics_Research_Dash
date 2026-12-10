@@ -9,6 +9,9 @@
   var BASE = script && script.src ? new URL("../", script.src) : new URL("./", location.href);
   var REGION = "california";
   var REGION_ROW = null;
+  var GLOBAL_AUTHOR_BASE = "https://data.plastiverse.live/gx3/";
+  var globalAuthorBasePromise = null;
+  var globalAuthorShards = new Map();
   var routing = import(new URL("assets/region-data/atlas.js", BASE).href).then(function (atlas) {
     REGION = atlas.regionSlug(location.href);
     return import(new URL("assets/region-data/region_registry.js", BASE).href).then(function (registry) {
@@ -29,6 +32,7 @@
   };
   var store = {status: "idle", types: [], items: [], promise: null};
   var uiByForm = new WeakMap();
+  var inputTimers = new WeakMap();
   var counter = 0;
 
   function el(tag, attrs, text) {
@@ -176,11 +180,15 @@
     return -1;
   }
 
-  function search(query) {
+  function search(query, extraAuthors) {
     var terms = words(normalize(query).trim());
     if (!terms.length) return [];
     var hits = [];
     store.items.forEach(function (item) {
+      var score = rank(item, terms);
+      if (score >= 0) hits.push({item: item, rank: score});
+    });
+    (extraAuthors || []).forEach(function (item) {
       var score = rank(item, terms);
       if (score >= 0) hits.push({item: item, rank: score});
     });
@@ -209,12 +217,88 @@
     return count === 1 ? "1 result" : count + " results";
   }
 
-  function searchUrl(query) {
-    return new URL(REGION + "/search#" + new URLSearchParams({q: query}).toString(), BASE).href;
+  function searchUrl(query, form) {
+    var params = new URLSearchParams({q: query});
+    if (form && form.getAttribute("data-atlas-search-scope") === "global") {
+      params.set("scope", "global");
+      return new URL("california/search?" + params.toString(), BASE).href;
+    }
+    return new URL(REGION + "/search?" + params.toString(), BASE).href;
   }
 
   function expertsUrl(query) {
     return new URL(REGION + "/authors#" + new URLSearchParams({search: query}).toString(), BASE).href;
+  }
+
+  function authorProfileHref(id) {
+    return new URL("author#author=" + encodeURIComponent(id), BASE).href;
+  }
+
+  function globalAuthorBase() {
+    if (!globalAuthorBasePromise) {
+      globalAuthorBasePromise = import(new URL("components/global_author.js", BASE).href).then(
+        function (module) { return module.resolveGlobalAuthorBase(location.search, location.href); },
+        function () { return GLOBAL_AUTHOR_BASE; }
+      );
+    }
+    return globalAuthorBasePromise;
+  }
+
+  function authorPrefixes(query) {
+    var prefixes = new Set();
+    String(query || "").normalize("NFKD").toLowerCase().replace(/\u00df/g, "ss").replace(/\u03c2/g, "\u03c3").split(/[^\p{L}\p{N}]+/u).forEach(function (word) {
+      var prefix = Array.from(word).filter(function (character) { return /\p{L}/u.test(character); }).slice(0, 2).join("");
+      if (prefix.length === 2) prefixes.add(prefix);
+    });
+    return Array.from(prefixes);
+  }
+
+  function fetchGlobalAuthorShard(prefix, baseUrl) {
+    var key = baseUrl + "\n" + prefix;
+    if (globalAuthorShards.has(key)) return globalAuthorShards.get(key);
+    var request = fetch(new URL("search/" + encodeURIComponent(prefix) + ".json", baseUrl).href, {credentials: "omit"})
+      .then(function (response) {
+        if (response.status === 404) return [];
+        if (!response.ok) throw new Error("Global author search HTTP " + response.status);
+        return response.json();
+      })
+      .then(function (payload) {
+        if (!payload || !Array.isArray(payload.entries)) throw new Error("Global author search has an unsupported format");
+        return payload.entries.filter(function (row) {
+          return Array.isArray(row) && /^A\d+$/.test(String(row[0] || "")) && String(row[1] || "");
+        });
+      });
+    globalAuthorShards.set(key, request);
+    request.catch(function () {
+      if (globalAuthorShards.get(key) === request) globalAuthorShards.delete(key);
+    });
+    return request;
+  }
+
+  function loadGlobalAuthors(query) {
+    if (String(query || "").trim().length < 2) return Promise.resolve([]);
+    var prefixes = authorPrefixes(query);
+    if (!prefixes.length) return Promise.resolve([]);
+    return globalAuthorBase().then(function (baseUrl) {
+      return Promise.all(prefixes.map(function (prefix) { return fetchGlobalAuthorShard(prefix, baseUrl); }));
+    }).then(function (shards) {
+      var expertType = store.types.indexOf("expert");
+      if (expertType < 0) return [];
+      var unique = new Map();
+      shards.forEach(function (rows) {
+        rows.forEach(function (row) { if (!unique.has(row[0])) unique.set(row[0], row); });
+      });
+      return Array.from(unique.values()).map(function (row) {
+        var works = Number(row[2]) || 0;
+        var detail = works.toLocaleString() + (works === 1 ? " work" : " works");
+        if (row[3]) detail += " \u00b7 " + row[3];
+        return prepare([expertType, row[1], detail, authorProfileHref(row[0])]);
+      });
+    });
+  }
+
+  function isGlobalForm(form) {
+    return form && form.getAttribute("data-atlas-search-scope") === "global";
   }
 
   function formOf(target) {
@@ -244,7 +328,7 @@
     input.setAttribute("aria-controls", list.id);
     input.setAttribute("autocapitalize", "off");
     input.setAttribute("spellcheck", "false");
-    state = {id: id, input: input, list: list, status: status, options: [], active: -1};
+    state = {id: id, form: form, input: input, list: list, status: status, options: [], active: -1};
     uiByForm.set(form, state);
     return state;
   }
@@ -290,9 +374,9 @@
     node.scrollIntoView({block: "nearest"});
   }
 
-  function renderList(state) {
+  function renderList(state, extraAuthors) {
     var query = state.input.value.trim();
-    var hits = search(query);
+    var hits = search(query, extraAuthors);
     clearList(state);
     if (!hits.length) {
       state.list.hidden = true;
@@ -313,7 +397,7 @@
       state.list.appendChild(section);
     });
     state.list.appendChild(
-      option(state, "See all " + countText(hits.length) + " on the search page", "", searchUrl(query), "site-search__all")
+      option(state, "See all " + countText(hits.length) + " on the search page", "", searchUrl(query, state.form), "site-search__all")
     );
     state.list.hidden = false;
     state.input.setAttribute("aria-expanded", "true");
@@ -322,10 +406,13 @@
 
   // Loads the index if needed, then shows the matches for what is in the box now.
   function refresh(state) {
-    return loadIndex().then(
-      function () {
-        if (!state.input.value.trim()) hideList(state);
-        else renderList(state);
+    var query = state.input.value.trim();
+    var authors = isGlobalForm(state.form) ? loadGlobalAuthors(query).catch(function () { return []; }) : Promise.resolve([]);
+    return Promise.all([loadIndex(), authors]).then(
+      function (values) {
+        if (state.input.value.trim() !== query) return;
+        if (!query) hideList(state);
+        else renderList(state, values[1]);
       },
       function () {
         hideList(state);
@@ -346,7 +433,13 @@
   function onInput(event) {
     var form = formOf(event.target);
     if (!form) return;
-    refresh(headerUi(form));
+    var state = headerUi(form);
+    if (!isGlobalForm(form)) {
+      refresh(state);
+      return;
+    }
+    clearTimeout(inputTimers.get(state));
+    inputTimers.set(state, setTimeout(function () { refresh(state); }, 180));
   }
 
   function onFocusIn(event) {
@@ -433,12 +526,18 @@
     }
     loadIndex().then(
       function () {
-        window.location.assign(searchUrl(query));
+        window.location.assign(searchUrl(query, form));
       },
       function () {
         window.location.assign(expertsUrl(query));
       }
     );
+  }
+
+  function isGlobalResultsPage() {
+    var params = new URLSearchParams(location.search);
+    if (params.get("scope") === "global") return true;
+    return new URL("search", BASE).pathname.replace(/\/$/, "") === location.pathname.replace(/\/$/, "");
   }
 
   // The /search page: reads q from the hash (or the query string), lists every match by type.
@@ -466,9 +565,10 @@
         return;
       }
       status.textContent = "Searching for " + query + ".";
-      loadIndex().then(
-        function () {
-          var hits = search(query);
+      Promise.all([loadIndex(), isGlobalResultsPage() ? loadGlobalAuthors(query).catch(function () { return []; }) : Promise.resolve([])]).then(
+        function (values) {
+          if (queryFromUrl() !== query) return;
+          var hits = search(query, values[1]);
           if (!hits.length) {
             status.textContent = "No matches for " + query + ". Try a shorter word.";
             return;
@@ -516,7 +616,33 @@
     show();
   }
 
+  function addGlobalSearchLinks() {
+    var href = new URL("california/search", BASE).href;
+    var globalHref = href + "?scope=global";
+    document.querySelectorAll(".pv-region-menu nav, .gm-mobile-menu nav").forEach(function (nav) {
+      if (Array.from(nav.querySelectorAll("a")).some(function (link) {
+        return link.textContent.trim() === "Search all regions and authors";
+      })) return;
+      var link = el("a", {href: globalHref}, "Search all regions and authors");
+      var list = nav.querySelector("ul");
+      if (list) {
+        var item = el("li");
+        item.appendChild(link);
+        list.insertBefore(item, list.firstChild);
+      } else nav.insertBefore(link, nav.firstChild);
+    });
+    document.querySelectorAll(".plv-nav").forEach(function (nav) {
+      if (Array.from(nav.querySelectorAll("a")).some(function (link) { return link.href === globalHref; })) return;
+      nav.appendChild(el("a", {href: globalHref, "aria-label": "Search all regions and authors"}, "Search"));
+    });
+    document.querySelectorAll(".gx .nav").forEach(function (nav) {
+      if (Array.from(nav.querySelectorAll("a")).some(function (link) { return link.href === globalHref; })) return;
+      nav.appendChild(el("a", {href: globalHref, "aria-label": "Search all regions and authors"}, "Search"));
+    });
+  }
+
   function start() {
+    addGlobalSearchLinks();
     document.querySelectorAll("form[data-atlas-site-search]").forEach(headerUi);
     document.addEventListener("input", onInput);
     document.addEventListener("focusin", onFocusIn);

@@ -152,7 +152,7 @@ function choicesMarkup() {
           <button class="upd-btn" type="button" data-add-browse>Add place</button>
         </div>
       </div>
-      <div class="upd-chips" data-places-chips aria-label="Selected places"></div>
+      <div class="upd-chips" data-places-chips role="group" aria-label="Selected places"></div>
       <p class="upd-status" data-status="places" role="status"></p>
     </fieldset>
 
@@ -170,7 +170,7 @@ function choicesMarkup() {
       <p class="upd-help" id="upd-follow-help">Type a name and pick from the list. You can also paste an OpenAlex link or ID.</p>
       <div class="upd-results" data-follow-results hidden></div>
       <p class="upd-status" data-status="follow-search" role="status"></p>
-      <div class="upd-chips" data-follow-chips aria-label="Followed authors and institutions"></div>
+      <div class="upd-chips" data-follow-chips role="group" aria-label="Followed authors and institutions"></div>
       <p class="upd-status" data-status="follow" role="status"></p>
     </fieldset>
 
@@ -184,7 +184,7 @@ function choicesMarkup() {
       <p class="upd-help" id="upd-journal-help">Type a journal name and pick it from the list. You can also paste an OpenAlex link or source ID.</p>
       <div class="upd-results" data-journal-results hidden></div>
       <p class="upd-status" data-status="journal-search" role="status"></p>
-      <div class="upd-chips" data-journal-chips aria-label="Excluded journals"></div>
+      <div class="upd-chips" data-journal-chips role="group" aria-label="Excluded journals"></div>
       <p class="upd-status" data-status="journal" role="status"></p>
       <div class="upd-switch">
         <input type="checkbox" id="upd-min-on" data-min-on>

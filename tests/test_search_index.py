@@ -254,7 +254,8 @@ def test_header_and_hero_forms_are_the_site_search() -> None:
     index_md = (FW / "src" / "california" / "index.md").read_text(encoding="utf-8")
 
     assert "data-atlas-site-search" in config
-    assert 'action="./search"' in config
+    assert 'action="./california/search"' in config
+    assert 'region ? "./search"' in config
     assert 'name="q"' in config
     assert "Show search" in config and "Hide search" in config
     assert "data-atlas-expert-search" not in config
@@ -272,12 +273,45 @@ def test_client_uses_region_routing_and_implements_the_combobox_contract() -> No
     for attribute in ("aria-expanded", "aria-controls", "aria-activedescendant", "aria-selected"):
         assert attribute in script
     assert 'role: "listbox"' in script
-    assert "search#" in script
+    assert 'new URL(REGION + "/search?"' in script
     assert "authors#" in script
+    assert "function authorProfileHref(id)" in script
+    assert 'credentials: "omit"' in script
+    assert 'String(query || "").trim().length < 2' in script
+    assert "setTimeout(function () { refresh(state); }, 180)" in script
+    assert "function isGlobalResultsPage()" in script
+    assert "Search all regions and authors" in script
+    assert 'role: "group", "aria-labelledby": headingId' in script
+    assert 'expert: "Authors"' in script
     assert "PER_GROUP = 5" in script
     assert 'atlas.regionDataUrl("search_index.json", location.href)' in script
     assert "REGION = atlas.regionSlug(location.href)" in script
     assert script.isascii()
+
+
+def test_global_search_labels_and_region_menu_links() -> None:
+    config = (FW / "observablehq.config.js").read_text(encoding="utf-8")
+    assert config.count("Search regions and authors") >= 3
+    assert 'data-atlas-search-scope="global"' in config
+    assert "../california/search?scope=global" in config
+
+    for name in ("ambassadors.md", "ambassador_moderation.md", "ambassador_terms.md", "quality.md"):
+        page = (FW / "src" / name).read_text(encoding="utf-8")
+        assert 'aria-label="Search regions and authors"' in page
+        assert 'placeholder="Search regions and authors"' in page
+        assert 'href="./california/search?scope=global"' in page
+
+
+def test_header_search_button_keeps_its_target_size_in_every_shell_copy() -> None:
+    css_files = (
+        ROOT / "site/assets/region_shell.css",
+        FW / "src/components/ambassadors.css",
+        FW / "src/components/explore.css",
+    )
+    for path in css_files:
+        css = path.read_text(encoding="utf-8")
+        assert "flex: none; white-space: nowrap" in css
+        assert "height: 40px; min-height: 40px" in css
 
 
 def test_stylesheet_overrides_only_the_header_search_and_targets_are_large_enough() -> None:
@@ -285,6 +319,7 @@ def test_stylesheet_overrides_only_the_header_search_and_targets_are_large_enoug
 
     assert ".atlas-header__search[data-atlas-site-search]" in css
     assert "min-height: 2.75rem" in css
+    assert "min-height: 24px" in css
     assert "@media (min-width: 52.01rem)" in css
 
 
