@@ -27,7 +27,7 @@ pager: false
   </nav>
   <details class="gm-mobile-menu">
   <summary>Menu</summary>
-  <div class="gm-mobile-links" aria-label="Site links">
+  <nav class="gm-mobile-links" aria-label="Site">
     <a href="./explore">Explore the data</a>
     <a href="./groups">Community groups</a>
     <a href="./ambassadors">Ambassadors</a>
@@ -35,7 +35,7 @@ pager: false
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
     <a href="./updates">Get updates</a>
-  </div>
+  </nav>
 </details>
 </header>
 <div id="main" class="wrap" tabindex="-1">

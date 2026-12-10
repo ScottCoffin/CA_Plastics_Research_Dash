@@ -428,3 +428,6 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | AMB-PARENT-REGION slices 1-4 | Codex Sol (atlas76) | Worker derived parent access | Accepted; 457 Vitest + tsc in main; deploy owner-gated (H88) |
 | 2026-12-09 | AMB-PARENT-REGION slice 5 | Codex Luna (atlas78) | Workspace parent chip | Accepted; 25 runtime checks |
 | 2026-12-10 | NET-SCALE label polish | Codex Luna (atlas80) | Community-map label overlap and clipping | Accepted after lead change: drop whole label parts instead of cutting the author count mid-word |
+| 2026-12-10 | NAV-COLLAPSE (NET-SCALE live check) | Codex Luna (atlas80, second use) | Shared header overflowed 861-1000 px; one mobile menu at 1024 px in explore.css, menu on /explore | Accepted after lead changes: Regions button kept beside Menu down to 481 px, menu-only on phones with a Regions link, menu links as a `nav` landmark (from the Gemini review) |
+| 2026-12-10 | NAV-COLLAPSE review | Gemini (agy, gemini-4-hydrogen-medium) | Second opinion on the header diff | Partial answer before a 429 quota stop (resets in about 115 h); its two findings (lost Regions picker, no landmark) were fixed |
+| 2026-12-10 | GX-6 Wikidata batching | Codex Luna (atlas81) | Query Wikidata in 200-ORCID batches instead of one author per request | Accepted; 27 tests |

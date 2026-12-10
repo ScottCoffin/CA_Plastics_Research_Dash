@@ -140,16 +140,3 @@ body:has(.upd) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); 
   .upd .upd-chip-item button { min-width: 44px; }
   .upd .upd-mail-head, .upd .upd-mail-body, .upd .upd-mail-foot { padding-inline: 14px; }
 }
-
-/* Shared site header (same markup as /explore and /groups; base rules come from assets/region_shell.css). */
-.gx .gm-mobile-menu { display: none; position: relative; }
-.gx .gm-mobile-menu > summary { display: inline-flex; align-items: center; justify-content: center; min-width: 68px; min-height: 40px; padding: 6px 10px; border: 1px solid var(--pv-ink); background: var(--pv-paper); cursor: pointer; list-style: none; }
-.gx .gm-mobile-menu > summary::-webkit-details-marker { display: none; }
-.gx .gm-mobile-menu[open] > summary { background: var(--pv-ink); color: var(--pv-paper); }
-.gx .gm-mobile-links { position: absolute; z-index: 45; right: 0; top: calc(100% + 8px); display: grid; width: min(270px, calc(100vw - 32px)); padding: 5px 0; border: 1px solid var(--pv-ink); background: var(--pv-paper); }
-.gx .gm-mobile-links a { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; text-decoration: none; }
-.gx .gm-mobile-links a:hover { background: var(--pv-wash); }
-@media (max-width: 860px) {
-  .gx .nav { display: none; }
-  .gx .gm-mobile-menu { display: block; }
-}

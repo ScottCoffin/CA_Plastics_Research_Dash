@@ -531,3 +531,11 @@ Non-pilot addresses are dropped with no row. Browser autofill can submit a diffe
 - Faster region builds come from side tables in the partition (as `work_raw_fields.parquet` and
   `authorships.parquet` did for region export and pages), not from merging raw scans. Profile one real region
   before briefing a speed change, and time old and new on the same real regions before accepting it.
+
+## 2026-12-10: Live CSS experiments need a CSP bypass; the shared header needs width checks per page
+
+- The live site's CSP blocks `page.add_style_tag`, so an injected candidate rule silently does nothing. Open
+  the page in `browser.new_context(bypass_csp=True)` before measuring a CSS fix against production.
+- The `.gx` header differs per page (a bordered Regions button on explore/groups/funding/updates, a plain
+  link on the reference pages), so a width that fits on one page can overflow on another. Sweep every page
+  with this header from 360 to 1440 px (`scratch/nav_local_check.py`) after any header change.

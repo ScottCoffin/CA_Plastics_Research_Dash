@@ -33,16 +33,17 @@ head: |
   </nav>
   <details class="gm-mobile-menu">
   <summary>Menu</summary>
-  <div class="gm-mobile-links" aria-label="Site links">
+  <nav class="gm-mobile-links" aria-label="Site">
     <a href="../explore">Explore the data</a>
     <a href="../groups">Community groups</a>
     <a href="../ambassadors">Ambassadors</a>
+    <a href="../#regions">Regions</a>
     <a href="../california/">California evidence map</a>
     <a href="../norway/">Norway profile</a>
     <a href="../methods">Methods</a>
     <a href="../about">About</a>
     <a href="../updates">Get updates</a>
-  </div>
+  </nav>
 </details>
 </header>
 <div class="pop" id="upd-regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">

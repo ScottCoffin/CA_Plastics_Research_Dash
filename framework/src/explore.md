@@ -32,6 +32,20 @@ head: |
     <a href="./about">About</a>
     <a class="btn solid keep" href="./updates">Get updates</a>
   </nav>
+  <details class="gm-mobile-menu">
+  <summary>Menu</summary>
+  <nav class="gm-mobile-links" aria-label="Site">
+    <a href="./explore" aria-current="page">Explore the data</a>
+    <a href="./groups">Community groups</a>
+    <a href="./ambassadors">Ambassadors</a>
+    <a href="./#regions">Regions</a>
+    <a href="./california/">California evidence map</a>
+    <a href="./norway/">Norway profile</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
+    <a href="./updates">Get updates</a>
+  </nav>
+</details>
 </header>
 <div class="pop" id="regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
   <div class="pop-h">Region pages</div>
