@@ -386,3 +386,4 @@
 | 2026-12-10 | REGION-CAREER batch 6 | Mexico, Pakistan, Thailand, Iran, Turkiye, Poland: 4,156 credits, 4,393 profiles, 1,443 early-career; R2 3,726 PUTs, replay 0 |
 | 2026-12-10 | NET-SCALE polish | Community-map labels never overlap or clip; 62 runtime checks |
 | 2026-12-10 | S3.8 SEO-INDEX, GX-6 privacy, FUND-GLOBAL 5b, GP-SCALE-6 rollout | Search Console canonical/soft-404 fix live; enrichment scrubbed and republished; US funding module live; 208 regions rebuilt with rising (R2 publish running) |
+| 2026-12-10 | AMB-PARENT-REGION deploy (H88), H86 shadow plan dispatch, new tasks | Worker 2ef20ad1 live; shadow trial run 48586622997 (plan only); opened A11Y-DESIGN-2, AUTHOR-PROFILE-ONE, EXPLORE-DEEPDIVE |

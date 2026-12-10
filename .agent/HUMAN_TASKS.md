@@ -12,32 +12,22 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in Git Bash:
 `cd ~/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-09.
+Last updated: 2026-12-10.
 
 ---
 
 ## Do now
 
-### H89. Validate the Search Console fix (S3.8 SEO-INDEX, 3 minutes)
+### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
-The fix is live (2026-12-10): canonicals on the top-level pages, noindex on empty pages and id-less shells, and a smaller sitemap (1,410 URLs).
+Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
+Google takes days to weeks.
 
-1. Open Google Search Console for `plastiverse.live`, then Indexing > Pages.
-2. Click "Duplicate without user-selected canonical", then "Validate fix".
-3. Go back, click "Soft 404", then "Validate fix".
-4. Under Indexing > Sitemaps, resubmit `sitemap.xml`.
-5. Google takes days to weeks. Pages now marked "Excluded by 'noindex' tag" are expected. If soft 404s remain on small regions, tell the agent (QUESTIONS SEO-THIN-REGIONS).
-
-### H88. Approve the "United States (through California)" ambassador workspace (AMB-PARENT-REGION, 2 minutes)
-You asked that California ambassadors also work on United States tasks. The Worker code and the workspace are ready
-and tested (457 Worker tests); they go live only when the Worker is deployed, which needs your go-ahead.
-What changes for ambassadors: a California member sees a second region chip, "United States (through California)",
-and can answer US cases, submit US items and tag US community groups. Those answers never count toward US
-consensus or QA sampling, their items stay pending for moderators, and they get no moderation rights. One side
-effect: the 25-group lease cap becomes one cap per person across all their regions (it was per region).
-1. Read the defaults in `.agent/QUESTIONS.md` row AMB-PARENT-DEFAULTS (or `docs/AMB_PARENT_REGION_CONTRACT.md`).
-2. Tell the agent "H88 go" to deploy the Worker (or say what to change). Optional: "H88 nav" also links California
-   under the United States in the public region menus (a registry change the agent then builds and checks).
+1. In about a week, open Google Search Console for `plastiverse.live` > Indexing > Pages.
+2. Check the validation status of "Duplicate without user-selected canonical" and "Soft 404".
+   Pages now marked "Excluded by 'noindex' tag" are expected.
+3. Tell the agent "H89 passed", or "H89 soft 404s remain" if small regions (1 to 5 works) still show as soft 404s
+   (the agent then revisits QUESTIONS SEO-THIN-REGIONS).
 
 ### H87. Review 483 national federal awards for plastics relevance (FUND-GLOBAL, about 40 minutes; can be done in sittings)
 The national awards list (US federal grants on plastics, 15 fiscal years) is live on /funding with 721 awards.
@@ -51,18 +41,9 @@ one sets what goes public. GitHub issue #24 tracks the queue. The agent already 
    and resume later.
 3. Tell the agent "H87 done" (or "H87 partly done"). It commits your decisions; the next weekly run publishes the approved awards.
 
-### H86. Add the public-bucket R2 secrets to GitHub Actions (GLOBAL-CLOUD-REFRESH slice 3, 5 minutes)
-The cloud refresh can now build every region in GitHub Actions (first green run 2026-12-09, 1 h 48 m). To try a
-publish into a hidden test folder of the public data bucket (nothing on the live site changes), Actions needs the
-same four values your machine uses for `scripts/publish_region_r2.py`.
-1. Cloudflare dashboard > R2 > Manage API tokens > Create API token: permission **Object Read & Write**, limited
-   to the public data bucket only (not the private `plastiverse-global-private`). Copy the Access Key ID and
-   Secret Access Key.
-2. In a terminal in the repo, run each line and paste the value when asked (nothing is echoed):
-   `gh secret set R2_ACCOUNT_ID`, `gh secret set R2_ACCESS_KEY_ID`, `gh secret set R2_SECRET_ACCESS_KEY`,
-   `gh secret set R2_BUCKET` (the public bucket's name).
-3. Tell the agent "H86 done". It then runs the first shadow trial (plan only first; the upload waits for the
-   measured write count, which it reports to you).
+### H88 is done (2026-12-10): owner approved the AMB-PARENT-DEFAULTS; Worker 2ef20ad1 deployed, California ambassadors now see "United States (through California)". Optional: sign in to /ambassadors and check the second region chip.
+
+### H86 is done (2026-12-10): public-bucket R2 secrets added to Actions; the first shadow trial (plan only, run 48586622997) is running.
 
 ### H78 is done (2026-12-08): research updates are open to everyone (Worker f338e42f, site entry points on); test send, data notice, webhook and Buttondown switchover all finished.
 
