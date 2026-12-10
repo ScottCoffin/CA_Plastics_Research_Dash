@@ -36,6 +36,18 @@ jobs:
       group: global-publish
       cancel-in-progress: false
     steps:
+      # A baseline uploads every region, but delta and replay rebuild only affected regions and
+      # the rest lack their ignored files (work_text/, authors/), so publish stops late (run 48608337973).
+      - name: Check inputs
+        env:
+          MODE: ${{ inputs.mode }}
+          BASELINE: ${{ inputs.baseline }}
+        run: |
+          if [ "$BASELINE" = "true" ] && [ "$MODE" != "full" ]; then
+            echo "::error::baseline=true needs mode=full (delta and replay rebuild only affected regions)."
+            exit 1
+          fi
+
       - name: Check out repository
         uses: actions/checkout@v7
 

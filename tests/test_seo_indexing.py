@@ -57,7 +57,7 @@ def test_institution_and_interactive_expert_shells_are_noindex() -> None:
     source = (FW / "src" / "[scope]" / "institution.md").read_text(encoding="utf-8")
     assert 'head: \'<meta name="robots" content="noindex">\'' in source
     expert = (ROOT / "site" / "california" / "expert.html").read_text(encoding="utf-8")
-    assert re.search(r'<meta\s+name="robots"\s+content="noindex">', expert)
+    assert re.search(r'<meta\s+name="robots"\s+content="noindex, nofollow">', expert)
 
 
 def test_empty_scope_and_author_views_get_noindex_without_overwriting_robots() -> None:

@@ -76,7 +76,7 @@ assert.deepEqual(plain(A.coauthorEntries(counts, new Map(), expertNames)), [
 // Publication byline: self in bold, experts linked, others plain, escaped, "et al." from author_count.
 assert.equal(
   A.authorLineHtml(works[0], "A1", expertNames),
-  '<p class="pub-authors"><strong>Self Person</strong>, <a href="expert.html#author=A2">CA Expert</a>, Outsider One, Unknown Id, et al. (27 authors)</p>'
+  '<p class="pub-authors"><strong>Self Person</strong>, <a href="../author#author=A2&amp;scope=california">CA Expert</a>, Outsider One, Unknown Id, et al. (27 authors)</p>'
 );
 assert.equal(
   A.authorLineHtml(works[1], "A1", expertNames),
@@ -84,7 +84,7 @@ assert.equal(
   "unnamed entries are skipped and no et al. when the list is complete"
 );
 assert.equal(A.authorLineHtml(works[2], "A1", expertNames), "", "old snapshot without authors adds no line");
-assert.equal(A.authorLineHtml(works[0], "A1", null).includes("expert.html"), false, "no expert links without the list");
+assert.equal(A.authorLineHtml(works[0], "A1", null).includes("../author"), false, "no expert links without the list");
 const escaped = A.authorLineHtml({ authors: [{ id: "A7", name: "<img src=x>" }] }, "", null);
 assert.equal(escaped, '<p class="pub-authors">&lt;img src=x&gt;</p>', "names are escaped");
 
@@ -109,13 +109,11 @@ def test_expert_bylines_runtime(tmp_path: Path) -> None:
 
 
 def test_expert_page_wires_bylines_scaling_and_no_placeholder() -> None:
-    page = PAGE.read_text(encoding="utf-8")
-    assert "tagScale(count, max)" in page
-    assert "--tag-font:" in page
-    assert "authorLineHtml(work, S.id, S.expertNames)" in page
-    assert "Co-author outside the expert list" not in page
-    assert "data/california/index.json" in page  # expert names only, loaded once in the background
-    assert "pub-authors" in page
+    # Retired with the classic profile renderer in AUTHOR_PROFILE_ONE_CONTRACT.md 8.4.
+    profile = (ROOT / "framework/src/components/ev_table_model.js").read_text(encoding="utf-8")
+    css = (ROOT / "site/assets/author_profile.css").read_text(encoding="utf-8")
+    assert "authorLine" in profile
+    assert ".author-profile__" in css
 
 
 def test_drawer_model_has_no_placeholder_and_shows_bylines() -> None:

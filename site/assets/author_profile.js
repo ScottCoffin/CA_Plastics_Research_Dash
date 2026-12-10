@@ -148,6 +148,9 @@ export function normaliseProfile(source, raw) {
     scope: text(descriptor.scope),
     provenance: kind === "california" ? "California research corpus" : kind === "region" ? `${text(descriptor.scopeName) || "regional"} research corpus` : kind === "gx3" ? "global plastics corpus" : "published corpus",
     sourceKind: kind,
+    // UX-29: California author files say when an author's latest affiliation is outside California.
+    nowOutsideCa: kind === "california" && author.current_in_ca === false,
+    lastCaYear: Number.isInteger(author.last_ca_year) ? author.last_ca_year : null,
     profileUrl: openAlexUrl,
     orcidUrl: orcid,
     stats: {
@@ -181,10 +184,11 @@ export function renderHeader(model) {
   if (safeHttps(model?.orcidUrl)) links.push(`<a href="${escapeHtml(safeHttps(model.orcidUrl))}" rel="noreferrer">ORCID profile</a>`);
   const photo = normalisePhoto(model?.photo);
   const figure = photo ? `<figure class="author-profile__photo"><img src="${escapeHtml(photo.url)}" alt="" width="120" height="120" loading="lazy" decoding="async"><figcaption>${photo.credit ? `Photo: ${escapeHtml(photo.credit)}` : "Photo"}${photo.license ? `, ${photo.licenseUrl ? `<a href="${escapeHtml(photo.licenseUrl)}" rel="noreferrer">${escapeHtml(photo.license)}</a>` : escapeHtml(photo.license)}` : ""}${photo.sourceUrl ? ` (<a href="${escapeHtml(photo.sourceUrl)}" rel="noreferrer">source</a>)` : ""}</figcaption></figure>` : "";
+  const now = model?.nowOutsideCa ? `<p class="author-profile__now"><span class="author-profile__now-badge">Now outside California</span>${model.lastCaYear ? ` <span class="author-profile__now-year">· last California affiliation ${escapeHtml(model.lastCaYear)}</span>` : ""}</p>` : "";
   const bio = model?.bio ? `<p class="author-profile__bio">${escapeHtml(model.bio)}</p>` : "";
   const researcherLinks = list(model?.links).filter((link) => safeHttps(link?.url)).slice(0, 8);
   const linkList = researcherLinks.length ? `<ul class="author-profile__web" aria-label="Researcher links">${researcherLinks.map((link) => `<li><a href="${escapeHtml(safeHttps(link.url))}" rel="noreferrer">${escapeHtml(link.label || new URL(link.url).hostname)}</a></li>`).join("")}</ul>` : "";
-  return `<header class="author-profile__header${figure ? " author-profile__header--photo" : ""}">${figure}<div class="author-profile__intro"><h1>${name}</h1><p class="author-profile__lede">${corpusLine}</p>${links.length ? `<p class="author-profile__links">${links.join(' <span aria-hidden="true">·</span> ')}</p>` : ""}${bio}${linkList}</div></header>`;
+  return `<header class="author-profile__header${figure ? " author-profile__header--photo" : ""}">${figure}<div class="author-profile__intro"><h1>${name}</h1><p class="author-profile__lede">${corpusLine}</p>${now}${links.length ? `<p class="author-profile__links">${links.join(' <span aria-hidden="true">·</span> ')}</p>` : ""}${bio}${linkList}</div></header>`;
 }
 
 // Photo shapes differ by source (GX-3: url/licence/source; California: thumb_url/license/source_url). HTTPS only.

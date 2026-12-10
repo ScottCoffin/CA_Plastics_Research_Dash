@@ -16,6 +16,8 @@ EXPERTS_PAGE = FW_SRC / "california" / "authors.md"
 GLOSSARY = FW_SRC / "california" / "glossary.md"
 CLASSIC = ROOT / "site" / "index.html"
 PROFILE = ROOT / "site" / "california" / "expert.html"
+SHARED_PROFILE_JS = ROOT / "site" / "assets" / "author_profile.js"
+SHARED_PROFILE_CSS = ROOT / "site" / "assets" / "author_profile.css"
 
 OPTIONS = [
     '<option value="">Any</option>',
@@ -107,13 +109,12 @@ def test_classic_tab_has_same_select_key_and_badge() -> None:
 
 
 def test_profile_page_shows_badge_under_primary_affiliation() -> None:
-    html = _read(PROFILE)
-    primary = html.index('id="affil-primary"')
-    slot = html.index('id="expert-now"')
-    assert primary < slot, "badge slot follows the primary affiliation list"
-    assert 'if (author.current_in_ca !== false) return "";' in html
-    assert '$("expert-now").innerHTML = currentAffiliationHtml(author);' in html
-    assert "Now outside California" in html
+    # AUTHOR-PROFILE-ONE: the shared profile header carries the UX-29 badge for California authors.
+    js = _read(SHARED_PROFILE_JS)
+    assert 'nowOutsideCa: kind === "california" && author.current_in_ca === false' in js
+    assert "Now outside California" in js
+    assert "last California affiliation" in js
+    assert js.index('<p class="author-profile__lede">') < js.index("${now}")
 
 
 def test_glossary_entry_has_anchor_and_definition() -> None:
@@ -126,10 +127,22 @@ def test_glossary_entry_has_anchor_and_definition() -> None:
 
 
 def test_badge_contrast_meets_aa_in_every_surface() -> None:
-    for path in (CSS, CLASSIC, PROFILE):
+    for path in (CSS, CLASSIC):
         colour, background = _badge_colours(_read(path))
         ratio = _contrast(colour, background)
         assert ratio >= 4.5, f"{path.name}: badge contrast {ratio:.2f} is below 4.5:1"
+    rule = re.search(r"\.author-profile__now-badge \{[^}]*\}", _read(SHARED_PROFILE_CSS))
+    assert rule, "the shared profile needs a badge rule"
+    pv = _read(ROOT / "site" / "assets" / "pv-tokens.css")
+
+    def pv_hex(name: str) -> str:
+        match = re.search(r"--" + name + r":\s*(#[0-9a-fA-F]{6})", pv)
+        assert match, name
+        return match.group(1)
+
+    assert "color: var(--pv-ink);" in rule.group(0)
+    assert "background: var(--pv-coral);" in rule.group(0)
+    assert _contrast(pv_hex("pv-ink"), pv_hex("pv-coral")) >= 4.5
 
 
 def test_no_internal_ids_in_new_text() -> None:

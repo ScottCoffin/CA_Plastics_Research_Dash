@@ -148,7 +148,7 @@ const aggregateLinks = mod.renderRegion(
 );
 assert.ok(aggregateLinks.includes('href="./evidence#topic=circular%20economy"'));
 assert.ok(aggregateLinks.includes('href="./institution#inst=I987"'));
-assert.ok(/href="[^"]*author#author=A123"/.test(aggregateLinks));
+assert.ok(/href="[^"]*author#author=A123(?:&amp;scope=[a-z0-9-]+)?"/.test(aggregateLinks));
 const world = mod.normalizeRegion({...payload, name: "World", kind: "world", parent: null});
 const worldHtml = mod.renderRegion(world, "/ambassadors");
 const worldCopy = [

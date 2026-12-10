@@ -284,3 +284,16 @@ def test_pack_pages_rejects_planned_shadow_release(tmp_path: Path) -> None:
             release_id="release",
             publish_report=report,
         )
+
+
+def test_workflow_rejects_baseline_without_full_mode() -> None:
+    root = Path(__file__).parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/global_refresh_shadow.yml").read_text(),
+        Loader=yaml.BaseLoader,
+    )
+    first = workflow["jobs"]["publish"]["steps"][0]
+    assert first["name"] == "Check inputs"
+    assert first["env"] == {"MODE": "${{ inputs.mode }}", "BASELINE": "${{ inputs.baseline }}"}
+    assert '[ "$BASELINE" = "true" ] && [ "$MODE" != "full" ]' in first["run"]
+    assert "exit 1" in first["run"]

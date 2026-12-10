@@ -80,7 +80,9 @@ def test_parse_expert_id_is_exported_and_dom_free() -> None:
 
 def test_expert_page_uses_parse_expert_id_and_canonical_hash() -> None:
     html = PAGE.read_text(encoding="utf-8")
-    assert "parseExpertId(location.search, location.hash)" in html
-    assert 'history.replaceState(null, "", `${location.pathname}#author=' in html
-    assert "expert.html#author=A5046986222" in html, "no-ID message shows the profile address form"
-    assert 'href="authors"' in html, "message section links back to the Authors list"
+    assert 'name="robots" content="noindex, nofollow"' in html
+    assert "location.replace(target.href)" in html and 'new URL("../author", location.href)' in html
+    assert "new URLSearchParams({author: id, scope})" in html
+    assert 'new URL("authors", location.href)' in html, (
+        "message section links back to the Authors list"
+    )

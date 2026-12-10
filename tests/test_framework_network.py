@@ -93,7 +93,7 @@ def test_view_draws_with_sigma_not_hand_built_svg() -> None:
     assert "mousemovebody" in text and "preventSigmaDefault" in text
     assert "animatedZoom" in text and "animatedUnzoom" in text and "animatedReset" in text
     assert "viewportToGraph" in text
-    assert "authors#author=" in text
+    assert "authorProfileHref(" in text
     assert "./shared/topics.js" in text
 
 

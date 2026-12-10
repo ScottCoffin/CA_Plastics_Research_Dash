@@ -117,7 +117,9 @@ def test_css_is_scoped_to_ev_table() -> None:
         if selector.strip()
     ]
     assert selectors
-    assert all(selector.startswith(".ev-table-root") for selector in selectors)
+    assert all(
+        selector.startswith((".ev-table-root", ".ev-profile-works")) for selector in selectors
+    )
 
 
 def test_css_has_no_media_queries_or_external_urls() -> None:

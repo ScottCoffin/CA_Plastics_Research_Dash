@@ -7,7 +7,6 @@ if it is changed on purpose, re-pin ROUTING_SCRIPT_SHA256 in the same commit.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import re
 from pathlib import Path
@@ -83,21 +82,10 @@ def _check_font_faces(css: str, page_dir: Path) -> None:
 
 
 def test_expert_root_palette_matches_tokens() -> None:
-    html = EXPERT.read_text(encoding="utf-8")
-    root = re.search(r":root \{([^}]*)\}", html)
-    assert root, "expert.html needs a :root palette"
-    aliases = dict(re.findall(r"(--[a-z-]+):\s*var\((--pv-[a-z0-9-]+)\);", root.group(1)))
-    for local, token in EXPERT_ROLES.items():
-        assert aliases.get(local) == token, f"{local} should alias {token}"
-    shared = PROFILE_TOKENS_CSS.read_text(encoding="utf-8")
-    block = re.search(r":root \{([^}]*)\}", shared)
-    assert block, "generated profile token CSS contains canonical --pv tokens"
-    declared = {
-        name: value.lower()
-        for name, value in re.findall(r"(--pv-[a-z0-9-]+):\s*(#[0-9a-fA-F]{6});", block.group(1))
-    }
-    assert declared == _pv_tokens()
-    assert "--font-display: var(--pv-sans)" in root.group(1)
+    # The classic profile palette was retired with the full renderer (contract 8.4).
+    profile = (SITE / "assets" / "author_profile.css").read_text(encoding="utf-8")
+    assert "var(--pv-ink)" in profile and "var(--pv-paper)" in profile
+    assert "var(--pv-sans" in profile and "var(--pv-mono" in profile
 
 
 def test_seo_stylesheet_uses_only_token_colours() -> None:
@@ -109,9 +97,11 @@ def test_seo_stylesheet_uses_only_token_colours() -> None:
 
 
 def test_expert_page_loads_shared_self_hosted_faces_with_swap() -> None:
+    # The stub loads region_shell.css; the interactive page inherits self-hosted Framework faces.
     html = EXPERT.read_text(encoding="utf-8")
-    assert '<link rel="stylesheet" href="../assets/pv-profile.css">' in html
-    assert '@import url("./pv-tokens.css")' in PROFILE_CSS.read_text(encoding="utf-8")
+    profile = (SITE / "assets" / "author_profile.css").read_text(encoding="utf-8")
+    assert 'href="../assets/region_shell.css"' in html
+    assert "font-family: var(--pv-sans" in profile
     _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
 
 
@@ -142,19 +132,9 @@ def test_light_theme_only() -> None:
 
 def test_expert_hash_routing_is_unchanged() -> None:
     html = EXPERT.read_text(encoding="utf-8")
-    script = re.search(r'<script id="expert-app">(.*?)</script>', html, re.DOTALL)
-    assert script, "expert.html keeps its page script"
-    digest = hashlib.sha256(script.group(1).encode("utf-8")).hexdigest()
-    assert digest == ROUTING_SCRIPT_SHA256, (
-        "the expert page script changed; VD-11 is presentation only"
-    )
-    for snippet in (
-        "parseExpertId(location.search, location.hash)",
-        'window.addEventListener("hashchange", route);',
-        "`${location.pathname}#author=${encodeURIComponent(raw)}`",
-        "`authors#author=${encodeURIComponent(raw)}`",
-    ):
-        assert snippet in html, snippet
+    # The old in-page hash router was retired with the full renderer (contract 8.4).
+    assert "location.replace(target.href)" in html
+    assert 'new URL("../author", location.href)' in html
 
 
 def test_generated_seo_page_carries_tokens_and_keeps_profile_link(tmp_path: Path) -> None:

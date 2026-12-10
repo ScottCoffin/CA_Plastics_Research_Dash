@@ -289,3 +289,22 @@
 @media (max-width: 40rem) {
   .author-profile__header--photo { grid-template-columns: 1fr; }
 }
+
+/* UX-29 current-affiliation badge: ink on coral (AA), same colours as the Authors cards. */
+.author-profile__now {
+  color: var(--pv-mint);
+  font-size: 0.92rem;
+  margin: 0.4rem 0 0;
+}
+
+.author-profile__now-badge {
+  background: var(--pv-coral);
+  border: 1px solid var(--pv-coral-ink);
+  border-radius: 999px;
+  color: var(--pv-ink);
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.05rem 0.45rem;
+  white-space: nowrap;
+}

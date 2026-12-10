@@ -26,7 +26,7 @@ def test_aggregate_reader_partition_loading_and_links_are_capability_gated() -> 
     assert "mountExperts(scope = regionSlug())" in experts
     assert 'loadJson("views/authors_search.json"' in experts
     assert "scope.index.partitions.map" in experts
-    assert 'REGION + "/expert.html#author="' in search
+    assert "authorProfileHref(" in search
     assert "mountInstitutions(scope = regionSlug())" in institutions
     assert 'loadJson("views/institutions_index.json"' in institutions
     assert "views/institutions_index/${key}.json" in institutions

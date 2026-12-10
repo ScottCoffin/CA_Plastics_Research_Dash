@@ -96,23 +96,19 @@ def test_policy_source_links_have_24px_targets() -> None:
 
 
 def test_expert_page_back_link_and_plastic_checkbox_are_24px() -> None:
-    html = _read("site/california/expert.html")
-    assert _px(_prop(_rule(html, ".crumbs a"), "min-height")) >= 24
-    body = _rule(html, '.field input[type="checkbox"]')
-    assert _px(_prop(body, "width")) >= 24
-    assert _px(_prop(body, "height")) >= 24
+    # The checkbox and classic back link were retired with the full renderer (contract 8.4).
+    css = _read("site/assets/author_profile.css")
+    assert _px(_prop(_rule(css, ".author-profile__web a"), "min-height")) >= 24
 
 
 def test_expert_page_metrics_list_holds_only_div_groups() -> None:
-    html = _read("site/california/expert.html")
-    pattern = r'\$\("metrics"\)\.innerHTML = tiles\.map\(\(t\) => `(.*?)`\)\.join'
-    match = re.search(pattern, html, re.S)
-    assert match, "metrics template not found"
-    markup = match.group(1)
-    assert markup.startswith('<div class="metric"><dt>')
-    assert markup.endswith("</dd></div>")
-    # The note lives inside the dd; a <small> sibling would be invalid directly under the div group.
-    assert "</dd>${" not in markup
+    # The classic metrics template was retired (contract 8.4); the shared profile's stats list keeps
+    # the same rule: each <div> group under the <dl> holds only a <dt> and a <dd>.
+    js = _read("site/assets/author_profile.js")
+    assert '<dl class="author-profile__stats">' in js
+    term = "`<div><dt>${escapeHtml(label)}</dt>"
+    detail = "<dd>${escapeHtml(formatStat(label, value))}</dd></div>`"
+    assert term + detail in js
 
 
 def test_tier_name_column_keeps_a_minimum_width() -> None:

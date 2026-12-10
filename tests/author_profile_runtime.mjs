@@ -138,3 +138,12 @@ console.log("author profile runtime checks passed");
   assert.doesNotMatch(renderHeader(model), /corpus corpus/);
   console.log("author profile polish checks passed");
 }
+
+// UX-29 badge on the shared profile (California author files only).
+{
+  const out = normaliseProfile({kind: "california"}, {author: {author_id: "A1", current_in_ca: false, last_ca_year: 2019}, works: []});
+  assert.match(renderHeader(out), /Now outside California<\/span> <span class="author-profile__now-year">· last California affiliation 2019/);
+  assert.doesNotMatch(renderHeader(normaliseProfile({kind: "california"}, {author: {author_id: "A1", current_in_ca: true}, works: []})), /Now outside/);
+  assert.doesNotMatch(renderHeader(normaliseProfile({kind: "gx3"}, {author: {author_id: "A1", current_in_ca: false}, works: []})), /Now outside/);
+  console.log("author profile UX-29 badge checks passed");
+}
