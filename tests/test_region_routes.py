@@ -477,19 +477,21 @@ process.stdout.write(JSON.stringify({actual: config.dynamicPaths, expected, aggr
     assert "california" not in scope_routes
     assert "china" in scope_routes
     assert "/china/index" in paths and "/china/institution" in paths
-    # Ten views per scope, plus one route per present data module (EM-SCOPE-4), such as
-    # /united-states/funding.
+    # Ten views per scope, plus one route per present data module (EM-SCOPE-4) or the
+    # Funding view, which every country has (FUNDING-PARITY) and World/continents do not.
     module_paths = [
         path
         for path in paths
         if path.rsplit("/", 1)[-1] in {"monitoring", "funding", "policy", "resources"}
     ]
-    module_only_paths = [path for path in module_paths if path.rsplit("/", 1)[-1] != "funding"]
-    assert len(paths) == len(scope_routes) * 11 + len(module_only_paths)
+    assert len(paths) == len(scope_routes) * 10 + len(module_paths)
     aggregate_slugs = set(built["aggregateSlugs"])
     assert aggregate_slugs == scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
     for slug in aggregate_slugs:
         assert f"/{slug}/index" in paths and f"/{slug}/topics" in paths
+        assert f"/{slug}/funding" not in paths
+    for slug in scope_routes - aggregate_slugs:
+        assert f"/{slug}/funding" in paths
         assert len([path for path in paths if path.startswith(f"/{slug}/")]) == 11
     assert not any("/unregistered-test-scope/" in path for path in paths)
 
@@ -641,3 +643,10 @@ def test_unset_flag_keeps_the_committed_aggregate_state(tmp_path, monkeypatch) -
     assert BRR.main(["--root", str(root)]) == 0
     monkeypatch.delenv("ATLAS_AGGREGATE_ROUTES")
     assert BRR.aggregate_routes_enabled(root) is False
+
+
+def test_aggregates_have_no_funding_view_until_attribution_is_validated() -> None:
+    # EXPLORE-DEEPDIVE contract section 7 question 3: no World/continent Funding tab (or page)
+    # until a scope-attributed funding module passes the module contract.
+    assert "funding" not in BRR.AGGREGATE_VIEWS
+    assert "funding" in BRR.SCOPE_VIEWS

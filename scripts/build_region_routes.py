@@ -65,7 +65,7 @@ AGGREGATES = (
     ("oceania", "Oceania", "continent", "world"),
 )
 SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics", "funding"]
-AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics", "funding"]
+AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
 
 
 def _json_file(path: Path) -> dict | None:
