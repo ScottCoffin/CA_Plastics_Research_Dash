@@ -143,8 +143,38 @@ function authorIdsReady() {
 }
 
 // ctx: {authorIds, isOn(key, label)} from the mounted table.
-function rowHtml(row, isNew, metricsColumn, ctx, pendingDetail = false) {
+function profileAuthorLine(row, authorHrefFor) {
+  const ids = Array.isArray(row.author_ids) ? row.author_ids : [];
+  const names = Array.isArray(row.authors_list) ? row.authors_list
+    : Array.isArray(row.authors) ? row.authors
+      : typeof row.authors === "string" ? row.authors.split(/,\s*/).filter(Boolean) : [];
+  return names.map((name, index) => {
+    const author = ids.find((item) => item.name === name) || ids[index];
+    if (!author || !author.id) return escapeHtml(name);
+    const href = String((typeof authorHrefFor === "function" ? authorHrefFor(author.id) : "") || "");
+    try {
+      const parsed = new URL(href, "https://plastiverse.live/");
+      if (parsed.protocol === "https:" && ((href.startsWith("/") && !href.startsWith("//")) || /^https:\/\//i.test(href))) {
+        return `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>`;
+      }
+    } catch (_error) { /* Invalid callback URLs remain plain text. */ }
+    return escapeHtml(name);
+  }).join(", ");
+}
+
+function rowHtml(row, isNew, metricsColumn, ctx, pendingDetail = false, profileMode = false, authorHrefFor = authorHref) {
   const title = pendingDetail ? "Loading…" : row.title || "Untitled work";
+  if (profileMode || row.profile_row) {
+    const authors = profileAuthorLine(row, authorHrefFor);
+    const meta = [row.year || "Date not listed", row.journal ? `Source: ${row.journal}` : "", `${row.cited_by_count.toLocaleString("en-US")} citations`]
+      .filter(Boolean).map(escapeHtml).join(" · ");
+    return `<tr class="ev-profile-work"><td colspan="${metricsColumn ? 7 : 6}">`
+      + `${row.doi ? `<a class="ev-profile-title" href="${escapeHtml(row.doi)}" rel="noopener">${escapeHtml(title)}</a>` : `<span class="ev-profile-title">${escapeHtml(title)}</span>`}`
+      + `<div class="ev-profile-meta">${meta}</div>`
+      + (authors ? `<div class="ev-profile-authors">${authors}</div>` : "")
+      + (row.has_abstract ? abstractHtml(row, title) : `<p class="ev-no-abstract">No abstract available.</p>`)
+      + `${linkLinks(row)}</td></tr>`;
+  }
   const added = addedLabel(row);
   const badge = isNew
     ? ` <span class="ev-badge"${added ? ` title="Added ${escapeHtml(added)}"` : ""}>New`
@@ -173,13 +203,19 @@ function metricHeaderHtml() {
     + ` aria-label="${escapeHtml(`Glossary: 2-yr mean citedness. ${METRIC_TIP}`)}">?</a></th>`;
 }
 
-function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
+function shellHtml(hint = DEFAULT_HINT, metricsColumn = false, profileMode = false) {
   const options = metricsColumn ? [...SORT_OPTIONS, METRIC_OPTION] : SORT_OPTIONS;
   const sortOptions = options.map(([key, label]) => `<option value="${key}">${label}</option>`).join("");
   const header = (key, label, cls = "") => `<th scope="col"${cls ? ` class="${cls}"` : ""}>`
     + `<button type="button" class="ev-sort" data-sort="${key}">${label}</button></th>`;
   return (hint ? `<p class="ev-hint">${escapeHtml(hint)}</p>` : "")
-    + `<div class="ev-table-tools">`
+    + (profileMode ? `<div class="ev-profile-tools">`
+      + `<label class="ev-field ev-field-search"><span>Search works</span><input type="search" data-role="q" autocomplete="off" placeholder="Title, author or journal"></label>`
+      + `<label class="ev-field"><span>From year</span><input type="number" min="0" step="1" inputmode="numeric" data-role="from"></label>`
+      + `<label class="ev-field"><span>To year</span><input type="number" min="0" step="1" inputmode="numeric" data-role="to"></label>`
+      + `<label class="ev-field"><span>Sort works</span><select data-role="sort" autocomplete="off"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="citations">Citations</option><option value="title">Title</option></select></label>`
+      + `<button type="button" class="ev-btn" data-role="clear">Clear all</button></div>` : "")
+    + (profileMode ? "" : `<div class="ev-table-tools">`
     + `<label class="ev-field ev-field-search"><span>Search</span>`
     + `<input type="search" data-role="q" autocomplete="off" placeholder="Title, author or journal"></label>`
     + `<label class="ev-field"><span>Minimum citations</span>`
@@ -190,10 +226,10 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
     + `<label class="ev-field"><span>Sort by</span><select data-role="sort" autocomplete="off">${sortOptions}</select></label>`
     + `<button type="button" class="ev-btn" data-role="dir">Descending</button>`
     + `<button type="button" class="ev-btn" data-role="csv">Download CSV</button>`
-    + `</div>`
+    + `</div>`)
     + `<div class="ev-active-filters" data-role="active" role="group" aria-label="Tag and journal filters" hidden></div>`
     + `<p class="ev-status" data-role="status" aria-live="polite" tabindex="-1">Loading works…</p>`
-    + `<div class="ev-table-scroll"><table class="ev-works">`
+    + `<div class="ev-table-scroll${profileMode ? " ev-profile-scroll" : ""}"><table class="ev-works${profileMode ? " ev-profile-works" : ""}">`
     + `<caption>${regionSlug() === "california" ? "Published works with a California author" : "Works found by the Atlas search"}</caption>`
     + `<thead><tr>${header("pub_date", "Published")}${header("title", "Title")}${header("journal", "Journal")}`
     + `<th scope="col">Topics</th>${header("cited_by_count", "Citations", "num")}`
@@ -223,17 +259,25 @@ export function mountWorksTable(
     onNewChange = null,
     onFilter = null,
     isFilterOn = () => false,
-    detail = null
+    detail = null,
+    abstractLoader = null,
+    authorHref: authorHrefOption = authorHref,
+    profileMode = false,
+    topic = null
   } = {}
 ) {
+  profileMode = profileMode || (Array.isArray(initialRows) && initialRows.some((row) => row && row.profile_row === true));
   container.classList.add("ev-table-root");
-  container.innerHTML = shellHtml(hint, metricsColumn);
+  container.innerHTML = shellHtml(hint, metricsColumn, profileMode);
   const columnCount = metricsColumn ? COLUMN_COUNT + 1 : COLUMN_COUNT;
   const q = (role) => container.querySelector(`[data-role="${role}"]`);
   const el = {
     tools: container.querySelector(".ev-table-tools"),
     q: q("q"),
     min: q("min"),
+    from: q("from"),
+    to: q("to"),
+    clear: q("clear"),
     oa: q("oa"),
     newChip: q("new"),
     sort: q("sort"),
@@ -256,7 +300,8 @@ export function mountWorksTable(
     page: 1,
     // Announcement for the last tag click ("Filtered by X."), shown in the status line until the next change.
     note: "",
-    announcing: false
+    announcing: false,
+    topic: topic || null
   };
   const openIds = new Set();
   let allDetailsPromise = null;
@@ -269,9 +314,12 @@ export function mountWorksTable(
 
   const filters = (withNew = true) => ({
     q: el.q.value,
-    minCites: el.min.value,
-    oaOnly: el.oa.checked,
-    newOnly: withNew && state.newOnly
+    minCites: el.min ? el.min.value : "",
+    oaOnly: el.oa ? el.oa.checked : false,
+    newOnly: withNew && state.newOnly,
+    topic: state.topic,
+    fromYear: el.from ? el.from.value : null,
+    toYear: el.to ? el.to.value : null
   });
 
   const baseRows = () => (state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows);
@@ -282,9 +330,32 @@ export function mountWorksTable(
     return sortRows(filterRows(rows, filters(), today), state.sortKey, state.sortDir);
   };
   const ctx = {authorIds: state.authorIds, isOn: (key, label) => isFilterOn(key, label) === true};
+  let externalFilters = [];
+
+  function syncProfileFilters() {
+    if (!profileMode) return;
+    const filters = [...externalFilters];
+    if (state.topic) filters.unshift({key: "topic", label: state.topic, profile: true});
+    if (el.from.value || el.to.value) filters.push({key: "year", label: `${el.from.value || "Any"}–${el.to.value || "Any"}`, profile: true});
+    if (el.q.value.trim()) filters.push({key: "text", label: el.q.value.trim(), profile: true});
+    el.active.replaceChildren();
+    el.active.hidden = filters.length === 0;
+    for (const {key, label, profile = false} of filters) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "ev-active-filter";
+      button.dataset.filterKey = key;
+      button.dataset.filterLabel = label;
+      if (profile) button.dataset.profileFilter = "true";
+      button.setAttribute("aria-label", `Remove ${key} filter ${label}`);
+      button.textContent = `${key === "year" ? "Year" : key === "text" ? "Text" : "Topic"}: ${label} ×`;
+      el.active.append(button);
+    }
+  }
 
   // The chip counts new works under every other filter, so it says how many a click would show.
   function syncNewChip() {
+    if (!el.newChip) return;
     const count = filterRows(baseRows(), filters(false), today).filter((row) => isNewWork(row, today)).length;
     el.newChip.textContent = `New (${count})`;
     el.newChip.setAttribute("aria-pressed", String(state.newOnly));
@@ -295,20 +366,26 @@ export function mountWorksTable(
     const target = details.querySelector(".ev-abstract-text");
     const id = details.dataset.id;
     target.textContent = "Loading abstract…";
-    loadAbstracts().then((abstracts) => {
+    const load = typeof abstractLoader === "function" ? abstractLoader : loadAbstracts;
+    Promise.resolve().then(load).then((payload) => {
       if (!details.open || !details.isConnected) return;
-      if (abstracts === null) {
+      if (payload === null) {
         target.textContent = "Abstract unavailable right now.";
         return;
       }
-      const text = Object.prototype.hasOwnProperty.call(abstracts, id) ? abstracts[id] : "";
-      target.textContent = typeof text === "string" && text.trim() ? text.trim() : noAbstractText(regionSlug());
+      const abstracts = payload && payload.abstracts && typeof payload.abstracts === "object" ? payload.abstracts : payload;
+      const text = abstracts && Object.prototype.hasOwnProperty.call(abstracts, id) ? abstracts[id] : "";
+      target.textContent = typeof text === "string" && text.trim() ? text.trim() : profileMode ? "No abstract available." : noAbstractText(regionSlug());
+    }).catch(() => {
+      if (details.open && details.isConnected) target.textContent = "Abstract unavailable right now.";
     });
   }
 
   function syncSortControls() {
-    el.sort.value = state.sortKey;
-    el.dir.textContent = state.sortDir === "asc" ? "Ascending" : "Descending";
+    el.sort.value = profileMode
+      ? state.sortKey === "cited_by_count" ? "citations" : state.sortKey === "title" ? "title" : state.sortDir === "asc" ? "oldest" : "newest"
+      : state.sortKey;
+    if (el.dir) el.dir.textContent = state.sortDir === "asc" ? "Ascending" : "Descending";
     container.querySelectorAll("th[scope='col'] .ev-sort").forEach((button) => {
       const active = button.dataset.sort === state.sortKey;
       button.parentElement.setAttribute("aria-sort", active ? (state.sortDir === "asc" ? "ascending" : "descending") : "none");
@@ -372,7 +449,7 @@ export function mountWorksTable(
     state.page = info.page;
     const items = pageRows(all, info.page);
     el.rows.innerHTML = items.length
-      ? items.map((row) => rowHtml(mergedRow(row), isNewWork(row, today), metricsColumn, ctx, isPending(row))).join("")
+      ? items.map((row) => rowHtml(mergedRow(row), isNewWork(row, today), metricsColumn, ctx, isPending(row), profileMode, authorHrefOption)).join("")
       : `<tr><td class="ev-empty" colspan="${columnCount}">No works match these filters.</td></tr>`;
     el.rows.querySelectorAll("details.ev-abstract").forEach((details) => {
       details.addEventListener("toggle", () => {
@@ -390,6 +467,7 @@ export function mountWorksTable(
       ? `${info.total} ${info.total === 1 ? "work matches" : "works match"} the current filters.`
       : "";
     el.status.textContent = state.note ? `${state.note} ${count}`.trim() : count;
+    syncProfileFilters();
     el.prev.disabled = info.page <= 1;
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
@@ -482,15 +560,30 @@ export function mountWorksTable(
   // Typing and the table's own filter controls end any announcement. These are bound per control: a
   // toolbar-wide "input" listener also fires for the sort <select>, re-renders before the sort state is
   // updated, and snaps the select back to the old sort (EV-TABLE sort bug).
-  const filterChanged = () => {
+  const filterChanged = (event) => {
     state.note = "";
     if (el.q.value.trim()) ensureAllDetails(resetAndRender);
     else resetAndRender();
+    if (profileMode && onFilter) {
+      const key = event.currentTarget === el.from || event.currentTarget === el.to ? "year" : "text";
+      onFilter(key === "year"
+        ? {key, fromYear: el.from.value || null, toYear: el.to.value || null}
+        : {key, label: el.q.value.trim() || null});
+    }
   };
   el.q.addEventListener("input", filterChanged);
-  el.min.addEventListener("input", filterChanged);
-  el.oa.addEventListener("change", filterChanged);
+  if (el.from) el.from.addEventListener("input", filterChanged);
+  if (el.to) el.to.addEventListener("input", filterChanged);
+  if (el.min) el.min.addEventListener("input", filterChanged);
+  if (el.oa) el.oa.addEventListener("change", filterChanged);
   el.sort.addEventListener("change", () => {
+    if (profileMode) {
+      const value = el.sort.value;
+      state.sortKey = value === "citations" ? "cited_by_count" : value === "title" ? "title" : "pub_date";
+      state.sortDir = value === "oldest" || value === "title" ? "asc" : "desc";
+      resetAndRender();
+      return;
+    }
     if (el.sort.value === "title") return ensureAllDetails(() => {
       state.note = "";
       state.sortKey = "title";
@@ -502,13 +595,23 @@ export function mountWorksTable(
     state.sortDir = DEFAULT_DIRS[state.sortKey];
     resetAndRender();
   });
-  el.dir.addEventListener("click", () => {
+  if (el.dir) el.dir.addEventListener("click", () => {
     state.note = "";
     state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
     resetAndRender();
   });
-  el.csv.addEventListener("click", () => ensureAllDetails(downloadCsv));
-  el.newChip.addEventListener("click", () => {
+  if (el.csv) el.csv.addEventListener("click", () => ensureAllDetails(downloadCsv));
+  if (el.clear) el.clear.addEventListener("click", () => {
+    el.q.value = "";
+    el.from.value = "";
+    el.to.value = "";
+    state.topic = null;
+    externalFilters = [];
+    state.note = "";
+    resetAndRender();
+    if (onFilter) onFilter({key: "clear", label: null});
+  });
+  if (el.newChip) el.newChip.addEventListener("click", () => {
     state.note = "";
     state.newOnly = !state.newOnly;
     resetAndRender();
@@ -529,7 +632,18 @@ export function mountWorksTable(
   });
   el.active.addEventListener("click", (event) => {
     const button = event.target.closest("button[data-filter-key]");
-    if (button) pressFilter(button.dataset.filterKey, button.dataset.filterLabel, "");
+    if (!button) return;
+    if (button.dataset.profileFilter === "true") {
+      const {filterKey, filterLabel} = button.dataset;
+      if (filterKey === "topic") state.topic = null;
+      if (filterKey === "year") { el.from.value = ""; el.to.value = ""; }
+      if (filterKey === "text") el.q.value = "";
+      state.note = "";
+      resetAndRender();
+      if (onFilter) onFilter({key: filterKey, label: null, removed: filterLabel});
+      return;
+    }
+    pressFilter(button.dataset.filterKey, button.dataset.filterLabel, "");
   });
   container.querySelectorAll("th .ev-sort").forEach((button) => {
     button.addEventListener("click", () => setSort(button.dataset.sort));
@@ -543,7 +657,8 @@ export function mountWorksTable(
   };
   // With a detail store (region scopes) the author links arrive inside the detail shards, so the region's
   // large index.json is never needed; the store's map fills as shards load.
-  const ready = Promise.all([resolveWorksRows(initialRows, loadJson), detail ? detail.authorIds : authorIdsReady()])
+  const ready = Promise.all([resolveWorksRows(initialRows, loadJson),
+    profileMode ? Promise.resolve(new Map()) : detail ? detail.authorIds : authorIdsReady()])
     .then(([rows, authorIds]) => {
       state.authorIds = authorIds;
       ctx.authorIds = authorIds;
@@ -565,7 +680,17 @@ export function mountWorksTable(
     },
     // The removable chips above the table: [{key, label}] for each active tag or journal filter.
     setActiveFilters(list) {
-      setActiveFilters(list);
+      if (profileMode) {
+        externalFilters = Array.isArray(list) ? list : [];
+        syncProfileFilters();
+      } else setActiveFilters(list);
+    },
+    setTopic(key) {
+      const next = key === null || key === undefined || key === "" ? null : String(key);
+      if (next === state.topic) return;
+      state.topic = next;
+      resetAndRender();
+      if (profileMode && onFilter) onFilter({key: "topic", label: state.topic});
     },
     update(workIds) {
       if (!state.announcing) state.note = "";

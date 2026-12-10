@@ -41,6 +41,20 @@ def _metric(value: object) -> int | None:
     return value if isinstance(value, int) and not isinstance(value, bool) and value >= 0 else None
 
 
+def _counts_by_year(value: object) -> list[dict[str, int]]:
+    if not isinstance(value, list):
+        return []
+    counts = {}
+    for item in value:
+        if not isinstance(item, Mapping):
+            continue
+        year = _metric(item.get("year"))
+        count = _metric(item.get("cited_by_count"))
+        if year is not None and count is not None:
+            counts[year] = count
+    return [{"year": year, "cited_by_count": counts[year]} for year in sorted(counts)]
+
+
 def _valid_date(value: str) -> bool:
     try:
         date.fromisoformat(value)
@@ -117,6 +131,8 @@ def read_cache(path: str | Path) -> dict[str, dict[str, Any]]:
             "cited_by_count": _metric(row.get("cited_by_count")),
             "fetched_at": fetched,
         }
+        if "counts_by_year" in row:
+            normalized["counts_by_year"] = _counts_by_year(row.get("counts_by_year"))
         career_fetched = row.get("career_fetched_at") if schema == REGION_SCHEMA else None
         counts = row.get("works_by_year")
         if isinstance(career_fetched, str) and _valid_date(career_fetched):
@@ -220,6 +236,7 @@ def fetch_author_metrics(
                     **cache.get(author_id, {}),
                     "h_index": _metric(stats.get("h_index")),
                     "cited_by_count": _metric(item.get("cited_by_count")),
+                    "counts_by_year": _counts_by_year(item.get("counts_by_year")),
                     "fetched_at": stamp,
                 }
         if save is not None:

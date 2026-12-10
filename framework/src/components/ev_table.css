@@ -133,3 +133,13 @@
 .ev-table-root .ev-status:focus { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 .ev-table-root button.ev-tag[aria-pressed="true"] { color: var(--pv-ink); }
 .ev-table-root button.ev-tag:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 2px; }
+.ev-table-root .ev-profile-tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6rem 0.9rem; margin: 0 0 0.75rem; }
+.ev-table-root table.ev-profile-works { width: 100%; min-width: 0; table-layout: fixed; }
+.ev-table-root table.ev-profile-works td:first-child { min-width: 0; white-space: normal; }
+.ev-table-root .ev-profile-work td { padding: 0.9rem 0.75rem; border-bottom: 1px solid var(--pv-line); }
+.ev-table-root .ev-profile-title { display: inline; color: var(--pv-ink); font-size: 1.08rem; line-height: 1.35; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+.ev-table-root .ev-profile-title:hover { color: var(--pv-coral-ink); }
+.ev-table-root .ev-profile-meta { margin-top: 0.35rem; color: var(--pv-ink-2); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+.ev-table-root .ev-profile-authors { margin-top: 0.3rem; font-size: 0.88rem; color: var(--pv-ink-2); }
+.ev-table-root .ev-profile-authors a { color: var(--pv-coral-ink); }
+.ev-table-root .ev-profile-works .ev-links { flex-direction: row; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin-top: 0.3rem; }

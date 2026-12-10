@@ -32,6 +32,10 @@ SCHEMA = pa.schema(
         ("h_index", pa.int64()),
         ("cited_by_count", pa.int64()),
         ("metrics_fetched_at", pa.string()),
+        (
+            "counts_by_year",
+            pa.list_(pa.struct([("year", pa.int32()), ("cited_by_count", pa.int64())])),
+        ),
     ]
 )
 
@@ -146,6 +150,7 @@ def build_records(partition: Path, metrics_path: Path, min_works: int = 3) -> li
                 "h_index": metric.get("h_index"),
                 "cited_by_count": metric.get("cited_by_count"),
                 "metrics_fetched_at": metric.get("fetched_at"),
+                "counts_by_year": metric.get("counts_by_year", []),
             }
         )
     return records

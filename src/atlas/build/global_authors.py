@@ -256,7 +256,14 @@ def build_author_shards(
         shard = f"{index:03x}"
         key = f"authors/{shard[:2]}/{shard}.json"
         payloads = _author_files(
-            by_shard[key], full_work, rows_by_work, work_authors, institution_names
+            by_shard[key],
+            full_work,
+            rows_by_work,
+            work_authors,
+            institution_names,
+            author_metrics={
+                author["author_id"]: records[author["author_id"]] for author in by_shard[key]
+            },
         )
         for aid, payload in payloads.items():
             record = records[aid]

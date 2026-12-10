@@ -45,6 +45,11 @@ def global_author_ids(partition: Path, min_works: int = 3) -> list[str]:
     return [row[0] for row in rows]
 
 
+def _report_series_coverage(cache, ids: list[str]) -> None:
+    missing = sum(not cache.get(author_id, {}).get("counts_by_year") for author_id in ids)
+    print(f"authors without counts_by_year: {missing:,} of {len(ids):,}")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--partition", type=Path, default=DEFAULT_PARTITION)
@@ -55,6 +60,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-credits", type=Decimal)
     parser.add_argument("--min-works", type=int, default=3)
     parser.add_argument("--limit", type=int, help="fetch only the first N selected authors")
+    parser.add_argument(
+        "--backfill-series",
+        action="store_true",
+        help="also refetch fresh cache rows lacking counts_by_year (citation histograms)",
+    )
     args = parser.parse_args(argv)
     if args.min_works < 1:
         parser.error("--min-works must be positive")
@@ -79,11 +89,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.offline:
         save(cache, stamp)
         print(f"global author metrics offline: {len(cache)} cached; {len(ids)} requested")
+        _report_series_coverage(cache, ids)
         return 0
     pending = [
         a
         for a in ids
         if a not in cache
+        or (args.backfill_series and "counts_by_year" not in cache[a])
         or (
             datetime.fromisoformat(stamp).date()
             - datetime.fromisoformat(cache[a]["fetched_at"]).date()
@@ -93,6 +105,7 @@ def main(argv: list[str] | None = None) -> int:
     if not pending:
         save(cache, stamp)
         print(f"global author metrics complete: {len(cache)} cached; no refresh needed")
+        _report_series_coverage(cache, ids)
         return 0
 
     load_openalex_key()
@@ -120,6 +133,7 @@ def main(argv: list[str] | None = None) -> int:
             status = f"deferred ({exc})"
             save(cache, stamp)
     print(f"global author metrics {status}: {len(cache)} cached authors; {spent} credits")
+    _report_series_coverage(cache, ids)
     return 0
 
 

@@ -37,6 +37,17 @@ export function safeHttpUrl(value) {
   }
 }
 
+export function safeHttpsUrl(value) {
+  const text = typeof value === "string" ? value.trim() : "";
+  if (!text) return "";
+  try {
+    const url = new URL(text);
+    return url.protocol === "https:" ? url.href : "";
+  } catch (_error) {
+    return "";
+  }
+}
+
 // Day number (days since 1970-01-01 UTC) for a YYYY-MM-DD string, or null when it is not a real date.
 function parseIsoDay(value) {
   if (typeof value !== "string" || !ISO_DAY.test(value)) return null;
@@ -100,7 +111,12 @@ export function normaliseRow(raw) {
     facet_tags: stringList(raw.facet_tags),
     authors,
     author_count: Number.isInteger(authorCount) && authorCount >= authors.length ? authorCount : authors.length,
-    has_abstract: raw.has_abstract === true
+    has_abstract: raw.has_abstract === true,
+    profile_row: raw.profile_row === true,
+    author_ids: Array.isArray(raw.author_ids) ? raw.author_ids.map((author) => ({
+      id: textOf(author && author.id),
+      name: textOf(author && author.name)
+    })).filter((author) => author.id && author.name) : []
   };
 }
 
@@ -117,6 +133,39 @@ export function normaliseRows(payload) {
     }
   }
   return rows;
+}
+
+// Adapt author-file works to the shared table row shape without moving abstract text into table data.
+export function profileRowsFromWorks(works) {
+  const list = Array.isArray(works) ? works : works && Array.isArray(works.works) ? works.works : [];
+  const rows = list.map((work) => {
+    if (!work || typeof work !== "object") return null;
+    const bylines = Array.isArray(work.bylines) ? work.bylines : Array.isArray(work.authors) ? work.authors : [];
+    const authorObjects = bylines.filter((author) => author && typeof author === "object");
+    const authors = authorObjects.map((author) => textOf(author.name || author.display_name)).filter(Boolean);
+    const rawAuthors = Array.isArray(work.authors) && work.authors.every((author) => typeof author === "string")
+      ? work.authors : authors;
+    const publicationDate = textOf(work.pub_date || work.publication_date || work.publication_date_string);
+    const rawDoi = textOf(work.doi_url || work.doi);
+    const doiUrl = /^10\.\d{4,9}\/\S+$/i.test(rawDoi) ? `https://doi.org/${rawDoi}` : rawDoi;
+    const year = Number(work.year) || (publicationDate ? Number(publicationDate.slice(0, 4)) : null);
+    const hasAbstract = work.has_abstract === true || (typeof work.abstract === "string" && work.abstract.trim().length > 0);
+    return {
+      ...work,
+      work_id: work.work_id || work.id,
+      authors: rawAuthors,
+      author_count: Number(work.author_count) || rawAuthors.length,
+      author_ids: authorObjects.map((author) => ({id: author.author_id || author.id, name: author.name || author.display_name})),
+      year,
+      pub_date: publicationDate,
+      cited_by_count: work.cited_by_count ?? work.citations,
+      doi: safeHttpsUrl(doiUrl),
+      oa_url: safeHttpsUrl(work.oa_url),
+      has_abstract: hasAbstract,
+      profile_row: true
+    };
+  });
+  return normaliseRows(rows).map((row) => ({...row, authors_list: row.authors, authors: row.authors.join(", ")}));
 }
 
 // VD-34: copies each row with two_yr_mean_citedness (OpenAlex 2-yr mean citedness of its journal) from a
@@ -212,18 +261,23 @@ export function addedLine(count, days = NEW_WINDOW_DAYS) {
 // filters: {q, minCites, oaOnly, newOnly}. q matches every whitespace-separated term
 // against title, authors and journal. Blank or non-numeric minCites means no minimum.
 export function filterRows(rows, filters = {}, today = new Date()) {
-  const {q = "", minCites = null, oaOnly = false, newOnly = false} = filters || {};
+  const {q = "", minCites = null, oaOnly = false, newOnly = false, topic = null, fromYear = null, toYear = null} = filters || {};
   const terms = String(q ?? "").trim().toLowerCase().split(/\s+/).filter(Boolean);
   const min = minCites === null || minCites === undefined || String(minCites).trim() === "" ? NaN : Number(minCites);
   const hasMin = Number.isFinite(min);
   return (rows || []).filter((row) => {
     if (terms.length) {
-      const haystack = [row.title, (row.authors || []).join(" "), row.journal].join(" ").toLowerCase();
+      const authors = Array.isArray(row.authors) ? row.authors.join(" ") : String(row.authors || "");
+      const haystack = [row.title, authors, row.journal].join(" ").toLowerCase();
       if (!terms.every((term) => haystack.includes(term))) return false;
     }
     if (hasMin && row.cited_by_count < min) return false;
     if (oaOnly && !row.is_oa) return false;
     if (newOnly && !isNewWork(row, today)) return false;
+    if (topic && !allTags(row).includes(topic)) return false;
+    const year = Number(row.year);
+    if (fromYear !== null && fromYear !== "" && Number.isFinite(Number(fromYear)) && (!Number.isFinite(year) || year < Number(fromYear))) return false;
+    if (toYear !== null && toYear !== "" && Number.isFinite(Number(toYear)) && (!Number.isFinite(year) || year > Number(toYear))) return false;
     return true;
   });
 }
@@ -291,7 +345,9 @@ export function pageRows(rows, page = 1, size = PAGE_SIZE) {
 
 // "A, B, C et al. (27 authors)" when the byline is longer than max; otherwise the full list.
 export function authorParts(row, max = 6) {
-  const names = Array.isArray(row && row.authors) ? row.authors : [];
+  const names = Array.isArray(row && row.authors_list) ? row.authors_list
+    : Array.isArray(row && row.authors) ? row.authors
+      : typeof (row && row.authors) === "string" ? row.authors.split(/,\s*/).filter(Boolean) : [];
   if (!names.length) return {names: [], more: ""};
   const total = Math.max(names.length, Number(row.author_count) || 0);
   const limit = Math.max(1, Math.floor(max));
@@ -354,7 +410,7 @@ export function toCsv(rows) {
     const cells = [
       row.work_id,
       row.title,
-      (row.authors || []).join("; "),
+      Array.isArray(row.authors) ? row.authors.join("; ") : row.authors || "",
       row.journal,
       row.pub_date,
       row.year,

@@ -50,7 +50,7 @@ def _partition(path, *, reverse=False):
         for aid, name, position, institution in (
             ("A1", "Émile Ångström", 0, "I1"),
             ("A1", "Émile Ångström", 0, "I2"),
-            ("A2", "李小龍", 1, None),
+            ("A2", "李小龍", 1, "I3"),
         )
     ]
     authorships.append(
@@ -68,6 +68,11 @@ def _partition(path, *, reverse=False):
             "top_topics": ["Microplastics", "Marine science"],
             "last_institution_ids": ["I1", "I2"] if aid == "A1" else [],
             "h_index": 11 if aid == "A1" else None,
+            "counts_by_year": (
+                [{"year": 2024, "cited_by_count": 17}, {"year": 2021, "cited_by_count": 5}]
+                if aid == "A1"
+                else []
+            ),
         }
         for aid, name, count in (
             ("A1", "Émile Ångström", 3),
@@ -82,6 +87,7 @@ def _partition(path, *, reverse=False):
     institutions = [
         {"institution_id": "I1", "display_name": "Institute one"},
         {"institution_id": "I2", "display_name": "Institute two"},
+        {"institution_id": "I3", "display_name": "Coauthor institution"},
     ]
     for filename, rows, schema in (
         ("works", works, WORKS_SCHEMA),
@@ -149,6 +155,14 @@ def test_profiles_and_search_are_deterministic(tmp_path):
     assert author["countries"] == ["GB", "SE"] and author["h_index"] == 11
     assert author["top_topics"] == ["Microplastics", "Marine science"]
     assert author["affiliation_history"][1]["years"] == [2020, 2024]
+    assert author["citations_by_year"][-1] == {"year": 2026, "all": 0, "plastic": None}
+    assert {row["year"]: row["all"] for row in author["citations_by_year"]}[2024] == 17
+    assert {row["year"]: row["all"] for row in author["citations_by_year"]}[2021] == 5
+    assert all(item["id"] != "I3" for item in author["affiliation_history"])
+    a2 = _json(first / author_shard_key("A2", 8))["authors"]["A2"]["author"]
+    assert a2["affiliation_history"] == [
+        {"id": "I3", "name": "Coauthor institution", "years": [2020, 2024]}
+    ]
     assert author["primary_affiliations"][0]["name"] == "Institute one"
     assert "ca_works_count" not in author
     assert [work["work_id"] for work in profile["works"]] == ["W3", "W1", "W2"]

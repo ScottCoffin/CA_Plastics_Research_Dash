@@ -69,6 +69,7 @@ def test_builds_deterministic_author_fields_from_fixture(tmp_path):
         "h_index": 6,
         "cited_by_count": 50,
         "metrics_fetched_at": "2026-11-28",
+        "counts_by_year": [],
     }
 
 

@@ -41,7 +41,9 @@ def test_view_exports_mount_and_recent_callout() -> None:
         r"\s*\{\s*today\s*=\s*new Date\(\),\s*hint\s*=\s*DEFAULT_HINT,"
         r"\s*initialRows,\s*metricsColumn\s*=\s*false,\s*newOnly\s*=\s*false,"
         r"\s*onNewChange\s*=\s*null,\s*onFilter\s*=\s*null,\s*isFilterOn\s*=\s*\(\)\s*=>\s*false,"
-        r"\s*detail\s*=\s*null\s*\}\s*=\s*\{\}\s*\)"
+        r"\s*detail\s*=\s*null,\s*abstractLoader\s*=\s*null,"
+        r"\s*authorHref:\s*authorHrefOption\s*=\s*authorHref,\s*profileMode\s*=\s*false,\s*topic\s*=\s*null"
+        r"\s*\}\s*=\s*\{\}\s*\)"
     )
     assert re.search(mount, text)
     assert "renderRecentCallout" not in text
@@ -64,10 +66,12 @@ def test_view_reuses_supplied_normalized_rows_and_keeps_fetch_fallback() -> None
     )
     assert "resolveWorksRows," in view
     # California reads author ids from index.json; region scopes get them inside the detail shards.
-    assert (
-        "Promise.all([resolveWorksRows(initialRows, loadJson), "
-        "detail ? detail.authorIds : authorIdsReady()])"
-    ) in view
+    assert re.search(
+        r"Promise\.all\(\[resolveWorksRows\(initialRows, loadJson\),\s*"
+        r"profileMode \? Promise\.resolve\(new Map\(\)\) : detail \? detail\.authorIds : "
+        r"authorIdsReady\(\)\]\)",
+        view,
+    )
 
 
 def test_view_loads_payloads_lazily_and_imports_shared_helpers() -> None:
@@ -76,7 +80,7 @@ def test_view_loads_payloads_lazily_and_imports_shared_helpers() -> None:
     assert "works_detail.json" in text
     assert "work_text/abstracts.json" in text
     # The abstracts file is fetched from the abstract toggle, not at mount time.
-    assert text.index("function fillAbstract") < text.index("loadAbstracts().then")
+    assert text.index("function fillAbstract") < text.index("const load = typeof abstractLoader")
     assert text.count('loadJson("work_text/abstracts.json")') == 1
     assert "noAbstractText(regionSlug())" in text
     assert "No works match these filters." in text
@@ -174,3 +178,25 @@ def test_detail_merge_keeps_core_fields_and_settles_lookups() -> None:
     assert 'const DETAIL_FIELDS = ["title", "authors", "doi", "oa_url"];' in text
     assert "for (const key of DETAIL_FIELDS)" in text
     assert "items.some((row) => !detail.isSettled(row.work_id))" in text
+
+
+def test_profile_adapter_and_controls_are_exposed() -> None:
+    model = MODEL.read_text(encoding="utf-8")
+    view = VIEW.read_text(encoding="utf-8")
+    assert "export function profileRowsFromWorks(works)" in model
+    assert "setTopic(key)" in view
+    assert "abstractLoader = null" in view
+    assert "authorHref: authorHrefOption = authorHref" in view
+    assert 'data-role="from"' in view and 'data-role="to"' in view
+    assert 'data-role="clear"' in view
+    assert "aria-sort" in view
+    assert 'onFilter({key: "topic", label: state.topic})' in view
+    assert "https:" in model
+
+
+def test_profile_row_skin_uses_tokens_and_ruled_rows() -> None:
+    text = _strip_comments(CSS.read_text(encoding="utf-8"))
+    assert ".ev-table-root .ev-profile-work td" in text
+    assert "border-bottom: 1px solid var(--pv-line)" in text
+    assert ".ev-table-root .ev-profile-title" in text
+    assert not re.search(r"#[0-9a-fA-F]{3,8}\b", text)

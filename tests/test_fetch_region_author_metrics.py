@@ -75,7 +75,12 @@ def test_fetches_205_ids_in_three_batches_and_ignores_malformed_rows():
         5,
     ]
     assert len(cache) == 205
-    assert cache["A000"] == {"h_index": 7, "cited_by_count": 40, "fetched_at": "2026-11-28"}
+    assert cache["A000"] == {
+        "h_index": 7,
+        "cited_by_count": 40,
+        "fetched_at": "2026-11-28",
+        "counts_by_year": [],
+    }
     assert credits == Decimal(3)
 
 

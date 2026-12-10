@@ -23,9 +23,11 @@ import {
   normaliseRows,
   pageInfo,
   pageRows,
+  profileRowsFromWorks,
   resolveWorksRows,
   rowFilters,
   safeHttpUrl,
+  safeHttpsUrl,
   sortRows,
   toCsv
 } from "../framework/src/components/ev_table_model.js";
@@ -241,12 +243,40 @@ assert.equal(normaliseRows([work({pub_date: "2024-13", year: 2024})])[0].pub_dat
   assert.equal(toCsv([]), "work_id,title,authors,journal,publication_date,year,citations,doi,open_access,open_access_url,topics\r\n");
 }
 
-// safeHttpUrl keeps http and https only.
+// The shared Evidence helper retains its accepted URLs; profile links are HTTPS only.
 assert.equal(safeHttpUrl(" https://doi.org/10.1/x "), "https://doi.org/10.1/x");
 assert.equal(safeHttpUrl("http://example.org"), "http://example.org/");
+assert.equal(safeHttpsUrl("http://example.org"), "");
+assert.equal(safeHttpsUrl("javascript:alert(1)"), "");
 assert.equal(safeHttpUrl("javascript:alert(1)"), "");
 assert.equal(safeHttpUrl("not a url"), "");
 assert.equal(safeHttpUrl(null), "");
+
+// The author-file adapter maps bylines and profile fields into the shared table row model.
+{
+  const rows = profileRowsFromWorks([{work_id: "W90", title: "Polymer uptake", year: 2024,
+    publication_date: "2024-03-02", cited_by_count: 17, doi: "https://doi.org/10.1000/p", has_abstract: true,
+    bylines: [{author_id: "A1", name: "Ada Lovelace"}, {author_id: "A2", display_name: "Grace Hopper"}],
+    domain_tags: ["toxicity"]}, {work_id: "W91", title: "A field survey", year: 2022,
+    cited_by_count: 2, doi: "10.1000/q", bylines: [{author_id: "A1", name: "Ada Lovelace"}]}]);
+  assert.equal(rows.length, 2);
+  assert.equal(rows[0].authors, "Ada Lovelace, Grace Hopper");
+  assert.deepEqual(rows[0].authors_list, ["Ada Lovelace", "Grace Hopper"]);
+  assert.deepEqual(rows[0].author_ids, [{id: "A1", name: "Ada Lovelace"}, {id: "A2", name: "Grace Hopper"}]);
+  assert.equal(rows[0].has_abstract, true);
+  assert.equal(rows[1].has_abstract, false);
+  assert.equal(rows[0].pub_date, "2024-03-02");
+  assert.equal(rows[0].doi, "https://doi.org/10.1000/p");
+  assert.equal(rows[1].doi, "https://doi.org/10.1000/q");
+  assert.equal(rows[0].profile_row, true);
+  assert.deepEqual(filterRows(rows, {q: "grace polymer"}).map((row) => row.work_id), ["W90"]);
+  assert.deepEqual(filterRows(rows, {topic: "toxicity"}).map((row) => row.work_id), ["W90"]);
+  assert.deepEqual(filterRows(rows, {fromYear: "2023", toYear: "2024"}).map((row) => row.work_id), ["W90"]);
+  assert.deepEqual(sortRows(rows, "pub_date", "asc").map((row) => row.work_id), ["W90", "W91"], "undated rows remain last for oldest sort");
+  assert.deepEqual(sortRows(rows, "pub_date", "desc").map((row) => row.work_id), ["W90", "W91"]);
+  assert.deepEqual(sortRows(rows, "cited_by_count", "desc").map((row) => row.work_id), ["W90", "W91"]);
+  assert.deepEqual(sortRows(rows, "title", "asc").map((row) => row.work_id), ["W91", "W90"]);
+}
 
 // The Evidence table can reuse its already-normalized in-memory rows without a second fetch;
 // other callers retain the default fetch/normalize/plastic-filter path.

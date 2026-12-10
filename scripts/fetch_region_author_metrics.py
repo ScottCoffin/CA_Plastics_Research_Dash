@@ -65,6 +65,11 @@ def region_author_ids(regions: list[str] | None = None) -> list[str]:
 fetch_region_metrics = fetch_author_metrics
 
 
+def _report_series_coverage(cache, ids: list[str]) -> None:
+    missing = sum(not cache.get(author_id, {}).get("counts_by_year") for author_id in ids)
+    print(f"authors without counts_by_year: {missing:,} of {len(ids):,}")
+
+
 def _career_stale(row: dict, cutoff: date) -> bool:
     if not row.get("first_pub_year"):
         return True
@@ -158,6 +163,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--offline", action="store_true", help="use the cache without requests")
     parser.add_argument("--max-credits", type=Decimal, help="maximum OpenAlex credits for this run")
     parser.add_argument("--career", action="store_true", help="refresh robust career start years")
+    parser.add_argument(
+        "--backfill-series",
+        action="store_true",
+        help="also refetch fresh cache rows lacking counts_by_year (citation histograms)",
+    )
     parser.add_argument("--config", type=Path, default=Path("config/queries.yml"))
     args = parser.parse_args(argv)
     if args.max_credits is not None and args.max_credits < 0:
@@ -176,6 +186,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.offline:
         write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics offline: {len(cache)} cached authors; {len(ids)} requested")
+        _report_series_coverage(cache, ids)
         return 0
 
     if args.career:
@@ -206,17 +217,20 @@ def main(argv: list[str] | None = None) -> int:
                 status = f"deferred ({exc})"
                 save(cache, stamp)
         print(f"region author metrics {status}: {len(cache)} cached authors; {spent} credits")
+        _report_series_coverage(cache, ids)
         return 0
 
     pending = [
         author_id
         for author_id in ids
         if author_id not in cache
+        or (args.backfill_series and "counts_by_year" not in cache[author_id])
         or date.fromisoformat(cache[author_id]["fetched_at"]) < date.today() - timedelta(days=30)
     ]
     if not pending:
         write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics complete: {len(cache)} cached authors; no refresh needed")
+        _report_series_coverage(cache, ids)
         return 0
     load_openalex_key()
     budget = resolve_openalex_budget()
@@ -243,6 +257,7 @@ def main(argv: list[str] | None = None) -> int:
             status = f"deferred ({exc})"
             save(cache, stamp)
     print(f"region author metrics {status}: {len(cache)} cached authors; {spent} credits")
+    _report_series_coverage(cache, ids)
     return 0
 
 

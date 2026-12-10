@@ -718,7 +718,14 @@ def build_region_export(
     for row in authors:
         row["domain_tags"] = _sorted_union(full_work[w]["domain_tags"] for w in row["work_ids"])
     inst_name = {i: _text(m.get("display_name")) or i for i, m in inst_meta.items()}
-    author_files = _author_files(authors, full_work, rows_by_work, work_authors, inst_name)
+    author_files = _author_files(
+        authors,
+        full_work,
+        rows_by_work,
+        work_authors,
+        inst_name,
+        author_metrics=author_metrics,
+    )
 
     institutions_out: list[dict[str, Any]] = []
     institution_works: dict[str, dict[str, Any]] = {}
@@ -919,12 +926,17 @@ def _author_files(
     rows_by_work: Mapping[str, Sequence[Mapping[str, Any]]],
     work_authors: Mapping[str, Sequence[tuple[str | None, str]]],
     inst_name: Mapping[str, str],
+    *,
+    author_metrics: Mapping[str, Mapping[str, Any]] | None = None,
+    current_year: int | None = None,
 ) -> dict[str, dict[str, Any]]:
     """One reference-layout author file per indexed author, with the author's region works.
 
     ``affiliation_history`` lists the region institutions the author is recorded with, with years.
     """
     files: dict[str, dict[str, Any]] = {}
+    author_metrics = author_metrics or {}
+    current_year = current_year or datetime.now(UTC).year
     for row in authors:
         aid = row["author_id"]
         inst_years: defaultdict[str, set[int]] = defaultdict(set)
@@ -932,7 +944,12 @@ def _author_files(
             year = full_work[wid]["year"]
             for r in rows_by_work[wid]:
                 inst = _text(r.get("institution_id"))
-                if _text(r.get("author_id")) == aid and inst in inst_name and isinstance(year, int):
+                if (
+                    _text(r.get("author_id")) == aid
+                    and inst in inst_name
+                    and isinstance(year, int)
+                    and not isinstance(year, bool)
+                ):
                     inst_years[inst].add(year)
         ordered_works = sorted(
             row["work_ids"],
@@ -964,7 +981,38 @@ def _author_files(
             {"id": inst, "name": inst_name[inst], "years": sorted(inst_years[inst])}
             for inst in sorted(inst_years, key=lambda i: (inst_name[i], i))
         ]
-        author = {**row, "affiliation_history": history, "citations_by_year": []}
+        metrics = author_metrics.get(aid, {})
+        counts = metrics.get("counts_by_year") or []
+        citations = (
+            {
+                entry["year"]: entry["cited_by_count"]
+                for entry in counts
+                if isinstance(entry, Mapping)
+                and isinstance(entry.get("year"), int)
+                and not isinstance(entry.get("year"), bool)
+                and isinstance(entry.get("cited_by_count"), int)
+                and not isinstance(entry.get("cited_by_count"), bool)
+                and entry["cited_by_count"] >= 0
+            }
+            if isinstance(counts, list)
+            else {}
+        )
+        first_year = metrics.get("first_pub_year", row.get("first_year"))
+        if not isinstance(first_year, int) or isinstance(first_year, bool):
+            first_year = None
+        citations_by_year = expert_metrics.citations_by_year(
+            {
+                "cites_by_year": citations,
+                "plastic_by_year": None,
+                "first_pub_year": first_year,
+            },
+            current_year,
+        )
+        author = {
+            **row,
+            "affiliation_history": history,
+            "citations_by_year": citations_by_year,
+        }
         assert set(author) == AUTHOR_FILE_KEYS, "author file keys drifted"
         files[aid] = {"author": author, "schema_version": SCHEMA_VERSION, "works": works}
     return files
@@ -1097,6 +1145,19 @@ def _read_region_author_metrics(path: str | Path) -> dict[str, dict[str, Any]]:
                 ("cited_by_count", row.get("cited_by_count")),
             )
         }
+        counts = row.get("counts_by_year")
+        if isinstance(counts, list):
+            valid[author_id]["counts_by_year"] = [
+                {"year": item["year"], "cited_by_count": item["cited_by_count"]}
+                for item in counts
+                if isinstance(item, Mapping)
+                and isinstance(item.get("year"), int)
+                and not isinstance(item.get("year"), bool)
+                and isinstance(item.get("cited_by_count"), int)
+                and not isinstance(item.get("cited_by_count"), bool)
+                and item["year"] >= 0
+                and item["cited_by_count"] >= 0
+            ]
         career_year = (
             row.get("first_pub_year")
             if payload.get("schema") == "region-author-metrics-v2"
