@@ -184,6 +184,17 @@ assert.equal(atlas.siteRoot("http://localhost/norway/").href, "http://localhost/
 assert.equal(atlas.siteRoot("http://localhost/california/authors").href, "http://localhost/");
 assert.equal(atlas.siteRoot("http://localhost/app/norway/").href, "http://localhost/");
 assert.equal(atlas.siteRoot("http://localhost/explore").href, "http://localhost/");
+// FUNDING-PARITY: a small scope's Overview lists acknowledged funders and links the funding view.
+const funders = mod.smallScopeFunders({funders: [["F1", "Fund <One>"], ["F2", "Fund Two"]],
+  works: [["W1", 2020, [0, 1], []], ["W2", 2021, [0], []]]});
+assert.deepEqual(funders, [{name: "Fund <One>", works: 2}, {name: "Fund Two", works: 1}]);
+const small = mod.smallScopeHtml(model, [], [], funders);
+assert.ok(small.includes("Funders acknowledged"));
+assert.ok(small.includes('href="./funding"'));
+assert.ok(small.includes("Fund &lt;One&gt;"));
+assert.ok(!mod.smallScopeHtml(model, [], [], []).includes("Funders acknowledged"));
+assert.deepEqual(mod.smallScopeFunders(null), []);
+
 console.log("region runtime ok");
 """
 

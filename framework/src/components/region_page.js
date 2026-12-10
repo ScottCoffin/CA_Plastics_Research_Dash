@@ -244,7 +244,29 @@ export function aboutPanelHtml(model, ambassadorsHref) {
 
 // Small scopes (D2, under 50 works): every work and author on the Overview. works: works_detail rows,
 // authors: index.json authors, both optional. Tags come from the shared topic chips; names link on.
-export function smallScopeHtml(model, works = [], authors = []) {
+// FUNDING-PARITY: a small scope has no tabs, so its Overview lists the funders its works acknowledge
+// (funding_works.json, OpenAlex) and links the full funding view. Returns [{name, works}], most first.
+export function smallScopeFunders(payload) {
+  const funders = list(payload?.funders);
+  const counts = new Map();
+  for (const row of list(payload?.works)) {
+    for (const index of list(row?.[2])) {
+      const name = Array.isArray(funders[index]) ? String(funders[index][1] || funders[index][0] || "") : "";
+      if (name) counts.set(name, (counts.get(name) || 0) + 1);
+    }
+  }
+  return [...counts].map(([name, works]) => ({name, works})).sort((a, b) => b.works - a.works || a.name.localeCompare(b.name));
+}
+
+function smallFundersHtml(model, funders) {
+  if (!funders.length) return "";
+  const items = funders.slice(0, 25).map((f) => `<li><span class="rg-list-name">${escapeHtml(f.name)}</span><span class="rg-note">${escapeHtml(formatCount(f.works))} ${f.works === 1 ? "work" : "works"}</span></li>`).join("");
+  return `<section class="rg-block" id="funders" aria-labelledby="rg-funders-h"><h2 id="rg-funders-h">Funders acknowledged</h2>` +
+    `<p class="rg-note">Funders named in these works' funding statements, as OpenAlex records them. These are acknowledgements, not award records. <a href="./funding">Open the funding view</a>.</p>` +
+    `<ol class="rg-list">${items}</ol></section>`;
+}
+
+export function smallScopeHtml(model, works = [], authors = [], funders = []) {
   const topics = typeof window !== "undefined" ? window.AtlasTopics : null;
   const sorted = [...works].sort((a, b) => (b.cited_by_count || 0) - (a.cited_by_count || 0));
   const byName = new Map(list(authors).map((a) => [a.name, a.author_id]));
@@ -259,7 +281,8 @@ export function smallScopeHtml(model, works = [], authors = []) {
   return `<section class="rg-block" id="works" aria-labelledby="rg-works-h"><h2 id="rg-works-h">Works (${escapeHtml(formatCount(sorted.length || model.worksTotal))})</h2>` +
     `<p class="rg-note">Every work found for ${escapeHtml(model.name)}, most cited first. This scope has no tabs because they would be nearly empty.</p>` +
     (workItems ? `<ul class="rg-worklist">${workItems}</ul>` : `<p class="rg-state">The works list is unavailable right now.</p>`) + `</section>` +
-    (authorRows ? `<section class="rg-block" id="authors" aria-labelledby="rg-authors-h"><h2 id="rg-authors-h">Authors</h2><ol class="rg-list">${authorRows}</ol></section>` : "");
+    (authorRows ? `<section class="rg-block" id="authors" aria-labelledby="rg-authors-h"><h2 id="rg-authors-h">Authors</h2><ol class="rg-list">${authorRows}</ol></section>` : "") +
+    smallFundersHtml(model, list(funders));
 }
 
 export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date(), extras = {}, scope = regionSlug()) {
@@ -343,7 +366,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     `<p class="rg-note">Public author names from OpenAlex, ranked by works in this ${aggregate ? "scope" : "region"}. Each name links to the author's profile.</p>${authorList}${networkLink}</section>`) +
     `<section class="rg-block" aria-labelledby="rg-part-h"><h2 id="rg-part-h">${model.kind === "world" ? "Top countries" : "Partner countries"}</h2>` +
     `<p class="rg-note">${model.kind === "continent" ? `Countries outside ${escapeHtml(model.name)} most often on the same works.` : model.kind === "world" ? "Countries with the most works." : "Countries most often on the same works."}</p>${partnerList}</section>` +
-    (extras.small ? smallScopeHtml(model, extras.small.works, extras.small.authors) : "") +
+    (extras.small ? smallScopeHtml(model, extras.small.works, extras.small.authors, extras.small.funders) : "") +
     aboutPanelHtml(model, ambassadorsHref);
 }
 
@@ -398,8 +421,8 @@ export async function mountRegion(root, slug, {loadInstitutionIds = true} = {}) 
   };
   // D2: under 50 works the Overview carries the works and authors itself. Both files are small then.
   if (!aggregate && model.worksTotal > 0 && model.worksTotal < SMALL_SCOPE_WORKS) {
-    const [works, index] = await Promise.all([fetchOptional(slug, "works_detail.json"), fetchOptional(slug, "index.json")]);
-    extras.small = {works: list(works?.works), authors: list(index?.authors)};
+    const [works, index, funding] = await Promise.all([fetchOptional(slug, "works_detail.json"), fetchOptional(slug, "index.json"), fetchOptional(slug, "funding_works.json")]);
+    extras.small = {works: list(works?.works), authors: list(index?.authors), funders: smallScopeFunders(funding)};
     // Authors with one work have no profile file; list their names from the works so no author is missing.
     const known = new Set(extras.small.authors.map((x) => x.name));
     const counts = new Map();
