@@ -6,6 +6,7 @@ import {globalDataUrl, siteRoot} from "./atlas.js";
 import {attachMapGestures, boundaryPaths, foldName, frameXY, mountPlaceSearch, placeExtent, placeRows} from "./world_map.js";
 import {denominatorShare, readDenominators} from "./v4_trend_model.js";
 import {exportFiles, formatGraphHash, manifestNoteFor, parseGraphHash} from "./graph_viewer_model.js";
+import {mountExploreSignpost} from "./explore_signpost.js";
 
 // Pure helpers over countries.json (PLAT-4 slice 4: unscreened query hits, schema plat4b-v1). Exported for the
 // Node runtime test. A country absent from the file gives null, and the page keeps its sample or preview.
@@ -579,6 +580,7 @@ export async function mountExplore(root) {
     <div class="tw"><table class="t"><caption class="sr">Countries by plastics works</caption><thead><tr><th><span>#</span></th>${TH("country", "name", st.sort)}${TH("continent", "cont", st.sort)}${TH("works", "works", st.sort, 1)}<th class="col-bar"><span>all years / last 5</span></th>${TH("last 5 y", "share", st.sort, 1)}${TH("this week", "week", st.sort, 1)}</tr></thead>
     <tbody>${body || `<tr><td colspan="7" class="empty"><b>No country matches “${esc(st.q)}”.</b><button type="button" class="linkbtn" id="clear">Clear the filter</button></td></tr>`}</tbody></table></div>
     ${rows.length > 25 ? `<button type="button" class="btn more" id="all">${st.all ? "Show the top 25" : `Show all ${rows.length} countries`}</button>` : ""}`;
+    mountSignpost(el, "countries");
     const re = () => countryTable(el);
     $("#cq", el).addEventListener("input", (e) => { st.q = e.target.value; const pos = e.target.selectionStart; re(); const i = $("#cq", el); i.focus(); i.setSelectionRange(pos, pos); });
     $("#cc", el)?.addEventListener("change", (e) => { st.cont = e.target.value; re(); });
@@ -654,6 +656,7 @@ export async function mountExplore(root) {
     if (ovSeries?.length) columns($("#ov-chart"), ovSeries, {h: 220, partial: ovPartial});
     else if (ovSample) columns($("#ov-chart"), Object.entries(ovSample).map(([y, n]) => [+y, n]).filter(([y]) => y >= 1990 && y <= lastYear), {h: 220});
     wireGo(el);
+    mountSignpost(el, "countries");
   }
 
   // Column chart: real years, last year hatched as "to date".
@@ -679,6 +682,7 @@ export async function mountExplore(root) {
   function trendPanel(el) {
     if (scope.kind === "country" && countryFile === undefined) {
       el.innerHTML = `<h2>Works per year</h2><p class="lede">Loading the yearly counts for ${esc(scopeName())}.</p>`;
+      mountSignpost(el, "trend");
       return void loadCountryFile().then(() => { if (el.isConnected && tab === "trend") trendPanel(el); });
     }
     const series = scope.kind === "country" && countryFile ? countrySeries(countryFile, scope.iso) : null;
@@ -693,6 +697,7 @@ export async function mountExplore(root) {
     <p class="src">${SRC}${scope.kind === "world" ? " Carpenter et al. (1972), Science 178:749, first described plastic spherules in coastal waters." : ""}</p>`;
     if (view === "chart") columns($("#tr-chart"), rows, {h: 340, ann: scope.kind === "world" ? {year: 1972, text: "1972: first ocean microplastics paper"} : null});
     el.querySelectorAll("[data-v]").forEach((b) => b.addEventListener("click", () => { trendPanel.view = b.dataset.v; trendPanel(el); }));
+    mountSignpost(el, "trend");
     if (scope.kind === "world") pollutionShare(el);
     // BQ-2.4: the pollution-core share (B/A) from denominators.json, fetched once when the Trend tab first
     // needs it. It is a line under the counts, with the same what-this-is-and-is-not text as the Evidence Map.
@@ -724,6 +729,7 @@ export async function mountExplore(root) {
     <p class="src"><b>What this is.</b> ${esc(what.is)} <b>What this is not.</b> ${esc(what.is_not)} Source: OpenAlex, plastics query ${esc(countryFile.query_version)}.</p>`;
     if (view === "chart") columns($("#tr-chart"), data, {h: 340, partial: partialYear});
     el.querySelectorAll("[data-v]").forEach((b) => b.addEventListener("click", () => { trendPanel.view = b.dataset.v; trendPanel(el); }));
+    mountSignpost(el, "trend");
   }
 
   const EV_ROWS = ["occurrence", "effects", "methods", "fate and transport", "solutions"];
@@ -917,17 +923,23 @@ export async function mountExplore(root) {
     ${evFilter ? `<p class="lede">The evidence cell filter is not available in this list.</p>` : ""}
     <ol class="works">${shown.map((w) => `<li><a class="ti" href="${esc(w.doi || "https://openalex.org/" + w.id)}" rel="noreferrer">${esc(w.title)}</a><span class="dt">${esc(w.date)}</span><span class="meta">${esc(w.first_author || "Unknown author")}${w.n_authors > 1 ? " et al." : ""}${w.source ? " · " + esc(w.source) : ""}${w.countries.length ? `<span class="cc" aria-label="Author countries">${w.countries.slice(0, 5).map((c) => `<span>${esc(C[c]?.name || c)}</span>`).join("")}${w.countries.length > 5 ? `<span>+${w.countries.length - 5}</span>` : ""}</span>` : ""}</span></li>`).join("") || `<li class="empty"><b>No work matches “${esc(qWorks.v)}”.</b><button type="button" class="linkbtn" id="wclear">Clear the filter</button></li>`}</ol>
     <p class="src">Newest works under the plastics query; titles that do not name plastic are hidden. ${SRC}</p>`;
+    mountSignpost(el, "works");
     $("#wq", el).addEventListener("input", (e) => { qWorks.v = e.target.value; const p = e.target.selectionStart; worksPanel(el); const n = $("#wq", el); n.focus(); n.setSelectionRange(p, p); });
     $("#wclear", el)?.addEventListener("click", () => { qWorks.v = ""; worksPanel(el); $("#wq", el).focus(); });
     $("#evx", el)?.addEventListener("click", () => { evFilter = null; worksPanel(el); $("#wq", el).focus(); });
   }
 
   const PANELS = {countries: countriesPanel, evidence: evidencePanel, trend: trendPanel, experts: expertsPanel, institutions: institutionsPanel, network: networkPanel, works: worksPanel};
+  function mountSignpost(el, view = tab) {
+    const entry = scope.kind === "country" ? REGION_BY_ISO.get(scope.iso) : null;
+    mountExploreSignpost(el, {scopeName: scopeName(), scopeKind: scope.kind, view, registryEntry: entry});
+  }
   function renderPanel() {
     if (tab !== "network") closeNetwork();
     if (tab !== "countries") mapEl = null;
     const el = $("#panel-" + tab);
     PANELS[tab](el);
+    mountSignpost(el);
   }
 
   // ---- navigation ------------------------------------------------------------------------

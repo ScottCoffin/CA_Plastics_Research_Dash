@@ -450,3 +450,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | AUTHOR-PROFILE-ONE L4 | Codex Luna (atlas103) | Works table profile mode (sort, filters, setTopic, HTTPS) | Accepted as is |
 | 2026-12-10 | HEADER-SEARCH | Codex Luna (atlas104) | Button wrap; global author search from GX-3 shards; menu links | Accepted after lead dropped the phone-visible landing Search link (overflow) and fixed the pre-existing 1024 px landing nav overflow |
 | 2026-12-10 | LAND-MOBILE-OVERLAP | Codex Luna (atlas105, 2 rounds) | Bottom band for skip/cue, visuals inside the stage, chromeRects check | Accepted after lead moved the desktop skip into the band and kept crumbs/particles out of it; check_plat2 0 failures at 5 viewports |
+| 2026-12-10 | EXPLORE-DEEPDIVE slice 1 | Codex Luna (atlas107) | Explore preview signpost renderer and mounts | Accepted; lead override: no status wording for scopes without a page |
