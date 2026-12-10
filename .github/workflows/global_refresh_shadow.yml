@@ -79,7 +79,11 @@ jobs:
           MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
-          python scripts/global_dryrun.py --mode "$MODE" --report dryrun_report.json
+          # Full mode plans with --remote, which needs R2_* credentials this step must not hold;
+          # the "Publish isolated shadow candidate" step plans against R2 itself.
+          skip=()
+          if [[ "$MODE" == "full" ]]; then skip=(--skip publish_plan); fi
+          python scripts/global_dryrun.py --mode "$MODE" "${skip[@]}" --report dryrun_report.json
 
       - name: Derive candidate identity and input digest
         id: identity

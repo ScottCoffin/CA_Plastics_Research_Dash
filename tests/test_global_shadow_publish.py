@@ -297,3 +297,14 @@ def test_workflow_rejects_baseline_without_full_mode() -> None:
     assert first["env"] == {"MODE": "${{ inputs.mode }}", "BASELINE": "${{ inputs.baseline }}"}
     assert '[ "$BASELINE" = "true" ] && [ "$MODE" != "full" ]' in first["run"]
     assert "exit 1" in first["run"]
+
+
+def test_full_mode_skips_the_credentialed_harness_publish_plan() -> None:
+    root = Path(__file__).parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/global_refresh_shadow.yml").read_text(),
+        Loader=yaml.BaseLoader,
+    )
+    step = next(s for s in workflow["jobs"]["publish"]["steps"] if s.get("id") == "dryrun")
+    assert 'if [[ "$MODE" == "full" ]]; then skip=(--skip publish_plan); fi' in step["run"]
+    assert '"${skip[@]}"' in step["run"]
