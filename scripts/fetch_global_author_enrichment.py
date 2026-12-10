@@ -244,12 +244,15 @@ def run_source(
                     aid = author["author_id"]
                     row = rows_by_author.get(aid)
                     if row and row.get("usable"):
+                        # Credit the photographer first, as build_author_photos.py does; the
+                        # Commons "Credit" field is often just "Own work".
+                        credit = row["artist"] or row["credit"] or "Wikimedia Commons contributor"
                         source_rows[aid] = {
                             **source_rows.get(aid, {}),
                             "photo": {
                                 "url": row["thumb_url"],
                                 "licence": row["license_short"],
-                                "credit": row["credit"] or row["artist"] or "Wikimedia Commons",
+                                "credit": credit,
                                 "source": row["description_url"],
                             },
                         }

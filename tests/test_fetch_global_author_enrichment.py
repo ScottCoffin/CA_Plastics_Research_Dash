@@ -138,7 +138,7 @@ def test_wikidata_rows_set_usable_photo_and_pop_unusable_photo(tmp_path, monkeyp
         "photo": {
             "url": "https://upload.wikimedia.org/thumb.jpg",
             "licence": "CC BY",
-            "credit": "Photo credit",
+            "credit": "Artist",  # the photographer, as build_author_photos.py credits
             "source": "https://commons.wikimedia.org/wiki/File:Portrait.jpg",
         },
     }
