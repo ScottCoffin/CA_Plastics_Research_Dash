@@ -578,3 +578,52 @@ def test_title_partitions_cover_every_work_once_and_nest_in_core_partitions(
         assert len(body["titles"]) == part["end"] - part["start"]
         total += len(body["titles"])
     assert total == manifest["count"]
+
+
+def test_zero_row_scope_writes_a_complete_empty_payload(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    oceania = build_scope_views(data, "oceania", partition_size=2)
+    assert _json(oceania, "membership.json")["workIds"] == []
+    for name in (
+        "views/evidence_manifest.json",
+        "views/evidence_core.json",
+        "views/authors_index.json",
+        "views/authors_summary.json",
+        "views/institutions_index.json",
+        "views/institutions_summary.json",
+        "topics_timeseries.json",
+        "topic_bursts.json",
+    ):
+        assert Path(name) in oceania, name
+    assert _json(oceania, "views/evidence_manifest.json")["count"] == 0
+    assert _json(oceania, "views/evidence_manifest.json")["partitions"] == []
+    assert _json(oceania, "views/evidence_core.json")["count"] == 0
+    assert _json(oceania, "views/authors_index.json")["count"] == 0
+    assert oceania == build_scope_views(data, "oceania", partition_size=2)
+
+
+def test_abstracts_tag_works_but_never_reach_the_payload(tmp_path: Path) -> None:
+    data = _global_data(tmp_path)
+    sentinel = "SENTINEL-PRIVATE-ABSTRACT microplastics in the gut"
+    raw = pq.read_table(data / "work_raw_fields.parquet").to_pylist()
+    for row in raw:
+        row["abstract"] = f"{sentinel} {row['work_id']}"
+    pq.write_table(
+        pa.Table.from_pylist(raw, schema=global_partition.WORK_RAW_FIELDS_SCHEMA),
+        data / "work_raw_fields.parquet",
+    )
+    world = build_scope_views(data, "world", partition_size=2)
+    assert _json(world, "membership.json")["workIds"]
+
+    def keys(value):
+        if isinstance(value, dict):
+            for key, item in value.items():
+                yield key
+                yield from keys(item)
+        elif isinstance(value, list):
+            for item in value:
+                yield from keys(item)
+
+    for path, body in world.items():
+        assert b"SENTINEL-PRIVATE-ABSTRACT" not in body, path
+        assert not {k for k in keys(json.loads(body)) if "abstract" in k.lower()}, path

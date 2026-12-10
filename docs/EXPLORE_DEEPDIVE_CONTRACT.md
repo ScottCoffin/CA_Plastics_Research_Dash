@@ -52,6 +52,24 @@ These are **planning ranges, not measured aggregate output**. In this checkout `
 
 Publish planning: World about 12,000–16,000 changed R2 objects; Asia about 6,000–9,000; seven scopes together about 28,000–40,000 on a full rebuild, including manifest and shared shards, with zero PUTs on an unchanged replay. This follows 1,361/599 Evidence detail pages, roughly 9,030/5,070 Authors pages, and 1,201/783 Institutions pages for World/Asia from current page sizes (`src/atlas/build/scope_aggregate_views.py:38-40,218-220,567-570,738-742`), plus indexes, titles, facets, network, and shared shards. Forecast against the existing 95,513-PUT full-country observation (`docs/GLOBAL_CLOUD_REFRESH_DESIGN.md:19`) and reserve the combined monthly attempts in `data/interim/r2_writes.json`; stop before 800,000, counting retries, other publishers, and five weekly runs. A 40k aggregate full run plus a 95.5k country full run five times is about 678k attempts before other activity: acceptable only with the shared ledger/headroom check. Content hashes and delta publishing should normally make repeats much smaller.
 
+### Measured aggregate output (slice 2, 2026-12-10)
+
+Local build from the current private partition, following the section 5 order: `build_scope_views.py --all` 7 min 2 s (all seven scopes and the shared work shards), `build_network.py --all` 1 min 40 s, `build_scope_overviews.py --scope all` 14 s. That is about 9 minutes in all, inside the 15-minute warm target. `check_scope_payload_budget.py --all --require-evidence` passes all 49 rows. The budget check needs `regions.json` in the views root, which the dry-run harness copies in (`scripts/global_dryrun.py`).
+
+| Scope | Files | MiB | Largest first view (raw / gzip) |
+|---|---:|---:|---|
+| World | 11,928 | 234.7 | Evidence 814,589 / 219,394 |
+| Africa | 1,123 | 14.6 | Network 306,025 / 46,754 |
+| Asia | 6,758 | 125.2 | Evidence 449,539 / 118,108 |
+| Europe | 3,888 | 70.4 | Network 613,903 / 79,849 |
+| North America | 2,380 | 38.1 | Network 406,210 / 58,522 |
+| South America | 1,061 | 14.3 | Network 397,848 / 53,778 |
+| Oceania | 916 | 10.9 | Network 397,575 / 52,039 |
+| Shared work shards | 256 | 59.6 | on demand |
+| **Total** | **28,310** | **568.2** | |
+
+World on-demand (the largest author search shard) is 1,793,247 raw / 442,079 gzip, under the 2 MB / 500 KB cap. A key scan of all 28,310 files found no abstract, email or contact fields. The tests cover a zero-row scope (a complete empty payload) and abstracts that tag works without reaching the output. A full first publish is therefore about 28,300 PUTs, at the low end of the 28,000-40,000 estimate.
+
 ## 4. Registry, routes, navigation, and SEO
 
 Keep `regions/_registry.yml` for country/subdivision eligibility. Its `site_data_dir` and `index.json` (or R2 metadata receipt for an existing R2 country) control **country** Atlas membership (`src/atlas/regions/atlas.py:43-63`). Aggregates enter only the typed generated rows in `site/data/global/regions.json` and `framework/src/components/region_registry.js`, through `scripts/build_region_routes.py:198-219,271-290`. Never fabricate `site/data/world/index.json` to satisfy a country predicate. Validate aggregate slugs against country slugs and top-level routes on every generation. Keep `kind: world|continent`, parent `world` for continents, `hostingTier: r2`, and the real `views`; add `deepDiveReady: true` only after all required payloads, manifests, direct routes, and budget checks pass. On rollback, remove readiness before links are exposed. The header Regions menu and scope shell may list ready aggregates in a separate World/continents group while preserving country and California navigation; unready rows must not appear as working links. No “region status” labels or phrases in reader-facing copy.
