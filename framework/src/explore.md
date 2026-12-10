@@ -86,6 +86,8 @@ head: |
 </div>
 
 ```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
 import {mountExplore} from "./components/explore.js";
 mountExplore(document.querySelector(".gx")).catch((error) => console.error("explore:", error));
 ```

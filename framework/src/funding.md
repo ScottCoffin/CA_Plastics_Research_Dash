@@ -73,6 +73,8 @@ head: |
 </div>
 
 ```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
 import {mountFederalCalls} from "./components/federal_calls.js";
 import {mountFederalAwards} from "./components/federal_awards.js";
 const federalCallsContainer = document.getElementById("federal-calls");

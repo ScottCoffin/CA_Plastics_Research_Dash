@@ -223,3 +223,8 @@ pager: false
   <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</div>
 </footer>
 </div>
+
+```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
+```

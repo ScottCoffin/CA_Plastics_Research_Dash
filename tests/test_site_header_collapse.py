@@ -69,3 +69,35 @@ def test_mobile_menu_links_are_a_navigation_landmark() -> None:
 def test_page_specific_stylesheets_do_not_duplicate_mobile_menu_rules() -> None:
     assert "gm-mobile-menu" not in UPDATES_CSS.read_text(encoding="utf-8")
     assert "gm-mobile-menu" not in GROUPS_CSS.read_text(encoding="utf-8")
+
+
+def test_every_mobile_menu_page_binds_site_menu_behavior() -> None:
+    pages = [
+        *(
+            FRAMEWORK_SRC / name
+            for name in (
+                "about.md",
+                "explore.md",
+                "funding.md",
+                "glossary.md",
+                "groups.md",
+                "methods.md",
+                "updates.md",
+            )
+        ),
+        *(
+            FRAMEWORK_SRC / "updates" / name
+            for name in ("confirm.md", "manage.md", "unsubscribe.md")
+        ),
+    ]
+
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        assert '<details class="gm-mobile-menu">' in text, page
+        component_path = (
+            "../components/site_menu.js"
+            if page.parent.name == "updates"
+            else "./components/site_menu.js"
+        )
+        assert f'import {{bindSiteMenus}} from "{component_path}";' in text, page
+        assert "bindSiteMenus();" in text, page

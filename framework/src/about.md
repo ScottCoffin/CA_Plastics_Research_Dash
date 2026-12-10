@@ -41,6 +41,8 @@ pager: false
 </header>
 
 ```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
 import {globalDataUrl} from "./components/atlas.js";
 import {mountGlobalFlow} from "./components/about_flow.js";
 const globalFlow = await fetch(globalDataUrl("flow.json"), {cache: "no-cache"})

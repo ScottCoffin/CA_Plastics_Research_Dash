@@ -87,6 +87,8 @@ head: |
 </div>
 
 ```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
 import {globalDataUrl as payloadUrl, loadJson as loadPayload, siteRoot} from "./components/atlas.js";
 import {mountGroupsScopeMap} from "./components/groups_scope_map.js";
 import {mountGroupsScopePanels} from "./components/groups_scope_panels.js";

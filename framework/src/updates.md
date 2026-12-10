@@ -82,6 +82,8 @@ head: |
 </div>
 
 ```js
+import {bindSiteMenus} from "./components/site_menu.js";
+bindSiteMenus();
 import {mountSignup, mountShellMenu} from "./components/updates.js";
 import {mountChannels} from "./components/updates_channels.js";
 mountShellMenu();

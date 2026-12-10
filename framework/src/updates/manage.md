@@ -60,6 +60,8 @@ head: |
 </div>
 
 ```js
+import {bindSiteMenus} from "../components/site_menu.js";
+bindSiteMenus();
 import {mountManage, mountShellMenu} from "../components/updates.js";
 mountShellMenu();
 mountManage(document.querySelector("#updates-app")).catch((error) => console.error("updates manage:", error));
