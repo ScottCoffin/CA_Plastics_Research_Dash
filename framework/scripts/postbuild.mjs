@@ -78,6 +78,15 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
       (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
     );
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
+  const pageParts = page.split("/");
+  const pageScope = registry.find(({slug}) => slug === pageParts[0]);
+  const isEmptyScopeView = pageScope?.kind === "country" && (
+    (pageScope.works === 0) ||
+    ((pageParts[1] === "authors" || pageParts[1] === "network") && pageScope.authors === 0)
+  );
+  if (isEmptyScopeView && !/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/i.test(fixed)) {
+    fixed = fixed.replace("</head>", '<meta name="robots" content="noindex">\n</head>');
+  }
   const aggregate = scope?.kind === "world" || scope?.kind === "continent";
   const country = scope?.kind === "country" && metadataSlug !== "california";
   const registeredScope = registry.find(({slug}) => slug === metadataSlug);
@@ -85,6 +94,16 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
     !registeredScope.templated && REGION_SHELL_VIEWS.has(scopeView) && scopeView !== "quality" &&
     scopeView !== "index"; // the static home gets its canonical from src/atlas/build/assemble.py
   const hasNoindex = /<meta\b(?=[^>]*\bname=["']robots["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(fixed);
+  if (!page.includes("/") && !hasNoindex) {
+    const canonicalPath = page === "index" ? "" : page;
+    const canonical = `https://plastiverse.live/${canonicalPath}`;
+    if (/<link\b[^>]*\brel=["']canonical["']/i.test(fixed)) {
+      fixed = fixed.replace(/<link\b[^>]*\brel=["']canonical["'][^>]*>/i,
+        `<link rel="canonical" href="${canonical}">`);
+    } else {
+      fixed = fixed.replace("</head>", `<link rel="canonical" href="${canonical}">\n</head>`);
+    }
+  }
   if ((aggregate || country || (staticCaliforniaPage && !hasNoindex)) && scopeView) {
     const canonicalPath = scopeView === "index" ? `${metadataSlug}/` : `${metadataSlug}/${scopeView}`;
     const canonical = `https://plastiverse.live/${canonicalPath}`;

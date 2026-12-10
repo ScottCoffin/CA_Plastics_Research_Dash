@@ -66,3 +66,40 @@ after the run, as the deploy-only design requires.
 4. Done 2026-11-13 (agent check): `https://plastiverse.live/robots.txt`,
    `sitemap.xml`, `sitemap-pages.xml`, `sitemap-experts.xml` and
    `sitemap-institutions.xml` all return 200.
+
+## SEO-INDEX: Search Console "Duplicate without user-selected canonical" and "Soft 404" (2026-12-10)
+
+The owner reported both Search Console statuses. A live probe of `https://plastiverse.live` found:
+
+- No canonical on the top-level pages `/explore`, `/about`, `/methods`, `/glossary` and `/groups`.
+  GitHub Pages also serves each one as `/<page>.html`, so Google saw two copies with no
+  declared canonical. `/funding` already had one. `/california/expert` (the interactive
+  profile, which needs an id) had neither a canonical nor noindex.
+- `sitemap-pages.xml` (2,167 URLs) listed `/<scope>/search` and `/<scope>/glossary`, both
+  already `noindex`, and `/<scope>/institution`, an id-driven detail shell that renders empty
+  without an id.
+- 5 countries with 0 works (for example `/south-sudan/`) served about 10 indexable pages
+  each, reading "No works" or "No authors". 40 more countries with 0 authors served "No
+  authors" on `/authors` and `/network`.
+
+Fix (Codex Luna, atlas95; lead review and one fix to the deploy check's root URL mapping):
+
+- `framework/scripts/postbuild.mjs`:
+  - Every top-level page without noindex gets a self canonical.
+  - A country with `works == 0` gets `noindex` on every view.
+  - A country with `authors == 0` gets `noindex` on `authors` and `network`.
+  - A missing count is never treated as empty.
+- `[scope]/institution.md` and `site/california/expert.html` (copied to every region by
+  `build_region_profiles.py`) are `noindex`.
+- `src/atlas/build/seo.py`:
+  - The page sitemap drops `institution`, `search` and `glossary`.
+  - It drops every view of a 0-work country, and `authors`/`network` of a 0-author country.
+  - It adds `/glossary` and `/groups`.
+- `.github/workflows/build_deploy.yml` fails the deploy if any sitemap URL's built HTML is
+  `noindex` or missing.
+- Checked in the built output: canonicals on the top-level pages; `noindex` on
+  `/south-sudan/*`, `/seychelles/authors` and `/seychelles/network`, `/cyprus/institution`
+  and every `expert.html`. Full gate 4,834 passed.
+
+Owner follow-up: after the deploy, in Search Console use "Validate fix" on both reports.
+Pages Google already chose to drop will show as "Excluded by noindex", which is expected.

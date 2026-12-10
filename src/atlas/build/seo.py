@@ -36,6 +36,8 @@ PAGE_PATHS = (
     "/explore",
     "/about",
     "/funding",
+    "/glossary",
+    "/groups",
     "/methods",
     f"{REGION_PATH}/",
     f"{REGION_PATH}/authors",
@@ -55,15 +57,12 @@ AGGREGATE_VIEWS = (
     "evidence",
     "authors",
     "institutions",
-    "institution",
     "network",
     "topics",
-    "search",
     "about",
-    "glossary",
 )
 COUNTRY_SITEMAP_VIEWS = ("index", "evidence", "authors", "institutions", "network")
-COUNTRY_AGGREGATE_EXTRA_VIEWS = ("institution", "search", "about", "glossary")
+COUNTRY_EXTRA_SITEMAP_VIEWS = ("about",)
 COUNTRY_MODULES = ("monitoring", "funding", "policy", "resources")
 SAFE_ID = re.compile(r"[A-Za-z0-9_-]+")
 TOPIC_LABEL = re.compile(r'^\s*([A-Za-z0-9_]+):\s*\{\s*label:\s*"([^"]+)"', re.MULTILINE)
@@ -515,6 +514,8 @@ def _built_aggregate_paths(site_dir: Path) -> list[str]:
         if kind in {"world", "continent"}:
             views = AGGREGATE_VIEWS
         elif kind == "country" and f"/{slug}" != REGION_PATH:
+            if row.get("works") == 0:
+                continue
             declared_views = row.get("views")
             declared_views = declared_views if isinstance(declared_views, list) else []
             modules = row.get("modules")
@@ -524,11 +525,11 @@ def _built_aggregate_paths(site_dir: Path) -> list[str]:
                 if isinstance(route, str) and route in COUNTRY_MODULES:
                     module_routes.append(route)
             views = COUNTRY_SITEMAP_VIEWS
+            if row.get("authors") == 0:
+                views = tuple(view for view in views if view not in {"authors", "network"})
             if "topics" in declared_views:
                 views += ("topics",)
-            # Aggregate sitemap rules currently include these thin utility pages; mirror them
-            # for countries when their HTML exists, while keeping Topics capability-gated.
-            views += COUNTRY_AGGREGATE_EXTRA_VIEWS
+            views += COUNTRY_EXTRA_SITEMAP_VIEWS
             views += tuple(view for view in COUNTRY_MODULES if view in module_routes)
         else:
             continue

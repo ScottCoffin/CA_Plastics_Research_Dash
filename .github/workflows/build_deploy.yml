@@ -114,11 +114,13 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import re
           import threading
           from functools import partial
           from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
           from pathlib import Path
           from urllib.error import HTTPError
+          from urllib.parse import urlsplit
           from urllib.request import urlopen
           from xml.etree import ElementTree as ET
 
@@ -128,6 +130,7 @@ jobs:
           assert slugs == expected_slugs, slugs
           routes = ["index", "evidence", "authors", "institutions", "institution", "network", "topics", "search", "about", "glossary"]
           expected_urls = set()
+          sitemap_views = {"index", "evidence", "authors", "institutions", "network", "topics", "about"}
           for slug in slugs:
               for view in routes:
                   html = Path("site", slug, "index.html" if view == "index" else f"{view}.html")
@@ -135,7 +138,8 @@ jobs:
                   canonical_path = f"{slug}/" if view == "index" else f"{slug}/{view}"
                   canonical = f'<link rel="canonical" href="https://plastiverse.live/{canonical_path}">'
                   assert canonical in html.read_text(encoding="utf-8"), (html, canonical)
-                  expected_urls.add(f"https://plastiverse.live/{canonical_path}")
+                  if view in sitemap_views:
+                      expected_urls.add(f"https://plastiverse.live/{canonical_path}")
           ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
           sitemap = ET.parse("site/sitemap-pages.xml")
           actual_urls = {node.text for node in sitemap.findall(".//s:loc", ns)}
@@ -145,6 +149,25 @@ jobs:
               if any(url.startswith(f"https://plastiverse.live/{slug}/") for slug in slugs)
           }
           assert actual_aggregate_urls == expected_urls
+
+          sitemaps = [Path("site") / name for name in (
+              "sitemap-pages.xml", "sitemap-experts.xml", "sitemap-institutions.xml"
+          )]
+          sitemaps.extend(sorted(Path("site").glob("sitemap-authors-*.xml")))
+          for sitemap_path in sitemaps:
+              for node in ET.parse(sitemap_path).findall(".//s:loc", ns):
+                  url_path = urlsplit(node.text).path.lstrip("/")
+                  html_path = Path("site", url_path, "index.html") if url_path == "" or url_path.endswith("/") else Path("site", f"{url_path}.html")
+                  if not html_path.is_file():
+                      if sitemap_path.name.startswith("sitemap-authors-"):
+                          continue
+                      raise AssertionError(f"sitemap URL has no built HTML: {node.text} ({html_path})")
+                  html = html_path.read_text(encoding="utf-8")
+                  assert not re.search(
+                      r"<meta\b(?=[^>]*\bname=[\"']robots[\"'])(?=[^>]*\bcontent=[\"'][^\"']*\bnoindex\b)[^>]*>",
+                      html,
+                      re.IGNORECASE,
+                  ), (sitemap_path, node.text)
 
           class QuietHandler(SimpleHTTPRequestHandler):
               def log_message(self, *_args):

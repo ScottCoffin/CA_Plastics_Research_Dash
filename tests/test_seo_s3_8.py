@@ -369,16 +369,16 @@ def test_sitemap_includes_built_country_views_and_modules_but_not_utility_or_cal
         f"{BASE}/kenya/institutions",
         f"{BASE}/kenya/network",
         f"{BASE}/kenya/topics",
-        f"{BASE}/kenya/institution",
-        f"{BASE}/kenya/search",
         f"{BASE}/kenya/about",
-        f"{BASE}/kenya/glossary",
         f"{BASE}/kenya/monitoring",
         f"{BASE}/kenya/resources",
     ]
     assert all(url in locs for url in kenya_urls)
     assert locs[-len(kenya_urls) :] == kenya_urls
     assert f"{BASE}/kenya/funding" not in locs
+    assert f"{BASE}/kenya/institution" not in locs
+    assert f"{BASE}/kenya/search" not in locs
+    assert f"{BASE}/kenya/glossary" not in locs
     assert locs.count(f"{BASE}/california/") == 1
     assert locs.count(f"{BASE}/california/evidence") == 1
     assert locs.count(f"{BASE}/california/monitoring") == 1

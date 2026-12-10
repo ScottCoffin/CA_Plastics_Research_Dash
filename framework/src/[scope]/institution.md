@@ -1,5 +1,6 @@
 ---
 title: ATLAS-SCOPE-NAME-TOKEN institution
+head: '<meta name="robots" content="noindex">'
 ---
 
 <link rel="stylesheet" href="../components/scope_shell.css">

@@ -82,6 +82,12 @@ def patch_head(page: Path, extras: str) -> None:
     text = page.read_text(encoding="utf-8")
     if MARKER in text or not extras:
         return
+    canonical = re.search(r'<link rel="canonical"[^>]*>', extras)
+    if canonical:
+        existing = re.search(r'<link\b[^>]*\brel=["\']canonical["\'][^>]*>', text, re.IGNORECASE)
+        if existing:
+            text = text[: existing.start()] + canonical.group(0) + text[existing.end() :]
+            extras = extras.replace(canonical.group(0), "", 1)
     if "</head>" not in text:
         raise ValueError(f"{page} has no </head>")
     _write(page, text.replace("</head>", f"{MARKER}\n{extras}\n</head>", 1))

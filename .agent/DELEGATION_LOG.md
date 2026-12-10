@@ -440,3 +440,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | FUND-GLOBAL 5b payload | Codex Luna (atlas86) | US funding scope-module payload, builder flag, R2 file set | Accepted; lead regenerated the registries and fixed the route-count test |
 | 2026-12-10 | FUND-GLOBAL 5b UI | Codex Luna (atlas87) | Funding module renderer (filter, Show all, amounts) | Accepted after lead focus fix (tabIndex before focus on card 26) |
 | 2026-12-10 | FUND-GLOBAL 5b weekly | Codex Luna (atlas93) | Load modules from the Pages data path; weekly workflow rebuilds and commits modules and routes | Accepted after lead added the profiles rebuild and kept the exact route count |
+| 2026-12-10 | SEO-INDEX | Codex Luna (atlas95) | Canonicals, noindex for shells and empty scopes, sitemap exclusions, deploy check | Accepted after lead fixed the deploy check's root URL (`/` mapped to `site/.html`) |
