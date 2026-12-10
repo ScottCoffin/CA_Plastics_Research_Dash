@@ -103,7 +103,7 @@ def test_national_awards_job_is_independent_bounded_and_commits_only_checked_fil
 
     commit = steps["Commit checked awards and review queue"]["run"]
     assert 'git add -- "$output_path" curation/grant_relevance.csv' in commit
-    assert "site/data/united-states/modules/" in commit
+    assert "site/data/united-states/modules/funding.json" in commit
     assert "site/data/global/regions.json" in commit
     assert "framework/src/components/region_registry.js" in commit
     assert "worker/src/regions.generated.ts" in commit
