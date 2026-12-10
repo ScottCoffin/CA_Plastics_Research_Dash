@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from scripts import build_scope_preview
 from scripts.build_scope_preview import FRAMEWORK, REPO, _add_noindex, stage_preview
 
 
@@ -13,7 +14,10 @@ def write_json(path: Path, value: object) -> None:
     path.write_text(json.dumps(value), encoding="utf-8")
 
 
-def test_stages_selected_country_and_aggregate_payloads(tmp_path: Path) -> None:
+def test_stages_selected_country_and_aggregate_payloads(tmp_path: Path, monkeypatch) -> None:
+    # The script only writes under scratch/ or the OS temp folder; a custom --basetemp (the clean
+    # worktree gate) is neither, so allow exactly this test's folder.
+    monkeypatch.setattr(build_scope_preview, "_allow_out", lambda out: tmp_path in out.parents)
     data = tmp_path / "site-data"
     overviews = tmp_path / "overviews"
     out = tmp_path / "run"
