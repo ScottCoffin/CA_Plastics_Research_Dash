@@ -18,6 +18,16 @@ Last updated: 2026-12-09.
 
 ## Do now
 
+### H89. Validate the Search Console fix (S3.8 SEO-INDEX, 3 minutes)
+
+The fix is live (2026-12-10): canonicals on the top-level pages, noindex on empty pages and id-less shells, and a smaller sitemap (1,410 URLs).
+
+1. Open Google Search Console for `plastiverse.live`, then Indexing > Pages.
+2. Click "Duplicate without user-selected canonical", then "Validate fix".
+3. Go back, click "Soft 404", then "Validate fix".
+4. Under Indexing > Sitemaps, resubmit `sitemap.xml`.
+5. Google takes days to weeks. Pages now marked "Excluded by 'noindex' tag" are expected. If soft 404s remain on small regions, tell the agent (QUESTIONS SEO-THIN-REGIONS).
+
 ### H88. Approve the "United States (through California)" ambassador workspace (AMB-PARENT-REGION, 2 minutes)
 You asked that California ambassadors also work on United States tasks. The Worker code and the workspace are ready
 and tested (457 Worker tests); they go live only when the Worker is deployed, which needs your go-ahead.
