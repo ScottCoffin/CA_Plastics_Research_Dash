@@ -223,6 +223,12 @@ for (const topN of [3, 15]) {
   assert.match(svg, /role="group" aria-labelledby="fv-sankey-title"/);
   assert.equal(svg.includes('role="img"'), false, "the Sankey is a group, so its focusable blocks stay reachable");
   assert.equal((svg.match(/class="fv-link"/g) || []).length, graph.links.length);
+  const hitAreas = [...svg.matchAll(/<rect class="fv-node-hit-area" x="[^"]+" y="[^"]+" width="([^"]+)" height="([^"]+)" fill="transparent" pointer-events="all"><\/rect>/g)];
+  assert.equal(hitAreas.length, graph.nodes.length, "each focusable Sankey block has a transparent hit shape");
+  for (const [, width, height] of hitAreas) {
+    assert.ok(Number(width) > 0, "Sankey hit shape keeps the visible block width");
+    assert.ok(Number(height) >= 24, `Sankey hit shape is at least 24px tall: ${height}`);
+  }
   for (const match of svg.matchAll(/<g class="fv-node[^\"]*" data-id="[^\"]+"[^>]*aria-label="([^\"]*)">([\s\S]*?)<\/g>/g)) {
     const visible = match[2].match(/<text class="fv-label"[^>]*>([\s\S]*?)<\/text>/)?.[1];
     if (visible) assert.ok(match[1].startsWith(visible), `accessible name starts with visible Sankey label ${visible}`);

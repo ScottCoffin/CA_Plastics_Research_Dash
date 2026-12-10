@@ -4,6 +4,13 @@
 @import url("./design/tokens.css");
 @import url("./design/components.css");
 
+/* WCAG 2.5.8: give every Framework sidebar destination a 24 px hit target. */
+#observablehq-sidebar li.observablehq-link > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+
 /* Keep Framework's skip link visible on focus after retiring the legacy shell stylesheet. */
 a.atlas-skip-link:link,
 a.atlas-skip-link:visited,

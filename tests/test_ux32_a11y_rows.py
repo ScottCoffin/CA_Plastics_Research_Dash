@@ -71,6 +71,30 @@ def test_funding_topn_range_slider_is_24px_tall() -> None:
     assert _px(_prop(_rule(css, '.fv-topn input[type="range"]'), "height")) >= 24
 
 
+def test_funding_radio_and_checkbox_labels_are_24px_and_center_the_inputs() -> None:
+    css = _read("framework/src/components/funding_viz.css")
+    label = _rule(css, ".fv-fieldset label, .fv-controls > label")
+    assert _px(_prop(label, "min-height")) >= 24
+    assert _prop(label, "display") == "inline-flex"
+    assert _prop(label, "align-items") == "center"
+
+
+def test_framework_sidebar_links_have_24px_targets() -> None:
+    css = _read("framework/src/style.css")
+    rule = _rule(css, "#observablehq-sidebar li.observablehq-link > a")
+    assert _px(_prop(rule, "min-height")) >= 24
+    assert _prop(rule, "display") == "inline-flex"
+    assert _prop(rule, "align-items") == "center"
+
+
+def test_policy_source_links_have_24px_targets() -> None:
+    css = _read("framework/src/components/policy.css")
+    rule = _rule(css, "#policy-timeline .pol-meta > a")
+    assert _px(_prop(rule, "min-height")) >= 24
+    assert _prop(rule, "display") == "inline-flex"
+    assert _prop(rule, "align-items") == "center"
+
+
 def test_expert_page_back_link_and_plastic_checkbox_are_24px() -> None:
     html = _read("site/california/expert.html")
     assert _px(_prop(_rule(html, ".crumbs a"), "min-height")) >= 24

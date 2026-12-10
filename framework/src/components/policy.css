@@ -65,6 +65,7 @@
 }
 #policy-timeline .pol-event { grid-area: event; overflow-wrap: anywhere; }
 #policy-timeline .pol-meta { grid-area: meta; color: var(--pv-ink-2); font-size: 0.9rem; overflow-wrap: anywhere; }
+#policy-timeline .pol-meta > a { display: inline-flex; align-items: center; min-height: 24px; }
 #policy-timeline .pol-kind {
   display: inline-flex;
   align-items: center;

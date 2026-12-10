@@ -27,11 +27,12 @@
 .fv-label { font: 400 12px / 1.5 var(--pv-sans); fill: var(--pv-ink); paint-order: stroke; stroke: var(--pv-paper); stroke-width: 3px; stroke-linejoin: round; }
 .fv-link { fill: none; opacity: 0.38; }
 .fv-sankey-svg .fv-link:hover { opacity: 0.75; }
-.fv-node rect { stroke: none; }
-.fv-node:hover rect { stroke: var(--pv-ink); stroke-width: 2; }
+.fv-node-body { stroke: none; }
+.fv-node-hit-area { stroke: none; }
+.fv-node:hover .fv-node-body { stroke: var(--pv-ink); stroke-width: 2; }
 .fv-node { cursor: pointer; }
 .fv-root .fv-node:focus { outline: none; }
-.fv-node:focus-visible rect, .fv-node.is-focus rect { stroke: var(--pv-coral-ink); stroke-width: 3; }
+.fv-node:focus-visible .fv-node-body, .fv-node.is-focus .fv-node-body { stroke: var(--pv-coral-ink); stroke-width: 3; }
 .fv-focus-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .fv-focus-bar:has(.fv-focus-clear:not([hidden])) { margin-block: 0.5rem; }
 .fv-focus-text { margin: 0; }

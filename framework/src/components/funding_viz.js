@@ -216,9 +216,12 @@ export function sankeySvg(graph, width, {T = null, amount = false, focusId = nul
     const focused = n.id === focusId;
     const action = focused ? "Selected. Press Enter to show all flows." : "Press Enter to show only flows through this block.";
     const ariaLabel = `${visibleLabel ? `${visibleLabel}. ` : ""}${text}. ${action}`;
+    const hitY = n.y - Math.max(0, (24 - n.h) / 2);
+    const hitHeight = Math.max(n.h, 24);
     parts.push(`<g class="fv-node${focused ? " is-focus" : ""}" data-id="${esc(n.id)}" tabindex="0" role="button" `
       + `aria-pressed="${focused ? "true" : "false"}" aria-label="${esc(ariaLabel)}"><title>${esc(text)}</title>`
-      + `<rect x="${n.x}" y="${n.y.toFixed(2)}" width="${n.w}" height="${n.h.toFixed(2)}" fill="${nodeFill(n, T)}"></rect>${labelMarkup}</g>`);
+      + `<rect class="fv-node-hit-area" x="${n.x}" y="${hitY.toFixed(2)}" width="${n.w}" height="${hitHeight.toFixed(2)}" fill="transparent" pointer-events="all"></rect>`
+      + `<rect class="fv-node-body" x="${n.x}" y="${n.y.toFixed(2)}" width="${n.w}" height="${n.h.toFixed(2)}" fill="${nodeFill(n, T)}"></rect>${labelMarkup}</g>`);
   });
   parts.push("</g></svg>");
   return parts.join("");
