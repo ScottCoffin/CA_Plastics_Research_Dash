@@ -180,6 +180,10 @@ def _run_region_batch(regions: list[Any], check: bool, jobs: int) -> bool:
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Region names (for example Vietnamese place names) do not fit the Windows console code page
+    # when output goes to a file; never let a progress line stop the batch.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     selection = parser.add_mutually_exclusive_group(required=True)
     selection.add_argument("--region", action="append", help="region slug (repeatable)")
