@@ -229,27 +229,32 @@ def run_source(
             patch.object(wd, "sparql_request", guarded(wd.sparql_request)),
             patch.object(wd, "commons_request", guarded(wd.commons_request)),
         ):
-            for author in authors:
+            orcid_authors = [author for author in authors if author.get("orcid")]
+            for start in range(0, len(orcid_authors), wd.SPARQL_BATCH_SIZE):
+                chunk = orcid_authors[start : start + wd.SPARQL_BATCH_SIZE]
                 try:
-                    rows = wd.build_expert_rows([author], source_dir, offline=offline)
+                    rows = wd.build_expert_rows(chunk, source_dir, offline=offline)
                 except StopAtCap:
                     print("request cap reached; cached progress saved, rerun to continue")
                     break
                 except FileNotFoundError:
                     continue
-                if rows and rows[0].get("usable"):
-                    row = rows[0]
-                    source_rows[author["author_id"]] = {
-                        **source_rows.get(author["author_id"], {}),
-                        "photo": {
-                            "url": row["thumb_url"],
-                            "licence": row["license_short"],
-                            "credit": row["credit"] or row["artist"] or "Wikimedia Commons",
-                            "source": row["description_url"],
-                        },
-                    }
-                else:
-                    source_rows.setdefault(author["author_id"], {}).pop("photo", None)
+                rows_by_author = {row["author_id"]: row for row in rows}
+                for author in chunk:
+                    aid = author["author_id"]
+                    row = rows_by_author.get(aid)
+                    if row and row.get("usable"):
+                        source_rows[aid] = {
+                            **source_rows.get(aid, {}),
+                            "photo": {
+                                "url": row["thumb_url"],
+                                "licence": row["license_short"],
+                                "credit": row["credit"] or row["artist"] or "Wikimedia Commons",
+                                "source": row["description_url"],
+                            },
+                        }
+                    else:
+                        source_rows.setdefault(aid, {}).pop("photo", None)
         requests = counter["n"]
     else:  # funders are local-only
         wanted = {wid for ids in work_ids.values() for wid in ids}
