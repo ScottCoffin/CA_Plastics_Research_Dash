@@ -1,55 +1,44 @@
-# Handoff — 2026-12-10 — Search Console fix, GX-6 privacy, US funding live, region rising
+# Handoff — 2026-12-10 (night) — funding on every region, one author profile, shadow fix
 
 ## In progress
 
-- GX-6 DataCite fetch: `fetch_global_author_enrichment.py --source datacite --max-requests 40000` (log `scratch/gx6_datacite.log`). It is at about 12,100 of 35,600 authors, at 1 per second, and resumes from its cache if restarted. When it ends:
-  - Run `build_global_author_shards.py`.
-  - Run the leak scans `scratch/gx6_strict_scan.py` and `scratch/gx6_idem_scan.py`; both must show 0 emails.
-  - Run `publish_r2.py --dry-run`, then `--apply`, then a replay that plans 0 PUTs.
+- Shadow baseline run 48663462153 (mode=full, baseline=true, apply=false) on aac1d2407. It takes about 70 minutes.
+  - The previous run, 48626363563, built every phase, then stopped at the harness `publish_plan` phase. In full mode that phase runs `publish_region_r2.py --remote`, which needs `R2_*` secrets that the build step deliberately does not hold.
+  - aac1d2407 skips that phase in full mode; the "Publish isolated shadow candidate" step plans against R2 itself.
+  - When the run ends, read `global_shadow_plan.json` in the `global-refresh-shadow-<run>` artifact and report the planned PUT count to the owner.
+- GX-6 DataCite fetch (background; `scratch/gx6_datacite2.log` stays empty until it ends; about 31,900 cached). When it ends:
+  - Run `build_global_author_shards.py` (it also carries the citation series).
+  - Run the leak scans `scratch/gx6_strict_scan.py` and `scratch/gx6_idem_scan.py`.
+  - Run `publish_r2.py --prefix gx3/`: dry run, then apply, then a replay with 0 PUTs.
+  - Live-check the GX-3 and US profile histograms.
 
 ## Done this session (2026-12-10)
 
-- S3.8 SEO-INDEX (63dfdb558, live): the owner's Search Console "Duplicate without user-selected canonical" and "Soft 404" reports.
-  - Top-level pages get self canonicals.
-  - These pages are noindex: id-less shells (`/<scope>/institution`, every `expert.html`), every view of the 5 countries with 0 works, and `authors`/`network` of the 40 countries with 0 authors.
-  - `sitemap-pages.xml` dropped from 2,167 to 1,410 URLs.
-  - The deploy check fails on a noindex sitemap URL.
-  - Evidence: `docs/S3_8_VERIFICATION.md`.
-- GX-6 privacy (487b4e4c6):
-  - A Codex Sol review found emails in ORCID keywords and link labels, and http links.
-  - `atlas.ingest.contact_scrub` scrubs at fetch and at build; links are HTTPS only; the photo gate is stricter (268 photos).
-  - Republished 2,131 shards; replay planned 0 PUTs; live shards hold 0 emails.
-- FUND-GLOBAL 5b (c47f82033, 5b3e984db, live):
-  - `/united-states/funding` shows 714 national awards, loading its module from the Pages data folder (no R2 secret needed).
-  - The weekly job rebuilds modules, routes and profiles.
-  - Sol post-push review: no data-rights finding.
-- NET-SCALE menu dismiss (330f93b26): Escape, an outside click, or focus leaving closes the site menu.
-- VD-26 small targets (b25701ef0): 24 px targets on Sankey nodes, sidebar links and policy links. Map markers are unchanged, because larger hit areas stole clicks from neighbouring markers.
-- GP-SCALE-6 rollout (49ac98b88): all 208 regions rebuilt with rising scores; only the rising fields changed. R2: 55,810 PUTs, replay 0; Rising sort live on Belgium and China.
-
-## State of the repo
-
-- Worktree folders `C:\codexws\atlas8*`, `atlas9*` and older ones remain as sandbox leftovers; their git registrations are pruned. `gate92`, `gate97` and `atlas96` are still registered and can be removed.
-- The owner's local edits to `AGENTS.md` and `CLAUDE.md` stay out of commits.
-- Gemini quota is out until about 2026-12-14; route reviews to Codex Sol.
+- FUNDING-PARITY done (8716e0338, dd85fe219, 10ae427f9, 2ebe52ff4, f8a194bb0, 4b6263801).
+  - Every region has a Funding tab.
+  - The US runs the full California app from the national feed (714 awards).
+  - Other regions run "acknowledged funders" mode from `funding_works.json`.
+  - Small-scope Overviews list the funders.
+  - R2: 393 PUTs, and the replay made 0.
+  - Live-checked: the US, China, Norway, Palau and California.
+- AUTHOR-PROFILE-ONE L5 (5debb5720, 25415e888, 12947cc83, 3241783bd): one `/author` profile for every author link, live.
+- Global citation series backfill: 433 credits; 43,184 of 43,259 authors now have the series.
 
 ## Next task
 
-1. Finish the DataCite job above.
-2. REGION-CAREER batch 7 after the 2026-12-11 00:00 UTC credit reset. Get the due list with `py -3.14 scratch/dec08_career_due.py scratch/career_due_<date>.json`, and check `/rate-limit` first.
-3. After H86: the slice 3 live shadow trial. Plan, then baseline, then replay with 0 PUTs.
-4. After H88: deploy the Worker (`env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy` from `worker/`), then run a live smoke.
-5. After H87: commit the owner's decisions in `curation/grant_relevance.csv`.
-6. After the owner validates the Search Console fix (H-item below), revisit QUESTIONS SEO-THIN-REGIONS if soft 404s remain on regions with 1 to 5 works.
+1. Report the shadow baseline PUT count (above).
+2. Republish the GX-3 shards after DataCite finishes.
+3. REGION-CAREER batch 7 after 2026-12-11 00:00 UTC (check `/rate-limit` first).
+4. Region `--backfill-series` plus the region rebuild, folded into the next full region rebuild.
+5. EXPLORE-DEEPDIVE slices 2-5, A11Y-DESIGN-2 slices 3-4, AUTHOR-PROFILE-ONE L2.
 
 ## Gotchas
 
-- Python `Path.write_text` on Windows writes CRLF. Pass `newline="\n"` or strip `\r` afterwards.
-- Git Bash rewrites a leading `/path` argument into `C:/Program Files/Git/path`. Pass full URLs.
-- `publish_region_r2.py` prints nothing until it ends. Watch the counter in `data/interim/r2_writes.json`.
+- Python `Path.write_text` on Windows writes CRLF. Pass `newline="\n"`, or use `write_bytes`.
+- Run pytest in the gate worktree without `--basetemp` inside the checkout.
+- R2-tier pages cannot load local data from `127.0.0.1` (CORS). Use `?regiondata=../data/<slug>/`.
+- A tracked R2-tier file over 1 MB fails CI (`check_region_git_budget.py`). Keep it R2-only through `write_r2_gitignore.py`.
 
 ## Needs owner input
 
-- H86 (R2 Actions secrets), H87 (483 award reviews), H88 (parent-region deploy), H39, H28, H42, optional H58.
-- Search Console: click "Validate fix" on both reports.
-- Optional: delete the Buttondown list and the `BUTTONDOWN_API_KEY` secret.
+- H87 (483 award reviews), H39, H28, H42, optional H58; H89 (check back once Google finishes validating).
