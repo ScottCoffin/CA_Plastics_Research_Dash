@@ -124,13 +124,20 @@ html:has(.plv) { scroll-behavior: smooth; }
 .plv .cue-arrow { display: block; flex: none; width: 24px; height: 56px; animation: plv-cue-arrow 1.6s ease-in-out infinite; }
 @keyframes plv-cue-arrow { 50% { transform: translateY(10px); } }
 .plv .plv-icue { opacity: 1; }
-.plv .skip { position: absolute; right: var(--pv-gut); bottom: 36px; font-size: 28px; color: var(--pv-mint); z-index: 2; }
+.plv .skip { position: absolute; right: var(--pv-gut); bottom: 18px; font-size: 28px; line-height: 1.2; color: var(--pv-mint); z-index: 2; }
 .plv-stage.lit .skip, .plv-stage.lit .cue { color: var(--pv-ink-2); }
-/* Phones: the cue and skip are smaller, and the skip is capped at half the width so the two never meet. */
-@media (max-width: 600px) {
+/* Keep the cue and skip link in a clear bottom band on every stage. */
+.plv-stage::after { content: ""; position: absolute; z-index: 1; inset: auto 0 0; height: 76px; background: inherit; pointer-events: none; }
+/* Narrow stages use smaller controls and reserve the same bottom band. */
+@media (max-width: 860px) {
   .plv .cue { font-size: 20px; }
-  .plv .cue-arrow { width: 18px; height: 42px; }
-  .plv .skip { font-size: 20px; max-width: 50vw; text-align: right; }
+  .plv .cue-arrow { width: 18px; height: 24px; }
+  .plv .cue { bottom: 20px; z-index: 2; gap: 8px; }
+  .plv .skip { bottom: 10px; z-index: 2; display: flex; align-items: center; min-height: 24px; max-width: 58vw; font-size: 16px; text-align: right; }
+  .plv .c3 p { white-space: normal; max-width: calc(100vw - 2 * var(--pv-gut)); }
+  .plv-intro .plv-ilogo-box { --ilogo: min(78vh, 88vw); }
+  .plv-intro .plv-icue { bottom: 24px; }
+  .plv-intro .skip { bottom: 14px; }
 }
 
 /* Intro (LAND-2..4): the logo, centred on the night ground above the story. The MP4 plays once over
@@ -251,6 +258,12 @@ html:has(.plv) { scroll-behavior: smooth; }
   .plv-regions, .plv-feat { grid-template-columns: 1fr; }
   .plv-nav { gap: 12px; }
   .plv-nav a:not(.keep) { display: none; }
+}
+/* Mid widths: the full link row does not fit beside the wordmark; Methods, About and the in-page
+   Evidence map link drop out (all three stay in the footer and the page). */
+@media (min-width: 861px) and (max-width: 1240px) {
+  .plv-nav { gap: 20px; }
+  .plv-nav a[href="./methods"], .plv-nav a[href="./about"], .plv-nav a[href="#evidence"] { display: none; }
 }
 /* Phones: the whole evidence table fits without sideways scrolling (short labels). */
 @media (max-width: 600px) {

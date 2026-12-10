@@ -53,9 +53,7 @@ def _plain(html: str) -> str:
 
 def test_every_approved_caption_is_in_the_page_source() -> None:
     text = _plain(INDEX.read_text(encoding="utf-8"))
-    retired = "California and dozens of countries are live; every country is on the way."
-    captions = [c for c in CHECK.CAPTIONS if c != retired]
-    missing = [c for c in captions if " ".join(c.split()) not in text]
+    missing = [c for c in CHECK.CAPTIONS if " ".join(c.split()) not in text]
     assert missing == []
     assert "Every country with published plastics research has its own region page." in text
 
@@ -314,6 +312,27 @@ def test_overlap_helpers() -> None:
     # touching within the 1 px tolerance is not an overlap
     assert not CHECK.overlaps([cap], [{"kind": "picnic", "x0": 99.5, "y0": 0, "x1": 200, "y1": 50}])
     assert not CHECK.overlaps([cap], [{"kind": "map", "x0": 0, "y0": 60, "x1": 100, "y1": 90}])
+
+
+def test_mobile_overlap_contract_checks_chrome_and_all_requested_viewports() -> None:
+    assert CHECK.VIEWPORTS == ((1440, 900), (390, 844), (360, 740), (430, 932), (500, 900))
+    link = {"kind": "skip", "x0": 70, "y0": 75, "x1": 100, "y1": 100}
+    cap = {"cls": "cap c4", "x0": 72, "y0": 78, "x1": 98, "y1": 96}
+    vis = {"kind": "network", "x0": 0, "y0": 0, "x1": 40, "y1": 40}
+    assert CHECK.chrome_overlaps([link], [cap], [vis]) == ["skip x cap c4"]
+    assert CHECK.chrome_overlaps([link], [], [vis]) == []
+
+
+def test_layout_reserves_chrome_band_and_wraps_growth_caption() -> None:
+    css = STYLE.read_text(encoding="utf-8")
+    engine = ENGINE.read_text(encoding="utf-8")
+    assert "@media (max-width: 860px)" in css
+    assert ".plv-stage::after" in css and "min-height: 24px" in css
+    assert ".plv .c3 p { white-space: normal" in css
+    assert "H - 100" in engine and "VX1 - 12" in engine
+    assert "H - 100 - 60" in engine and "H - 100 - c0.b" in engine
+    assert ".plv-stage::after {" in css and "height: 76px" in css
+    assert "debug.chromeRects" in engine
 
 
 def test_heading_helper() -> None:

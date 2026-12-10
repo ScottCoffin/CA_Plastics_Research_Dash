@@ -270,6 +270,7 @@ export async function mountLandingStory(root) {
   const ZR = String(raster.ca).split("|");
   const P = makeParticles(N);
   let W = 0, H = 0;
+  const BAND = 76; // keep in step with .plv-stage::after height in landing_story.css
   const CH = {};
   let DUST = [], KL = [], NL = [], MAPU = null, ZU = {cell: 1}, DEB = [];
   const SC = {comps: []};
@@ -398,21 +399,21 @@ export async function mountLandingStory(root) {
     const side = [...tops, ".c2b"].map(capBox), bottom = [".c2b"].map(capBox);
     const textR = Math.max(...side.map((o) => o.r)) + 40, capB = Math.max(...tops.map(capBox).map((o) => o.b)) + 20;
     const VX0 = narrow ? gut : Math.max(textR, W * 0.4), VX1 = W - gut;
-    const VY0 = narrow ? capB : H * 0.14, VY1 = narrow ? Math.min(...bottom.map((o) => o.t)) - 16 : H * 0.94;
+    const VY0 = narrow ? capB : H * 0.14, VY1 = narrow ? Math.min(...bottom.map((o) => o.t)) - 16 : H - 100;
     Object.assign(CH, {VX0, VY0, VX1, VY1});
     // Phones: each beat's visual sits between its own caption and the screen bottom (or its own
     // bottom caption), not below the tallest caption of the whole story (spec 4.10).
     const zone = (tops, bottomSel) => {
       if (!narrow) return [VY0, VY1];
       const y0 = Math.max(...tops.map(capBox).map((o) => o.b)) + 20;
-      const y1 = bottomSel ? capBox(bottomSel).t - 16 : H - 52;
+      const y1 = bottomSel ? capBox(bottomSel).t - 16 : H - 100;
       return [y0, Math.max(y0 + 80, y1)];
     };
     const order = P.map((p, i) => [p.seed, i]).sort((a, b) => a[0] - b[0]);
     // Picnic: nearly full screen on load; just below the title once it arrives.
     const c0 = capBox(".c0"), nw = picnic.blanket.w, nh = picnic.blanket.h;
-    CH.sceneBig = fitContain(nw, nh, narrow ? {x: -W * 0.25, y: H * 0.2, w: W * 1.5, h: H * 0.6} : {x: gut, y: 60 + H * 0.02, w: W - 2 * gut, h: H - 60 - H * 0.06});
-    CH.sceneT = fitContain(nw, nh, narrow ? {x: -W * 0.25, y: c0.b + 24, w: W * 1.5, h: H - c0.b - 24 - H * 0.08} : {x: gut, y: c0.b + 20, w: W - 2 * gut, h: H - c0.b - 20 - H * 0.04});
+    CH.sceneBig = fitContain(nw, nh, narrow ? {x: -W * 0.25, y: H * 0.2, w: W * 1.5, h: H * 0.6} : {x: gut, y: 60 + H * 0.02, w: W - 2 * gut, h: H - 100 - 60 - H * 0.02});
+    CH.sceneT = fitContain(nw, nh, narrow ? {x: -W * 0.25, y: c0.b + 24, w: W * 1.5, h: H - c0.b - 24 - H * 0.08} : {x: gut, y: c0.b + 20, w: W - 2 * gut, h: H - 100 - c0.b - 20});
     if (firstPaint) Object.assign(firstPaint.style, {left: `${CH.sceneBig.x}px`, top: `${CH.sceneBig.y}px`, width: `${CH.sceneBig.w}px`, height: `${CH.sceneBig.h}px`});
     const [py0, py1] = zone([".c1n"]);
     placeStack({x: VX0, y: py0, w: VX1 - VX0, h: py1 - py0});
@@ -543,7 +544,10 @@ export async function mountLandingStory(root) {
     const members = coms.map(() => []);
     order.forEach(([, i], j) => {
       const k = j % NCOM, p = P[i], s = Math.sqrt(-2 * Math.log(nr() + 1e-6)) * Math.min(W, H) * 0.045, a = nr() * 6.28;
-      p.Nw = [coms[k][0] + Math.cos(a) * s, coms[k][1] + Math.sin(a) * s];
+      p.Nw = [
+        clamp(coms[k][0] + Math.cos(a) * s, VX0 + 12, VX1 - 12),
+        clamp(coms[k][1] + Math.sin(a) * s, nz0 + 12, nz1 - 12),
+      ];
       p.com = k;
       members[k].push(p);
     });
@@ -833,6 +837,7 @@ export async function mountLandingStory(root) {
         const dm = easeOut(seg(p, a0, a0 + 0.7 / TOT));
         x += d.dx * dm; y += d.dy * dm;
         x += (CH.ucx + Math.cos(d.ua) * d.ur * CH.uRX - x) * tU; y += (CH.ucy + Math.sin(d.ua) * d.ur * CH.uRY - y) * tU;
+        if (y + d.s > H - BAND) continue; // the bottom band (skip link, cue) stays clear
         g.globalAlpha = al; g.fillStyle = d.rgb; g.fillRect(x, y, d.s, d.s);
         if (al > 0.2) mark("crumb", x, y, d.s);
       }
@@ -888,7 +893,8 @@ export async function mountLandingStory(root) {
         shape(q, x, y, q.size * f, r0 + (q.kth - r0) * ord, rgb, show, ord > 0.5);
         radius = q.size * f * 2.4;
       }
-      if (show > 0.2) mark("particle", x, y, radius);
+      // The stage band (.plv-stage::after) paints over anything drawn below H - BAND.
+      if (show > 0.2 && y - radius < H - BAND) mark("particle", x, Math.min(y, H - BAND - radius), radius);
     }
     g.globalAlpha = 1;
     const kl = win(p, T.Kl);
@@ -951,6 +957,15 @@ export async function mountLandingStory(root) {
         range.selectNodeContents(k);
         for (const q of range.getClientRects()) out.push({cls: cap.className, x0: q.left - s.left, y0: q.top - s.top, x1: q.right - s.left, y1: q.bottom - s.top});
       });
+    });
+    return out;
+  };
+  debug.chromeRects = () => {
+    const s = stage.getBoundingClientRect(), out = [];
+    stage.querySelectorAll(".skip, .cue").forEach((el) => {
+      if (el.getClientRects().length === 0 || Number(getComputedStyle(el).opacity) < 0.05) return;
+      const r = el.getBoundingClientRect();
+      out.push({kind: el.classList.contains("skip") ? "skip" : "cue", x0: r.left - s.left, y0: r.top - s.top, x1: r.right - s.left, y1: r.bottom - s.top});
     });
     return out;
   };

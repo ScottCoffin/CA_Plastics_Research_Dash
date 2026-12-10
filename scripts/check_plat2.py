@@ -3,8 +3,8 @@
 Offline: Playwright against a locally served, assembled build. Checks
 
 1. copy: every caption string of spec section 4 is in the DOM verbatim;
-2. no overlap: at the middle and the end of every beat, at 1440x900 and 390x844, no visible
-   caption text box intersects a drawn visual (``window.__landingDebug.visualRects()``);
+2. no overlap: at the middle and the end of every beat, no caption or visible skip/cue box
+   intersects a drawn visual or caption;
 3. accessibility: axe reports 0 violations; one h1, headings never skip a level; the skip link
    targets #evidence;
 4. reduced motion: no sticky stage, ten stills, each with its caption;
@@ -29,7 +29,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 AXE = Path.home() / "tools" / "ux-audit" / "node_modules" / "axe-core" / "axe.min.js"
-VIEWPORTS = ((1440, 900), (390, 844))
+VIEWPORTS = ((1440, 900), (390, 844), (360, 740), (430, 932), (500, 900))
 # Spec section 4, exact copy.
 CAPTIONS = (
     "Plastic is everywhere…",
@@ -52,7 +52,7 @@ CAPTIONS = (
     "Region pages zoom in on the people, monitoring, funding and policy of one place. "
     "Powered by local researchers and community leaders.",
     "Join the movement, and become a local ambassador",
-    "California and dozens of countries are live; every country is on the way.",
+    "Every country with published plastics research has its own region page.",
 )
 # (beat, middle, end) in scroll units; the end is just before the beat's captions fade out.
 BEATS = (
@@ -92,6 +92,18 @@ def overlaps(captions: list[dict[str, Any]], visuals: list[dict[str, Any]]) -> l
                     f"{cap['cls'].split()[1] if ' ' in cap['cls'] else cap['cls']} x {vis['kind']}"
                 )
                 break
+    return found
+
+
+def chrome_overlaps(
+    chrome: list[dict[str, Any]], captions: list[dict[str, Any]], visuals: list[dict[str, Any]]
+) -> list[str]:
+    """Visible skip/cue boxes must clear both the drawn visuals and caption text."""
+    found = []
+    for item in chrome:
+        for other in [*visuals, *captions]:
+            if intersects(item, other, pad=1.0):
+                found.append(f"{item['kind']} x {other.get('kind', other.get('cls', 'caption'))}")
     return found
 
 
@@ -146,7 +158,8 @@ def check_viewport(browser: Any, base: str, w: int, h: int, out: Path) -> dict[s
             scroll_to_units(page, units)
             caps = page.evaluate("() => window.__landingDebug.captionRects()")
             vis = page.evaluate("() => window.__landingDebug.visualRects()")
-            hits = overlaps(caps, vis)
+            chrome = page.evaluate("() => window.__landingDebug.chromeRects()")
+            hits = overlaps(caps, vis) + chrome_overlaps(chrome, caps, vis)
             if hits:
                 result["overlaps"][f"{name} ({label} {units})"] = sorted(set(hits))
             shot = out / f"{w}_{units:05.2f}.png"
