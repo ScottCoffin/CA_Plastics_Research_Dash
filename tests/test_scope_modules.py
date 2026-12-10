@@ -3,7 +3,12 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from atlas.build.scope_modules import build_module_payloads, encode, validate_payload
+from atlas.build.scope_modules import (
+    build_module_payloads,
+    build_us_funding_payload,
+    encode,
+    validate_payload,
+)
 from atlas.regions.registry import Predicate, Region
 from scripts import build_scope_modules as command
 
@@ -115,6 +120,57 @@ def _prepare_cli(monkeypatch, tmp_path: Path, regions: list[Region] | None = Non
     countries.parent.mkdir(parents=True)
     countries.write_text(json.dumps({"generated_at": "2025-06-07T08:09:10Z"}), encoding="utf-8")
     _write_config(tmp_path)
+    awards_path = tmp_path / "site" / "data" / "global" / "funding_awards.json"
+    awards_path.parent.mkdir(parents=True, exist_ok=True)
+    awards_path.write_text(json.dumps(_awards()), encoding="utf-8")
+
+
+def _awards() -> dict:
+    common = {
+        "record_type": "award",
+        "source": "nih_reporter",
+        "funder": "NIH",
+        "program": "Research",
+        "recipient": "Public University",
+        "recipient_country": "US",
+        "recipient_state": "CA",
+        "recipient_county": None,
+        "org_ror": None,
+        "institution_type": "university",
+        "start": "2025-01-01",
+        "end": None,
+        "fiscal_year": 2025,
+        "amount": 123.0,
+        "currency": "USD",
+        "amount_basis": "reported amount",
+        "funder_chain": [],
+        "url": "https://example.org/award",
+        "plastic_related": True,
+        "domain_tags": [],
+        "scope_basis": "recipient",
+        "geography_basis": "recipient_country",
+        "source_ids": ["nih-awards"],
+    }
+    return {
+        "schema_version": "funding-awards-v1",
+        "generated_at": "2026-12-09T08:10:00Z",
+        "rows": [
+            {**common, "id": "award-b", "title": "Older award", "fiscal_year": 2023},
+            {**common, "id": "award-non-us", "title": "Outside US", "recipient_country": "CA"},
+            {**common, "id": "award-non-plastic", "title": "Not related", "plastic_related": False},
+            {**common, "id": "award-a", "title": "Newer award"},
+        ],
+        "sources": {
+            "nih_reporter": {
+                "source_id": "nih-awards",
+                "name": "NIH RePORTER",
+                "url": "https://reporter.nih.gov/",
+                "checked_date": "2026-12-08",
+                "citation": "NIH award search",
+                "query_basis": "plastics",
+            }
+        },
+    }
 
 
 def test_builds_all_four_modules_from_confirmed_items_only() -> None:
@@ -185,6 +241,43 @@ def test_payload_rejects_keys_outside_allow_lists() -> None:
     assert any("unexpected keys" in problem for problem in validate_payload(payload))
 
 
+def test_us_funding_maps_only_plastic_us_awards_and_orders_deterministically() -> None:
+    payload = build_us_funding_payload(_awards())
+
+    assert payload is not None
+    assert payload["scope"] == {"slug": "united-states", "name": "United States", "kind": "country"}
+    assert payload["generated_at"] == "2026-12-09T08:10:00Z"
+    assert [item["id"] for item in payload["items"]] == ["award-a", "award-b"]
+    assert payload["items"][0]["amount"] == 123.0
+    assert payload["items"][0]["amount_basis"] == "reported amount"
+    assert payload["items"][0]["source_ids"] == ["nih-awards"]
+    assert payload["provenance"] == [
+        {
+            "source_id": "nih-awards",
+            "name": "NIH RePORTER",
+            "url": "https://reporter.nih.gov/",
+            "checked_at": "2026-12-08",
+            "basis": "award",
+            "citation": "NIH award search",
+        }
+    ]
+    assert validate_payload(payload) == []
+
+
+def test_funding_award_email_is_rejected_and_non_https_url_is_nulled() -> None:
+    awards = _awards()
+    awards["rows"][0]["title"] = "Contact awards@example.org"
+    awards["rows"][3]["url"] = "http://example.org/award"
+    payload = build_us_funding_payload(awards)
+
+    assert payload is not None
+    assert [item["id"] for item in payload["items"]] == ["award-a"]
+    assert payload["items"][0]["url"] is None
+    assert validate_payload(payload) == []
+    payload["items"][0]["title"] = "Contact awards@example.org"
+    assert any("email-like text" in problem for problem in validate_payload(payload))
+
+
 def test_encoding_is_deterministic_utf8_lf_and_trailing_newline() -> None:
     payload = build_module_payloads(_sections(), _scope())["resources"]
     first = encode(payload)
@@ -223,6 +316,31 @@ def test_check_passes_after_write_and_fails_after_manual_edit(monkeypatch, tmp_p
     path = tmp_path / "site" / "data" / "norway" / "modules" / "monitoring.json"
     path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
     assert command.main(["--slug", "norway", "--check"]) == 1
+
+
+def test_cli_builds_us_funding_and_check_detects_drift(monkeypatch, tmp_path: Path) -> None:
+    _prepare_cli(monkeypatch, tmp_path)
+    assert command.main([]) == 0
+    path = tmp_path / "site" / "data" / "united-states" / "modules" / "funding.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    assert len(payload["items"]) == 2
+    assert command.main(["--check"]) == 0
+    path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
+    assert command.main(["--check"]) == 1
+
+
+def test_cli_removes_us_funding_file_when_result_is_empty(monkeypatch, tmp_path: Path) -> None:
+    _prepare_cli(monkeypatch, tmp_path)
+    awards_path = tmp_path / "site" / "data" / "global" / "funding_awards.json"
+    awards = _awards()
+    awards["rows"] = []
+    awards_path.write_text(json.dumps(awards), encoding="utf-8")
+    modules = tmp_path / "site" / "data" / "united-states" / "modules"
+    modules.mkdir(parents=True)
+    (modules / "funding.json").write_text("stale", encoding="utf-8")
+
+    assert command.main([]) == 0
+    assert not (modules / "funding.json").exists()
 
 
 def test_california_is_skipped(monkeypatch, tmp_path: Path) -> None:

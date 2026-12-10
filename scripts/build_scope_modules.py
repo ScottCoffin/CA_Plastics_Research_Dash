@@ -12,7 +12,13 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.build.region_pages import build_sections, load_config  # noqa: E402
-from atlas.build.scope_modules import MODULES, build_module_payloads, encode, validate_payload  # noqa: E402
+from atlas.build.scope_modules import (  # noqa: E402
+    MODULES,
+    build_module_payloads,
+    build_us_funding_payload,
+    encode,
+    validate_payload,
+)
 from atlas.regions.registry import Region, load_registry  # noqa: E402
 
 MODULE_DIR = "modules"
@@ -84,6 +90,54 @@ def _payload_dir(root: Path, slug: str) -> Path:
     return root / "site" / "data" / slug / MODULE_DIR
 
 
+def _expected_us_funding(root: Path, awards_path: Path) -> dict[str, Any] | None:
+    path = awards_path if awards_path.is_absolute() else root / awards_path
+    if not path.is_file():
+        raise FileNotFoundError(f"missing {path}")
+    awards = json.loads(path.read_text(encoding="utf-8"))
+    payload = build_us_funding_payload(awards)
+    if payload is not None:
+        problems = validate_payload(payload)
+        if problems:
+            raise ValueError("united-states/funding: " + "; ".join(problems))
+    return payload
+
+
+def _check_us_funding(root: Path, expected: dict[str, Any] | None) -> tuple[bool, str | None]:
+    path = _payload_dir(root, "united-states") / "funding.json"
+    if expected is None:
+        return (
+            not path.exists(),
+            f"stale file: {path.relative_to(root).as_posix()}" if path.exists() else None,
+        )
+    if not path.is_file():
+        return False, f"missing file: {path.relative_to(root).as_posix()}"
+    try:
+        current_text = path.read_text(encoding="utf-8")
+        current = json.loads(current_text)
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        return False, f"invalid JSON: {path.relative_to(root).as_posix()}: {exc}"
+    if problems := validate_payload(current):
+        return False, f"invalid {path.relative_to(root).as_posix()}: {'; '.join(problems)}"
+    if current_text != encode(expected):
+        return False, f"stale content: {path.relative_to(root).as_posix()}"
+    return True, None
+
+
+def _write_us_funding(root: Path, expected: dict[str, Any] | None) -> None:
+    path = _payload_dir(root, "united-states") / "funding.json"
+    if expected is None:
+        if path.is_file():
+            path.unlink()
+        if path.parent.is_dir() and not any(path.parent.iterdir()):
+            path.parent.rmdir()
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".json.tmp")
+    temporary.write_text(encode(expected), encoding="utf-8", newline="\n")
+    temporary.replace(path)
+
+
 def _check_region(
     root: Path, region: Region, expected: dict[str, dict[str, Any]]
 ) -> tuple[bool, list[str]]:
@@ -138,6 +192,12 @@ def _write_region(root: Path, region: Region, expected: dict[str, dict[str, Any]
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--slug", action="append", help="region slug (repeatable)")
+    parser.add_argument(
+        "--funding-awards",
+        type=Path,
+        default=Path("site/data/global/funding_awards.json"),
+        help="national awards payload (default: site/data/global/funding_awards.json)",
+    )
     parser.add_argument("--check", action="store_true", help="check output without writing")
     args = parser.parse_args(argv)
     try:
@@ -159,6 +219,20 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 written = _write_region(ROOT, region, expected)
                 print(f"PASS {region.slug}: {written} module payloads written")
+        if args.slug is None or "united-states" in args.slug:
+            funding = _expected_us_funding(ROOT, args.funding_awards)
+            funding_count = len(funding["items"]) if funding else 0
+            if args.check:
+                passed, problem = _check_us_funding(ROOT, funding)
+                if passed:
+                    print(f"PASS united-states: {funding_count} funding items")
+                else:
+                    failures += 1
+                    print(f"FAIL united-states: {problem}")
+            else:
+                _write_us_funding(ROOT, funding)
+                print(f"PASS united-states: {funding_count} funding items written")
+            payload_count += bool(funding)
         print(f"modules: {payload_count} payloads across {len(regions)} scopes")
         return 1 if failures else 0
     except (OSError, ValueError, json.JSONDecodeError) as exc:

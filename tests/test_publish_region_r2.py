@@ -106,6 +106,18 @@ def test_region_manifest_rejects_unsafe_keys_and_missing_exports(tmp_path):
         region_r2.build_manifest(tmp_path, "first")
 
 
+def test_region_manifest_includes_scope_module_payloads(tmp_path):
+    make_export(tmp_path)
+    module = tmp_path / "modules" / "funding.json"
+    module.parent.mkdir()
+    module.write_text('{"module":"funding"}\n', encoding="utf-8")
+
+    manifest = region_r2.build_manifest(tmp_path, "first")
+
+    assert "modules/funding.json" in manifest.objects
+    assert manifest.objects["modules/funding.json"].bytes == module.stat().st_size
+
+
 def test_pilot_cli_requires_trial_and_defaults_to_offline(tmp_path, monkeypatch, capsys):
     def no_credentials(_):
         pytest.fail("Offline dry run must not read credentials")

@@ -179,17 +179,29 @@ jobs:
           fi
           python -m json.tool "$temporary_output" >/dev/null
 
+      - name: Rebuild and check national scope modules
+        run: |
+          set -euo pipefail
+          cp "$RUNNER_TEMP/funding_awards.json" site/data/global/funding_awards.json
+          python scripts/build_scope_modules.py
+          python scripts/build_region_routes.py
+          python scripts/build_region_profiles.py
+          python scripts/build_scope_modules.py --check
+          python scripts/build_region_routes.py --check
+          python scripts/build_region_profiles.py --check
+
       - name: Commit checked awards and review queue
         env:
           DEFAULT_BRANCH: "${{ github.event.repository.default_branch }}"
         run: |
           set -euo pipefail
           output_path="site/data/global/funding_awards.json"
-          temporary_output="$RUNNER_TEMP/funding_awards.json"
-          cp "$temporary_output" "$output_path"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "$output_path" curation/grant_relevance.csv
+          git add -- "$output_path" curation/grant_relevance.csv \
+            site/data/united-states/modules/ site/data/global/regions.json \
+            framework/src/components/region_registry.js worker/src/regions.generated.ts \
+            src/atlas/regions/hosting_sizes.json site/assets/region-data/region_registry.js
           git diff --cached --quiet && echo "No national funding award or review queue changes" && exit 0
           git commit -m "chore: weekly national funding awards"
           for attempt in 1 2 3; do

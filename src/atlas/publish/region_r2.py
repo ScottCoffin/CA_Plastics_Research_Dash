@@ -91,6 +91,17 @@ def build_manifest(folder: Path, slug: str) -> RegionManifest:
                     digest.update(chunk)
                     size += len(chunk)
             objects[key] = ObjectInfo(digest.hexdigest(), size)
+    # Module payloads are small but must travel with the R2 scope so registry routes
+    # and module pages see the same published funding, policy, and resource data.
+    modules = folder / "modules"
+    if modules.is_dir():
+        for path in sorted(modules.glob("*.json")):
+            key = path.relative_to(folder).as_posix()
+            if path.is_symlink() or not _valid_key(key):
+                raise PublishError(f"Unexpected region export path: {key}")
+            if path.is_file() and key not in objects:
+                data = path.read_bytes()
+                objects[key] = ObjectInfo(sha256(data).hexdigest(), len(data))
     missing = REQUIRED_FILES - objects.keys()
     if missing:
         raise PublishError(f"Incomplete export for {slug}: missing {', '.join(sorted(missing))}.")

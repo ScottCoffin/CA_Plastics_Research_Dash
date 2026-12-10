@@ -19,11 +19,11 @@ function startDate(row) {
   return validDate(row?.start);
 }
 
-function amountValue(row) {
+export function amountValue(row) {
   return typeof row?.amount === "number" && Number.isFinite(row.amount) ? row.amount : null;
 }
 
-function formatAmount(amount, currency) {
+export function formatAmount(amount, currency) {
   const code = /^[A-Z]{3}$/.test(String(currency || "")) ? currency : "USD";
   const number = new Intl.NumberFormat("en-US", {maximumFractionDigits: 0}).format(amount);
   return code === "USD" ? `$${number} USD` : `${number} ${code}`;

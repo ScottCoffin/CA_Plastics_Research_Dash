@@ -233,6 +233,58 @@ def test_r2_missing_modules_directory_preserves_committed_presence(tmp_path):
     assert row["modules"] == [["Policy", "policy"]]
 
 
+def test_r2_validated_funding_payload_adds_registry_presence(tmp_path):
+    root = make_tree(tmp_path)
+    norway = next(region for region in atlas_regions(root) if region.slug == "norway")
+    r2_norway = AtlasRegion(norway.slug, norway.name, templated=True, hosting_tier="r2")
+    module_dir = root / "site/data/norway/modules"
+    module_dir.mkdir()
+    payload = {
+        "schema_version": "scope-module-v1",
+        "scope": {"slug": "norway", "name": "Norway", "kind": "country"},
+        "module": "funding",
+        "generated_at": "2026-12-09T00:00:00Z",
+        "items": [
+            {
+                "id": "award-1",
+                "title": "Public award",
+                "url": "https://example.org/award",
+                "source_ids": ["source-1"],
+                "start": None,
+                "end": None,
+                "recipient_state": None,
+                "record_type": "award",
+                "funder": "Public funder",
+                "recipient": "Public recipient",
+                "program": None,
+                "fiscal_year": None,
+                "amount": None,
+                "currency": None,
+                "amount_basis": None,
+                "scope_basis": "recipient",
+                "plastic_related": True,
+            }
+        ],
+        "provenance": [
+            {
+                "source_id": "source-1",
+                "name": "Example source",
+                "url": "https://example.org/",
+                "checked_at": "2026-12-09",
+                "basis": "award",
+                "citation": "Public award listing",
+            }
+        ],
+        "privacy": {"public_only": True, "contains_personal_data": False},
+    }
+    (module_dir / "funding.json").write_text(json.dumps(payload), encoding="utf-8")
+
+    rendered = BRR.render_regions_json(root, (r2_norway,))
+    row = json.loads(rendered)["regions"][0]
+
+    assert row["modules"] == [["Funding", "funding"]]
+
+
 def test_shared_scope_pages_and_concrete_route_inventory() -> None:
     pages = ROOT / "framework" / "src" / "[scope]"
     expected = {
@@ -424,7 +476,14 @@ process.stdout.write(JSON.stringify({actual: config.dynamicPaths, expected, aggr
     assert "california" not in scope_routes
     assert "china" in scope_routes
     assert "/china/index" in paths and "/china/institution" in paths
-    assert len(paths) == len(scope_routes) * 10
+    # Ten views per scope, plus one route per present data module (EM-SCOPE-4), such as
+    # /united-states/funding.
+    module_paths = [
+        path
+        for path in paths
+        if path.rsplit("/", 1)[-1] in {"monitoring", "funding", "policy", "resources"}
+    ]
+    assert len(paths) == len(scope_routes) * 10 + len(module_paths)
     aggregate_slugs = set(built["aggregateSlugs"])
     assert aggregate_slugs == scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
     for slug in aggregate_slugs:

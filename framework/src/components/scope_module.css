@@ -20,6 +20,19 @@
 
 .scope-module-item__title a { color: inherit; }
 
+.scope-module-controls { margin: var(--atlas-space-4) 0; }
+.scope-module-controls label { display: grid; width: fit-content; gap: 0.25rem; color: var(--pv-ink-2); font-size: 0.875rem; }
+.scope-module-controls select { min-width: 12rem; min-height: 2.5rem; padding: 0.35rem 0.625rem; border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: inherit; }
+.scope-module-controls select:focus-visible,
+.scope-module-list--funding + .btn:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.scope-module-item__meta,
+.scope-module-item__recipient,
+.scope-module-item__amount { margin: var(--atlas-space-2) 0 0; overflow-wrap: anywhere; }
+.scope-module-item__meta { color: var(--pv-ink-2); font-size: 0.875rem; }
+.scope-module-item__amount { font-weight: 600; }
+.scope-module-status { margin: var(--atlas-space-3) 0; color: var(--pv-ink-2); font-size: 0.875rem; }
+.scope-module-list--funding + .btn { margin-top: var(--atlas-space-3); }
+
 .scope-module-item__kind {
   display: inline-block;
   max-width: 100%;

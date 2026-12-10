@@ -84,8 +84,31 @@ def test_national_awards_job_is_independent_bounded_and_commits_only_checked_fil
         in notify["run"]
     )
 
+    module_step = steps["Rebuild and check national scope modules"]["run"]
+    assert (
+        'cp "$RUNNER_TEMP/funding_awards.json" site/data/global/funding_awards.json' in module_step
+    )
+    assert "python scripts/build_scope_modules.py" in module_step
+    assert "python scripts/build_scope_modules.py --check" in module_step
+    assert "python scripts/build_region_routes.py" in module_step
+    assert "python scripts/build_region_routes.py --check" in module_step
+    # Module presence feeds the profile registry copy too (site/assets/region-data).
+    assert "python scripts/build_region_profiles.py --check" in module_step
+    assert (
+        list(steps).index("Sweep and validate national awards")
+        < list(steps).index("Rebuild and check national scope modules")
+        < list(steps).index("Commit checked awards and review queue")
+        < list(steps).index("Notify owner about queued relevance reviews")
+    )
+
     commit = steps["Commit checked awards and review queue"]["run"]
     assert 'git add -- "$output_path" curation/grant_relevance.csv' in commit
+    assert "site/data/united-states/modules/" in commit
+    assert "site/data/global/regions.json" in commit
+    assert "framework/src/components/region_registry.js" in commit
+    assert "worker/src/regions.generated.ts" in commit
+    assert "src/atlas/regions/hosting_sizes.json" in commit
+    assert "site/assets/region-data/region_registry.js" in commit
     assert "git rebase FETCH_HEAD" in commit
     assert "site/data/global/funding_calls.json" not in commit
     failure = steps["Report failed national awards feed"]
