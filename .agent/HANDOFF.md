@@ -2,11 +2,6 @@
 
 ## In progress
 
-- Region rising R2 publish: `py -3.14 scripts/publish_region_r2.py --all --apply` (log `scratch/rising_r2_apply.log`, buffered until the end). Planned 55,810 PUTs across 196 regions. The December R2 write counter read 252,417 at 07:14 UTC and rises about 11k per hour. When it ends:
-  - Check `apply rc=0`.
-  - Replay with `publish_region_r2.py --all --remote`. It must plan 0 PUTs; the plan takes about 40 minutes.
-  - Browser-check one R2 region's Authors page sorted by Rising, for example `/belgium/authors`.
-  - Add the result to the GP-SCALE-6 TODO note.
 - GX-6 DataCite fetch: `fetch_global_author_enrichment.py --source datacite --max-requests 40000` (log `scratch/gx6_datacite.log`). It is at about 12,100 of 35,600 authors, at 1 per second, and resumes from its cache if restarted. When it ends:
   - Run `build_global_author_shards.py`.
   - Run the leak scans `scratch/gx6_strict_scan.py` and `scratch/gx6_idem_scan.py`; both must show 0 emails.
@@ -30,7 +25,7 @@
   - Sol post-push review: no data-rights finding.
 - NET-SCALE menu dismiss (330f93b26): Escape, an outside click, or focus leaving closes the site menu.
 - VD-26 small targets (b25701ef0): 24 px targets on Sankey nodes, sidebar links and policy links. Map markers are unchanged, because larger hit areas stole clicks from neighbouring markers.
-- GP-SCALE-6 rollout (49ac98b88): all 208 regions rebuilt with rising scores; only the rising fields changed.
+- GP-SCALE-6 rollout (49ac98b88): all 208 regions rebuilt with rising scores; only the rising fields changed. R2: 55,810 PUTs, replay 0; Rising sort live on Belgium and China.
 
 ## State of the repo
 
@@ -40,7 +35,7 @@
 
 ## Next task
 
-1. Finish the two in-progress jobs above.
+1. Finish the DataCite job above.
 2. REGION-CAREER batch 7 after the 2026-12-11 00:00 UTC credit reset. Get the due list with `py -3.14 scratch/dec08_career_due.py scratch/career_due_<date>.json`, and check `/rate-limit` first.
 3. After H86: the slice 3 live shadow trial. Plan, then baseline, then replay with 0 PUTs.
 4. After H88: deploy the Worker (`env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy` from `worker/`), then run a live smoke.

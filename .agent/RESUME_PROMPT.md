@@ -30,19 +30,18 @@ For Worker deploys, D1 queries and secrets, use `env -u CLOUDFLARE_API_TOKEN -u 
 - Search Console fix live (S3.8 SEO-INDEX): canonicals, noindex on empty and id-less pages, sitemap 1,410 URLs. The owner validates it (H89).
 - GX-6 privacy fix live: contact scrubber, HTTPS links, 268 photos, live shards 0 emails.
 - FUND-GLOBAL 5b live: `/united-states/funding` (714 awards) from the Pages data folder; the weekly job rebuilds modules, routes and profiles.
-- GP-SCALE-6: all 208 regions carry rising scores in git. The R2 publish (55,810 PUTs) was running at handoff; see HANDOFF "In progress".
+- GP-SCALE-6: all 208 regions carry rising scores, R2 published (55,810 PUTs, replay 0), live.
 - GX-6 DataCite fetch running (about 12,100 of 35,600).
 - Gemini quota is out until about 2026-12-14: route second opinions to Codex Sol.
 
 ## Next logical batch
 
-1. Finish the R2 rising publish: replay `publish_region_r2.py --all --remote` must plan 0 PUTs, then a live check of an R2 region's Rising sort.
-2. When DataCite ends: rebuild shards, run the leak scans (`scratch/gx6_strict_scan.py`, `scratch/gx6_idem_scan.py`), `publish_r2.py --apply`, then a replay with 0 PUTs.
-3. REGION-CAREER batch 7 after 2026-12-11 00:00 UTC (due list from `scratch/dec08_career_due.py`; check `/rate-limit`). Flow:
+1. When DataCite ends: rebuild shards, run the leak scans (`scratch/gx6_strict_scan.py`, `scratch/gx6_idem_scan.py`), `publish_r2.py --apply`, then a replay with 0 PUTs.
+2. REGION-CAREER batch 7 after 2026-12-11 00:00 UTC (due list from `scratch/dec08_career_due.py`; check `/rate-limit`). Flow:
    - Fetch with `fetch_region_author_metrics.py --career --region ... --max-credits N`.
    - Build with `build_region_batch.py --region ... --jobs 3`, then revert timestamp-only JSON (`scratch/ts_only.py`, strip `\r`).
    - Publish with `publish_region_r2.py --region ... --remote`, then `--apply`; the replay must plan 0 PUTs.
-4. After H86: the slice 3 live shadow trial. After H88: deploy the Worker and run a live smoke. After H87: commit the decisions.
+3. After H86: the slice 3 live shadow trial. After H88: deploy the Worker and run a live smoke. After H87: commit the decisions.
 
 ## Owner-triggered and dated side tasks
 
