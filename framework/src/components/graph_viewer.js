@@ -20,6 +20,8 @@ import {
   BRIDGES,
   bridgeSentence,
   continentLayout,
+  communityDrawLabel,
+  pickForcedLabels,
   authorCommunityLinks,
   authorCommunityShare,
   buildAdjacency,
@@ -254,6 +256,9 @@ export function mountGraph(root, options = {}) {
   let expandedIds = [];  // authors whose co-authors were added with Expand, in order
   let communityData = null;  // communityAggregate result, built on first use (authors only)
   let communityGraph = null;
+  let communityForcedLabels = new Set();
+  let communityLabelFrame = 0;
+  let communityResizeObserver = null;
   let communityLookup = null;  // community id -> aggregate entry, built with communityData
   let communityFilter = null;  // community id shown alone in the whole network, or null
   let bridgeSort = "abroad";  // "Bridge authors" ranking: "abroad" or "spread"
@@ -312,7 +317,9 @@ export function mountGraph(root, options = {}) {
     disposed = true;
     abort.abort();
     observer?.disconnect();
+    communityResizeObserver?.disconnect();
     cancelAnimationFrame(hashFrame);
+    cancelAnimationFrame(communityLabelFrame);
     clearTimeout(hintTimer);
     clearTimeout(filterTimer);
     stopRedraw({silent: true});
@@ -477,10 +484,16 @@ export function mountGraph(root, options = {}) {
     if (hiddenIds.has(id)) return {...data, hidden: true};
     const activeId = hoveredId ?? selectedId;
     if (mode === "communities") {
-      if (data.anchor) return {...data, label: data.name, forceLabel: true, zIndex: 3};
-      if (activeId === null) return {...data, label: data.name, forceLabel: (data.rank ?? 99) < 20, zIndex: 1};
-      if (id === activeId) return selectionNodeStyle(data, "selected");
-      if (activeNeighbourIds.has(id)) return selectionNodeStyle(data, "neighbour", {forceLabel: true});
+      if (data.anchor) {
+        const show = communityForcedLabels.has(id);
+        return {...data, label: show ? communityDrawLabel(data.name) : null, forceLabel: show, zIndex: 3};
+      }
+      if (activeId === null) {
+        const show = communityForcedLabels.has(id);
+        return {...data, label: show ? communityDrawLabel(data.name) : null, forceLabel: show, zIndex: 1};
+      }
+      if (id === activeId) return {...selectionNodeStyle(data, "selected"), label: communityDrawLabel(data.name)};
+      if (activeNeighbourIds.has(id)) return {...selectionNodeStyle(data, "neighbour", {forceLabel: true}), label: communityDrawLabel(data.name)};
       return selectionNodeStyle(data, "distant");
     }
     if (mode === "focus") {
@@ -1232,6 +1245,49 @@ export function mountGraph(root, options = {}) {
     if (fit) camera.setState({...fit, angle: 0});
   }
 
+  function updateCommunityForcedLabels() {
+    communityLabelFrame = 0;
+    if (!renderer || mode !== "communities" || ui.stage.hidden || !communityGraph) return;
+    const font = renderer.getSetting("labelFont");
+    const fontSize = renderer.getSetting("labelSize");
+    const fontWeight = renderer.getSetting("labelWeight");
+    const canvas = document.createElement("canvas");
+    const context = canvas.getContext("2d");
+    if (context) context.font = `${fontWeight} ${fontSize}px ${font}`;
+    const items = [];
+    communityGraph.forEachNode((id, attributes) => {
+      if (!attributes.anchor && (attributes.rank ?? 99) >= 20) return;
+      const point = renderer.graphToViewport({x: attributes.x, y: attributes.y});
+      const display = renderer.getNodeDisplayData(id);
+      if (!point || !display) return;
+      const label = communityDrawLabel(attributes.name);
+      const measured = context?.measureText(label);
+      const width = measured?.width ?? [...label].length * fontSize * 0.62;
+      const ascent = measured?.actualBoundingBoxAscent ?? fontSize * 0.8;
+      const descent = measured?.actualBoundingBoxDescent ?? fontSize * 0.25;
+      const height = ascent + descent + 1;
+      items.push({
+        id, rank: attributes.rank, anchor: Boolean(attributes.anchor),
+        x: point.x + display.size + 3,
+        y: point.y - ascent - 0.5,
+        width, height
+      });
+    });
+    const next = pickForcedLabels(items, {
+      gap: 3,
+      width: ui.stage.clientWidth,
+      height: ui.stage.clientHeight
+    });
+    if (next.size === communityForcedLabels.size && [...next].every((id) => communityForcedLabels.has(id))) return;
+    communityForcedLabels = next;
+    renderer.refresh();
+  }
+
+  function scheduleCommunityLabels() {
+    if (communityLabelFrame || disposed) return;
+    communityLabelFrame = requestAnimationFrame(updateCommunityForcedLabels);
+  }
+
   const membersOf = (id) => nodes.filter((node) => node.community === id);
   const communityHasMembers = (id) => Number.isInteger(id) && nodes.some((node) => node.community === id);
 
@@ -1895,6 +1951,8 @@ export function mountGraph(root, options = {}) {
       edgeReducer
     });
     camera = renderer.getCamera();
+    communityResizeObserver = new ResizeObserver(scheduleCommunityLabels);
+    communityResizeObserver.observe(ui.stage);
     ui.stage.querySelectorAll("canvas").forEach((canvas) => canvas.setAttribute("aria-hidden", "true"));
     renderer.on("clickNode", ({node}) => {
       if (dragMoved) { dragMoved = false; return; }  // the click that ends a drag is not a selection
@@ -1907,7 +1965,10 @@ export function mountGraph(root, options = {}) {
     renderer.on("enterNode", ({node}) => highlightHover(node));
     renderer.on("leaveNode", () => highlightHover(null));
     renderer.on("clickStage", () => select(null));
-    camera.on("updated", scheduleHash);
+    camera.on("updated", () => {
+      scheduleHash();
+      if (mode === "communities") scheduleCommunityLabels();
+    });
   }
 
   async function start() {

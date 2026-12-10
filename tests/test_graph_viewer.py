@@ -31,7 +31,7 @@ def test_runtime_helpers_under_node() -> None:
         [node, str(RUNTIME_CHECK)], cwd=ROOT, capture_output=True, text=True, check=False
     )
     assert result.returncode == 0, result.stderr[-2000:]
-    assert "61 checks passed" in result.stdout
+    assert "62 checks passed" in result.stdout
 
 
 def test_component_uses_the_shared_contract() -> None:

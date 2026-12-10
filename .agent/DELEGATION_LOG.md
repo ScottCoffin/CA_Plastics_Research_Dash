@@ -427,3 +427,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-09 | GLOBAL-CLOUD-REFRESH slice 3 review + fixes | Codex Sol (atlas75, -m gpt-6-sol) | Real pre-deploy review (the earlier one ran on Luna); fix all six findings | Accepted after lead review of the handoff, workflow and ledger diffs |
 | 2026-12-09 | AMB-PARENT-REGION slices 1-4 | Codex Sol (atlas76) | Worker derived parent access | Accepted; 457 Vitest + tsc in main; deploy owner-gated (H88) |
 | 2026-12-09 | AMB-PARENT-REGION slice 5 | Codex Luna (atlas78) | Workspace parent chip | Accepted; 25 runtime checks |
+| 2026-12-10 | NET-SCALE label polish | Codex Luna (atlas80) | Community-map label overlap and clipping | Accepted after lead change: drop whole label parts instead of cutting the author count mid-word |

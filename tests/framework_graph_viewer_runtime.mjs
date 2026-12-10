@@ -6,10 +6,12 @@ import {
   authorCommunityLinks,
   authorCommunityShare,
   communityShareSentence,
+  communityDrawLabel,
   communityShortLabel,
   fitPointsToBox,
   layoutSubset,
   pointsBox,
+  pickForcedLabels,
   ropeStep,
   shareSegments,
   bridgeScale,
@@ -102,6 +104,25 @@ check("phone choice: width <= 860 or forced", () => {
   assert.equal(usePhone(false, 390), false);
   assert.equal(usePhone("true", 1440), true);
   assert.equal(usePhone(true, 1440), true);
+});
+
+check("forced community labels avoid overlap, preserve rank and anchors, and stay on stage", () => {
+  const kept = pickForcedLabels([
+    {id: "later", x: 0, y: 0, width: 30, height: 10, rank: 2},
+    {id: "first", x: 0, y: 0, width: 30, height: 10, rank: 1},
+    {id: "clear", x: 40, y: 0, width: 20, height: 10, rank: 3},
+    {id: "anchor-a", x: 10, y: 20, width: 24, height: 10, anchor: true},
+    {id: "anchor-b", x: 10, y: 20, width: 24, height: 10, anchor: true},
+    {id: "blocked-by-anchor", x: 12, y: 20, width: 20, height: 10, rank: 0},
+    {id: "clipped", x: 90, y: 0, width: 20, height: 10, rank: 0}
+  ], {gap: 0, width: 100, height: 40});
+  assert.deepEqual([...kept], ["anchor-a", "anchor-b", "first", "clear"]);
+  assert.equal(communityDrawLabel("Short name"), "Short name");
+  assert.equal(communityDrawLabel("A community name longer than twenty-two", 22), "A community name long…");
+  assert.equal(communityDrawLabel("Thompson · GB · 662 authors", 22), "Thompson · GB", "drop whole parts, not mid-word");
+  assert.equal(communityDrawLabel("Paul-Pont · FR · 311 authors", 22), "Paul-Pont · FR");
+  assert.equal(communityDrawLabel("Guo · CN · 334 authors", 22), "Guo · CN · 334 authors");
+  assert.equal(communityDrawLabel("Averyveryverylongsurname · BR · 10 authors", 22), "Averyveryverylongsurn…");
 });
 
 check("layout decodes float32 little-endian x, y pairs in node order", () => {

@@ -63,6 +63,44 @@ export function selectionNodeStyle(data, role, {forceLabel = true} = {}) {
   return data;
 }
 
+// Shorten only the text painted on the community map. Side lists and details keep the full name.
+// Whole " · " parts are dropped from the end first ("Thompson · GB · 662 authors" -> "Thompson · GB"),
+// so a count is never cut mid-word; a single long part ends with an ellipsis.
+export function communityDrawLabel(value, limit = 22) {
+  const label = String(value ?? "");
+  const cap = Math.max(1, Math.floor(Number(limit) || 22));
+  const parts = label.split(" · ");
+  while (parts.length > 1 && [...parts.join(" · ")].length > cap) parts.pop();
+  const kept = parts.join(" · ");
+  const chars = [...kept];
+  return chars.length <= cap ? kept : `${chars.slice(0, cap - 1).join("")}…`;
+}
+
+// Greedily keep screen-space label boxes in rank order. Anchors are considered first and never
+// discarded for overlap; stage bounds still apply so an anchor cannot be clipped at the edge.
+export function pickForcedLabels(items, {gap = 0, width = Infinity, height = Infinity} = {}) {
+  const padding = Math.max(0, Number(gap) || 0);
+  const candidates = [...(items ?? [])].filter((item) => item && item.id !== undefined &&
+    [item.x, item.y, item.width, item.height].every((value) => Number.isFinite(Number(value))) &&
+    item.width >= 0 && item.height >= 0);
+  const bounded = candidates.filter((item) => item.x >= 0 && item.y >= 0 &&
+    item.x + item.width <= width && item.y + item.height <= height);
+  bounded.sort((a, b) => Number(Boolean(b.anchor)) - Number(Boolean(a.anchor)) ||
+    (Number(a.rank ?? Infinity) - Number(b.rank ?? Infinity)) || String(a.id).localeCompare(String(b.id)));
+  const kept = [];
+  const ids = new Set();
+  for (const item of bounded) {
+    const overlaps = kept.some((other) => item.x - padding < other.x + other.width + padding &&
+      item.x + item.width + padding > other.x - padding &&
+      item.y - padding < other.y + other.height + padding &&
+      item.y + item.height + padding > other.y - padding);
+    if (!item.anchor && overlaps) continue;
+    kept.push(item);
+    ids.add(item.id);
+  }
+  return ids;
+}
+
 export function selectedEdgeSize(weight, maxWeight) {
   const max = Math.max(0, Number(maxWeight) || 0);
   const value = Math.max(0, Number(weight) || 0);

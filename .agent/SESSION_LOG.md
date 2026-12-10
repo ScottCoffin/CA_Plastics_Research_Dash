@@ -384,3 +384,4 @@
 | 2026-12-09 | FUND-GLOBAL backfill | Backfill run 48418382150 (721 published, 483 queued for H87); review issue names the run window; SEO: page titles name the brand once |
 | 2026-12-09 | AMB-PARENT-REGION | Worker + workspace code for "United States (through California)"; deploy waits on H88 |
 | 2026-12-10 | REGION-CAREER batch 6 | Mexico, Pakistan, Thailand, Iran, Turkiye, Poland: 4,156 credits, 4,393 profiles, 1,443 early-career; R2 3,726 PUTs, replay 0 |
+| 2026-12-10 | NET-SCALE polish | Community-map labels never overlap or clip; 62 runtime checks |
