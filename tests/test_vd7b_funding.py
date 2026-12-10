@@ -160,7 +160,7 @@ def test_every_id_the_script_uses_exists_on_the_page() -> None:
     assert len(filter_ids) == 13
     assert filter_ids | {"grants-plastic"} <= ids
     assert SCRIPT_IDS <= ids
-    assert 'state.viz = mountFundingViz($("grants-viz"));' in script
+    assert 'state.viz = mountFundingViz($("grants-viz")' in script
 
 
 def test_active_filters_are_removable_chips_and_the_count_is_kept_current() -> None:
@@ -175,11 +175,13 @@ def test_active_filters_are_removable_chips_and_the_count_is_kept_current() -> N
 
 def test_more_filters_opens_itself_for_a_hidden_active_filter() -> None:
     script = _read(SCRIPT)
+    # FUNDING-PARITY: the scope's geography filter (California: grants-ca-led) also opens the panel.
     assert (
-        "if (plasticOff || HIDDEN_FILTER_IDS.some((id) => $(id).value)) "
-        '$("grants-more-filters").open = true;'
+        "if (plasticOff || HIDDEN_FILTER_IDS.some((id) => $(id).value) || "
+        '(geographyId && $(geographyId).value)) $("grants-more-filters").open = true;'
     ) in script
-    assert '"grants-ca-led"' in script
+    scope = (ROOT / "framework/src/components/funding_scope.js").read_text(encoding="utf-8")
+    assert 'id: "grants-ca-led"' in scope
     assert "grants-filter-panel" not in script
 
 

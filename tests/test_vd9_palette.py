@@ -20,7 +20,7 @@ PALETTE_USERS = (
     "funding_viz_model.js",
     "network_model.js",
     "ev_heatmap_model.js",
-    "funding.js",
+    # funding.js dropped its unused funder colour map in FUNDING-PARITY (8716e0338).
     "funding_viz.js",
 )
 HEX = re.compile(r"#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-fA-F])")
