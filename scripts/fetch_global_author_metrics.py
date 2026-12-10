@@ -128,6 +128,11 @@ def main(argv: list[str] | None = None) -> int:
                 max_credits=args.max_credits,
                 fetched_at=stamp,
                 save=save,
+                force=(
+                    [i for i in ids if i in cache and "counts_by_year" not in cache[i]]
+                    if args.backfill_series
+                    else ()
+                ),
             )
         except Stop as exc:
             status = f"deferred ({exc})"

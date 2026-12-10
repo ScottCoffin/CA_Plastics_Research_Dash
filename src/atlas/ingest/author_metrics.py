@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import re
 import urllib.parse
-from collections.abc import Callable, Mapping
+from collections.abc import Callable, Collection, Mapping
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
@@ -180,8 +180,12 @@ def fetch_author_metrics(
     fetched_at: str | None = None,
     offline: bool = False,
     save: Callable[[Mapping[str, Mapping[str, Any]], str], None] | None = None,
+    force: Collection[str] = (),
 ) -> tuple[dict[str, dict[str, Any]], Decimal]:
-    """Refresh stale rows, mutating and returning ``(cache, credits spent)``."""
+    """Refresh stale rows, mutating and returning ``(cache, credits spent)``.
+
+    ``force`` names rows to refetch even when fresh (``--backfill-series``: fresh rows that lack
+    ``counts_by_year``)."""
     now = (
         datetime.now(UTC)
         if fetched_at is None
@@ -189,10 +193,12 @@ def fetch_author_metrics(
     )
     stamp = now.date().isoformat()
     cutoff = now.date() - timedelta(days=30)
+    forced = set(force)
     pending = sorted(
         a
         for a in set(author_ids)
         if a not in cache
+        or a in forced
         or not _valid_date(str(cache[a].get("fetched_at", "")))
         or date.fromisoformat(cache[a]["fetched_at"]) < cutoff
     )

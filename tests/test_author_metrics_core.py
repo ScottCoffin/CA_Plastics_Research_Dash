@@ -82,6 +82,28 @@ def test_fresh_and_offline_rows_do_not_request():
     assert rows == cache and credits == 0
 
 
+def test_force_refetches_fresh_rows_for_series_backfill():
+    # --backfill-series: fresh rows lacking counts_by_year are refetched (lead fix 2026-12-10).
+    cache = {
+        "A001": {"h_index": 2, "cited_by_count": 3, "fetched_at": "2026-11-27"},
+        "A002": {"h_index": 1, "cited_by_count": 1, "fetched_at": "2026-11-27"},
+    }
+    urls, logger = [], Logger()
+    rows, credits = core.fetch_author_metrics(
+        ["A001", "A002"],
+        cache,
+        request_json=_request(urls, logger),
+        logger=logger,
+        budget=Budget(),
+        fetched_at="2026-11-28",
+        force=["A001"],
+    )
+    assert len(urls) == 1
+    assert parse_qs(urlsplit(urls[0]).query)["filter"][0].removeprefix("openalex:") == "A001"
+    assert rows["A001"]["h_index"] == 4 and rows["A002"]["h_index"] == 1
+    assert credits == Decimal(1)
+
+
 def test_credit_and_budget_guards_stop_before_extra_request():
     urls, logger = [], Logger()
     with pytest.raises(core.Stop, match="max-credits"):
