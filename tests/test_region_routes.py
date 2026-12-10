@@ -209,6 +209,7 @@ def test_country_modules_require_valid_matching_payloads_and_ca_stays_file_based
     rendered = BRR.render_regions_json(root, atlas_regions(root))
     rows = {row["slug"]: row for row in json.loads(rendered)["regions"]}
     assert rows["norway"]["modules"] == [["Policy", "policy"]]
+    assert "funding" in rows["norway"]["views"]
     assert rows["california"]["modules"] == [
         [label, key] for key, label in BRR.CALIFORNIA_MODULE_PAGES
     ]
@@ -483,12 +484,13 @@ process.stdout.write(JSON.stringify({actual: config.dynamicPaths, expected, aggr
         for path in paths
         if path.rsplit("/", 1)[-1] in {"monitoring", "funding", "policy", "resources"}
     ]
-    assert len(paths) == len(scope_routes) * 10 + len(module_paths)
+    module_only_paths = [path for path in module_paths if path.rsplit("/", 1)[-1] != "funding"]
+    assert len(paths) == len(scope_routes) * 11 + len(module_only_paths)
     aggregate_slugs = set(built["aggregateSlugs"])
     assert aggregate_slugs == scope_routes.intersection({slug for slug, *_ in BRR.AGGREGATES})
     for slug in aggregate_slugs:
         assert f"/{slug}/index" in paths and f"/{slug}/topics" in paths
-        assert len([path for path in paths if path.startswith(f"/{slug}/")]) == 10
+        assert len([path for path in paths if path.startswith(f"/{slug}/")]) == 11
     assert not any("/unregistered-test-scope/" in path for path in paths)
 
 
@@ -506,7 +508,7 @@ def test_registry_js_lists_regions_and_routes() -> None:
     )
     assert 'slug: "norway", name: "Norway", kind: "country", parent: null' in js
     assert 'views: Object.freeze(["index", "evidence", "authors",' in js
-    assert '"network", "topics"])' in js
+    assert '"network", "topics", "funding"])' in js
     assert 'hostingTier: "pages", views: Object.freeze(' in js
     assert "institutions: null, templated: true" in js
     assert 'modules: Object.freeze(["policy"])' in js
@@ -616,6 +618,13 @@ def test_registry_check_detects_stale_generated_outputs(tmp_path: Path) -> None:
     assert BRR.main(["--root", str(root)]) == 0
     (root / BRR.REGISTRY_JS).write_text("drifted\n", encoding="utf-8")
     assert BRR.main(["--check", "--root", str(root)]) == 1
+
+
+def test_registry_only_limits_generation_to_framework_registry(tmp_path: Path) -> None:
+    root = make_tree(tmp_path)
+    assert BRR.main(["--root", str(root), "--registry-only"]) == 0
+    assert (root / BRR.REGISTRY_JS).is_file()
+    assert not (root / BRR.REGIONS_JSON).exists()
 
 
 def test_unset_flag_keeps_the_committed_aggregate_state(tmp_path, monkeypatch) -> None:

@@ -10,6 +10,7 @@ import {
   HEAT_START,
   agencyColor,
   agencyOrder,
+  acknowledgedYearCounts,
   buildHeat,
   buildSankey,
   buildSectorTopic,
@@ -28,6 +29,7 @@ import {
   tileMetrics,
   toggleHeatCell,
   topOrgs,
+  topFunders,
   topicYearKeysOf,
   viewRows,
   yearCounts
@@ -42,6 +44,7 @@ import {
   yearChartSvg,
   yearTableHtml
 } from "../framework/src/components/funding_viz.js";
+import {ACKNOWLEDGED_CARD_TITLES, ACKNOWLEDGED_HIDDEN_CARDS, VIZ_SKELETON} from "../framework/src/components/funding_viz.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 (0, eval)(fs.readFileSync(path.join(ROOT, "site", "assets", "topics.js"), "utf8"));
@@ -213,6 +216,38 @@ for (const topN of [3, 15]) {
   assert.equal(inkFor("#ffffff"), "#000000");
   assert.equal(inkFor("#000000"), "#ffffff");
   assert.equal(HEAT_START, 2012);
+}
+
+// Acknowledged mode groups funders by mention count and has no recipient or amount dimensions.
+{
+  const many = Array.from({length: 15}, (_, i) => ({...V[i], funder_agency: `Funder ${String(i + 1).padStart(2, "0")}`, grant_key: `WORK${i}:F${i}`}));
+  many[14].funder_agency = "Funder 01";
+  const graph = buildSankey(viewRows(many, T), {acknowledged: true, T});
+  const funderNodes = graph.nodes.filter((n) => n.col === 0);
+  assert.equal(graph.ncols, 2);
+  assert.equal(graph.nodes.some((n) => n.type === "sector" || n.type === "org"), false);
+  assert.equal(funderNodes.length, 13, "top 12 funders plus one grouped remainder");
+  assert.ok(funderNodes.some((n) => n.name === "Other funders (2)"));
+  const yc = acknowledgedYearCounts(viewRows(many, T));
+  assert.equal(yc.order.length, 9, "top 8 funders plus Other funders");
+  assert.ok(yc.names.has(yc.order[8]));
+  const top = topFunders(viewRows(many, T), 25);
+  assert.equal(top[0].name, "Funder 01");
+  assert.equal(top[0].mentions, 2);
+  assert.ok(close(top.reduce((sum, item) => sum + item.share, 0), 1));
+  const ackTiles = tilesHtml({acknowledged: true, awards: 17, funders: 15, works: 16, years: "2001–2025"}, {key: "none"});
+  for (const label of ["Funder mentions", "Funders", "Works with a funder", "Years"]) assert.ok(ackTiles.includes(label));
+  assert.equal((ackTiles.match(/class="atlas-kpi"/g) || []).length, 4);
+  assert.ok(ACKNOWLEDGED_HIDDEN_CARDS.includes("fv-matrix-h"));
+  assert.deepEqual(ACKNOWLEDGED_CARD_TITLES, {
+    sankey: "Funder and topic", years: "Funder mentions per year, by funder", funders: "Top funders", heat: "Topic by year"
+  });
+  assert.match(VIZ_SKELETON, /Top recipient organisations/);
+  assert.match(VIZ_SKELETON, /Recipient sector by topic/);
+  const standardTiles = tilesHtml({awards: 7, funders: 2, orgs: 3, sectors: 2, caShare: 0.25}, {key: "ca", label: "California-led", note: "share of awards led from California"});
+  for (const label of ["Awards", "Funder agencies", "Recipient organisations", "Sectors", "California-led"]) assert.ok(standardTiles.includes(label));
+  const unknownTiles = tilesHtml({awards: 7, funders: 1, orgs: 1, sectors: 1, caShare: 0, hideFunders: true, hideOrgs: true, hideSectors: true, hideGeography: true}, {key: "ca", label: "California-led", note: "share of awards led from California"});
+  assert.equal((unknownTiles.match(/ hidden/g) || []).length, 4, "unknown singleton funder, organisation, sector and geography tiles hide");
 }
 
 // Markup: tables and charts keep their text alternatives; amount titles carry the not-comparable caveat.
@@ -426,3 +461,15 @@ for (const topN of [3, 15]) {
 }
 
 console.log("framework funding visualization runtime checks passed");
+
+// Lead (2026-12-10): acknowledged year chart colours top funders from the palette; the rest stay grey.
+{
+  const {acknowledgedYearCounts} = await import("../framework/src/components/funding_viz_model.js");
+  const {OTHER, SECONDARY} = await import("../framework/src/components/shared/palette.js");
+  const rows = [];
+  for (let i = 0; i < 10; i++) for (let j = 0; j <= i; j++) rows.push({agency: `F${i}`, fy: 2020 + (j % 3), topics: []});
+  const yc = acknowledgedYearCounts(rows);
+  assert.equal(yc.colors.get(yc.order[0]), SECONDARY[0]);
+  assert.equal(yc.colors.get("__other_funders__"), OTHER);
+  console.log("funding viz acknowledged colour checks passed");
+}

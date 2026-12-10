@@ -111,6 +111,8 @@ ATLAS_TYPE_BY_OPENALEX_TYPE = {
 # ABSTRACTS_FILE; ``has_abstract`` says whether a work has an entry there. Authors per work
 # match the reference limit.
 WORKS_DETAIL_FILE = "works_detail.json"
+FUNDING_WORKS_FILE = "funding_works.json"
+FUNDING_WORKS_BUDGET_BYTES = 2_000_000
 ABSTRACTS_FILE = "work_text/abstracts.json"
 DETAIL_AUTHORS_PER_WORK = 20
 WORKS_DETAIL_ROW_KEYS = frozenset(
@@ -329,6 +331,7 @@ class RegionInputs:
     raw: Mapping[str, RawWorkFields] = field(default_factory=dict)
     query_config: Mapping[str, Any] = field(default_factory=dict)
     taxonomy: Mapping[str, Any] = field(default_factory=dict)
+    work_funders: list[Mapping[str, Any]] | None = None
 
 
 @dataclass(frozen=True)
@@ -342,6 +345,7 @@ class RegionExport:
     author_files: dict[str, dict[str, Any]] = field(default_factory=dict)
     works_detail: dict[str, Any] | None = None
     abstracts: dict[str, Any] | None = None
+    funding_works: dict[str, Any] | None = None
 
     def files(self) -> dict[str, dict[str, Any]]:
         out: dict[str, dict[str, Any]] = {
@@ -352,6 +356,8 @@ class RegionExport:
             out[WORKS_DETAIL_FILE] = self.works_detail
         if self.abstracts is not None:
             out[ABSTRACTS_FILE] = self.abstracts
+        if self.funding_works is not None:
+            out[FUNDING_WORKS_FILE] = self.funding_works
         for inst_id, payload in self.institution_works.items():
             out[f"institution_works/{inst_id}.json"] = payload
         for author_id, payload in self.author_files.items():
@@ -532,6 +538,10 @@ def read_inputs(
         side_table, work_ids={w["work_id"] for w in works}
     )
     raw = {work_id: raw_fields_from_row(values) for work_id, values in raw_rows.items()}
+    work_funders_path = folder / global_partition.WORK_FUNDERS_FILE
+    work_funders = (
+        pq.read_table(work_funders_path).to_pylist() if work_funders_path.is_file() else None
+    )
     return RegionInputs(
         works=works,
         work_regions=work_regions,
@@ -540,6 +550,7 @@ def read_inputs(
         raw=raw,
         query_config=_load_yaml(Path(config_dir) / "queries.yml"),
         taxonomy=_load_yaml(Path(config_dir) / "taxonomy.yml"),
+        work_funders=work_funders,
     )
 
 
@@ -799,6 +810,19 @@ def build_region_export(
         for w in sorted(full_work)
     ]
     works_detail = {"schema_version": SCHEMA_VERSION, "works": detail_works}
+    funding_works = _funding_works_payload(
+        slug, generated_at, [full_work[w] for w in sorted(full_work)], inputs.work_funders
+    )
+    if funding_works is not None:
+        funding_bytes = len(encode(funding_works))
+        if funding_bytes > FUNDING_WORKS_BUDGET_BYTES:
+            import warnings
+
+            warnings.warn(
+                f"{slug}/{FUNDING_WORKS_FILE} is {funding_bytes} bytes; "
+                f"budget is {FUNDING_WORKS_BUDGET_BYTES} bytes",
+                stacklevel=2,
+            )
     institutions_payload = {
         "generated_at": generated_at,
         "institutions": institutions_out,
@@ -827,7 +851,59 @@ def build_region_export(
         author_files=author_files,
         works_detail=works_detail,
         abstracts={"abstracts": abstracts, "schema_version": SCHEMA_VERSION},
+        funding_works=funding_works,
     )
+
+
+def _funding_works_payload(
+    slug: str,
+    generated_at: str,
+    works: Sequence[Mapping[str, Any]],
+    work_funders: list[Mapping[str, Any]] | None,
+) -> dict[str, Any] | None:
+    """Compact index of OpenAlex funder mentions; None means the optional input is absent."""
+    if work_funders is None:
+        return None
+    region_works = {str(row.get("work_id")): row for row in works}
+    mentions: defaultdict[str, list[Mapping[str, Any]]] = defaultdict(list)
+    names: dict[str, str] = {}
+    counts: Counter[str] = Counter()
+    for row in work_funders:
+        work_id = str(row.get("work_id") or "")
+        funder_id = _text(row.get("funder_id"))
+        if work_id not in region_works or not funder_id:
+            continue
+        mentions[work_id].append(row)
+        names.setdefault(funder_id, _text(row.get("funder_name")) or funder_id)
+        counts[funder_id] += 1
+    funder_ids = sorted(counts, key=lambda item: (-counts[item], item))
+    funder_index = {funder_id: index for index, funder_id in enumerate(funder_ids)}
+    compact_works = []
+    for work_id in sorted(mentions):
+        rows = sorted(mentions[work_id], key=lambda row: str(row.get("funder_id") or ""))
+        award_ids = sorted(
+            {
+                str(award).strip()[:80]
+                for row in rows
+                for award in row.get("award_ids") or []
+                if isinstance(award, str) and award.strip()
+            }
+        )[:10]
+        work = region_works[work_id]
+        compact_works.append(
+            [work_id, work.get("year"), [funder_index[row["funder_id"]] for row in rows], award_ids]
+        )
+    return {
+        "schema_version": "funding-works-v1",
+        "generated_at": generated_at,
+        "source": {
+            "name": "OpenAlex",
+            "licence": "CC0",
+            "note": f"Funder names are acknowledged in published works for {slug}.",
+        },
+        "funders": [[funder_id, names[funder_id]] for funder_id in funder_ids],
+        "works": compact_works,
+    }
 
 
 def _detail_row(

@@ -14,6 +14,7 @@ export const VIEW_TABS = Object.freeze([
   ["Authors", "authors", "authors"],
   ["Institutions", "institutions", "institutions"],
   ["Network", "network", "network"],
+  ["Funding", "funding", "funding"],
 ]);
 // Pages that belong to a tab although they are not one (the institution detail page, Topics).
 const VIEW_PARENT = Object.freeze({institution: "institutions", topics: "evidence"});
@@ -62,6 +63,7 @@ export function scopeTabs(entry, view) {
     count: id === "evidence" ? entry.works : id === "authors" ? entry.authors : id === "institutions" ? entry.institutions : null,
   }));
   for (const [label, file] of Array.isArray(entry.modules) ? entry.modules : []) {
+    if (available.has(file)) continue;
     tabs.push({label, id: file, href: `./${file}`, module: true, current: current === file, count: null});
   }
   return tabs;

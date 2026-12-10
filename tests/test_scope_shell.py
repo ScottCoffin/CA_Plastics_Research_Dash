@@ -48,6 +48,9 @@ assert.deepEqual(tabs.filter((t) => t.current).map((t) => t.label), ["Authors"])
 // Topics and the institution page belong to a tab.
 assert.equal(mod.scopeTabs(kenya, "topics").find((t) => t.current).label, "Evidence");
 assert.equal(mod.scopeTabs(kenya, "institution").find((t) => t.current).label, "Institutions");
+const fundingKenya = {...kenya, views: [...kenya.views, "funding"]};
+assert.equal(mod.scopeTabs(fundingKenya, "funding").find((t) => t.current).label, "Funding");
+assert.equal(mod.scopeTabs(fundingKenya, "funding").find((t) => t.id === "funding").module, false);
 assert.deepEqual(mod.scopeTabs({...kenya, views: ["index", "evidence"]}, "authors").map((t) => t.id), ["index", "evidence"]);
 assert.deepEqual(mod.evidenceSubTabs("evidence", ["index", "evidence"]), []);
 // Module tabs exist only where the registry lists the page.

@@ -151,6 +151,21 @@ export function tileMetrics(vrows) {
   };
 }
 
+// A stable grouping used by the acknowledged-funder charts. Counts are funder mentions (rows).
+export function groupFunders(vrows, topN, otherLabel = "Other funders") {
+  const counts = new Map();
+  vrows.forEach((r) => counts.set(r.agency, (counts.get(r.agency) || 0) + 1));
+  const ranked = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const kept = ranked.slice(0, topN).map(([key]) => key);
+  const rest = ranked.length - kept.length;
+  const otherKey = "__other_funders__";
+  const names = new Map(kept.map((key) => [key, key]));
+  if (rest) names.set(otherKey, otherLabel === "Other funders (N)" ? `Other funders (${rest})` : otherLabel);
+  const groupOf = new Map(kept.map((key) => [key, key]));
+  ranked.slice(topN).forEach(([key]) => groupOf.set(key, otherKey));
+  return {kept, rest, otherKey, names, groupOf, order: [...kept, ...(rest ? [otherKey] : [])]};
+}
+
 // ---- Sankey -----------------------------------------------------------------------------------
 
 // Columns: 0 funder agency, 1 sector, 2 organisation (only when opts.orgs), last column topic.
@@ -162,6 +177,39 @@ export function tileMetrics(vrows) {
 // organisation cap is set from all awards before the focus is applied, so the blocks do not change. A
 // focused topic keeps its awards at full weight, with that topic alone. excluded counts the whole input.
 export function buildSankey(vrows, opts = {}) {
+  if (opts.acknowledged) {
+    const T = opts.T || null;
+    const grouping = groupFunders(vrows, 12, "Other funders (N)");
+    const selected = opts.focus ? vrows.filter((r) => opts.focus.type === "agency"
+      ? (grouping.groupOf.get(r.agency) || r.agency) === opts.focus.key
+      : opts.focus.type === "topic" ? r.topics.includes(opts.focus.key) : false) : vrows;
+    const nodes = new Map(), links = new Map();
+    const addNode = (id, col, type, key, name) => {
+      if (!nodes.has(id)) nodes.set(id, {id, col, type, key, name, value: 0, awardsW: 0, amountW: 0, keys: new Set()});
+      return nodes.get(id);
+    };
+    selected.forEach((r) => {
+      const funderKey = grouping.groupOf.get(r.agency) || r.agency;
+      const funder = addNode(`a:${funderKey}`, 0, "agency", funderKey, grouping.names.get(funderKey) || funderKey);
+      funder.value += 1;
+      funder.awardsW += 1;
+      funder.keys.add(r.grant_key);
+      const topics = opts.focus?.type === "topic" ? [opts.focus.key] : r.topics;
+      topics.forEach((topicKey) => {
+        const topic = addNode(`t:${topicKey}`, 1, "topic", topicKey, topicLabel(topicKey, T));
+        const share = 1 / topics.length;
+        topic.value += share;
+        topic.awardsW += share;
+        topic.keys.add(r.grant_key);
+        const id = `${funder.id}>${topic.id}`;
+        if (!links.has(id)) links.set(id, {id, source: funder.id, target: topic.id, value: 0, awardsW: 0, amountW: 0});
+        links.get(id).value += share;
+        links.get(id).awardsW += share;
+      });
+    });
+    return {nodes: [...nodes.values()].map(({keys, ...rest}) => ({...rest, count: keys.size})), links: [...links.values()],
+      total: selected.length, excluded: 0, mode: "mentions", withOrgs: false, ncols: 2, awardCount: selected.length};
+  }
   const mode = opts.mode === "amount" ? "amount" : "awards";
   const topN = Math.max(1, opts.topN || 6);
   const withOrgs = opts.orgs !== false;
@@ -383,6 +431,17 @@ export function yearCounts(vrows, order) {
   return {years: out, undated, max};
 }
 
+export function acknowledgedYearCounts(vrows) {
+  const grouping = groupFunders(vrows, 8, "Other funders");
+  const remapped = vrows.map((r) => ({...r, agency: grouping.groupOf.get(r.agency) || r.agency}));
+  const order = grouping.order;
+  const result = yearCounts(remapped, order);
+  // Funder keys are not in AGENCY_COLORS, so each top funder takes the next palette hue (SECONDARY has
+  // 7; an 8th funder reuses the first, which the legend still separates) and the grouped rest stays OTHER.
+  const colors = new Map(order.map((key, i) => [key, key === grouping.otherKey ? OTHER : SECONDARY[i % SECONDARY.length]]));
+  return { ...result, order, names: grouping.names, colors };
+}
+
 // Topic by fiscal year. Years before HEAT_START share one "pre" column. An award counts once per topic.
 export function buildHeat(vrows, T) {
   const dated = vrows.filter((r) => r.fy !== null);
@@ -419,6 +478,13 @@ export function topOrgs(vrows, n) {
     m.get(r.orgKey).n += 1;
   });
   return [...m.values()].sort((a, b) => b.n - a.n || a.name.localeCompare(b.name)).slice(0, n);
+}
+
+export function topFunders(vrows, n = 25) {
+  const counts = new Map();
+  vrows.forEach((r) => counts.set(r.agency, (counts.get(r.agency) || 0) + 1));
+  return [...counts].map(([name, mentions]) => ({name, mentions, share: vrows.length ? mentions / vrows.length : 0}))
+    .sort((a, b) => b.mentions - a.mentions || a.name.localeCompare(b.name)).slice(0, n);
 }
 
 // Cell colour on the shared indigo ramp (count 0 is the sunken empty fill; see palette countFill).

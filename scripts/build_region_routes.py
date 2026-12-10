@@ -64,8 +64,8 @@ AGGREGATES = (
     ("south-america", "South America", "continent", "world"),
     ("oceania", "Oceania", "continent", "world"),
 )
-SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
-AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
+SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics", "funding"]
+AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics", "funding"]
 
 
 def _json_file(path: Path) -> dict | None:
@@ -386,6 +386,11 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="fail when an output is stale")
     parser.add_argument(
+        "--registry-only",
+        action="store_true",
+        help="write only framework/src/components/region_registry.js",
+    )
+    parser.add_argument(
         "--root", type=Path, default=ROOT, help="repository root (default: this repo)"
     )
     parser.add_argument(
@@ -401,6 +406,8 @@ def main(argv: list[str] | None = None) -> int:
     outputs = expected_outputs(
         root, aggregate_root=aggregate_root, aggregate_routes=aggregate_routes
     )
+    if args.registry_only:
+        outputs = {root / REGISTRY_JS: outputs[root / REGISTRY_JS]}
     stale = []
     for path, text in outputs.items():
         current = path.read_bytes().decode("utf-8") if path.is_file() else None

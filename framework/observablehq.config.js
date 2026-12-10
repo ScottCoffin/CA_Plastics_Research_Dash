@@ -131,10 +131,11 @@ const REGION_SHELLS = {
 // list only when build_region_routes.py is run with ATLAS_AGGREGATE_ROUTES=1.
 export function scopeDynamicPaths(regions = ATLAS_REGIONS, routes = REGION_ROUTES) {
   const moduleKeys = new Set(["monitoring", "funding", "policy", "resources"]);
-  return regions.filter(({templated}) => templated).flatMap(({slug, modules}) => [
+  return regions.filter(({templated}) => templated).flatMap(({slug, modules, views}) => [
     ...new Set([
       "index", ...routes.map(([, route]) => route), "institution", "topics",
       ...(Array.isArray(modules) ? modules.filter((module) => moduleKeys.has(module)) : []),
+        ...(Array.isArray(views) && views.includes("funding") ? ["funding"] : []),
     ]),
   ].map((route) => `/${slug}/${route}`));
 }

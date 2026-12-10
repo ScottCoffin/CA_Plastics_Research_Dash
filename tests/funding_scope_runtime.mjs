@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import {fundingFilterVisibility, fundingScopeConfig, nationalRowsForCountry, renderFundingMarkup} from "../framework/src/components/funding_scope.js";
-import {grantRowHtml} from "../framework/src/components/funding.js";
+import {acknowledgedRowsFromPayload, fundingFilterVisibility, fundingScopeConfig, nationalRowsForCountry, renderFundingMarkup} from "../framework/src/components/funding_scope.js";
+import {grantRowHtml, grantsHeadHtml} from "../framework/src/components/funding.js";
 import {tilesHtml} from "../framework/src/components/funding_viz.js";
 
 const payload = {
@@ -44,8 +44,32 @@ assert.equal(us.geography.matches({org_state: "NY"}, "CA"), false);
 assert.match(us.caveat, /partial source-reported index/);
 assert.ok(us.calls.load && us.calls.render);
 const norway = fundingScopeConfig("norway");
-assert.equal(norway.hasAwards, false);
+assert.equal(norway.hasAwards, true);
+assert.equal(norway.acknowledged, true);
 assert.equal(norway.calls, null);
+assert.match(norway.title, /Norway/);
+assert.match(norway.emptyMessage, /No funder statements are recorded/);
+const norwayMarkup = renderFundingMarkup("norway");
+assert.match(norwayMarkup, /Funding in Norway/);
+assert.match(norwayMarkup, /Year from/);
+assert.match(norwayMarkup, /Year to/);
+assert.match(norwayMarkup, /for="grants-agency">Funder</);
+assert.match(norwayMarkup, /for="grants-program">Award ID</);
+assert.match(norwayMarkup, /<div class="atlas-field grants-field" hidden><label class="atlas-label" for="grants-funder">Funder/);
+assert.match(grantsHeadHtml({key: null, dir: "asc"}, {label: ""}, {acknowledged: true}), /Work/);
+assert.match(grantsHeadHtml({key: null, dir: "asc"}, {label: ""}, {acknowledged: true}), /Award ID/);
+assert.doesNotMatch(norwayMarkup, /Funding programmes/);
+assert.doesNotMatch(norwayMarkup, /open-calls-heading/);
+const mentionRows = acknowledgedRowsFromPayload(
+  {works: [{work_id: "W1", title: "Plastic paper", domain_tags: ["microplastics"]}]},
+  {funders: [["F1", "Research Council"]], works: [["W1", 2024, [0], ["Award 7"]]]},
+);
+assert.equal(mentionRows.length, 1);
+assert.equal(mentionRows[0].grant_key, "W1:F1");
+assert.equal(mentionRows[0].title, "Plastic paper");
+assert.equal(mentionRows[0].program, "Award 7");
+assert.equal(mentionRows[0].amount, null);
+assert.deepEqual(mentionRows[0].domain_tags, ["microplastics"]);
 
 const caMarkup = renderFundingMarkup("california");
 for (const id of ["funding-root", "grants-filters", "grants-search", "grants-ca-led", "grants-chips", "grants-viz", "grants-table", "grants-basis", "open-calls"]) {
@@ -85,6 +109,16 @@ const html = grantRowHtml({
 });
 assert.doesNotMatch(html, /<img|<script>|<svg onload|<b>agency|<i>basis/);
 assert.match(html, /&lt;img/);
+const mentionHtml = grantRowHtml({
+  title: "Plastic paper", url: "https://openalex.org/W1", pi_names: [], domain_tags: [],
+  funder_agency: "Research Council", funder: "Research Council", program: "Award 7", fiscal_year: 2024,
+  amount: null, amount_basis: "", org: "", sector: "unknown", plastic_related: true,
+}, {}, {key: "none"}, {acknowledged: true});
+assert.match(mentionHtml, /Plastic paper/);
+assert.match(mentionHtml, /Research Council/);
+assert.match(mentionHtml, /Award 7/);
+assert.doesNotMatch(mentionHtml, /Amount|Recipient|Plastic-related/);
+assert.doesNotMatch(grantsHeadHtml({key: null, dir: "asc"}, {label: ""}, {acknowledged: true}), /Recipient|Sector|End|Amount|CA-led|Plastic-related/);
 
 console.log("funding scope runtime checks passed");
 

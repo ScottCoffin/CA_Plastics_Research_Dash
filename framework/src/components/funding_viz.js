@@ -13,9 +13,9 @@ import {CHROME} from "./shared/palette.js";
 import {helpButtonHtml} from "./shared/tooltip.js";
 import {
   DEFAULT_SECTOR_LABELS, FALLBACK_COLOR, FUNDER_COLOR, HEAT_START, SECTOR_COLORS, UNTAGGED, agencyColor, agencyOrder,
-  buildHeat, buildSankey, buildSectorTopic, filterByHeatSelection, focusOfNode, heatCellKey, heatFill, inkFor,
+  acknowledgedYearCounts, buildHeat, buildSankey, buildSectorTopic, filterByHeatSelection, focusOfNode, heatCellKey, heatFill, inkFor,
   layoutSankey, liveSectorTopicKeys, liveTopicYearKeys, niceMax, pruneHeatSelection, sectorLabelsFor, tileMetrics,
-  toggleHeatCell, topOrgs, topicFill, viewRows, yearCounts
+  toggleHeatCell, topFunders, topOrgs, topicFill, viewRows, yearCounts
 } from "./funding_viz_model.js";
 
 const esc = escapeHtml;
@@ -37,6 +37,10 @@ const iconHtml = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="t
 
 // Static frames. A loading tile reserves the stat-tile height before the awards arrive.
 const LOADING_TILE = '<div class="atlas-kpi atlas-kpi--loading" aria-hidden="true"><dt class="atlas-kpi__label">&nbsp;</dt><dd class="atlas-kpi__value">&nbsp;</dd></div>';
+export const ACKNOWLEDGED_HIDDEN_CARDS = ["fv-matrix-h"];
+export const ACKNOWLEDGED_CARD_TITLES = {
+  sankey: "Funder and topic", years: "Funder mentions per year, by funder", funders: "Top funders", heat: "Topic by year"
+};
 
 const HEAT_INTRO = "Awards per cell. An award with several topics counts once in each of its topics.";
 // Host element of each heatmap's grid, by its cell kind.
@@ -137,14 +141,19 @@ function emptyText(text) {
 // ---- Markup builders (pure) -------------------------------------------------------------------
 
 // Stat tiles: the <dl class="atlas-kpis"> host is already in the page; these are its children.
-export function tilesHtml(m, geography = {key: "ca", label: "California-led", note: "share of awards led from California"}) {
+export function tilesHtml(m, geography = {key: "ca", label: "California-led", note: "share of awards led from California"}, rowLabel = "Awards") {
   const tile = (icon, title, value, note, attrs = "") => `<div class="atlas-kpi"${attrs}><dt class="atlas-kpi__label">${iconHtml(icon)}${title}</dt>`
     + `<dd class="atlas-kpi__value">${value}</dd>${note ? `<dd class="atlas-kpi__note">${note}</dd>` : ""}</div>`;
-  return tile("coins", "Awards", fmtInt(m.awards))
-    + tile("scale", "Funder agencies", fmtInt(m.funders))
-    + tile("building", "Recipient organisations", fmtInt(m.orgs))
+  if (m.acknowledged) return tile("coins", "Funder mentions", fmtInt(m.awards))
+    + tile("scale", "Funders", fmtInt(m.funders))
+    + tile("book", "Works with a funder", fmtInt(m.works))
+    + tile("calendar", "Years", esc(m.years || "n/a"));
+  return tile("coins", rowLabel, fmtInt(m.awards))
+    + tile("scale", "Funder agencies", fmtInt(m.funders), "", m.hideFunders ? ' data-kpi="funders" hidden' : "")
+    + tile("building", "Recipient organisations", fmtInt(m.orgs), "", m.hideOrgs ? ' data-kpi="orgs" hidden' : "")
     + tile("grid", "Sectors", fmtInt(m.sectors), "", m.hideSectors ? ' data-kpi="sectors" hidden' : ' data-kpi="sectors"')
-    + tile("home", geography.label, m.awards ? `${Math.round((geography.share ?? m.caShare) * 100)}%` : "n/a", geography.note);
+    + (geography.key === "none" ? "" : tile("home", geography.label, m.awards ? `${Math.round((geography.share ?? m.caShare) * 100)}%` : "n/a", geography.note,
+      m.hideGeography ? ' data-kpi="geography" hidden' : ""));
 }
 
 function kindLabel(n) {
@@ -175,16 +184,16 @@ function linkFill(l, T) {
 // SVG Sankey with a title per ribbon and per block. Each block is a button (Enter or click toggles the
 // drill-down); focusId marks the block that is drilled into. The caller puts it in a horizontally
 // scrolling box.
-export function sankeySvg(graph, width, {T = null, amount = false, focusId = null} = {}) {
+export function sankeySvg(graph, width, {T = null, amount = false, focusId = null, acknowledged = false} = {}) {
   const count = Math.max(...Array.from({length: graph.ncols}, (_, c) => graph.nodes.filter((n) => n.col === c).length));
   const height = Math.min(1000, Math.max(420, count * 24 + 40));
   const L = layoutSankey(graph, {width, height, marginLeft: 120, marginRight: 190});
-  const heads = graph.withOrgs
+  const heads = acknowledged ? ["Funder", "Topic"] : graph.withOrgs
     ? ["Funder agency", "Recipient sector", "Recipient organisation", "Topic"]
     : ["Funder agency", "Recipient sector", "Topic"];
   const parts = [
     `<svg class="fv-sankey-svg" width="${L.width}" height="${L.height}" viewBox="0 0 ${L.width} ${L.height}" role="group" aria-labelledby="fv-sankey-title">`,
-    `<title id="fv-sankey-title">Sankey diagram of funder agencies, recipient sectors, organisations and topics</title>`
+    `<title id="fv-sankey-title">${acknowledged ? "Funder mentions flowing to topics" : "Sankey diagram of funder agencies, recipient sectors, organisations and topics"}</title>`
   ];
   heads.forEach((h, i) => {
     const x = L.nodes.find((n) => n.col === i);
@@ -211,7 +220,8 @@ export function sankeySvg(graph, width, {T = null, amount = false, focusId = nul
       lastBottom.set(n.col, cy + 7);
     }
     const share = ((n.value / total) * 100).toFixed(1);
-    const text = `${n.name} (${kindLabel(n)}): ${fmtInt(n.count)} awards, ${share}% of ${amount ? "reported amount" : "award weight"}`
+    const noun = acknowledged ? "funder mentions" : "awards";
+    const text = `${n.name} (${acknowledged && n.type === "agency" ? "Funder" : kindLabel(n)}): ${fmtInt(n.count)} ${noun}, ${share}% of ${amount ? "reported amount" : acknowledged ? "funder mentions" : "award weight"}`
       + (n.amountW ? `; ${fmtUsd(n.amountW)} reported (${AMOUNT_CAVEAT})` : "");
     const focused = n.id === focusId;
     const action = focused ? "Selected. Press Enter to show all flows." : "Press Enter to show only flows through this block.";
@@ -228,30 +238,32 @@ export function sankeySvg(graph, width, {T = null, amount = false, focusId = nul
 }
 
 // Table alternative to the Sankey: one row per ribbon.
-export function sankeyTableHtml(graph, amount = false) {
+export function sankeyTableHtml(graph, amount = false, acknowledged = false) {
   const nameOf = new Map(graph.nodes.map((n) => [n.id, n]));
   const total = graph.total || 1;
   const rows = graph.links.slice().sort((a, b) => a.source.localeCompare(b.source) || b.value - a.value).map((l) => {
     const a = nameOf.get(l.source), b = nameOf.get(l.target);
-    return `<tr><td class="fv-name">${esc(a.name)} <span class="fv-muted">(${kindLabel(a)})</span></td>`
-      + `<td class="fv-name">${esc(b.name)} <span class="fv-muted">(${kindLabel(b)})</span></td>`
+    const label = (node) => acknowledged ? (node.type === "agency" ? "Funder" : "Topic") : kindLabel(node);
+    return `<tr><td class="fv-name">${esc(a.name)} <span class="fv-muted">(${label(a)})</span></td>`
+      + `<td class="fv-name">${esc(b.name)} <span class="fv-muted">(${label(b)})</span></td>`
       + `<td class="num">${amount ? fmtUsdFull(l.value) : fmtShare(l.value)}</td>`
       + `<td class="num">${((l.value / total) * 100).toFixed(1)}%</td></tr>`;
   }).join("");
-  return `<table class="fv-sankey-table"><caption class="fv-sr-only">Sankey ribbons: from, to, ${amount ? "reported amount" : "awards"} and share</caption>`
-    + `<thead><tr><th scope="col">From</th><th scope="col">To</th><th scope="col" class="num">${amount ? "Reported amount (USD)" : "Awards (split across topics)"}</th><th scope="col" class="num">Share</th></tr></thead>`
+  const measure = acknowledged ? "Funder mentions (split across topics)" : amount ? "Reported amount (USD)" : "Awards (split across topics)";
+  return `<table class="fv-sankey-table"><caption class="fv-sr-only">Sankey ribbons: from, to, ${measure} and share</caption>`
+    + `<thead><tr><th scope="col">From</th><th scope="col">To</th><th scope="col" class="num">${measure}</th><th scope="col" class="num">Share</th></tr></thead>`
     + `<tbody>${rows}</tbody></table>`;
 }
 
 // Stacked bars per fiscal year. width is the drawing width in CSS pixels.
-export function yearChartSvg(yc, width) {
+export function yearChartSvg(yc, width, {rowLabel = "awards", names = null} = {}) {
   const n = yc.years.length;
   const W = width, H = 260, ml = 38, mr = 8, mt = 8, mb = 28;
   const pw = W - ml - mr, ph = H - mt - mb, top = niceMax(yc.max);
   const bw = pw / n;
   const y = (v) => mt + ph - (v / top) * ph;
   const parts = [`<svg class="fv-year-svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="fv-year-title">`,
-    `<title id="fv-year-title">Stacked bar chart of awards per fiscal year by funder agency</title><g class="fv-axis">`];
+    `<title id="fv-year-title">${rowLabel === "awards" ? "Stacked bar chart of awards per fiscal year by funder agency" : `Stacked bar chart of ${esc(rowLabel)} per year by funder`}</title><g class="fv-axis">`];
   [0, top / 2, top].forEach((t) => {
     parts.push(`<line x1="${ml}" x2="${W - mr}" y1="${y(t)}" y2="${y(t)}" stroke="${CHROME.grid}"></line>`
       + `<text x="${ml - 5}" y="${y(t) + 4}" text-anchor="end">${fmtShare(t)}</text>`);
@@ -265,7 +277,7 @@ export function yearChartSvg(yc, width) {
     let acc = 0;
     yr.segs.forEach((s) => {
       const y0 = y(acc + s.n), h = y(acc) - y0;
-      parts.push(`<rect x="${(ml + bw * i + bw * 0.12).toFixed(1)}" y="${y0.toFixed(1)}" width="${(bw * 0.76).toFixed(1)}" height="${Math.max(h, 0).toFixed(1)}" fill="${agencyColor(s.agency)}" stroke="${CHROME.surface}" stroke-width="2"><title>${yr.year}, ${esc(s.agency)}: ${s.n} awards</title></rect>`);
+      parts.push(`<rect x="${(ml + bw * i + bw * 0.12).toFixed(1)}" y="${y0.toFixed(1)}" width="${(bw * 0.76).toFixed(1)}" height="${Math.max(h, 0).toFixed(1)}" fill="${yc.colors?.get(s.agency) || agencyColor(s.agency)}" stroke="${CHROME.surface}" stroke-width="2"><title>${yr.year}, ${esc(names?.get(s.agency) || s.agency)}: ${s.n} ${esc(rowLabel)}</title></rect>`);
       acc += s.n;
     });
   });
@@ -273,14 +285,14 @@ export function yearChartSvg(yc, width) {
   return parts.join("");
 }
 
-export function yearTableHtml(yc, present) {
-  const head = present.map((a) => `<th scope="col" class="num">${esc(a)}</th>`).join("");
+export function yearTableHtml(yc, present, {rowLabel = "awards", names = null} = {}) {
+  const head = present.map((a) => `<th scope="col" class="num">${esc(names?.get(a) || a)}</th>`).join("");
   const body = yc.years.map((yr) => `<tr><th scope="row">${yr.year}</th>${present.map((a) => {
     const s = yr.segs.find((x) => x.agency === a);
     return `<td class="num">${s ? s.n : 0}</td>`;
   }).join("")}<td class="num">${yr.total}</td></tr>`).join("");
-  return `<table><caption class="fv-sr-only">Awards per fiscal year and funder agency</caption>`
-    + `<thead><tr><th scope="col">Fiscal year</th>${head}<th scope="col" class="num">Total</th></tr></thead><tbody>${body}</tbody></table>`;
+  return `<table><caption class="fv-sr-only">${rowLabel === "funder mentions" ? "Funder mentions per year, by funder" : "Awards per fiscal year and funder agency"}</caption>`
+    + `<thead><tr><th scope="col">${rowLabel === "funder mentions" ? "Year" : "Fiscal year"}</th>${head}<th scope="col" class="num">Total</th></tr></thead><tbody>${body}</tbody></table>`;
 }
 
 export function orgListHtml(list, labels) {
@@ -299,6 +311,22 @@ export function orgTableHtml(list, labels) {
   return region(`<table><caption class="fv-sr-only">Top recipient organisations by number of awards</caption>`
     + `<thead><tr><th scope="col">Recipient organisation</th><th scope="col">Sector</th><th scope="col" class="num">Awards</th></tr></thead><tbody>${body}</tbody></table>`,
   "Top recipient organisations as a table, scrollable");
+}
+
+export function funderListHtml(list) {
+  if (!list.length) return emptyText("No funder mentions match the current filters.");
+  const max = list[0].mentions;
+  return `<ol class="fv-orgs-list">${list.map((f) => `<li><span class="fv-org-name">${esc(f.name)}</span>`
+    + `<span class="fv-bar" aria-hidden="true"><span style="width:${((f.mentions / max) * 100).toFixed(1)}%"></span></span>`
+    + `<span class="fv-count">${fmtInt(f.mentions)} · ${(f.share * 100).toFixed(1)}%</span></li>`).join("")}</ol>`;
+}
+
+export function funderTableHtml(list) {
+  if (!list.length) return emptyText("No funder mentions match the current filters.");
+  const body = list.map((f) => `<tr><th scope="row">${esc(f.name)}</th><td class="num">${fmtInt(f.mentions)}</td><td class="num">${(f.share * 100).toFixed(1)}%</td></tr>`).join("");
+  return region(`<table><caption class="fv-sr-only">Top funders by mentions and share</caption>`
+    + `<thead><tr><th scope="col">Funder</th><th scope="col" class="num">Mentions</th><th scope="col" class="num">Share</th></tr></thead><tbody>${body}</tbody></table>`,
+  "Top funders as a table, scrollable");
 }
 
 function dotHtml(key, T) {
@@ -354,22 +382,50 @@ export function matrixTableHtml(m, labels, T, {plain = false, selected = new Set
 // ---- Mount ------------------------------------------------------------------------------------
 
 // Mounts the visualizations into container once. update(rows, sectorLabels) redraws every view.
-export function mountFundingViz(container, {geography = {key: "ca", label: "California-led", note: "share of awards led from California"}} = {}) {
+export function mountFundingViz(container, {geography = {key: "ca", label: "California-led", note: "share of awards led from California"}, rowLabel = "Awards", acknowledged = false} = {}) {
+  geography ||= {key: "none", label: "", note: ""};
   if (!container) throw new Error("mountFundingViz needs a container element");
   const T = globalThis.AtlasTopics || null;
   container.classList.add("fv-root");
   container.innerHTML = VIZ_SKELETON;
+  if (acknowledged) {
+    const card = (id) => container.querySelector(`[aria-labelledby="${id}"]`);
+    const sankey = card("fv-sankey-h"), year = card("fv-year-h"), funders = card("fv-org-h"), heat = card("fv-heat-h");
+    sankey.querySelector("h2").textContent = ACKNOWLEDGED_CARD_TITLES.sankey;
+    sankey.querySelector(".atlas-segmented").setAttribute("aria-label", `Chart or table view: ${ACKNOWLEDGED_CARD_TITLES.sankey}`);
+    sankey.querySelector(".atlas-chart__source").textContent = "Source: the funder mentions in the filtered list.";
+    sankey.querySelector(".fv-intro").textContent = "Each ribbon shows funder mentions flowing to topics. A mention with several topics splits equally across them. Click a funder or topic to focus the flows; the filters above change this view.";
+    const helpRow = sankey.querySelector(".atlas-help-row");
+    if (helpRow) helpRow.innerHTML = `<h2 id="fv-sankey-h">${ACKNOWLEDGED_CARD_TITLES.sankey}</h2>${helpButtonHtml("Ribbons show how funder mentions flow from funders to topics. Each mention counts once, split across its topics; no award amounts are available.", {align: "start"})}`;
+    sankey.querySelector(".atlas-callout--caution")?.remove();
+    sankey.querySelector(".fv-controls")?.remove();
+    sankey.querySelector(".fv-note:last-child").textContent = "A funder mention with several topics splits its weight equally across those topics. Mentions with no topic go to ‘Untagged’.";
+    year.querySelector("h2").textContent = ACKNOWLEDGED_CARD_TITLES.years;
+    year.querySelector(".atlas-segmented").setAttribute("aria-label", `Chart or table view: ${ACKNOWLEDGED_CARD_TITLES.years}`);
+    year.querySelector(".atlas-chart__source").textContent = "Source: the funder mentions in the filtered list, by year.";
+    year.querySelector(".fv-intro").textContent = "Funder mentions in each year, stacked by funder. The top 8 funders are shown separately; the rest are grouped as Other funders.";
+    funders.querySelector("h2").textContent = ACKNOWLEDGED_CARD_TITLES.funders;
+    funders.querySelector(".atlas-segmented").setAttribute("aria-label", `Chart or table view: ${ACKNOWLEDGED_CARD_TITLES.funders}`);
+    funders.querySelector(".atlas-chart__source").textContent = "Source: the funder mentions in the filtered list, by funder.";
+    funders.querySelector(".fv-intro").textContent = "Top 25 funders by mention count, with each funder’s share of the filtered list.";
+    heat.querySelector("h2").textContent = ACKNOWLEDGED_CARD_TITLES.heat;
+    heat.querySelector(".atlas-segmented").setAttribute("aria-label", `Chart or table view: ${ACKNOWLEDGED_CARD_TITLES.heat}`);
+    heat.querySelector(".atlas-chart__source").textContent = "Source: the funder mentions in the filtered list, by topic and year.";
+    heat.querySelector(".fv-intro").textContent = "Funder mentions per cell. A mention with several topics counts once in each of its topics. Click cells to show matching mentions in the table below.";
+    funders.hidden = false;
+    ACKNOWLEDGED_HIDDEN_CARDS.forEach((id) => { card(id).hidden = true; });
+  }
   const host = (name) => container.querySelector(`[data-fv="${name}"]`);
   // raw: the awards as passed to update() (vrows is the same list in the same order, as viewRows keeps it).
   // heat: the selected cells of each heatmap. onSelect: the page's handler for the awards the selection leaves.
   const state = {
-    vrows: [], raw: [], labels: DEFAULT_SECTOR_LABELS, mode: "awards", orgs: true, topN: 6, width: 0, focus: null, graph: null,
+    vrows: [], raw: [], labels: DEFAULT_SECTOR_LABELS, mode: acknowledged ? "mentions" : "awards", orgs: !acknowledged, topN: 6, width: 0, focus: null, graph: null,
     heat: {"topic-year": new Set(), "sector-topic": new Set()}, onSelect: null
   };
 
   function renderSankey() {
     const amount = state.mode === "amount";
-    const opts = {mode: state.mode, topN: state.topN, orgs: state.orgs, sectorLabels: state.labels, T};
+    const opts = {mode: state.mode, topN: state.topN, orgs: state.orgs, sectorLabels: state.labels, T, acknowledged};
     let graph = buildSankey(state.vrows, {...opts, focus: state.focus});
     const block = state.focus ? graph.nodes.find((n) => n.id === state.focus.id) : null;
     if (state.focus && !block) {
@@ -380,11 +436,13 @@ export function mountFundingViz(container, {geography = {key: "ca", label: "Cali
     if (block) state.focus = focusOfNode(block);
     state.graph = graph;
     const note = host("amount-note");
-    note.hidden = !amount;
+    note.hidden = acknowledged || !amount;
     note.innerHTML = amount
       ? `<strong>Showing reported amounts (USD), which are not comparable across sources.</strong> ${fmtInt(graph.excluded)} of ${fmtInt(state.vrows.length)} filtered awards have no reported amount and are excluded from this view.`
       : "";
-    container.querySelector(".fv-topn").hidden = !state.orgs;
+    // Acknowledged-funder pages remove the Sankey controls, so the slider may be gone.
+    const topn = container.querySelector(".fv-topn");
+    if (topn) topn.hidden = acknowledged || !state.orgs;
     const wrap = host("sankey");
     const table = host("sankey-table");
     const bar = host("sankey-focus");
@@ -395,32 +453,32 @@ export function mountFundingViz(container, {geography = {key: "ca", label: "Cali
       ? `Showing only flows through ${esc(block.name)} (${kindLabel(block).toLowerCase()}).`
       : "";
     if (!graph.nodes.length) {
-      wrap.innerHTML = emptyText(amount ? "No awards with a reported amount match the current filters." : "No awards match the current filters.");
+      wrap.innerHTML = emptyText(acknowledged ? "No funder mentions match the current filters." : amount ? "No awards with a reported amount match the current filters." : "No awards match the current filters.");
       table.innerHTML = "";
       return;
     }
-    wrap.innerHTML = sankeySvg(graph, Math.max(760, wrap.clientWidth || 800), {T, amount, focusId: block ? block.id : null});
-    table.innerHTML = sankeyTableHtml(graph, amount);
+    wrap.innerHTML = sankeySvg(graph, Math.max(760, wrap.clientWidth || 800), {T, amount, focusId: block ? block.id : null, acknowledged});
+    table.innerHTML = sankeyTableHtml(graph, amount, acknowledged);
   }
 
   function renderYears() {
-    const order = agencyOrder(state.vrows);
-    const yc = yearCounts(state.vrows, order);
-    const present = order.filter((a) => yc.years.some((y) => y.segs.some((s) => s.agency === a)));
-    host("year-legend").innerHTML = present.map((a) => `<li><i style="background:${agencyColor(a)}"></i>${esc(a)}</li>`).join("");
+    const order = acknowledged ? null : agencyOrder(state.vrows);
+    const yc = acknowledged ? acknowledgedYearCounts(state.vrows) : yearCounts(state.vrows, order);
+    const present = yc.order || order.filter((a) => yc.years.some((y) => y.segs.some((s) => s.agency === a)));
+    host("year-legend").innerHTML = present.map((a) => `<li><i style="background:${yc.colors?.get(a) || agencyColor(a)}"></i>${esc(yc.names?.get(a) || a)}</li>`).join("");
     const chart = host("year-chart");
     const table = host("year-table");
     if (!yc.years.length) {
-      chart.innerHTML = emptyText("No dated awards match the current filters.");
+      chart.innerHTML = emptyText(acknowledged ? "No dated funder mentions match the current filters." : "No dated awards match the current filters.");
       table.innerHTML = "";
       return;
     }
     const width = Math.max(Math.min(chart.clientWidth || 560, 900), 300);
     const undated = yc.undated
-      ? `<p class="fv-note">${fmtInt(yc.undated)} filtered ${yc.undated === 1 ? "award has" : "awards have"} no fiscal year and ${yc.undated === 1 ? "is" : "are"} not shown here.</p>`
+      ? `<p class="fv-note">${fmtInt(yc.undated)} filtered ${yc.undated === 1 ? (acknowledged ? "funder mention has" : "award has") : (acknowledged ? "funder mentions have" : "awards have")} no ${acknowledged ? "year" : "fiscal year"} and ${yc.undated === 1 ? "is" : "are"} not shown here.</p>`
       : "";
-    chart.innerHTML = yearChartSvg(yc, width) + undated;
-    table.innerHTML = yearTableHtml(yc, present);
+    chart.innerHTML = yearChartSvg(yc, width, {rowLabel: acknowledged ? "funder mentions" : "awards", names: yc.names}) + undated;
+    table.innerHTML = yearTableHtml(yc, present, {rowLabel: acknowledged ? "funder mentions" : "awards", names: yc.names});
   }
 
   // Both heatmaps count the awards that match the page filters; their selections narrow only the awards table.
@@ -476,14 +534,36 @@ export function mountFundingViz(container, {geography = {key: "ca", label: "Cali
 
   function renderAll() {
     const metrics = tileMetrics(state.vrows);
+    if (acknowledged) {
+      const funders = new Set(state.vrows.map((row) => row.agency));
+      const works = new Set(state.vrows.map((row) => String(row.grant_key || "").split(":", 1)[0]).filter(Boolean));
+      const years = state.raw.filter((row) => row.fiscal_year !== null && row.fiscal_year !== undefined && row.fiscal_year !== "")
+        .map((row) => Number(row.fiscal_year)).filter(Number.isFinite);
+      metrics.acknowledged = true;
+      metrics.funders = funders.size;
+      metrics.works = works.size;
+      metrics.years = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : "n/a";
+    } else {
+      metrics.hideFunders = metrics.funders <= 1 && state.raw.every((row) => !row.funder_agency && !row.funder);
+      metrics.hideOrgs = metrics.orgs <= 1 && state.raw.every((row) => !row.org);
+      metrics.hideGeography = geography.key === "ca"
+        ? state.raw.length > 0 && state.raw.every((row) => row.ca_led === null || row.ca_led === undefined)
+        : geography.key === "state" && state.raw.length > 0 && state.raw.every((row) => !row.org_state);
+    }
     metrics.hideSectors = new Set(state.raw.map((row) => String(row.sector || "").trim()).filter((value) => value && value.toLowerCase() !== "unknown")).size < 2;
     if (geography.key === "state") metrics.geoShare = state.raw.length ? state.raw.filter((row) => Boolean(row.org_state)).length / state.raw.length : 0;
-    host("tiles").innerHTML = tilesHtml(metrics, {...geography, share: geography.key === "state" ? metrics.geoShare : metrics.caShare});
+    host("tiles").innerHTML = tilesHtml(metrics, {...geography, share: geography.key === "state" ? metrics.geoShare : metrics.caShare}, rowLabel);
     renderSankey();
     renderYears();
-    const orgs = topOrgs(state.vrows, 12);
-    host("orgs").innerHTML = orgListHtml(orgs, state.labels);
-    host("orgs-table").innerHTML = orgTableHtml(orgs, state.labels);
+    if (acknowledged) {
+      const funders = topFunders(state.vrows, 25);
+      host("orgs").innerHTML = funderListHtml(funders);
+      host("orgs-table").innerHTML = funderTableHtml(funders);
+    } else {
+      const orgs = topOrgs(state.vrows, 12);
+      host("orgs").innerHTML = orgListHtml(orgs, state.labels);
+      host("orgs-table").innerHTML = orgTableHtml(orgs, state.labels);
+    }
     renderHeats();
     state.width = container.clientWidth;
   }

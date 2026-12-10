@@ -18,13 +18,17 @@ import {mountScopeShell} from "../components/scope_shell.js";
 import {mountScopeModule} from "../components/scope_module.js";
 import {initTooltips} from "../components/shared/tooltip.js";
 const scope = observable.params.scope;
-if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated && (region.modules || []).includes("funding"))) throw new Error(`Unknown scope: ${scope}`);
+if (!ATLAS_REGIONS.some((region) => region.slug === scope && region.templated)) throw new Error(`Unknown scope: ${scope}`);
 const config = fundingScopeConfig(scope);
 document.querySelector("#funding-page").innerHTML = renderFundingMarkup(scope);
 mountScopeShell(document.querySelector("[data-scope-shell]"), scope);
 if (config.hasAwards) {
   initTooltips(document);
   mountFunding(document.querySelector("#funding-root"), {scope});
+  if (config.hasFundingModule) {
+    const entry = ATLAS_REGIONS.find((region) => region.slug === scope);
+    if ((entry.modules || []).includes("funding")) mountScopeModule(document.querySelector("#scope-module-content"), "funding", scope);
+  }
 } else {
   mountScopeModule(document.querySelector("#scope-module-content"), "funding", scope);
 }

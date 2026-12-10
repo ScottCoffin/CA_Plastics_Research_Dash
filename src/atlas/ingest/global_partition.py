@@ -56,6 +56,7 @@ WORK_REGIONS_FILE = "work_regions.parquet"
 AUTHORSHIPS_FILE = "authorships.parquet"
 INSTITUTIONS_FILE = "institutions.parquet"
 WORK_RAW_FIELDS_FILE = "work_raw_fields.parquet"
+WORK_FUNDERS_FILE = "work_funders.parquet"
 # Rows are collected per batch so the authorship table never sits in Python memory whole.
 AUTHORSHIP_FLUSH_ROWS = 100_000
 
@@ -154,6 +155,14 @@ WORK_RAW_FIELDS_SCHEMA = pa.schema(
     ]
 )
 _LEGACY_WORK_RAW_FIELDS_SCHEMA = pa.schema(list(WORK_RAW_FIELDS_SCHEMA)[:-1])
+WORK_FUNDERS_SCHEMA = pa.schema(
+    [
+        pa.field("work_id", pa.string(), nullable=False),
+        pa.field("funder_id", pa.string(), nullable=False),
+        pa.field("funder_name", pa.string()),
+        pa.field("award_ids", pa.list_(pa.string())),
+    ]
+)
 
 _PMID_TAIL = re.compile(r"(\d+)$")
 _RAW_BOUNDARY = r"(?<![A-Za-z]){}(?![A-Za-z])"
@@ -175,6 +184,7 @@ class PartitionResult:
     authorships_path: Path | None = None
     institutions_path: Path | None = None
     work_raw_fields_path: Path | None = None
+    work_funders_path: Path | None = None
 
 
 def raw_page_paths(raw_dir: str | Path) -> list[Path]:
@@ -535,6 +545,7 @@ def build_partition(
     works_table = pa.Table.from_pylist(works, schema=WORKS_SCHEMA)
     institutions = institutions_table(authorships, works_table)
     raw_fields = _work_raw_fields_table(headers, (row["work_id"] for row in works), tombstones)
+    work_funders = _work_funders_table(headers, winner, tombstones)
 
     out = Path(out_dir)
     works_path = out / WORKS_FILE
@@ -542,6 +553,7 @@ def build_partition(
     authorships_path = out / AUTHORSHIPS_FILE
     institutions_path = out / INSTITUTIONS_FILE
     raw_fields_path = out / WORK_RAW_FIELDS_FILE
+    work_funders_path = out / WORK_FUNDERS_FILE
     _atomic_write_parquet(works_table, works_path)
     _atomic_write_parquet(
         pa.Table.from_pylist(region_rows, schema=WORK_REGIONS_SCHEMA), regions_path
@@ -549,6 +561,7 @@ def build_partition(
     _atomic_write_parquet(authorships, authorships_path)
     _atomic_write_parquet(institutions, institutions_path)
     _atomic_write_parquet(raw_fields, raw_fields_path)
+    _atomic_write_parquet(work_funders, work_funders_path)
     return PartitionResult(
         len(works),
         len(region_rows),
@@ -560,7 +573,63 @@ def build_partition(
         authorships_path=authorships_path,
         institutions_path=institutions_path,
         work_raw_fields_path=raw_fields_path,
+        work_funders_path=work_funders_path,
     )
+
+
+def _work_funders_table(
+    headers: Sequence[tuple[Mapping[str, Any], Path]],
+    winner: Mapping[str, int],
+    tombstones: Mapping[str, Mapping[str, Any]],
+) -> pa.Table:
+    """Funder acknowledgements from the same winning active record as each work."""
+    rows: list[dict[str, Any]] = []
+    for ordinal, (_, path) in enumerate(headers):
+        page_works: dict[str, Mapping[str, Any]] = {}
+        for work in _read_works(path, tombstones):
+            work_id = _short_id(work.get("id"))
+            if work_id is not None and winner.get(work_id) == ordinal:
+                page_works[work_id] = work
+        for work_id, work in page_works.items():
+            funders: dict[str, dict[str, Any]] = {}
+            for item in work.get("funders") or []:
+                if not isinstance(item, Mapping):
+                    continue
+                funder_id = _short_id(item.get("id"))
+                if funder_id:
+                    funders.setdefault(
+                        funder_id, {"name": _text(item.get("display_name")), "awards": []}
+                    )
+            for item in work.get("awards") or []:
+                if not isinstance(item, Mapping):
+                    continue
+                funder_id = _short_id(item.get("funder_id"))
+                if not funder_id:
+                    continue
+                funder = funders.setdefault(
+                    funder_id,
+                    {"name": _text(item.get("funder_display_name")), "awards": []},
+                )
+                if not funder["name"]:
+                    funder["name"] = _text(item.get("funder_display_name")) or _text(
+                        item.get("display_name")
+                    )
+                award_id = _text(item.get("funder_award_id"))
+                if award_id:
+                    bounded = award_id[:80]
+                    if bounded not in funder["awards"]:
+                        funder["awards"].append(bounded)
+            for funder_id, info in sorted(funders.items()):
+                rows.append(
+                    {
+                        "work_id": work_id,
+                        "funder_id": funder_id,
+                        "funder_name": info["name"],
+                        "award_ids": info["awards"][:10],
+                    }
+                )
+    rows.sort(key=lambda row: (row["work_id"], row["funder_id"]))
+    return pa.Table.from_pylist(rows, schema=WORK_FUNDERS_SCHEMA)
 
 
 def _authorship_table(
@@ -659,7 +728,15 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
     works_path, regions_path = out / WORKS_FILE, out / WORK_REGIONS_FILE
     authorships_path, institutions_path = out / AUTHORSHIPS_FILE, out / INSTITUTIONS_FILE
     raw_fields_path = out / WORK_RAW_FIELDS_FILE
-    for path in (works_path, regions_path, authorships_path, institutions_path, raw_fields_path):
+    work_funders_path = out / WORK_FUNDERS_FILE
+    for path in (
+        works_path,
+        regions_path,
+        authorships_path,
+        institutions_path,
+        raw_fields_path,
+        work_funders_path,
+    ):
         if not path.exists():
             return [f"missing {path}"]
     try:
@@ -668,6 +745,7 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         authorships = pq.read_table(authorships_path)
         institutions = pq.read_table(institutions_path)
         raw_fields = pq.read_table(raw_fields_path)
+        work_funders = pq.read_table(work_funders_path)
     except (OSError, pa.ArrowException) as error:
         return [f"cannot read partition output: {error}"]
     if not works.schema.equals(WORKS_SCHEMA, check_metadata=False):
@@ -683,6 +761,8 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         or raw_fields.schema.equals(_LEGACY_WORK_RAW_FIELDS_SCHEMA, check_metadata=False)
     ):
         problems.append("work_raw_fields.parquet schema differs from WORK_RAW_FIELDS_SCHEMA")
+    if not work_funders.schema.equals(WORK_FUNDERS_SCHEMA, check_metadata=False):
+        problems.append("work_funders.parquet schema differs from WORK_FUNDERS_SCHEMA")
     if problems:
         return problems
     work_ids = works.column("work_id").to_pylist()
@@ -697,6 +777,25 @@ def check_outputs(out_dir: str | Path = DEFAULT_OUT_DIR) -> list[str]:
         problems.append("work_raw_fields.work_id is not unique")
     if set(raw_work_ids) != set(work_ids):
         problems.append("work_raw_fields work IDs differ from works.work_id")
+    funder_keys = list(
+        zip(
+            work_funders.column("work_id").to_pylist(),
+            work_funders.column("funder_id").to_pylist(),
+            strict=True,
+        )
+    )
+    if len(set(funder_keys)) != len(funder_keys):
+        problems.append("work_funders has duplicate (work_id, funder_id) rows")
+    if set(work_funders.column("work_id").to_pylist()) - set(work_ids):
+        problems.append("work_funders rows point at unknown works")
+    if any(not work_id or not funder_id for work_id, funder_id in funder_keys):
+        problems.append("work_funders has empty work_id or funder_id values")
+    award_lists = work_funders.column("award_ids").to_pylist()
+    if any(
+        len(awards or []) > 10 or any(not award or len(award) > 80 for award in awards or [])
+        for awards in award_lists
+    ):
+        problems.append("work_funders award_ids exceed the 10-item/80-character bounds")
     statuses = set(works.column("screening_status").to_pylist())
     if statuses - {SCREENING_UNSCREENED}:
         problems.append(f"works with a screening label other than unscreened: {sorted(statuses)}")

@@ -272,6 +272,7 @@ def build_phase_plan(
             (
                 Path("data/processed/global"),
                 Path("data/processed/global/work_raw_fields.parquet"),
+                Path("data/processed/global/work_funders.parquet"),
             ),
         ),
         "countries": Phase(
@@ -362,6 +363,7 @@ def build_phase_plan(
                     (
                         Path("data/processed/global"),
                         Path("data/processed/global/work_raw_fields.parquet"),
+                        Path("data/processed/global/work_funders.parquet"),
                     ),
                 ),
                 "save_before": Phase(
