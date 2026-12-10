@@ -143,3 +143,4 @@
 .ev-table-root .ev-profile-authors { margin-top: 0.3rem; font-size: 0.88rem; color: var(--pv-ink-2); }
 .ev-table-root .ev-profile-authors a { color: var(--pv-coral-ink); }
 .ev-table-root .ev-profile-works .ev-links { flex-direction: row; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin-top: 0.3rem; }
+.ev-profile-works .ev-links a { display: inline-flex; align-items: center; min-height: 24px; min-width: 24px; }

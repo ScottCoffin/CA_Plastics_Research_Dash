@@ -158,7 +158,7 @@ def test_hrefs_use_the_route_each_page_reads() -> None:
     index = build()
     hrefs = {item[3] for item in index["items"]}
 
-    assert "california/expert.html#author=A2" in hrefs
+    assert "author#author=A2&scope=california" in hrefs
     assert "california/institution#inst=I9" in hrefs
     assert "california/authors#tag=air" in hrefs
     assert "california/authors#tag=matrix%3Aair" in hrefs
@@ -275,7 +275,7 @@ def test_client_uses_region_routing_and_implements_the_combobox_contract() -> No
     assert 'role: "listbox"' in script
     assert 'new URL(REGION + "/search?"' in script
     assert "authors#" in script
-    assert "function authorProfileHref(id)" in script
+    assert "authorProfileHref = atlas.authorProfileHref" in script
     assert 'credentials: "omit"' in script
     assert 'String(query || "").trim().length < 2' in script
     assert "setTimeout(function () { refresh(state); }, 180)" in script
@@ -298,7 +298,7 @@ def test_global_search_labels_and_region_menu_links() -> None:
     for name in ("ambassadors.md", "ambassador_moderation.md", "ambassador_terms.md", "quality.md"):
         page = (FW / "src" / name).read_text(encoding="utf-8")
         assert 'aria-label="Search regions and authors"' in page
-        assert 'placeholder="Search regions and authors"' in page
+        assert 'placeholder="Regions or authors"' in page
         assert 'href="./california/search?scope=global"' in page
 
 

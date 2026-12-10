@@ -59,52 +59,27 @@ def test_profile_generator_checks_crlf_token_and_css_copies(tmp_path: Path, monk
 def test_region_copy_reads_its_own_data_folder_only() -> None:
     page = BRP.render(BRP.SOURCE.read_text(encoding="utf-8"), "norway")
     assert "../data/california/" not in page
-    assert "../data/" not in page
-    assert 'import {regionDataUrl} from "../assets/region-data/atlas.js"' in page
-    assert 'fetch(regionDataUrl(path), { cache: "no-cache" })' in page
-    assert 'fetchJson("institutions.json")' in page
-    assert 'fetchJson("index.json")' in page
-    assert "fetchJson(`authors/${encodeURIComponent(raw)}.json`)" in page
-    assert 'url.searchParams.delete("regiondata")' not in page
-    remote = BRP.render(BRP.SOURCE.read_text(encoding="utf-8"), "norway", "r2")
-    assert "Data files for this region are served from data.plastiverse.live." in remote
-    assert "Data could not load" in remote
-    assert "S.badgesPromise = Promise.resolve(null);" in page
-    assert "../assets/pv-profile.css" in page
-    assert '@import url("./pv-tokens.css")' in BRP.render_profile_css(
-        BRP.TOKENS.read_text(encoding="utf-8")
-    )
-    assert 'href="../"' in page
-    assert "logo_282.webp" in page
+    assert 'content="noindex, nofollow"' in page
+    assert 'const pathParts = location.pathname.split("/").filter(Boolean);' in page
+    assert "location.replace(target.href);" in page
+    assert 'id="profile-fallback"' in page
 
 
-def test_region_copy_loads_abstracts_and_uses_global_product_name() -> None:
+def test_region_copy_is_a_small_validating_redirect_stub() -> None:
     source_bytes = BRP.SOURCE.read_bytes()
     page = BRP.render(source_bytes.decode("utf-8"), "norway")
     assert "Author profile · Plastiverse Live" in source_bytes.decode("utf-8")
-    assert "CA Plastics Research Atlas" not in source_bytes.decode("utf-8")
-    assert "Author profile · Plastiverse Live" in page
-    assert 'fetchJson("work_text/abstracts.json")' in page
-    assert "abstractsPromise = null" in page
-    assert "abstracts[work.work_id]" in page
-    assert "token !== S.loadToken" in page
-    assert "if (filled) renderList();" in page
-    assert "Loading abstract…" in page
-    assert "loadRegionAbstracts" not in source_bytes.decode("utf-8")
+    assert "^A\\d+$" in page
+    assert '"q", "from", "to", "topic", "sort"' in page
+    assert "expert_badges" not in page
 
 
-def test_r2_profiles_require_current_author_membership() -> None:
+def test_r2_region_profile_stub_uses_the_same_redirect_contract() -> None:
     source = BRP.SOURCE.read_text(encoding="utf-8")
     remote = BRP.render(source, "canada", "r2")
-    profile_loader = remote.split("async function loadAuthorProfile(id) {", 1)[1].split(
-        "async function route()", 1
-    )[0]
-    assert 'fetchJson("views/authors_search.json")' in remote
-    assert "loadAuthorProfile(raw)" in remote
-    assert profile_loader.index("if (!names.has(id)) return null;") < profile_loader.index(
-        "return fetchJson"
-    )
-    assert "loadAuthorProfile" not in BRP.render(source, "norway", "pages")
+    remote = BRP.render(source, "canada", "r2")
+    assert "location.replace(target.href);" in remote
+    assert "data.plastiverse.live" not in remote
 
 
 def test_a_changed_california_page_fails_loudly() -> None:

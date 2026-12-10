@@ -9,10 +9,12 @@
   var BASE = script && script.src ? new URL("../", script.src) : new URL("./", location.href);
   var REGION = "california";
   var REGION_ROW = null;
+  var authorProfileHref = null;
   var GLOBAL_AUTHOR_BASE = "https://data.plastiverse.live/gx3/";
   var globalAuthorBasePromise = null;
   var globalAuthorShards = new Map();
   var routing = import(new URL("assets/region-data/atlas.js", BASE).href).then(function (atlas) {
+    authorProfileHref = atlas.authorProfileHref;
     REGION = atlas.regionSlug(location.href);
     return import(new URL("assets/region-data/region_registry.js", BASE).href).then(function (registry) {
       REGION_ROW = (registry.ATLAS_REGIONS || []).find(function (row) { return row.slug === REGION; }) || null;
@@ -138,7 +140,7 @@
               (part.rows || []).forEach(function (row) {
                 var id = row[0];
                 if (!id || !row[1]) return;
-                items.push([1, row[1], String(row[2] || ""), REGION + "/expert.html#author=" + encodeURIComponent(id)]);
+                items.push([1, row[1], String(row[2] || ""), authorProfileHref(id, REGION)]);
               });
             });
             institutionParts.forEach(function (part) {
@@ -230,10 +232,6 @@
     return new URL(REGION + "/authors#" + new URLSearchParams({search: query}).toString(), BASE).href;
   }
 
-  function authorProfileHref(id) {
-    return new URL("author#author=" + encodeURIComponent(id), BASE).href;
-  }
-
   function globalAuthorBase() {
     if (!globalAuthorBasePromise) {
       globalAuthorBasePromise = import(new URL("components/global_author.js", BASE).href).then(
@@ -279,7 +277,7 @@
     if (String(query || "").trim().length < 2) return Promise.resolve([]);
     var prefixes = authorPrefixes(query);
     if (!prefixes.length) return Promise.resolve([]);
-    return globalAuthorBase().then(function (baseUrl) {
+    return routing.then(function () { return globalAuthorBase(); }).then(function (baseUrl) {
       return Promise.all(prefixes.map(function (prefix) { return fetchGlobalAuthorShard(prefix, baseUrl); }));
     }).then(function (shards) {
       var expertType = store.types.indexOf("expert");
@@ -292,7 +290,7 @@
         var works = Number(row[2]) || 0;
         var detail = works.toLocaleString() + (works === 1 ? " work" : " works");
         if (row[3]) detail += " \u00b7 " + row[3];
-        return prepare([expertType, row[1], detail, authorProfileHref(row[0])]);
+        return prepare([expertType, row[1], detail, authorProfileHref(row[0], REGION)]);
       });
     });
   }

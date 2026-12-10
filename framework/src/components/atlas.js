@@ -101,6 +101,17 @@ export function classicUrl(path = "") {
   return new URL(String(path).replace(/^\/+/, ""), siteRoot()).href;
 }
 
+// The interactive author profile is the single full-profile destination in Phase 1.
+export function authorProfileHref(id, scope = "", base = pageBase()) {
+  // Never throws: a bad ID links to the profile chooser and an unknown scope is dropped, so one odd row
+  // cannot break a whole list, network or search result.
+  const authorId = String(id ?? "").trim();
+  if (!/^A\d+$/.test(authorId)) return new URL("author", siteRoot(base)).href;
+  const params = new URLSearchParams({author: authorId});
+  if (scope && REGION_HOSTING.has(String(scope))) params.set("scope", String(scope));
+  return new URL(`author#${params}`, siteRoot(base)).href;
+}
+
 // Loads a California file (data/california/<path>) unless {url} names another data folder helper.
 export async function loadJson(path, {optional = false, url = regionDataUrl} = {}) {
   const response = await fetch(url(path), {cache: "no-cache"});

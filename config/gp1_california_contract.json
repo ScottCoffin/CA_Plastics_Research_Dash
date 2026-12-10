@@ -155,10 +155,10 @@
       "route": "/california/expert.html",
       "file": "california/expert.html",
       "selector": "main a[href]",
-      "recorded_count": 6,
-      "min_count": 4,
-      "recorded_main_chars": 365,
-      "min_main_chars": 182
+      "recorded_count": 1,
+      "min_count": 1,
+      "recorded_main_chars": 173,
+      "min_main_chars": 100
     }
   ],
   "seo_entity_pages": {},

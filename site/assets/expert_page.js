@@ -23,6 +23,12 @@
     const fromQuery = new URLSearchParams(String(search || "").replace(/^\?/, "")).get("author");
     return String(fromHash || fromQuery || "").trim();
   }
+
+  function authorProfileHref(id, scope) {
+    const params = new URLSearchParams({author: String(id || "")});
+    if (scope || "california") params.set("scope", scope || "california");
+    return `../author#${params}`;
+  }
   function isValidAuthorId(raw) {
     return /^[A-Za-z0-9]{1,40}$/.test(String(raw || ""));
   }
@@ -208,7 +214,7 @@
     const hasExperts = Boolean(expertNames) && typeof expertNames.has === "function";
     const parts = shown.map(({ id, name }) => {
       if (self && id === self) return `<strong>${escapeHtml(name)}</strong>`;
-      if (hasExperts && id && expertNames.has(id)) return `<a href="expert.html#author=${encodeURIComponent(id)}">${escapeHtml(name)}</a>`;
+      if (hasExperts && id && expertNames.has(id)) return `<a href="${escapeHtml(authorProfileHref(id))}">${escapeHtml(name)}</a>`;
       return escapeHtml(name);
     });
     if (total > shown.length) parts.push(`et al. (${total} authors)`);
@@ -561,6 +567,7 @@
     tagScale,
     bylineNames,
     coauthorEntries,
+    authorProfileHref,
     authorLineHtml,
     profileHtml,
     citationSeries,

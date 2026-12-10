@@ -2,7 +2,7 @@
 // data/<slug>/region.json (schema region-v1). The front end never branches on the region. The page
 // markup is static in framework/src/<slug>/index.md (header and root div); this module fills the
 // root. Pure helpers are exported for the Node runtime test (tests/test_region_page.py).
-import {escapeHtml, formatCount, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
+import {authorProfileHref, escapeHtml, formatCount, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
 import "./shared/topics.js";
 import {loadRegistry, SMALL_SCOPE_WORKS} from "./scope_shell.js";
 import {addedLine, countAddedByDay} from "./ev_table_model.js";
@@ -213,7 +213,7 @@ export function addedLineHtml(model, today = new Date()) {
 
 const METHODS_HREF = "../methods#region-assignment";
 // The global author profile (GX-4), the same page the California Authors list opens.
-const authorProfileUrl = (id) => new URL(`author#author=${encodeURIComponent(id)}`, siteRoot()).href;
+const authorProfileUrl = (id) => authorProfileHref(id, regionSlug());
 
 // "About this place's data": coverage, local partners and ambassadors, known gaps. Computed from
 // region.json only, so it never claims more than the export holds.

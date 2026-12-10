@@ -112,3 +112,29 @@ assert.equal(topicButton.pressed, "true");
 assert.equal(topicReceived, "microplastics");
 
 console.log("author profile runtime checks passed");
+
+// Header photo, bio and researcher links (lead, 2026-12-10): HTTPS only, escaped, both photo shapes.
+{
+  const header = renderHeader({name: "A", photo: {url: "https://upload.wikimedia.org/x.jpg", licence: "CC BY 4.0", credit: "<b>Jo</b>", source: "https://commons.wikimedia.org/x"}, bio: "<script>x</script>", links: [{label: "Lab", url: "https://lab.example.org"}, {label: "Bad", url: "http://insecure.example.org"}]});
+  assert.match(header, /<img src="https:\/\/upload\.wikimedia\.org\/x\.jpg"/);
+  assert.match(header, /Photo: &lt;b&gt;Jo&lt;\/b&gt;, CC BY 4\.0/);
+  assert.match(header, /&lt;script&gt;x&lt;\/script&gt;/);
+  assert.match(header, /href="https:\/\/lab\.example\.org\/"/);
+  assert.doesNotMatch(header, /insecure/);
+  assert.doesNotMatch(renderHeader({name: "B", photo: {thumb_url: "http://x.org/p.jpg"}}), /<img/);
+  assert.match(renderHeader({name: "C", photo: {thumb_url: "https://x.org/p.jpg", license: "CC0", license_url: "https://creativecommons.org/publicdomain/zero/1.0/"}}), /href="https:\/\/creativecommons\.org/);
+  console.log("author profile header checks passed");
+}
+
+// L5 polish (lead, 2026-12-10): years are not digit-grouped; the timeline lists the most recent affiliation first.
+{
+  const model = normaliseProfile({kind: "gx3"}, {author: {author_id: "A1", first_pub_year: 2011, last_pub_year: 2026, cited_by_count: 39167,
+    affiliation_history: [{id: "I1", name: "Alpha", years: [2011, 2013]}, {id: "I2", name: "Zeta", years: [2016, 2026]}]}, works: []});
+  const stats = renderStats(model);
+  assert.match(stats, />2011</);
+  assert.doesNotMatch(stats, /2,011/);
+  assert.match(stats, /39,167/);
+  assert.ok(renderInstitutionTimeline(model).indexOf("Zeta") < renderInstitutionTimeline(model).indexOf("Alpha"));
+  assert.doesNotMatch(renderHeader(model), /corpus corpus/);
+  console.log("author profile polish checks passed");
+}

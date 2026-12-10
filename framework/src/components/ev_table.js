@@ -3,7 +3,7 @@
 // Topic, matrix and work-type tags and journal names are buttons that set a page filter (onFilter); the page
 // owns the filter state and the URL hash, and passes back which filters are on (isFilterOn).
 import "./shared/topics.js";
-import {loadJson, pageUrl, regionSlug, siteRoot} from "./atlas.js";
+import {authorProfileHref, loadJson, regionSlug} from "./atlas.js";
 import {workTypeLabel} from "./shared/labels.js";
 import {
   DEFAULT_DIRS,
@@ -126,9 +126,7 @@ function citednessHtml(row) {
 // Author profile targets, the same ones the Authors page uses: the California Authors page opens the author's
 // drawer; every other region links to the global author profile.
 function authorHref(authorId) {
-  const id = encodeURIComponent(authorId);
-  if (regionSlug() === "california") return pageUrl(`authors#author=${id}`);
-  return new URL(`author#author=${id}`, siteRoot()).href;
+  return authorProfileHref(authorId, regionSlug());
 }
 
 // Resolves to the name -> author_id map from the region index. A name shared by two different authors is left

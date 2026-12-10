@@ -1,8 +1,10 @@
-// GX-4: fetch one public GX-3 author shard and render its profile with the shared expert drawer.
-import {drawerContentHtml, safeOrcidUrl} from "./experts_model.js";
-import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
+// GX-4: load the public GX-3 record, optional scoped detail, and render the shared profile.
+import {authorProfileHref, regionFileUrl, REGION_NAMES, REGION_SLUGS, siteRoot} from "./atlas.js";
+import {loadAuthorPhotos} from "./author_photos.js";
+import {mountWorksTable} from "./ev_table.js";
+import {profileRowsFromWorks} from "./ev_table_model.js";
+import {mountAuthorProfile} from "./shared/author_profile.js";
 import "./shared/topics.js";
-import "./shared/expert_page.js";
 
 export const GX3_BASE_URL = "https://data.plastiverse.live/gx3/";
 const SHARD_SCHEMA = "gx3-author-shard-v1";
@@ -74,85 +76,78 @@ export async function loadGlobalAuthor(authorId, options = {}) {
   }
 }
 
-const text = (value) => String(value ?? "").trim();
-const esc = (value) => window.AtlasExpert.escapeHtml(value);
-const count = new Intl.NumberFormat("en-US");
-const unnamedInstitution = "an institution without a name in OpenAlex";
+const recognisedHashKeys = new Set(["q", "from", "to", "topic", "sort"]);
 
-function institutionName(item) {
-  const name = text(typeof item === "string" ? item : item?.name);
-  return /^(?:https?:\/\/openalex\.org\/)?I\d+$/i.test(name) ? "" : name;
+export function parseAuthorRoute(hash = "", search = "") {
+  const hashParams = new URLSearchParams(String(hash).replace(/^#/, ""));
+  const query = new URLSearchParams(String(search).replace(/^\?/, ""));
+  const id = String(hashParams.get("author") || query.get("author") || query.get("id") || "").trim();
+  const rawScope = hashParams.get("scope") || query.get("scope") || "";
+  return {id: /^A\d+$/.test(id) ? id : "", scope: REGION_SLUGS.includes(rawScope) ? rawScope : "",
+    filters: Object.fromEntries([...hashParams].filter(([key]) => recognisedHashKeys.has(key)))};
 }
 
-function countryNames(codes) {
-  const regionNames = new Intl.DisplayNames(["en"], {type: "region"});
-  return [...new Set((Array.isArray(codes) ? codes : []).map(text).filter((code) => /^[A-Z]{2}$/.test(code) && code !== "ZZ").map((code) => regionNames.of(code)))].sort((a, b) => a.localeCompare(b));
+async function getJson(url, fetchImpl = globalThis.fetch) {
+  const response = await fetchImpl(url, {cache: "no-cache"});
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`Author data request failed (${response.status})`);
+  return response.json();
 }
 
-export function renderGlobalAuthor(record, authorId, openPhotos = {}) {
-  const author = {...record.author, author_id: record.author.author_id || authorId};
-  const works = record.works;
-  const affiliations = [...(author.affiliation_history || []), ...(author.primary_affiliations || [])];
-  const institutionsById = new Map();
-  const names = new Set();
-  for (const item of affiliations) {
-    const name = institutionName(item);
-    if (!name) continue;
-    if (item.id) institutionsById.set(item.id, {name});
-    else names.add(name);
+export async function loadAuthorProfile(id, scope = "", options = {}) {
+  const global = await loadGlobalAuthor(id, options);
+  // A scoped page still renders from its own region file when the global shard is unreachable.
+  if (global.status === "error" && !(scope && REGION_SLUGS.includes(scope))) return global;
+  if (global.status === "error") global.record = null;
+  let scoped = null;
+  let supplement = null;
+  if (scope && REGION_SLUGS.includes(scope)) {
+    try {
+      scoped = await getJson(regionFileUrl(scope, `authors/${encodeURIComponent(id)}.json`), options.fetchImpl);
+      if (scope === "california") supplement = await getJson(regionFileUrl(scope, "expert_badges.json"), options.fetchImpl);
+    } catch (error) { return {status: "error", error}; }
   }
-  for (const {name} of institutionsById.values()) names.add(name);
-  const institutionNames = [...names].sort((a, b) => a.localeCompare(b));
-  const institutionSummary = institutionNames.join(", ") || (affiliations.length || author.institution_ids?.length
-    ? "An institution without a name in OpenAlex" : "No institutions recorded.");
-  author.primary_affiliations = (author.primary_affiliations || []).map(institutionName).filter(Boolean);
-  const topics = [...new Set([...(author.top_topics || []), ...(author.domain_tags || [])]
-    .map(text).filter(Boolean).map(window.AtlasTopics.label))];
-  const countries = countryNames(author.countries);
-  const extra = author.profile || {};
-  const photo = author.photo || {};
-  const baseProfile = {
-    bio: extra.biography || "",
-    links: extra.links || [],
-    keywords: extra.keywords || [],
-    photo: photo.url ? {thumb_url: photo.url, license: photo.licence, credit: photo.credit, source_url: photo.source} : undefined,
-    datasets: author.datasets || [],
-    funders: author.funders || [],
-  };
-  const profile = withOpenPhoto(baseProfile, openPhotos[author.author_id]);
-  const detail = drawerContentHtml({
-    author, works, authorId: author.author_id, profile, expertsById: new Map(),
-    institutionsById, histogramSvg: window.AtlasExpert.citationHistogramSvg,
-    regionSlug: "global", regionName: "global plastics query", showDrawerActions: false, unnamedInstitution
-  });
-  const chips = topics.length ? `<ul class="ga-chips" aria-label="Research topics">${topics.map((topic) => `<li>${esc(topic)}</li>`).join("")}</ul>` : "<p>No topics recorded.</p>";
-  const orcidUrl = safeOrcidUrl(author.orcid);
-  return `<header class="atlas-page-head ga-head"><p class="atlas-page-head__eyebrow">Global author profile</p><h1>${esc(author.name || "Unnamed author")}</h1><p class="atlas-page-head__lead">${count.format(Number(author.work_count) || works.length)} works matching the plastics query · <a href="https://openalex.org/${encodeURIComponent(author.author_id)}" rel="noreferrer">OpenAlex profile</a>${orcidUrl ? ` · <a href="${esc(orcidUrl)}" rel="noreferrer">ORCID</a>` : ""}</p></header>
-  <section class="ga-summary" aria-label="Research profile"><div><h2>Topics</h2>${chips}</div><div><h2>Countries</h2><p>${countries.length ? countries.map(esc).join(", ") : "No countries recorded."}</p></div><div><h2>Institutions</h2><p>${esc(institutionSummary)}</p></div></section>
-  <section class="ga-detail" aria-label="Author works and career metrics">${detail}</section>`;
+  if (!global.record && !scoped) return global.status === "error" ? global : {status: "not-found"};
+  const primary = scoped || global.record;
+  const merged = global.record && scoped ? {
+    author: {...global.record.author, ...scoped.author},
+    works: [...(scoped.works || []), ...(global.record.works || [])]
+  } : primary;
+  return {status: "found", source: {kind: scoped ? scope === "california" ? "california" : "region" : "gx3", scope, scopeName: REGION_NAMES[scope] || "",
+    supplement: supplement ? {author: {ca_supplement: supplement}} : undefined}, raw: merged};
 }
 
 export function mountGlobalAuthor(root = document.querySelector("#global-author")) {
-  const id = new URLSearchParams(location.hash.slice(1)).get("author") || new URLSearchParams(location.search).get("author") || "";
+  const route = parseAuthorRoute(location.hash, location.search);
   const state = root.querySelector("#global-author-state");
-  if (!/^A\d+$/.test(id)) {
-    state.innerHTML = '<p class="ga-state">Choose an author from <a href="./explore">Explore</a>.</p>';
-    return;
-  }
-  const query = () => {
-    state.innerHTML = '<p class="ga-state" role="status">Loading author profile…</p>';
-    Promise.all([loadGlobalAuthor(id, {baseUrl: resolveGlobalAuthorBase(location.search)}), loadAuthorPhotos()]).then(([result, openPhotos]) => {
-      if (result.status === "found") {
-        state.innerHTML = renderGlobalAuthor(result.record, id, openPhotos);
-        state.querySelector("#abstracts-expand")?.addEventListener("click", () => state.querySelectorAll(".work-abstract").forEach((node) => { node.open = true; }));
-        state.querySelector("#abstracts-collapse")?.addEventListener("click", () => state.querySelectorAll(".work-abstract").forEach((node) => { node.open = false; }));
-      } else if (result.status === "not-found") {
-        state.innerHTML = '<div class="ga-state"><h1>Author not found</h1><p>This author is not in the published global profile set.</p><a class="atlas-btn atlas-btn--primary" href="./explore">Explore authors</a></div>';
-      } else {
-        state.innerHTML = `<div class="ga-state" role="alert"><h1>Author profile unavailable</h1><p>We could not load this profile. Check your connection and try again.</p><button class="atlas-btn atlas-btn--primary" type="button" id="global-author-retry">Retry</button></div>`;
-        state.querySelector("#global-author-retry").addEventListener("click", query);
-      }
-    });
+  const explore = new URL("explore", siteRoot()).href;
+  if (!route.id) { state.innerHTML = `<p class="author-profile__state">Choose an author from <a href="${explore}">Explore</a>.</p>`; return; }
+  const back = route.scope ? new URL(`${encodeURIComponent(route.scope)}/authors#author=${encodeURIComponent(route.id)}`, siteRoot()).href : explore;
+  const backLabel = route.scope ? `${REGION_NAMES[route.scope] || route.scope} authors` : "Explore";
+  const escapeText = (value) => String(value).replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  root.insertAdjacentHTML("afterbegin", `<p class="author-profile__back"><a href="${escapeText(back)}">← Back to ${escapeText(backLabel)}</a></p>`);
+  // Open-licence photos (author_photos.json) fill an empty photo slot only; a failure means no photo.
+  const load = async (id, scope) => {
+    const [result, photos] = await Promise.all([loadAuthorProfile(id, scope, {baseUrl: resolveGlobalAuthorBase(location.search)}), loadAuthorPhotos()]);
+    const entry = photos?.[id];
+    const author = result?.raw?.author;
+    if (author && entry?.thumb_url && !author.photo && !author.profile?.photo) {
+      author.photo = {thumb_url: entry.thumb_url, source_url: entry.source_url, credit: entry.credit, license: entry.license, license_url: entry.license_url};
+    }
+    return result;
   };
-  query();
+  const mountWorks = (container, works, model) => mountWorksTable(container, {
+    hint: "Filter and sort this author's published works.", profileMode: true, initialRows: profileRowsFromWorks(works),
+    topic: route.filters.topic || null,
+    authorHref: (authorId) => authorProfileHref(authorId, route.scope),
+    abstractLoader: async () => {
+      const abstracts = Object.fromEntries(works.filter((work) => work.abstract).map((work) => [work.work_id || work.id, work.abstract]));
+      if (route.scope && works.some((work) => !work.abstract)) {
+        const regionPayload = await getJson(regionFileUrl(route.scope, "work_text/abstracts.json"));
+        Object.assign(abstracts, regionPayload?.abstracts || {});
+      }
+      return {abstracts};
+    }
+  });
+  void mountAuthorProfile(state, {id: route.id, scope: route.scope, load, mountWorks});
 }

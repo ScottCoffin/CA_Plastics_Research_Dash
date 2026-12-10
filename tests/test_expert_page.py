@@ -171,20 +171,16 @@ def test_expert_page_has_no_external_hosts() -> None:
 
 def test_expert_page_loads_topics_and_helpers_in_order() -> None:
     html = PAGE.read_text(encoding="utf-8")
-    topics = html.index('<script src="../assets/topics.js"></script>')
-    helpers = html.index('<script src="../assets/expert_page.js"></script>')
-    app = html.index('<script id="expert-app">')
-    assert topics < helpers < app, "topics.js and expert_page.js must load before the page script"
+    assert '<meta name="robots" content="noindex, nofollow">' in html
+    assert 'const pathParts = location.pathname.split("/").filter(Boolean);' in html
+    assert "location.replace(target.href);" in html
     assert HELPERS.exists()
 
 
 def test_expert_page_navigation_and_disclaimer() -> None:
     html = PAGE.read_text(encoding="utf-8")
-    assert 'href="authors"' in html, "back link to the Authors list"
-    assert "authors#author=" in html, "Open in Authors list link"
-    assert 'Created by <a href="https://scottcoff.in"' in html
-    assert 'class="skip-link" href="#main-content"' in html
-    assert "hashchange" in html, "a new author in the hash re-renders the page"
+    assert 'id="profile-fallback" href="../author"' in html
+    assert '"q", "from", "to", "topic", "sort"' in html
 
 
 def test_expert_helpers_have_no_external_hosts() -> None:
@@ -415,27 +411,8 @@ def test_expert_page_badge_helpers_runtime(tmp_path: Path) -> None:
 
 def test_expert_page_badge_markup_and_sections() -> None:
     html = PAGE.read_text(encoding="utf-8")
-    assert 'fetchJson("../data/california/expert_badges.json")' in html, (
-        "badges are fetched once from the site data folder"
-    )
-    assert "loadBadges()" in html and "renderBadgeSections(badges, institutions, networks)" in html
-    headings = [
-        "overview-h",
-        "affil-h",
-        "funding-h",
-        "datasets-h",
-        "cit-h",
-        "pubs-h",
-        "coauth-inst-h",
-        "coauthor-h",
-    ]
-    positions = [html.index(f'id="{h}"') for h in headings]
-    assert positions == sorted(positions), "sections appear in document order"
-    for panel in ("funding-panel", "datasets-panel", "coauth-inst-panel"):
-        assert re.search(rf'id="{panel}"[^>]*\shidden>', html), f"{panel} starts hidden"
-    assert 'id="expert-badges"' in html and 'id="expertise-statement"' in html
-    assert "https://doi.org/" in html, "dataset links are built in the page, not the helpers"
-    assert "https://doi.org/" not in HELPERS.read_text(encoding="utf-8")
+    assert "expert_badges" not in html
+    assert "<main>" in html and "Opening author profile" in html
 
 
 # Consortium badges from data/research_networks.json: one per network that lists the author.
@@ -525,13 +502,8 @@ def test_network_badge_helper_is_exported_and_guards_links() -> None:
 
 def test_expert_page_loads_research_networks_once_and_shows_them_in_the_header() -> None:
     html = PAGE.read_text(encoding="utf-8")
-    assert (
-        'fetchJson("../data/california/research_networks.json")' in html and "json.networks" in html
-    ), "networks are fetched once from the site data folder; a failed fetch means no badge"
-    assert "S.networksPromise" in html and "loadNetworks()" in html
-    assert "renderExpert(detail, institutions, badges, networks)" in html
-    assert "networkBadgesHtml(networks, S.id)" in html
-    assert '$("expert-badges").hidden = !badgeMarkup;' in html
+    assert 'content="noindex, nofollow"' in html
+    assert "location.replace(target.href);" in html
 
 
 def _css_rule(css: str, selector: str) -> str:
@@ -541,18 +513,4 @@ def _css_rule(css: str, selector: str) -> str:
 
 
 def test_network_badge_css_tap_focus_and_wrap_rules() -> None:
-    css = PAGE.read_text(encoding="utf-8")
-    link = _css_rule(css, ".expert-badge a")
-    for declaration in (
-        "display: inline-flex",
-        "align-items: center",
-        "min-height: 1.5rem",
-        "color: inherit",
-        "text-decoration: none",
-        "overflow-wrap: anywhere",
-    ):
-        assert declaration in link, f"link rule needs {declaration}"
-    underline = _css_rule(css, ".expert-badge a:hover, .expert-badge a:focus-visible")
-    assert "text-decoration: underline" in underline, "underline on hover and keyboard focus"
-    assert "outline: 3px solid" in _css_rule(css, ".expert-badge a:focus-visible")
-    assert "max-width: 100%" in _css_rule(css, ".expert-badge-network")
+    assert "networkBadgesHtml" not in PAGE.read_text(encoding="utf-8")

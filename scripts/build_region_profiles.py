@@ -1,10 +1,8 @@
-"""Generate the region author-profile pages from the California page (GP-2, registry regions).
+"""Generate the noindex region author redirect stubs from the California source (GP-2).
 
-`site/california/expert.html` is the one source. Each region copy (`site/<slug>/expert.html`) is the
-California page with a fixed list of substitutions: the shared region data helper and
-the California-only badge and research-network fetches switched off. Every substitution must match
-the expected number of times, so a change to the California page that breaks a region copy fails
-loudly here instead of drifting.
+`site/california/expert.html` is the one source. Its redirect derives the scope from the generated
+route path, so each `site/<slug>/expert.html` copy stays identical and routes to `/author` with the
+region context intact. The script also maintains the existing standalone profile token assets.
 
 Usage:
     py -3.14 scripts/build_region_profiles.py [--check]
@@ -13,6 +11,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -30,180 +29,14 @@ REGIONS = tuple(region for region in atlas_regions(ROOT) if region.templated)
 COMPONENTS = ROOT / "framework" / "src" / "components"
 RUNTIME_DIR = ROOT / "site" / "assets" / "region-data"
 
-# (old, new, expected count).
-# Footer About, Glossary and How to cite stay relative: each region has its own pages.
-SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
-    (
-        'S.badgesPromise = fetchJson("../data/california/expert_badges.json").catch(() => null);',
-        "S.badgesPromise = Promise.resolve(null);",
-        1,
-    ),
-    (
-        'S.networksPromise = fetchJson("../data/california/research_networks.json")',
-        "S.networksPromise = Promise.resolve(null)",
-        1,
-    ),
-    (
-        "        networksPromise: null,\n        loadToken: 0",
-        "        networksPromise: null,\n"
-        "        abstractsPromise: null,\n"
-        "        abstractsLoading: false,\n"
-        "        loadToken: 0",
-        1,
-    ),
-    (
-        ": '<p class=\"no-abstract\">No abstract available</p>')",
-        ": (S.abstractsLoading ? '<p class=\"no-abstract\">Loading abstract…</p>'\n"
-        "              : '<p class=\"no-abstract\">No abstract available</p>'))",
-        1,
-    ),
-    (
-        '"Counted only over works in the Plastiverse Live California corpus."',
-        '"Counted only over works in this region\'s Plastiverse Live corpus."',
-        1,
-    ),
-    ("../data/california/", "", 5),
-    (
-        '<script id="expert-app">',
-        '<script type="module" id="expert-app">\n'
-        '      import {regionDataUrl} from "../assets/region-data/atlas.js";',
-        1,
-    ),
-    ("function fetchJson(url) {", "async function fetchJson(path) {", 1),
-    (
-        'return fetch(url, { cache: "no-cache" })',
-        'return fetch(regionDataUrl(path), { cache: "no-cache" })',
-        1,
-    ),
-    (
-        '        if (location.search) history.replaceState(null, "", '
-        "`${location.pathname}#author=${encodeURIComponent(raw)}`);",
-        "        const url = new URL(location.href);\n"
-        '        url.searchParams.delete("id");\n'
-        '        url.searchParams.delete("author");\n'
-        "        url.hash = `author=${encodeURIComponent(raw)}`;\n"
-        '        if (url.href !== location.href) history.replaceState(null, "", url);',
-        1,
-    ),
-    (
-        "fetchJson(`authors/${encodeURIComponent(raw)}.json`).catch(() => null)",
-        "fetchJson(`authors/${encodeURIComponent(raw)}.json`)\n"
-        '            .catch((error) => error.message === "HTTP 404" ? null : false)',
-        1,
-    ),
-    (
-        "        if (!detail) {",
-        "        if (detail === false) {\n"
-        '          showMessage("Data could not load", "Reload the page to try again.", "error");\n'
-        "          return;\n"
-        "        }\n"
-        "        if (!detail) {",
-        1,
-    ),
-    (
-        "      async function route() {",
-        "      async function loadRegionAbstracts(token) {\n"
-        "        if (!S.abstractsPromise) {\n"
-        '          S.abstractsPromise = fetchJson("work_text/abstracts.json")\n'
-        "            .then((payload) => {\n"
-        "              const abstracts = payload?.abstracts;\n"
-        '              return abstracts && typeof abstracts === "object" ? abstracts : {};\n'
-        "            })\n"
-        "            .catch((error) => { S.abstractsPromise = null; return null; });\n"
-        "        }\n"
-        "        const abstracts = await S.abstractsPromise;\n"
-        "        if (token !== S.loadToken) return;\n"
-        "        let filled = false;\n"
-        "        if (abstracts) {\n"
-        "          for (const work of S.works) {\n"
-        '            if (!work.abstract && typeof abstracts[work.work_id] === "string") {\n'
-        "              work.abstract = abstracts[work.work_id];\n"
-        "              filled = true;\n"
-        "            }\n"
-        "          }\n"
-        "        }\n"
-        "        S.abstractsLoading = false;\n"
-        "        if (filled) renderList();\n"
-        '        else document.querySelectorAll("#pub-list .no-abstract").forEach((node) => {\n'
-        '          node.textContent = "No abstract available";\n'
-        "        });\n"
-        "      }\n\n"
-        "      async function route() {",
-        1,
-    ),
-    (
-        "        renderExpert(detail, institutions, badges, networks);",
-        "        S.abstractsLoading = true;\n"
-        "        renderExpert(detail, institutions, badges, networks);\n"
-        "        void loadRegionAbstracts(token);",
-        1,
-    ),
-)
-
-
-R2_SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
-    (
-        "      // Expert id -> name from data/california/index.json "
-        "(about 2.5 MB). Fetched once; null when unavailable.",
-        "      // The compact author list identifies current profiles "
-        "even while R2 retains old files.",
-        1,
-    ),
-    (
-        'S.expertNamesPromise = fetchJson("index.json")\n'
-        "            .then((json) => {\n"
-        "              S.expertNames = new Map((json.authors || [])"
-        ".map((a) => [a.author_id, a.name]));\n"
-        "              return S.expertNames;\n"
-        "            })\n"
-        "            .catch(() => null);",
-        'S.expertNamesPromise = fetchJson("views/authors_search.json")\n'
-        "            .then((rows) => {\n"
-        "              S.expertNames = new Map(rows.map(([id, name]) => [id, name]));\n"
-        "              return S.expertNames;\n"
-        "            })\n"
-        "            .catch(() => { S.expertNamesPromise = null; return null; });",
-        1,
-    ),
-    (
-        "      async function route() {",
-        "      async function loadAuthorProfile(id) {\n"
-        "        const names = await loadExpertNames();\n"
-        "        if (!names) return false;\n"
-        "        if (!names.has(id)) return null;\n"
-        "        return fetchJson(`authors/${encodeURIComponent(id)}.json`)\n"
-        '          .catch((error) => error.message === "HTTP 404" ? null : false);\n'
-        "      }\n\n"
-        "      async function route() {",
-        1,
-    ),
-    (
-        "fetchJson(`authors/${encodeURIComponent(raw)}.json`)\n"
-        '            .catch((error) => error.message === "HTTP 404" ? null : false)',
-        "loadAuthorProfile(raw)",
-        1,
-    ),
-)
-
 
 def render(source: str, slug: str, tier: HostingTier = "pages") -> str:
-    """Return the region page for slug; raises ValueError when a substitution does not match."""
-    text = source
-    substitutions = SUBSTITUTIONS + (R2_SUBSTITUTIONS if tier == "r2" else ())
-    for old, new, expected in substitutions:
-        found = text.count(old)
-        if found != expected:
-            raise ValueError(f"{SOURCE.name}: expected {expected} x {old!r}, found {found}")
-        text = text.replace(old, new)
-    host = "data.plastiverse.live" if tier == "r2" else "this site"
-    marker = '<p class="footer-copy">Author records come from'
-    if text.count(marker) != 1:
-        raise ValueError(f"{SOURCE.name}: missing unique profile source line for {slug}")
-    line = (
-        f'<p class="footer-copy"><small>Data files for this region are served from {host}.'
-        "</small></p>"
-    )
-    return text.replace(marker, line + "\n            " + marker)
+    """Return the scope-independent redirect shell shared by each generated region route."""
+    if not re.search(r"pathParts = location\.pathname\.split", source):
+        raise ValueError(f"{SOURCE.name}: missing redirect route parser")
+    if not re.fullmatch(r"[a-z0-9-]+", slug):
+        raise ValueError(f"invalid region slug: {slug}")
+    return source
 
 
 def render_token_css(tokens: str) -> str:

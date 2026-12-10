@@ -129,9 +129,18 @@ def _expert_items(
         if isinstance(affiliations, str):
             affiliations = [affiliations]
         detail = _text(affiliations[0]) if affiliations else ""
-        href = f"{region_prefix}expert.html#{urlencode({'author': author_id})}"
+        scope = region_prefix.strip("/").split("/")[0] if region_prefix else ""
+        href = author_profile_href(author_id, scope)
         rows.append((name, detail, href))
     return rows
+
+
+def author_profile_href(author_id: str, scope: str = "") -> str:
+    """Canonical interactive profile URL used by generated search rows."""
+    params = {"author": author_id}
+    if scope:
+        params["scope"] = scope
+    return f"author#{urlencode(params)}"
 
 
 def _institution_items(

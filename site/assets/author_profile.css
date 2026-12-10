@@ -111,7 +111,8 @@
 
 .author-profile__topic {
   appearance: none;
-  background: linear-gradient(to right, var(--pv-slate-2) calc(var(--topic-share) * 100%), var(--pv-paper) calc(var(--topic-share) * 100%));
+  /* Abundance bar is a 4 px strip along the bottom edge, below the text, never behind it (owner rule). */
+  background: linear-gradient(to right, var(--pv-slate-2) calc(var(--topic-share) * 100%), transparent calc(var(--topic-share) * 100%)) left bottom / 100% 4px no-repeat, var(--pv-paper);
   border: 1px solid var(--pv-line);
   color: var(--pv-ink);
   cursor: pointer;
@@ -121,7 +122,7 @@
   justify-content: center;
   min-height: 44px;
   overflow-wrap: anywhere;
-  padding: 8px 12px;
+  padding: 8px 12px 12px;
   text-align: left;
   width: 100%;
 }
@@ -275,4 +276,16 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+/* Photo, biography and researcher links in the header (owner-approved or open-licence photos only). */
+.author-profile__header--photo { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; align-items: start; }
+.author-profile__photo { margin: 0; }
+.author-profile__photo img { display: block; width: 120px; height: 120px; object-fit: cover; border: 1px solid var(--pv-line); }
+.author-profile__photo figcaption { margin-top: 6px; font-size: 11px; line-height: 1.35; color: var(--pv-ink-2); }
+.author-profile__bio { margin: 12px 0 0; max-width: 70ch; color: var(--pv-ink-2); }
+.author-profile__web { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; padding: 0; list-style: none; }
+.author-profile__web a { display: inline-flex; align-items: center; min-height: 24px; }
+@media (max-width: 40rem) {
+  .author-profile__header--photo { grid-template-columns: 1fr; }
 }

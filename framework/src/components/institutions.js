@@ -3,7 +3,7 @@
 // comparators and hash state). Markup lives in src/institutions.md; the tiers helpers in inst_tiers.js;
 // shared map code in svg_map.js. Nothing touches the DOM until mountInstitutions() runs.
 import "./shared/topics.js";
-import {loadJson, regionFileUrl, escapeHtml, regionName, regionSlug, DEFAULT_REGION_SLUG} from "./atlas.js";
+import {authorProfileHref, loadJson, regionFileUrl, escapeHtml, regionName, regionSlug, DEFAULT_REGION_SLUG} from "./atlas.js";
 import {monitoringView} from "./monitoring_view.js";
 import {monitoringMap, attachMapInteractions, ensureCaBasemap, caBasemapFeatures, caBasemapState} from "./svg_map.js";
 import {instTiers} from "./inst_tiers.js";
@@ -224,7 +224,7 @@ function topExpertsHtml(institution) {
   const experts = institution.top_experts || [];
   if (!experts.length) return "";
   const items = experts.map((expert) => {
-    const name = expert.in_atlas_index ? `<a class="expert-name" href="${escapeHtml(appUrl(`authors#author=${encodeURIComponent(expert.author_id)}`))}">${escapeHtml(expert.name || expert.author_id)}</a>` : `<span class="expert-name">${escapeHtml(expert.name || expert.author_id)}</span>`;
+    const name = expert.in_atlas_index ? `<a class="expert-name" href="${escapeHtml(authorProfileHref(expert.author_id, regionSlug()))}">${escapeHtml(expert.name || expert.author_id)}</a>` : `<span class="expert-name">${escapeHtml(expert.name || expert.author_id)}</span>`;
     return `<li>${name}<span class="detail-meta">${expert.works} ${expert.works === 1 ? "work" : "works"}</span>${expert.topic ? topics().chip(expert.topic) : ""}</li>`;
   }).join("");
   return `<div class="top-experts"><h3>Top authors</h3><ul>${items}</ul><a href="${escapeHtml(institutionPageUrl(institution.inst_id, "experts"))}">All authors at this institution</a></div>`;

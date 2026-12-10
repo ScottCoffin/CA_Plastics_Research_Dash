@@ -25,8 +25,16 @@ const safeHttps = (value) => {
     return "";
   }
 };
-const labelFor = (tag) => text(tag).replace(/^(?:topic:|domain:)/i, "").replace(/[_-]+/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
+// Topic chips use the shared taxonomy labels (site/assets/topics.js, window.AtlasTopics) when that script is
+// loaded, so "matrix:marine" reads "Marine" as on every other page; the plain fallback keeps Node tests pure.
+const labelFor = (tag) => {
+  const shared = globalThis.AtlasTopics?.label;
+  if (typeof shared === "function") return text(shared(text(tag)));
+  return text(tag).replace(/^(?:topic:|domain:|matrix:)/i, "").replace(/[_-]+/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
+};
 const formatCount = (value) => Number(value).toLocaleString("en-US");
+// Years are never digit-grouped ("2011", not "2,011").
+const formatStat = (label, value) => (/publication$/i.test(label) ? String(value) : formatCount(value));
 const countNoun = (n, singular, plural = `${singular}s`) => `${formatCount(n)} ${n === 1 ? singular : plural}`;
 
 function topicRows(works) {
@@ -59,7 +67,8 @@ function normaliseInstitutions(author) {
   };
   [...list(author.affiliation_history), ...list(author.institution_history), ...list(author.primary_affiliations)].forEach(add);
   return [...rows.values()].map(({id, name, years}) => ({id, name, years: [...years].sort((a, b) => a - b)}))
-    .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+    // Timeline order: most recent affiliation first, then earliest start, then name.
+    .sort((a, b) => (b.years.at(-1) ?? -Infinity) - (a.years.at(-1) ?? -Infinity) || (a.years[0] ?? Infinity) - (b.years[0] ?? Infinity) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
 }
 
 function normaliseFunders(author, profile) {
@@ -137,7 +146,7 @@ export function normaliseProfile(source, raw) {
     id,
     name: text(author.name || author.display_name) || "Unnamed author",
     scope: text(descriptor.scope),
-    provenance: kind === "california" ? "California research corpus" : kind === "region" ? `${text(descriptor.scope) || "Regional"} research corpus` : kind === "gx3" ? "Global plastics query" : "Published author snapshot",
+    provenance: kind === "california" ? "California research corpus" : kind === "region" ? `${text(descriptor.scopeName) || "regional"} research corpus` : kind === "gx3" ? "global plastics corpus" : "published corpus",
     sourceKind: kind,
     profileUrl: openAlexUrl,
     orcidUrl: orcid,
@@ -166,11 +175,25 @@ const section = (title, body, className) => `<section class="author-profile__sec
 export function renderHeader(model) {
   const name = escapeHtml(model?.name || "Unnamed author");
   const corpus = model?.stats?.corpusWorks;
-  const corpusLine = corpus === null || corpus === undefined ? "Work count unavailable" : `${countNoun(corpus, "work")} in the ${escapeHtml(model.provenance || "published")} corpus`;
+  const corpusLine = corpus === null || corpus === undefined ? "Work count unavailable" : `${countNoun(corpus, "work")} in the ${escapeHtml(model.provenance || "published corpus")}`;
   const links = [];
   if (safeHttps(model?.profileUrl)) links.push(`<a href="${escapeHtml(safeHttps(model.profileUrl))}" rel="noreferrer">OpenAlex profile</a>`);
   if (safeHttps(model?.orcidUrl)) links.push(`<a href="${escapeHtml(safeHttps(model.orcidUrl))}" rel="noreferrer">ORCID profile</a>`);
-  return `<header class="author-profile__header"><h1>${name}</h1><p class="author-profile__lede">${corpusLine}</p>${links.length ? `<p class="author-profile__links">${links.join(' <span aria-hidden="true">·</span> ')}</p>` : ""}</header>`;
+  const photo = normalisePhoto(model?.photo);
+  const figure = photo ? `<figure class="author-profile__photo"><img src="${escapeHtml(photo.url)}" alt="" width="120" height="120" loading="lazy" decoding="async"><figcaption>${photo.credit ? `Photo: ${escapeHtml(photo.credit)}` : "Photo"}${photo.license ? `, ${photo.licenseUrl ? `<a href="${escapeHtml(photo.licenseUrl)}" rel="noreferrer">${escapeHtml(photo.license)}</a>` : escapeHtml(photo.license)}` : ""}${photo.sourceUrl ? ` (<a href="${escapeHtml(photo.sourceUrl)}" rel="noreferrer">source</a>)` : ""}</figcaption></figure>` : "";
+  const bio = model?.bio ? `<p class="author-profile__bio">${escapeHtml(model.bio)}</p>` : "";
+  const researcherLinks = list(model?.links).filter((link) => safeHttps(link?.url)).slice(0, 8);
+  const linkList = researcherLinks.length ? `<ul class="author-profile__web" aria-label="Researcher links">${researcherLinks.map((link) => `<li><a href="${escapeHtml(safeHttps(link.url))}" rel="noreferrer">${escapeHtml(link.label || new URL(link.url).hostname)}</a></li>`).join("")}</ul>` : "";
+  return `<header class="author-profile__header${figure ? " author-profile__header--photo" : ""}">${figure}<div class="author-profile__intro"><h1>${name}</h1><p class="author-profile__lede">${corpusLine}</p>${links.length ? `<p class="author-profile__links">${links.join(' <span aria-hidden="true">·</span> ')}</p>` : ""}${bio}${linkList}</div></header>`;
+}
+
+// Photo shapes differ by source (GX-3: url/licence/source; California: thumb_url/license/source_url). HTTPS only.
+function normalisePhoto(photo) {
+  if (!photo || typeof photo !== "object") return null;
+  const url = safeHttps(photo.thumb_url || photo.url);
+  if (!url) return null;
+  return {url, credit: text(photo.credit), license: text(photo.license || photo.licence),
+    licenseUrl: safeHttps(photo.license_url || photo.licence_url), sourceUrl: safeHttps(photo.source_url || photo.source)};
 }
 
 export function renderStats(model) {
@@ -182,7 +205,7 @@ export function renderStats(model) {
     ["First publication", stats.firstYear],
     ["Most recent publication", stats.lastYear],
   ].filter(([, value]) => value !== null && value !== undefined);
-  return section("Career statistics", items.length ? `<dl class="author-profile__stats">${items.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(formatCount(value))}</dd></div>`).join("")}</dl>` : '<p class="author-profile__empty">Career statistics are not available in this snapshot.</p>', "author-profile__stats-section");
+  return section("Career statistics", items.length ? `<dl class="author-profile__stats">${items.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(formatStat(label, value))}</dd></div>`).join("")}</dl>` : '<p class="author-profile__empty">Career statistics are not available in this snapshot.</p>', "author-profile__stats-section");
 }
 
 export function renderTopics(model) {

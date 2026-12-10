@@ -2,7 +2,7 @@
 // DOM only: every calculation lives in institution_model.js. The publications list is the shared
 // works table (ev_table.js), limited to this institution's works and to the chosen topic.
 import "./shared/topics.js";
-import {loadJson, escapeHtml, classicUrl, regionName, REGION_NAMES} from "./atlas.js";
+import {authorProfileHref, loadJson, escapeHtml, classicUrl, regionName, REGION_NAMES, regionSlug} from "./atlas.js";
 import {mountWorksTable} from "./ev_table.js";
 import {normaliseRows, safeHttpUrl} from "./ev_table_model.js";
 import {institutionTypeLabel} from "./shared/labels.js";
@@ -244,7 +244,7 @@ function leadsHtml() {
   const api = topics();
   const body = shown.map((row) => {
     const name = row.inAtlas
-      ? `<a href="${escapeHtml(appUrl(`authors#author=${encodeURIComponent(row.author_id)}`))}">${escapeHtml(row.name)}</a>`
+      ? `<a href="${escapeHtml(authorProfileHref(row.author_id, regionSlug()))}">${escapeHtml(row.name)}</a>`
       : escapeHtml(row.name);
     const years = row.firstYear === null || row.lastYear === null ? "—" : `${row.firstYear}–${row.lastYear}`;
     const chips = row.topTopics.map((entry) => api.chip(entry.tag, entry.count)).join(" ");
@@ -344,7 +344,7 @@ function hostedNetworkHtml(network) {
     : "";
   const people = network.atlas_contributors.length
     ? linkListHtml("Contributors with Atlas author profiles", network.atlas_contributors.map((person) =>
-      `<li><a href="${escapeHtml(appUrl(`authors#author=${encodeURIComponent(person.author_id)}`))}">${escapeHtml(person.name)}</a></li>`))
+      `<li><a href="${escapeHtml(authorProfileHref(person.author_id, regionSlug()))}">${escapeHtml(person.name)}</a></li>`))
     : "";
   const summary = contributorSummary(network);
   const related = network.related_links.length
