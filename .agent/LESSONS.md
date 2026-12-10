@@ -1,5 +1,9 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-10 — `git diff -I generated_at` hides real changes in one-line JSON
+
+REGION-CAREER batch 6: `git diff --name-only -I '"generated_at"'` treated `site/data/thailand/index.json` as timestamp-only because the whole minified file is one line containing `generated_at`, so its new career years were reverted (the batch verifier caught it). Detect timestamp-only files by parsing JSON and comparing with `generated_at` removed (`scratch/ts_only.py`), never with a line-based ignore.
+
 ## 2026-12-09 — "Sol" dispatches without -m ran Luna
 
 `~/.codex/config.toml` sets `model = "gpt-6-luna"`, but CLAUDE.md and the routing memory called Sol the config default. Every Sol contract or review dispatched without `-m` since then ran on Luna (for example the FUND-GLOBAL slice 4 contract; its log header says `model: gpt-6-luna`). Gemini second reviews covered the outward-facing ones. Name the model: `codex exec -m gpt-6-sol ...` (probe passed 2026-12-09), and check the `model:` line at the top of the log after every dispatch.

@@ -109,3 +109,17 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
 - Live, after Pages run 48402430726 for 0ba6fed46 (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
   390 px): all five regions show the expected early-career counts, with no "not loaded" panel, no errors and no
   horizontal overflow. CI 48402430948 passed.
+
+## Batch 6 (2026-12-10)
+
+- Fetch: 4,156 credits for Mexico, Pakistan, Thailand, Iran, Türkiye and Poland, starting just after the 00:00 UTC
+  reset (10,000 available; 5,844 left for CI). One OpenAlex 504 gateway timeout stopped the first run with 69
+  profiles still due; the rerun finished them (69 credits). Pakistan keeps 1 profile with no first year.
+- Rebuild: `build_region_batch.py --jobs 3`, exit 0. 4,393 profiles, 4,392 with a first year, 1,443 early-career
+  (Mexico 196 of 621, Pakistan 256 of 635, Thailand 294 of 786, Iran 223 of 705, Türkiye 219 of 745, Poland 255
+  of 901). Thailand is Pages-tier (its author files are in the commit); the other five are R2-only.
+- Timestamp-only files were first found with `git diff -I '"generated_at"'`, which wrongly reverted Thailand's
+  one-line `index.json`; the batch verifier caught the mismatch, Thailand was rebuilt, and timestamp-only files
+  are now found by comparing parsed JSON without `generated_at` (LESSONS 2026-12-10).
+- R2: a plan of 3,726 PUTs (Mexico, Pakistan, Iran, Türkiye, Poland) was applied as 3,726 PUTs, and the replay plan
+  shows 0. 189 of 208 regions now have complete career caches.
