@@ -37,3 +37,14 @@ assert.equal(california.source.kind, "california");
 assert.ok(calls[1].endsWith("/authors/A5001483262.json"));
 assert.ok(calls[2].endsWith("/expert_badges.json"));
 console.log("framework global author runtime: OK");
+
+// Empty scoped fields never hide GX-3 values (lead, 2026-12-10).
+{
+  const {mergeAuthor} = await import("../framework/src/components/global_author.js");
+  const merged = mergeAuthor({h_index: 30, citations_by_year: [{year: 2020, all: 5}], name: "G"}, {h_index: null, citations_by_year: [], name: "R", current_in_ca: false});
+  assert.equal(merged.h_index, 30);
+  assert.equal(merged.citations_by_year.length, 1);
+  assert.equal(merged.name, "R");
+  assert.equal(merged.current_in_ca, false);
+  console.log("framework global author merge checks passed");
+}

@@ -94,6 +94,17 @@ async function getJson(url, fetchImpl = globalThis.fetch) {
   return response.json();
 }
 
+// Scoped (region) author fields win, except empty ones: a region file's `citations_by_year: []` or
+// `h_index: null` must not hide the GX-3 values (live 2026-12-10: US profiles lost their histogram).
+export function mergeAuthor(base = {}, over = {}) {
+  const out = {...base};
+  for (const [key, value] of Object.entries(over || {})) {
+    const empty = value === null || value === undefined || value === "" || (Array.isArray(value) && value.length === 0);
+    if (!empty || !(key in out)) out[key] = value;
+  }
+  return out;
+}
+
 export async function loadAuthorProfile(id, scope = "", options = {}) {
   const global = await loadGlobalAuthor(id, options);
   // A scoped page still renders from its own region file when the global shard is unreachable.
@@ -110,7 +121,7 @@ export async function loadAuthorProfile(id, scope = "", options = {}) {
   if (!global.record && !scoped) return global.status === "error" ? global : {status: "not-found"};
   const primary = scoped || global.record;
   const merged = global.record && scoped ? {
-    author: {...global.record.author, ...scoped.author},
+    author: mergeAuthor(global.record.author, scoped.author),
     works: [...(scoped.works || []), ...(global.record.works || [])]
   } : primary;
   return {status: "found", source: {kind: scoped ? scope === "california" ? "california" : "region" : "gx3", scope, scopeName: REGION_NAMES[scope] || "",
