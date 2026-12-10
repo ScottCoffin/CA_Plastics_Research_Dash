@@ -1,5 +1,5 @@
 // GX-4: fetch one public GX-3 author shard and render its profile with the shared expert drawer.
-import {drawerContentHtml} from "./experts_model.js";
+import {drawerContentHtml, safeOrcidUrl} from "./experts_model.js";
 import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
 import "./shared/topics.js";
 import "./shared/expert_page.js";
@@ -126,7 +126,8 @@ export function renderGlobalAuthor(record, authorId, openPhotos = {}) {
     regionSlug: "global", regionName: "global plastics query", showDrawerActions: false, unnamedInstitution
   });
   const chips = topics.length ? `<ul class="ga-chips" aria-label="Research topics">${topics.map((topic) => `<li>${esc(topic)}</li>`).join("")}</ul>` : "<p>No topics recorded.</p>";
-  return `<header class="atlas-page-head ga-head"><p class="atlas-page-head__eyebrow">Global author profile</p><h1>${esc(author.name || "Unnamed author")}</h1><p class="atlas-page-head__lead">${count.format(Number(author.work_count) || works.length)} works matching the plastics query · <a href="https://openalex.org/${encodeURIComponent(author.author_id)}" rel="noreferrer">OpenAlex profile</a>${author.orcid ? ` · <a href="${esc(author.orcid)}" rel="noreferrer">ORCID</a>` : ""}</p></header>
+  const orcidUrl = safeOrcidUrl(author.orcid);
+  return `<header class="atlas-page-head ga-head"><p class="atlas-page-head__eyebrow">Global author profile</p><h1>${esc(author.name || "Unnamed author")}</h1><p class="atlas-page-head__lead">${count.format(Number(author.work_count) || works.length)} works matching the plastics query · <a href="https://openalex.org/${encodeURIComponent(author.author_id)}" rel="noreferrer">OpenAlex profile</a>${orcidUrl ? ` · <a href="${esc(orcidUrl)}" rel="noreferrer">ORCID</a>` : ""}</p></header>
   <section class="ga-summary" aria-label="Research profile"><div><h2>Topics</h2>${chips}</div><div><h2>Countries</h2><p>${countries.length ? countries.map(esc).join(", ") : "No countries recorded."}</p></div><div><h2>Institutions</h2><p>${esc(institutionSummary)}</p></div></section>
   <section class="ga-detail" aria-label="Author works and career metrics">${detail}</section>`;
 }

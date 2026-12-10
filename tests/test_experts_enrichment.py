@@ -9,7 +9,25 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from atlas.ingest.orcid import parse_biography, parse_researcher_urls
+
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_california_shared_orcid_parser_scrubs_contacts_and_drops_http():
+    person = {
+        "biography": {"content": "Email jane [at] example [dot] org"},
+        "researcher-urls": {
+            "researcher-url": [
+                {"url-name": "Old", "url": {"value": "http://example.org"}},
+                {"url-name": "Lab jane@example.org", "url": {"value": "https://example.org"}},
+            ]
+        },
+    }
+    assert parse_biography(person) == "Email [email removed]"
+    assert parse_researcher_urls(person) == [
+        {"name": "Lab [email removed]", "url": "https://example.org"}
+    ]
 
 
 def _script(name: str):

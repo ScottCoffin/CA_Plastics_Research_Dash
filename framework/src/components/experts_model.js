@@ -454,7 +454,8 @@ export function expertRowHtml(author, index, rowHeight, sortKey, {isCalifornia =
   const affiliation = primary || (isCalifornia ? caFallback : "");
   const meta = [affiliation, years, `${author.recentCount} in recent 5 years`, isCalifornia ? author.basis : ""].filter(Boolean).join(" · ");
   const badge = isCalifornia ? currentAffiliationHtml(author) : "";
-  const orcid = author.orcid ? ` · <a href="${escapeHtml(author.orcid)}" target="_blank" rel="noreferrer">ORCID</a>` : "";
+  const orcidUrl = safeOrcidUrl(author.orcid);
+  const orcid = orcidUrl ? ` · <a href="${escapeHtml(orcidUrl)}" target="_blank" rel="noreferrer">ORCID</a>` : "";
   return `<div class="virtual-row" role="listitem" style="transform:translateY(${index * rowHeight}px);height:${rowHeight}px"><div class="card expert-card"><div class="card-header"><h3><button class="expert-link" type="button" data-author-id="${escapeHtml(author.author_id)}">${escapeHtml(author.name || "Unnamed author")}</button></h3><span class="expert-card-actions"><a class="expert-page-link" href="${escapeHtml(expertPageUrl(author.author_id))}" title="Open the full profile page">Full profile</a><span class="chip">${escapeHtml(author.ca_works_count ?? author.work_count ?? 0)} tagged works</span></span></div>${expertTopicsHtml(author)}<p class="expert-metrics">${expertMetricsHtml(author, sortKey)}${orcid}</p><p class="card-meta expert-affil" title="${escapeHtml(meta)}">${badge ? `${badge} · ` : ""}${escapeHtml(meta)}</p></div></div>`;
 }
 
@@ -464,14 +465,19 @@ export function profileCorrectionUrl(name, authorId) {
   return `mailto:${CORRECTION_EMAIL}?subject=${encodeURIComponent(subject)}`;
 }
 
-// Returns only http(s) URLs (escaped by the caller), or "" for anything else.
+// Returns only HTTPS URLs (escaped by the caller), or "" for anything else.
 export function safeHttpUrl(value) {
   try {
     const url = new URL(String(value ?? "").trim());
-    return ["http:", "https:"].includes(url.protocol) ? url.href : "";
+    return url.protocol === "https:" ? url.href : "";
   } catch {
     return "";
   }
+}
+
+export function safeOrcidUrl(value) {
+  const match = /^(?:https:\/\/orcid\.org\/)?(\d{4}-\d{4}-\d{4}-\d{3}[\dX])$/.exec(String(value ?? "").trim());
+  return match ? `https://orcid.org/${match[1]}` : "";
 }
 
 // Expert drawer profile from data/california/authors/<id>.json: owner-approved photo, ORCID bio, keywords and links.
@@ -621,10 +627,11 @@ export function workDatasetsHtml(work) {
   if (!datasets.length) return "";
   const labels = { "DataCite-relation": "DataCite relation", "DAS-match": "Data availability statement" };
   const items = datasets.map((dataset) => {
-    const doi = escapeHtml(dataset.doi);
+    const doi = String(dataset.doi ?? "").trim();
+    const doiHref = /^10\.\d{4,9}\/[^\s<>"']+$/.test(doi) ? safeHttpUrl(`https://doi.org/${doi}`) : "";
     const relation = dataset.relation ? ` · relation: ${escapeHtml(dataset.relation)}` : "";
     const evidence = labels[dataset.evidence_type] || "Unrecognized evidence";
-    return `<li><a href="https://doi.org/${doi}" target="_blank" rel="noreferrer">${doi}</a> <span class="chip">Evidence: ${escapeHtml(evidence)}</span>${relation}</li>`;
+    return `<li>${doiHref ? `<a href="${escapeHtml(doiHref)}" target="_blank" rel="noreferrer">${escapeHtml(doi)}</a>` : escapeHtml(doi)} <span class="chip">Evidence: ${escapeHtml(evidence)}</span>${relation}</li>`;
   }).join("");
   return `<div class="work-datasets"><p><strong>Datasets</strong></p><ul>${items}</ul></div>`;
 }
@@ -647,7 +654,9 @@ export function drawerContentHtml({author, works, authorId, profile, expertsById
     ? `<p class="detail-meta">Other co-authors (not on the ${authorList})</p><ul class="coauthor-list">${otherCoauthors.slice(0, DRAWER_OTHERS_SHOWN).map((c) => `<li><span>${escapeHtml(c.name)}</span> <span class="detail-meta">${c.shared} shared ${c.shared === 1 ? "work" : "works"}</span></li>`).join("")}</ul>${otherCoauthors.length > DRAWER_OTHERS_SHOWN ? `<p class="detail-meta">Plus ${otherCoauthors.length - DRAWER_OTHERS_SHOWN} more co-authors.</p>` : ""}`
     : "";
   const worksHtml = works.map((work) => {
-    const links = [work.doi ? `<a href="${escapeHtml(work.doi)}" target="_blank" rel="noreferrer">DOI</a>` : "", work.oa_url ? `<a href="${escapeHtml(work.oa_url)}" target="_blank" rel="noreferrer">Open access</a>` : ""].filter(Boolean).join("");
+    const doiUrl = safeHttpUrl(work.doi);
+    const oaUrl = safeHttpUrl(work.oa_url);
+    const links = [doiUrl ? `<a href="${escapeHtml(doiUrl)}" target="_blank" rel="noreferrer">DOI</a>` : "", oaUrl ? `<a href="${escapeHtml(oaUrl)}" target="_blank" rel="noreferrer">Open access</a>` : ""].filter(Boolean).join("");
     const tags = [...(work.domain_tags || []), ...(work.facet_tags || [])];
     const affiliations = (work.institution_ids || []).map((id) => institutionsById.get(id)?.name || (unnamedInstitution ? "" : id)).filter(Boolean).join(", ") || (work.institution_ids?.length ? unnamedInstitution : "not recorded");
     const abstractText = String(work.abstract || "").trim();
@@ -656,7 +665,8 @@ export function drawerContentHtml({author, works, authorId, profile, expertsById
     const basis = isCalifornia ? ` · ${escapeHtml(workBasis(work))}` : "";
     return `<li class="work-detail"><strong>${escapeHtml(work.title || "Untitled work")}</strong>${workAuthorsHtml(work, authorId)}<p>${escapeHtml(work.year || "Year unavailable")} · ${escapeHtml(work.journal || "Journal unavailable")}${basis}</p><p>Affiliations: ${escapeHtml(affiliations)}</p>${tags.length ? `<div class="topic-chips">${topics().sortTags(tags).map((tag) => topics().chip(tag)).join("")}</div>` : ""}<details class="work-abstract" data-work-id="${escapeHtml(workId)}"${missingAbstract}><summary>Abstract</summary>${abstractText ? `<p>${escapeHtml(abstractText)}</p>` : '<p class="detail-meta">No abstract available</p>'}</details>${workDatasetsHtml(work)}${links ? `<div class="work-links">${links}</div>` : ""}</li>`;
   }).join("");
-  const drawerActions = showDrawerActions ? `<p class="drawer-actions"><a class="button-link" href="${escapeHtml(expertPageUrl(author.author_id || authorId))}">Open full profile page</a>${author.orcid ? ` <a href="${escapeHtml(author.orcid)}" target="_blank" rel="noreferrer">ORCID profile</a>` : ""}</p>` : "";
+  const orcidUrl = safeOrcidUrl(author.orcid);
+  const drawerActions = showDrawerActions ? `<p class="drawer-actions"><a class="button-link" href="${escapeHtml(expertPageUrl(author.author_id || authorId))}">Open full profile page</a>${orcidUrl ? ` <a href="${escapeHtml(orcidUrl)}" target="_blank" rel="noreferrer">ORCID profile</a>` : ""}</p>` : "";
   return `${primaryText ? `<p class="drawer-primary"><span class="detail-meta">Primary affiliation:</span> <strong>${escapeHtml(primaryText)}</strong></p>` : ""}<p class="detail-meta">${escapeHtml(author.author_id)} · ${escapeHtml(author.work_count || works.length)} works${connectedWorks}</p>${drawerActions}${profileHtml(profile, author.name)}${drawerStatsHtml(author, works, coauthorCount, {isCalifornia})}${histogram}<h3>Topics</h3>${drawerTopics.length ? `<div class="topic-chips">${drawerTopics.map(([tag, count]) => topics().chip(tag, count)).join("")}</div>` : '<p class="detail-meta">No topic tags yet.</p>'}<details class="drawer-section"><summary>Affiliation history <span class="drawer-section-count">(${history.length} ${history.length === 1 ? "institution" : "institutions"})</span></summary><div class="drawer-section-body">${history.length ? `<ul class="affiliation-list">${historyHtml}</ul>` : '<p class="detail-meta">No institution affiliations in this snapshot.</p>'}</div></details><details class="drawer-section"><summary>Frequent co-authors <span class="drawer-section-count">(${namedCoauthors.length} ${authorCountLabel}${otherCoauthors.length ? `, ${otherCoauthors.length} others` : ""})</span></summary><div class="drawer-section-body">${namedCoauthors.length ? `<ul class="coauthor-list">${namedCoauthors.map(([id, count]) => `<li><button type="button" class="coauthor-link" data-author-id="${escapeHtml(id)}">${escapeHtml(expertsById.get(id).name || id)}</button> <span class="detail-meta">${count} shared ${count === 1 ? "work" : "works"}</span></li>`).join("")}</ul>` : `<p class="detail-meta">No co-authors on the ${authorList}.</p>`}${otherHtml}</div></details><h3>Works</h3>${works.length ? '<div class="abstract-controls" role="group" aria-label="Abstract display"><button type="button" id="abstracts-expand">Expand all abstracts</button><button type="button" id="abstracts-collapse">Collapse all</button></div>' : ""}<ul class="works-list">${works.length ? worksHtml : '<li class="empty">No works are available for this researcher.</li>'}</ul><p><a href="${escapeHtml(profileCorrectionUrl(author.name, author.author_id || authorId))}">Report an error about this profile</a></p>`;
 }
 

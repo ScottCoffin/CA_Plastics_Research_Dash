@@ -33,6 +33,27 @@ plastics works). Four sources feed it; each one is cached under the ignored
   previous shard for up to an hour after a publish; a plain fetch right after the publish already
   returned the new credit.
 
+## Privacy review and fix (2026-12-10)
+
+- A Codex Sol review of the published enrichment found contact data that the ORCID parser did not
+  catch: 4 keywords and 7 link labels holding literal email addresses, 1 obfuscated address in a
+  biography, and 2,830 `http://` profile links.
+- New `src/atlas/ingest/contact_scrub.py` (`redact_contacts`) replaces email addresses (literal,
+  `[at]`/`(at)`, and `name at example dot org` forms) and clear phone numbers with
+  `[email removed]`. A plain "at" in a sentence ("works at Stanford. She") and years in parentheses
+  ("(2015) 2016-2020") are left alone (tests in `tests/test_contact_scrub.py`).
+- The scrubber runs on every ORCID, DataCite and funder string at fetch time and again in
+  `build_global_author_shards.py`, which also refuses to write a shard with a literal email.
+  Links must be HTTPS; the front end builds ORCID links only from a validated iD.
+- Photos are re-gated: an exact licence allowlist, a Commons `/wiki/File:` source, a Wikimedia
+  thumbnail host, a named credit for BY and BY-SA, and a surname plus given-initial name match.
+  273 photos became 268.
+- Rebuilt shards, scanned offline: 0 literal or bracket-obfuscated emails; every string is a fixed
+  point of the scrubber except one HTML-entity unescape; all profile links, photo URLs and sources
+  are HTTPS. Markers: 98 biographies, 4 keywords, 6 link labels.
+- Publish: 2,131 PUTs (2,130 shards), 163,198,710 bytes; replay planned 0 PUTs. Eight live shards
+  that hold a marker were fetched from `data.plastiverse.live`: 0 email addresses.
+
 ## Still to do
 
 - Let the DataCite fetch finish, rebuild the shards and publish again (only changed shards upload).

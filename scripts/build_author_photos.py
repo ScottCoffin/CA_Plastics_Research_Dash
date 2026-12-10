@@ -160,12 +160,13 @@ def make_entry(meta: dict[str, Any]) -> tuple[dict[str, str] | None, str]:
     if cls not in wp.USABLE_LICENSES:
         return None, "licence_not_open"
     thumb, source = thumb_standard(meta.get("thumb_url")), meta.get("description_url")
-    if not thumb or not source:
+    credit = wp.photo_credit(meta.get("artist"), meta.get("credit"))
+    if not wp.is_usable(cls, True, thumb, source, credit):
         return None, "no_thumbnail"
     return {
         "thumb_url": thumb,
         "source_url": source,
-        "credit": meta.get("artist") or meta.get("credit") or "Wikimedia Commons contributor",
+        "credit": credit or "Wikimedia Commons contributor",
         "license": meta.get("license_short") or cls,
         "license_url": meta.get("license_url") or "",
     }, "kept"

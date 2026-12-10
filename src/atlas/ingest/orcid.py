@@ -17,13 +17,14 @@ from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
+from atlas.ingest.contact_scrub import redact_contacts
+
 API_BASE = "https://pub.orcid.org/v3.0"
 USER_AGENT = (
     "CA-Plastics-Research-Atlas/1.0 "
     "(+https://github.com/ScottCoffin/CA_Plastics_Research_Dash; academic research)"
 )
 BIO_MAX = 1200
-EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 CA_REGIONS = {"ca", "california"}
 ORCID_RE = re.compile(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]")
 
@@ -83,7 +84,7 @@ def parse_biography(person: Mapping[str, Any]) -> str:
     if not isinstance(text, str):
         return ""
     # Biographies are free text: redact contact details as the site export does.
-    text = EMAIL_RE.sub("[email removed]", " ".join(text.split()))
+    text = redact_contacts(" ".join(text.split()))
     if len(text) > BIO_MAX:
         text = text[: BIO_MAX - 1].rstrip() + "…"
     return text
@@ -93,8 +94,10 @@ def parse_keywords(person: Mapping[str, Any]) -> list[str]:
     out: list[str] = []
     for item in _get(person, "keywords", "keyword") or []:
         content = (item or {}).get("content")
-        if isinstance(content, str) and content.strip() and content.strip() not in out:
-            out.append(content.strip())
+        if isinstance(content, str):
+            clean = redact_contacts(content).strip()
+            if clean and clean not in out:
+                out.append(clean)
     return out
 
 
@@ -103,9 +106,16 @@ def parse_researcher_urls(person: Mapping[str, Any]) -> list[dict[str, str]]:
     for item in _get(person, "researcher-urls", "researcher-url") or []:
         url = str(_get(item, "url", "value") or "").strip()
         parsed = urllib.parse.urlparse(url)
-        if parsed.scheme.lower() not in {"http", "https"} or not parsed.netloc:
+        decoded = urllib.parse.unquote(url)
+        if (
+            parsed.scheme.lower() != "https"
+            or not parsed.netloc
+            or redact_contacts(decoded) != decoded
+        ):
             continue
-        out.append({"name": str((item or {}).get("url-name") or "").strip(), "url": url})
+        name = redact_contacts(str((item or {}).get("url-name") or "")).strip()
+        if name:
+            out.append({"name": name, "url": url})
     return out
 
 

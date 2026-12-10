@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import unicodedata
+import urllib.parse
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Iterator, Sequence
 from datetime import UTC, datetime
@@ -41,13 +42,47 @@ from atlas.build.region_export import (
     read_raw_fields,
     read_work_countries,
 )
+from atlas.ingest.contact_scrub import EMAIL_RE, redact_contacts
 from atlas.ingest.global_raw import _atomic_write_bytes
+from atlas.ingest.wikidata_photos import classify_license, is_usable
 from atlas.publish.r2 import parse_manifest
 
 DEFAULT_SHARD_COUNT = 4096
 MANIFEST_SCHEMA = "gx3-author-manifest-v1"
 SHARD_SCHEMA = "gx3-author-shard-v1"
 MIN_WORKS = 3
+
+
+def _scrub_enrichment(value: Any) -> Any:
+    if isinstance(value, str):
+        return redact_contacts(value)
+    if isinstance(value, list):
+        return [_scrub_enrichment(item) for item in value]
+    if isinstance(value, dict):
+        return {key: _scrub_enrichment(item) for key, item in value.items()}
+    return value
+
+
+def _https_url(value: Any) -> bool:
+    try:
+        # A scrubbed URL can hold "[email removed]", which urlparse reads as a broken IPv6 host.
+        parsed = urllib.parse.urlparse(str(value or ""))
+        parsed.port  # noqa: B018 - raises ValueError on a malformed host or port
+    except ValueError:
+        return False
+    decoded = urllib.parse.unquote(str(value or ""))
+    return parsed.scheme == "https" and bool(parsed.netloc) and redact_contacts(decoded) == decoded
+
+
+def _assert_no_email(value: Any, author_id: str, path: str = "") -> None:
+    if isinstance(value, str) and EMAIL_RE.search(value):
+        raise ValueError(f"{author_id} {path}: literal email in shard")
+    if isinstance(value, list):
+        for index, item in enumerate(value):
+            _assert_no_email(item, author_id, f"{path}[{index}]")
+    if isinstance(value, dict):
+        for key, item in value.items():
+            _assert_no_email(item, author_id, f"{path}.{key}" if path else key)
 
 
 def _rows(path: Path, columns: Sequence[str]) -> Iterator[dict[str, Any]]:
@@ -232,7 +267,21 @@ def build_author_shards(
             }
             extra = enrichment.get(aid, {})
             for enrichment_key in ("profile", "photo", "datasets", "funders"):
-                value = extra.get(enrichment_key)
+                value = _scrub_enrichment(extra.get(enrichment_key))
+                if enrichment_key == "profile" and isinstance(value, dict):
+                    value["links"] = [
+                        link
+                        for link in value.get("links", [])
+                        if isinstance(link, dict)
+                        and _https_url(link.get("url"))
+                        and str(link.get("label") or "").strip()
+                    ]
+                if enrichment_key == "photo" and isinstance(value, dict):
+                    licence = classify_license(value.get("licence"))
+                    if not is_usable(
+                        licence, True, value.get("url"), value.get("source"), value.get("credit")
+                    ):
+                        continue
                 if value:
                     payload["author"][enrichment_key] = value
             # The region helper keeps even an unknown year. GX-3 omits all null work fields.
@@ -240,6 +289,7 @@ def build_author_shards(
                 {key: value for key, value in work.items() if value is not None}
                 for work in payload["works"]
             ]
+            _assert_no_email(payload, aid)
         data = encode({"schema": SHARD_SCHEMA, "authors": payloads})
         _atomic_write_bytes(out_dir / key, data)
         objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}

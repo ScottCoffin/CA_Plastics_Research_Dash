@@ -81,6 +81,14 @@ for (const expected of ["A profile biography", "https://example.org/lab", "polym
 const bare = renderGlobalAuthor({author: {name: "Bare Author"}, works: []}, "A3");
 for (const absent of ["expert-bio", "expert-photo", "dataset-list", "Funders acknowledged"]) assert.ok(!bare.includes(absent), `omits absent ${absent}`);
 
+const unsafe = renderGlobalAuthor({
+  author: {orcid: "javascript:alert(1)", profile: {links: [{label: "Bad", url: "http://example.org"}]}},
+  works: [{title: "Unsafe work", doi: "javascript:alert(1)", oa_url: "http://example.org"}]
+}, "A4");
+assert.doesNotMatch(unsafe, /href="(?:javascript:|http:)/);
+assert.doesNotMatch(unsafe, /ORCID<\/a>|Open access<\/a>|>DOI<\/a>|>Bad<\/a>/);
+assert.match(renderGlobalAuthor({author: {orcid: "0000-0002-3782-4666"}, works: []}, "A5"), /https:\/\/orcid.org\/0000-0002-3782-4666/);
+
 assert.equal(resolveGlobalAuthorBase("?gx3=./gx3-sample/", "https://plastiverse.live/author"), "https://plastiverse.live/gx3-sample/");
 assert.equal(resolveGlobalAuthorBase("?gx3=https://data.plastiverse.live/gx3/", "https://plastiverse.live/author"), "https://data.plastiverse.live/gx3/");
 assert.throws(() => resolveGlobalAuthorBase("?gx3=https://evil.example/gx3/", "https://plastiverse.live/author"), /official data host/);

@@ -67,7 +67,22 @@ def test_bio_truncation_and_whitespace() -> None:
 def test_keywords_and_url_scheme_filter() -> None:
     assert oc.parse_keywords(PERSON) == ["microplastics", "water"]
     urls = oc.parse_researcher_urls(PERSON)
-    assert [u["url"] for u in urls] == ["https://lab.example.edu", "http://x.example.org/p"]
+    assert [u["url"] for u in urls] == ["https://lab.example.edu"]
+    assert (
+        oc.parse_researcher_urls(
+            {
+                "researcher-urls": {
+                    "researcher-url": [
+                        {
+                            "url-name": "Contact",
+                            "url": {"value": "https://example.org/jane%40example.org"},
+                        }
+                    ]
+                }
+            }
+        )
+        == []
+    )
 
 
 def test_parse_employments_and_ca_detection() -> None:

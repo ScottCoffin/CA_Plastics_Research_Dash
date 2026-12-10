@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from atlas.build.region_export import _iter_works, _ordered_pages, _short_id  # noqa: E402
 from atlas.ingest import orcid as oc  # noqa: E402
 from atlas.ingest import wikidata_photos as wd  # noqa: E402
+from atlas.ingest.contact_scrub import redact_contacts  # noqa: E402
 
 PARTITION = ROOT / "data/processed/global"
 RAW = ROOT / "data/raw/openalex_global"
@@ -36,7 +37,10 @@ def parse_datacite(payload: dict[str, Any]) -> list[dict[str, Any]]:
     for item in payload.get("data") or []:
         attr = item.get("attributes") or {}
         titles = attr.get("titles") or []
-        title = next((str(t.get("title") or "").strip() for t in titles if t.get("title")), "")
+        title = next(
+            (redact_contacts(str(t.get("title") or "")).strip() for t in titles if t.get("title")),
+            "",
+        )
         if not title:
             continue
         dates = attr.get("publicationYear")
@@ -47,12 +51,12 @@ def parse_datacite(payload: dict[str, Any]) -> list[dict[str, Any]]:
         resource = attr.get("types") or {}
         rows.append(
             {
-                "doi": str(attr.get("doi") or item.get("id") or "").strip(),
+                "doi": redact_contacts(str(attr.get("doi") or item.get("id") or "")).strip(),
                 "title": title,
                 "year": year,
-                "publisher": str(attr.get("publisher") or "").strip() or None,
-                "resourceType": str(
-                    resource.get("resourceType") or resource.get("resourceTypeGeneral") or ""
+                "publisher": redact_contacts(str(attr.get("publisher") or "")).strip() or None,
+                "resourceType": redact_contacts(
+                    str(resource.get("resourceType") or resource.get("resourceTypeGeneral") or "")
                 ).strip()
                 or None,
             }
@@ -80,8 +84,9 @@ def extract_funders(records: list[dict[str, Any]]) -> list[str]:
                     ).strip()
                 else:
                     name = ""
-                if name:
-                    found.add(name)
+                clean = redact_contacts(name).strip()
+                if clean:
+                    found.add(clean)
     return sorted(found, key=str.casefold)
 
 
@@ -246,7 +251,7 @@ def run_source(
                     if row and row.get("usable"):
                         # Credit the photographer first, as build_author_photos.py does; the
                         # Commons "Credit" field is often just "Own work".
-                        credit = row["artist"] or row["credit"] or "Wikimedia Commons contributor"
+                        credit = wd.photo_credit(row["artist"], row["credit"])
                         source_rows[aid] = {
                             **source_rows.get(aid, {}),
                             "photo": {

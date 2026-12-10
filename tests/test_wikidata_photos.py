@@ -183,12 +183,20 @@ def test_strip_html_removes_tags_and_decodes_entities() -> None:
         ("CC0", "https://creativecommons.org/publicdomain/zero/1.0", "CC0"),
         ("CC0 1.0", None, "CC0"),
         ("Public domain", None, "PD"),
-        ("PD-self", None, "PD"),
+        ("PD-self", None, "other"),
+        ("CC BY", None, "other"),
         ("All rights reserved", None, "other"),
         ("Fair use", None, "other"),
         ("CC BY-NC-SA 4.0", "https://creativecommons.org/licenses/by-nc-sa/4.0", "other"),
         ("CC BY-ND 4.0", None, "other"),
+        ("CC BY-SA 4.0 extra", None, "other"),
+        ("CC BY-NC 4.0", None, "other"),
+        ("CC BY 2.5 ar", None, "CC BY"),
+        ("CC BY 3.0 nz", None, "CC BY"),
         (None, "https://creativecommons.org/licenses/by-sa/3.0", "CC BY-SA"),
+        (None, "https://evil.test/licenses/by/4.0", "other"),
+        (None, "https://creativecommons.org.evil.test/licenses/by/4.0", "other"),
+        (None, "https://creativecommons.org/licenses/by-nc/4.0", "other"),
         (None, None, "other"),
     ],
 )
@@ -197,10 +205,19 @@ def test_classify_license(short: str | None, url: str | None, expected: str) -> 
 
 
 def test_is_usable_requires_open_licence_name_match_and_thumb() -> None:
-    assert wp.is_usable("CC BY-SA", True, "https://thumb")
-    assert not wp.is_usable("CC BY-SA", False, "https://thumb")
-    assert not wp.is_usable("CC BY-SA", True, None)
-    assert not wp.is_usable("other", True, "https://thumb")
+    source = "https://commons.wikimedia.org/wiki/File:a.jpg"
+    thumb = "https://upload.wikimedia.org/a.jpg"
+    assert wp.is_usable("CC BY-SA", True, thumb, source, "Jane Doe")
+    assert not wp.is_usable("CC BY-SA", False, thumb, source, "Jane Doe")
+    assert not wp.is_usable("CC BY-SA", True, None, source, "Jane Doe")
+    assert not wp.is_usable("other", True, thumb, source, "Jane Doe")
+    assert not wp.is_usable("CC BY", True, thumb, source, "Wikimedia Commons contributor")
+    assert not wp.is_usable("CC BY", True, thumb, source, "Artist: jane@example.org")
+    assert not wp.is_usable("CC BY", True, thumb, None, "Jane Doe")
+    assert not wp.is_usable("CC BY", True, thumb, "https://evil.test/wiki/File:a", "Jane Doe")
+    assert wp.is_usable("CC0", True, thumb, source, "Wikimedia Commons contributor")
+    assert wp.is_usable("CC BY-SA", True, "https://thumb.wikimedia.org/a.jpg", source, "Jane Doe")
+    assert not wp.is_usable("CC BY-SA", True, "https://thumb.evil.test/a.jpg", source, "Jane Doe")
 
 
 # Name matcher
@@ -237,6 +254,9 @@ def test_names_agree(openalex: str, wikidata_names: list[str], expected: bool) -
         ("Scott Coffin", "", False),
         ("Scott Coffin", None, False),
         ("Coffin, Scott", "Scott Coffin", True),
+        ("Jane Smith", "John Smith", True),
+        ("Jane Smith", "A. Smith", False),
+        ("Smith", "Smith", False),
     ],
 )
 def test_name_match_folds_case_and_accents(atlas: str, label: str | None, expected: bool) -> None:

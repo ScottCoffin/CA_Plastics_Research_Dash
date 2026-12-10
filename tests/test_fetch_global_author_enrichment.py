@@ -13,7 +13,7 @@ def _authors(count):
         {
             "author_id": f"A{i}",
             "orcid": f"0000-0000-0000-{i:04d}",
-            "name": f"Person{i}",
+            "name": f"Person{i} Example",
         }
         for i in range(count)
     ]
@@ -41,9 +41,9 @@ def _commons_payload():
                             "thumburl": "https://upload.wikimedia.org/thumb.jpg",
                             "descriptionurl": "https://commons.wikimedia.org/wiki/File:Portrait.jpg",
                             "extmetadata": {
-                                "LicenseShortName": {"value": "CC BY"},
-                                "Artist": {"value": "Artist"},
-                                "Credit": {"value": "Photo credit"},
+                                "LicenseShortName": {"value": "CC BY 4.0"},
+                                "Artist": {"value": "Jane Doe"},
+                                "Credit": {"value": "Jane Doe"},
                             },
                         }
                     ],
@@ -137,8 +137,8 @@ def test_wikidata_rows_set_usable_photo_and_pop_unusable_photo(tmp_path, monkeyp
         "profile": {"name": "kept"},
         "photo": {
             "url": "https://upload.wikimedia.org/thumb.jpg",
-            "licence": "CC BY",
-            "credit": "Artist",  # the photographer, as build_author_photos.py credits
+            "licence": "CC BY 4.0",
+            "credit": "Jane Doe",  # the photographer, as build_author_photos.py credits
             "source": "https://commons.wikimedia.org/wiki/File:Portrait.jpg",
         },
     }
@@ -161,6 +161,25 @@ def test_orcid_profile_strips_contact_email_and_redacts_biography_email():
     assert profile["links"] == [{"label": "Lab", "url": "https://example.org"}]
     assert "private@example.org" not in json.dumps(profile)
     assert "emails" not in orcid.strip_sensitive({"emails": {"email": "private@example.org"}})
+
+
+def test_profile_scrubs_obfuscated_contacts_and_drops_http_links():
+    profile = enrichment._profile(
+        {
+            "biography": {"content": "Write jane [at] example [dot] org; Phone: 415-555-0123"},
+            "keywords": {"keyword": [{"content": "Lab jane&#64;example.org"}]},
+            "researcher-urls": {
+                "researcher-url": [
+                    {"url-name": "Old", "url": {"value": "http://example.org"}},
+                    {"url-name": "Lab jane@example.org", "url": {"value": "https://example.org"}},
+                ]
+            },
+        }
+    )
+    assert "jane" not in json.dumps(profile)
+    assert profile["biography"] == "Write [email removed]; [email removed]"
+    assert profile["keywords"] == ["Lab [email removed]"]
+    assert profile["links"] == [{"label": "Lab [email removed]", "url": "https://example.org"}]
 
 
 def test_datacite_projection_and_wikidata_licence_filter():
@@ -189,9 +208,11 @@ def test_datacite_projection_and_wikidata_licence_filter():
             "resourceType": "Dataset",
         }
     ]
-    assert wikidata_photos.is_usable("CC BY", True, "https://upload.wikimedia.org/thumb.jpg")
-    assert not wikidata_photos.is_usable("other", True, "https://upload.wikimedia.org/thumb.jpg")
-    assert not wikidata_photos.is_usable("CC BY", False, "https://upload.wikimedia.org/thumb.jpg")
+    source = "https://commons.wikimedia.org/wiki/File:Portrait.jpg"
+    thumb = "https://upload.wikimedia.org/thumb.jpg"
+    assert wikidata_photos.is_usable("CC BY", True, thumb, source, "Jane Doe")
+    assert not wikidata_photos.is_usable("other", True, thumb, source, "Jane Doe")
+    assert not wikidata_photos.is_usable("CC BY", False, thumb, source, "Jane Doe")
 
 
 def test_funder_extraction_handles_grants_and_funders_shapes():
@@ -201,6 +222,28 @@ def test_funder_extraction_handles_grants_and_funders_shapes():
             {"funders": ["NSF", {"display_name": "EPA"}, {"name": ""}]},
         ]
     ) == ["EPA", "NOAA", "NSF"]
+
+
+def test_datacite_and_funders_scrub_contacts():
+    rows = enrichment.parse_datacite(
+        {
+            "data": [
+                {
+                    "attributes": {
+                        "doi": "10.1234/data",
+                        "titles": [{"title": "Data jane@example.org"}],
+                        "publisher": "Call +1 415 555 0123",
+                        "types": {"resourceType": "Dataset"},
+                    }
+                }
+            ]
+        }
+    )
+    assert rows[0]["title"] == "Data [email removed]"
+    assert rows[0]["publisher"] == "Call [email removed]"
+    assert enrichment.extract_funders([{"funders": ["Council jane@example.org"]}]) == [
+        "Council [email removed]"
+    ]
 
 
 def test_datacite_request_cap_stops_run_and_uses_cache(tmp_path, monkeypatch):

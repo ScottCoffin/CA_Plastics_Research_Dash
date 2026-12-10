@@ -8,7 +8,12 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 import pytest
 
-from atlas.build.global_authors import author_shard_key, build_author_shards, search_prefixes
+from atlas.build.global_authors import (
+    _assert_no_email,
+    author_shard_key,
+    build_author_shards,
+    search_prefixes,
+)
 from atlas.build.region_export import AUTHOR_FILE_KEYS, AUTHOR_FILE_TOP_KEYS, AUTHOR_FILE_WORK_KEYS
 from atlas.ingest.global_partition import (
     AUTHORSHIPS_SCHEMA,
@@ -201,14 +206,22 @@ def test_enrichment_sidecar_merges_optional_fields_and_omits_missing_sources(tmp
             {
                 "authors": {
                     "A1": {
-                        "profile": {"biography": "A bio", "links": [], "keywords": ["plastics"]},
+                        "profile": {
+                            "biography": "A bio jane@example.org",
+                            "links": [
+                                {"label": "Old", "url": "http://example.org"},
+                                {"label": "Lab jane@example.org", "url": "https://example.org"},
+                            ],
+                            "keywords": ["plastics"],
+                        },
                         "photo": {
-                            "url": "https://example.org/photo",
-                            "licence": "CC BY",
-                            "credit": "Photo credit",
+                            "url": "https://upload.wikimedia.org/photo.jpg",
+                            "licence": "CC BY 4.0",
+                            "credit": "Jane Doe",
+                            "source": "https://commons.wikimedia.org/wiki/File:photo.jpg",
                         },
                         "datasets": [{"doi": "10.1234/data", "title": "Dataset"}],
-                        "funders": ["Funder"],
+                        "funders": ["Funder jane@example.org"],
                     }
                 }
             }
@@ -226,8 +239,18 @@ def test_enrichment_sidecar_merges_optional_fields_and_omits_missing_sources(tmp
     )
     payload = _json(output / author_shard_key("A1", 8))["authors"]["A1"]
     author = payload["author"]
-    assert author["profile"]["biography"] == "A bio"
-    assert author["photo"]["licence"] == "CC BY"
+    assert author["profile"]["biography"] == "A bio [email removed]"
+    assert author["profile"]["links"] == [
+        {"label": "Lab [email removed]", "url": "https://example.org"}
+    ]
+    assert author["photo"]["licence"] == "CC BY 4.0"
     assert author["datasets"][0]["doi"] == "10.1234/data"
-    assert author["funders"] == ["Funder"]
+    assert author["funders"] == ["Funder [email removed]"]
     assert "profile" not in _json(output / author_shard_key("A2", 8))["authors"]["A2"]["author"]
+
+
+def test_shard_email_guard_reports_id_and_path_without_value():
+    with pytest.raises(ValueError) as error:
+        _assert_no_email({"author": {"profile": {"keywords": ["jane@example.org"]}}}, "A1")
+    assert "A1 author.profile.keywords[0]" in str(error.value)
+    assert "jane@example.org" not in str(error.value)

@@ -22,6 +22,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, TypeVar
 
+from atlas.ingest.contact_scrub import redact_contacts
+
 USER_AGENT = "CAPlasticsAtlas/0.1 (https://github.com/ScottCoffin/CA_Plastics_Research_Dash)"
 SPARQL_ENDPOINT = "https://query.wikidata.org/sparql"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -37,6 +39,7 @@ _ORCID_PREFIX_RE = re.compile(r"^(?:https?://)?(?:www\.)?orcid\.org/", re.IGNORE
 _TOKEN_RE = re.compile(r"[^\W_]+")
 _FILEPATH_MARKER = "Special:FilePath/"
 _FOLD_TABLE = str.maketrans({"ø": "o", "ł": "l", "đ": "d", "ħ": "h", "ı": "i"})
+_CC_VERSION = r"(?:1\.0|2\.0|2\.5|3\.0|4\.0)"
 
 T = TypeVar("T")
 
@@ -116,31 +119,81 @@ def classify_license(short_name: str | None, license_url: str | None = None) -> 
     short name is missing. NC and ND variants, fair use and all-rights-reserved
     fall into ``other``.
     """
-    url = (license_url or "").lower()
     text = re.sub(r"[\s_]+", " ", (short_name or "").strip().lower())
     if not text:
-        if "/licenses/by-sa/" in url:
+        parsed = urllib.parse.urlparse(license_url or "")
+        if parsed.scheme != "https" or parsed.hostname != "creativecommons.org":
+            return "other"
+        path = parsed.path.lower().rstrip("/") + "/"
+        if re.fullmatch(rf"/licenses/by-sa/{_CC_VERSION}(?:/[a-z]{{2,3}})?/", path):
             return "CC BY-SA"
-        if "/licenses/by/" in url:
+        if re.fullmatch(rf"/licenses/by/{_CC_VERSION}(?:/[a-z]{{2,3}})?/", path):
             return "CC BY"
-        if "publicdomain/zero" in url:
+        if path == "/publicdomain/zero/1.0/":
             return "CC0"
-        if "publicdomain/mark" in url:
+        if path == "/publicdomain/mark/1.0/":
             return "PD"
         return "other"
-    if text.startswith("cc0"):
+    if text in {"cc0", "cc0 1.0"}:
         return "CC0"
-    if text.startswith("public domain") or text == "pd" or text.startswith("pd-"):
+    if text == "public domain":
         return "PD"
-    match = re.match(r"^cc by(-sa)?(?= |$)", text)
-    if match and not re.search(r"\b(nc|nd)\b", text):
+    match = re.fullmatch(rf"cc by(-sa)? {_CC_VERSION}(?: [a-z]{{2,3}})?", text)
+    if match:
         return "CC BY-SA" if match.group(1) else "CC BY"
     return "other"
 
 
-def is_usable(license_class: str, name_match_ok: bool, thumb_url: str | None) -> bool:
-    """A photo is usable only with an open licence, a name match and a thumb."""
-    return license_class in USABLE_LICENSES and name_match_ok and bool(thumb_url)
+def _hosted_https(url: str | None, hostname: str) -> bool:
+    parsed = urllib.parse.urlparse(url or "")
+    return parsed.scheme == "https" and parsed.hostname == hostname and bool(parsed.path)
+
+
+def photo_credit(artist: str | None, credit: str | None) -> str:
+    """Prefer a named attribution over Commons' generic metadata labels."""
+    values = [redact_contacts(value or "").strip() for value in (artist, credit)]
+    return next(
+        (value for value in values if _has_named_credit(value)),
+        "Wikimedia Commons contributor",
+    )
+
+
+def _has_named_credit(value: str) -> bool:
+    text = value.replace("[email removed]", "").strip(" :-,;")
+    return bool(text) and text.casefold() not in {
+        "own work",
+        "wikimedia commons contributor",
+        "photographer",
+        "artist",
+        "photo credit",
+        "unknown",
+        "anonymous",
+        "not provided",
+    }
+
+
+def is_usable(
+    license_class: str,
+    name_match_ok: bool,
+    thumb_url: str | None,
+    source_url: str | None,
+    credit: str | None,
+) -> bool:
+    """Require an open licence, matched person, Commons file page and credit."""
+    clean_credit = redact_contacts(credit or "").strip()
+    real_credit = _has_named_credit(clean_credit)
+    return (
+        license_class in USABLE_LICENSES
+        and name_match_ok
+        # Commons serves thumbnails from upload.wikimedia.org or its thumbnail host.
+        and (
+            _hosted_https(thumb_url, "upload.wikimedia.org")
+            or _hosted_https(thumb_url, "thumb.wikimedia.org")
+        )
+        and _hosted_https(source_url, "commons.wikimedia.org")
+        and urllib.parse.urlparse(source_url or "").path.startswith("/wiki/File:")
+        and (license_class in {"CC0", "PD"} or real_credit)
+    )
 
 
 def _fold(text: str) -> str:
@@ -148,28 +201,30 @@ def _fold(text: str) -> str:
     return "".join(ch for ch in decomposed if not unicodedata.combining(ch)).casefold()
 
 
-def _family_and_tokens(name: str) -> tuple[str | None, set[str]]:
+def _family_and_tokens(name: str) -> tuple[str | None, set[str], str | None]:
     folded = _fold(name)
     tokens = set(_TOKEN_RE.findall(folded))
     family_part = folded.split(",", 1)[0] if "," in folded else folded
     family_tokens = _TOKEN_RE.findall(family_part)
-    return (family_tokens[-1] if family_tokens else None), tokens
+    given = _TOKEN_RE.findall(folded.split(",", 1)[1] if "," in folded else folded)
+    first_given = given[0] if len(given) > 1 or "," in folded else None
+    return (family_tokens[-1] if family_tokens else None), tokens, first_given
 
 
 def name_match(atlas_name: str | None, wikidata_label: str | None) -> bool:
-    """True when the Atlas and Wikidata names share the family name.
+    """True when family names and given names (or initials) agree.
 
     Accents and case are folded. The family name is the last token (or the
-    part before a comma). A match requires either family name to appear among
-    the other name's tokens, which tolerates compound surnames.
+    part before a comma). Family names may be compound, but first given-name
+    initials must also match.
     """
     if not atlas_name or not wikidata_label:
         return False
-    family_a, tokens_a = _family_and_tokens(atlas_name)
-    family_b, tokens_b = _family_and_tokens(wikidata_label)
-    if not family_a or not family_b:
+    family_a, tokens_a, given_a = _family_and_tokens(atlas_name)
+    family_b, tokens_b, given_b = _family_and_tokens(wikidata_label)
+    if not family_a or not family_b or not given_a or not given_b:
         return False
-    return family_a in tokens_b or family_b in tokens_a
+    return (family_a in tokens_b or family_b in tokens_a) and given_a[0] == given_b[0]
 
 
 def _name_tokens(name: str) -> list[str]:
@@ -306,8 +361,8 @@ def parse_commons_response(payload: dict[str, Any]) -> dict[str, dict[str, Any]]
             "description_url": info.get("descriptionurl"),
             "license_short": field("LicenseShortName"),
             "license_url": field("LicenseUrl"),
-            "artist": field("Artist"),
-            "credit": field("Credit"),
+            "artist": redact_contacts(field("Artist") or "") or None,
+            "credit": redact_contacts(field("Credit") or "") or None,
             "attribution_required": (
                 None if attribution not in {"true", "false"} else attribution == "true"
             ),
@@ -490,7 +545,13 @@ def build_expert_rows(
                 "attribution_required": meta["attribution_required"],
                 "thumb_url": meta["thumb_url"],
                 "description_url": meta["description_url"],
-                "usable": is_usable(license_class, match, meta["thumb_url"]),
+                "usable": is_usable(
+                    license_class,
+                    match,
+                    meta["thumb_url"],
+                    meta["description_url"],
+                    photo_credit(meta["artist"], meta["credit"]),
+                ),
                 "fetched_at": fetched_at,
             }
         )
