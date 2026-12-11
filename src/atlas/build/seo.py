@@ -381,6 +381,54 @@ def _expert_page(
     )
 
 
+def _expert_redirect_stub(aid: str, base: str) -> str:
+    """Render a noindex legacy region expert route for authors with a global canonical page."""
+    target = f"{base}/authors/{aid}/?scope={REGION_PATH.strip('/')}"
+    return "\n".join(
+        [
+            "<!doctype html>",
+            '<html lang="en">',
+            "<head>",
+            '<meta charset="utf-8">',
+            '<meta name="robots" content="noindex, nofollow">',
+            '<meta http-equiv="refresh" content="0;url=' + esc(target) + '">',
+            "<title>Author profile moved | Plastiverse Live</title>",
+            "</head>",
+            "<body>",
+            f"<p>This author profile has moved. "
+            f'<a href="{esc(target)}">Open the canonical author profile</a>.</p>',
+            "</body>",
+            "</html>",
+            "",
+        ]
+    )
+
+
+def reconcile_global_author_pages(site_dir: Path, author_ids: set[str], base: str) -> None:
+    """Turn overlapping region expert pages into stubs and drop them from the expert sitemap."""
+    if not author_ids:
+        return
+    experts_dir = site_dir / REGION_PATH.strip("/") / "experts"
+    for aid in sorted(author_ids):
+        page = experts_dir / aid / "index.html"
+        if page.is_file():
+            _write(page, _expert_redirect_stub(aid, base))
+
+    sitemap = site_dir / "sitemap-experts.xml"
+    if not sitemap.is_file():
+        return
+    root = ET.parse(sitemap).getroot()
+    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    kept = []
+    for node in root.findall(f"{ns}url"):
+        loc = node.findtext(f"{ns}loc", default="")
+        match = re.search(re.escape(REGION_PATH) + r"/experts/(A[0-9]+)/?$", loc)
+        if match and match.group(1) in author_ids:
+            continue
+        kept.append((loc, node.findtext(f"{ns}lastmod")))
+    _write(sitemap, _urlset(kept))
+
+
 def _load_networks(path: Path) -> list[dict[str, Any]]:
     """Network entries from ``research_networks.json`` that have a name and an https URL."""
     cards: list[dict[str, Any]] = []

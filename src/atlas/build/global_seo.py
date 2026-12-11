@@ -29,10 +29,10 @@ from atlas.build.seo import (
     _write,
     esc,
     global_sitemap_index,
+    reconcile_global_author_pages,
 )
 from atlas.publish.r2 import Manifest, PublishError, parse_manifest
 
-TOP_AUTHOR_LIMIT = 20_000
 PROFILES_PER_BUNDLE = 1_000
 URLS_PER_SITEMAP = 10_000
 INDEX_SCHEMA = "gx5-seo-index-v1"
@@ -209,11 +209,7 @@ def _read_profiles(
     if index.get("seo_schema") != INDEX_SCHEMA:
         raise ValueError("missing GX-5 manifest schema")
     ids = index["ranked_ids"]
-    if (
-        not isinstance(ids, list)
-        or len(ids) != manifest.author_count
-        or len(ids) > TOP_AUTHOR_LIMIT
-    ):
+    if not isinstance(ids, list) or len(ids) != manifest.author_count:
         raise ValueError("invalid GX-5 ranked author list")
     for aid in ids:
         author_path(aid)
@@ -292,5 +288,9 @@ def build_global_site(
         for path in site.glob("sitemap-authors-*.xml"):
             if re.fullmatch(r"sitemap-authors-\d+\.xml", path.name) and path.name not in filenames:
                 path.unlink()
+        if reads:
+            reconcile_global_author_pages(
+                site, {profile["author_id"] for profile in profiles}, base
+            )
 
     return {"pages": len(urls), "bytes": size + sitemap_size, "reads": reads} if reads else None

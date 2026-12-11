@@ -79,19 +79,57 @@ function normaliseFunders(author, profile) {
 
 function normaliseDatasets(author, profile) {
   const values = [...list(author.datasets), ...list(profile.datasets), ...list(profile.datasets?.items)];
-  const seen = new Set();
-  return values.filter((item) => item && typeof item === "object").map((item) => ({
-    title: text(item.title) || "Untitled dataset",
-    doi: text(item.doi),
-    url: safeHttps(item.url || (item.doi && /^10\.\d{4,9}\/\S+$/i.test(text(item.doi)) ? `https://doi.org/${item.doi}` : "")),
-    publisher: text(item.publisher),
-    year: yearOrNull(item.year),
-  })).filter((item) => {
-    const key = item.doi.toLowerCase() || `${item.title}\n${item.publisher}\n${item.year}`;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
+  const rows = [];
+  for (const source of values) {
+    if (!source || typeof source !== "object") continue;
+    const doi = text(source.doi);
+    const doiMatch = doi.toLowerCase().match(/^(.*?)(?:\.v(\d+))?$/i);
+    const title = text(source.title);
+    const dataset = {
+      title: title || "Untitled dataset",
+      doi,
+      url: safeHttps(source.url || (doi && /^10\.\d{4,9}\/\S+$/i.test(doi) ? `https://doi.org/${doi}` : "")),
+      publisher: text(source.publisher),
+      year: yearOrNull(source.year),
+    };
+    rows.push({
+      dataset,
+      doiFamily: doiMatch?.[1] ? doiMatch[1].toLowerCase() : "",
+      doiVersion: doiMatch?.[2] ? Number(doiMatch[2]) : null,
+      titleYear: title && title.toLowerCase().replace(/\s+/g, " ") !== "untitled dataset" && dataset.year !== null
+        ? `${title.toLowerCase().replace(/\s+/g, " ")}\n${dataset.year}`
+        : "",
+    });
+  }
+  const preferredVersion = (candidate, existing) => {
+    if (candidate.doiVersion === null) return true;
+    if (existing.doiVersion === null) return false;
+    return candidate.doiVersion > existing.doiVersion;
+  };
+  const hasDoiAndHttps = (row) => Boolean(row.dataset.doi && row.dataset.url);
+  const unique = [];
+  for (const row of rows) {
+    const matches = [];
+    for (let index = 0; index < unique.length; index += 1) {
+      const existing = unique[index];
+      if ((row.doiFamily && row.doiFamily === existing.doiFamily)
+        || (row.titleYear && row.titleYear === existing.titleYear)) matches.push(index);
+    }
+    if (!matches.length) {
+      unique.push(row);
+      continue;
+    }
+    const first = matches[0];
+    const existing = unique[first];
+    const sameDoiFamily = row.doiFamily && matches.some((index) => unique[index].doiFamily === row.doiFamily);
+    const familyExisting = sameDoiFamily ? unique[matches.find((index) => unique[index].doiFamily === row.doiFamily)] : existing;
+    const selected = sameDoiFamily
+      ? (preferredVersion(row, familyExisting) ? row : familyExisting)
+      : (hasDoiAndHttps(row) && !hasDoiAndHttps(existing) ? row : existing);
+    unique[first] = selected;
+    for (let index = matches.length - 1; index > 0; index -= 1) unique.splice(matches[index], 1);
+  }
+  return unique.map(({dataset}) => dataset);
 }
 
 function normaliseCitations(author) {

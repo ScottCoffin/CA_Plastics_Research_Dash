@@ -67,6 +67,7 @@ def check_sitemaps(site: Path, base: str) -> list[str]:
     locs = [el.text or "" for el in index.iter(f"{SITEMAP_NS}loc")]
     if not locs:
         errors.append("sitemap.xml lists no child sitemaps")
+    seen_author_ids: dict[str, str] = {}
     for loc in locs:
         errors.extend(_check_loc(loc, base, "sitemap.xml"))
         child = site / loc.removeprefix(base + "/")
@@ -85,6 +86,31 @@ def check_sitemaps(site: Path, base: str) -> list[str]:
             errors.append(f"{child.name} has no URLs")
         for url in urls:
             errors.extend(_check_loc(url, base, child.name))
+            path = url.removeprefix(base).split("?", 1)[0].rstrip("/")
+            author_match = re.fullmatch(r"/(?:authors|california/experts)/(A[0-9]+)", path)
+            if author_match:
+                aid = author_match.group(1)
+                prior = seen_author_ids.get(aid)
+                if prior:
+                    errors.append(f"duplicate canonical author URL for {aid}: {prior}, {url}")
+                else:
+                    seen_author_ids[aid] = url
+            route = path.lstrip("/")
+            html_path = site / route / "index.html" if route else site / "index.html"
+            if html_path.is_file():
+                page = html_path.read_text(encoding="utf-8")
+                if author_match:
+                    canonical = re.findall(r'<link rel="canonical" href="([^"]+)">', page)
+                    if canonical != [url]:
+                        errors.append(
+                            f"{child.name}: author URL does not have one self canonical: {url}"
+                        )
+                if re.search(
+                    r'<meta\b(?=[^>]*\bname=["\']robots["\'])(?=[^>]*\bcontent=["\'][^"\']*\bnoindex\b)[^>]*>',
+                    page,
+                    re.IGNORECASE,
+                ):
+                    errors.append(f"{child.name}: noindex URL appears in sitemap: {url}")
     return errors
 
 
@@ -143,11 +169,29 @@ def main(argv: list[str] | None = None) -> int:
 
     expert_pages = sorted((site / "california" / "experts").glob("*/index.html"))
     institution_pages = sorted((site / "california" / "institutions").glob("*/index.html"))
-    if len(expert_pages) < MIN_EXPERT_SAMPLE:
-        errors.append(f"only {len(expert_pages)} expert pages; need >= {MIN_EXPERT_SAMPLE}")
     if not institution_pages:
         errors.append("no institution pages found")
-    for page in _sample(expert_pages):
+    indexable_experts = [
+        page
+        for page in expert_pages
+        if not re.search(
+            r'<meta name="robots" content="noindex\b', page.read_text(encoding="utf-8")
+        )
+    ]
+    if len(indexable_experts) < MIN_EXPERT_SAMPLE:
+        errors.append(
+            f"only {len(indexable_experts)} indexable expert pages; need >= {MIN_EXPERT_SAMPLE}"
+        )
+    for page in expert_pages:
+        text = page.read_text(encoding="utf-8")
+        if '<meta name="robots" content="noindex, nofollow">' in text:
+            if 'rel="canonical"' in text or '<meta http-equiv="refresh"' not in text:
+                errors.append(f"{page}: redirect stub must have no canonical and a meta refresh")
+            if "authors/" not in text or "scope=california" not in text:
+                errors.append(
+                    f"{page}: redirect stub does not link to the scoped global author page"
+                )
+    for page in _sample(indexable_experts):
         errors.extend(check_page(page, base, "Person"))
     for page in institution_pages:
         errors.extend(check_page(page, base, "Organization"))
@@ -163,7 +207,7 @@ def main(argv: list[str] | None = None) -> int:
             {
                 "ok": True,
                 "expert_pages": len(expert_pages),
-                "expert_pages_sampled": len(_sample(expert_pages)),
+                "expert_pages_sampled": len(_sample(indexable_experts)),
                 "institution_pages": len(institution_pages),
             },
             sort_keys=True,

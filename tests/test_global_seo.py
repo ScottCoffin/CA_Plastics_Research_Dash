@@ -163,10 +163,11 @@ def test_rank_by_works_then_total_citations_then_year_then_author_id():
         _record("A5", 2, 100, 2025),  # below GX-3 threshold
         _record("A6", 4, None, None),
         _record("A8", 4, 5, None),
+        _record("A3", 5, 1, 2020),  # duplicate source row collapses to one page
     ]
     expected = ["A3", "A10", "A20", "A1", "A8", "A2", "A6"]
     assert global_authors.rank_seo_authors(iter(rows), frozenset({"A4"})) == expected
-    assert global_authors.rank_seo_authors(reversed(rows), frozenset({"A4"}), 2) == expected[:2]
+    assert global_authors.rank_seo_authors(reversed(rows), frozenset({"A4"})) == expected
 
 
 def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
@@ -177,6 +178,17 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
         for text in ("contact@example.test", "PRIVATE_ABSTRACT", "Unlisted collaborator", "W2")
     )
     regional = _locations(site / "sitemap.xml")
+    expert_sitemap = site / "sitemap-experts.xml"
+    ca_only = site / "california" / "experts" / "A1" / "index.html"
+    ca_only.parent.mkdir(parents=True)
+    ca_only.write_text(
+        '<link rel="canonical" href="https://plastiverse.live/california/experts/A1/">',
+        encoding="utf-8",
+    )
+    expert_root = ET.parse(expert_sitemap).getroot()
+    url_node = ET.SubElement(expert_root, f"{{{NS['s']}}}url")
+    ET.SubElement(url_node, f"{{{NS['s']}}}loc").text = f"{BASE}/california/experts/A1/"
+    expert_sitemap.write_bytes(ET.tostring(expert_root, encoding="utf-8", xml_declaration=True))
     california = site / "california" / "experts" / "A2" / "index.html"
     california.parent.mkdir(parents=True)
     california.write_text("California page", encoding="utf-8")
@@ -194,7 +206,21 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
     assert reads == ["manifest.json", global_seo.bundle_key(0)]
     assert not (site / "authors" / "A1").exists()
     assert not (site / "authors" / "A3").exists()
-    assert california.read_text(encoding="utf-8") == "California page"
+    ca_only_html = ca_only.read_text(encoding="utf-8")
+    assert (
+        '<link rel="canonical" href="https://plastiverse.live/california/experts/A1/">'
+        in ca_only_html
+    )
+    assert 'name="robots" content="noindex' not in ca_only_html
+    assert f"{BASE}/california/experts/A1/" in _locations(expert_sitemap)
+    ca_html = california.read_text(encoding="utf-8")
+    assert '<meta name="robots" content="noindex, nofollow">' in ca_html
+    assert (
+        '<meta http-equiv="refresh" content="0;url=https://plastiverse.live/authors/A2/?scope=california">'
+        in ca_html
+    )
+    assert 'rel="canonical"' not in ca_html
+    assert 'href="https://plastiverse.live/authors/A2/?scope=california"' in ca_html
     canonical = f"{BASE}/authors/A2/"
     html = (site / "authors" / "A2" / "index.html").read_text(encoding="utf-8")
     assert f'<link rel="canonical" href="{canonical}">' in html
@@ -202,6 +228,7 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
     assert 'href="../../assets/pv-profile.css"' in html
     assert "<style" not in html and "style=" not in html
     assert "Ocean &amp; river" in html and "Estuary study" not in html
+    assert "PRIVATE_ABSTRACT" not in html and "contact@example.test" not in html
     assert "https://doi.org/10.1234/example" in html
     data = html.split('<script type="application/ld+json">')[1].split("</script>")[0]
     assert json.loads(data) == {
@@ -214,6 +241,23 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
         "knowsAbout": ["Microplastics"],
     }
     assert _locations(site / "sitemap-authors-1.xml") == [canonical]
+    assert f"{BASE}/california/experts/A2/" not in _locations(expert_sitemap)
+    author_routes = [
+        url
+        for sitemap in site.glob("sitemap*.xml")
+        if sitemap.name != "sitemap.xml"
+        for url in _locations(sitemap)
+        if url.endswith("/authors/A2/") or url.endswith("/california/experts/A2/")
+    ]
+    assert author_routes == [canonical]
+    for sitemap in site.glob("sitemap*.xml"):
+        if sitemap.name == "sitemap.xml":
+            continue
+        for url in _locations(sitemap):
+            if "/california/experts/" in url:
+                aid = url.rstrip("/").rsplit("/", 1)[-1]
+                page = site / "california" / "experts" / aid / "index.html"
+                assert 'name="robots" content="noindex' not in page.read_text(encoding="utf-8")
     assert _locations(site / "sitemap.xml") == [*regional, f"{BASE}/sitemap-authors-1.xml"]
 
 
@@ -224,6 +268,11 @@ def test_sitemap_shards_split_at_10000(tmp_path):
     assert _locations(tmp_path / filenames[0]) == urls[:10_000]
     assert _locations(tmp_path / filenames[1]) == urls[10_000:]
     assert size == sum((tmp_path / name).stat().st_size for name in filenames)
+
+
+def test_rank_and_bundles_cover_all_eligible_authors_past_old_cap():
+    rows = [_record(f"A{i}", 3, 0, 2020) for i in range(20_001)]
+    assert len(global_authors.rank_seo_authors(rows, frozenset())) == 20_001
 
 
 def test_fetch_failure_skips_all_pages_even_after_a_good_bundle(seo_build, monkeypatch, caplog):

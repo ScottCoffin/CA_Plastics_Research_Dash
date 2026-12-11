@@ -18,6 +18,20 @@ Last updated: 2026-12-10.
 
 ## Do now
 
+### H90. Fix two R2 secrets so the shadow trial can plan (GLOBAL-CLOUD-REFRESH, about 3 minutes)
+
+The shadow trial now builds every region in the cloud (run 48663462153 built for 75 minutes, all phases passed).
+It stopped before planning because the GitHub secret `R2_ACCOUNT_ID` or `R2_BUCKET` (added for H86) has a
+character that is not a lowercase letter, digit or hyphen, such as a capital letter, a space or a pasted URL.
+
+1. In your terminal in the repo, show the two values that already work for local publishing:
+   `grep -E '^R2_(ACCOUNT_ID|BUCKET)=' .env`
+2. Open GitHub > the repo > Settings > Secrets and variables > Actions.
+3. Click `R2_ACCOUNT_ID` > Update secret. Paste only the value after `=` (32 characters, no quotes, no
+   `https://`, no `.r2.cloudflarestorage.com`). Save.
+4. Do the same for `R2_BUCKET` (only the bucket name, all lowercase).
+5. Tell the agent "H90 done". The agent re-runs the shadow trial as a plan only (no writes) and reports the PUT count.
+
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).

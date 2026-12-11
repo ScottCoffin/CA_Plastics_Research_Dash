@@ -456,8 +456,10 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | FUNDING-PARITY scout | Codex Luna (atlas108) | Map CA/US/region funding pipelines and UI assumptions | Accepted (`scratch/fund_scout.md`) |
 | 2026-12-10 | FUNDING-PARITY slices 1-2 | Codex Luna (atlas108, 2 rounds) | Scope config, shared markup, full US app, national sectors | Accepted after a correction round (US lead copy, hide no-choice filters, national sector/institution type) and lead `hiddenFilters` for US institution type; 8716e0338 |
 | 2026-12-10 | FUNDING-PARITY slices 3-4 | Codex Luna (atlas110) | work_funders.parquet, funding_works.json, acknowledged-funders mode, enable everywhere | Accepted after a correction round (top-12 flow, palette colours); lead fixed CA-led filter, slider guard, aggregates' Funding tab |
-| 2026-12-10 | EXPLORE-DEEPDIVE slice 3 | Codex Luna (atlas112) | Audit aggregate routes vs contract section 4, close gaps (deepDiveReady, menu group, fallback, search, ambassador reject) | Pending |
+| 2026-12-10 | EXPLORE-DEEPDIVE slice 3 | Codex Luna (atlas112) | Audit aggregate routes vs contract section 4, close gaps (deepDiveReady, menu group, fallback, search, ambassador reject) | Accepted unchanged (5 of 6 gaps closed, e already done) |
 | 2026-12-10 | A11Y-DESIGN-2 slice 4 | Codex Luna (atlas113) | Local throttled perf measurement of /groups and /explore, docs/A11Y_DESIGN_2_PERF.md | Accepted unchanged (47 lines, file:line causes, ranked) |
-| 2026-12-10 | AUTHOR-PROFILE-ONE L2 measure | Haiku (main repo, ignored data) | Static /authors/<id>/ page count and bytes vs 800 MB Pages budget | Pending |
+| 2026-12-10 | AUTHOR-PROFILE-ONE L2 measure | Haiku (main repo, ignored data) | Static /authors/<id>/ page count and bytes vs 800 MB Pages budget | Numbers accepted; conclusion corrected by lead (it counted R2-only local data as Pages) |
 | 2026-12-10 | PERF-1 /explore | Codex Luna (atlas113) | Lazy places.json, insets on show, graph code on Network tab, reserved map space | Pending |
 | 2026-12-10 | PERF-1 /groups | Codex Luna (atlas114) | Opening payload + per-scope files, lazy-mounted sections, reserved space | Pending |
+| 2026-12-10 | AUTHOR-PROFILE-ONE L2 | Codex Luna (atlas115) | Uncap GX-5, CA expert stubs, sitemap dedupe, S3.8 checks | Accepted; lead replaced 3 literal California strings with REGION_PATH (region-name ratchet) |
+| 2026-12-10 | AUTHOR-PROFILE-ONE datasets | Codex Luna (atlas112) | Collapse DataCite version and same-title duplicates | Accepted unchanged |

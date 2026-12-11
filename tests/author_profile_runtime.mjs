@@ -76,6 +76,31 @@ assert.match(renderInstitutionTimeline(ordered), /No institution history is reco
 assert.match(renderCitationSeries(normaliseProfile({kind: "region"}, {author: {}, works: []})), /Yearly citation history is unavailable/);
 assert.doesNotMatch(renderCitationSeries(normaliseProfile({kind: "region"}, {author: {}, works: []})), /<svg/);
 
+// Dataset deduplication: DOI version families and normalized title/year, retaining first position.
+{
+  const model = normaliseProfile({kind: "gx3"}, {author: {author_id: "A1", datasets: [
+    {title: "Versioned", doi: "10.6084/m9.figshare.12345.v1", year: 2020},
+    {title: "Between", doi: "10.1234/between", year: 2021},
+    {title: "Versioned", doi: "10.6084/m9.figshare.12345.v2", year: 2020},
+    {title: "Concept version", doi: "10.6084/m9.figshare.54321.v2", year: 2020},
+    {title: "Concept version", doi: "10.6084/m9.figshare.54321", year: 2020},
+    {title: "  Repeated   title ", doi: "10.1234/first", url: "http://invalid.example", year: 2022, publisher: "First"},
+    {title: " repeated title ", doi: "10.1234/second", year: 2022, publisher: "Second"},
+    {title: "Different year", doi: "10.1234/year1", year: 2021},
+    {title: "Different year", doi: "10.1234/year2", year: 2022},
+    {year: 2022, publisher: "Untitled one"},
+    {year: 2022, publisher: "Untitled two"},
+  ]}, works: []});
+  assert.deepEqual(model.datasets.map(({title}) => title), ["Versioned", "Between", "Concept version", "repeated title", "Different year", "Different year", "Untitled dataset", "Untitled dataset"]);
+  assert.equal(model.datasets[0].doi, "10.6084/m9.figshare.12345.v2");
+  assert.equal(model.datasets[2].doi, "10.6084/m9.figshare.54321");
+  assert.equal(model.datasets[3].doi, "10.1234/second");
+  assert.equal(model.datasets[3].publisher, "Second");
+  assert.equal(model.datasets[3].url, "https://doi.org/10.1234/second");
+  assert.deepEqual(model.datasets.slice(4, 6).map(({year}) => year), [2021, 2022]);
+  console.log("author profile dataset deduplication checks passed");
+}
+
 const modelWithHttps = normaliseProfile({kind: "gx3"}, {
   author: {author_id: "A1", orcid: "https://orcid.org/0000-0000-0000-0000", profile: {links: [{label: "Home", url: "https://example.org"}, {label: "Bad", url: "http://example.org"}]}},
   works: [],

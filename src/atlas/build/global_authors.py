@@ -22,7 +22,6 @@ from atlas.build.global_seo import (
     INDEX_SCHEMA,
     MAX_OBJECT_BYTES,
     PROFILES_PER_BUNDLE,
-    TOP_AUTHOR_LIMIT,
     bundle_key,
     checked_object,
     project_profile,
@@ -330,7 +329,6 @@ def build_author_shards(
 def rank_seo_authors(
     records: Iterable[dict[str, Any]],
     suppressed: frozenset[str],
-    limit: int = TOP_AUTHOR_LIMIT,
 ) -> list[str]:
     """Sort by corpus works, career citations, latest corpus year and compact author ID."""
     eligible = [
@@ -348,7 +346,14 @@ def rank_seo_authors(
             row["author_id"],
         )
     )
-    return [row["author_id"] for row in eligible[:limit]]
+    ranked = []
+    seen = set()
+    for row in eligible:
+        aid = row["author_id"]
+        if aid not in seen:
+            seen.add(aid)
+            ranked.append(aid)
+    return ranked
 
 
 def build_seo_bundles(
