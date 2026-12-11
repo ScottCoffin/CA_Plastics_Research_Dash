@@ -66,7 +66,7 @@ fetch_region_metrics = fetch_author_metrics
 
 
 def _report_series_coverage(cache, ids: list[str]) -> None:
-    missing = sum(not cache.get(author_id, {}).get("counts_by_year") for author_id in ids)
+    missing = sum("counts_by_year" not in cache.get(author_id, {}) for author_id in ids)
     print(f"authors without counts_by_year: {missing:,} of {len(ids):,}")
 
 
@@ -201,18 +201,36 @@ def main(argv: list[str] | None = None) -> int:
         status = "complete"
         with ApiCostLogger(f"region-author-career-{started}", args.usage_log) as logger:
             try:
-                cache, spent = fetch_region_career_metrics(
+                series_spent = Decimal(0)
+                if args.backfill_series:
+                    cache, series_spent = fetch_author_metrics(
+                        ids,
+                        cache,
+                        logger=logger,
+                        budget=budget,
+                        prior_cost=prior_cost,
+                        prior_credits=prior_credits,
+                        max_credits=args.max_credits,
+                        fetched_at=stamp,
+                        save=save,
+                        force=[i for i in ids if i in cache and "counts_by_year" not in cache[i]],
+                    )
+                spent = series_spent
+                cache, career_spent = fetch_region_career_metrics(
                     ids,
                     cache,
                     config=config,
                     logger=logger,
                     budget=budget,
-                    prior_cost=prior_cost,
-                    prior_credits=prior_credits,
-                    max_credits=args.max_credits,
+                    prior_cost=prior_cost + series_spent * budget.cost_per_credit_usd,
+                    prior_credits=prior_credits + series_spent,
+                    max_credits=(
+                        args.max_credits - series_spent if args.max_credits is not None else None
+                    ),
                     fetched_at=stamp,
                     save=save,
                 )
+                spent += career_spent
             except Stop as exc:
                 status = f"deferred ({exc})"
                 save(cache, stamp)

@@ -7,6 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
+from atlas.ingest import author_metrics
 from scripts import fetch_region_author_metrics as fetcher
 
 
@@ -290,3 +291,99 @@ def test_career_only_fetch_creates_a_readable_v2_cache_row(tmp_path):
     assert saved["h_index"] is None
     assert saved["first_pub_year"] == 2020
     assert saved["career_fetched_at"] == "2026-11-28"
+
+
+def _patch_career_cli(monkeypatch, requests):
+    real_career_fetch = fetcher.fetch_region_career_metrics
+
+    class FakeApiCostLogger(FakeLogger):
+        def __init__(self, *_args, **_kwargs):
+            super().__init__()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+    def request(url, *, logger):
+        requests.append(url)
+        logger.request_metrics.append({"credits": Decimal(1)})
+        if "/authors?" in url:
+            ids = parse_qs(urlsplit(url).query)["filter"][0].removeprefix("openalex:").split("|")
+            return {
+                "results": [
+                    {
+                        "id": f"https://openalex.org/{author_id}",
+                        "summary_stats": {"h_index": 3},
+                        "cited_by_count": 12,
+                        "counts_by_year": [],
+                    }
+                    for author_id in ids
+                ]
+            }
+        return {"group_by": [{"key": "2020", "count": 2}]}
+
+    def fetch_series(*args, **kwargs):
+        return author_metrics.fetch_author_metrics(*args, request_json=request, **kwargs)
+
+    def fetch_career(*args, **kwargs):
+        return real_career_fetch(*args, request_json=request, **kwargs)
+
+    monkeypatch.setattr(fetcher, "region_author_ids", lambda _regions: ["A001"])
+    monkeypatch.setattr(fetcher, "load_openalex_key", lambda: None)
+    monkeypatch.setattr(fetcher, "resolve_openalex_budget", lambda: FakeBudget())
+    monkeypatch.setattr(
+        fetcher, "daily_logged_usage", lambda *_args, **_kwargs: (Decimal(0), Decimal(0))
+    )
+    monkeypatch.setattr(fetcher, "load_query_config", lambda _path: {})
+    monkeypatch.setattr(fetcher, "ApiCostLogger", FakeApiCostLogger)
+    monkeypatch.setattr(fetcher, "fetch_author_metrics", fetch_series)
+    monkeypatch.setattr(fetcher, "fetch_region_career_metrics", fetch_career)
+
+
+def test_career_backfill_series_persists_and_second_run_makes_no_requests(tmp_path, monkeypatch):
+    output = tmp_path / "region_author_metrics.json"
+    requests = []
+    _patch_career_cli(monkeypatch, requests)
+    args = [
+        "--output",
+        str(output),
+        "--usage-log",
+        str(tmp_path / "usage.jsonl"),
+        "--career",
+        "--backfill-series",
+    ]
+
+    assert fetcher.main(args) == 0
+    rows = fetcher.read_cache(output)
+    assert rows["A001"]["counts_by_year"] == []
+    assert rows["A001"]["first_pub_year"] == 2020
+    assert len(requests) == 2
+
+    assert fetcher.main(args) == 0
+    assert len(requests) == 2
+
+
+def test_career_backfill_series_shares_max_credits_with_career_requests(tmp_path, monkeypatch):
+    output = tmp_path / "region_author_metrics.json"
+    requests = []
+    _patch_career_cli(monkeypatch, requests)
+
+    assert (
+        fetcher.main(
+            [
+                "--output",
+                str(output),
+                "--usage-log",
+                str(tmp_path / "usage.jsonl"),
+                "--career",
+                "--backfill-series",
+                "--max-credits",
+                "1",
+            ]
+        )
+        == 0
+    )
+    assert len(requests) == 1
+    assert "/authors?" in requests[0]
