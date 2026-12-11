@@ -6,7 +6,7 @@ import json
 import unicodedata
 import urllib.parse
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Iterator, Sequence
+from collections.abc import Iterable, Iterator, Mapping, Sequence
 from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
@@ -15,7 +15,7 @@ from typing import Any
 import pyarrow.parquet as pq
 
 from atlas.build.curation import load_suppressions
-from atlas.build.expert_metrics import primary_affiliations
+from atlas.build.expert_metrics import citations_by_year, primary_affiliations
 from atlas.build.global_seo import (
     AUTHOR_ID,
     BUNDLE_SCHEMA,
@@ -283,6 +283,32 @@ def build_author_shards(
             ),
             work_count=len(work_ids),
             work_ids=work_ids,
+        )
+        counts_by_year = record.get("counts_by_year") or []
+        citations = (
+            {
+                entry["year"]: entry["cited_by_count"]
+                for entry in counts_by_year
+                if isinstance(entry, Mapping)
+                and isinstance(entry.get("year"), int)
+                and not isinstance(entry.get("year"), bool)
+                and isinstance(entry.get("cited_by_count"), int)
+                and not isinstance(entry.get("cited_by_count"), bool)
+                and entry["cited_by_count"] >= 0
+            }
+            if isinstance(counts_by_year, list)
+            else {}
+        )
+        first_year = record.get("first_year")
+        if not isinstance(first_year, int) or isinstance(first_year, bool):
+            first_year = None
+        author["citations_by_year"] = citations_by_year(
+            {
+                "cites_by_year": citations,
+                "plastic_by_year": None,
+                "first_pub_year": first_year,
+            },
+            datetime.now(UTC).year,
         )
         by_shard[author_shard_key(aid, shard_count)].append(author)
         if not fallback:

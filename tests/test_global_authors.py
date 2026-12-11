@@ -2,12 +2,14 @@ from __future__ import annotations
 
 import gzip
 import json
+from datetime import UTC, datetime
 from hashlib import sha256
 
 import pyarrow as pa
 import pyarrow.parquet as pq
 import pytest
 
+from atlas.build.expert_metrics import citations_by_year
 from atlas.build.global_authors import (
     _assert_no_email,
     author_shard_key,
@@ -78,6 +80,8 @@ def _partition(path, *, reverse=False):
             "counts_by_year": (
                 [{"year": 2024, "cited_by_count": 17}, {"year": 2021, "cited_by_count": 5}]
                 if aid == "A1"
+                else [{"year": 2023, "cited_by_count": 9}]
+                if aid == "A4"
                 else []
             ),
         }
@@ -164,11 +168,21 @@ def test_profiles_and_search_are_deterministic(tmp_path):
     assert author["countries"] == ["GB", "SE"] and author["h_index"] == 11
     assert author["top_topics"] == ["Microplastics", "Marine science"]
     assert author["affiliation_history"][1]["years"] == [2020, 2024]
+    expected_series = citations_by_year(
+        {
+            "cites_by_year": {2024: 17, 2021: 5},
+            "plastic_by_year": None,
+            "first_pub_year": 2020,
+        },
+        datetime.now(UTC).year,
+    )
+    assert author["citations_by_year"] == expected_series
     assert author["citations_by_year"][-1] == {"year": 2026, "all": 0, "plastic": None}
     assert {row["year"]: row["all"] for row in author["citations_by_year"]}[2024] == 17
     assert {row["year"]: row["all"] for row in author["citations_by_year"]}[2021] == 5
     assert all(item["id"] != "I3" for item in author["affiliation_history"])
     a2 = _json(first / author_shard_key("A2", 8))["authors"]["A2"]["author"]
+    assert a2["citations_by_year"] == []
     assert a2["affiliation_history"] == [
         {"id": "I3", "name": "Coauthor institution", "years": [2020, 2024]}
     ]
@@ -300,8 +314,17 @@ def test_fallback_shards_include_only_unsuppressed_thin_authors_and_preserve_gx3
     record = _json(fallback / author_shard_key("A4", 8))["authors"]["A4"]
     assert record["author"]["thin"] is True
     assert len(record["works"]) == 2
+    assert record["author"]["citations_by_year"] == citations_by_year(
+        {
+            "cites_by_year": {2023: 9},
+            "plastic_by_year": None,
+            "first_pub_year": 2020,
+        },
+        datetime.now(UTC).year,
+    )
     single = _json(fallback / author_shard_key("A5", 8))["authors"]["A5"]
     assert single["author"]["thin"] is True and len(single["works"]) == 1
+    assert single["author"]["citations_by_year"] == []
     assert (
         not (fallback / author_shard_key("A3", 8)).exists()
         or "A3" not in _json(fallback / author_shard_key("A3", 8))["authors"]
