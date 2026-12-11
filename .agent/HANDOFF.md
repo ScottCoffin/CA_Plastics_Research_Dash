@@ -1,44 +1,59 @@
-# Handoff — 2026-12-10 (night) — funding on every region, one author profile, shadow fix
+# Handoff — 2026-12-11 — author profiles complete, batch 7, shadow plan green; machine transfer
 
 ## In progress
 
-- Shadow baseline run 48663462153 (mode=full, baseline=true, apply=false) on aac1d2407. It takes about 70 minutes.
-  - The previous run, 48626363563, built every phase, then stopped at the harness `publish_plan` phase. In full mode that phase runs `publish_region_r2.py --remote`, which needs `R2_*` secrets that the build step deliberately does not hold.
-  - aac1d2407 skips that phase in full mode; the "Publish isolated shadow candidate" step plans against R2 itself.
-  - When the run ends, read `global_shadow_plan.json` in the `global-refresh-shadow-<run>` artifact and report the planned PUT count to the owner.
-- GX-6 DataCite fetch (background; `scratch/gx6_datacite2.log` stays empty until it ends; about 31,900 cached). When it ends:
-  - Run `build_global_author_shards.py` (it also carries the citation series).
-  - Run the leak scans `scratch/gx6_strict_scan.py` and `scratch/gx6_idem_scan.py`.
-  - Run `publish_r2.py --prefix gx3/`: dry run, then apply, then a replay with 0 PUTs.
-  - Live-check the GX-3 and US profile histograms.
+Nothing is running. Every change is committed and pushed (HEAD 627d3c145 plus this seal); `git status` shows only the
+owner's own `AGENTS.md`/`CLAUDE.md` edits (never stage them). The owner is moving this folder (with `.env` and
+all ignored data) to a new laptop.
 
-## Done this session (2026-12-10)
+## Done this session (2026-12-10 to 12-11)
 
-- FUNDING-PARITY done (8716e0338, dd85fe219, 10ae427f9, 2ebe52ff4, f8a194bb0, 4b6263801).
-  - Every region has a Funding tab.
-  - The US runs the full California app from the national feed (714 awards).
-  - Other regions run "acknowledged funders" mode from `funding_works.json`.
-  - Small-scope Overviews list the funders.
-  - R2: 393 PUTs, and the replay made 0.
-  - Live-checked: the US, China, Norway, Palau and California.
-- AUTHOR-PROFILE-ONE L5 (5debb5720, 25415e888, 12947cc83, 3241783bd): one `/author` profile for every author link, live.
-- Global citation series backfill: 433 credits; 43,184 of 43,259 authors now have the series.
+- FUNDING-PARITY [x]: Funding on every country page (US awards app, other countries acknowledged funders); no
+  Funding view on World/continent aggregates until attribution is validated.
+- PERF-1 [x]: /explore and /groups first load about 2x faster, CLS about 0; simplified world boundaries
+  (`site/assets/world/world_simple.json`); /groups map fills live (68/46/21 few/some/many).
+- A11Y-DESIGN-2 [x] slice 3 (audit in `docs/A11Y_DESIGN_2_AUDIT.md`; its proposed DESIGN.md clarifications are
+  not applied yet, optional).
+- EXPLORE-DEEPDIVE slices 2-4: World/continent menus live; R2 publishing resumes after interruption.
+- AUTHOR-PROFILE-ONE (live, verified at 1440/390 px):
+  - 43,259 static `/authors/<id>/` pages hydrate in place (photo, works table, topic filter, Follow, back link);
+    `/author#author=<id>` HEAD-checks the static page and redirects only on 200, else renders in place.
+  - 281,811 thin (1-2-work) profiles on R2 `gx3/fallback/` (no static page, noindex shell only).
+  - GX-3 shards now carry `citations_by_year` (43,184 of 43,259); R2 `gx3/` republished (4,097 PUTs, replay 0).
+  - Owner fixes 2026-12-11: Datasets and Co-authors collapse by default; co-author names linked; works table
+    has counted topic filter buttons and clickable row tags; every in-profile author link uses the
+    `/author#author=` shell (static pages exist only for GX-5 authors; LESSONS 2026-12-11).
+- REGION-CAREER batch 7 (netherlands, portugal, canada, malaysia, australia): 5,345 credits, R2 5,568 PUTs,
+  replay 0, live check ALL_OK. 196 of 208 regions complete. `--backfill-series` now works with `--career`.
+- H90 done by the owner; shadow full plan run 48718043902 succeeded: 134,525 object PUTs + 204 manifest PUTs.
 
 ## Next task
 
-1. Report the shadow baseline PUT count (above).
-2. Republish the GX-3 shards after DataCite finishes.
-3. REGION-CAREER batch 7 after 2026-12-11 00:00 UTC (check `/rate-limit` first).
-4. Region `--backfill-series` plus the region rebuild, folded into the next full region rebuild.
-5. EXPLORE-DEEPDIVE slices 2-5, A11Y-DESIGN-2 slices 3-4, AUTHOR-PROFILE-ONE L2.
+1. GLOBAL-CLOUD-REFRESH: dispatch `gh workflow run global_refresh_shadow.yml -f mode=full -f baseline=true -f apply=true`
+   (about 135k PUTs; local December counter 309,168 of the 800k ceiling), then the replay (must plan 0), then
+   the slice 3 matrix in `docs/GLOBAL_CLOUD_REFRESH_S3_VERIFICATION.md`. Then EXPLORE-DEEPDIVE slice 5.
+2. Region yearly citation series (author charts for region-only authors): after 00:00 UTC with budget left
+   (`py -3.14 scratch/dec08_rate_limit.py scratch/<log>.jsonl`), run
+   `fetch_region_author_metrics.py --backfill-series --max-credits 400` (about 1 credit per 100 authors), rebuild
+   regions with `build_region_batch.py --jobs 3` (or `--regions-file`), revert timestamp-only JSON
+   (`scratch/ts_only.py`, strip `\r`), publish with `publish_region_r2.py --all --remote` then `--apply`, replay 0.
+3. REGION-CAREER batch 8: france, japan, brazil (~5,230 credits) on a fresh UTC day; then united-kingdom,
+   spain, south-korea, germany, indonesia, italy, india, united-states, china.
 
 ## Gotchas
 
-- Python `Path.write_text` on Windows writes CRLF. Pass `newline="\n"`, or use `write_bytes`.
-- Run pytest in the gate worktree without `--basetemp` inside the checkout.
-- R2-tier pages cannot load local data from `127.0.0.1` (CORS). Use `?regiondata=../data/<slug>/`.
-- A tracked R2-tier file over 1 MB fails CI (`check_region_git_budget.py`). Keep it R2-only through `write_r2_gitignore.py`.
+- The local preview is http, and `profileAuthorLine` (ev_table.js) only accepts https links, so works-row author
+  links render as plain text locally but as links live. Check links on plastiverse.live.
+- Local profile checks need `?gx3=/CA_Plastics_Research_Dash/gx3local/` plus a copy of the shards in
+  `scratch/fe_site/gx3local/` (`authors/` and `fallback/`), because the R2 data host blocks the localhost origin.
+- `git worktree add` fails if the name exists; check `ls -d C:/codexws/<name>` first. A chained `&&` then
+  skips the brief write, and Codex runs on a stale brief (happened with atlas113).
+- `build_global_author_shards.py --fallback` needs `author_records_thin.parquet` from
+  `build_global_author_records.py --min-works 1 --output data/processed/global/author_records_thin.parquet`.
+- Node runtime tests that import `framework/src/components/shared/*` need `sync_shared.mjs` first; pytest's
+  conftest does it, standalone `node tests/...` in a fresh worktree does not.
 
 ## Needs owner input
 
-- H87 (483 award reviews), H39, H28, H42, optional H58; H89 (check back once Google finishes validating).
+HUMAN_TASKS "Do now": H89 (Search Console validation), H87 (113 national awards to review), H39, H28, H42;
+H58 optional.
