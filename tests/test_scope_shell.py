@@ -64,15 +64,21 @@ assert.deepEqual(mod.matchScopes(all, "cote").map((r) => r.slug), ["cote-d-ivoir
 assert.deepEqual(mod.matchScopes(all, "ca").map((r) => r.slug), ["california"]);
 assert.equal(mod.matchScopes(all, "").length, 4);
 assert.equal(mod.matchScopes(all, "zzz").length, 0);
+const aggregate = {slug: "world", name: "World", kind: "world", deepDiveReady: true};
+const unreadyAggregate = {slug: "asia", name: "Asia", kind: "continent", deepDiveReady: false};
+assert.deepEqual(mod.navigableScopes([kenya, aggregate, unreadyAggregate]).map((r) => r.slug), ["kenya", "world"]);
 const root = new URL("https://plastiverse.live/");
 const registry = [
   {slug: "norway", views: ["index", "evidence", "authors", "institutions", "network", "topics"]},
-  {slug: "africa", views: ["index", "evidence", "institutions"]},
+  {slug: "africa", kind: "continent", deepDiveReady: true, views: ["index", "evidence", "institutions"]},
+  {slug: "asia", kind: "continent", deepDiveReady: false, views: ["index", "evidence", "authors"]},
 ];
 assert.equal(mod.scopeHref("norway", "authors", root, registry), "https://plastiverse.live/norway/authors");
 assert.equal(mod.scopeHref("norway", "topics", root, registry), "https://plastiverse.live/norway/topics");
 assert.equal(mod.scopeHref("africa", "authors", root, registry), "https://plastiverse.live/africa/");
 assert.equal(mod.scopeHref("africa", "topics", root, registry), "https://plastiverse.live/africa/");
+assert.equal(mod.scopeHref("africa", "authors", root, registry), "https://plastiverse.live/africa/");
+assert.equal(mod.scopeHref("asia", "authors", root, registry), "https://plastiverse.live/explore");
 assert.equal(mod.scopeHref("norway", "about", root, registry), "https://plastiverse.live/norway/");
 
 const crumbs = mod.crumbsHtml(kenya, root);

@@ -66,6 +66,8 @@ AGGREGATES = (
 )
 SCOPE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics", "funding"]
 AGGREGATE_VIEWS = ["index", "evidence", "authors", "institutions", "network", "topics"]
+# Flip this single switch off to remove aggregate links while retaining generated routes.
+AGGREGATE_DEEP_DIVE_READY = True
 
 
 def _json_file(path: Path) -> dict | None:
@@ -106,6 +108,31 @@ def _registry_parent_map(root: Path) -> dict[str, str | None]:
         return {}
     registry = load_registry(path)
     return {region.slug: region.parent for region in registry.regions}
+
+
+def validate_aggregate_slugs(root: Path) -> None:
+    """Fail generation if an aggregate shadows a country or a top-level Framework route."""
+    registry_path = root / "regions" / "_registry.yml"
+    country_slugs = (
+        {region.slug for region in load_registry(registry_path).regions}
+        if registry_path.is_file()
+        else set()
+    )
+    source = root / SRC_DIR
+    top_level = set()
+    if source.is_dir():
+        top_level.update(path.stem for path in source.glob("*.md"))
+        top_level.update(
+            path.name for path in source.iterdir() if path.is_dir() and any(path.glob("*.md"))
+        )
+    aggregate_slugs = [slug for slug, *_ in AGGREGATES]
+    duplicates = sorted(
+        {slug for slug in aggregate_slugs if slug in country_slugs or slug in top_level}
+    )
+    if duplicates:
+        raise ValueError(
+            "aggregate slug collision with country or top-level route: " + ", ".join(duplicates)
+        )
 
 
 def render_regions_json(
@@ -212,6 +239,7 @@ def render_regions_json(
                     "parent": parent,
                     "hostingTier": "r2",
                     "views": AGGREGATE_VIEWS,
+                    "deepDiveReady": AGGREGATE_DEEP_DIVE_READY,
                     "works": works,
                     "authors": authors,
                     "institutions": institutions,
@@ -287,7 +315,8 @@ def render_registry_js(
                 f"kind: {js_string(kind)}, parent: {js_string(parent) if parent else 'null'}, "
                 f'hostingTier: "r2", views: Object.freeze({views}), '
                 f"works: {works}, authors: {authors}, institutions: {institutions}, "
-                f"modules: Object.freeze({modules}), templated: true}}),\n"
+                f"modules: Object.freeze({modules}), templated: true, "
+                f"deepDiveReady: {str(AGGREGATE_DEEP_DIVE_READY).lower()}}}),\n"
             )
     lines.append("]);\n")
     lines.append("export const REGION_ROUTES = Object.freeze([\n")
@@ -329,6 +358,7 @@ def expected_outputs(
     aggregate_routes: bool = False,
 ) -> dict[Path, str]:
     """Every generated file, keyed by absolute path, with its exact text."""
+    validate_aggregate_slugs(root)
     regions = atlas_regions(root)
     outputs: dict[Path, str] = {}
     regions_json = render_regions_json(

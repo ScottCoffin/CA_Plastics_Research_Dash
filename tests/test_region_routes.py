@@ -545,6 +545,7 @@ def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root
         "parent": None,
         "hostingTier": "r2",
         "views": BRR.AGGREGATE_VIEWS,
+        "deepDiveReady": True,
         "works": 136074,
         "authors": 325070,
         "institutions": 19206,
@@ -554,7 +555,7 @@ def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root
     assert 'slug: "africa", name: "Africa", kind: "continent", parent: "world"' in js
     assert (
         "works: 136074, authors: 325070, institutions: 19206, "
-        "modules: Object.freeze([]), templated: true"
+        "modules: Object.freeze([]), templated: true, deepDiveReady: true"
     ) in js
     assert BRR.main(["--check", "--root", str(root), "--aggregate-root", str(aggregate_root)]) == 0
 
@@ -649,4 +650,49 @@ def test_aggregates_have_no_funding_view_until_attribution_is_validated() -> Non
     # EXPLORE-DEEPDIVE contract section 7 question 3: no World/continent Funding tab (or page)
     # until a scope-attributed funding module passes the module contract.
     assert "funding" not in BRR.AGGREGATE_VIEWS
+
+
+def test_aggregate_slugs_are_checked_against_countries_and_top_level_routes(tmp_path) -> None:
+    root = make_tree(tmp_path)
+    (root / "framework" / "src" / "world").mkdir()
+    (root / "framework" / "src" / "world" / "index.md").write_text("route", encoding="utf-8")
+    with pytest.raises(ValueError, match="world"):
+        BRR.expected_outputs(root, aggregate_routes=True)
+
+    (root / "framework" / "src" / "world" / "index.md").unlink()
+    (root / "framework" / "src" / "world").rmdir()
+    registry = root / "regions" / "_registry.yml"
+    registry.write_text(
+        REGISTRY
+        + "  - slug: world\n    name: World\n    tier: A\n"
+        + "    parent: null\n    status: active\n    predicate: null\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(ValueError, match="world"):
+        BRR.expected_outputs(root)
+
+
+def test_region_header_groups_ready_aggregates_separately() -> None:
+    config = ROOT / "framework" / "observablehq.config.js"
+    script = (
+        f"import({json.dumps(config.resolve().as_uri())}).then(m => {{\n"
+        '  process.stdout.write(m.default.header({title:"World",path:"/world/index"}));\n'
+        "})"
+    )
+    result = subprocess.run(
+        [
+            shutil.which("node") or "node",
+            "--input-type=module",
+            "-e",
+            script,
+        ],
+        cwd=ROOT / "framework",
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    header = result.stdout
+    assert 'aria-label="World and continents"' in header
+    assert all(f'href="./{slug}/"' in header for slug, *_ in BRR.AGGREGATES)
+    assert 'href="./world/funding"' not in header
     assert "funding" in BRR.SCOPE_VIEWS

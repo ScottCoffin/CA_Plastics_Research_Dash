@@ -42,6 +42,12 @@ export function isSmallScope(entry) {
   return entry?.works != null && Number.isFinite(works) && works < SMALL_SCOPE_WORKS;
 }
 
+export function navigableScopes(regions) {
+  return regions.filter((region) =>
+    region.kind !== "world" && region.kind !== "continent" || region.deepDiveReady === true
+  );
+}
+
 // Topics remains a built route, grouped with Evidence in every scope.
 export function evidenceSubTabs(view, views = null) {
   if (view !== "evidence" && view !== "topics") return [];
@@ -73,6 +79,9 @@ export function scopeTabs(entry, view) {
 export function scopeHref(slug, view, root = siteRoot(), registry = null) {
   const file = view === "topics" ? "topics" : VIEW_TABS.find(([, , id]) => id === (VIEW_PARENT[view] || view))?.[1] || "";
   const entry = Array.isArray(registry) ? registry.find((row) => row.slug === slug) : registry?.slug === slug ? registry : null;
+  if ((entry?.kind === "world" || entry?.kind === "continent") && entry.deepDiveReady !== true) {
+    return new URL("explore", root).href;
+  }
   const capability = view === "topics" ? "topics" : VIEW_PARENT[view] || view;
   const hasView = file && Array.isArray(entry?.views) && entry.views.includes(capability);
   return new URL(`${slug}/${hasView ? file : ""}`, root).href;
@@ -122,11 +131,18 @@ function mountCombo(root, regions, current, view, base) {
   const list = root.querySelector("#ss-list");
   let items = [];
   let active = -1;
+  const visibleRegions = navigableScopes(regions);
   const label = (r) => `<span>${escapeHtml(r.name)}</span>${r.works != null ? `<small>${escapeHtml(formatCount(r.works))} works</small>` : ""}`;
   function build(query) {
-    items = matchScopes(regions, query).slice(0, 80);
+    const matches = matchScopes(visibleRegions, query);
+    const countries = matches.filter((region) => region.kind !== "world" && region.kind !== "continent");
+    const aggregates = matches.filter((region) => region.kind === "world" || region.kind === "continent");
+    items = [...countries, ...aggregates].slice(0, 80);
+    const options = (rows, offset) => rows.map((r, i) => `<li role="option" id="ss-opt-${offset + i}" data-slug="${escapeHtml(r.slug)}" aria-selected="false">${label(r)}</li>`).join("");
     list.innerHTML = items.length
-      ? items.map((r, i) => `<li role="option" id="ss-opt-${i}" data-slug="${escapeHtml(r.slug)}" aria-selected="false">${label(r)}</li>`).join("")
+      ? options(countries.slice(0, items.length), 0) +
+        (aggregates.length && items.length > countries.length
+          ? `<li class="ss-group" role="presentation">World and continents</li>${options(aggregates.slice(0, items.length - countries.length), countries.length)}` : "")
       : `<li class="ss-empty" role="presentation">No scope matches "${escapeHtml(query)}".</li>`;
     active = -1;
     input.removeAttribute("aria-activedescendant");

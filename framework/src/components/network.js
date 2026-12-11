@@ -160,7 +160,12 @@ export async function mountNetwork(scope = regionSlug()) {
       url: (path) => regionFileUrl(scope, path)
     });
   } catch (error) {
-    message.textContent = "The collaboration network could not be loaded. Try again later.";
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "atlas-btn atlas-btn--secondary";
+    retry.textContent = "Retry";
+    retry.addEventListener("click", () => mountNetwork(scope));
+    message.replaceChildren(document.createTextNode("The collaboration network could not be loaded. "), retry);
     status.textContent = "Network unavailable.";
     return;
   }

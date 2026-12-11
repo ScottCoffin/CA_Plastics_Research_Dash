@@ -52,6 +52,9 @@ ALWAYS_KEYS = ("id", "name", "type")
 STATUS_OPEN = "open_to_ambassadors"
 LISTED_STATUSES = ("active", "planned")
 SLUG_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+AGGREGATE_SLUGS = frozenset(
+    {"world", "africa", "asia", "europe", "north-america", "south-america", "oceania"}
+)
 
 
 def _fold(name: str) -> str:
@@ -71,6 +74,11 @@ def worker_regions(path: Path = DEPLOYED_REGIONS) -> frozenset[str]:
         isinstance(slug, str) and SLUG_PATTERN.fullmatch(slug) for slug in regions
     ):
         raise ValueError(f"{path}: expected a 'regions' list of region slugs")
+    aggregates = sorted(set(regions) & AGGREGATE_SLUGS)
+    if aggregates:
+        raise ValueError(
+            f"{path}: aggregate scopes cannot be Worker ambassador regions: {', '.join(aggregates)}"
+        )
     return frozenset(regions)
 
 
@@ -83,6 +91,8 @@ def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> d
     shared_index = framework_src / "[scope]" / "index.md"
     regions: list[dict[str, Any]] = []
     for entry in registry.get("regions", []):
+        if entry.get("kind") in {"world", "continent"}:
+            raise ValueError("aggregate scopes cannot be enrolled as ambassador regions")
         slug = entry.get("slug")
         if entry.get("status") not in LISTED_STATUSES or entry.get("tier") == "root":
             continue

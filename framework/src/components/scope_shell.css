@@ -16,6 +16,7 @@
 .ss-combo li[role="option"] small { color: var(--pv-ink-2); }
 .ss-combo li[aria-selected="true"], .ss-combo li[role="option"]:hover { background: var(--pv-wash); outline: 1px solid var(--pv-ink); }
 .ss-empty { padding: 0.5rem 0.6rem; color: var(--pv-ink-2); }
+.ss-group { padding: 0.55rem 0.6rem 0.25rem; color: var(--pv-ink-2); font-size: 0.75rem; font-weight: 700; }
 .ss-search { display: flex; gap: 0.4rem; }
 .ss-search button { min-height: 2.5rem; padding: 0.4rem 0.9rem; border: 1px solid var(--pv-ink); border-radius: 0; background: transparent; color: var(--pv-ink); font: inherit; cursor: pointer; }
 .ss-search button:hover { background: var(--pv-ink); color: var(--pv-paper); }

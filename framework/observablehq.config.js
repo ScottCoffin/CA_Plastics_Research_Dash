@@ -63,6 +63,19 @@ function topNav(path) {
       (current ? " atlas-topnav__button--current" : "") + '" aria-expanded="false" aria-controls="' + id + '">' +
       name + '</button><div class="atlas-topnav__panel" id="' + id + '" hidden><ul>' + links + "</ul></div></li>";
   });
+  const aggregates = ATLAS_REGIONS.filter(({kind, deepDiveReady}) =>
+    (kind === "world" || kind === "continent") && deepDiveReady === true
+  );
+  if (aggregates.length) {
+    const name = "World and continents";
+    const id = "atlas-topnav-world-and-continents";
+    const current = aggregates.some(({slug}) => path.startsWith("/" + slug + "/"));
+    const links = aggregates.map(({slug, name: label}) => '<li><a class="atlas-topnav__link" href="./' + slug + '/"' +
+      (path.startsWith("/" + slug + "/") ? ' aria-current="page"' : "") + ">" + label + "</a></li>").join("");
+    groups.push('<li class="atlas-topnav__item"><button type="button" class="atlas-topnav__button' +
+      (current ? " atlas-topnav__button--current" : "") + '" aria-expanded="false" aria-controls="' + id + '">' +
+      name + '</button><div class="atlas-topnav__panel" id="' + id + '" hidden><ul>' + links + "</ul></div></li>");
+  }
   return '<nav class="atlas-topnav" aria-label="Primary"><ul class="atlas-topnav__list">' + groups.join("") + "</ul></nav>";
 }
 
@@ -165,6 +178,16 @@ function globalTopLinks(authorsHref) {
   return `<li><a href="./">Home</a></li><li><a href="./explore">Evidence map</a></li><li><a href="${authorsHref}">Authors</a></li><li><a href="./groups">Groups</a></li><li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li><li><a class="pv-gnav-btn" href="./updates">Get updates</a></li>`;
 }
 
+function aggregateMenu() {
+  const rows = ATLAS_REGIONS.filter(({kind, deepDiveReady}) =>
+    (kind === "world" || kind === "continent") && deepDiveReady === true
+  );
+  if (!rows.length) return "";
+  return `<ul class="pv-menu-aggregates" aria-label="World and continents">${rows.map(({slug, name}) =>
+    `<li><a href="./${slug}/">${name}</a></li>`
+  ).join("")}</ul>`;
+}
+
 function regionHeader({title, path}) {
   const shell = regionShell(path);
   if (!shell) return atlasHeader({title, path});
@@ -178,7 +201,7 @@ function regionHeader({title, path}) {
   <span class="pv-region-context"><a href="${home}">${context}</a><span aria-hidden="true">/</span><span aria-current="page">${current || title || "Overview"}</span></span>
   <form class="pv-region-search" action="${region ? "./search" : "./california/search?scope=global"}" method="get" role="search" aria-label="${region ? `Search ${shell.search} evidence map` : "Search regions and authors"}" data-atlas-site-search${region ? "" : ' data-atlas-search-scope="global"'}><label for="pv-region-q">${region ? `Search ${shell.search}` : "Search regions and authors"}</label><input id="pv-region-q" name="q" type="search" placeholder="${region ? shell.search : "Regions or authors"}"/><button type="submit">Search</button></form>
   <nav class="pv-gnav" aria-label="Site"><ul>${links}</ul></nav>
-  <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${shell.search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}${globalSearchList}<ul class="pv-menu-global pv-region-menu-main" aria-label="Site">${links}</ul></nav></details>
+  <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${shell.search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}${globalSearchList}${aggregateMenu()}<ul class="pv-menu-global pv-region-menu-main" aria-label="Site">${links}</ul></nav></details>
 </div>`;
 }
 

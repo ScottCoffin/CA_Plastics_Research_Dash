@@ -591,8 +591,19 @@
           });
         },
         function () {
-          status.textContent =
-            "The search index could not be loaded. Browse the Authors page or try again later.";
+          if (REGION_ROW && (REGION_ROW.kind === "world" || REGION_ROW.kind === "continent")) {
+            status.textContent = "The search data could not be loaded. ";
+            var retry = el("button", {type: "button", class: "atlas-btn atlas-btn--secondary"}, "Retry");
+            retry.addEventListener("click", function () {
+              store.promise = null;
+              store.status = "idle";
+              show();
+            });
+            status.appendChild(retry);
+          } else {
+            status.textContent =
+              "The search index could not be loaded. Browse the Authors page or try again later.";
+          }
         }
       );
     }

@@ -36,3 +36,15 @@ def test_aggregate_reader_partition_loading_and_links_are_capability_gated() -> 
     assert 'aggregate ? "views/network.json" : "network.json"' in network
     assert 'REGION_ROW.kind === "world" || REGION_ROW.kind === "continent"' in search
     assert "in preparation" not in search.lower()
+
+    overview = (ROOT / "framework/src/components/region_page.js").read_text(encoding="utf-8")
+    assert "This view's data could not be loaded." in overview
+    assert "data-region-retry" in overview
+    assert 'textContent = "Network unavailable."' in network
+    assert 'retry.textContent = "Retry"' in network
+    assert 'replaceChildren("Could not load the evidence data. ", retry)' in (
+        ROOT / "framework/src/components/evidence.js"
+    ).read_text(encoding="utf-8")
+    assert 'id="expert-retry"' in experts
+    assert 'id="institution-retry"' in institutions
+    assert "The search data could not be loaded." in search

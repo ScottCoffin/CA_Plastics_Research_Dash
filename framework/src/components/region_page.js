@@ -371,7 +371,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
 }
 
 const LOADING = `<p class="rg-state" role="status">Loading the region…</p>`;
-const FAILED = `<p class="rg-state rg-state-error" role="alert">The region data could not be loaded. Reload the page to try again.</p>`;
+const FAILED = `<p class="rg-state rg-state-error" role="alert">This view's data could not be loaded. Try again.</p><button class="atlas-btn atlas-btn--secondary" type="button" data-region-retry>Retry</button>`;
 
 // Delegated handler for the Chart/Table toggles (one group per chart).
 export function onToggle(event) {
@@ -396,7 +396,10 @@ async function regionInstitutionIds(slug) {
 
 export async function mountRegion(root, slug, {loadInstitutionIds = true} = {}) {
   root.innerHTML = LOADING;
-  root.onclick = onToggle;
+  root.onclick = (event) => {
+    if (event.target.closest?.("[data-region-retry]")) mountRegion(root, slug, {loadInstitutionIds});
+    else onToggle(event);
+  };
   let model = null;
   try {
     const response = await fetch(regionFileUrl(slug, "region.json"), {cache: "no-cache"});
