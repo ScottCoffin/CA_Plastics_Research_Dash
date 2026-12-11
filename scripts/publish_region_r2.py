@@ -598,6 +598,7 @@ def main(argv: list[str] | None = None) -> int:
                 "puts": plan.write_count,
                 "bytes": plan.bytes,
                 "object_puts": len(changed),
+                "already_uploaded": plan.already_uploaded,
                 "manifest_put": bool(plan.write_count and plan.write_count > len(changed)),
                 "changed_objects": changed,
                 "removed_references": removed,
@@ -606,7 +607,12 @@ def main(argv: list[str] | None = None) -> int:
                     "allowlisted changes are candidates; prior object bytes are unavailable"
                 ),
             }
-            print(f"{slug}: {plan.write_count:,} PUTs, {plan.bytes:,} bytes")
+            resumed = (
+                f"; {plan.already_uploaded:,} objects already uploaded by an interrupted run"
+                if plan.already_uploaded
+                else ""
+            )
+            print(f"{slug}: {plan.write_count:,} PUTs, {plan.bytes:,} bytes{resumed}")
 
         if not args.apply and not (args.remote or args.previous_manifests):
             print("Offline dry run: counting all files and manifests as new.")

@@ -463,5 +463,5 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | PERF-1 /groups | Codex Luna (atlas114) | Opening payload + per-scope files, lazy-mounted sections, reserved space | Accepted after 2 correction rounds (drop 12 MB per-scope rosters; World roster was empty) and lead ruff fixes |
 | 2026-12-10 | AUTHOR-PROFILE-ONE L2 | Codex Luna (atlas115) | Uncap GX-5, CA expert stubs, sitemap dedupe, S3.8 checks | Accepted; lead replaced 3 literal California strings with REGION_PATH (region-name ratchet) |
 | 2026-12-10 | AUTHOR-PROFILE-ONE datasets | Codex Luna (atlas112) | Collapse DataCite version and same-title duplicates | Accepted unchanged |
-| 2026-12-11 | EXPLORE-DEEPDIVE slice 4 | Codex Luna (atlas112) | Interruption/rollback/ledger tests for aggregate R2 publish | Pending |
+| 2026-12-11 | EXPLORE-DEEPDIVE slice 4 | Codex Luna (atlas112) | Interruption/rollback/ledger tests for aggregate R2 publish | Accepted after 2 rounds: its test exposed retry re-uploads; resume journal added; Codex Sol review found unverified skips (HIGH) and crash on corrupt journal (MEDIUM), both fixed |
 | 2026-12-11 | A11Y-DESIGN-2 slice 3 + VD-26 | Codex Luna (atlas113) | Design audit table and H/M fixes | Pending |

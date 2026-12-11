@@ -457,6 +457,8 @@ class PublishPlan:
     shards: tuple[str, ...]
     write_count: int
     bytes: int
+    already_uploaded: int = 0
+    unverified_resume: int = 0
 
 
 def plan_publish(
@@ -476,6 +478,7 @@ def plan_publish(
 
 
 def _atomic_write(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
         temporary = Path(stream.name)
         stream.write(data)
@@ -494,6 +497,45 @@ def _atomic_write(path: Path, data: bytes) -> None:
                 time.sleep(0.05 * 2**attempt)
     finally:
         temporary.unlink(missing_ok=True)
+
+
+def _journal_path(counter: Path, target_id: str) -> Path:
+    """Return a filesystem-safe journal path scoped to one R2 bucket prefix."""
+    safe_id = sha256(target_id.encode("utf-8")).hexdigest()
+    return counter.parent / "r2_journal" / f"{safe_id}.json"
+
+
+def _read_journal(path: Path, fingerprint: str) -> tuple[dict[str, str], bool]:
+    """Read matching journal hashes; the boolean reports a stale target digest."""
+    try:
+        raw = json.loads(path.read_bytes())
+    except FileNotFoundError:
+        return {}, False
+    except (OSError, ValueError, UnicodeError):
+        return {}, True
+    if not isinstance(raw, dict) or not isinstance(raw.get("objects"), dict):
+        return {}, True
+    if raw.get("fingerprint") != fingerprint:
+        return {}, True
+    objects = raw["objects"]
+    if any(
+        not isinstance(key, str) or not isinstance(value, str) or not HEX_DIGEST.fullmatch(value)
+        for key, value in objects.items()
+    ):
+        return {}, True
+    return objects, False
+
+
+def _write_journal(path: Path, fingerprint: str, objects: Mapping[str, str]) -> None:
+    body = (
+        json.dumps(
+            {"fingerprint": fingerprint, "objects": dict(sorted(objects.items()))},
+            separators=(",", ":"),
+            sort_keys=True,
+        ).encode()
+        + b"\n"
+    )
+    _atomic_write(path, body)
 
 
 @contextmanager
@@ -574,11 +616,18 @@ class PublishTarget:
     previous_path: Path | None = None
     aggregate: bool = False
 
-    def prepare(self, counter: Path, full_rewrite: bool) -> tuple[PublishPlan, Path | None, str]:
+    def prepare(
+        self, counter: Path, full_rewrite: bool, *, apply: bool = False, workers: int = 1
+    ) -> tuple[PublishPlan, Path | None, str, Path | None, dict[str, str], bool]:
         fingerprint = self.manifest.fingerprint
         pending = None
+        journal = None
+        uploaded: dict[str, str] = {}
+        stale_journal = False
         if self.client is not None:
             pending = counter.with_name(f"{counter.name}.{self.client.target_id}.pending")
+            journal = _journal_path(counter, self.client.target_id)
+            uploaded, stale_journal = _read_journal(journal, fingerprint)
             try:
                 saved = pending.read_text(encoding="ascii")
             except FileNotFoundError:
@@ -596,10 +645,48 @@ class PublishTarget:
             baseline = self.client.get_manifest() if self.client else None
         previous = self.parse_previous(baseline) if baseline is not None else None
         plan = plan_publish(self.manifest, previous, full_rewrite=full_rewrite)
+        candidates = tuple(
+            key for key in plan.shards if uploaded.get(key) == self.manifest.objects[key].sha256
+        )
+        if apply and candidates:
+            assert self.client is not None
+
+            def is_present(key: str) -> tuple[str, bool]:
+                info = self.manifest.objects[key]
+                headers = self.client.head(key)
+                valid = headers is not None and (
+                    headers.get("x-amz-meta-sha256") == info.sha256
+                    and headers.get("content-length") == str(info.bytes)
+                )
+                return key, valid
+
+            if workers == 1:
+                checked = map(is_present, candidates)
+                resumed = tuple(key for key, valid in checked if valid)
+            else:
+                with ThreadPoolExecutor(max_workers=workers) as pool:
+                    checked = pool.map(is_present, candidates)
+                    resumed = tuple(key for key, valid in checked if valid)
+        else:
+            resumed = candidates
+        unverified = len(candidates) if not apply else 0
+        if resumed:
+            skipped = set(resumed)
+            remaining = tuple(key for key in plan.shards if key not in skipped)
+            plan = PublishPlan(
+                remaining,
+                len(remaining) + 1 if plan.write_count else 0,
+                sum(self.manifest.objects[key].bytes for key in remaining)
+                + (len(self.manifest.body) if plan.write_count else 0),
+                len(resumed) if apply else 0,
+                unverified,
+            )
+        elif unverified:
+            plan = PublishPlan(plan.shards, plan.write_count, plan.bytes, 0, unverified)
         # A partial run may overwrite objects before advancing the manifest. Pin the attempted
         # build and any full-rewrite mode until all writes succeed.
         marker = fingerprint + (":rewrite" if full_rewrite else "")
-        return plan, pending, marker
+        return plan, pending, marker, journal, uploaded, stale_journal
 
 
 def publish_many(
@@ -625,17 +712,24 @@ def publish_many(
     if apply and any(target.client is None for target in targets):
         raise PublishError("R2 credentials are required for upload.")
     with _publish_lock(counter) if apply or after_publish is not None else nullcontext():
-        ready = [target.prepare(counter, full_rewrite) for target in targets]
-        for target, (plan, _, _) in zip(targets, ready, strict=True):
+        ready = [
+            target.prepare(counter, full_rewrite, apply=apply, workers=workers)
+            for target in targets
+        ]
+        for target, (plan, _, _, _, _, _) in zip(targets, ready, strict=True):
             report(target, plan)
         budget = WriteBudget(counter, ceiling, max_writes, clock)
         # Remote retirement includes LIST charges and needs one combined preflight after planning.
         if apply or after_publish is None:
-            budget.preflight(sum(plan.write_count for plan, _, _ in ready))
+            budget.preflight(sum(plan.write_count for plan, _, _, _, _, _ in ready))
         if apply:
-            for target, (plan, pending, marker) in zip(targets, ready, strict=True):
+            for target, (plan, pending, marker, journal, uploaded, stale_journal) in zip(
+                targets, ready, strict=True
+            ):
                 client = target.client
                 assert client is not None and pending is not None
+                if journal is not None and stale_journal:
+                    journal.unlink(missing_ok=True)
                 if plan.write_count:
                     budget.preflight(plan.write_count)
                     _atomic_write(pending, marker.encode("ascii"))
@@ -645,14 +739,17 @@ def publish_many(
                         with lock:
                             budget.reserve_attempt()
 
-                    def put_shard(key: str, target: PublishTarget = target) -> None:
+                    def put_shard(key: str, target: PublishTarget = target) -> tuple[str, str]:
                         body = (target.folder / key).read_bytes()
                         info = target.manifest.objects[key]
                         if len(body) != info.bytes or sha256(body).hexdigest() != info.sha256:
                             raise PublishError(
                                 "A local shard differs from the manifest. Rebuild the shards."
                             )
-                        target.client.put(key, body, charge)  # type: ignore[union-attr]
+                        target.client.put(  # type: ignore[union-attr]
+                            key, body, charge, metadata={"sha256": info.sha256}
+                        )
+                        return key, info.sha256
 
                     # Pointer files (summaries, the evidence core) go up only after every object
                     # they name, so a reader never meets a pointer whose targets are missing.
@@ -663,18 +760,41 @@ def publish_many(
                         [k for k in plan.shards if not _is_pointer(k, aggregate=target.aggregate)],
                         pointers,
                     ):
+                        succeeded = []
+                        failure = None
                         if workers == 1:
                             for key in batch:
-                                put_shard(key)
+                                try:
+                                    succeeded.append(put_shard(key))
+                                except BaseException as exc:
+                                    failure = exc
+                                    break
                         else:
+                            from concurrent.futures import as_completed
+
                             with ThreadPoolExecutor(max_workers=workers) as pool:
-                                # list() re-raises the first failure; nothing later is written.
-                                list(pool.map(put_shard, batch))
+                                futures = [pool.submit(put_shard, key) for key in batch]
+                                for future in as_completed(futures):
+                                    try:
+                                        succeeded.append(future.result())
+                                    except BaseException as exc:
+                                        if failure is None:
+                                            failure = exc
+                        uploaded.update(succeeded)
+                        if journal is not None and succeeded:
+                            _write_journal(journal, target.manifest.fingerprint, uploaded)
+                        if failure is not None:
+                            raise failure
                     client.put(MANIFEST_KEY, target.manifest.body, budget.reserve_attempt)
+                    if journal is not None:
+                        journal.unlink(missing_ok=True)
+                elif journal is not None:
+                    # The current remote manifest already proves this target was promoted.
+                    journal.unlink(missing_ok=True)
                 pending.unlink(missing_ok=True)
         if after_publish is not None:
             after_publish(budget)
-        return tuple(plan for plan, _, _ in ready)
+        return tuple(plan for plan, _, _, _, _, _ in ready)
 
 
 def publish(

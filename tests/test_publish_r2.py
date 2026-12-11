@@ -57,6 +57,12 @@ def _transport(monkeypatch, responses):
     return requests
 
 
+def _head_response(**headers):
+    response = io.BytesIO(b"")
+    response.headers = headers
+    return response
+
+
 def test_dropped_connection_is_retried_then_succeeds(tmp_path, monkeypatch):
     folder = tmp_path / "shards"
     _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
@@ -310,6 +316,205 @@ def test_interrupted_publish_pins_build_until_a_full_rewrite(tmp_path, monkeypat
         SECOND,
         MANIFEST,
     ]
+
+
+def test_interrupted_publish_journal_resumes_and_is_removed_after_promotion(tmp_path, monkeypatch):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    counter = tmp_path / "counter.json"
+    requests = _transport(monkeypatch, [404, b"", 403])
+    client = _client()
+    with pytest.raises(r2.PublishError, match="HTTP 403"):
+        r2.publish(folder, counter, client=client, apply=True, clock=lambda: NOW)
+
+    journal = r2._journal_path(counter, client.target_id)
+    saved = json.loads(journal.read_bytes())
+    assert saved["fingerprint"] == r2.parse_manifest((folder / MANIFEST).read_bytes()).fingerprint
+    assert saved["objects"] == {FIRST: sha256(b"{}").hexdigest()}
+
+    requests = _transport(
+        monkeypatch,
+        [
+            404,
+            _head_response(
+                **{"Content-Length": "2", "X-Amz-Meta-Sha256": sha256(b"{}").hexdigest()}
+            ),
+            b"",
+            b"",
+        ],
+    )
+    client = _client()
+    reports = []
+    plan = r2.publish(
+        folder,
+        counter,
+        client=client,
+        apply=True,
+        clock=lambda: NOW,
+        report=reports.append,
+    )
+    assert plan.already_uploaded == 1
+    assert reports[0].already_uploaded == 1
+    assert plan.shards == (SECOND,)
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("GET", MANIFEST),
+        ("HEAD", FIRST),
+        ("PUT", SECOND),
+        ("PUT", MANIFEST),
+    ]
+    assert not journal.exists()
+
+
+def test_new_target_digest_discards_old_journal_on_full_rewrite(tmp_path, monkeypatch):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    counter = tmp_path / "counter.json"
+    requests = _transport(monkeypatch, [404, b"", 403])
+    client = _client()
+    with pytest.raises(r2.PublishError, match="HTTP 403"):
+        r2.publish(folder, counter, client=client, apply=True, clock=lambda: NOW)
+    journal = r2._journal_path(counter, client.target_id)
+    assert journal.exists()
+
+    _manifest(folder, {FIRST: b'{"v":2}', SECOND: b"[]"})
+    requests = _transport(monkeypatch, [404, b"", 403])
+    client = _client()
+    with pytest.raises(r2.PublishError, match="HTTP 403"):
+        r2.publish(
+            folder,
+            counter,
+            client=client,
+            apply=True,
+            full_rewrite=True,
+            clock=lambda: NOW,
+        )
+    replaced = json.loads(journal.read_bytes())
+    current = r2.parse_manifest((folder / MANIFEST).read_bytes())
+    assert replaced["fingerprint"] == current.fingerprint
+    assert replaced["objects"] == {FIRST: current.objects[FIRST].sha256}
+
+    requests = _transport(
+        monkeypatch,
+        [
+            404,
+            _head_response(
+                **{"Content-Length": "7", "X-Amz-Meta-Sha256": sha256(b'{"v":2}').hexdigest()}
+            ),
+            b"",
+            b"",
+        ],
+    )
+    client = _client()
+    plan = r2.publish(
+        folder, counter, client=client, apply=True, full_rewrite=True, clock=lambda: NOW
+    )
+    assert plan.already_uploaded == 1
+    assert plan.shards == (SECOND,)
+    assert [_key(request) for request in requests if request.method == "PUT"] == [
+        SECOND,
+        MANIFEST,
+    ]
+    assert not journal.exists()
+
+
+@pytest.mark.parametrize(
+    "head_result",
+    [404, _head_response(**{"Content-Length": "2", "X-Amz-Meta-Sha256": "0" * 64})],
+)
+def test_interrupted_publish_reuploads_missing_or_overwritten_journal_object(
+    tmp_path, monkeypatch, head_result
+):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    counter = tmp_path / "counter.json"
+    client = _client()
+    journal = r2._journal_path(counter, client.target_id)
+    journal.parent.mkdir(parents=True)
+    fingerprint = r2.parse_manifest((folder / MANIFEST).read_bytes()).fingerprint
+    r2._write_journal(journal, fingerprint, {FIRST: sha256(b"{}").hexdigest()})
+
+    requests = _transport(monkeypatch, [404, head_result, b"", b"", b""])
+    plan = r2.publish(folder, counter, client=_client(), apply=True, clock=lambda: NOW)
+    assert plan.already_uploaded == 0
+    assert plan.shards == (FIRST, SECOND)
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("GET", MANIFEST),
+        ("HEAD", FIRST),
+        ("PUT", FIRST),
+        ("PUT", SECOND),
+        ("PUT", MANIFEST),
+    ]
+    assert json.loads(counter.read_bytes())["2026-11"] == 3
+
+
+@pytest.mark.parametrize("journal_bytes", [b'{"fingerprint":', b'{"objects": []}'])
+def test_invalid_interrupted_publish_journal_falls_back_to_full_upload(
+    tmp_path, monkeypatch, journal_bytes
+):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    counter = tmp_path / "counter.json"
+    client = _client()
+    journal = r2._journal_path(counter, client.target_id)
+    journal.parent.mkdir(parents=True)
+    journal.write_bytes(journal_bytes)
+
+    requests = _transport(monkeypatch, [404, b"", b"", b""])
+    plan = r2.publish(folder, counter, client=_client(), apply=True, clock=lambda: NOW)
+    assert plan.shards == (FIRST, SECOND)
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("GET", MANIFEST),
+        ("PUT", FIRST),
+        ("PUT", SECOND),
+        ("PUT", MANIFEST),
+    ]
+    assert not journal.exists()
+
+
+def test_gx3_publish_cli_resumes_interrupted_upload(tmp_path, monkeypatch, capsys):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+
+    class Store:
+        target_id = "gx3-test-prefix"
+
+        def __init__(self):
+            self.objects = {}
+            self.fail = True
+            self.puts = []
+
+        def get_manifest(self):
+            return self.objects.get(MANIFEST)
+
+        def head(self, key):
+            body = self.objects.get(key)
+            if body is None:
+                return None
+            return {
+                "content-length": str(len(body)),
+                "x-amz-meta-sha256": sha256(body).hexdigest(),
+            }
+
+        def put(self, key, body, charge, **kwargs):
+            charge()
+            self.puts.append(key)
+            if key == SECOND and self.fail:
+                self.fail = False
+                raise r2.PublishError("injected failure")
+            self.objects[key] = body
+
+    store = Store()
+    monkeypatch.setattr(publish_r2, "load_credentials", lambda *_args: object())
+    monkeypatch.setattr(publish_r2, "R2Client", lambda *_args: store)
+    args = ["--shards", str(folder), "--counter", str(tmp_path / "counter.json")]
+    assert publish_r2.main(["--apply", *args]) == 1
+    assert store.puts == [FIRST, SECOND]
+
+    store.puts.clear()
+    assert publish_r2.main(args) == 0
+    assert "1 interrupted objects resumable (unverified; dry run)" in capsys.readouterr().out
+    assert publish_r2.main(["--apply", *args]) == 0
+    assert store.puts == [SECOND, MANIFEST]
 
 
 def test_apply_stops_if_local_shard_differs_from_manifest(tmp_path, monkeypatch):

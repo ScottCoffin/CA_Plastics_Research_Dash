@@ -39,9 +39,19 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("Write limits must be nonnegative.")
 
     def report(plan: PublishPlan) -> None:
+        resumed = (
+            f"; {plan.already_uploaded:,} objects already uploaded by an interrupted run"
+            if plan.already_uploaded
+            else ""
+        )
+        unverified = (
+            f"; {plan.unverified_resume:,} interrupted objects resumable (unverified; dry run)"
+            if plan.unverified_resume
+            else ""
+        )
         print(
             f"{'Apply' if args.apply else 'Dry run'}: {plan.write_count:,} PUTs "
-            f"({len(plan.shards):,} shards), {plan.bytes:,} bytes"
+            f"({len(plan.shards):,} shards), {plan.bytes:,} bytes{resumed}{unverified}"
         )
 
     try:
