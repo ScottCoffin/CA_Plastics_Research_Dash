@@ -117,6 +117,9 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
   if (page === "about" && fixed.includes('data-coverage="works"')) {
     fixed = fillAboutCoverage(fixed);
   }
+  if (page === "author" && !fixed.includes("author_page.js")) {
+    fixed = fixed.replace("</body>", '<script type="module" src="./assets/author_page.js"></script>\n</body>');
+  }
   const [scopeSlug, view] = page.split("/");
   const sharedShellPage = page === "author" || (
     REGION_SHELL_VIEWS.has(view) && ATLAS_REGIONS.some(({slug}) => slug === scopeSlug)
@@ -146,6 +149,23 @@ export function copyRegionalShellAssets(output = dist) {
   mkdirSync(join(assets, "fonts"), {recursive: true});
   copyFileSync(join(siteAssets, "region_shell.css"), join(assets, "region_shell.css"));
   for (const asset of REGION_SHELL_ASSETS) copyFileSync(join(siteAssets, asset), join(assets, asset));
+}
+
+// Framework gives source modules content-hashed names. Publish a stable entrypoint for the shared
+// works table so canonical static pages can import the same table after site assembly.
+export function copyAuthorTableAssets(output = dist) {
+  const components = join(output, "_import", "components");
+  const names = readdirSync(components);
+  const table = names.find(name => /^ev_table\.[a-f0-9]+\.js$/.test(name));
+  const model = names.find(name => /^ev_table_model\.[a-f0-9]+\.js$/.test(name));
+  if (!table || !model) throw new Error(`Could not resolve built works table modules in ${components}`);
+  const assets = join(output, "assets");
+  mkdirSync(assets, {recursive: true});
+  writeFileSync(join(assets, "author_works_table.js"),
+    `export {mountWorksTable} from "../_import/components/${table}";\n` +
+    `export {profileRowsFromWorks} from "../_import/components/${model}";\n`);
+  copyFileSync(join(here, "..", "src", "components", "ev_table.css"), join(assets, "author_works_table.css"));
+  return {table, model};
 }
 
 function addGlobalHead(html) {
@@ -299,6 +319,7 @@ function walk(dir, out = []) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   copyRegionalShellAssets(dist);
+  copyAuthorTableAssets(dist);
   let changed = 0;
   for (const file of walk(dist)) {
     const before = readFileSync(file, "utf8");

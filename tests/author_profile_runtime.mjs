@@ -11,6 +11,7 @@ import {
   renderStats,
   renderTopics,
 } from "../site/assets/author_profile.js";
+import {loadGlobalAuthor, mountAuthorProfile as mountStaticAuthorProfile} from "../site/assets/author_page.js";
 
 const works = [
   {work_id: "W1", year: 2020, domain_tags: ["microplastics", "water_quality"], facet_tags: ["microplastics"]},
@@ -137,6 +138,75 @@ assert.equal(topicButton.pressed, "true");
 assert.equal(topicReceived, "microplastics");
 
 console.log("author profile runtime checks passed");
+
+// The canonical page reads the same shard loader and keeps its static fallback visible on failures.
+{
+  globalThis.location = {href: "https://plastiverse.live/authors/A123/"};
+  const cryptoApi = {subtle: {digest: async () => Uint8Array.from([0, 0, 1]).buffer}};
+  const fixtureRecord = {author: {author_id: "A123", name: "Fixture Author", work_count: 1}, works: [
+    {work_id: "W123", title: "One fixture work", year: 2024}
+  ]};
+  const loaded = await loadGlobalAuthor("A123", {
+    cryptoApi,
+    fetchImpl: async () => ({status: 200, ok: true, json: async () => ({schema: "gx3-author-shard-v1", authors: {A123: fixtureRecord}})})
+  });
+  assert.equal(loaded.status, "found");
+  assert.equal(loaded.record.works.length, 1);
+  const unavailable = await loadGlobalAuthor("A124", {
+    cryptoApi,
+    fetchImpl: async () => { throw new Error("fixture shard unavailable"); }
+  });
+  assert.equal(unavailable.status, "error");
+
+  let staticContent = {hidden: false, textContent: "Static author page"};
+  let retry;
+  const retryButton = {addEventListener(_name, handler) { retry = handler; }};
+  globalThis.document = {getElementById: () => staticContent};
+  const root = {
+    hidden: true,
+    dataset: {},
+    parentElement: {querySelector: () => null},
+    innerHTML: "",
+    querySelector(selector) {
+      if (selector === ".author-profile__works") return {innerHTML: ""};
+      if (selector === "[data-author-retry]") return retryButton;
+      return null;
+    },
+    querySelectorAll() { return []; }
+  };
+  const mountWorks = async () => ({setTopic() {}});
+  let loadAttempts = 0;
+  const loadWithRetry = async () => {
+    loadAttempts += 1;
+    return loadAttempts === 1 ? unavailable : {status: "found", source: {kind: "fallback"}, raw: fixtureRecord};
+  };
+  await mountStaticAuthorProfile(root, {id: "A123", mountWorks, load: loadWithRetry});
+  assert.equal(staticContent.hidden, false, "static content remains visible when the shard is unavailable");
+  assert.equal(staticContent.textContent, "Static author page");
+  assert.match(root.innerHTML, /<h2>Author profile unavailable<\/h2>/, "static pages use a secondary heading for the load error");
+  assert.equal(root.hidden, false);
+  assert.match(root.innerHTML, /Retry loading/);
+  assert.equal(typeof retry, "function");
+  retry();
+  await new Promise((resolve) => setTimeout(resolve, 0));
+  assert.equal(staticContent.hidden, true, "static fallback hides only after profile mounting succeeds");
+  assert.equal(loadAttempts, 2);
+  assert.match(root.innerHTML, /author-profile__works/);
+
+  staticContent = {hidden: false, textContent: "Static author page"};
+  await mountStaticAuthorProfile(root, {id: "A999", load: async () => ({status: "suppressed"})});
+  assert.match(root.innerHTML, /Author not found/);
+  assert.match(root.innerHTML, /<h2>Author not found<\/h2>/, "static pages use a secondary heading for not-found");
+  assert.doesNotMatch(root.innerHTML, /0 works|0 citations/);
+  assert.equal(staticContent.hidden, false);
+  globalThis.document = {getElementById: () => null};
+  await mountStaticAuthorProfile(root, {id: "A999", load: async () => ({status: "not-found"})});
+  assert.match(root.innerHTML, /<h1>Author not found<\/h1>/, "the /author shell retains its page heading");
+  await mountStaticAuthorProfile(root, {id: "A124", load: async () => ({status: "error"})});
+  assert.match(root.innerHTML, /<h1>Author profile unavailable<\/h1>/, "the /author shell retains its error heading");
+  delete globalThis.document;
+  console.log("canonical static author hydration checks passed");
+}
 
 // Header photo, bio and researcher links (lead, 2026-12-10): HTTPS only, escaped, both photo shapes.
 {

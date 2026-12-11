@@ -184,6 +184,7 @@ export function normaliseProfile(source, raw) {
     id,
     name: text(author.name || author.display_name) || "Unnamed author",
     scope: text(descriptor.scope),
+    scopeName: text(descriptor.scopeName),
     provenance: kind === "california" ? "California research corpus" : kind === "region" ? `${text(descriptor.scopeName) || "regional"} research corpus` : kind === "gx3" ? "global plastics corpus" : "published corpus",
     sourceKind: kind,
     // UX-29: California author files say when an author's latest affiliation is outside California.
@@ -334,13 +335,14 @@ export function renderCoauthors(model) {
   return section("Co-authors", body, "author-profile__coauthors-section");
 }
 
-export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks} = {}) {
+export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks, onMounted} = {}) {
   if (!root || typeof load !== "function") throw new TypeError("A root element and load function are required");
   root.innerHTML = '<p class="author-profile__state" role="status">Loading author profile…</p>';
   try {
     const result = await load(id, scope);
-    if (!result || result.status === "not-found") {
-      root.innerHTML = '<div class="author-profile__state"><h1>Author not found</h1><p>This author is not in the published profile set.</p></div>';
+    if (!result || result.status === "not-found" || result.status === "suppressed") {
+      const heading = globalThis.document?.getElementById("author-static-content") ? "h2" : "h1";
+      root.innerHTML = `<div class="author-profile__state"><${heading}>Author not found</${heading}><p>This author is not in the published profile set.</p></div>`;
       return null;
     }
     if (result.status === "error") throw result.error || new Error("Author profile unavailable");
@@ -356,9 +358,18 @@ export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks
       button.setAttribute("aria-pressed", String(pressed));
       worksController?.setTopic?.(pressed ? button.dataset.topic : "");
     }));
+    const staticFallback = globalThis.document?.getElementById("author-static-content");
+    if (staticFallback) staticFallback.hidden = true;
+    onMounted?.(model);
     return model;
   } catch {
-    root.innerHTML = '<div class="author-profile__state" role="alert"><h1>Author profile unavailable</h1><p>This profile could not be loaded. Check your connection and try again.</p></div>';
+    const hasStatic = Boolean(globalThis.document?.getElementById("author-static-content"));
+    const heading = hasStatic ? "h2" : "h1";
+    const detail = hasStatic ? "The static profile remains available below." : "Check your connection and try again.";
+    root.innerHTML = `<div class="author-profile__state" role="alert"><${heading}>Author profile unavailable</${heading}><p>This profile could not be loaded. ${detail}</p><button type="button" data-author-retry>Retry loading</button></div>`;
+    root.querySelector("[data-author-retry]")?.addEventListener("click", () => {
+      void mountAuthorProfile(root, {id, scope, load, mountWorks, onMounted});
+    });
     return null;
   }
 }

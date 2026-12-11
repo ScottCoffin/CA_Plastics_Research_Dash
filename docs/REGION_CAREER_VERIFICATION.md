@@ -153,3 +153,5 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   that OpenAlex gives no first year for. Twelve large countries remain: France 1,642 profiles due, Japan 1,787,
   Brazil 1,801, the United Kingdom 1,856, Spain 2,121, South Korea 2,124, Germany 2,195, Indonesia 2,988,
   Italy 3,772, India 4,459, the United States 5,793 and China 20,548.
+- Live, R2 data (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and 390 px): all five regions show the
+  expected early-career counts, with no "not loaded" panel, no errors and no horizontal overflow.

@@ -142,11 +142,14 @@ def render_page(
         f'<meta name="description" content="{esc(description)}">',
         f'<link rel="canonical" href="{esc(canonical)}">',
         '<link rel="stylesheet" href="../../assets/pv-profile.css">',
+        '<link rel="stylesheet" href="../../assets/author_profile.css">',
+        '<link rel="stylesheet" href="../../assets/author_works_table.css">',
         f'<script type="application/ld+json">{_json_ld(schema)}</script>',
         "</head>",
         '<body class="seo-profile">',
         f'<header class="wrap"><p><a href="{esc(base)}/">Plastiverse Live</a></p></header>',
         '<main class="wrap">',
+        '<div id="author-static-content">',
         f"<h1>{esc(name)}</h1>",
     ]
     if affiliations:
@@ -154,7 +157,7 @@ def render_page(
     parts.extend(
         [
             f"<p>{esc(summary)}.</p>",
-            f'<p><a href="{esc(base)}/author#author={aid}">Open the interactive profile</a></p>',
+            '<p><a href="#author-profile-root">Jump to the interactive profile</a></p>',
         ]
     )
     if topics:
@@ -174,7 +177,17 @@ def render_page(
     if orcid:
         identifiers += f' · <a href="{esc(orcid)}">ORCID</a>'
     parts.extend(
-        [f"<p>{identifiers}</p>", f'<p class="muted">{DISCLAIMER}</p>', "</main>", "</body></html>"]
+        [
+            f"<p>{identifiers}</p>",
+            f'<p class="muted">{DISCLAIMER}</p>',
+            "</div>",
+            '<p data-author-profile-back hidden><a href=""></a></p>',
+            f'<div id="author-profile-root" data-author-profile data-author-id="{esc(aid)}" '
+            'data-works-table="../../assets/author_works_table.js"></div>',
+            '<script type="module" src="../../assets/author_page.js"></script>',
+            "</main>",
+            "</body></html>",
+        ]
     )
     return "\n".join(parts) + "\n"
 

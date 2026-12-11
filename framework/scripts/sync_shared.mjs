@@ -15,6 +15,7 @@ export const SHARED_FILES = [
   "expert_page.js",
   "author_profile.js",
   "author_profile.css",
+  "author_page.js",
   "vendor/minisearch-7.2.0.js"
 ];
 

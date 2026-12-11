@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from hashlib import sha256
+from pathlib import Path
 from xml.etree import ElementTree as ET
 
 import pyarrow as pa
@@ -13,9 +14,10 @@ import pytest
 from atlas.build import global_authors, global_seo
 from atlas.build.seo import _built_aggregate_paths, build_site
 from atlas.publish.r2 import parse_manifest, plan_publish
-from scripts import build_global_author_shards, build_global_seo_pages
+from scripts import assemble_site, build_global_author_shards, build_global_seo_pages
 
 BASE = "https://plastiverse.live"
+ROOT = Path(__file__).resolve().parents[1]
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 ORCID = "https://orcid.org/0000-0000-0000-0001"
 NAME = "José </script> & Co"
@@ -224,8 +226,13 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
     canonical = f"{BASE}/authors/A2/"
     html = (site / "authors" / "A2" / "index.html").read_text(encoding="utf-8")
     assert f'<link rel="canonical" href="{canonical}">' in html
-    assert f'href="{BASE}/author#author=A2"' in html
+    assert 'href="#author-profile-root">Jump to the interactive profile</a>' in html
     assert 'href="../../assets/pv-profile.css"' in html
+    assert 'href="../../assets/author_profile.css"' in html
+    assert 'href="../../assets/author_works_table.css"' in html
+    assert 'data-author-profile data-author-id="A2"' in html
+    assert 'data-works-table="../../assets/author_works_table.js"' in html
+    assert '<script type="module" src="../../assets/author_page.js"></script>' in html
     assert "<style" not in html and "style=" not in html
     assert "Ocean &amp; river" in html and "Estuary study" not in html
     assert "PRIVATE_ABSTRACT" not in html and "contact@example.test" not in html
@@ -240,6 +247,9 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
         "affiliation": [{"@type": "Organization", "name": "Example & Institute"}],
         "knowsAbout": ["Microplastics"],
     }
+    from scripts.check_s3_8 import check_page
+
+    assert check_page(site / "authors" / "A2" / "index.html", BASE, "Person") == []
     assert _locations(site / "sitemap-authors-1.xml") == [canonical]
     assert f"{BASE}/california/experts/A2/" not in _locations(expert_sitemap)
     author_routes = [
@@ -259,6 +269,58 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
                 page = site / "california" / "experts" / aid / "index.html"
                 assert 'name="robots" content="noindex' not in page.read_text(encoding="utf-8")
     assert _locations(site / "sitemap.xml") == [*regional, f"{BASE}/sitemap-authors-1.xml"]
+
+
+def test_canonical_author_assets_survive_site_assembly(tmp_path):
+    site = tmp_path / "site"
+    dist = tmp_path / "dist"
+    out = tmp_path / "assembled"
+    for root in (site, dist):
+        (root / "assets").mkdir(parents=True)
+    (site / "authors" / "A77").mkdir(parents=True)
+    (site / "authors" / "A77" / "index.html").write_text(
+        global_seo.render_page(
+            {
+                "author_id": "A77",
+                "name": "Fixture",
+                "works_count": 3,
+                "citations": None,
+                "orcid": None,
+                "affiliations": [],
+                "topics": [],
+                "works": [],
+            },
+            BASE,
+        ),
+        encoding="utf-8",
+    )
+    for name in ("pv-profile.css", "author_profile.css", "author_profile.js", "author_page.js"):
+        (site / "assets" / name).write_bytes((ROOT / "site" / "assets" / name).read_bytes())
+    (dist / "index.html").write_text("<html><head></head><body></body></html>", encoding="utf-8")
+    (dist / "california").mkdir()
+    (dist / "california" / "index.html").write_text(
+        "<html><head></head><body></body></html>", encoding="utf-8"
+    )
+    (dist / "assets" / "author_works_table.js").write_text("fixture", encoding="utf-8")
+    (dist / "assets" / "author_works_table.css").write_text("fixture", encoding="utf-8")
+    assert assemble_site.main(["--site", str(site), "--dist", str(dist), "--out", str(out)]) == 0
+    html = (out / "authors" / "A77" / "index.html").read_text(encoding="utf-8")
+    for target in (
+        "../../assets/pv-profile.css",
+        "../../assets/author_profile.css",
+        "../../assets/author_works_table.css",
+        "../../assets/author_page.js",
+    ):
+        assert f'href="{target}"' in html or f'src="{target}"' in html
+        assert ((out / "authors" / "A77") / target).resolve().is_file()
+    table_target = "../../assets/author_works_table.js"
+    assert f'data-works-table="{table_target}"' in html
+    assert ((out / "authors" / "A77") / table_target).resolve().is_file()
+    profile_module = (out / "authors" / "A77" / "../../assets/author_profile.js").resolve()
+    assert profile_module.is_file()
+    assert 'from "./author_profile.js"' in (out / "assets" / "author_page.js").read_text(
+        encoding="utf-8"
+    )
 
 
 def test_sitemap_shards_split_at_10000(tmp_path):
