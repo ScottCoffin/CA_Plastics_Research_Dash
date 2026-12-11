@@ -276,7 +276,7 @@ export function cardHtml(group) {
   </div>`;
 }
 
-function controlsHtml(groups, state) {
+export function controlsHtml(groups, state) {
   const regions = [...new Set(groups.map((g) => text(g.region) || "region_unknown"))]
     .map((value) => ({value, label: regionLabel(value)}))
     .sort((a, b) => a.label.localeCompare(b.label, "en"));
@@ -299,7 +299,7 @@ function controlsHtml(groups, state) {
   </div>`;
 }
 
-function resultsHtml(groups, state) {
+export function resultsHtml(groups, state) {
   const filtered = sortGroups(filterGroups(groups, state), state.sort, state.dir);
   const pg = pageOf(filtered.length, state.page);
   const rows = filtered.slice(pg.start, pg.end).map(rowHtml).join("");
