@@ -1,0 +1,2052 @@
+{
+  "key": "continent:Europe",
+  "kind": "continent",
+  "label": "Europe",
+  "parent": "world",
+  "group_ids": [
+    "cg_005ca3cfa9bf2fe3",
+    "cg_0085d35edc0439d5",
+    "cg_0090bb08d26ae4fa",
+    "cg_01024f4f24f6848b",
+    "cg_01af3b4bab57d649",
+    "cg_0391b90873612250",
+    "cg_051a8a37f61dbcc0",
+    "cg_058b6a9feb2534d7",
+    "cg_05c1c09fcb17e5cc",
+    "cg_05d1f06fb43223d9",
+    "cg_0693a1fd9ec1407a",
+    "cg_07b12a049d2d2ee5",
+    "cg_08ecb4be4e18f398",
+    "cg_0922634d8fdaf783",
+    "cg_09e7aef25a03338a",
+    "cg_0a28197c7d32f781",
+    "cg_0a52eb5a92cb2250",
+    "cg_0a57ddb596caff9a",
+    "cg_0ab0b7e1d842848f",
+    "cg_0b420028ce6de2dc",
+    "cg_0ce16a0b1e1005d9",
+    "cg_0cf5e56d80cddb4d",
+    "cg_0de6e745dd521a46",
+    "cg_0df00725a984b3ab",
+    "cg_0e6d47c394e39310",
+    "cg_0e9fc55bacf3616e",
+    "cg_0f177226d2340022",
+    "cg_1017ab4fd3c616a7",
+    "cg_105728698905ba50",
+    "cg_105f16d99aef60b1",
+    "cg_1124656834af9130",
+    "cg_11569e18eff739bf",
+    "cg_116c245fe645b1c2",
+    "cg_11df02a73071e28a",
+    "cg_1278a2bace336e68",
+    "cg_14aef4823840b979",
+    "cg_150d92d5d94df8cf",
+    "cg_150e245417bc4084",
+    "cg_15cf589de70e629a",
+    "cg_15ed94f91de001d4",
+    "cg_16071762fed27292",
+    "cg_1612df44d5d4e5d4",
+    "cg_161aace96c03f521",
+    "cg_16c8e1f3f79533f9",
+    "cg_17960431384bf4f9",
+    "cg_17b0fddcdf72cf57",
+    "cg_17bf61f8fafc7b76",
+    "cg_18013256cc5b6fa2",
+    "cg_18fa0b4a602d4aed",
+    "cg_18ffafa72b468711",
+    "cg_196d3cdb5edff23a",
+    "cg_19ea68e64e23f932",
+    "cg_1a5d2b543cc79416",
+    "cg_1ac472ae435a5a54",
+    "cg_1b1d9262acf7155f",
+    "cg_1b3726d6b0e94cfc",
+    "cg_1bb224caa9c3426a",
+    "cg_1bdf52e8de738430",
+    "cg_1c2cba536bed62ce",
+    "cg_1c5075833a788bc9",
+    "cg_1c61d9069fa7a2e9",
+    "cg_1c89f8e9dd9609ae",
+    "cg_1d5717e1fc25f18b",
+    "cg_1dc0dfc3c8e87fb5",
+    "cg_1dccd133175e290e",
+    "cg_1e7b9611b31561fc",
+    "cg_20cf29cd94094f1e",
+    "cg_20f142b664b4a2e4",
+    "cg_226e2123820c37dc",
+    "cg_22f26f9db6c7142f",
+    "cg_24b3b5bd216616ed",
+    "cg_2527fe351c23b450",
+    "cg_254c33501a1b65eb",
+    "cg_26ae24681c094aca",
+    "cg_27a51edb1e99efba",
+    "cg_27f6aebc539c30c5",
+    "cg_28f2db5181ac37df",
+    "cg_29d31aaa63d74db3",
+    "cg_2a9af1fbab681e30",
+    "cg_2aa9f97ee1aaff1f",
+    "cg_2bbf1f3e45f652f6",
+    "cg_2ce792cb16ff64ec",
+    "cg_2e02750031801210",
+    "cg_2e9e9013f23938c5",
+    "cg_2eff9bc39338ada0",
+    "cg_305f44ac2cb45e29",
+    "cg_30d2fa4abc6783c5",
+    "cg_320598c7aeea713f",
+    "cg_32c064d83ef971c9",
+    "cg_33fa602b5068f73c",
+    "cg_33fd572cf507e672",
+    "cg_349c9adbe25d916a",
+    "cg_3582e9a8b31d139a",
+    "cg_359f86f3b5ff9a39",
+    "cg_35bfa6c77f036519",
+    "cg_365c756141fc25b5",
+    "cg_3839ca841302d96d",
+    "cg_3b2b07d006c77ca2",
+    "cg_3bd5912f16e37022",
+    "cg_3cd0e50a097ff157",
+    "cg_3cd2aad8cf504fa2",
+    "cg_3d21317f657ea37e",
+    "cg_3d5724e240fea312",
+    "cg_3d62fd0f6783770f",
+    "cg_3e81611bf0b7871b",
+    "cg_3e97318cdd78437a",
+    "cg_3ec6e68485597631",
+    "cg_3f180e03152fbe1f",
+    "cg_3f412f7cb4e35649",
+    "cg_40762544b11cba99",
+    "cg_40af1f95b4964bae",
+    "cg_40b789aa272d38a0",
+    "cg_4143188a371941b9",
+    "cg_4175cb0ee1fdbd8e",
+    "cg_41b788b4aa063c09",
+    "cg_41f6180bbeccea92",
+    "cg_42177a344735556e",
+    "cg_422d0567b6acac8c",
+    "cg_4247ca74d272c91d",
+    "cg_427a08d0bc178619",
+    "cg_42fdc153f244efd8",
+    "cg_42feb32b27b2ec0d",
+    "cg_43a2de29c637c6b7",
+    "cg_44088187b8eca140",
+    "cg_44c330cc896587cd",
+    "cg_45265622d5da6814",
+    "cg_456c5facdd72349d",
+    "cg_458c706200d5d796",
+    "cg_45fec73a9c20cedb",
+    "cg_46ce46b3993f8b25",
+    "cg_4747b2be8222498e",
+    "cg_496042e47d220bce",
+    "cg_4aacb55eaa20cdbd",
+    "cg_4b21077758b16981",
+    "cg_4b6cd1152a6ff613",
+    "cg_4c8acbd08d210247",
+    "cg_4d1a94e67be71369",
+    "cg_4d3eea8e3d95bef7",
+    "cg_4d4095ad656252d4",
+    "cg_4d820eb22e82e350",
+    "cg_4dbf1b9d9eaa47e3",
+    "cg_4e2d843a1a8bd7cb",
+    "cg_4ea458535f3e28e8",
+    "cg_4f6e6f69065c9732",
+    "cg_4f96b5996b545645",
+    "cg_50677c1cd67d8f97",
+    "cg_53105c316cb6e654",
+    "cg_53cf8b027f172da2",
+    "cg_53f5bdd17093e130",
+    "cg_54bd4a48ac51b613",
+    "cg_553b0f2f55e49375",
+    "cg_557651763219ea89",
+    "cg_55b3b0222d649caa",
+    "cg_55ed0a285b823069",
+    "cg_56144669b4328451",
+    "cg_56ea682c01ae42da",
+    "cg_572516181e5ccac6",
+    "cg_575ba123a9373e53",
+    "cg_57c87150e35ef05c",
+    "cg_58775dbde8d91304",
+    "cg_58786c5b35132e93",
+    "cg_587c576777ff9219",
+    "cg_59511e2a4de5f5d8",
+    "cg_59b5d195f1984cbf",
+    "cg_5a5d2935c6260424",
+    "cg_5a6d6deae67d0f1c",
+    "cg_5c3cdbdff7e442a3",
+    "cg_5dc60e0d2cceca37",
+    "cg_5e0ad7454a9716ab",
+    "cg_5e6800c909bf59fa",
+    "cg_5e855aef688a7a6c",
+    "cg_5edefa226f98ba6f",
+    "cg_5f32841884a9e8cf",
+    "cg_5f68743471c04f39",
+    "cg_6028e7170d6b612d",
+    "cg_6108142fe41ab08e",
+    "cg_613b7339541b050d",
+    "cg_613f50cd8fa214bf",
+    "cg_6143b5f9c6de9f11",
+    "cg_619acb960a62d532",
+    "cg_61d4414f26a3ed1e",
+    "cg_63b604ba62e73dc0",
+    "cg_643ae2e451460114",
+    "cg_643f7c575bda39a3",
+    "cg_6447285e99967abf",
+    "cg_64b0dcda936f4e1f",
+    "cg_64c01abd8a54795a",
+    "cg_652c7288b0765b3a",
+    "cg_654b218cf062cdfd",
+    "cg_656fecdb9be4fb52",
+    "cg_659de2b306c964fa",
+    "cg_6641ce2af28fdbcc",
+    "cg_67d1416eee92cc67",
+    "cg_67dc57b14f724b43",
+    "cg_686c3e037e804561",
+    "cg_68749bd3002bb416",
+    "cg_68edc59acbf1da77",
+    "cg_69a161b5379fcdbb",
+    "cg_6a5f9ea8c73d74a4",
+    "cg_6a66c61c8b725670",
+    "cg_6a71df2e8af4cdb6",
+    "cg_6a94d40516c4aa9e",
+    "cg_6a9fb7cadba78a31",
+    "cg_6b098ababa0373af",
+    "cg_6c2a793bb981a39b",
+    "cg_6cc6ea6f46b93f65",
+    "cg_6cfcf384be7f5a03",
+    "cg_6d0fdb38af36b1be",
+    "cg_6dda23fc2a33e5f7",
+    "cg_6e865b2887433afd",
+    "cg_6edfe11852646c0a",
+    "cg_6f54671917fe2bc3",
+    "cg_710b31f5bcef9cd8",
+    "cg_717e93bbbe6e71f8",
+    "cg_71f0a796f7dbbbb9",
+    "cg_7210fef52594430c",
+    "cg_727239f4e0e460bb",
+    "cg_727a408db28b76be",
+    "cg_72eba53d424ef5eb",
+    "cg_744b4c29984c1e7d",
+    "cg_7498fdde6ac54f69",
+    "cg_74c4b691cb9875c1",
+    "cg_74d466c5904e55b5",
+    "cg_754396a745226df9",
+    "cg_75ad95e024203cbe",
+    "cg_763223d00e43ecf9",
+    "cg_768de2ea8bee3b18",
+    "cg_77bdaa607fabc73c",
+    "cg_789cdc3ab1409cf8",
+    "cg_78bd8e89e6a9f76f",
+    "cg_792216c4556d891c",
+    "cg_793aa730c59454d9",
+    "cg_797402536b1d6f6a",
+    "cg_79fc7565c716c5b7",
+    "cg_7a31f6efaa0fa1c2",
+    "cg_7a5b97fab11ea13a",
+    "cg_7b13bb46a39acf3a",
+    "cg_7b19cb2cb5260e97",
+    "cg_7b2ac1fff693ead5",
+    "cg_7ca702a6c22b6ed0",
+    "cg_7d6253f89f1b08d5",
+    "cg_7e129c9b189f074f",
+    "cg_7e1d6be8ab6a89e6",
+    "cg_7e2070b60961206f",
+    "cg_7eba8fbc512eb2a8",
+    "cg_7f067eb3a31a2892",
+    "cg_7f8f03e22bf43561",
+    "cg_80984abe246c3295",
+    "cg_81030b6b00215123",
+    "cg_812ab70b936e84cd",
+    "cg_820ab9cd57085e10",
+    "cg_821076a238767e6b",
+    "cg_8233ddb29226021d",
+    "cg_840470e1d401a587",
+    "cg_84a956575b80afab",
+    "cg_84bd424d5bc19d6f",
+    "cg_84bde64658baabf8",
+    "cg_853027ef5e263fe9",
+    "cg_85a5f5dec59b8935",
+    "cg_85d1cc1115793a7c",
+    "cg_8686896356ee3fa6",
+    "cg_879d672c765283f9",
+    "cg_880fb6509e235ede",
+    "cg_881dc0255190d040",
+    "cg_8854b9161062fb27",
+    "cg_887acac0edaad459",
+    "cg_888118e0eff4cece",
+    "cg_88f957609a2e7637",
+    "cg_893318671f992000",
+    "cg_8948ac51293a9a79",
+    "cg_899492ac8b3440c7",
+    "cg_8a5f61f87d070360",
+    "cg_8a9edd87bbc40899",
+    "cg_8acf254a85692814",
+    "cg_8b04998ae24dbd7d",
+    "cg_8b1c333b4b7f9eec",
+    "cg_8b346bafb8aa7178",
+    "cg_8b99b2cc0dd56a40",
+    "cg_8c249ec94d44436a",
+    "cg_8ce3b97bce98f1a1",
+    "cg_8dc3c5a468d84249",
+    "cg_8e9864a2f6129905",
+    "cg_8f39922a511b32a6",
+    "cg_8f4cb09a31c3f282",
+    "cg_8f7495a002dfe7d8",
+    "cg_90f727c71c17dde8",
+    "cg_91f841f2681d5aab",
+    "cg_9281a38a81e59e77",
+    "cg_92bd48793d76410e",
+    "cg_933e7d42909dab25",
+    "cg_93d36953bc0b3865",
+    "cg_94174f15ac671314",
+    "cg_9437e6a79e3c1f59",
+    "cg_944c76742f33a525",
+    "cg_94693c17ba85b59e",
+    "cg_95af3e554a56eba6",
+    "cg_96345f1efde0e335",
+    "cg_9658b99766719967",
+    "cg_977bdc43fca0fbb6",
+    "cg_97877e5f09729cf1",
+    "cg_9845c86989fe1393",
+    "cg_984a38b2c867e747",
+    "cg_99ca93222108ad9c",
+    "cg_9a3e4ab94fc883e6",
+    "cg_9a44c102a728af22",
+    "cg_9a6ff39edb7441dd",
+    "cg_9acc32156f64fd96",
+    "cg_9b7cc1cd4158c578",
+    "cg_9c1d3ed78fd0b30e",
+    "cg_9c5793eccb3744fa",
+    "cg_9c98930c5ff8404b",
+    "cg_9c99da23c2c63196",
+    "cg_9d05925b4efd918f",
+    "cg_9dc1d8ae49e68a48",
+    "cg_9ee7a40588ea624a",
+    "cg_9eeb0ac769d595e2",
+    "cg_9eeda75fa97ae166",
+    "cg_9f04bbcfc22053cf",
+    "cg_a07218309c9de64e",
+    "cg_a0a046c8f86dc391",
+    "cg_a0a488103e70fad7",
+    "cg_a0b2cf9f8d89035f",
+    "cg_a1e464c682996651",
+    "cg_a2761141becdd5d3",
+    "cg_a2800da2356b7b6e",
+    "cg_a39b23bd63d53731",
+    "cg_a49d1cca0f5f7194",
+    "cg_a4b6ace389df8422",
+    "cg_a506da956c9eb5fb",
+    "cg_a55fed49ada96666",
+    "cg_a5cbdd4fbef04de3",
+    "cg_a690157d4a4fa429",
+    "cg_a7f1726ba58bc3d2",
+    "cg_a8196c6524f3809d",
+    "cg_a985ce628824992f",
+    "cg_aa29ebd3fcadb937",
+    "cg_aad8c435f9c3d144",
+    "cg_ab02822196703242",
+    "cg_ab54fe5522aee3ee",
+    "cg_ab971fc5bbf8831a",
+    "cg_abc7ce0ec06a1462",
+    "cg_abca17ea24c1beac",
+    "cg_ac90b5c6b1fbee76",
+    "cg_adc9aad12b132ce2",
+    "cg_ae405fc44137d5eb",
+    "cg_aec78bdf485f2e2f",
+    "cg_af9a73d3c85db639",
+    "cg_afe3301ad8d115cc",
+    "cg_affbdd9c96831d2a",
+    "cg_b02b9945865bf12c",
+    "cg_b0471e720e871b0b",
+    "cg_b11f4caf4c318b73",
+    "cg_b13a26a2bae3c5c8",
+    "cg_b14ea747117ed8a8",
+    "cg_b17406a9e1927cf7",
+    "cg_b1a1ecf35b4b634d",
+    "cg_b29a773fc2e8705d",
+    "cg_b35f7fe07489991d",
+    "cg_b490eb3e4e500ce7",
+    "cg_b4f1e65b044108c1",
+    "cg_b6cf01c652f87f06",
+    "cg_b79ec3a4aba6adb4",
+    "cg_b8165605235473a6",
+    "cg_b921eb2d23c2fabe",
+    "cg_b9b2377e3501ee8b",
+    "cg_b9bf6b99eaca2282",
+    "cg_ba0a80a4ff5d1384",
+    "cg_ba351f067ed6d47a",
+    "cg_babe5157db5e6220",
+    "cg_baed1f6f9b1724c9",
+    "cg_bb419201f315009d",
+    "cg_bbf319255fbcbfc8",
+    "cg_bc0c82bdbaf6367b",
+    "cg_bd9d9032c5761d38",
+    "cg_bdfc4752bf3c1357",
+    "cg_be6649e4e3003574",
+    "cg_beae99d54498598d",
+    "cg_bf90b9e5d8da8a89",
+    "cg_bfb71387c6c22a43",
+    "cg_bfd22df4c5baf0c1",
+    "cg_c075eb0e06374f14",
+    "cg_c07fa9d844e044d4",
+    "cg_c0968fb595cc2922",
+    "cg_c0b64afa884114be",
+    "cg_c0c64873e2c8e0c0",
+    "cg_c41cf9ef180939f7",
+    "cg_c42cac846fb96f7f",
+    "cg_c48dd52f815296e0",
+    "cg_c4a4a1b096f6c6c8",
+    "cg_c50a6ccb9508aac6",
+    "cg_c612b180059e51ee",
+    "cg_c65a503090767c76",
+    "cg_c661ef6329931537",
+    "cg_c6657bed133773ae",
+    "cg_c838b9f4ecfd0683",
+    "cg_c9f23fb4c2e165d1",
+    "cg_caa9f05cba6fafee",
+    "cg_cae612b60ae0ffcd",
+    "cg_cd7f8d50b6390034",
+    "cg_cde728c29b0d63d5",
+    "cg_cec01abb6eb718dd",
+    "cg_cee57bb8ec5e25f0",
+    "cg_cf9133d39582f628",
+    "cg_d0472435a8cded59",
+    "cg_d10d49d508d51a36",
+    "cg_d122301573532712",
+    "cg_d281fd597857f953",
+    "cg_d2972dd8133a963d",
+    "cg_d2a5293ff0dcea90",
+    "cg_d354dbbfa61f241f",
+    "cg_d46da79049c10e34",
+    "cg_d4b036aaecf65c8a",
+    "cg_d514c94d2eb2df89",
+    "cg_d6a0273a905ea7fa",
+    "cg_d71584ab58cbee02",
+    "cg_d7a190306ca52bc2",
+    "cg_d7bb3bcb39aa5fd3",
+    "cg_d8672d0112bf44c0",
+    "cg_d963ffaf34ae7454",
+    "cg_d98f451f99c49f27",
+    "cg_da75406ddb5f3794",
+    "cg_daa5bea7468854d9",
+    "cg_dad664a411852b30",
+    "cg_db30f7c4fc46bc57",
+    "cg_db98213777ed086b",
+    "cg_dc56dbbb56ebe077",
+    "cg_dcec4ee8cf6c28cb",
+    "cg_ddae265e4a6fdb57",
+    "cg_decc6832eb03908a",
+    "cg_df20f77e4d5b9502",
+    "cg_df94874a9188e0d5",
+    "cg_df94975b09ed3594",
+    "cg_df97e051b0b4061d",
+    "cg_dfeb424867f6c801",
+    "cg_e0d1ea451d3ccaa6",
+    "cg_e101855776d525ad",
+    "cg_e1435c3d8d49f047",
+    "cg_e1eedb03900b39b2",
+    "cg_e2248488ed392c36",
+    "cg_e226f86516ba8243",
+    "cg_e24f358622834e98",
+    "cg_e30cac33efc7ec1b",
+    "cg_e51df155ec93f4f2",
+    "cg_e640964011d52e4e",
+    "cg_e65bc72376dbb2d4",
+    "cg_e81bbd9571d4dd81",
+    "cg_e8c06aa7cb8f65f7",
+    "cg_e95b54de14064001",
+    "cg_e965752ee1c1b6b5",
+    "cg_ea0bfcb50c3ef7fa",
+    "cg_eaf62d1146a0de24",
+    "cg_ec1eb5a4bbe5407d",
+    "cg_ec64a7cac1529c35",
+    "cg_ecd9b7cfafc3774f",
+    "cg_ecf58d125026d819",
+    "cg_eefc8c463058fd57",
+    "cg_ef5d924a7aae999d",
+    "cg_efef88d0a58a4f08",
+    "cg_f01f835e1dd43489",
+    "cg_f1868e6518dd93a2",
+    "cg_f23c7d732777e88e",
+    "cg_f354252d06bc08f4",
+    "cg_f3a8ab516bb0fcf0",
+    "cg_f48f6e13d074cc80",
+    "cg_f4a4907772fa3e07",
+    "cg_f5465b1580fee509",
+    "cg_f588929ee3fa6233",
+    "cg_f5a3fec832514fb4",
+    "cg_f6a5589c9f394e1d",
+    "cg_f8bf9374ccd514cd",
+    "cg_f910790af7040f7e",
+    "cg_f9149035564fece1",
+    "cg_f937b5a10fded801",
+    "cg_f98b670171f157d2",
+    "cg_f99000000db255ea",
+    "cg_fa7b5a4c618aedc5",
+    "cg_fc8df82b22ef9692",
+    "cg_fcd9a567a63afc15",
+    "cg_fd09d7a3e840dcb4",
+    "cg_fddf99d3abfac1d7",
+    "cg_fe44a0665f60ba43",
+    "cg_fe854b430c594e00",
+    "cg_fec3c758dba9cd83",
+    "cg_fed368e12e21ba1c",
+    "cg_ff653d0733298dab"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 485 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 485,
+    "tagged_total": 0,
+    "by_region": {
+      "Western Europe": {
+        "roster": 167,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 167,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Eastern Europe": {
+        "roster": 53,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 53,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Northern Europe": {
+        "roster": 140,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 140,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Southern Europe": {
+        "roster": 125,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 125,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "FR": {
+        "roster": 38,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 38,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "DE": {
+        "roster": 46,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 46,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "RO": {
+        "roster": 6,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 6,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "EE": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ES": {
+        "roster": 51,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 51,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GB": {
+        "roster": 104,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 104,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LV": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ME": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "AT": {
+        "roster": 12,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 12,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "NL": {
+        "roster": 27,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 27,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CH": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BE": {
+        "roster": 23,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 23,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "RU": {
+        "roster": 9,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 9,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "PL": {
+        "roster": 10,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 10,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SE": {
+        "roster": 5,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 5,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CZ": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BA": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "NO": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "PT": {
+        "roster": 15,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 15,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SI": {
+        "roster": 5,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 5,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "UA": {
+        "roster": 16,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 16,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "DK": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "IT": {
+        "roster": 19,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 19,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "RS": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "HU": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LT": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MD": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SK": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MK": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GR": {
+        "roster": 11,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 11,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BY": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MT": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "HR": {
+        "roster": 5,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 5,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "IE": {
+        "roster": 13,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 13,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "AL": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BG": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 485,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 485,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 485 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 485,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Eastern Europe",
+            "level": "region",
+            "label": "Eastern Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 53,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Eastern Europe/BG",
+                "level": "country",
+                "label": "BG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/BG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/BY",
+                "level": "country",
+                "label": "BY",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/BY/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/CZ",
+                "level": "country",
+                "label": "CZ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/CZ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/HU",
+                "level": "country",
+                "label": "HU",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/HU/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/MD",
+                "level": "country",
+                "label": "MD",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/MD/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/PL",
+                "level": "country",
+                "label": "PL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 10,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/PL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (10)",
+                    "count": 10,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 10,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/RO",
+                "level": "country",
+                "label": "RO",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 6,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/RO/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (6)",
+                    "count": 6,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 6,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/RU",
+                "level": "country",
+                "label": "RU",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 9,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/RU/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (9)",
+                    "count": 9,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 9,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/SK",
+                "level": "country",
+                "label": "SK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/SK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Europe/UA",
+                "level": "country",
+                "label": "UA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 16,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Europe/UA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (16)",
+                    "count": 16,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 16,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Northern Europe",
+            "level": "region",
+            "label": "Northern Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 140,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Northern Europe/DK",
+                "level": "country",
+                "label": "DK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/DK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/EE",
+                "level": "country",
+                "label": "EE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/EE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/GB",
+                "level": "country",
+                "label": "GB",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 104,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/GB/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (104)",
+                    "count": 104,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 104,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/IE",
+                "level": "country",
+                "label": "IE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 13,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/IE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (13)",
+                    "count": 13,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 13,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/LT",
+                "level": "country",
+                "label": "LT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/LT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/LV",
+                "level": "country",
+                "label": "LV",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/LV/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/NO",
+                "level": "country",
+                "label": "NO",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/NO/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Europe/SE",
+                "level": "country",
+                "label": "SE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 5,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/SE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (5)",
+                    "count": 5,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 5,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Southern Europe",
+            "level": "region",
+            "label": "Southern Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 125,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Southern Europe/AL",
+                "level": "country",
+                "label": "AL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/AL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/BA",
+                "level": "country",
+                "label": "BA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/BA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/ES",
+                "level": "country",
+                "label": "ES",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 51,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/ES/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (51)",
+                    "count": 51,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 51,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/GR",
+                "level": "country",
+                "label": "GR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 11,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/GR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (11)",
+                    "count": 11,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 11,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/HR",
+                "level": "country",
+                "label": "HR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 5,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/HR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (5)",
+                    "count": 5,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 5,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/IT",
+                "level": "country",
+                "label": "IT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 19,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/IT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (19)",
+                    "count": 19,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 19,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/ME",
+                "level": "country",
+                "label": "ME",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/ME/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/MK",
+                "level": "country",
+                "label": "MK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/MK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/MT",
+                "level": "country",
+                "label": "MT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/MT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/PT",
+                "level": "country",
+                "label": "PT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 15,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/PT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (15)",
+                    "count": 15,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 15,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/RS",
+                "level": "country",
+                "label": "RS",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/RS/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Europe/SI",
+                "level": "country",
+                "label": "SI",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 5,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/SI/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (5)",
+                    "count": 5,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 5,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Western Europe",
+            "level": "region",
+            "label": "Western Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 167,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Western Europe/AT",
+                "level": "country",
+                "label": "AT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 12,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/AT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (12)",
+                    "count": 12,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 12,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Europe/BE",
+                "level": "country",
+                "label": "BE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 23,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/BE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (23)",
+                    "count": 23,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 23,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Europe/CH",
+                "level": "country",
+                "label": "CH",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 21,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/CH/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (21)",
+                    "count": 21,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 21,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Europe/DE",
+                "level": "country",
+                "label": "DE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 46,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/DE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (46)",
+                    "count": 46,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 46,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Europe/FR",
+                "level": "country",
+                "label": "FR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 38,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/FR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (38)",
+                    "count": 38,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 38,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Europe/NL",
+                "level": "country",
+                "label": "NL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 27,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Europe/NL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (27)",
+                    "count": 27,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 27,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 485,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (485)",
+            "count": 485,
+            "counts": {
+              "tagged": 0,
+              "roster": 485,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 485,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (485)",
+            "count": 485,
+            "counts": {
+              "tagged": 0,
+              "roster": 485,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 485,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (485)",
+            "count": 485,
+            "counts": {
+              "tagged": 0,
+              "roster": 485,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 485,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (485)",
+            "count": 485,
+            "counts": {
+              "tagged": 0,
+              "roster": 485,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 485 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 485 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

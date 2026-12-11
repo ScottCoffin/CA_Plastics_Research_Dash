@@ -1,0 +1,314 @@
+{
+  "key": "country:TZ",
+  "kind": "country",
+  "label": "Tanzania",
+  "parent": "continent:Africa",
+  "iso": "TZ",
+  "group_ids": [
+    "cg_034badd7c26b1198",
+    "cg_0e1c7593c59ef4ff",
+    "cg_10e85f9bdfbdc43c",
+    "cg_198cb7d68cf190ab",
+    "cg_19e2502d45e9ddb8",
+    "cg_2181a74271bfa306",
+    "cg_338895bb5594d495",
+    "cg_3456acb73ef6e948",
+    "cg_345c388b4ae9c704",
+    "cg_379d56374edb800a",
+    "cg_38cc6d8c1b568dd1",
+    "cg_38f8bf11f5a277e9",
+    "cg_3c1ac9f7399950ea",
+    "cg_3dfb4dbf7d1d8e06",
+    "cg_58819bc9b928b935",
+    "cg_5b52bd2a0a5c98e3",
+    "cg_6d9afd717a259ef5",
+    "cg_70b6f8dd449820e0",
+    "cg_70ff6b04c703dcc5",
+    "cg_71986a9817a04b88",
+    "cg_73aa70912faeb795",
+    "cg_81582ca136000481",
+    "cg_85b529e16dca4963",
+    "cg_9080685ca7312c1d",
+    "cg_95a4ff70d51a985d",
+    "cg_98aaa00e602f1433",
+    "cg_9c82b543c54afba8",
+    "cg_a86a987abc42f49a",
+    "cg_a8791309171afe15",
+    "cg_aea84da1ef80191f",
+    "cg_aecdabcde7503101",
+    "cg_b88efbcbb6400dc8",
+    "cg_beef1d7cceea59a8",
+    "cg_c99cf6de80895147",
+    "cg_d1fdcfbe02471a76",
+    "cg_db67ac47fd4358cd",
+    "cg_e1296f338157e693",
+    "cg_e746bc10d72241ca",
+    "cg_ea759a6d4f72d675",
+    "cg_ec2e37a1734306bd",
+    "cg_f97e8eaadf69dda3",
+    "cg_fa5cba3c6e333bd7",
+    "cg_ffc3a415af326190"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 43 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 43,
+    "tagged_total": 0,
+    "by_region": {
+      "Eastern Africa": {
+        "roster": 43,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 43,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "TZ": {
+        "roster": 43,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 43,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 43,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 43,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 43 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 43,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Eastern Africa",
+            "level": "region",
+            "label": "Eastern Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Eastern Africa/TZ",
+                "level": "country",
+                "label": "TZ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 43,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/TZ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (43)",
+                    "count": 43,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 43,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 43,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (43)",
+            "count": 43,
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 43,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (43)",
+            "count": 43,
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 43,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (43)",
+            "count": 43,
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 43,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (43)",
+            "count": 43,
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 43 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 43 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

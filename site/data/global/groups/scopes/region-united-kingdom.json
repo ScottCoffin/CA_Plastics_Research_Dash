@@ -1,0 +1,375 @@
+{
+  "key": "region:united-kingdom",
+  "kind": "region",
+  "label": "United Kingdom",
+  "parent": "country:GB",
+  "iso": "GB",
+  "group_ids": [
+    "cg_058b6a9feb2534d7",
+    "cg_0693a1fd9ec1407a",
+    "cg_0de6e745dd521a46",
+    "cg_1278a2bace336e68",
+    "cg_196d3cdb5edff23a",
+    "cg_1b1d9262acf7155f",
+    "cg_1c2cba536bed62ce",
+    "cg_1dc0dfc3c8e87fb5",
+    "cg_1dccd133175e290e",
+    "cg_20f142b664b4a2e4",
+    "cg_2aa9f97ee1aaff1f",
+    "cg_30d2fa4abc6783c5",
+    "cg_33fd572cf507e672",
+    "cg_35bfa6c77f036519",
+    "cg_3e81611bf0b7871b",
+    "cg_43a2de29c637c6b7",
+    "cg_44c330cc896587cd",
+    "cg_45fec73a9c20cedb",
+    "cg_4aacb55eaa20cdbd",
+    "cg_4b21077758b16981",
+    "cg_4c8acbd08d210247",
+    "cg_4d1a94e67be71369",
+    "cg_4d3eea8e3d95bef7",
+    "cg_56144669b4328451",
+    "cg_572516181e5ccac6",
+    "cg_575ba123a9373e53",
+    "cg_5e0ad7454a9716ab",
+    "cg_5e855aef688a7a6c",
+    "cg_6108142fe41ab08e",
+    "cg_613f50cd8fa214bf",
+    "cg_643ae2e451460114",
+    "cg_643f7c575bda39a3",
+    "cg_656fecdb9be4fb52",
+    "cg_659de2b306c964fa",
+    "cg_6641ce2af28fdbcc",
+    "cg_67dc57b14f724b43",
+    "cg_68edc59acbf1da77",
+    "cg_6a66c61c8b725670",
+    "cg_6a71df2e8af4cdb6",
+    "cg_6cfcf384be7f5a03",
+    "cg_6d0fdb38af36b1be",
+    "cg_71f0a796f7dbbbb9",
+    "cg_77bdaa607fabc73c",
+    "cg_793aa730c59454d9",
+    "cg_797402536b1d6f6a",
+    "cg_7e129c9b189f074f",
+    "cg_7eba8fbc512eb2a8",
+    "cg_820ab9cd57085e10",
+    "cg_8233ddb29226021d",
+    "cg_887acac0edaad459",
+    "cg_899492ac8b3440c7",
+    "cg_8acf254a85692814",
+    "cg_8b04998ae24dbd7d",
+    "cg_8e9864a2f6129905",
+    "cg_8f4cb09a31c3f282",
+    "cg_90f727c71c17dde8",
+    "cg_933e7d42909dab25",
+    "cg_93d36953bc0b3865",
+    "cg_94174f15ac671314",
+    "cg_9437e6a79e3c1f59",
+    "cg_9658b99766719967",
+    "cg_9a6ff39edb7441dd",
+    "cg_9f04bbcfc22053cf",
+    "cg_a0b2cf9f8d89035f",
+    "cg_a985ce628824992f",
+    "cg_aad8c435f9c3d144",
+    "cg_abca17ea24c1beac",
+    "cg_aec78bdf485f2e2f",
+    "cg_affbdd9c96831d2a",
+    "cg_b0471e720e871b0b",
+    "cg_b1a1ecf35b4b634d",
+    "cg_b29a773fc2e8705d",
+    "cg_b490eb3e4e500ce7",
+    "cg_b6cf01c652f87f06",
+    "cg_baed1f6f9b1724c9",
+    "cg_be6649e4e3003574",
+    "cg_bf90b9e5d8da8a89",
+    "cg_c0b64afa884114be",
+    "cg_c48dd52f815296e0",
+    "cg_c65a503090767c76",
+    "cg_c661ef6329931537",
+    "cg_cec01abb6eb718dd",
+    "cg_cee57bb8ec5e25f0",
+    "cg_d122301573532712",
+    "cg_d2a5293ff0dcea90",
+    "cg_d963ffaf34ae7454",
+    "cg_da75406ddb5f3794",
+    "cg_db30f7c4fc46bc57",
+    "cg_dc56dbbb56ebe077",
+    "cg_df94975b09ed3594",
+    "cg_e1435c3d8d49f047",
+    "cg_e1eedb03900b39b2",
+    "cg_e640964011d52e4e",
+    "cg_e65bc72376dbb2d4",
+    "cg_eaf62d1146a0de24",
+    "cg_ec1eb5a4bbe5407d",
+    "cg_eefc8c463058fd57",
+    "cg_f354252d06bc08f4",
+    "cg_f48f6e13d074cc80",
+    "cg_f5465b1580fee509",
+    "cg_f5a3fec832514fb4",
+    "cg_f9149035564fece1",
+    "cg_fc8df82b22ef9692",
+    "cg_fddf99d3abfac1d7"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 104 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 104,
+    "tagged_total": 0,
+    "by_region": {
+      "Northern Europe": {
+        "roster": 104,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 104,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "GB": {
+        "roster": 104,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 104,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 104,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 104,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 104 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 104,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Northern Europe",
+            "level": "region",
+            "label": "Northern Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 104,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Northern Europe/GB",
+                "level": "country",
+                "label": "GB",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 104,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Europe/GB/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (104)",
+                    "count": 104,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 104,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 104,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (104)",
+            "count": 104,
+            "counts": {
+              "tagged": 0,
+              "roster": 104,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 104,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (104)",
+            "count": 104,
+            "counts": {
+              "tagged": 0,
+              "roster": 104,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 104,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (104)",
+            "count": 104,
+            "counts": {
+              "tagged": 0,
+              "roster": 104,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 104,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (104)",
+            "count": 104,
+            "counts": {
+              "tagged": 0,
+              "roster": 104,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 104 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 104 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

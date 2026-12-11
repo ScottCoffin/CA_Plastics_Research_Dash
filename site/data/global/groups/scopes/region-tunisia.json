@@ -1,0 +1,292 @@
+{
+  "key": "region:tunisia",
+  "kind": "region",
+  "label": "Tunisia",
+  "parent": "country:TN",
+  "iso": "TN",
+  "group_ids": [
+    "cg_3e9ef0bb5940999a",
+    "cg_40ecb0f522e4ca5a",
+    "cg_497b435d50788c36",
+    "cg_4e1bf82be78bca42",
+    "cg_5ba833683bf97b4d",
+    "cg_6a51d68afe123d12",
+    "cg_6a614c4502515ff5",
+    "cg_6b9e4e26d5c9c083",
+    "cg_712f13c2316aa009",
+    "cg_87706a752603abf7",
+    "cg_8dd05f5428f2ead3",
+    "cg_91bf58d66da1ec49",
+    "cg_976d4411eceb3cf1",
+    "cg_98c1303e1ca711cd",
+    "cg_a1fced8d8ad872ef",
+    "cg_a2a5dd5a9ce1a72b",
+    "cg_ae6403f505fe1de5",
+    "cg_ee6a5f3432a5eab9",
+    "cg_eed319d008ca24c2",
+    "cg_efd958301907ddbe",
+    "cg_f154e9e4adcadf91"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 21 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 21,
+    "tagged_total": 0,
+    "by_region": {
+      "Northern Africa": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "TN": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 21 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 21,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Northern Africa",
+            "level": "region",
+            "label": "Northern Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 21,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Northern Africa/TN",
+                "level": "country",
+                "label": "TN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 21,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/TN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (21)",
+                    "count": 21,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 21,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 21,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (21)",
+            "count": 21,
+            "counts": {
+              "tagged": 0,
+              "roster": 21,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 21,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (21)",
+            "count": 21,
+            "counts": {
+              "tagged": 0,
+              "roster": 21,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 21,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (21)",
+            "count": 21,
+            "counts": {
+              "tagged": 0,
+              "roster": 21,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 21,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (21)",
+            "count": 21,
+            "counts": {
+              "tagged": 0,
+              "roster": 21,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 21 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 21 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

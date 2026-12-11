@@ -167,7 +167,7 @@ export function mountPlaceSearch(host, {id, rows, onPick, sub, count = () => "",
   const open = (v) => { list.hidden = !v; input.setAttribute("aria-expanded", String(v)); };
   const pick = (r) => { input.value = ""; open(false); onPick(r); };
   input.addEventListener("input", () => {
-    hits = searchPlaces(rows, input.value);
+    hits = searchPlaces(typeof rows === "function" ? rows() : rows, input.value);
     active = hits.length ? 0 : -1;
     paint(); open(!!input.value.trim());
   });

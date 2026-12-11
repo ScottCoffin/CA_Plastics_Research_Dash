@@ -110,41 +110,35 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !regionsPopover.hidden) { closeRegions(); regionsButton.focus(); }
 }, {signal: shellEvents.signal});
 
-const [groupsPayload, coveragePayload, scopesPayload, explorePayload, treePayload, flowsPayload, graphPayload, precisionPayload, worldMap] = await Promise.all([
-  loadPayload("groups/groups.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/coverage.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/scopes.json", {url: payloadUrl}).catch(() => null),
+const [scopesPayload, explorePayload, worldMap] = await Promise.all([
+  loadPayload("groups/scopes/index.json", {url: payloadUrl}).catch(() => null),
   loadPayload("explore.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/groups_tree.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/flows.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/groups_graph.json", {url: payloadUrl}).catch(() => null),
-  loadPayload("groups/precision_card.json", {url: payloadUrl}).catch(() => null),
   fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).then((r) => r.ok ? r.json() : null).catch(() => null),
 ]);
-const groupsAll = groupsPayload?.groups ?? [];
-const updateScopePanels = mountGroupsScopePanels(document.getElementById("groups-scope-panels"), {
-  Plot, d3, graph: graphPayload, precision: precisionPayload,
-});
-const updateForScope = async (scope) => {
-  const ids = Array.isArray(scope?.group_ids) ? new Set(scope.group_ids) : null;
-  const groups = ids ? groupsAll.filter((group) => ids.has(group.group_id)) : groupsAll;
-  await updateScopePanels({
-    scope, groups,
-    coverage: scope?.coverage ?? coveragePayload,
-    tree: scope?.tree ?? treePayload,
-    flows: scope?.flows ?? flowsPayload,
-  });
+const scopeSlug = (scope) => String(scope?.key || "world").replace(":", "-").toLowerCase();
+const scopeDetail = (scope) => loadPayload(`groups/scopes/${scopeSlug(scope)}.json`, {url: payloadUrl});
+let rosterPromise;
+const scopeRoster = () => {
+  if (!rosterPromise) {
+    rosterPromise = loadPayload("groups/groups.json", {url: payloadUrl}).then((payload) => payload?.groups ?? []).catch((error) => {
+      rosterPromise = undefined;
+      throw error;
+    });
+  }
+  return rosterPromise;
 };
+const scopePrecision = () => loadPayload("groups/precision_card.json", {url: payloadUrl});
+const updateScopePanels = mountGroupsScopePanels(document.getElementById("groups-scope-panels"), {scopeDetail, scopeRoster, scopePrecision});
 let groupsMap = null;
 if (scopesPayload && worldMap) {
   groupsMap = mountGroupsScopeMap(document.getElementById("groups-scope-map"), {
-    world: worldMap, scopes: scopesPayload, explore: explorePayload, coverage: coveragePayload,
-    onScope: updateForScope,
+    world: worldMap, scopes: scopesPayload, explore: explorePayload,
+    onScope: updateScopePanels,
   });
 } else {
   document.getElementById("groups-scope-map").innerHTML = '<p class="gv-status">The interactive map is unavailable. Group views show the world scope.</p>';
   const worldScope = scopesPayload?.scopes?.find((scope) => scope.key === "world") || {key: "world", kind: "world", label: "World"};
-  await updateForScope(worldScope);
+  updateScopePanels(worldScope);
 }
 void invalidation.then(() => {
   shellEvents.abort();

@@ -87,7 +87,7 @@ def test_interactive_scope_map_precedes_group_views() -> None:
     assert "attachMapGestures(map" in module
     assert 'params.set("scope", selected.key)' in module
     assert 'currentHash().get("scope")' in module
-    assert "onScope: updateForScope" in page
+    assert "onScope: updateScopePanels" in page
 
 
 def test_map_has_count_legend_and_real_regional_atlas_links() -> None:
@@ -257,16 +257,20 @@ def test_page_source_has_no_inline_scripts_or_handlers() -> None:
     assert "javascript:" not in text.lower()
 
 
-def test_page_passes_the_group_list_not_the_file_object() -> None:
+def test_page_fetches_scoped_group_files_only_when_a_panel_nears() -> None:
     page = (ROOT / "framework" / "src" / "groups.md").read_text(encoding="utf-8")
-    # groups.json wraps the records in {"groups": [...]}; the object alone gave an empty table.
-    # CG-12: the payload is fetched once and shared, so every consumer must unwrap the list.
-    assert page.count('loadPayload("groups/groups.json"') == 1
-    assert "const groupsAll = groupsPayload?.groups ?? []" in page
-    assert (
-        "const groups = ids ? groupsAll.filter((group) => ids.has(group.group_id)) : groupsAll"
-        in page
+    assert 'loadPayload("groups/scopes/index.json"' in page
+    assert "groups/scopes/${scopeSlug(scope)}.json" in page
+    assert 'loadPayload("groups/groups.json"' in page
+    assert ".then((payload) => payload?.groups ?? [])" in page
+    assert "rosterPromise = undefined" in page
+    panels = (ROOT / "framework" / "src" / "components" / "groups_scope_panels.js").read_text(
+        encoding="utf-8"
     )
+    assert "detail.group_ids" in panels
+    assert 'loadPayload("groups/roster.json"' not in page
+    assert '"roster", ""' in panels
+    assert "Community group roster" not in panels
 
 
 def test_table_wrapper_contains_hidden_labels() -> None:
@@ -292,13 +296,13 @@ def test_network_runtime_helpers_pass() -> None:
 
 
 def test_network_section_wording_and_hash_keys() -> None:
-    page = _visible_source(PAGE)
+    _visible_source(PAGE)
     panels = _read(ROOT / "framework" / "src" / "components" / "groups_scope_panels.js")
-    assert '<h2 id="gv-scope-network-title">Network</h2>' in panels
-    assert 'id="groups-scope-network"' in panels
+    assert 'key === "network" ? "gv-scope-network-title"' in panels
+    assert 'id="groups-section-${key}"' in panels
     assert "This view shows tagged groups only." in panels
-    assert "graph: graphPayload" in page
-    assert "scope, groups," in page
+    assert 'import("./groups_network.js")' in panels
+    assert "scopeDetail, scopeRoster" in panels
     module = _read(NETWORK)
     model = _read(NETWORK_MODEL)
     assert "No groups are tagged yet, so there is no network to draw." in module
@@ -310,7 +314,7 @@ def test_network_section_wording_and_hash_keys() -> None:
     assert 'rel="noopener nofollow"' in module
     assert "<q>" in module
     assert "aria-hidden" in module
-    assert "groups_graph.json" in _read(PAGE)
+    assert "detail.graph" in panels
     # Every network hash key starts with "net", so groups.js and tree keys are untouched.
     keys = set(re.findall(r'"(net[a-z_]*)"', model))
     assert keys and all(key.startswith("net") for key in keys)

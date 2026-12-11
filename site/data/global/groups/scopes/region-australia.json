@@ -1,0 +1,311 @@
+{
+  "key": "region:australia",
+  "kind": "region",
+  "label": "Australia",
+  "parent": "country:AU",
+  "iso": "AU",
+  "group_ids": [
+    "cg_0275f1e5e635b58b",
+    "cg_05c76320051784b2",
+    "cg_06f28b750fe5d830",
+    "cg_121e31b242895a6a",
+    "cg_167c9d3ea0e2f788",
+    "cg_1d20eb5529e8a57f",
+    "cg_1d7b81f5c8d5de7f",
+    "cg_21ba9961a4b45405",
+    "cg_33ddb0ccab5e5b84",
+    "cg_3a587311b8d4e2f4",
+    "cg_3befa39999a22433",
+    "cg_418d16ae631aeadc",
+    "cg_4567a2594b329510",
+    "cg_553fc81eae910080",
+    "cg_55732924585d069c",
+    "cg_5593cb319efe5920",
+    "cg_5ff3dc2b2da4058c",
+    "cg_6b735fe9264545dd",
+    "cg_77e01bf9ceb18d9f",
+    "cg_7b0fb4eb7afe8cdc",
+    "cg_7bd6fd573cad79b9",
+    "cg_85d1df911ecc9beb",
+    "cg_8ae10b7c8231e372",
+    "cg_8d02b88298b4817d",
+    "cg_8eefcc815eed4999",
+    "cg_8fab99f3ae412f97",
+    "cg_936090968633074d",
+    "cg_a0a2f7f69914e994",
+    "cg_a1f5af3289b2f124",
+    "cg_b0019bf2599cf243",
+    "cg_b6822c45a67768e8",
+    "cg_b863c45154a1d101",
+    "cg_c04c6bf59375e881",
+    "cg_cd25cf246c0dca40",
+    "cg_cdcd7535266c18bf",
+    "cg_cfd0b4d5ac47967b",
+    "cg_db11b7d2e772daea",
+    "cg_ee743063bce6bb2c",
+    "cg_eff324cc132514b9",
+    "cg_f24a155c51e5eefd"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 40 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 40,
+    "tagged_total": 0,
+    "by_region": {
+      "Australia and New Zealand": {
+        "roster": 40,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 40,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "AU": {
+        "roster": 40,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 40,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 40,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 40,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 40 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 40,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Australia and New Zealand",
+            "level": "region",
+            "label": "Australia and New Zealand",
+            "counts": {
+              "tagged": 0,
+              "roster": 40,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Australia and New Zealand/AU",
+                "level": "country",
+                "label": "AU",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 40,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Australia and New Zealand/AU/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (40)",
+                    "count": 40,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 40,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 40,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (40)",
+            "count": 40,
+            "counts": {
+              "tagged": 0,
+              "roster": 40,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 40,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (40)",
+            "count": 40,
+            "counts": {
+              "tagged": 0,
+              "roster": 40,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 40,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (40)",
+            "count": 40,
+            "counts": {
+              "tagged": 0,
+              "roster": 40,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 40,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (40)",
+            "count": 40,
+            "counts": {
+              "tagged": 0,
+              "roster": 40,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 40 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 40 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

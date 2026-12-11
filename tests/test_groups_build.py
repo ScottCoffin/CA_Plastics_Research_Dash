@@ -856,7 +856,38 @@ def test_committed_curation_headers_match_the_export_contract() -> None:
 
 def test_header_only_curation_gives_the_same_bytes_as_no_curation(tmp_path: Path) -> None:
     outputs = BUILD.build_outputs(copy.deepcopy(ROSTER), _curation(tmp_path))
-    assert {key: value for key, value in outputs.items() if key != "scopes.json"} == _build(None)
+    assert {
+        key: value for key, value in outputs.items() if "/" not in key and key != "scopes.json"
+    } == _build(None)
+
+
+def test_scope_payloads_split_opening_index_from_scope_details(tmp_path: Path) -> None:
+    outputs = BUILD.build_outputs(copy.deepcopy(ROSTER), _curation(tmp_path))
+    index = json.loads(outputs["scopes/index.json"])
+    world = json.loads(outputs["scopes/world.json"])
+    groups = _json(outputs, "groups.json")["groups"]
+    assert len(outputs["scopes/index.json"]) <= 500_000
+    assert index["schema"] == "cg-scopes-index-v1"
+    assert index["summary"]["roster_total"] == len(groups)
+    assert "group_ids" not in index["scopes"][0]
+    assert len(world["group_ids"]) == world["coverage"]["roster_total"]
+    assert not any(key.startswith("roster/") for key in outputs)
+    for key, membership in (
+        ("world", BUILD.scoped_records(groups)),
+        ("continent-europe", BUILD.scoped_records(groups, countries={"FR", "BE"})),
+        ("country-fr", BUILD.scoped_records(groups, countries={"FR"})),
+    ):
+        detail = json.loads(outputs[f"scopes/{key}.json"])
+        filtered = [group for group in groups if group["group_id"] in set(detail["group_ids"])]
+        assert filtered == membership, key
+    roster = [group for group in groups if group["group_id"] in set(world["group_ids"])]
+    california_tagged = [
+        group
+        for group in roster
+        if group.get("status") in {"ambassador_tagged", "reviewed", "group_confirmed"}
+        and "US-CA" in (group.get("places") or [])
+    ]
+    assert world["california_summary"]["tagged_groups"] == len(california_tagged)
 
 
 def test_tagged_row_is_ingested_as_tagged_not_reviewed(tmp_path: Path) -> None:
@@ -956,7 +987,9 @@ def test_rows_for_unknown_groups_are_skipped_with_a_reason(tmp_path: Path, capsy
     out = capsys.readouterr().out
     assert f"skip group_tags row: group_id {unknown!r} is not on the roster" in out
     assert f"skip group_affiliations row: group_id {unknown!r} has no tag row" in out
-    assert {key: value for key, value in outputs.items() if key != "scopes.json"} == _build(None)
+    assert {
+        key: value for key, value in outputs.items() if "/" not in key and key != "scopes.json"
+    } == _build(None)
 
 
 def test_malformed_flag_in_the_curation_csv_fails_the_build(tmp_path: Path) -> None:
@@ -1037,7 +1070,9 @@ def test_committed_name_corrections_file_is_header_only() -> None:
 
 def test_header_only_name_corrections_give_the_same_bytes(tmp_path: Path) -> None:
     outputs = BUILD.build_outputs(copy.deepcopy(ROSTER), _names_file(tmp_path))
-    assert {key: value for key, value in outputs.items() if key != "scopes.json"} == _build(None)
+    assert {
+        key: value for key, value in outputs.items() if "/" not in key and key != "scopes.json"
+    } == _build(None)
 
 
 def test_name_correction_renames_keeps_the_id_and_moves_the_old_name_to_alt(tmp_path: Path) -> None:
@@ -1132,7 +1167,9 @@ def test_pairs_and_reviews_of_groups_no_longer_on_the_roster_are_ignored(tmp_pat
         ],
     )
     outputs = BUILD.build_outputs(copy.deepcopy(ROSTER), curation)
-    assert {key: value for key, value in outputs.items() if key != "scopes.json"} == _build(None)
+    assert {
+        key: value for key, value in outputs.items() if "/" not in key and key != "scopes.json"
+    } == _build(None)
 
 
 # ---------------------------------------------------------------- approved reviews (GRP-REVIEW)

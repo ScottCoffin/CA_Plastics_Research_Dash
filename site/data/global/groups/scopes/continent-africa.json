@@ -1,0 +1,2106 @@
+{
+  "key": "continent:Africa",
+  "kind": "continent",
+  "label": "Africa",
+  "parent": "world",
+  "group_ids": [
+    "cg_000bbfcb440837e7",
+    "cg_01134ede9fb46b4b",
+    "cg_01dedfb21bfa5c42",
+    "cg_01ffe6efcc63e145",
+    "cg_0217445b1d0f2d61",
+    "cg_032a3ba19ef3a772",
+    "cg_034badd7c26b1198",
+    "cg_044e9d0226f403b4",
+    "cg_054e938448afd70b",
+    "cg_06c9f366d87b3ac5",
+    "cg_074e0e07ab03966c",
+    "cg_07d79d3c31f38823",
+    "cg_07f3d3b326962703",
+    "cg_0806a324a1dc5a4b",
+    "cg_080bf5f0bb5a25a2",
+    "cg_0901b678fc879546",
+    "cg_09647615d91e3b10",
+    "cg_0a8df325e55e9b55",
+    "cg_0ac94902bbfc76c1",
+    "cg_0bf7bacc40f81f97",
+    "cg_0c5e611e6f782aaa",
+    "cg_0e1c7593c59ef4ff",
+    "cg_0ea9bb67c77c8ea6",
+    "cg_0f18850d27840866",
+    "cg_0f2ed908f932f130",
+    "cg_0f90b94b53ef48e5",
+    "cg_10dbc1718c91f4cd",
+    "cg_10e85f9bdfbdc43c",
+    "cg_10ffbfd350fec251",
+    "cg_1159013347902760",
+    "cg_11d11afc5f846f21",
+    "cg_122d1c6b3c0b84ce",
+    "cg_128517efbf526add",
+    "cg_12f85f872a0b6b16",
+    "cg_133059ba27f3175f",
+    "cg_13e6e3adcd6211ba",
+    "cg_14696b6cf1949d77",
+    "cg_166cf2bf51823762",
+    "cg_173c356e7b3dfe4c",
+    "cg_17465bcd20a478f3",
+    "cg_1768772316334e64",
+    "cg_17fd788cc77582d0",
+    "cg_1800c20f15accf55",
+    "cg_18cbe3ec6fea1124",
+    "cg_19248fac0876cdcb",
+    "cg_19291cd7a4d3ec97",
+    "cg_192fb17db3b3381d",
+    "cg_193d37480d17c4ed",
+    "cg_198cb7d68cf190ab",
+    "cg_19e2502d45e9ddb8",
+    "cg_1a1d650159a7475f",
+    "cg_1aefcd8dda9e2c8c",
+    "cg_1b2f51e31dfa1a63",
+    "cg_1b45cae7db8a37e6",
+    "cg_1b71d21af894935c",
+    "cg_1bb49f28d72eca17",
+    "cg_1bb63cd54e3642fd",
+    "cg_1c4f4a2cb296023c",
+    "cg_1e0a9c40d36597d0",
+    "cg_1e2951e8b3ab6f58",
+    "cg_1e4e22c2b2e167c3",
+    "cg_1e559acd224367b0",
+    "cg_1eb119b7c7fafc25",
+    "cg_1ebb4140c548ddc0",
+    "cg_1ff7008ab7348d50",
+    "cg_2095389ad630e0b0",
+    "cg_2181a74271bfa306",
+    "cg_222c4e00bfe28561",
+    "cg_22a878723d34197a",
+    "cg_22cc5395658bd859",
+    "cg_22f3e1b9240ef1db",
+    "cg_233bf105383745f0",
+    "cg_234286752027bdbd",
+    "cg_23888a02fea29778",
+    "cg_25a2048cf80b1747",
+    "cg_25ae71ed8121b845",
+    "cg_25e0596c001971d2",
+    "cg_2655b54d876b85ba",
+    "cg_26ab0b4332e630fb",
+    "cg_2710ba07edc999a2",
+    "cg_27eafb6e63c1a78b",
+    "cg_281be3230ffa67a2",
+    "cg_286d457ba0c5a309",
+    "cg_28f1facf8f091f1a",
+    "cg_28fdfb0f5f9073dd",
+    "cg_29c30f1850842bf5",
+    "cg_2b08b570b796083a",
+    "cg_2b1f1dc51a59e201",
+    "cg_2b7fb6a79806ef5d",
+    "cg_2b8299c3eb5e6f9f",
+    "cg_2d4d1d6ec06a8dc7",
+    "cg_2dd78485343a0d74",
+    "cg_2ecb153b1ace167d",
+    "cg_2ed90847b5c83e2d",
+    "cg_2f5ec2468fbeed74",
+    "cg_30122ea793c82b66",
+    "cg_302b467a5337cfc4",
+    "cg_307295b9667efd51",
+    "cg_30adf79e30e26a49",
+    "cg_30cb9c7483061ba1",
+    "cg_31216abcd0af742e",
+    "cg_312d6147f984575f",
+    "cg_329ab508af8c3ee4",
+    "cg_338895bb5594d495",
+    "cg_33b9244d31734c77",
+    "cg_33d24ba6c1686853",
+    "cg_3456acb73ef6e948",
+    "cg_345c388b4ae9c704",
+    "cg_348aa519bac765ee",
+    "cg_35c87f3f0cae590b",
+    "cg_362474b528a883de",
+    "cg_3680e2563d51ba5a",
+    "cg_3716af312d5584d3",
+    "cg_379d56374edb800a",
+    "cg_385c500a06a7fd46",
+    "cg_38cc6d8c1b568dd1",
+    "cg_38dfbd3191c9e1d6",
+    "cg_38f8bf11f5a277e9",
+    "cg_3a247c15351e6300",
+    "cg_3a2fe47b740af69d",
+    "cg_3c1ac9f7399950ea",
+    "cg_3cdff84a96e612ff",
+    "cg_3d68cc3906df64a0",
+    "cg_3dc0b0997263f11c",
+    "cg_3dc5ab17482ea9bc",
+    "cg_3dfb4dbf7d1d8e06",
+    "cg_3e9ef0bb5940999a",
+    "cg_3f3377c20c79199d",
+    "cg_3fde57d95d45910d",
+    "cg_3fdef5668fedbed8",
+    "cg_40ecb0f522e4ca5a",
+    "cg_4119d463e926351c",
+    "cg_4141f5cd977c0572",
+    "cg_420d7c0159909187",
+    "cg_43dcbd35f2b6fdfb",
+    "cg_43efc14fc8468ffa",
+    "cg_44d1a7ee8d574da4",
+    "cg_44ecf011ea2d69f2",
+    "cg_450d9a29e67d8c08",
+    "cg_4598553b1a062a05",
+    "cg_46599fc3d363a986",
+    "cg_477fb681780b229f",
+    "cg_47e60fc0a456efa7",
+    "cg_48cd7315205dde43",
+    "cg_494269559fbe98fc",
+    "cg_497b435d50788c36",
+    "cg_4ac92ce7e2be5296",
+    "cg_4b6d9517b4459728",
+    "cg_4c1de11eaa15e3d7",
+    "cg_4c784fe86cf712d4",
+    "cg_4ca8eb3310640912",
+    "cg_4ca9fce272e022e6",
+    "cg_4e1bf82be78bca42",
+    "cg_4f505e80b311f07a",
+    "cg_4ff00ed28038c33e",
+    "cg_507a83e03924ddc1",
+    "cg_51840f5e3d027493",
+    "cg_51e07b1cd07290fb",
+    "cg_53527abf2bf77452",
+    "cg_538e68c468ef5eef",
+    "cg_54dd341381320238",
+    "cg_558adc01e7cc7cfb",
+    "cg_58345116302b9e49",
+    "cg_58819bc9b928b935",
+    "cg_59f600cbe390eb25",
+    "cg_5aa6d400c763cc25",
+    "cg_5b52bd2a0a5c98e3",
+    "cg_5b7d7dd16c4e4e66",
+    "cg_5ba833683bf97b4d",
+    "cg_5c91114b60565975",
+    "cg_5d24506f8312ee36",
+    "cg_5d9afd7fa8d2cefe",
+    "cg_5e3450840242c6b1",
+    "cg_5e3a0185adf3e875",
+    "cg_5e49b926139cc07a",
+    "cg_5e73379945ef9e9f",
+    "cg_5e931eed4705e732",
+    "cg_5e95a5daae2171fa",
+    "cg_5ea5643593d6573a",
+    "cg_6154a50cae40ff62",
+    "cg_61c29fafa9ddeffe",
+    "cg_626a7d65927230f3",
+    "cg_62d6efd032245ff3",
+    "cg_62d9ee3e622c5499",
+    "cg_6427c754e9373d66",
+    "cg_64ac6ce449715354",
+    "cg_64cd66e79a621507",
+    "cg_67364d071f4059fb",
+    "cg_67d2ee8b583e114d",
+    "cg_68de842fe1aad842",
+    "cg_68ed8cf4ca45ed8c",
+    "cg_6998377a43cadf52",
+    "cg_69cc544b7b942ab1",
+    "cg_6a51d68afe123d12",
+    "cg_6a614c4502515ff5",
+    "cg_6a70f09dec850ce0",
+    "cg_6b22b5998ccf4cdf",
+    "cg_6b27ea7f73e134e8",
+    "cg_6b29a1d2efa2b1f7",
+    "cg_6b9e4e26d5c9c083",
+    "cg_6c3508966cd336cd",
+    "cg_6d9afd717a259ef5",
+    "cg_6deb131d0cf9a399",
+    "cg_6e3c5782cda63ef1",
+    "cg_6f478fd0b3810720",
+    "cg_70b6f8dd449820e0",
+    "cg_70ff6b04c703dcc5",
+    "cg_712f13c2316aa009",
+    "cg_7168f51e1e451c82",
+    "cg_71986a9817a04b88",
+    "cg_72376f3ff6704d88",
+    "cg_724c5e515bdbc039",
+    "cg_72cc625749e8199f",
+    "cg_7319b887406584b5",
+    "cg_73aa70912faeb795",
+    "cg_73ac8bd5ef41faa6",
+    "cg_73ebbcd8793990aa",
+    "cg_745e86eb80dc8112",
+    "cg_771db9e20bb8ff83",
+    "cg_7891e2c1009d90f3",
+    "cg_79af207cc45a9a7f",
+    "cg_7a1199f1797bbd22",
+    "cg_7a1f408044d4b65e",
+    "cg_7a5589d667346385",
+    "cg_7add2b2d0a618e2a",
+    "cg_7b0d81f6f748489a",
+    "cg_7b22bb974473e426",
+    "cg_7b44ea8102009c58",
+    "cg_7b66a67c92e08d23",
+    "cg_7ba0a2c9663471c4",
+    "cg_7be402413e95f0dc",
+    "cg_7befa128b100deec",
+    "cg_7cbf3efbc9e67974",
+    "cg_7da7cdaeb3854103",
+    "cg_7e7e7d05daf9146d",
+    "cg_8005d2f8f50e5070",
+    "cg_806d6d6afe19e485",
+    "cg_80e038e0072fcb72",
+    "cg_81582ca136000481",
+    "cg_8197d29304b793ae",
+    "cg_83aef0af4f8e2206",
+    "cg_83f7abd2b5cd6c4f",
+    "cg_8452c795b8860dd4",
+    "cg_84acb91ca8717125",
+    "cg_857ca8cbee87ba51",
+    "cg_85b50466ad350fde",
+    "cg_85b529e16dca4963",
+    "cg_873b07b662b983c5",
+    "cg_875d0fb1b2c1656f",
+    "cg_87706a752603abf7",
+    "cg_89bb7fac138e7066",
+    "cg_8a460fbc93fe9338",
+    "cg_8a7539db872839e2",
+    "cg_8b65f19da97c6f91",
+    "cg_8b8b0270e6ef11b3",
+    "cg_8bf1743adac7a3cb",
+    "cg_8db7166400224276",
+    "cg_8dd05f5428f2ead3",
+    "cg_8f53607b04c5242b",
+    "cg_9080685ca7312c1d",
+    "cg_91bf58d66da1ec49",
+    "cg_91ff95da9a9cf778",
+    "cg_9301c2e2cdf43acf",
+    "cg_9301de155dd77a29",
+    "cg_94eef77c9827a068",
+    "cg_9524afa33476b1a3",
+    "cg_95857deb1734cf63",
+    "cg_9595f1a13c3e1571",
+    "cg_95a4ff70d51a985d",
+    "cg_963fb71876609fe2",
+    "cg_96796a20f67b5819",
+    "cg_96b2fb3483f429b0",
+    "cg_97132b777063e934",
+    "cg_97511364bc2aa4e0",
+    "cg_976d4411eceb3cf1",
+    "cg_979037226785eb2e",
+    "cg_97a44432ac71105f",
+    "cg_98615a521bc31bf2",
+    "cg_98aaa00e602f1433",
+    "cg_98c1303e1ca711cd",
+    "cg_98ebe4ff9ae30189",
+    "cg_9994e34d2ad199d8",
+    "cg_9a809b5d0369d756",
+    "cg_9a96534693ceb12f",
+    "cg_9ab440c586b30229",
+    "cg_9b967b2e6f26193c",
+    "cg_9bfbf93fdaff2a9c",
+    "cg_9c82b543c54afba8",
+    "cg_9cb8459afc20222d",
+    "cg_9de744ab2091c9ed",
+    "cg_9dfdb5e1fb1adddd",
+    "cg_9f88d33b19917e2b",
+    "cg_a1abf2a12325ddf5",
+    "cg_a1fced8d8ad872ef",
+    "cg_a2a5dd5a9ce1a72b",
+    "cg_a31d579c3c384c54",
+    "cg_a38a574052d2826d",
+    "cg_a680f28d2026eb6e",
+    "cg_a695d15884556542",
+    "cg_a72a540910c656be",
+    "cg_a832521151347620",
+    "cg_a86a987abc42f49a",
+    "cg_a8791309171afe15",
+    "cg_a910841651bd8968",
+    "cg_aa75f17c0ebcfba6",
+    "cg_ac5cded1e187d16f",
+    "cg_ae613ba338fed4ce",
+    "cg_ae6403f505fe1de5",
+    "cg_aea84da1ef80191f",
+    "cg_aecdabcde7503101",
+    "cg_b143a4f16d5d2578",
+    "cg_b15f14763ab73d0e",
+    "cg_b2690a356e3516f2",
+    "cg_b2fe16512c01f30a",
+    "cg_b3815439f99c353d",
+    "cg_b3f66def4422a9f5",
+    "cg_b404827897e140dc",
+    "cg_b4c17f11532fd104",
+    "cg_b6046c7bedba3123",
+    "cg_b629a13ebdd2deb0",
+    "cg_b81dc7566866b64b",
+    "cg_b88efbcbb6400dc8",
+    "cg_b92fb1f75928a2f6",
+    "cg_b983d9f34e50b0ba",
+    "cg_bae8b45d46e31193",
+    "cg_bbb1fa6ae1b41e2c",
+    "cg_bbf689a8dc8ebb02",
+    "cg_bd124e8741167426",
+    "cg_bd37a01636e80f0d",
+    "cg_bdb332e3c672a7a6",
+    "cg_bdfb601c5f25ac88",
+    "cg_be139347f9366054",
+    "cg_be5a90c3807159fa",
+    "cg_beef1d7cceea59a8",
+    "cg_bf61584f83399c31",
+    "cg_bfc556dbd53e0a03",
+    "cg_c00558dcd90fcc12",
+    "cg_c0721f28224c1cab",
+    "cg_c2847951747cb4be",
+    "cg_c3275ea594137b92",
+    "cg_c380d42fd03e3816",
+    "cg_c51edf8347af1e45",
+    "cg_c52cb2bcbd9eb48c",
+    "cg_c5f96fddcb5dad90",
+    "cg_c6d5a70eb7e0f481",
+    "cg_c82e549dfb6a248c",
+    "cg_c99cf6de80895147",
+    "cg_c9b0a9e9b28fec4b",
+    "cg_cb7c246e96a3e2b7",
+    "cg_cb8c66e92582fb81",
+    "cg_cbe4ec25b78eacaf",
+    "cg_ce8d2b54e15eb19d",
+    "cg_cea5033ef436b771",
+    "cg_cf62ec6bd3cb691b",
+    "cg_cfb21fd7d2d38c77",
+    "cg_cfed5f63e9c49248",
+    "cg_d1bf2ca625be3ab7",
+    "cg_d1fdcfbe02471a76",
+    "cg_d24a006e39e88f10",
+    "cg_d30e2c8d98a4f411",
+    "cg_d36f21d17dea1f4c",
+    "cg_d38ff48197f1a553",
+    "cg_d3d09f2b87f0e189",
+    "cg_d448879698c80a49",
+    "cg_d49d8540cb3b50a9",
+    "cg_d55e3932f2744de7",
+    "cg_d6dc2b436e1db774",
+    "cg_d81c2aebde29a5e3",
+    "cg_d8a5a0370ee72289",
+    "cg_d8d5c22bfc8fd4af",
+    "cg_d9a3624158d74454",
+    "cg_db2cdc2dd78b6fab",
+    "cg_db67ac47fd4358cd",
+    "cg_dc62b209b7c00e23",
+    "cg_dcc95e479e4a39b4",
+    "cg_de4f7fba22113294",
+    "cg_debfd4a78746ed0b",
+    "cg_df2a95d34ed61d7b",
+    "cg_df774f99a8ebc845",
+    "cg_dfa52791e3f25f69",
+    "cg_e04b6f445ea2aa65",
+    "cg_e0afd3781bd8f842",
+    "cg_e0f24ac8efec53db",
+    "cg_e1296f338157e693",
+    "cg_e1b447e13ebb3214",
+    "cg_e1f1e2bbaecb8b19",
+    "cg_e245160ac9dd17b5",
+    "cg_e252ce2f46068219",
+    "cg_e38e4e4fb6da6102",
+    "cg_e475d7ad74479d16",
+    "cg_e480a8e144445934",
+    "cg_e6e6785be6a93f0a",
+    "cg_e746bc10d72241ca",
+    "cg_e7671cb349ab5520",
+    "cg_e8ae59f13c21740c",
+    "cg_e977acfe46b5dc33",
+    "cg_ea759a6d4f72d675",
+    "cg_eaa8561b7c57b23d",
+    "cg_eb30d3417dd3b580",
+    "cg_eb3c3fa2b3bb0cee",
+    "cg_eb7567ec26d91049",
+    "cg_eb93cfc6df6dec00",
+    "cg_ebd8454978892c15",
+    "cg_ec2e37a1734306bd",
+    "cg_ec2fdd4d830153b6",
+    "cg_ecdc1493e711247f",
+    "cg_ece1bcac356987d4",
+    "cg_ee6a5f3432a5eab9",
+    "cg_ee8365ae62e91ee2",
+    "cg_eed319d008ca24c2",
+    "cg_efd958301907ddbe",
+    "cg_efe088df582dcf1e",
+    "cg_f13fd339e61da42e",
+    "cg_f154e9e4adcadf91",
+    "cg_f205c721b6eda6c1",
+    "cg_f227c942235931b1",
+    "cg_f2c4a5ae12709b7b",
+    "cg_f38dc1bb3ae1af0c",
+    "cg_f3a2c73d858f41b6",
+    "cg_f3a41ea7454829e2",
+    "cg_f44be2fab49fe21c",
+    "cg_f54b2ab1f5c2976a",
+    "cg_f5fc855aaf693ced",
+    "cg_f8000b514ce7bcc7",
+    "cg_f8b41909b27f6f64",
+    "cg_f8b7bb91a56cef96",
+    "cg_f8c9947deb2f4f97",
+    "cg_f8fde5770a6bf5f7",
+    "cg_f97e8eaadf69dda3",
+    "cg_f9e611238437545d",
+    "cg_f9f724bb2a35f01f",
+    "cg_f9f915254a1fa550",
+    "cg_fa460754eb4d099a",
+    "cg_fa5cba3c6e333bd7",
+    "cg_fbca74082e89f98d",
+    "cg_fe201441e1cb994a",
+    "cg_fe27c5aa5c11ddf5",
+    "cg_fe577a56df29338b",
+    "cg_ff1277e4bd6742af",
+    "cg_ff3d27e853aad05c",
+    "cg_ff6887c06f0a0dee",
+    "cg_ff80b540c24d2432",
+    "cg_ffc3a415af326190",
+    "cg_ffd4ba2736edfbe2",
+    "cg_ffe8e6bad287a7a8"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 445 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 445,
+    "tagged_total": 0,
+    "by_region": {
+      "Western Africa": {
+        "roster": 179,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 179,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Northern Africa": {
+        "roster": 35,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 35,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Southern Africa": {
+        "roster": 31,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 31,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Eastern Africa": {
+        "roster": 155,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 155,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Middle Africa": {
+        "roster": 45,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 45,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "LR": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LY": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ZA": {
+        "roster": 28,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 28,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "KE": {
+        "roster": 52,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 52,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CM": {
+        "roster": 25,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 25,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "EG": {
+        "roster": 5,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 5,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TZ": {
+        "roster": 43,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 43,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "NG": {
+        "roster": 104,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 104,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ZM": {
+        "roster": 6,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 6,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GH": {
+        "roster": 29,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 29,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "UG": {
+        "roster": 25,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 25,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MW": {
+        "roster": 10,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 10,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BW": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SN": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ET": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BF": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SL": {
+        "roster": 8,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 8,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CI": {
+        "roster": 10,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 10,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CD": {
+        "roster": 16,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 16,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MA": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LS": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GA": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MU": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SS": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TG": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TN": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GM": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ST": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BJ": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ZW": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GN": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CF": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "RE": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "RW": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SO": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CV": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MZ": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SD": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 445,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 445,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 445 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 445,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Eastern Africa",
+            "level": "region",
+            "label": "Eastern Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 155,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Eastern Africa/ET",
+                "level": "country",
+                "label": "ET",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/ET/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/KE",
+                "level": "country",
+                "label": "KE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 52,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/KE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (52)",
+                    "count": 52,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 52,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/MU",
+                "level": "country",
+                "label": "MU",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/MU/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/MW",
+                "level": "country",
+                "label": "MW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 10,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/MW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (10)",
+                    "count": 10,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 10,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/MZ",
+                "level": "country",
+                "label": "MZ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/MZ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/RE",
+                "level": "country",
+                "label": "RE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/RE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/RW",
+                "level": "country",
+                "label": "RW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/RW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/SO",
+                "level": "country",
+                "label": "SO",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/SO/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/SS",
+                "level": "country",
+                "label": "SS",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/SS/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/TZ",
+                "level": "country",
+                "label": "TZ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 43,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/TZ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (43)",
+                    "count": 43,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 43,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/UG",
+                "level": "country",
+                "label": "UG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 25,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/UG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (25)",
+                    "count": 25,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 25,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/ZM",
+                "level": "country",
+                "label": "ZM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 6,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/ZM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (6)",
+                    "count": 6,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 6,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Africa/ZW",
+                "level": "country",
+                "label": "ZW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Africa/ZW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Middle Africa",
+            "level": "region",
+            "label": "Middle Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 45,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Middle Africa/CD",
+                "level": "country",
+                "label": "CD",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 16,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/CD/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (16)",
+                    "count": 16,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 16,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Middle Africa/CF",
+                "level": "country",
+                "label": "CF",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/CF/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Middle Africa/CM",
+                "level": "country",
+                "label": "CM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 25,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/CM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (25)",
+                    "count": 25,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 25,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Middle Africa/GA",
+                "level": "country",
+                "label": "GA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/GA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Middle Africa/ST",
+                "level": "country",
+                "label": "ST",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/ST/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Northern Africa",
+            "level": "region",
+            "label": "Northern Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 35,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Northern Africa/EG",
+                "level": "country",
+                "label": "EG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 5,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/EG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (5)",
+                    "count": 5,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 5,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Africa/LY",
+                "level": "country",
+                "label": "LY",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/LY/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Africa/MA",
+                "level": "country",
+                "label": "MA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/MA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Africa/SD",
+                "level": "country",
+                "label": "SD",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/SD/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Northern Africa/TN",
+                "level": "country",
+                "label": "TN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 21,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern Africa/TN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (21)",
+                    "count": 21,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 21,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Southern Africa",
+            "level": "region",
+            "label": "Southern Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 31,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Southern Africa/BW",
+                "level": "country",
+                "label": "BW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Africa/BW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Africa/LS",
+                "level": "country",
+                "label": "LS",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Africa/LS/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Africa/ZA",
+                "level": "country",
+                "label": "ZA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 28,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Africa/ZA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (28)",
+                    "count": 28,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 28,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Western Africa",
+            "level": "region",
+            "label": "Western Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 179,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Western Africa/BF",
+                "level": "country",
+                "label": "BF",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/BF/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/BJ",
+                "level": "country",
+                "label": "BJ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/BJ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/CI",
+                "level": "country",
+                "label": "CI",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 10,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/CI/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (10)",
+                    "count": 10,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 10,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/CV",
+                "level": "country",
+                "label": "CV",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/CV/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/GH",
+                "level": "country",
+                "label": "GH",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 29,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/GH/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (29)",
+                    "count": 29,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 29,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/GM",
+                "level": "country",
+                "label": "GM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/GM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/GN",
+                "level": "country",
+                "label": "GN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/GN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/LR",
+                "level": "country",
+                "label": "LR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/LR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/NG",
+                "level": "country",
+                "label": "NG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 104,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/NG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (104)",
+                    "count": 104,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 104,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/SL",
+                "level": "country",
+                "label": "SL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 8,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/SL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (8)",
+                    "count": 8,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 8,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/SN",
+                "level": "country",
+                "label": "SN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/SN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Africa/TG",
+                "level": "country",
+                "label": "TG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Africa/TG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 445,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (445)",
+            "count": 445,
+            "counts": {
+              "tagged": 0,
+              "roster": 445,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 445,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (445)",
+            "count": 445,
+            "counts": {
+              "tagged": 0,
+              "roster": 445,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 445,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (445)",
+            "count": 445,
+            "counts": {
+              "tagged": 0,
+              "roster": 445,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 445,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (445)",
+            "count": 445,
+            "counts": {
+              "tagged": 0,
+              "roster": 445,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 445 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 445 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

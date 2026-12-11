@@ -459,7 +459,9 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-10 | EXPLORE-DEEPDIVE slice 3 | Codex Luna (atlas112) | Audit aggregate routes vs contract section 4, close gaps (deepDiveReady, menu group, fallback, search, ambassador reject) | Accepted unchanged (5 of 6 gaps closed, e already done) |
 | 2026-12-10 | A11Y-DESIGN-2 slice 4 | Codex Luna (atlas113) | Local throttled perf measurement of /groups and /explore, docs/A11Y_DESIGN_2_PERF.md | Accepted unchanged (47 lines, file:line causes, ranked) |
 | 2026-12-10 | AUTHOR-PROFILE-ONE L2 measure | Haiku (main repo, ignored data) | Static /authors/<id>/ page count and bytes vs 800 MB Pages budget | Numbers accepted; conclusion corrected by lead (it counted R2-only local data as Pages) |
-| 2026-12-10 | PERF-1 /explore | Codex Luna (atlas113) | Lazy places.json, insets on show, graph code on Network tab, reserved map space | Pending |
-| 2026-12-10 | PERF-1 /groups | Codex Luna (atlas114) | Opening payload + per-scope files, lazy-mounted sections, reserved space | Pending |
+| 2026-12-10 | PERF-1 /explore | Codex Luna (atlas113) | Lazy places.json, insets on show, graph code on Network tab, reserved map space | Accepted after 2 correction rounds (idle marker load + tiny-country reframe; inset nested-interactive + .namebtn targets) |
+| 2026-12-10 | PERF-1 /groups | Codex Luna (atlas114) | Opening payload + per-scope files, lazy-mounted sections, reserved space | Accepted after 2 correction rounds (drop 12 MB per-scope rosters; World roster was empty) and lead ruff fixes |
 | 2026-12-10 | AUTHOR-PROFILE-ONE L2 | Codex Luna (atlas115) | Uncap GX-5, CA expert stubs, sitemap dedupe, S3.8 checks | Accepted; lead replaced 3 literal California strings with REGION_PATH (region-name ratchet) |
 | 2026-12-10 | AUTHOR-PROFILE-ONE datasets | Codex Luna (atlas112) | Collapse DataCite version and same-title duplicates | Accepted unchanged |
+| 2026-12-11 | EXPLORE-DEEPDIVE slice 4 | Codex Luna (atlas112) | Interruption/rollback/ledger tests for aggregate R2 publish | Pending |
+| 2026-12-11 | A11Y-DESIGN-2 slice 3 + VD-26 | Codex Luna (atlas113) | Design audit table and H/M fixes | Pending |

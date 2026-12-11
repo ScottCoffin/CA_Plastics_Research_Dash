@@ -16,7 +16,7 @@ head: |
      Styles: components/explore.css. Data: data/global/explore.json (fetched at runtime). -->
 
 <link rel="stylesheet" href="./components/explore.css">
-<link rel="stylesheet" href="./components/graph_viewer.css">
+<link rel="stylesheet" id="graph-viewer-css-resource" href="./components/graph_viewer.css" disabled>
 <style>@import url("./assets/region_shell.css");</style>
 
 <div class="gx">

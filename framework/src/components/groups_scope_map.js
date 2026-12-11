@@ -64,7 +64,7 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
     const title = root.querySelector("[data-scope-title]");
     const count = root.querySelector("[data-scope-count]");
     if (title) title.textContent = scopeLabel(selected);
-    const groupCount = selected.kind === "world" ? (coverage?.roster_total ?? selected.group_ids?.length ?? 0) : (selected.group_ids?.length ?? 0);
+    const groupCount = selected.roster_count ?? (selected.kind === "world" ? coverage?.roster_total : undefined) ?? selected.group_ids?.length ?? 0;
     if (count) count.textContent = `${fmt(groupCount)} groups in this scope`;
     const live = root.querySelector("[data-live]");
     if (live) live.textContent = `Scope: ${scopeLabel(selected)}. ${fmt(groupCount)} groups.`;
@@ -85,12 +85,12 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
       const chain = [];
       while (cursor && cursor.key !== "world") { chain.unshift(cursor); cursor = byKey.get(cursor.parent); }
       trail.push(...chain);
-      parent.innerHTML = trail.map((item, i) => `<button type="button" class="gm-step${item.key === selected.key ? " is-current" : ""}" data-key="${esc(item.key)}"${item.key === selected.key ? ' aria-current="location"' : ""}>${esc(scopeLabel(item))}${item.group_ids ? `<span>${fmt(item.group_ids.length)}</span>` : ""}</button>`).join("");
+      parent.innerHTML = trail.map((item) => `<button type="button" class="gm-step${item.key === selected.key ? " is-current" : ""}" data-key="${esc(item.key)}"${item.key === selected.key ? ' aria-current="location"' : ""}>${esc(scopeLabel(item))}${item.roster_count != null ? `<span>${fmt(item.roster_count)}</span>` : ""}</button>`).join("");
     }
     const choices = root.querySelector("[data-scope-choices]");
     if (choices) {
       const children = childrenFor(selected);
-      choices.innerHTML = children.length ? children.map((item) => `<button type="button" data-key="${esc(item.key)}" class="gm-choice">${esc(scopeLabel(item))}<span>${fmt(item.group_ids?.length ?? coverage?.by_country?.[item.iso]?.roster ?? 0)}</span></button>`).join("") : `<span class="gm-hint">No narrower scopes are available here.</span>`;
+      choices.innerHTML = children.length ? children.map((item) => `<button type="button" data-key="${esc(item.key)}" class="gm-choice">${esc(scopeLabel(item))}<span>${fmt(item.roster_count ?? coverage?.by_country?.[item.iso]?.roster ?? 0)}</span></button>`).join("") : `<span class="gm-hint">No narrower scopes are available here.</span>`;
     }
     const fit = (boxes) => {
       if (!boxes.length) return;

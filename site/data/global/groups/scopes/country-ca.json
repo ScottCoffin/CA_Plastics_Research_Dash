@@ -1,0 +1,323 @@
+{
+  "key": "country:CA",
+  "kind": "country",
+  "label": "Canada",
+  "parent": "continent:North America",
+  "iso": "CA",
+  "group_ids": [
+    "cg_0427cddab46f7a96",
+    "cg_05fcff6d79022174",
+    "cg_07d9fb4f38da59ef",
+    "cg_09d3bb697daf6619",
+    "cg_09dc261a04b376d3",
+    "cg_0c35f07fbb7a8e2c",
+    "cg_1a4cd4f6d097bb82",
+    "cg_23730b8e441ab70b",
+    "cg_293dfe0cdaa6702f",
+    "cg_2d52488d9565d5bd",
+    "cg_327261fa21631668",
+    "cg_37bd1a37b2cc1d76",
+    "cg_3ab4e14ccb3b28c9",
+    "cg_3b8933f60b09924b",
+    "cg_3d66d220c58a14f0",
+    "cg_44f3ff5aa215d6a6",
+    "cg_470f1a22170ca8c9",
+    "cg_471e5bc334fbabb8",
+    "cg_48be1b2043620d23",
+    "cg_544f03e72fc0eb85",
+    "cg_54b168e756389f0e",
+    "cg_5b6390600e89bfc0",
+    "cg_5b995d6753e9a39f",
+    "cg_5fff615e9359dbfb",
+    "cg_67e036223c68740c",
+    "cg_6fdbc33990c01e14",
+    "cg_72f4d87e6f54f43c",
+    "cg_780faf1abbf397e2",
+    "cg_809c4f743b201e8a",
+    "cg_8f85e34b1120e9eb",
+    "cg_906bf7b3b3c24eec",
+    "cg_97e51f6c96127dd9",
+    "cg_9b5d463f9f5854d3",
+    "cg_a260eeb48fb049c0",
+    "cg_a2679de3d953050a",
+    "cg_b15970a7b0e3c040",
+    "cg_b238d5c4ae408070",
+    "cg_b2471f95b12f039e",
+    "cg_b37222c42f8f1b8b",
+    "cg_bd1b0c1609bfd4f5",
+    "cg_c1631f18aff1fd69",
+    "cg_c77535eee1e008aa",
+    "cg_c7b0b72b7cf6f803",
+    "cg_cd6414d5b765e850",
+    "cg_cecacd988808c380",
+    "cg_d65c2724db16b7d5",
+    "cg_e4ea8e72f3fa00f1",
+    "cg_ed105e261975443d",
+    "cg_ee1a18d8095262f3",
+    "cg_f2c0bbc988d4803a",
+    "cg_fa3f0a622f424703",
+    "cg_fad3d81e453f6381"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 52 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 52,
+    "tagged_total": 0,
+    "by_region": {
+      "Northern America": {
+        "roster": 52,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 52,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "CA": {
+        "roster": 52,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 52,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 52,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 52,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 52 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 52,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Northern America",
+            "level": "region",
+            "label": "Northern America",
+            "counts": {
+              "tagged": 0,
+              "roster": 52,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Northern America/CA",
+                "level": "country",
+                "label": "CA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 52,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Northern America/CA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (52)",
+                    "count": 52,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 52,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 52,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (52)",
+            "count": 52,
+            "counts": {
+              "tagged": 0,
+              "roster": 52,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 52,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (52)",
+            "count": 52,
+            "counts": {
+              "tagged": 0,
+              "roster": 52,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 52,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (52)",
+            "count": 52,
+            "counts": {
+              "tagged": 0,
+              "roster": 52,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 52,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (52)",
+            "count": 52,
+            "counts": {
+              "tagged": 0,
+              "roster": 52,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 52 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 52 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

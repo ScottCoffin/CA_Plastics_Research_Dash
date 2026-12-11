@@ -1,0 +1,282 @@
+{
+  "key": "region:greece",
+  "kind": "region",
+  "label": "Greece",
+  "parent": "country:GR",
+  "iso": "GR",
+  "group_ids": [
+    "cg_44088187b8eca140",
+    "cg_4747b2be8222498e",
+    "cg_496042e47d220bce",
+    "cg_53f5bdd17093e130",
+    "cg_654b218cf062cdfd",
+    "cg_7e1d6be8ab6a89e6",
+    "cg_840470e1d401a587",
+    "cg_9a44c102a728af22",
+    "cg_d10d49d508d51a36",
+    "cg_ef5d924a7aae999d",
+    "cg_f6a5589c9f394e1d"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 11 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 11,
+    "tagged_total": 0,
+    "by_region": {
+      "Southern Europe": {
+        "roster": 11,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 11,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "GR": {
+        "roster": 11,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 11,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 11,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 11,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 11 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 11,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Southern Europe",
+            "level": "region",
+            "label": "Southern Europe",
+            "counts": {
+              "tagged": 0,
+              "roster": 11,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Southern Europe/GR",
+                "level": "country",
+                "label": "GR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 11,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Europe/GR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (11)",
+                    "count": 11,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 11,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 11,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (11)",
+            "count": 11,
+            "counts": {
+              "tagged": 0,
+              "roster": 11,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 11,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (11)",
+            "count": 11,
+            "counts": {
+              "tagged": 0,
+              "roster": 11,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 11,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (11)",
+            "count": 11,
+            "counts": {
+              "tagged": 0,
+              "roster": 11,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 11,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (11)",
+            "count": 11,
+            "counts": {
+              "tagged": 0,
+              "roster": 11,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 11 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 11 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

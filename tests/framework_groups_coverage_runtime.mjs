@@ -153,6 +153,21 @@ check("California: only tagged groups with US-CA count; activities are counted o
   assert.equal(californiaGroups(groups.groups).length, 0, "no California group is tagged yet");
 });
 
+check("California summary payload preserves the tagged count and activity bars", () => {
+  const markup = coverageMarkup({
+    coverage,
+    groups: [],
+    californiaSummary: {
+      tagged_groups: 2,
+      activities: [{activity: "policy", count: 2}, {activity: "recycling", count: 1}],
+    },
+    showMap: false,
+  });
+  assert.ok(markup.includes("2 tagged California groups"));
+  assert.ok(markup.includes("Policy"));
+  assert.ok(markup.includes("Recycling"));
+});
+
 check("markup: the progress, map and California blocks are present; the table holds every country", () => {
   const markup = coverageMarkup({coverage, groups, world});
   assert.ok(markup.includes("Progress by region"));

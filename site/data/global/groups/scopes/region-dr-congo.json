@@ -1,0 +1,287 @@
+{
+  "key": "region:dr-congo",
+  "kind": "region",
+  "label": "DR Congo",
+  "parent": "country:CD",
+  "iso": "CD",
+  "group_ids": [
+    "cg_1c4f4a2cb296023c",
+    "cg_1e2951e8b3ab6f58",
+    "cg_25e0596c001971d2",
+    "cg_28f1facf8f091f1a",
+    "cg_2b08b570b796083a",
+    "cg_312d6147f984575f",
+    "cg_3fdef5668fedbed8",
+    "cg_5e3450840242c6b1",
+    "cg_5ea5643593d6573a",
+    "cg_6b29a1d2efa2b1f7",
+    "cg_7a1199f1797bbd22",
+    "cg_7ba0a2c9663471c4",
+    "cg_9301de155dd77a29",
+    "cg_cf62ec6bd3cb691b",
+    "cg_d24a006e39e88f10",
+    "cg_f9e611238437545d"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 16 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 16,
+    "tagged_total": 0,
+    "by_region": {
+      "Middle Africa": {
+        "roster": 16,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 16,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "CD": {
+        "roster": 16,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 16,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 16,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 16,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 16 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 16,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Middle Africa",
+            "level": "region",
+            "label": "Middle Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 16,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Middle Africa/CD",
+                "level": "country",
+                "label": "CD",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 16,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/CD/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (16)",
+                    "count": 16,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 16,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 16,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (16)",
+            "count": 16,
+            "counts": {
+              "tagged": 0,
+              "roster": 16,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 16,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (16)",
+            "count": 16,
+            "counts": {
+              "tagged": 0,
+              "roster": 16,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 16,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (16)",
+            "count": 16,
+            "counts": {
+              "tagged": 0,
+              "roster": 16,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 16,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (16)",
+            "count": 16,
+            "counts": {
+              "tagged": 0,
+              "roster": 16,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 16 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 16 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

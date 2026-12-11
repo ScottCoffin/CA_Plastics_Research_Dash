@@ -5,8 +5,56 @@
 import {globalDataUrl, siteRoot} from "./atlas.js";
 import {attachMapGestures, boundaryPaths, foldName, frameXY, mountPlaceSearch, placeExtent, placeRows} from "./world_map.js";
 import {denominatorShare, readDenominators} from "./v4_trend_model.js";
-import {exportFiles, formatGraphHash, manifestNoteFor, parseGraphHash} from "./graph_viewer_model.js";
 import {mountExploreSignpost} from "./explore_signpost.js";
+
+// A page-local place index loader. Failed requests leave the country fallback available and can be retried.
+export function createLazyPlaceLoader(fetchPlaces, fallbackRows, toRows = placeRows) {
+  let data = null, loadedRows = null, inFlight = null;
+  return {
+    get data() { return data; },
+    get rows() { return loadedRows ?? fallbackRows; },
+    load() {
+      if (loadedRows) return Promise.resolve(loadedRows);
+      if (!inFlight) {
+        inFlight = Promise.resolve().then(fetchPlaces).then((payload) => {
+          if (!payload) throw new Error("places.json returned no data");
+          data = payload;
+          loadedRows = toRows(payload);
+          return loadedRows;
+        }).catch(() => {
+          data = null;
+          inFlight = null;
+          return fallbackRows;
+        });
+      }
+      return inFlight;
+    },
+  };
+}
+
+// Start optional place data after the map has had a chance to paint. The idle deadline keeps
+// the request from being postponed indefinitely; browsers without idle callbacks use a timer.
+export function scheduleIdlePlaceLoad(load, {
+  requestFrame = globalThis.requestAnimationFrame,
+  requestIdle = globalThis.requestIdleCallback,
+  setTimer = globalThis.setTimeout,
+} = {}) {
+  const start = () => {
+    if (requestIdle) requestIdle(load, {timeout: 1000});
+    else setTimer(load, 1000);
+  };
+  if (requestFrame) requestFrame(start);
+  else setTimer(start, 0);
+}
+
+export function loadAndApplyPlaces(loader, apply, afterApply) {
+  return loader.load().then(() => {
+    if (!loader.data) return false;
+    apply();
+    afterApply?.();
+    return true;
+  });
+}
 
 // Pure helpers over countries.json (PLAT-4 slice 4: unscreened query hits, schema plat4b-v1). Exported for the
 // Node runtime test. A country absent from the file gives null, and the page keeps its sample or preview.
@@ -71,22 +119,15 @@ export function regionPageUrl(slug, route = "", root = siteRoot()) {
 }
 
 export async function mountExplore(root) {
-  const [response, placesResponse, worldResponse, regionsResponse] = await Promise.all([
+  const regionsResponse = fetch(globalDataUrl("regions.json"), {cache: "no-cache"}).catch(() => null);
+  const [response, worldResponse] = await Promise.all([
     fetch(globalDataUrl("explore.json"), {cache: "no-cache"}),
-    fetch(globalDataUrl("places.json"), {cache: "no-cache"}).catch(() => null),
     fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).catch(() => null),
-    fetch(globalDataUrl("regions.json"), {cache: "no-cache"}).catch(() => null),
   ]);
   if (!response.ok) throw new Error(`explore.json returned HTTP ${response.status}`);
   const D = await response.json();
-  // places.json is optional: without it the search falls back to the countries in explore.json.
-  const PLACES = placesResponse?.ok ? await placesResponse.json().catch(() => null) : null;
   // regions.json is optional: without it every country gets the plain rollout note.
-  const REGION_BY_ISO = regionsByIso(regionsResponse?.ok ? await regionsResponse.json().catch(() => null) : null);
-  const PLACE_ROWS = placeRows(PLACES);
-  const PLACE_GEO = Object.fromEntries(PLACE_ROWS.filter((r) => r.kind === "country").map((r) => [r.iso, r.geom]));
-  const PLACE_NAME = Object.fromEntries(PLACE_ROWS.filter((r) => r.kind === "country").map((r) => [r.iso, r.name]));
-  const MARKERS = Array.isArray(PLACES?.markers) ? PLACES.markers : [];
+  const REGION_BY_ISO = new Map();
   // The boundary layers come from world.json (same frame as the raster). Without it the map has no boundary lines.
   const WORLD = worldResponse?.ok ? await worldResponse.json().catch(() => null) : null;
   const BOUNDARY = boundaryPaths(WORLD);
@@ -106,6 +147,47 @@ export async function mountExplore(root) {
   const C = Object.fromEntries(D.countries.map((c) => [c.iso, c]));
   const COUNTRIES = D.countries.filter((c) => c.works > 0).sort((a, b) => b.works - a.works);
   COUNTRIES.forEach((c, i) => (c.rank = i + 1));
+  const COUNTRY_SEARCH_ROWS = COUNTRIES.map((c) => ({name: c.name, kind: "country", parent: "", iso: c.iso, geom: null, key: foldName(c.name), alt: [], population: c.works}));
+  const placeLoader = createLazyPlaceLoader(async () => {
+    const r = await fetch(globalDataUrl("places.json"), {cache: "no-cache"});
+    if (!r.ok) throw new Error(`places.json returned HTTP ${r.status}`);
+    return r.json();
+  }, COUNTRY_SEARCH_ROWS);
+  let PLACE_GEO = {}, PLACE_NAME = {}, MARKERS = [], placeDataApplied = false, framedPlaceScope = null;
+  function applyPlaceData() {
+    const rows = placeLoader.rows;
+    const credit = $("#places-credit");
+    if (credit) credit.textContent = " Place names: GeoNames (CC BY 4.0) and Natural Earth.";
+    PLACE_GEO = Object.fromEntries(rows.filter((r) => r.kind === "country").map((r) => [r.iso, r.geom]));
+    PLACE_NAME = Object.fromEntries(rows.filter((r) => r.kind === "country").map((r) => [r.iso, r.name]));
+    MARKERS = Array.isArray(placeLoader.data?.markers) ? placeLoader.data.markers : [];
+    if (mapEl && MARKERS.length) {
+      root.querySelectorAll("#map, svg.map-inset[data-ready]").forEach((svg) => {
+        svg.querySelectorAll(".sm").forEach((marker) => marker.remove());
+        if (svg.id === "map") $("#extent", svg)?.insertAdjacentHTML("beforebegin", markerSvg());
+        else svg.insertAdjacentHTML("beforeend", markerSvg({inset: true}));
+      });
+      sizeMarkers();
+    }
+  }
+  function updatePlaceData(reframeKey = null) {
+    return loadAndApplyPlaces(placeLoader, () => {
+      if (placeDataApplied) return;
+      applyPlaceData();
+      placeDataApplied = true;
+    }, () => {
+      if (reframeKey && scopeKey(scope) === reframeKey && scope.kind === "country" &&
+          !C[scope.iso].runs.length && PLACE_GEO[scope.iso] && framedPlaceScope !== reframeKey && mapEl) {
+        framedPlaceScope = reframeKey;
+        paintMapScope(true);
+      }
+    });
+  }
+  function loadPlaceGeometryForScope() {
+    if (scope.kind !== "country" || C[scope.iso].runs.length || PLACE_GEO[scope.iso]) return;
+    const key = scopeKey(scope);
+    updatePlaceData(key);
+  }
   const CONTS = ["Asia", "Europe", "North America", "South America", "Africa", "Oceania"].map((name) => {
     const list = COUNTRIES.filter((c) => c.continent === name);
     return {name, list, works: list.reduce((s, c) => s + c.works, 0), week: list.reduce((s, c) => s + c.week, 0)};
@@ -273,15 +355,22 @@ export async function mountExplore(root) {
   // A place is offered when its country has works to scope to. Without places.json the list is the countries.
   const KIND_LABEL = {country: "Country", admin1: "Region", city: "City"};
   // A place whose country has no works in explore.json still zooms the map (see selectPlace).
-  const SEARCH_ROWS = PLACE_ROWS.length
-    ? PLACE_ROWS
-    : COUNTRIES.map((c) => ({name: c.name, kind: "country", parent: "", iso: c.iso, geom: null, key: foldName(c.name), alt: [], population: c.works}));
   // Matches come from world_map.js (the same search as the ambassadors page). A country with works scopes the page;
   // every other place zooms the map to its box.
   const placeSub = (r) => (r.kind === "country" ? C[r.iso]?.continent || "Country" : `${KIND_LABEL[r.kind]}, ${r.parent}`);
   const placeCount = (r) => (r.kind === "country" && C[r.iso] ? fmt(C[r.iso].works) : "");
   function pickPlace(r) { closeDrawer(false); selectPlace(r.iso, r.kind === "country" ? null : r.geom); }
-  function mountFind(host, id) { mountPlaceSearch(host, {id, rows: SEARCH_ROWS, sub: placeSub, count: placeCount, onPick: pickPlace}); }
+  function mountFind(host, id) {
+    const input = mountPlaceSearch(host, {id, rows: () => placeLoader.rows, sub: placeSub, count: placeCount, onPick: pickPlace});
+    let refreshed = false;
+    const load = () => updatePlaceData().then((loaded) => {
+      if (!loaded || refreshed) return;
+      refreshed = true;
+      input.dispatchEvent(new Event("input", {bubbles: true}));
+    });
+    input.addEventListener("focus", load);
+    input.addEventListener("input", load);
+  }
 
   // ---- mobile drawer ---------------------------------------------------------------------
   function renderDrawer() {
@@ -369,13 +458,14 @@ export async function mountExplore(root) {
   const drag = {moved: false};
 
   // Small countries: one dot each at its centroid, focusable and clickable when the country has works.
-  function markerSvg() {
+  function markerSvg({inset = false} = {}) {
     return MARKERS.map(([iso, lon, lat]) => {
       const c = C[iso], name = c?.name || PLACE_NAME[iso] || iso, on = c?.works > 0;
       const [x, y] = frameXY(lon, lat);
       const at = `cx="${x.toFixed(1)}" cy="${y.toFixed(1)}"`;
       const works = on ? `${fmt(c.works)} works` : "no works counted";
-      return `<g class="sm${on ? "" : " none"}" data-iso="${iso}" tabindex="0" role="button" aria-label="${esc(name)}, ${works}. Select to zoom the map to it."><circle class="sm-hit" ${at} r="8"/><circle class="sm-dot" ${at} r="3"/></g>`;
+      const interaction = inset ? 'tabindex="-1" aria-hidden="true"' : `tabindex="0" role="button" aria-label="${esc(name)}, ${works}. Select to zoom the map to it."`;
+      return `<g class="sm${on ? "" : " none"}" data-iso="${iso}" ${interaction}><circle class="sm-hit" ${at} r="8"/><circle class="sm-dot" ${at} r="3"/></g>`;
     }).join("");
   }
   // Dots and hit areas keep a constant size on screen: their radius follows the viewBox width.
@@ -387,8 +477,9 @@ export async function mountExplore(root) {
   function mapHTML() {
     const paths = D.countries.filter((c) => c.runs.length).map((c) => `<path class="c ${step(c.works)}" data-iso="${c.iso}" d="${cellD(runsCells(c.runs))}"/>`).join("");
     const body = `${paths}<path class="pg" d="${BOUNDARY.pacific}"/><path class="bd" d="${BOUNDARY.disputed}"/>`;
-    // Each pane repeats the country paths in its own svg; the viewBox clips it to its part of the raster.
-    const pane = ([label, [x, y, w, h]]) => `<figure class="mp"><figcaption class="mcap">${label}</figcaption><div class="mp-box" style="aspect-ratio:${w} / ${h}"><svg class="map" viewBox="${x} ${y} ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${label}: plastics works by country.">${body}</svg></div></figure>`;
+    // Inset paths are filled on first display; the main map is the only path copy at mount.
+    const pane = ([label, [x, y, w, h]]) => `<figure class="mp"><figcaption class="mcap">${label}</figcaption><div class="mp-box" style="aspect-ratio:${w} / ${h}"><svg class="map map-inset" viewBox="${x} ${y} ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${label}: plastics works by country."></svg></div></figure>`;
+    mapBody = body;
     return `<div class="mapcard"><div class="map-tools" id="map-tools"></div><div class="mapbox" id="mapbox" style="--ga-ar:${G.w} / ${(H + BAND).toFixed(1)}">
     <svg class="map" id="map" tabindex="0" viewBox="${vb.join(" ")}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map of plastics works by country. Every country is also listed in the table below. Small countries are buttons. Hold Ctrl and scroll, or click the map first, to zoom; drag to pan; with the map focused, plus and minus zoom, arrow keys pan and 0 resets.">${body}${markerSvg()}<rect class="extent" id="extent" x="0" y="0" width="0" height="0" style="display:none"/></svg>
     <div class="panes" id="panes">${PAIR.map(pane).join("")}</div>
@@ -401,6 +492,42 @@ export async function mountExplore(root) {
     <div class="map-hint" id="map-hint" aria-live="polite"></div>
   </div>
   <div class="legend"><div class="ramp">works per country <i style="background:var(--pv-wash)"></i><i style="background:var(--pv-mint)"></i><i style="background:var(--pv-slate-2)"></i><i style="background:var(--pv-slate)"></i> under 30 · 30–299 · 300–2,999 · 3,000+</div><p>Select a country to scope every view to it. Countries too small for this map are in the table.</p><p class="keys"><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-ink-2)" stroke-width="1" stroke-dasharray="4 3"/></svg>Disputed boundary, as drawn by Natural Earth</span><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-slate-2)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="0 3.2"/></svg>Pacific grouping</span></p><p class="credit">Boundaries: Natural Earth, including its disputed-area lines. Hold Ctrl and scroll to zoom (or click the map first); two fingers pan and pinch on touch; double-click to zoom in; with the map focused, + and &minus; zoom, arrow keys pan, 0 resets.</p></div></div>`;
+  }
+  let mapBody = "";
+  function ensureInsets() {
+    if (!$(".mapcard.pair")) return;
+    $("#panes").querySelectorAll("svg.map-inset:not([data-ready])").forEach((svg) => {
+      svg.innerHTML = mapBody + markerSvg({inset: true});
+      svg.dataset.ready = "true";
+      svg.addEventListener("click", (e) => {
+        if (drag.moved) return;
+        const p = e.target.closest?.(".c, .sm");
+        if (!p) return;
+        if (p.classList.contains("c")) { if (C[p.dataset.iso]?.works) go({kind: "country", iso: p.dataset.iso}); }
+        else selectPlace(p.dataset.iso, PLACE_GEO[p.dataset.iso] || null);
+      });
+      svg.addEventListener("pointermove", (e) => {
+        const p = e.target.closest?.(".c, .sm");
+        root.querySelectorAll(".c.hov").forEach((item) => item.classList.remove("hov"));
+        if (p?.classList.contains("c")) root.querySelectorAll(`.c[data-iso="${p.dataset.iso}"]`).forEach((item) => item.classList.add("hov"));
+        const tip = $("#tip"), box = $("#mapbox");
+        if (!p) { tip.hidden = true; return; }
+        const iso = p.dataset.iso, c = C[iso], r = box.getBoundingClientRect();
+        tip.innerHTML = `${esc(c?.name || PLACE_NAME[iso] || iso)}<br><span class="m">${c?.works ? fmt(c.works) + " works · " + pct(c.recent5, c.works) + " last 5 y" : "no works counted"}</span>`;
+        tip.hidden = false;
+        const x = e.clientX - r.left, y = e.clientY - r.top;
+        tip.style.left = Math.min(x + 14, r.width - tip.offsetWidth - 6) + "px";
+        tip.style.top = Math.max(y - tip.offsetHeight - 12, 6) + "px";
+      });
+      svg.addEventListener("pointerleave", () => {
+        root.querySelectorAll(".c.hov").forEach((item) => item.classList.remove("hov"));
+        $("#tip").hidden = true;
+      });
+      svg.addEventListener("keydown", (e) => {
+        const m = e.target.closest?.(".sm");
+        if (m && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); selectPlace(m.dataset.iso, PLACE_GEO[m.dataset.iso] || null); }
+      });
+    });
   }
   function wireMap() {
     mapEl = $("#map");
@@ -522,7 +649,7 @@ export async function mountExplore(root) {
     $("#map-up")?.addEventListener("click", () => go(scope.kind === "country" ? {kind: "cont", name: C[scope.iso].continent} : {kind: "world"}));
     cancelAnimationFrame(tween);
     // Pair mode shows fixed panes and leaves the desktop viewBox alone.
-    if (mode === "pair") return;
+    if (mode === "pair") { ensureInsets(); return; }
     const aspect = mode === "portrait" ? PORTRAIT : ASPECT;
     const to = targetBox(aspect), from = vbAspect === aspect ? vb.slice() : worldFrame(aspect);
     vbAspect = aspect;
@@ -556,8 +683,9 @@ export async function mountExplore(root) {
 
   function countriesPanel(el) {
     const country = scope.kind === "country";
-    el.innerHTML = `<div class="sec">${mapHTML()}<p class="src">${SRC} A work counts once for every country among its authors, so country totals overlap.${PLACE_ROWS.length ? " Place names: GeoNames (CC BY 4.0) and Natural Earth." : ""}</p></div>
+    el.innerHTML = `<div class="sec">${mapHTML()}<p class="src">${SRC} A work counts once for every country among its authors, so country totals overlap.<span id="places-credit"></span></p></div>
     <div class="sec" id="below"></div>`;
+    if (placeLoader.data) $("#places-credit", el).textContent = " Place names: GeoNames (CC BY 4.0) and Natural Earth.";
     wireMap();
     if (country) overview($("#below")); else countryTable($("#below"));
   }
@@ -786,6 +914,20 @@ export async function mountExplore(root) {
   const GRAPH_PREFIX = "gv.";
   const GRAPH_LABEL = {institutions: "Institutions", authors: "Authors", works: "Works"};
   let netViewer = null, netToken = 0, graphMeta = null, worksMeta = null;
+  let graphStyles = null;
+  function loadGraphStyles() {
+    if (!graphStyles) graphStyles = new Promise((resolve, reject) => {
+      const resource = document.getElementById("graph-viewer-css-resource");
+      if (!resource?.href) { graphStyles = null; reject(new Error("graph_viewer.css resource URL is missing")); return; }
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = resource.href;
+      link.onload = resolve;
+      link.onerror = () => { link.remove(); graphStyles = null; reject(new Error("graph_viewer.css could not load")); };
+      document.head.append(link);
+    });
+    return graphStyles;
+  }
   function closeNetwork() { netToken += 1; netViewer?.teardown(); netViewer = null; }
   // graphs_manifest.json (captions) and exports/manifest.json (download files), fetched once per page.
   function loadGraphMeta() {
@@ -802,7 +944,8 @@ export async function mountExplore(root) {
   }
   function globalGraphPanel(host) {
     const token = netToken;
-    const graph = parseGraphHash(location.hash, GRAPH_PREFIX).graph ?? "institutions";
+    const graphChoice = new URLSearchParams(location.hash.slice(1)).get(`${GRAPH_PREFIX}graph`);
+    const graph = GRAPH_LABEL[graphChoice] ? graphChoice : "institutions";
     host.innerHTML = `<section class="gg" aria-labelledby="gg-h">
       <div class="gg-tools">
         <h2 id="gg-h">${esc(GRAPH_LABEL[graph])} graph</h2>
@@ -816,21 +959,24 @@ export async function mountExplore(root) {
     host.querySelectorAll("[data-g]").forEach((b) => b.addEventListener("click", () => {
       if (b.dataset.g === graph) return;
       // The new choice starts its own view: the old node, zoom and position do not carry over.
-      history.replaceState(null, "", formatGraphHash({graph: b.dataset.g}, GRAPH_PREFIX, location.hash));
-      closeNetwork();
-      globalGraphPanel(host);
-      host.querySelector(`[data-g="${b.dataset.g}"]`)?.focus();
+      import("./graph_viewer_model.js").then(({formatGraphHash}) => {
+        history.replaceState(null, "", formatGraphHash({graph: b.dataset.g}, GRAPH_PREFIX, location.hash));
+        closeNetwork();
+        globalGraphPanel(host);
+        host.querySelector(`[data-g="${b.dataset.g}"]`)?.focus();
+      });
     }));
-    const captionFrom = graph === "works" ? loadWorksMeta() : loadGraphMeta().then(([manifest]) => manifest);
-    Promise.all([captionFrom, loadGraphMeta()]).then(([manifest, [, exportsManifest]]) => {
+    Promise.all([import("./graph_viewer_model.js"), loadGraphStyles()]).then(async ([model]) => {
+      const captionFrom = graph === "works" ? loadWorksMeta() : loadGraphMeta().then(([manifest]) => manifest);
+      const [manifest, [, exportsManifest]] = await Promise.all([captionFrom, loadGraphMeta()]);
       if (token !== netToken || !host.isConnected) return;
-      $("#gg-cap", host).textContent = manifestNoteFor(graph, manifest);
-      const files = exportFiles(exportsManifest, graph);
+      $("#gg-cap", host).textContent = model.manifestNoteFor(graph, manifest);
+      const files = model.exportFiles(exportsManifest, graph);
       $("#gg-files", host).innerHTML = files.length
         ? files.map((f) => `<li><a href="${esc(globalDataUrl(`graphs/exports/${f.file}`))}" download>${esc(f.label)}</a>${f.bytes ? ` (${(f.bytes / 1048576).toFixed(1)} MB)` : ""}</li>`).join("")
         : "<li>No export files are listed for this graph yet.</li>";
-    });
-    import("./graph_viewer.js").then((viewer) => {
+      return import("./graph_viewer.js");
+    }).then((viewer) => {
       if (token !== netToken || !host.isConnected) return;
       netViewer = viewer.mountGraph($("#gg-mount", host), {graph, phone: "auto", hashPrefix: GRAPH_PREFIX, note: false});
     }).catch((error) => {
@@ -968,6 +1114,7 @@ export async function mountExplore(root) {
       const below = $("#below");
       if (scope.kind === "country") overview(below); else countryTable(below);
     } else renderPanel();
+    loadPlaceGeometryForScope();
     $("#live").textContent = `Scope: ${scopeName()}, ${fmt(scopeWorks())} works.`;
     document.title = `${scope.kind === "world" ? "Explore the data" : scopeName()} · Plastiverse Live`;
   }
@@ -978,11 +1125,17 @@ export async function mountExplore(root) {
     tab = TABS.some((t) => t[0] === p.get("view")) ? p.get("view") : "countries";
   }
   addEventListener("popstate", () => { if (!attached()) return; readHash(); renderAll(); });
-  function renderAll() { renderLadder(); renderHead(); renderTabs(); renderPanel(); }
+  function renderAll() { renderLadder(); renderHead(); renderTabs(); renderPanel(); loadPlaceGeometryForScope(); }
 
   mountFind($("#find-desk"), "fd");
   mountFind($("#find-mob"), "fm");
   readHash();
   renderAll();
+  scheduleIdlePlaceLoad(() => { updatePlaceData(); });
+  regionsResponse.then(async (regions) => {
+    const loaded = regionsByIso(regions?.ok ? await regions.json().catch(() => null) : null);
+    for (const [iso, region] of loaded) REGION_BY_ISO.set(iso, region);
+    if (root.isConnected && tab === "countries" && scope.kind !== "country" && $("#below")) countryTable($("#below"));
+  });
   window.__explore = {go, setTab, get scope() { return scope; }};
 }

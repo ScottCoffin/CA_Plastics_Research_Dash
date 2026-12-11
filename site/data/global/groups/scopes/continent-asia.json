@@ -1,0 +1,2398 @@
+{
+  "key": "continent:Asia",
+  "kind": "continent",
+  "label": "Asia",
+  "parent": "world",
+  "group_ids": [
+    "cg_00dfb65c3f50d921",
+    "cg_010060cb5436700c",
+    "cg_012e945278affbe2",
+    "cg_019a82c3e0225ba2",
+    "cg_01a4f111ca8b8645",
+    "cg_01c0099430d65262",
+    "cg_02577c657bb8db56",
+    "cg_02c94a9b3c35b72c",
+    "cg_02d291cb532b4dc1",
+    "cg_03727bb84fcef2ca",
+    "cg_03eee730e55d13af",
+    "cg_04f8cd5d57dec799",
+    "cg_055f3e99bec83953",
+    "cg_056826c020517f46",
+    "cg_057065b6e3efba0e",
+    "cg_0586a21f83f34632",
+    "cg_05e4ced242f9f4a6",
+    "cg_0658a54150d2ce26",
+    "cg_065b0d353ab6db90",
+    "cg_0675047ac467b37d",
+    "cg_068ea6f72e7c07cd",
+    "cg_0690c219ddd85789",
+    "cg_06a1166849f42f64",
+    "cg_0756c98d1c8d0450",
+    "cg_07c21b5244169d8c",
+    "cg_0894332c8046c0ac",
+    "cg_0943f4bb4330ffa7",
+    "cg_097f86812742baef",
+    "cg_09cf31c42623df0f",
+    "cg_09d190f8fdf7413c",
+    "cg_09e8073dc33c2aad",
+    "cg_09fc5131e644dbfd",
+    "cg_0a3bd1a637c12859",
+    "cg_0af6177cd365758e",
+    "cg_0c2d7a4d59c2f62a",
+    "cg_0c5fef2bd20c9830",
+    "cg_0ca14cd7ff1ee1b7",
+    "cg_0ce81cc81fc8da39",
+    "cg_0da38cf5c6247e12",
+    "cg_0dc184c1491059c3",
+    "cg_0dd0b5d10659c252",
+    "cg_0e078b36172cb4a6",
+    "cg_0e4c7d028e0529af",
+    "cg_0e9704596cf65ecd",
+    "cg_0e988ee0b6ad6528",
+    "cg_0e9ba3f07de906ea",
+    "cg_0ed5469de27c5401",
+    "cg_0ee758a15154feaa",
+    "cg_0f4820e758defe9b",
+    "cg_0f55f959562ccafc",
+    "cg_0f639c5ab9dddf0e",
+    "cg_0f7dbccfd5a6a77c",
+    "cg_0fe75695bf9fa5a2",
+    "cg_10a7589ebecd02a2",
+    "cg_119631898dc56ddc",
+    "cg_11a297e146140ae6",
+    "cg_11b0d5aae8c3de4c",
+    "cg_1287518c061b365f",
+    "cg_12c6f61ac1e33d23",
+    "cg_12d6e116458524e0",
+    "cg_134123dc3c224777",
+    "cg_135736fd8725d60f",
+    "cg_138cf01c2eb73875",
+    "cg_14b14c9cb8488f24",
+    "cg_1560e946a1b9bfdb",
+    "cg_1597b40c308d9e1a",
+    "cg_15c59d53c44aad4c",
+    "cg_15d9f4ca6a0d6d09",
+    "cg_15dabc29f49cfcb0",
+    "cg_15fd12af35ac0c6e",
+    "cg_1801c407088f1032",
+    "cg_1844bce08b6fd1a3",
+    "cg_18f4c89cb06ee8d7",
+    "cg_19f789cbc4f3d240",
+    "cg_1ac029139197c02a",
+    "cg_1b98f45aa46f3431",
+    "cg_1c1077b71f0cec3b",
+    "cg_1c2c318ae76b988f",
+    "cg_1ca0ede131853185",
+    "cg_1cbeb98d2ce50e96",
+    "cg_1d872cd9e95249a4",
+    "cg_1e1b4d291f52c416",
+    "cg_1e6af0e051c4815b",
+    "cg_1f0546ba2d7a5b63",
+    "cg_1f59743d71805610",
+    "cg_1f683627557fc3a3",
+    "cg_1fded44bb48cef98",
+    "cg_1fe23dcc370dcb20",
+    "cg_20138ec8bda0b0bb",
+    "cg_20a2bbd93a9a0481",
+    "cg_21d012d4a2867879",
+    "cg_21dd81b018f6406e",
+    "cg_2236e195418053a2",
+    "cg_2255e94e354edf0f",
+    "cg_22923486000eb787",
+    "cg_22ceb30804a33b57",
+    "cg_22ed0013dc4a61eb",
+    "cg_2313659e8656371d",
+    "cg_23463c05580717f9",
+    "cg_23a4adce0e78acc8",
+    "cg_23f1c794d99f4c9b",
+    "cg_2430d67a358d8766",
+    "cg_2490cc60666fe393",
+    "cg_24a65cf90faf45b3",
+    "cg_252dbc2f1be3f5f6",
+    "cg_254de20e579ad2fd",
+    "cg_257c4624cb5b2c07",
+    "cg_26093531aff8b54a",
+    "cg_263427f63c979979",
+    "cg_263aa92b46105446",
+    "cg_264f55068cf5f1b2",
+    "cg_265228a968c9239d",
+    "cg_269274c5006077ea",
+    "cg_2796bd8abce48a2b",
+    "cg_27a52c9de21ddfd4",
+    "cg_27a78cfd82c62a3d",
+    "cg_2858c8c2cde31280",
+    "cg_28815ca0448555f1",
+    "cg_292d5198ac9d2052",
+    "cg_2a226f7f513a0bff",
+    "cg_2a288a86e78fe376",
+    "cg_2abb6268bdbf9de3",
+    "cg_2b4a6ae145a04902",
+    "cg_2b695b9c42345b1c",
+    "cg_2bbe2f6db2c183dd",
+    "cg_2c359e82a9e99a2b",
+    "cg_2d12802d42fa6b10",
+    "cg_2d2fefad70ef7b6e",
+    "cg_2ea67e77c5d3c550",
+    "cg_2f2af68f7a102205",
+    "cg_2f420d2db1572136",
+    "cg_2f96c49c801cab64",
+    "cg_3022ef7dcbbb1877",
+    "cg_305ded0b5fb7bb92",
+    "cg_318d14d35e940c52",
+    "cg_31fab55726ad237f",
+    "cg_321b8d0b369b2f66",
+    "cg_3292c22cf1fecab5",
+    "cg_33676d3275d8fa9a",
+    "cg_33933ba0e8fbd672",
+    "cg_33c40898f852405f",
+    "cg_350a3f41d218b4d2",
+    "cg_351b529cebe700d2",
+    "cg_35606fecf92c1e0c",
+    "cg_35874ea7c4faeb13",
+    "cg_359fca80dadb5fc8",
+    "cg_35a2fa8c37a9cd10",
+    "cg_361caaf1eabd2b3e",
+    "cg_3629ae846a1e3819",
+    "cg_372ebca89ae6e9ba",
+    "cg_3745d1e98ac0fa08",
+    "cg_378d6764b39ba906",
+    "cg_37f0dd7d2f2e3595",
+    "cg_3806b0218ad2601a",
+    "cg_3851fa7b101d3442",
+    "cg_385ae280a0394002",
+    "cg_385c59d0250301c7",
+    "cg_3890e325fdf8a2e5",
+    "cg_38d85e6237ff1bd8",
+    "cg_392babb1fe6ab5eb",
+    "cg_39d800b1ca7ce35d",
+    "cg_39e531f3810fb12f",
+    "cg_3a1b2bcbc51f90d5",
+    "cg_3b1646c6bf8160fc",
+    "cg_3b36495674b95845",
+    "cg_3b3ab945548190a5",
+    "cg_3b7aeac545af1848",
+    "cg_3bae3d17e0846f60",
+    "cg_3cf1275ba0215633",
+    "cg_3d9d22fba623be77",
+    "cg_3dd887019e414100",
+    "cg_3de5635a5add0eb4",
+    "cg_3dee76df337d72f2",
+    "cg_3e01a40f523faea8",
+    "cg_3e0a8e483ef32c44",
+    "cg_3e212ba98d35775f",
+    "cg_3e812e82bd67c690",
+    "cg_3ec4cea741bc4877",
+    "cg_3f1be770e762b880",
+    "cg_3fc2338ac86f826e",
+    "cg_3fdaf12e3c4e5750",
+    "cg_3fee6c066ea5e134",
+    "cg_4062140ceb02fd01",
+    "cg_410bc239130bd57b",
+    "cg_4198c6118359e9f1",
+    "cg_41aa784c501ebfcd",
+    "cg_42c302d6b9d6f48d",
+    "cg_434e7218db737a02",
+    "cg_439c20446ae6c56a",
+    "cg_439d9008c9623e45",
+    "cg_43ef842b16f021fa",
+    "cg_443a16fd34977525",
+    "cg_4449bd39da8cc511",
+    "cg_444b5143f22f025e",
+    "cg_4528b1994a7a4ba5",
+    "cg_454e993a52268542",
+    "cg_457231bc05637e09",
+    "cg_459f74493213cc41",
+    "cg_45e7f9673b37df21",
+    "cg_4676ee2d131b7902",
+    "cg_467d57b44fe7e535",
+    "cg_46973844ad2a2371",
+    "cg_469d729c78ceae9f",
+    "cg_46b3f9f2df47f3ba",
+    "cg_46f13b96666fe98e",
+    "cg_46f4ed906ed96e71",
+    "cg_47a416f52d82523c",
+    "cg_47c965955e2f6e0b",
+    "cg_480ca89c38c6d9eb",
+    "cg_482aa4dcfe6f06c6",
+    "cg_4853f471646f446d",
+    "cg_4865e0b70dc2c76a",
+    "cg_489018d434fa20ec",
+    "cg_48a80b881678ebd1",
+    "cg_49466d3a4a9de8eb",
+    "cg_499d496b2533c7d8",
+    "cg_49f2e4f30bc00691",
+    "cg_4a033c87ddfbb006",
+    "cg_4a3d01068e91a563",
+    "cg_4a42ea082d871e11",
+    "cg_4a4766984751fc49",
+    "cg_4a6198a2c63aae8f",
+    "cg_4c7f11b8a8e6e7f8",
+    "cg_4c9899b09a75cad4",
+    "cg_4cbc00cb2445ca00",
+    "cg_4cead903b04a1f25",
+    "cg_4cede6cb45a580ad",
+    "cg_4ceded814ccd9009",
+    "cg_4d04378fde22dff6",
+    "cg_4d301078b9669695",
+    "cg_4da70a5612ed4a67",
+    "cg_4dbc3983ac456b0e",
+    "cg_4e0aa403229f663a",
+    "cg_4e46c620d821d1d2",
+    "cg_4e5a2c92989d9a3a",
+    "cg_4e69c16acfe1ea5c",
+    "cg_4fa13edb7faccf81",
+    "cg_50115b0a56b3caf5",
+    "cg_5012ce4da9faf93a",
+    "cg_50646b219787646f",
+    "cg_50930351c5a3c9d5",
+    "cg_50c0f92ad5d19f0e",
+    "cg_50d5b0e38e24f17d",
+    "cg_513a5d6847d45062",
+    "cg_51a9bdfd4be76e01",
+    "cg_528e022334f723e9",
+    "cg_538da398ac067047",
+    "cg_53a4830e801dd21a",
+    "cg_54246e42faff1ad4",
+    "cg_54f224b861f2defc",
+    "cg_5514315a5666bc6d",
+    "cg_55532a24ebedf486",
+    "cg_55b6f8dfcf1f1eea",
+    "cg_5682d02a74d001a2",
+    "cg_56a7c990975d9307",
+    "cg_56e6e546edfdcb5e",
+    "cg_5702e478c0a52ba5",
+    "cg_57e510a7e83cae1e",
+    "cg_57ffb710f0659641",
+    "cg_5811764451454815",
+    "cg_58d585960f46df6f",
+    "cg_58fc1e4b8ab2b6f5",
+    "cg_599c0ad28e02cde3",
+    "cg_59ce99c7187d8a6b",
+    "cg_59cfc5e1ae91f096",
+    "cg_59d1f3f480ea1317",
+    "cg_59fa7f2c8623142e",
+    "cg_5a0ae442f5bc8843",
+    "cg_5aa39767090bc1e8",
+    "cg_5af61105c0686591",
+    "cg_5b08d002ec9848a4",
+    "cg_5b674db82d8916b3",
+    "cg_5ba61d47f50ed354",
+    "cg_5be857cb021dc161",
+    "cg_5c2a7ff8ea3462a5",
+    "cg_5c322fe46e984581",
+    "cg_5c6da0a661b653fb",
+    "cg_5d21dd2ebceb7b10",
+    "cg_5d87af17d1c75527",
+    "cg_5e28d8eb9c175fff",
+    "cg_5e625764d52a39ee",
+    "cg_5e8e90f811c61040",
+    "cg_5edb9b68ba90bfc3",
+    "cg_5f1a61175d3667fc",
+    "cg_5f617244d1d672cb",
+    "cg_5fe74b5be3dd80f7",
+    "cg_60697086954621f3",
+    "cg_613aeeeac8772d19",
+    "cg_61b9be6b9ce4edd2",
+    "cg_62fefe45989a760b",
+    "cg_6396c7d04d6c29a4",
+    "cg_63d28485a557b2aa",
+    "cg_63dc6bc1de5210ab",
+    "cg_64321c0239e3e79f",
+    "cg_6477d5681fb2edb6",
+    "cg_6494eebe09d2d439",
+    "cg_65c4d262fe2a168e",
+    "cg_65d322f1f46b61c8",
+    "cg_660c72b2e9df742a",
+    "cg_66a401aec1bc3232",
+    "cg_66cc6dbf6e27b222",
+    "cg_66e7f61d398aa6b9",
+    "cg_671199ebe38aa018",
+    "cg_673fb3c7bcbea348",
+    "cg_67a1a5d998525906",
+    "cg_67d8251ab4fdde69",
+    "cg_686609739d004e8c",
+    "cg_6877777dbeab43b1",
+    "cg_687c19f8b545fcb2",
+    "cg_689130ecf223b2ec",
+    "cg_692f8c15f0050d55",
+    "cg_69d7a8a3fd50bc89",
+    "cg_6a19eb9cc87ff5a9",
+    "cg_6a431bb28553fb93",
+    "cg_6acd396f5eca86fc",
+    "cg_6b0ccbc80cdc1518",
+    "cg_6b535f9b83350bd5",
+    "cg_6bc676350530423e",
+    "cg_6c8627bc7bc598aa",
+    "cg_6ccb9033052b2211",
+    "cg_6cea303b9b3039af",
+    "cg_6ceba32ec68ef9b0",
+    "cg_6d0b69dc0ffb6344",
+    "cg_6d183de46ffab4f3",
+    "cg_6e1cec81bce1734c",
+    "cg_6e3da03e896e4677",
+    "cg_6e9eeb3ad97a2826",
+    "cg_6ec76d231d0eccc1",
+    "cg_6f0d9cfb9527dd75",
+    "cg_6f2eebc2dc3bd1f0",
+    "cg_6f85081dd9225a6b",
+    "cg_6ffa6f8d96c88530",
+    "cg_7008c02ce0682e3d",
+    "cg_703456e916c04fd0",
+    "cg_70b2928009151728",
+    "cg_70c3e3c5a4d32f0c",
+    "cg_7155a5e0a01bfbef",
+    "cg_7170f38fe00d9650",
+    "cg_717b4c6439f0a400",
+    "cg_71d9f93fa69656c9",
+    "cg_71e93f1a71c930c4",
+    "cg_71ffd6a389ecc0c4",
+    "cg_724373f61ec8de38",
+    "cg_7282daa2d2020dcf",
+    "cg_72d52e42e8d65352",
+    "cg_732bbf806f2be71d",
+    "cg_732fe673305ed9ed",
+    "cg_739bcf606a4fd156",
+    "cg_73c785cdd70308ca",
+    "cg_73ebc82dd48069b4",
+    "cg_73f4edf87c1febf4",
+    "cg_740850b735eebdf3",
+    "cg_741814faef857c91",
+    "cg_74e7593288e63e42",
+    "cg_7571ca9fd6805429",
+    "cg_75f4946969c3469b",
+    "cg_75f607c9abf9140e",
+    "cg_763c61ce69e48cb1",
+    "cg_765d969cc3f95f4b",
+    "cg_766dce52cb91f0c6",
+    "cg_76df1e91f02664de",
+    "cg_76e7bdde63f8ff6b",
+    "cg_76fe09eee7165340",
+    "cg_770cdf53e0a11da7",
+    "cg_772b7a0a561baef4",
+    "cg_77a6b051b8f56b6b",
+    "cg_77c3611d21441367",
+    "cg_788f39beb6f29500",
+    "cg_78ad5b8e0180289c",
+    "cg_78c9219e27b67c01",
+    "cg_78fb4841aea5ba4a",
+    "cg_79068997a5e07ea1",
+    "cg_793bc2d5e142b826",
+    "cg_793f92f5b43e8e19",
+    "cg_79504570ae097ae1",
+    "cg_79f4670ea3808751",
+    "cg_7aa845420b7a0e35",
+    "cg_7abe03f638dfb877",
+    "cg_7cfc2a2bc769e826",
+    "cg_7d27c1cb160567ce",
+    "cg_7d4af969c8ad2242",
+    "cg_7d6e6789b031a907",
+    "cg_7d919567a2be219b",
+    "cg_7d92ec5e2e9d97bc",
+    "cg_7e9597bccb1b630f",
+    "cg_7f87903dcbc59c9e",
+    "cg_7ff8dc598ea3036c",
+    "cg_808346380348c305",
+    "cg_80fba4582535cedc",
+    "cg_81822ac293e02da6",
+    "cg_824700b7e3693ba2",
+    "cg_8253e2878f54b314",
+    "cg_827cf7cef1848479",
+    "cg_82864290147cef53",
+    "cg_830f55f3bcd80115",
+    "cg_83190c69e4884d9f",
+    "cg_83746aaaea9dbf50",
+    "cg_837bc16c0ff1a139",
+    "cg_840de99e20cd20df",
+    "cg_844bbb5c27ec6f99",
+    "cg_84552edcbd13fffa",
+    "cg_845e25a464bbb87f",
+    "cg_849bc515b556f0a4",
+    "cg_84c881db8c944894",
+    "cg_85276b95f409d676",
+    "cg_85550aa041a74d7c",
+    "cg_8559544b8dd16cfe",
+    "cg_85acde5f9bc14593",
+    "cg_85cf270abdeb8bb8",
+    "cg_8631a38f185f787e",
+    "cg_8720bc6f164983bd",
+    "cg_872758bc80ea0be9",
+    "cg_87cbc64b87aa8541",
+    "cg_8817ed91c0909360",
+    "cg_8903a73d18e8c488",
+    "cg_8944474f195412d6",
+    "cg_897f5b18b3979e88",
+    "cg_898f1af602a0e9a2",
+    "cg_8996a6bf69fa4c51",
+    "cg_89bbbc619d282415",
+    "cg_8abe60175d74a180",
+    "cg_8abfebe54aa8a04d",
+    "cg_8ac55d33249619b9",
+    "cg_8acb1ae2c945ff8c",
+    "cg_8ad6de04c6378f1a",
+    "cg_8b2b8e440c8f71f8",
+    "cg_8b529d2a25aaeca5",
+    "cg_8b724bcc54dcdac7",
+    "cg_8c2d1e577d0bce5b",
+    "cg_8c44158a86a2a85d",
+    "cg_8c78a52c03859efe",
+    "cg_8ca845858329d4f2",
+    "cg_8cc7b8f4f9206d36",
+    "cg_8cd970eb58354f5b",
+    "cg_8e0348c7757143eb",
+    "cg_8e47311168c24ff7",
+    "cg_8e94504bca050ff1",
+    "cg_8ee50536980ab556",
+    "cg_8f4acdfec0d9688b",
+    "cg_8f56d9a278af42f8",
+    "cg_8f60bc0c6ac5b1ec",
+    "cg_918f15fa2f040b5b",
+    "cg_91a80c62fb815fab",
+    "cg_9275d2c103dfc0c1",
+    "cg_9298d4ef0d29b20d",
+    "cg_92e0eb99da6cfa24",
+    "cg_933f97e63edc5037",
+    "cg_935b717b9c004820",
+    "cg_9397c6adef279395",
+    "cg_94038b7f39af3b26",
+    "cg_94134245c5bb6ffc",
+    "cg_9494b5bcd4dd7559",
+    "cg_9583b8d2de41f606",
+    "cg_963f75c11a3c897b",
+    "cg_96e6e3c828461ec3",
+    "cg_97c71f281967a4f5",
+    "cg_97d82b782e9fef45",
+    "cg_980b720b83290881",
+    "cg_986065221fc8d6c7",
+    "cg_9870b0383463fa35",
+    "cg_98a81f0b0627f504",
+    "cg_99bd6bd0927e43c0",
+    "cg_99d3b86bf6e250e9",
+    "cg_9a13fe0b708c6d33",
+    "cg_9abe857c4cd5b13b",
+    "cg_9ac1aaafe2ffd33b",
+    "cg_9ac5251f0472d22a",
+    "cg_9b4ba430c35b40c7",
+    "cg_9c6486139a6b460c",
+    "cg_9c76107fe5cb1151",
+    "cg_9c89872565dc757c",
+    "cg_9da3b98388556a2c",
+    "cg_9da4d24678d04c33",
+    "cg_9dc93f3d848bfbd8",
+    "cg_9df3931552c9da3f",
+    "cg_9ee17e002a366781",
+    "cg_9ee36f0e7ce787dc",
+    "cg_9f6059e15f8f4336",
+    "cg_9fdb8936f06ef960",
+    "cg_9ff85011e07dad74",
+    "cg_a0329a710898df12",
+    "cg_a0413d12bb73e605",
+    "cg_a116574c30c3a5eb",
+    "cg_a1291cea6cdb3f77",
+    "cg_a14cb08f1efd52e2",
+    "cg_a17fafa7eb3bdd57",
+    "cg_a1da0458f678a1ab",
+    "cg_a20d818ef14d72fb",
+    "cg_a2297a7aca430e2e",
+    "cg_a250c8782f291887",
+    "cg_a2792c929995cedc",
+    "cg_a2d62236cef5719c",
+    "cg_a2f8ea9454bca8a3",
+    "cg_a335556a4cb7c3eb",
+    "cg_a33b5a0a775dd520",
+    "cg_a393b34a54dd2e08",
+    "cg_a39fa371284d1cb0",
+    "cg_a3b1a4f180a9446b",
+    "cg_a3e89e3d7f8a14ce",
+    "cg_a4145bc3d55edf82",
+    "cg_a44a2aab1158e82b",
+    "cg_a4743a8cb83b8ce2",
+    "cg_a555b17d3faefd78",
+    "cg_a5fa7340f0aa5248",
+    "cg_a6324a2079a08dc7",
+    "cg_a6bccfd70f025ed6",
+    "cg_a7529b5d8e539ca3",
+    "cg_a7bfa1ec9f8ba2c6",
+    "cg_a82a9c7d7b7a0f94",
+    "cg_a888d40bacc200e9",
+    "cg_a892a7b535a6f393",
+    "cg_a899b4de4821b15a",
+    "cg_a991e0b71c559f64",
+    "cg_a9a5e5f0854f5e30",
+    "cg_a9bc6fb0ef82b77a",
+    "cg_a9cb4cbcfa9ebdac",
+    "cg_aa26fddc2fe96c04",
+    "cg_aa74982f0c693cad",
+    "cg_aa7d4d79f0e74e07",
+    "cg_aa86687440002378",
+    "cg_aac2867ab68f740c",
+    "cg_aaf55e570d94446a",
+    "cg_ab52c6e1330268d9",
+    "cg_ab56b18ab9d5e5c4",
+    "cg_ac1ef92769d71633",
+    "cg_ac6395ce2618b48d",
+    "cg_ac65bb2cd7c9f9f6",
+    "cg_ac992f0d9d3e8151",
+    "cg_ad5b1e58a3c3c094",
+    "cg_adac2f4c45c1a4a9",
+    "cg_ae0670a70f32c414",
+    "cg_ae4c3cbc88606c84",
+    "cg_aebd20d54713016c",
+    "cg_aef728a7d9187c23",
+    "cg_aef773cfa636a4ad",
+    "cg_af53188d44a11e6f",
+    "cg_af606dff08201cd4",
+    "cg_af63a35238be81df",
+    "cg_b1efceeda9216b73",
+    "cg_b279224ed772947d",
+    "cg_b29df44bdccbd0cf",
+    "cg_b2e0db21e45e960c",
+    "cg_b348ebf27d67c1c0",
+    "cg_b368cbedf5e8c5c7",
+    "cg_b39125bc870e1df0",
+    "cg_b3d1b143d9cfca53",
+    "cg_b44a89b0b5f07b57",
+    "cg_b4cb30fc6871c69a",
+    "cg_b4d42eae02807468",
+    "cg_b5b40dccea5168b2",
+    "cg_b5d4e6c2dd818893",
+    "cg_b61eeb5dfc6707b3",
+    "cg_b65e82b72af3943f",
+    "cg_b7cfa486fc32251d",
+    "cg_b90787cd23c2d87e",
+    "cg_b98f5b40a1077a30",
+    "cg_b9bebce7fa5a8de3",
+    "cg_b9c7e47b31c8adce",
+    "cg_b9d4f550152ec1a2",
+    "cg_b9f690a34fa36f4a",
+    "cg_ba09321334e3d60c",
+    "cg_ba7d6de62c1a9388",
+    "cg_bac43cbb1250c62a",
+    "cg_badb5ae460277f41",
+    "cg_bb1e3169563bc937",
+    "cg_bb461201a90064ee",
+    "cg_bb5e40622a188491",
+    "cg_bb6dd90df24ed600",
+    "cg_bbc7ca82d48cb29a",
+    "cg_bc65132b4e131d63",
+    "cg_bd6b51cd6cd4fb4e",
+    "cg_bd91524c5dfac2ae",
+    "cg_bdbdb53e1c16cef6",
+    "cg_bdc92e76e9e649c4",
+    "cg_beca64534039de03",
+    "cg_bedf86d529d00160",
+    "cg_bf4952e458465b60",
+    "cg_bf4ece17ed14b6ac",
+    "cg_bf52251279584480",
+    "cg_bf6429f834a2ec82",
+    "cg_bf9b538f90dd978c",
+    "cg_c029bade2b0b71e7",
+    "cg_c082444a326bd8ec",
+    "cg_c0c3a4d2b96d755d",
+    "cg_c0db3fe06f7bb365",
+    "cg_c0e089be7b869111",
+    "cg_c0e10d3a56499e65",
+    "cg_c0e3bf277db209f6",
+    "cg_c0e846a31e03f359",
+    "cg_c0ff40586e45ad9a",
+    "cg_c20c56a63932951a",
+    "cg_c21c931665d66244",
+    "cg_c29c98ea91748e41",
+    "cg_c2ad9498eac64416",
+    "cg_c2b9ad3ecf575996",
+    "cg_c2c58fdb79fe8fdf",
+    "cg_c2cc41fd890f66ab",
+    "cg_c30e721aeb7e52cc",
+    "cg_c367ef4e214727ae",
+    "cg_c37848a96e3a60c8",
+    "cg_c383e9fb2c476715",
+    "cg_c3e30020a417c975",
+    "cg_c3f3a03182675842",
+    "cg_c44aea8dbe53e69a",
+    "cg_c45328cc130d0557",
+    "cg_c45dcb264a2479bb",
+    "cg_c4f90aa03b8027cb",
+    "cg_c61f8740bc4047e8",
+    "cg_c63f8903980b8598",
+    "cg_c725ddd9367bc80d",
+    "cg_c741e218878fabfe",
+    "cg_c761b5a08cc25a65",
+    "cg_c7c7b78b648e1969",
+    "cg_c9290c1e49510398",
+    "cg_ca0a5839a605e9d8",
+    "cg_ca0c8cfdb1fbd9f4",
+    "cg_ca33c05e0f8d5958",
+    "cg_ca9909bbc2a18a1b",
+    "cg_caa5d762e1eb8c45",
+    "cg_cabbac82d40ab65e",
+    "cg_cb0c8e07207c944c",
+    "cg_cb26c5808e2bf548",
+    "cg_cb7d0a2f60f7d9a8",
+    "cg_cb8f905b89eaac1a",
+    "cg_cbe0561ef6e3be68",
+    "cg_cc0c9b9f808ea964",
+    "cg_ccba79dd0e7da913",
+    "cg_cd4b9107b73003a0",
+    "cg_cd541318a5af50f4",
+    "cg_cd7c599095576e48",
+    "cg_ce5c5757d4bf1dd9",
+    "cg_ce6005697812443c",
+    "cg_ce620d612135fcde",
+    "cg_ce97eb18345c97d1",
+    "cg_cebafca8a5bb6e1f",
+    "cg_cf03722ea870d42d",
+    "cg_cf1b498cbe43c909",
+    "cg_cfb3ec75a580a6e6",
+    "cg_cfb5b72598c054a9",
+    "cg_d01dc9f114758341",
+    "cg_d024d8bb21121c3f",
+    "cg_d0e6295575004b46",
+    "cg_d1450689a5a946dc",
+    "cg_d158d1e704ea8ae6",
+    "cg_d1f1f3aacc792588",
+    "cg_d1f22e75886f0671",
+    "cg_d2148d2ddcc889c1",
+    "cg_d23cab5d903c413d",
+    "cg_d2495b04fdf84a8d",
+    "cg_d38418ea03ec995f",
+    "cg_d388ca93e7dab67b",
+    "cg_d39647975df4bc6c",
+    "cg_d3f5f5997f3efad8",
+    "cg_d641a6ec6d887d46",
+    "cg_d65c2146a20ab720",
+    "cg_d700814279246b29",
+    "cg_d7e3980a7c9dc6cc",
+    "cg_d85e51be225a29e1",
+    "cg_d8b255a3f8894646",
+    "cg_d8cc71355e3758c7",
+    "cg_d8d88377f1f38439",
+    "cg_d8e01f9f9e6e03d9",
+    "cg_d8e5744a34f011f9",
+    "cg_d8f9eb3c68a87a35",
+    "cg_d9289e9d5221e46e",
+    "cg_d938616646e872ec",
+    "cg_d9b870e855b8dd22",
+    "cg_d9f2230c1ec15a3f",
+    "cg_da9776368c5bcfa6",
+    "cg_db6326094b712fe1",
+    "cg_dc36499f456b038e",
+    "cg_dc94692e520b2336",
+    "cg_dcbc189740e682e7",
+    "cg_dd1e393e17ec56ff",
+    "cg_de77ada5e773df91",
+    "cg_debf847572971d29",
+    "cg_deee43debad991d0",
+    "cg_df03482350eb071c",
+    "cg_df1bc310bc1647cf",
+    "cg_df46cb40a5ac4a05",
+    "cg_df68e163476dd682",
+    "cg_df934643a2f377f0",
+    "cg_e05701645c0bd0e7",
+    "cg_e09bd3b6f0811b32",
+    "cg_e0a72f2fb0932913",
+    "cg_e1c42a9d8e2d72de",
+    "cg_e20b731a6c4f2fdc",
+    "cg_e21656ea9e4932b9",
+    "cg_e23eb7eeb9532b5e",
+    "cg_e242a4ca3bd0cdfd",
+    "cg_e2d7ba5f7b3cb793",
+    "cg_e2feeff402383a65",
+    "cg_e359be1a349c6b3f",
+    "cg_e44eeb9300316930",
+    "cg_e4f46a25e05ee0ff",
+    "cg_e5254c414a0307db",
+    "cg_e53092b4f90c4c49",
+    "cg_e62e3d2636776427",
+    "cg_e67348806396fd6c",
+    "cg_e6ce5b64cbcf6aa3",
+    "cg_e6ed681911aca57d",
+    "cg_e7232588c16f7fa6",
+    "cg_e72ecb1f5a567c17",
+    "cg_e7b86cc4c9750529",
+    "cg_e857dd09ef56e494",
+    "cg_e8bbc2e94af7c3fc",
+    "cg_e96196323731c5d3",
+    "cg_e98aee6dfe5c3008",
+    "cg_ea0e5ce5fa743aa1",
+    "cg_ea1578ccad0adfa4",
+    "cg_ea2fa65303a69370",
+    "cg_ea3577578ce9d7fd",
+    "cg_ea4680015db7bb36",
+    "cg_ead1f47cef620699",
+    "cg_ead9955aaa9edea9",
+    "cg_eb2aa421e810d4ba",
+    "cg_eb678f70cc673ba7",
+    "cg_ebe9799166c1c605",
+    "cg_ecb08ddbbc7e3ef9",
+    "cg_ed51c2802671cde9",
+    "cg_edd7e96d13c812fe",
+    "cg_ee82384d1fa8ac50",
+    "cg_ee92fda45c91e57d",
+    "cg_ef28035c37d893eb",
+    "cg_efa68dcec37298fc",
+    "cg_f03bed3f6b6856d0",
+    "cg_f062b97b4e45d0de",
+    "cg_f0b59b5de5943b6a",
+    "cg_f0bd08e17477a778",
+    "cg_f120a0f3357c0b6b",
+    "cg_f178263e2f1a7397",
+    "cg_f1de162a01f4530e",
+    "cg_f21de6ff7a800a64",
+    "cg_f2b779b268a4b997",
+    "cg_f30af8a3e2a45514",
+    "cg_f3544753f34c1668",
+    "cg_f3623808840c60e0",
+    "cg_f38b716f40247aa5",
+    "cg_f411f6d4a12519c8",
+    "cg_f420447844d015ee",
+    "cg_f6373f1442018f2a",
+    "cg_f66fb57bf0fde623",
+    "cg_f6bc6c1c6515e8bb",
+    "cg_f6ed710e59992ecc",
+    "cg_f77ac64098c79db7",
+    "cg_f8482dd53e5498c5",
+    "cg_f8554c830348f67a",
+    "cg_f865738200d65b60",
+    "cg_f9049aea3db9c7cd",
+    "cg_f93161ceb3a6ec27",
+    "cg_f95df2a9932612a9",
+    "cg_f9749bec9d9e1d7f",
+    "cg_f9c2483b2e5f1203",
+    "cg_fa281605e68444c5",
+    "cg_fb21e309749bc05a",
+    "cg_fb4a487a6b41c255",
+    "cg_fb74b776830b5e99",
+    "cg_fbbc8cc6bdcf0f33",
+    "cg_fc2c122029b4b92c",
+    "cg_fc349b1da24c3175",
+    "cg_fcb9c39e7281a6f6",
+    "cg_fcc191a3f2ab6149",
+    "cg_fcfa7b8a4d002378",
+    "cg_fd09cbc6e5edb284",
+    "cg_fd1500bd103c95e3",
+    "cg_fe13a38611b24179",
+    "cg_fe6fae34bc0394db",
+    "cg_ff21532ca0ff91e7",
+    "cg_ff7234fc65147bcb",
+    "cg_ff77c02cb497e28e",
+    "cg_ff9e1430347a96bc",
+    "cg_ffe37813c697d421"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 772 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 772,
+    "tagged_total": 0,
+    "by_region": {
+      "Southern Asia": {
+        "roster": 408,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 408,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "South-eastern Asia": {
+        "roster": 286,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 286,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Western Asia": {
+        "roster": 43,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 43,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Eastern Asia": {
+        "roster": 34,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 34,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "Central Asia": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "AF": {
+        "roster": 194,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 194,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "PH": {
+        "roster": 146,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 146,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BD": {
+        "roster": 24,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 24,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "PK": {
+        "roster": 11,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 11,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LK": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "IN": {
+        "roster": 143,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 143,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "ID": {
+        "roster": 61,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 61,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "OM": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MY": {
+        "roster": 27,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 27,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "KH": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TH": {
+        "roster": 12,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 12,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "VN": {
+        "roster": 21,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 21,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TR": {
+        "roster": 8,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 8,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "NP": {
+        "roster": 12,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 12,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "GE": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "JO": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TW": {
+        "roster": 8,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 8,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "KR": {
+        "roster": 19,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 19,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SG": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "PS": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "AE": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MM": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MN": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LA": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "LB": {
+        "roster": 7,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 7,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "IQ": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "TL": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "CY": {
+        "roster": 4,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 4,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "KW": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "JP": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "IL": {
+        "roster": 5,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 5,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "SA": {
+        "roster": 3,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 3,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "BT": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "AM": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "MV": {
+        "roster": 2,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 2,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "KZ": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      },
+      "HK": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 772,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 772,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 772 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 772,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Central Asia",
+            "level": "region",
+            "label": "Central Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Central Asia/KZ",
+                "level": "country",
+                "label": "KZ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Central Asia/KZ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Eastern Asia",
+            "level": "region",
+            "label": "Eastern Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 34,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Eastern Asia/HK",
+                "level": "country",
+                "label": "HK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Asia/HK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Asia/JP",
+                "level": "country",
+                "label": "JP",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Asia/JP/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Asia/KR",
+                "level": "country",
+                "label": "KR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 19,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Asia/KR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (19)",
+                    "count": 19,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 19,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Asia/MN",
+                "level": "country",
+                "label": "MN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Asia/MN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Eastern Asia/TW",
+                "level": "country",
+                "label": "TW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 8,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Eastern Asia/TW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (8)",
+                    "count": 8,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 8,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/South-eastern Asia",
+            "level": "region",
+            "label": "South-eastern Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 286,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/South-eastern Asia/ID",
+                "level": "country",
+                "label": "ID",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 61,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/ID/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (61)",
+                    "count": 61,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 61,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/KH",
+                "level": "country",
+                "label": "KH",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/KH/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/LA",
+                "level": "country",
+                "label": "LA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/LA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/MM",
+                "level": "country",
+                "label": "MM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/MM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/MY",
+                "level": "country",
+                "label": "MY",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 27,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/MY/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (27)",
+                    "count": 27,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 27,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/PH",
+                "level": "country",
+                "label": "PH",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 146,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/PH/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (146)",
+                    "count": 146,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 146,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/SG",
+                "level": "country",
+                "label": "SG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/SG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/TH",
+                "level": "country",
+                "label": "TH",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 12,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/TH/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (12)",
+                    "count": 12,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 12,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/TL",
+                "level": "country",
+                "label": "TL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/TL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/South-eastern Asia/VN",
+                "level": "country",
+                "label": "VN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 21,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/South-eastern Asia/VN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (21)",
+                    "count": 21,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 21,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Southern Asia",
+            "level": "region",
+            "label": "Southern Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 408,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Southern Asia/AF",
+                "level": "country",
+                "label": "AF",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 194,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/AF/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (194)",
+                    "count": 194,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 194,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/BD",
+                "level": "country",
+                "label": "BD",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 24,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/BD/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (24)",
+                    "count": 24,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 24,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/BT",
+                "level": "country",
+                "label": "BT",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/BT/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/IN",
+                "level": "country",
+                "label": "IN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 143,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/IN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (143)",
+                    "count": 143,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 143,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/LK",
+                "level": "country",
+                "label": "LK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 21,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/LK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (21)",
+                    "count": 21,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 21,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/MV",
+                "level": "country",
+                "label": "MV",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/MV/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/NP",
+                "level": "country",
+                "label": "NP",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 12,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/NP/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (12)",
+                    "count": 12,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 12,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Southern Asia/PK",
+                "level": "country",
+                "label": "PK",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 11,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/PK/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (11)",
+                    "count": 11,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 11,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "geography/Western Asia",
+            "level": "region",
+            "label": "Western Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 43,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Western Asia/AE",
+                "level": "country",
+                "label": "AE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/AE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/AM",
+                "level": "country",
+                "label": "AM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/AM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/CY",
+                "level": "country",
+                "label": "CY",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 4,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/CY/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (4)",
+                    "count": 4,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 4,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/GE",
+                "level": "country",
+                "label": "GE",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/GE/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/IL",
+                "level": "country",
+                "label": "IL",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 5,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/IL/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (5)",
+                    "count": 5,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 5,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/IQ",
+                "level": "country",
+                "label": "IQ",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/IQ/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/JO",
+                "level": "country",
+                "label": "JO",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/JO/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/KW",
+                "level": "country",
+                "label": "KW",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/KW/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/LB",
+                "level": "country",
+                "label": "LB",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 7,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/LB/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (7)",
+                    "count": 7,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 7,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/OM",
+                "level": "country",
+                "label": "OM",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 2,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/OM/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (2)",
+                    "count": 2,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 2,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/PS",
+                "level": "country",
+                "label": "PS",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/PS/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/SA",
+                "level": "country",
+                "label": "SA",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 3,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/SA/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (3)",
+                    "count": 3,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 3,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "geography/Western Asia/TR",
+                "level": "country",
+                "label": "TR",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 8,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Western Asia/TR/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (8)",
+                    "count": 8,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 8,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 772,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (772)",
+            "count": 772,
+            "counts": {
+              "tagged": 0,
+              "roster": 772,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 772,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (772)",
+            "count": 772,
+            "counts": {
+              "tagged": 0,
+              "roster": 772,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 772,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (772)",
+            "count": 772,
+            "counts": {
+              "tagged": 0,
+              "roster": 772,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 772,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (772)",
+            "count": 772,
+            "counts": {
+              "tagged": 0,
+              "roster": 772,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 772 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 772 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

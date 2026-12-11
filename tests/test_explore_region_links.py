@@ -17,7 +17,9 @@ RUNTIME_CHECK = ROOT / "tests" / "framework_explore_region_links_runtime.mjs"
 def test_module_reads_regions_json_optionally_through_global_data_url() -> None:
     js = MODULE.read_text(encoding="utf-8")
     assert 'fetch(globalDataUrl("regions.json"), {cache: "no-cache"})' in js
-    assert "regionsByIso(regionsResponse?.ok" in js
+    assert "const [response, worldResponse] = await Promise.all([" in js
+    assert "regionsByIso(regions?.ok ? await regions.json().catch(() => null) : null)" in js
+    assert "for (const [iso, region] of loaded) REGION_BY_ISO.set(iso, region)" in js
 
 
 def test_listed_countries_get_a_plain_region_page_link() -> None:

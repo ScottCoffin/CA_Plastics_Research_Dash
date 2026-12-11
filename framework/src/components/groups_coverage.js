@@ -316,35 +316,42 @@ function mapTableHTML(rows) {
     <thead><tr><th scope="col">Country</th><th scope="col">Groups on the list</th><th scope="col">Tagged</th><th scope="col">Share tagged</th></tr></thead>
     <tbody>${body || empty}</tbody></table></details>`;
 }
-function californiaHTML(groups) {
-  const cagroups = californiaGroups(groups);
+function californiaHTML(groups, summary = null) {
+  const cagroups = summary ? [] : californiaGroups(groups);
   const head = `<h3>California</h3>`;
-  if (!cagroups.length) return `<div class="gc-block gc-ca">${head}<p class="gc-empty">No California groups are tagged yet.</p></div>`;
-  const rows = activityRows(cagroups);
+  const taggedCount = summary?.tagged_groups ?? cagroups.length;
+  if (!taggedCount) return `<div class="gc-block gc-ca">${head}<p class="gc-empty">No California groups are tagged yet.</p></div>`;
+  const rows = summary
+    ? (summary.activities || []).map((item) => ({
+      label: activityLabel(item.activity),
+      n: Number(item.count) || 0,
+      small: isSmallCell(Number(item.count) || 0),
+    })).sort((a, b) => b.n - a.n || a.label.localeCompare(b.label))
+    : activityRows(cagroups);
   const max = Math.max(...rows.map((r) => r.n));
   const body = rows.map((r) => `<li class="gc-row"><div class="gc-row-head"><span class="gc-row-name">${esc(r.label)}</span><span class="gc-row-count">${fmt(r.n)}${r.small ? " (small count)" : ""}</span></div>` +
     `<div class="gc-bar" aria-hidden="true"><span class="gc-seg seg-ambassador_tagged${r.small ? " is-small" : ""}" style="width:${((r.n / max) * 100).toFixed(2)}%"></span></div></li>`).join("");
-  const count = plural(cagroups.length, "tagged California group", "tagged California groups");
+  const count = plural(taggedCount, "tagged California group", "tagged California groups");
   return `<div class="gc-block gc-ca">${head}<p class="gc-caption">${count}; each bar counts the groups listing that activity as a principal activity.</p><ul class="gc-rows">${body}</ul></div>`;
 }
 
 // The whole content of the container as one HTML string, from the three data payloads.
-export function coverageMarkup({coverage, groups, world, showMap = true}) {
+export function coverageMarkup({coverage, groups, world, californiaSummary = null, showMap = true}) {
   const rows = regionRows(coverage);
   const points = weeklyPoints(coverage?.weekly_tagged);
   const cov = coverageHTML(coverage, rows, points);
   const list = Array.isArray(groups) ? groups : (groups?.groups || []);
   const map = showMap ? `<div class="gc-block gc-map"><h3>Where the groups are</h3>${mapHTML(countryRows(coverage, world), world)}</div>` : "";
-  return `${cov}${map}${californiaHTML(list)}`;
+  return `${cov}${map}${californiaHTML(list, californiaSummary)}`;
 }
 
 // ---- DOM ---------------------------------------------------------------------------------------
 // Fills el with the three blocks, wires the region toggle and draws the weekly line with Plot (Framework's global)
 // when there are points.
-export function mountGroupsCoverage(el, {coverage, groups, world, Plot = null, showMap = true} = {}) {
+export function mountGroupsCoverage(el, {coverage, groups, world, californiaSummary = null, Plot = null, showMap = true} = {}) {
   if (!el) return;
   el.classList.add("gc");
-  el.innerHTML = coverageMarkup({coverage, groups, world, showMap});
+  el.innerHTML = coverageMarkup({coverage, groups, world, californiaSummary, showMap});
   const toggle = el.querySelector("[data-gc-toggle]");
   if (toggle) {
     const regionCount = regionView(regionRows(coverage)).regionCount;

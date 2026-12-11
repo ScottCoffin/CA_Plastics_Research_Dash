@@ -1,121 +1,116 @@
-// Scoped panels for /groups. The map owns scope selection; this module owns the data views below it.
-import {mountGroups} from "./groups.js";
-import {mountGroupsCoverage} from "./groups_coverage.js";
-import {mountGroupsComposition} from "./groups_composition.js";
-import {mountGroupsFlows} from "./groups_flows.js";
-import {mountGroupsNetwork} from "./groups_network.js";
+// Scope panels mount on approach, keeping chart and graph code off the initial path.
+const list = (value) => (Array.isArray(value) ? value : []);
+const scopeKey = (scope) => String(scope?.key || "world");
 
-const list = (value) => (Array.isArray(value) ? value : Array.isArray(value?.groups) ? value.groups : []);
-const scopeKey = (scope) => String(scope?.key || (scope?.kind === "world" ? "world" : scope?.iso || scope?.name || scope?.id || scope?.kind || "world"));
-
-function clearStaleGeographyFilters(groups) {
-  const params = new URLSearchParams(location.hash.replace(/^#/, ""));
-  const regions = new Set(groups.map((group) => String(group?.region || "region_unknown")));
-  const countries = new Set(groups.map((group) => String(group?.country || "").toUpperCase()).filter(Boolean));
-  if (params.has("region") && !regions.has(params.get("region"))) params.delete("region");
-  if (params.has("country") && !countries.has(params.get("country").toUpperCase())) params.delete("country");
-  const value = params.toString();
-  history.replaceState(null, "", `${location.pathname}${location.search}${value ? `#${value}` : ""}`);
-}
-
-/** Mount the panels below the map. Call the returned updater whenever the active scope changes. */
-export function mountGroupsScopePanels(root, {Plot = null, d3 = null, graph = null, precision = null} = {}) {
+export function mountGroupsScopePanels(root, {scopeDetail, scopeRoster, scopePrecision, mountRoster = async (host, data) => {
+  const {mountGroups} = await import("./groups.js");
+  return mountGroups(host, data, {showCoverage: false});
+}} = {}) {
   if (!root) throw new Error("mountGroupsScopePanels needs a root element");
+  let activeScope = {key: "world", kind: "world", label: "World"};
   let generation = 0;
-  let activeKey = null;
-  let disposeRoster = null;
-  let disposeNetwork = null;
   let disposed = false;
-
-  root.innerHTML = `<section class="gv-panel" aria-labelledby="gv-scope-coverage-title">
-      <h2 id="gv-scope-coverage-title">Coverage</h2>
-      <div id="groups-scope-coverage"></div>
-    </section>
-    <div id="groups-scope-roster"></div>
-    <section class="gv-panel" aria-labelledby="gv-scope-composition-title">
-      <h2 id="gv-scope-composition-title">Group composition</h2>
-      <div id="groups-scope-composition"></div>
-    </section>
-    <section class="gv-panel" aria-labelledby="gv-scope-flows-title">
-      <h2 id="gv-scope-flows-title">Group flows</h2>
-      <div id="groups-scope-flows"></div>
-    </section>
-    <section class="gv-panel" aria-labelledby="gv-scope-network-title">
-      <h2 id="gv-scope-network-title">Network</h2>
-      <p class="gv-caption">This view shows tagged groups only. Assignments connect each group to its tags; co-occurrence links show tags used together.</p>
-      <div id="groups-scope-network"></div>
-    </section>`;
+  const sections = [
+    ["coverage", "Coverage"], ["roster", ""],
+    ["composition", "Group composition"], ["flows", "Group flows"], ["network", "Network"],
+  ];
   root.classList.add("gv");
-  const coverageRoot = root.querySelector("#groups-scope-coverage");
-  const rosterRoot = root.querySelector("#groups-scope-roster");
-  const compositionRoot = root.querySelector("#groups-scope-composition");
-  const flowsRoot = root.querySelector("#groups-scope-flows");
-  const networkRoot = root.querySelector("#groups-scope-network");
-  const panelRoots = [coverageRoot, rosterRoot, compositionRoot, flowsRoot, networkRoot];
-
-  const dispose = () => {
-    disposeRoster?.();
-    disposeRoster = null;
-    disposeNetwork?.();
-    disposeNetwork = null;
-  };
-  const rootWatch = new MutationObserver(() => {
-    if (!root.isConnected && !disposed) {
-      disposed = true;
-      generation += 1;
-      dispose();
-      rootWatch.disconnect();
+  root.innerHTML = sections.map(([key, title]) => {
+    const headingId = key === "network" ? "gv-scope-network-title" : `groups-title-${key}`;
+    const heading = title ? `<h2 id="${headingId}">${title}</h2>` : "";
+    const label = title ? ` aria-labelledby="${headingId}"` : "";
+    return `<section class="gv-panel gv-lazy-section" id="groups-section-${key}" data-groups-section="${key}" tabindex="0"${label}>${heading}${key === "network" ? '<p class="gv-caption">This view shows tagged groups only. Assignments connect each group to its tags; co-occurrence links show tags used together.</p>' : ""}<div class="gv-lazy-content" aria-live="polite">Loading when this section is near…</div></section>`;
+  }).join("");
+  const hosts = new Map(sections.map(([key]) => [key, root.querySelector(`[data-groups-section="${key}"] .gv-lazy-content`)]));
+  const mounted = new Set();
+  const detailPromises = new Map();
+  const rosterPromises = new Map();
+  const precisionPromises = new Map();
+  const acquire = (cache, key, loader) => {
+    if (!cache.has(key)) {
+      const promise = Promise.resolve().then(loader).catch((error) => { cache.delete(key); throw error; });
+      cache.set(key, promise);
     }
+    return cache.get(key);
+  };
+  const loadDetail = (scope) => acquire(detailPromises, scopeKey(scope), () => scopeDetail(scope));
+  const loadRoster = () => acquire(rosterPromises, "global", () => scopeRoster());
+  const loadPrecision = () => acquire(precisionPromises, "global", scopePrecision);
+  const mountSection = async (key) => {
+    if (disposed || mounted.has(key)) return;
+    mounted.add(key);
+    const current = generation;
+    const host = hosts.get(key);
+    host.textContent = "Loading this view…";
+    try {
+      const detail = await loadDetail(activeScope);
+      const roster = key === "roster" || key === "composition" || key === "flows" ? await loadRoster() : null;
+      if (disposed || current !== generation) { mounted.delete(key); return; }
+      const allGroups = list(roster);
+      const groupIds = Array.isArray(detail.group_ids) ? new Set(detail.group_ids) : null;
+      const groups = groupIds ? allGroups.filter((group) => groupIds.has(group.group_id)) : allGroups;
+      if (key === "coverage") {
+        const [{mountGroupsCoverage}, {default: Plot}] = await Promise.all([import("./groups_coverage.js"), import("npm:@observablehq/plot")]);
+        if (disposed || current !== generation) { mounted.delete(key); return; }
+        mountGroupsCoverage(host, {coverage: detail.coverage, californiaSummary: detail.california_summary, groups, Plot, showMap: false});
+      } else if (key === "roster") {
+        if (disposed || current !== generation) { mounted.delete(key); return; }
+        const dispose = await mountRoster(host, {groups, coverage: detail.coverage, tree: detail.tree});
+        host._groupsDispose = dispose;
+      } else if (key === "composition") {
+        const [{mountGroupsComposition}, {default: Plot}, d3, precision] = await Promise.all([import("./groups_composition.js"), import("npm:@observablehq/plot"), import("npm:d3@7"), loadPrecision()]);
+        if (disposed || current !== generation) { mounted.delete(key); return; }
+        mountGroupsComposition(host, {groups, precision, Plot, d3, precisionGlobalOnly: activeScope.kind !== "world"});
+      } else if (key === "flows") {
+        const [{mountGroupsFlows}, {default: Plot}] = await Promise.all([import("./groups_flows.js"), import("npm:@observablehq/plot")]);
+        if (disposed || current !== generation) { mounted.delete(key); return; }
+        mountGroupsFlows(host, {flows: detail.flows, groups, Plot});
+      } else {
+        const {mountGroupsNetwork} = await import("./groups_network.js");
+        if (disposed || current !== generation) { mounted.delete(key); return; }
+        host._groupsDispose = mountGroupsNetwork(host, detail.graph, {onOpenGroup: (id) => {
+          const params = new URLSearchParams(location.hash.replace(/^#/, "")); params.set("group", id); location.hash = params.toString();
+        }});
+      }
+    } catch (error) {
+      mounted.delete(key);
+      host.innerHTML = 'This section could not be loaded. <button type="button" class="gv-btn" data-groups-retry>Retry</button>';
+      host.dataset.error = String(error?.message || error);
+    }
+  };
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) if (entry.isIntersecting) mountSection(entry.target.dataset.groupsSection);
+  }, {rootMargin: "600px 0px"});
+  root.querySelectorAll("[data-groups-section]").forEach((section) => observer.observe(section));
+  root.addEventListener("focusin", (event) => {
+    const section = event.target.closest("[data-groups-section]");
+    if (section) mountSection(section.dataset.groupsSection);
   });
-  rootWatch.observe(root.ownerDocument.documentElement, {childList: true, subtree: true});
-
-  const update = async function update(data = {}) {
-    if (disposed) return;
-    const scope = data.scope || {kind: "world", key: "world", label: "World"};
-    const nextKey = scopeKey(scope);
-    if (activeKey === nextKey) return;
-    const groups = list(data.groups);
-    const current = ++generation;
-    if (activeKey !== null && activeKey !== nextKey) clearStaleGeographyFilters(groups);
-    activeKey = nextKey;
-    dispose();
-    for (const host of panelRoots) host?.replaceChildren();
-    // Let any already queued scope update observe its generation before mounting listeners or WebGL.
-    await Promise.resolve();
-    if (current !== generation) return;
-
-    mountGroupsCoverage(coverageRoot, {coverage: data.coverage, groups, Plot, showMap: false});
-    const rosterDispose = await mountGroups(rosterRoot, {groups, coverage: data.coverage, tree: data.tree}, {showCoverage: false});
-    if (current !== generation) { rosterDispose?.(); return; }
-    disposeRoster = rosterDispose;
-
-    const isWorld = scope.kind === "world";
-    mountGroupsComposition(compositionRoot, {
-      groups,
-      precision,
-      Plot,
-      d3,
-      precisionGlobalOnly: !isWorld,
-    });
-    mountGroupsFlows(flowsRoot, {flows: data.flows, groups, Plot});
-
-    const scopedGraph = isWorld ? graph : scope.graph
-      ? {...scope.graph, denominator_note: scope.denominator_note || scope.graph.denominator_note}
-      : null;
-    disposeNetwork = mountGroupsNetwork(networkRoot, scopedGraph, {
-      onOpenGroup: (id) => {
-        const params = new URLSearchParams(location.hash.replace(/^#/, ""));
-        params.set("group", id);
-        location.hash = params.toString();
-      },
-    });
+  root.addEventListener("click", (event) => {
+    const section = event.target.closest("[data-groups-section]");
+    if (section && event.target.closest("[data-groups-retry]")) mountSection(section.dataset.groupsSection);
+  });
+  const mountHashTarget = () => {
+    const hash = location.hash.slice(1);
+    const params = new URLSearchParams(hash);
+    const id = decodeURIComponent(hash.startsWith("groups-section-") ? hash.split("&")[0] : params.get("section") || "");
+    const target = id ? root.querySelector(`#${CSS.escape(id)}`) : null;
+    const section = target?.closest("[data-groups-section]") || (params.has("group") ? root.querySelector('[data-groups-section="roster"]') : null);
+    if (section) { mountSection(section.dataset.groupsSection); requestAnimationFrame(() => (target || section).scrollIntoView()); }
   };
-  update.dispose = () => {
-    if (disposed) return;
-    disposed = true;
+  window.addEventListener("hashchange", mountHashTarget);
+  mountHashTarget();
+  const update = async (scope) => {
+    if (!scope || scopeKey(scope) === scopeKey(activeScope)) return;
+    activeScope = scope;
     generation += 1;
-    dispose();
-    rootWatch.disconnect();
+    for (const [key] of sections) {
+      const section = root.querySelector(`[data-groups-section="${key}"]`);
+      if (section && (section.getBoundingClientRect().top < innerHeight + 600)) {
+        mounted.delete(key); hosts.get(key).replaceChildren(); mountSection(key);
+      } else mounted.delete(key);
+    }
   };
+  update.dispose = () => { disposed = true; generation += 1; observer.disconnect(); window.removeEventListener("hashchange", mountHashTarget); for (const host of hosts.values()) host._groupsDispose?.(); };
   return update;
 }

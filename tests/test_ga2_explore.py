@@ -355,12 +355,15 @@ def test_overview_and_trend_share_the_countries_json_series() -> None:
 def test_network_tab_loads_the_graph_viewer_lazily_under_the_gv_namespace():
     js = MODULE.read_text(encoding="utf-8")
     assert not re.search(r"^import [^\n]*graph_viewer\.js", js, re.M)
+    assert not re.search(r"^import [^\n]*graph_viewer_model\.js", js, re.M)
     assert 'import("./graph_viewer.js")' in js
+    assert 'import("./graph_viewer_model.js")' in js
     assert 'const GRAPH_PREFIX = "gv.";' in js
     assert "hashPrefix: GRAPH_PREFIX, note: false" in js
     assert 'phone: "auto"' in js
     # Default graph is institutions; the toggle offers Authors, Institutions and Works.
-    assert 'parseGraphHash(location.hash, GRAPH_PREFIX).graph ?? "institutions"' in js
+    assert "new URLSearchParams(location.hash.slice(1)).get(`${GRAPH_PREFIX}graph`)" in js
+    assert 'GRAPH_LABEL[graphChoice] ? graphChoice : "institutions"' in js
     assert '["authors", "institutions", "works"]' in js
     # Only the world scope mounts the viewer; country and continent scopes keep the country network.
     assert (
@@ -374,10 +377,9 @@ def test_network_download_links_point_at_the_exports_manifest_files():
     js = MODULE.read_text(encoding="utf-8")
     assert 'globalDataUrl("graphs/exports/manifest.json")' in js
     assert 'globalDataUrl("graphs/graphs_manifest.json")' in js
-    assert "exportFiles(exportsManifest, graph)" in js
+    assert "model.exportFiles(exportsManifest, graph)" in js
     assert "globalDataUrl(`graphs/exports/${f.file}`)" in js
     assert " download>" in js
-    assert 'from "./graph_viewer_model.js"' in js
 
 
 def test_network_viewer_is_torn_down_on_tab_or_scope_change():
@@ -400,7 +402,37 @@ def test_explore_hash_keeps_scope_and_view_beside_the_viewer_keys():
 
 def test_explore_page_links_the_viewer_stylesheet():
     page = PAGE.read_text(encoding="utf-8")
-    assert '<link rel="stylesheet" href="./components/graph_viewer.css">' in page
+    assert (
+        '<link rel="stylesheet" id="graph-viewer-css-resource" '
+        'href="./components/graph_viewer.css" disabled>' in page
+    )
+    js = MODULE.read_text(encoding="utf-8")
+    assert 'document.getElementById("graph-viewer-css-resource")' in js
+    assert "link.href = resource.href" in js
+    assert "loadGraphStyles()" in js
     style = STYLE.read_text(encoding="utf-8")
     network_css = _strip_css_comments(style).split(".gx .gg", 1)[1]
     assert ".gx .gg-files" in style and not HEX_COLOUR.search(network_css)
+
+
+def test_inset_markers_are_hidden_and_not_focusable_while_main_markers_stay_interactive():
+    js = MODULE.read_text(encoding="utf-8")
+    assert "function markerSvg({inset = false} = {})" in js
+    assert 'inset ? \'tabindex="-1" aria-hidden="true"\'' in js
+    assert 'else svg.insertAdjacentHTML("beforeend", markerSvg({inset: true}));' in js
+    assert "svg.innerHTML = mapBody + markerSvg({inset: true});" in js
+    assert 'beforebegin", markerSvg());' in js
+    assert 'role="button" aria-label="${esc(name)}' in js
+    assert 'svg.addEventListener("click", (e) => {' in js
+    assert "else selectPlace(p.dataset.iso, PLACE_GEO[p.dataset.iso] || null);" in js
+
+
+def test_country_name_buttons_have_a_24px_minimum_target():
+    style = _strip_css_comments(STYLE.read_text(encoding="utf-8"))
+    match = re.search(r"\.gx \.namebtn\s*\{([^}]*)\}", style)
+    assert match, "country table name buttons must have a style rule"
+    rule = match.group(1)
+    assert re.search(r"min-width\s*:\s*24px", rule)
+    assert re.search(r"min-height\s*:\s*24px", rule)
+    assert re.search(r"display\s*:\s*inline-flex", rule)
+    assert re.search(r"align-items\s*:\s*center", rule)

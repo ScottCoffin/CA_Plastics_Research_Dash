@@ -2,7 +2,7 @@
 """Build groups.json (cg-v2) and the derived group files (Add-on A4, CG-9, CG-6b).
 
 Usage:
-  py -3.14 scripts/build_groups.py          # write the six files from the committed roster
+  py -3.14 scripts/build_groups.py          # write group and scope files from the committed roster
   py -3.14 scripts/build_groups.py --check  # rebuild in memory; fail if a committed file differs
 
 Reads site/data/global/groups/roster.json and writes into site/data/global/groups/. Exit codes:
@@ -25,6 +25,7 @@ import argparse
 import csv
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -32,7 +33,6 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.groups.build import (  # noqa: E402
-    OUTPUT_FILES,
     TIER1_FACETS,
     GroupsBuildError,
     build_groups,
@@ -218,7 +218,7 @@ def load_reviews(curation_dir: Path) -> list[dict[str, str]]:
 
 
 def build_outputs(roster: dict[str, Any], curation_dir: Path) -> dict[str, bytes]:
-    """Return file name -> bytes for the six group files, with curated submissions applied."""
+    """Return group and scope files with curated submissions applied."""
     roster_ids = {record.get("group_id") for record in roster["records"]}
     submissions, excluded = load_curated_submissions(curation_dir, roster_ids)
     names = load_name_corrections(curation_dir, roster_ids)
@@ -239,6 +239,8 @@ def build_outputs(roster: dict[str, Any], curation_dir: Path) -> dict[str, bytes
     records = groups_doc["groups"]
     vocab = load_taxonomy()
     scopes = []
+    tagged_statuses = {"ambassador_tagged", "reviewed", "group_confirmed"}
+    split_outputs: dict[str, bytes] = {}
 
     def add_scope(
         key: str,
@@ -255,16 +257,37 @@ def build_outputs(roster: dict[str, Any], curation_dir: Path) -> dict[str, bytes
             roster["retrieved_at"],
             vocab,
         )
-        scopes.append(
-            {
-                "key": key,
-                "kind": kind,
-                "label": label,
-                "parent": parent,
-                **({"iso": iso} if iso else {}),
-                "group_ids": sorted(ids),
-                **derived,
-            }
+        scope_doc = {
+            "key": key,
+            "kind": kind,
+            "label": label,
+            "parent": parent,
+            **({"iso": iso} if iso else {}),
+            "group_ids": sorted(ids),
+            **derived,
+        }
+        scopes.append(scope_doc)
+        slug = key.replace(":", "-").lower()
+        california_groups = [
+            item
+            for item in selected
+            if item.get("status") in tagged_statuses and "US-CA" in (item.get("places") or [])
+        ]
+        activity_counts = Counter(
+            str(activity)
+            for item in california_groups
+            for activity in set(item.get("primary_activities") or [])
+        )
+        scope_detail = dict(scope_doc)
+        scope_detail["california_summary"] = {
+            "tagged_groups": len(california_groups),
+            "activities": [
+                {"activity": activity, "count": count}
+                for activity, count in sorted(activity_counts.items())
+            ],
+        }
+        split_outputs[f"scopes/{slug}.json"] = (
+            json.dumps(scope_detail, ensure_ascii=False, indent=2).encode("utf-8") + b"\n"
         )
 
     add_scope("world", "world", "World", None, records)
@@ -309,6 +332,34 @@ def build_outputs(roster: dict[str, Any], curation_dir: Path) -> dict[str, bytes
         ).encode("utf-8")
         + b"\n"
     )
+    map_scopes = []
+    for scope in scopes:
+        map_scopes.append(
+            {
+                "key": scope["key"],
+                "kind": scope["kind"],
+                "label": scope["label"],
+                "parent": scope["parent"],
+                "iso": scope.get("iso"),
+                "roster_count": len(scope["group_ids"]),
+                "tagged_count": scope["coverage"]["tagged_total"],
+            }
+        )
+    opening = {
+        "schema": "cg-scopes-index-v1",
+        "summary": {
+            "roster_total": len(records),
+            "tagged_total": json.loads(outputs["coverage.json"])["tagged_total"],
+        },
+        "scopes": map_scopes,
+        "by_country": {
+            iso: {"roster": len(scoped_records(records, countries={iso}))} for iso in countries
+        },
+    }
+    outputs["scopes/index.json"] = (
+        json.dumps(opening, ensure_ascii=False, separators=(",", ":")).encode("utf-8") + b"\n"
+    )
+    outputs.update(split_outputs)
     return outputs
 
 
@@ -330,7 +381,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.check:
         stale = [
             name
-            for name in (*OUTPUT_FILES, "scopes.json")
+            for name in outputs
             if not (GROUPS_DIR / name).exists() or (GROUPS_DIR / name).read_bytes() != outputs[name]
         ]
         if stale:
@@ -340,8 +391,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     GROUPS_DIR.mkdir(parents=True, exist_ok=True)
-    for name in (*OUTPUT_FILES, "scopes.json"):
-        (GROUPS_DIR / name).write_bytes(outputs[name])
+    for name, data in outputs.items():
+        target = GROUPS_DIR / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
     print(f"OK: wrote {len(outputs)} files to {GROUPS_DIR}")
     return 0
 

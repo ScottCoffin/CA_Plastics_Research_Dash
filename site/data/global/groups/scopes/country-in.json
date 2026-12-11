@@ -1,0 +1,414 @@
+{
+  "key": "country:IN",
+  "kind": "country",
+  "label": "India",
+  "parent": "continent:Asia",
+  "iso": "IN",
+  "group_ids": [
+    "cg_02c94a9b3c35b72c",
+    "cg_065b0d353ab6db90",
+    "cg_0756c98d1c8d0450",
+    "cg_097f86812742baef",
+    "cg_09e8073dc33c2aad",
+    "cg_0af6177cd365758e",
+    "cg_0dc184c1491059c3",
+    "cg_0e078b36172cb4a6",
+    "cg_0e988ee0b6ad6528",
+    "cg_15fd12af35ac0c6e",
+    "cg_1844bce08b6fd1a3",
+    "cg_19f789cbc4f3d240",
+    "cg_1c1077b71f0cec3b",
+    "cg_1c2c318ae76b988f",
+    "cg_1d872cd9e95249a4",
+    "cg_1f683627557fc3a3",
+    "cg_21d012d4a2867879",
+    "cg_2430d67a358d8766",
+    "cg_263427f63c979979",
+    "cg_263aa92b46105446",
+    "cg_292d5198ac9d2052",
+    "cg_2b4a6ae145a04902",
+    "cg_318d14d35e940c52",
+    "cg_31fab55726ad237f",
+    "cg_33c40898f852405f",
+    "cg_35874ea7c4faeb13",
+    "cg_359fca80dadb5fc8",
+    "cg_3a1b2bcbc51f90d5",
+    "cg_3b1646c6bf8160fc",
+    "cg_3b36495674b95845",
+    "cg_3b3ab945548190a5",
+    "cg_3b7aeac545af1848",
+    "cg_3d9d22fba623be77",
+    "cg_3dee76df337d72f2",
+    "cg_3fc2338ac86f826e",
+    "cg_4062140ceb02fd01",
+    "cg_4449bd39da8cc511",
+    "cg_47c965955e2f6e0b",
+    "cg_4865e0b70dc2c76a",
+    "cg_499d496b2533c7d8",
+    "cg_4cede6cb45a580ad",
+    "cg_4dbc3983ac456b0e",
+    "cg_5012ce4da9faf93a",
+    "cg_54f224b861f2defc",
+    "cg_57ffb710f0659641",
+    "cg_61b9be6b9ce4edd2",
+    "cg_66cc6dbf6e27b222",
+    "cg_66e7f61d398aa6b9",
+    "cg_673fb3c7bcbea348",
+    "cg_6877777dbeab43b1",
+    "cg_689130ecf223b2ec",
+    "cg_6acd396f5eca86fc",
+    "cg_6b0ccbc80cdc1518",
+    "cg_6bc676350530423e",
+    "cg_6ceba32ec68ef9b0",
+    "cg_6d0b69dc0ffb6344",
+    "cg_717b4c6439f0a400",
+    "cg_72d52e42e8d65352",
+    "cg_73f4edf87c1febf4",
+    "cg_741814faef857c91",
+    "cg_74e7593288e63e42",
+    "cg_76df1e91f02664de",
+    "cg_793bc2d5e142b826",
+    "cg_7d6e6789b031a907",
+    "cg_7d92ec5e2e9d97bc",
+    "cg_80fba4582535cedc",
+    "cg_844bbb5c27ec6f99",
+    "cg_84552edcbd13fffa",
+    "cg_85cf270abdeb8bb8",
+    "cg_898f1af602a0e9a2",
+    "cg_89bbbc619d282415",
+    "cg_8abfebe54aa8a04d",
+    "cg_8b529d2a25aaeca5",
+    "cg_8ca845858329d4f2",
+    "cg_8cd970eb58354f5b",
+    "cg_8e47311168c24ff7",
+    "cg_8e94504bca050ff1",
+    "cg_8f60bc0c6ac5b1ec",
+    "cg_91a80c62fb815fab",
+    "cg_9494b5bcd4dd7559",
+    "cg_99bd6bd0927e43c0",
+    "cg_9ac1aaafe2ffd33b",
+    "cg_9c6486139a6b460c",
+    "cg_9ee36f0e7ce787dc",
+    "cg_a20d818ef14d72fb",
+    "cg_a2792c929995cedc",
+    "cg_a3e89e3d7f8a14ce",
+    "cg_a4743a8cb83b8ce2",
+    "cg_a5fa7340f0aa5248",
+    "cg_a6324a2079a08dc7",
+    "cg_a9bc6fb0ef82b77a",
+    "cg_aa86687440002378",
+    "cg_ad5b1e58a3c3c094",
+    "cg_aebd20d54713016c",
+    "cg_aef728a7d9187c23",
+    "cg_af606dff08201cd4",
+    "cg_b90787cd23c2d87e",
+    "cg_ba7d6de62c1a9388",
+    "cg_bb1e3169563bc937",
+    "cg_bb461201a90064ee",
+    "cg_bb6dd90df24ed600",
+    "cg_bbc7ca82d48cb29a",
+    "cg_bdbdb53e1c16cef6",
+    "cg_bdc92e76e9e649c4",
+    "cg_bf4952e458465b60",
+    "cg_bf52251279584480",
+    "cg_c29c98ea91748e41",
+    "cg_c2c58fdb79fe8fdf",
+    "cg_c30e721aeb7e52cc",
+    "cg_c4f90aa03b8027cb",
+    "cg_c7c7b78b648e1969",
+    "cg_cb8f905b89eaac1a",
+    "cg_cc0c9b9f808ea964",
+    "cg_cfb3ec75a580a6e6",
+    "cg_d0e6295575004b46",
+    "cg_d2148d2ddcc889c1",
+    "cg_d23cab5d903c413d",
+    "cg_d9289e9d5221e46e",
+    "cg_da9776368c5bcfa6",
+    "cg_db6326094b712fe1",
+    "cg_dcbc189740e682e7",
+    "cg_de77ada5e773df91",
+    "cg_debf847572971d29",
+    "cg_df934643a2f377f0",
+    "cg_e21656ea9e4932b9",
+    "cg_e242a4ca3bd0cdfd",
+    "cg_e5254c414a0307db",
+    "cg_e7b86cc4c9750529",
+    "cg_e98aee6dfe5c3008",
+    "cg_ead1f47cef620699",
+    "cg_ee82384d1fa8ac50",
+    "cg_f3623808840c60e0",
+    "cg_f420447844d015ee",
+    "cg_f6bc6c1c6515e8bb",
+    "cg_f6ed710e59992ecc",
+    "cg_f77ac64098c79db7",
+    "cg_f865738200d65b60",
+    "cg_f95df2a9932612a9",
+    "cg_fb21e309749bc05a",
+    "cg_fc349b1da24c3175",
+    "cg_fcc191a3f2ab6149",
+    "cg_fcfa7b8a4d002378",
+    "cg_ff21532ca0ff91e7"
+  ],
+  "coverage": {
+    "schema": "cg-coverage-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 143 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 143,
+    "tagged_total": 0,
+    "by_region": {
+      "Southern Asia": {
+        "roster": 143,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 143,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "IN": {
+        "roster": 143,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 143,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 143,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 143,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "weekly_tagged": [],
+    "languages": {}
+  },
+  "tree": {
+    "schema": "cg-tree-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 143 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "default_hierarchy": "geography",
+    "hierarchies": {
+      "geography": {
+        "id": "geography",
+        "level": "root",
+        "label": "All roster organisations",
+        "counts": {
+          "tagged": 0,
+          "roster": 143,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "geography/Southern Asia",
+            "level": "region",
+            "label": "Southern Asia",
+            "counts": {
+              "tagged": 0,
+              "roster": 143,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Southern Asia/IN",
+                "level": "country",
+                "label": "IN",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 143,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Southern Asia/IN/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (143)",
+                    "count": 143,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 143,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 143,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (143)",
+            "count": 143,
+            "counts": {
+              "tagged": 0,
+              "roster": 143,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 143,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (143)",
+            "count": 143,
+            "counts": {
+              "tagged": 0,
+              "roster": 143,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hierarchies_all_activities": {
+      "function": {
+        "id": "function",
+        "level": "root",
+        "label": "function",
+        "counts": {
+          "tagged": 0,
+          "roster": 143,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (143)",
+            "count": 143,
+            "counts": {
+              "tagged": 0,
+              "roster": 143,
+              "distinct": 0
+            }
+          }
+        ]
+      },
+      "centrality": {
+        "id": "centrality",
+        "level": "root",
+        "label": "centrality",
+        "counts": {
+          "tagged": 0,
+          "roster": 143,
+          "distinct": 0
+        },
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (143)",
+            "count": 143,
+            "counts": {
+              "tagged": 0,
+              "roster": 143,
+              "distinct": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "flows": {
+    "schema": "cg-flows-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 143 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "sankey": {
+      "stages": [
+        "sector",
+        "centrality",
+        "activity"
+      ],
+      "nodes": [],
+      "links": []
+    },
+    "participation": {
+      "research_monitoring_n": 0,
+      "with_f5_value_n": 0,
+      "counts": {
+        "contractual": 0,
+        "contributory": 0,
+        "collaborative": 0,
+        "co_created": 0,
+        "collegial": 0,
+        "not_applicable": 0,
+        "not_set": 0
+      }
+    },
+    "activity_combinations": {
+      "min_group_size": 3,
+      "ordering": "by frequency of tag combinations",
+      "combinations": [],
+      "other": {
+        "combinations": 0,
+        "groups": 0
+      }
+    }
+  },
+  "graph": {
+    "schema": "cg-graph-v1",
+    "generated_from": "2026-12-06",
+    "denominator_note": "Based on 0 of 143 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "edge_types": [
+      "assignment",
+      "affiliation",
+      "co_occurrence"
+    ],
+    "layout": {
+      "algorithm": "ForceAtlas2 (networkx)",
+      "seed": 42,
+      "iterations": 200,
+      "edge_types": [
+        "assignment",
+        "affiliation"
+      ]
+    },
+    "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+    "nodes": [],
+    "edges": []
+  },
+  "california_summary": {
+    "tagged_groups": 0,
+    "activities": []
+  }
+}

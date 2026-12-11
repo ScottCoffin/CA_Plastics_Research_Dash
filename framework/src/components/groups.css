@@ -10,6 +10,11 @@
 .gv p { margin: .5rem 0; }
 .gv :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 .gv .gv-panel { margin: 1.75rem 0; }
+.gv .gv-lazy-section { min-height: 380px; padding-top: 16px; contain: layout style; }
+.gv .gv-lazy-section[data-groups-section="roster"] { min-height: 760px; }
+.gv .gv-lazy-section[data-groups-section="composition"], .gv .gv-lazy-section[data-groups-section="flows"] { min-height: 700px; }
+.gv .gv-lazy-section[data-groups-section="network"] { min-height: 820px; }
+.gv .gv-lazy-section:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 .gv .gv-caption { font-size: .9rem; opacity: .85; margin: .25rem 0 .75rem; }
 .gv .gv-status { font-weight: 600; padding: 12px 16px; border: 1px solid var(--pv-line); background: var(--pv-paper); }
 .gv .gv-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }

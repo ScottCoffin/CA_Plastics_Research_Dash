@@ -1,4 +1,5 @@
 .gx #groups-scope-map.gv-root { max-width: none; padding: 0; }
+.gx #groups-scope-map.gv-root { min-height: 900px; }
 .gx.gv .gv-intro { max-width: 1344px; padding-inline: var(--pv-gut); }
 .gx .gm-map-panel { max-width: 1344px; margin: 0 auto 38px; padding: 0 var(--pv-gut); }
 .gx .gm-map-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding: 16px 0 12px; border-bottom: 1px solid var(--pv-line); }
@@ -20,7 +21,8 @@
 .gx .gm-step.is-current { font-weight: 600; }
 .gx .gm-step span, .gx .gm-choice span { color: var(--pv-ink-2); font: 11px var(--pv-mono); font-variant-numeric: tabular-nums; }
 .gx .gm-map-wrap { position: relative; overflow: hidden; background: var(--pv-paper); border-block: 1px solid var(--pv-line); }
-.gx .gm-map { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 520; touch-action: pan-y; cursor: grab; outline-offset: -4px; }
+.gx .gm-map-wrap { aspect-ratio: 1000 / 520; }
+.gx .gm-map { display: block; width: 100%; height: 100%; aspect-ratio: 1000 / 520; touch-action: pan-y; cursor: grab; outline-offset: -4px; }
 .gx .gm-map:active { cursor: grabbing; }
 .gx .gm-sphere { fill: var(--pv-paper); }
 .gx .gm-country { stroke: var(--pv-paper); stroke-width: .65; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill .18s ease, opacity .18s ease; }
@@ -46,6 +48,7 @@
 .gx .gm-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 640px) {
   .gx .gm-map-panel { padding-inline: var(--pv-gut); margin-bottom: 28px; }
+  .gx #groups-scope-map.gv-root { min-height: 660px; }
   .gx .gm-map-head { align-items: center; }
   .gx .gm-map-head h2 { font-size: 23px; }
   .gx .gm-map-actions button[data-zoom="reset"] { font-size: 12px; }
