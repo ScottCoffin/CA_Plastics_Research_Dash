@@ -113,7 +113,7 @@ document.addEventListener("keydown", (event) => {
 const [scopesPayload, explorePayload, worldMap] = await Promise.all([
   loadPayload("groups/scopes/index.json", {url: payloadUrl}).catch(() => null),
   loadPayload("explore.json", {url: payloadUrl}).catch(() => null),
-  fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).then((r) => r.ok ? r.json() : null).catch(() => null),
+  fetch(new URL("assets/world/world_simple.json", siteRoot()), {cache: "no-cache"}).then((r) => r.ok ? r.json() : null).catch(() => null),
 ]);
 const scopeSlug = (scope) => String(scope?.key || "world").replace(":", "-").toLowerCase();
 const scopeDetail = (scope) => loadPayload(`groups/scopes/${scopeSlug(scope)}.json`, {url: payloadUrl});

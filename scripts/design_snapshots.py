@@ -45,7 +45,7 @@ NAV_TIMEOUT_MS = 90_000
 FONT_TRANSFER_LIMIT = 60 * 1024
 CSS_GZIP_LIMIT = 12 * 1024
 COMPONENT_HEX_BASELINE = 53
-DESIGN_CSS = ("design/tokens.css", "design/shell.css", "design/components.css")
+DESIGN_CSS = ("design/tokens.css", "design/components.css")
 
 # Route key -> path appended to the base URL. The keys are the baseline's route keys, in order;
 # since PLAT-1 (2026-11-17) the California pages live under california/ and "home" is the

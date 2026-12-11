@@ -1,5 +1,9 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-11 — Payload splits need a visual parity check, not only row counts
+
+PERF-1 split `/groups` data into an index plus per-scope files. The lead compared roster rows, section text and axe against live, and shipped; the World choropleth then lost every country fill (the map read `group_ids`/`coverage`, which the index no longer carried), and every country's label said "group count unavailable". Two Luna rounds also needed lead catches (lost small-country markers, empty World roster). When a change moves data a view depends on, compare live vs candidate on the view's computed output: fill-class or computed-style histograms for maps, option counts for filters, row counts for tables, before accepting.
+
 ## 2026-12-10 — `git diff -I generated_at` hides real changes in one-line JSON
 
 REGION-CAREER batch 6: `git diff --name-only -I '"generated_at"'` treated `site/data/thailand/index.json` as timestamp-only because the whole minified file is one line containing `generated_at`, so its new career years were reverted (the batch verifier caught it). Detect timestamp-only files by parsing JSON and comparing with `generated_at` removed (`scratch/ts_only.py`), never with a line-based ignore.

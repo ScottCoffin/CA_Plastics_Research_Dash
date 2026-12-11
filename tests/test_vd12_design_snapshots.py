@@ -107,3 +107,9 @@ def test_route_keys_match_baseline() -> None:
 def test_entity_routes_use_the_brief_ids() -> None:
     assert design_snapshots.ROUTES["institution"] == "california/institution#inst=I84218800"
     assert design_snapshots.ROUTES["expert_profile"] == "california/expert.html#author=A5036007957"
+
+
+def test_design_css_summary_uses_current_stylesheets() -> None:
+    sizes = design_snapshots.css_gzip_bytes()
+    assert set(sizes) == {"design/tokens.css", "design/components.css"}
+    assert all(size > 0 for size in sizes.values())

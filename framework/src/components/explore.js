@@ -122,7 +122,7 @@ export async function mountExplore(root) {
   const regionsResponse = fetch(globalDataUrl("regions.json"), {cache: "no-cache"}).catch(() => null);
   const [response, worldResponse] = await Promise.all([
     fetch(globalDataUrl("explore.json"), {cache: "no-cache"}),
-    fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).catch(() => null),
+    fetch(new URL("assets/world/world_simple.json", siteRoot()), {cache: "no-cache"}).catch(() => null),
   ]);
   if (!response.ok) throw new Error(`explore.json returned HTTP ${response.status}`);
   const D = await response.json();

@@ -20,6 +20,17 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
   const valid = entries.length ? entries : [{key: "world", kind: "world", label: "World", group_ids: []}];
   const byKey = new Map(valid.map((s) => [s.key, s]));
   const get = (key) => byKey.get(key) || byKey.get("world") || valid[0];
+  const scopeCount = (scope) => {
+    if (scope?.roster_count != null) return scope.roster_count;
+    if (scope?.kind === "world" && scopes?.summary?.roster_total != null) return scopes.summary.roster_total;
+    const indexed = scope?.iso ? scopes?.by_country?.[scope.iso] : null;
+    if (indexed?.roster_count != null) return indexed.roster_count;
+    if (indexed?.roster != null) return indexed.roster;
+    if (Array.isArray(scope?.group_ids)) return scope.group_ids.length;
+    if (scope?.kind === "world" && coverage?.roster_total != null) return coverage.roster_total;
+    const oldCoverage = scope?.iso ? coverage?.by_country?.[scope.iso]?.roster : undefined;
+    return oldCoverage ?? (Array.isArray(scopes?.scopes) ? 0 : undefined);
+  };
   const atlasFor = (scope) => {
     if (scope.kind === "region") return REGIONAL_ATLASES[String(scope.key).replace(/^region:/, "")] || null;
     if (scope.kind === "country" && ["NO", "BE"].includes(scope.iso)) return Object.values(REGIONAL_ATLASES).find((atlas) => atlas.country === scope.iso) || null;
@@ -64,7 +75,7 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
     const title = root.querySelector("[data-scope-title]");
     const count = root.querySelector("[data-scope-count]");
     if (title) title.textContent = scopeLabel(selected);
-    const groupCount = selected.roster_count ?? (selected.kind === "world" ? coverage?.roster_total : undefined) ?? selected.group_ids?.length ?? 0;
+    const groupCount = scopeCount(selected);
     if (count) count.textContent = `${fmt(groupCount)} groups in this scope`;
     const live = root.querySelector("[data-live]");
     if (live) live.textContent = `Scope: ${scopeLabel(selected)}. ${fmt(groupCount)} groups.`;
@@ -85,12 +96,12 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
       const chain = [];
       while (cursor && cursor.key !== "world") { chain.unshift(cursor); cursor = byKey.get(cursor.parent); }
       trail.push(...chain);
-      parent.innerHTML = trail.map((item) => `<button type="button" class="gm-step${item.key === selected.key ? " is-current" : ""}" data-key="${esc(item.key)}"${item.key === selected.key ? ' aria-current="location"' : ""}>${esc(scopeLabel(item))}${item.roster_count != null ? `<span>${fmt(item.roster_count)}</span>` : ""}</button>`).join("");
+      parent.innerHTML = trail.map((item) => `<button type="button" class="gm-step${item.key === selected.key ? " is-current" : ""}" data-key="${esc(item.key)}"${item.key === selected.key ? ' aria-current="location"' : ""}>${esc(scopeLabel(item))}<span>${fmt(scopeCount(item))}</span></button>`).join("");
     }
     const choices = root.querySelector("[data-scope-choices]");
     if (choices) {
       const children = childrenFor(selected);
-      choices.innerHTML = children.length ? children.map((item) => `<button type="button" data-key="${esc(item.key)}" class="gm-choice">${esc(scopeLabel(item))}<span>${fmt(item.roster_count ?? coverage?.by_country?.[item.iso]?.roster ?? 0)}</span></button>`).join("") : `<span class="gm-hint">No narrower scopes are available here.</span>`;
+      choices.innerHTML = children.length ? children.map((item) => `<button type="button" data-key="${esc(item.key)}" class="gm-choice">${esc(scopeLabel(item))}<span>${fmt(scopeCount(item))}</span></button>`).join("") : `<span class="gm-hint">No narrower scopes are available here.</span>`;
     }
     const fit = (boxes) => {
       if (!boxes.length) return;
@@ -140,7 +151,7 @@ export function mountGroupsScopeMap(root, {world, scopes, explore, coverage, onS
       ${countries.map((country) => {
         const meta = metadata.get(country.iso_a2) || {};
         const countryScope = valid.find((item) => item.kind === "country" && item.iso === country.iso_a2);
-        const rosterCount = countryScope?.group_ids?.length ?? coverage?.by_country?.[country.iso_a2]?.roster;
+        const rosterCount = countryScope ? scopeCount(countryScope) : scopeCount({kind: "country", iso: country.iso_a2});
         const tier = rosterCount == null ? "unknown" : rosterCount === 0 ? "zero" : rosterCount < 5 ? "few" : rosterCount < 25 ? "some" : "many";
         return `<path class="gm-country gm-country--${tier}" data-iso="${esc(country.iso_a2)}" d="${country.d}" tabindex="0" role="button" aria-pressed="false" aria-label="${esc(meta.name || country.name)}: ${rosterCount == null ? "group count unavailable" : `${fmt(rosterCount)} groups in the roster`}. Select country scope" />`;
       }).join("")}

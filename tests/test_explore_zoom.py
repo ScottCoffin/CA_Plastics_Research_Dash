@@ -88,7 +88,7 @@ def test_boundary_layers_are_drawn_dashed_and_dotted_and_credited() -> None:
     assert re.search(r"\.gx \.map \.pg \{[^}]*stroke-dasharray: 0 3\.2", css)
     assert "Disputed boundary, as drawn by Natural Earth" in js
     assert "Boundaries: Natural Earth, including its disputed-area lines." in js
-    assert "assets/world/world.json" in js
+    assert "assets/world/world_simple.json" in js
 
 
 def test_wheel_is_gated_and_touch_scrolls_the_page() -> None:

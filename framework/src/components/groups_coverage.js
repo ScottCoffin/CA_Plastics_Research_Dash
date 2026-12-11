@@ -191,10 +191,16 @@ export function countryName(iso, world) {
 // One row per country on the list, largest first, with its anchor (null when the map cannot place it).
 export function countryRows(coverage, world) {
   const anchors = countryAnchors(world);
-  return Object.entries(coverage?.by_country || {})
+  const byCountry = {...(coverage?.by_country || {})};
+  for (const scope of coverage?.scopes || []) {
+    if (scope.kind === "country" && scope.iso) {
+      byCountry[scope.iso] = {...byCountry[scope.iso], roster_count: scope.roster_count, tagged_count: scope.tagged_count};
+    }
+  }
+  return Object.entries(byCountry)
     .map(([iso, row]) => {
-      const roster = Number(row?.roster) || 0;
-      const tagged = Number(row?.tagged) || 0;
+      const roster = Number(row?.roster_count ?? row?.roster) || 0;
+      const tagged = Number(row?.tagged_count ?? row?.tagged) || 0;
       const share = tagShare(tagged, roster);
       return {
         iso, name: countryName(iso, world), roster, tagged, share,

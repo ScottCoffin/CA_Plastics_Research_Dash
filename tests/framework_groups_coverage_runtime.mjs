@@ -142,6 +142,22 @@ check("country rows: every country is listed, with its anchor when one exists", 
   assert.ok(rows.every((r) => r.roster >= 0));
 });
 
+check("country rows and map tooltips accept the compact scopes index", () => {
+  const index = {
+    scopes: [
+      {key: "country:FR", kind: "country", iso: "FR", roster_count: 3, tagged_count: 1},
+      {key: "country:US", kind: "country", iso: "US", roster_count: 12, tagged_count: 4},
+    ],
+    by_country: {FR: {roster: 3}, US: {roster: 12}},
+  };
+  const rows = countryRows(index, world);
+  assert.deepEqual(rows.map(({iso, roster, tagged}) => [iso, roster, tagged]), [["US", 12, 4], ["FR", 3, 1]]);
+  const markup = coverageMarkup({coverage: index, groups: [], world});
+  assert.ok(markup.includes("3 groups on the list, 1 tagged"));
+  assert.ok(markup.includes("12 groups on the list, 4 tagged"));
+  assert.ok(markup.includes("<td>3</td><td>1</td>"));
+});
+
 check("California: only tagged groups with US-CA count; activities are counted once per group", () => {
   const sample = [
     {status: "reviewed", places: ["US-CA"], primary_activities: ["recycling", "recycling", "policy"]},

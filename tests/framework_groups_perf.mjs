@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {mountGroupsScopePanels} from "../framework/src/components/groups_scope_panels.js";
+import {mountGroupsScopeMap} from "../framework/src/components/groups_scope_map.js";
 import {controlsHtml, DEFAULT_STATE, resultsHtml} from "../framework/src/components/groups.js";
 
 const source = readFileSync(new URL("../framework/src/components/groups_scope_panels.js", import.meta.url), "utf8");
@@ -102,4 +103,74 @@ listeners.get("focusin")({target: sections[2]});
 await new Promise((resolve) => setTimeout(resolve, 0));
 assert.equal(precisionCalls, 1, "keyboard focus mounts the Composition section and fetches its data");
 update.dispose();
+
+// The live scope index is the source of map country counts. Mount the real map renderer with a
+// small index-shaped fixture so tiers and accessible labels cover zero and each nonzero band.
+const index = {
+  summary: {roster_total: 55},
+  scopes: [
+    {key: "world", kind: "world", label: "World", roster_count: 55},
+    {key: "continent:Test", kind: "continent", label: "Test", parent: "world", roster_count: 55},
+    ...[["AA", 0], ["BB", 3], ["CC", 12], ["DD", undefined]].map(([iso, roster_count]) => ({
+      key: `country:${iso}`, kind: "country", iso, label: `Country ${iso}`, parent: "continent:Test", roster_count,
+    })),
+    {key: "region:aa", kind: "region", label: "Region AA", parent: "country:AA", iso: "AA", roster_count: 0},
+  ],
+  by_country: {AA: {roster: 0}, BB: {roster: 3}, CC: {roster: 12}, DD: {roster: 40}},
+};
+const stubs = new Map();
+const stub = () => ({
+  classList: {toggle() {}, add() {}},
+  setAttribute() {}, addEventListener() {},
+  set innerHTML(value) { this.markup = value; },
+  get innerHTML() { return this.markup; },
+  getBBox() { return {x: 0, y: 0, width: 1, height: 1}; },
+});
+const svg = stub();
+svg.isConnected = true;
+svg.contains = () => true;
+const mapRoot = {
+  isConnected: true,
+  classList: {add() {}},
+  set innerHTML(value) { this.markup = value; },
+  setAttribute(name, value) { this.attributes ||= {}; this.attributes[name] = value; },
+  addEventListener() {},
+  querySelector(selector) {
+    if (selector === ".gm-map") return svg;
+    if (selector === '[data-iso="AA"]' || selector === '[data-iso="BB"]' || selector === '[data-iso="CC"]' || selector === '[data-iso="DD"]') return null;
+    if (!stubs.has(selector)) stubs.set(selector, stub());
+    return stubs.get(selector);
+  },
+  querySelectorAll() { return []; },
+};
+globalThis.document = {addEventListener() {}, removeEventListener() {}};
+globalThis.location = {hash: "#scope=world", pathname: "/groups", search: ""};
+globalThis.history = {pushState() {}};
+globalThis.addEventListener = () => {};
+globalThis.CSS = {escape: (value) => value};
+const mountedMap = mountGroupsScopeMap(mapRoot, {
+  world: {w: 100, h: 50, countries: ["AA", "BB", "CC", "DD", "EE"].map((iso) => ({iso_a2: iso, name: `Map ${iso}`, d: "M0,0L1,0L1,1Z"}))},
+  scopes: index,
+  explore: {countries: ["AA", "BB", "CC", "DD"].map((iso) => ({iso, name: `Country ${iso}`}))},
+});
+const renderedCountry = (iso) => mapRoot.markup.match(new RegExp(`<path class="gm-country ([^\"]+)" data-iso="${iso}"[^>]+aria-label="([^"]+)"`));
+assert.deepEqual(["AA", "BB", "CC", "DD"].map((iso) => renderedCountry(iso)?.[1]), [
+  "gm-country--zero", "gm-country--few", "gm-country--some", "gm-country--many",
+]);
+assert.deepEqual(["AA", "BB", "CC", "DD"].map((iso) => renderedCountry(iso)?.[2]), [
+  "Country AA: 0 groups in the roster. Select country scope",
+  "Country BB: 3 groups in the roster. Select country scope",
+  "Country CC: 12 groups in the roster. Select country scope",
+  "Country DD: 40 groups in the roster. Select country scope",
+]);
+assert.match(renderedCountry("EE")?.[1] || "", /gm-country--zero/);
+assert.match(renderedCountry("EE")?.[2] || "", /0 groups in the roster/);
+assert.match(stubs.get("[data-scope-ladder]").markup, /World<span>55<\/span>/);
+mountedMap.setScope("continent:Test");
+assert.match(stubs.get("[data-scope-choices]").markup, /Country AA<span>0<\/span>/);
+assert.match(stubs.get("[data-scope-choices]").markup, /Country DD<span>40<\/span>/);
+mountedMap.setScope("country:BB");
+assert.equal(mapRoot.attributes["aria-label"], "Community groups map. Scope: Country BB. 3 groups.");
+assert.match(stubs.get("[data-scope-ladder]").markup, /Country BB<span>3<\/span>/);
+mountedMap.dispose();
 console.log("groups performance lazy-mount and per-scope fetch checks passed");
