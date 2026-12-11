@@ -91,6 +91,28 @@ function topicChips(row, ctx) {
   }).join(" ");
 }
 
+function profileTopicRows(rows) {
+  const counts = new Map();
+  for (const row of rows || []) {
+    for (const tag of new Set([...(row.domain_tags || []), ...(row.facet_tags || []), ...(row.tags || [])])) {
+      if (typeof tag !== "string" || !tag) continue;
+      counts.set(tag, (counts.get(tag) || 0) + 1);
+    }
+  }
+  const api = topicApi();
+  return [...counts].map(([key, count]) => ({key, count, label: api ? api.label(key) : key}))
+    .sort((a, b) => b.count - a.count || (api ? api.order(a.key) - api.order(b.key) : a.label.localeCompare(b.label)) || a.label.localeCompare(b.label));
+}
+
+function profileTopicButton(key, label, count, pressed, workId = "") {
+  const api = topicApi();
+  const hasCount = Number.isFinite(Number(count));
+  const inner = api ? api.chip(key, hasCount ? count : undefined) : `${escapeHtml(label)}${hasCount ? ` <span class="topic-count">${count}</span>` : ""}`;
+  return `<button type="button" class="ev-tag ev-profile-topic" data-filter-key="topic" data-filter-label="${escapeHtml(key)}"`
+    + `${workId ? ` data-work-id="${escapeHtml(workId)}"` : ""} aria-pressed="${pressed ? "true" : "false"}"`
+    + ` aria-label="${escapeHtml(`Filter by topic ${label}${hasCount ? ` (${count} works)` : ""}`)}">${inner}</button>`;
+}
+
 // The work type (the study type of the work) as a tag button; blank when the work has no type.
 function typeTag(row, ctx) {
   if (!row.type) return "";
@@ -164,12 +186,16 @@ function rowHtml(row, isNew, metricsColumn, ctx, pendingDetail = false, profileM
   const title = pendingDetail ? "Loading…" : row.title || "Untitled work";
   if (profileMode || row.profile_row) {
     const authors = profileAuthorLine(row, authorHrefFor);
+    const tags = [...new Set([...(row.domain_tags || []), ...(row.facet_tags || []), ...(row.tags || [])])];
+    const api = topicApi();
+    const topicTags = (api ? api.sortTags(tags) : tags).map((tag) => profileTopicButton(tag, api ? api.label(tag) : tag, undefined, ctx.isOn("topic", tag), row.work_id)).join(" ");
     const meta = [row.year || "Date not listed", row.journal ? `Source: ${row.journal}` : "", `${row.cited_by_count.toLocaleString("en-US")} citations`]
       .filter(Boolean).map(escapeHtml).join(" · ");
     return `<tr class="ev-profile-work"><td colspan="${metricsColumn ? 7 : 6}">`
       + `${row.doi ? `<a class="ev-profile-title" href="${escapeHtml(row.doi)}" rel="noopener">${escapeHtml(title)}</a>` : `<span class="ev-profile-title">${escapeHtml(title)}</span>`}`
       + `<div class="ev-profile-meta">${meta}</div>`
       + (authors ? `<div class="ev-profile-authors">${authors}</div>` : "")
+      + (topicTags ? `<div class="ev-profile-row-topics" aria-label="Work topics">${topicTags}</div>` : "")
       + (row.has_abstract ? abstractHtml(row, title) : `<p class="ev-no-abstract">No abstract available.</p>`)
       + `${linkLinks(row)}</td></tr>`;
   }
@@ -213,6 +239,7 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false, profileMode = fal
       + `<label class="ev-field"><span>To year</span><input type="number" min="0" step="1" inputmode="numeric" data-role="to"></label>`
       + `<label class="ev-field"><span>Sort works</span><select data-role="sort" autocomplete="off"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="citations">Citations</option><option value="title">Title</option></select></label>`
       + `<button type="button" class="ev-btn" data-role="clear">Clear all</button></div>` : "")
+    + (profileMode ? `<div class="ev-profile-topic-filters" data-role="topic-filters" role="group" aria-label="Filter works by topic"><span>Topics</span></div>` : "")
     + (profileMode ? "" : `<div class="ev-table-tools">`
     + `<label class="ev-field ev-field-search"><span>Search</span>`
     + `<input type="search" data-role="q" autocomplete="off" placeholder="Title, author or journal"></label>`
@@ -286,7 +313,8 @@ export function mountWorksTable(
     rows: q("rows"),
     prev: q("prev"),
     next: q("next"),
-    range: q("range")
+    range: q("range"),
+    topicFilters: q("topic-filters")
   };
   const state = {
     loaded: false,
@@ -327,7 +355,7 @@ export function mountWorksTable(
     const rows = detail && !allDetailsLoaded ? baseRows() : baseRows().map(mergedRow);
     return sortRows(filterRows(rows, filters(), today), state.sortKey, state.sortDir);
   };
-  const ctx = {authorIds: state.authorIds, isOn: (key, label) => isFilterOn(key, label) === true};
+  const ctx = {authorIds: state.authorIds, isOn: (key, label) => profileMode && key === "topic" ? state.topic === label : isFilterOn(key, label) === true};
   let externalFilters = [];
 
   function syncProfileFilters() {
@@ -466,6 +494,18 @@ export function mountWorksTable(
       : "";
     el.status.textContent = state.note ? `${state.note} ${count}`.trim() : count;
     syncProfileFilters();
+    if (profileMode && el.topicFilters) {
+      const topicRows = profileTopicRows(state.rows);
+      el.topicFilters.replaceChildren();
+      const label = document.createElement("span");
+      label.textContent = "Topics";
+      el.topicFilters.append(label);
+      for (const topic of topicRows) {
+        const holder = document.createElement("span");
+        holder.innerHTML = profileTopicButton(topic.key, topic.label, topic.count, state.topic === topic.key);
+        el.topicFilters.append(holder.firstElementChild);
+      }
+    }
     el.prev.disabled = info.page <= 1;
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
@@ -504,6 +544,15 @@ export function mountWorksTable(
   function resetAndRender() {
     state.page = 1;
     render();
+  }
+
+  function setProfileTopic(key) {
+    const next = key === null || key === undefined || key === "" ? null : String(key);
+    if (next === state.topic) return;
+    state.note = next ? `Filtered by ${filterText("topic", next)}.` : "";
+    state.topic = next;
+    resetAndRender();
+    if (profileMode && onFilter) onFilter({key: "topic", label: state.topic});
   }
 
   // Title sort needs every title, so a detail-store table loads them first; applySort never re-enters.
@@ -626,7 +675,22 @@ export function mountWorksTable(
   // Tag and journal buttons in the rows, and the removable chips in the toolbar.
   el.rows.addEventListener("click", (event) => {
     const button = event.target.closest("button[data-filter-key]");
-    if (button) pressFilter(button.dataset.filterKey, button.dataset.filterLabel, button.dataset.workId);
+    if (!button) return;
+    if (profileMode && button.dataset.filterKey === "topic") {
+      pendingFocus = {key: "topic", label: button.dataset.filterLabel, workId: button.dataset.workId || ""};
+      setProfileTopic(button.dataset.filterLabel === state.topic ? null : button.dataset.filterLabel);
+      restoreFocus();
+      return;
+    }
+    pressFilter(button.dataset.filterKey, button.dataset.filterLabel, button.dataset.workId);
+  });
+  el.topicFilters?.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-filter-key='topic']");
+    if (button) {
+      pendingFocus = {key: "topic", label: button.dataset.filterLabel, workId: ""};
+      setProfileTopic(button.dataset.filterLabel === state.topic ? null : button.dataset.filterLabel);
+      restoreFocus();
+    }
   });
   el.active.addEventListener("click", (event) => {
     const button = event.target.closest("button[data-filter-key]");
@@ -684,11 +748,7 @@ export function mountWorksTable(
       } else setActiveFilters(list);
     },
     setTopic(key) {
-      const next = key === null || key === undefined || key === "" ? null : String(key);
-      if (next === state.topic) return;
-      state.topic = next;
-      resetAndRender();
-      if (profileMode && onFilter) onFilter({key: "topic", label: state.topic});
+      setProfileTopic(key);
     },
     update(workIds) {
       if (!state.announcing) state.note = "";

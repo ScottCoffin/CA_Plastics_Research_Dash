@@ -390,3 +390,4 @@
 | 2026-12-10 | FUNDING-PARITY done, AUTHOR-PROFILE-ONE L5, shadow full-mode fix | Funding app on every region (US awards, others acknowledged funders, R2 393 PUTs); one author profile live; shadow baseline re-dispatched as run 48663462153 after skipping the credentialed harness plan |
 | 2026-12-11 | REGION-CAREER batch 7, PERF-1 live check | netherlands/portugal/canada/malaysia/australia career years (5,345 credits, R2 5,568 PUTs, replay 0); /groups map fills live (68/46/21) |
 | 2026-12-11 | AUTHOR-PROFILE-ONE hydration | static /authors/<id>/ pages hydrate in place; /author redirects only to existing pages, else mounts in place; batch 7 live check ALL_OK |
+| 2026-12-11 | AUTHOR-PROFILE-ONE fallback + owner fixes, H90 | thin profiles on R2 (281,811), GX-3 citations by year, collapsible sections, co-author names, works topic filters; shadow full run 48718043902 dispatched |

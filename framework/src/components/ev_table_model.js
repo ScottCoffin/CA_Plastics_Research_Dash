@@ -140,11 +140,27 @@ export function profileRowsFromWorks(works) {
   const list = Array.isArray(works) ? works : works && Array.isArray(works.works) ? works.works : [];
   const rows = list.map((work) => {
     if (!work || typeof work !== "object") return null;
-    const bylines = Array.isArray(work.bylines) ? work.bylines : Array.isArray(work.authors) ? work.authors : [];
-    const authorObjects = bylines.filter((author) => author && typeof author === "object");
-    const authors = authorObjects.map((author) => textOf(author.name || author.display_name)).filter(Boolean);
-    const rawAuthors = Array.isArray(work.authors) && work.authors.every((author) => typeof author === "string")
-      ? work.authors : authors;
+    const bylines = Array.isArray(work.bylines) ? work.bylines
+      : Array.isArray(work.authorships) ? work.authorships
+        : Array.isArray(work.authors) ? work.authors : [];
+    const authorIds = Array.isArray(work.author_ids) ? work.author_ids : [];
+    const authorNames = Array.isArray(work.author_names) ? work.author_names : [];
+    const authors = bylines.map((author, index) => {
+      if (typeof author === "string") return author;
+      if (!author || typeof author !== "object") return "";
+      return textOf(author.name || author.display_name || author.author?.display_name || author.author?.name
+        || authorNames[index]);
+    }).filter(Boolean);
+    const rawAuthors = authors;
+    const linkedAuthors = rawAuthors.map((name, index) => {
+      const contributor = bylines[index];
+      const rawId = contributor && typeof contributor === "object"
+        ? contributor.author_id || contributor.id || contributor.author?.id
+        : authorIds[index];
+      const id = rawId && typeof rawId === "object" ? rawId.author_id || rawId.id : rawId;
+      const idName = rawId && typeof rawId === "object" ? rawId.name || rawId.display_name : "";
+      return {id: textOf(id), name: textOf(idName || name)};
+    }).filter((author) => author.id);
     const publicationDate = textOf(work.pub_date || work.publication_date || work.publication_date_string);
     const rawDoi = textOf(work.doi_url || work.doi);
     const doiUrl = /^10\.\d{4,9}\/\S+$/i.test(rawDoi) ? `https://doi.org/${rawDoi}` : rawDoi;
@@ -155,7 +171,7 @@ export function profileRowsFromWorks(works) {
       work_id: work.work_id || work.id,
       authors: rawAuthors,
       author_count: Number(work.author_count) || rawAuthors.length,
-      author_ids: authorObjects.map((author) => ({id: author.author_id || author.id, name: author.name || author.display_name})),
+      author_ids: linkedAuthors,
       year,
       pub_date: publicationDate,
       cited_by_count: work.cited_by_count ?? work.citations,

@@ -245,7 +245,11 @@ for (const scenario of ["gx3-hit", "fallback-hit", "both-miss", "gx3-error"]) {
   assert.equal(backLink.textContent, "← Back to norway authors");
   assert.equal(backLink.href, "https://plastiverse.live/norway/authors#author=A901");
   assert.deepEqual(options.filters, {topic: "marine", from: "2018", sort: "newest"});
-  assert.equal(options.authorHref("A902"), "https://plastiverse.live/authors/A902/?scope=norway");
+  assert.equal(options.authorHref("A902"), "https://plastiverse.live/author#author=A902&scope=norway");
+  assert.equal(authorWorksOptions([], {}, {}).authorHref("A903"), "https://plastiverse.live/author#author=A903");
+  globalThis.location = {href: "https://plastiverse.live/CA_Plastics_Research_Dash/authors/A901/?scope=norway"};
+  assert.equal(authorWorksOptions([], {scope: "norway"}, {}).authorHref("A904"), "https://plastiverse.live/CA_Plastics_Research_Dash/author#author=A904&scope=norway");
+  globalThis.location = priorLocation;
   // Direct helper injection verifies the region loader path and merge independently.
   const abstractCalls = [];
   const scopedOptions = authorWorksOptions([{work_id: "W1", abstract: "Existing"}, {work_id: "W2"}], {scope: "norway"}, {}, {

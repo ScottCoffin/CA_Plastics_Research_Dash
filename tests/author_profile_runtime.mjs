@@ -11,12 +11,12 @@ import {
   renderStats,
   renderTopics,
 } from "../site/assets/author_profile.js";
-import {loadGlobalAuthor, mountAuthorProfile as mountStaticAuthorProfile} from "../site/assets/author_page.js";
+import {authorWorksOptions, loadGlobalAuthor, mountAuthorProfile as mountStaticAuthorProfile} from "../site/assets/author_page.js";
 
 const works = [
   {work_id: "W1", year: 2020, domain_tags: ["microplastics", "water_quality"], facet_tags: ["microplastics"]},
   {work_id: "W2", year: 2021, domain_tags: ["microplastics"], facet_tags: ["ocean"]},
-  {work_id: "W3", year: 2023, domain_tags: ["water_quality", '<img src="x" onerror="alert(1)">'], authorships: [{author_id: "A9", name: '<svg onload="alert(1)">'}]},
+  {work_id: "W3", year: 2023, domain_tags: ["water_quality", '<img src="x" onerror="alert(1)">'], authorships: [{author_id: "A9", name: '<svg onload="alert(1)">'}, {author_id: "A11"}], author_ids: ["A10", "A11"], authors: ["Grace Hopper", "Katherine Johnson"]},
 ];
 const common = {
   author: {
@@ -64,11 +64,51 @@ for (const kind of ["gx3", "california", "region", "fallback"]) {
   assert.match(renderFunders(model), /<summary>4 funders[\s\S]*Funder C<\/summary>/);
   assert.match(renderFunders(model), /Funder D &lt;script&gt;alert\(1\)&lt;\/script&gt;/);
   assert.match(renderDatasets(model), /&lt;script&gt;dataset&lt;\/script&gt;/);
+  assert.match(renderDatasets(model), /<details class="author-profile__disclosure"><summary>Datasets \(1\)<\/summary>/);
+  assert.doesNotMatch(renderDatasets(normaliseProfile({kind: "region"}, {author: {}, works: []})), /<details/);
   assert.doesNotMatch(renderDatasets(model), /javascript:/);
   assert.match(renderCitationSeries(model), /<svg/);
   assert.match(renderCitationSeries(model), /aria-labelledby/);
   assert.match(renderCoauthors(model), /&lt;svg onload=&quot;alert\(1\)&quot;&gt;/);
+  assert.match(renderCoauthors(model), /<summary>Co-authors \(3\)<\/summary>/);
+  assert.match(renderCoauthors(model), /href="https:\/\/plastiverse\.live\/author#author=A9&amp;scope=california"/);
+  assert.match(renderCoauthors(model), /href="https:\/\/plastiverse\.live\/author#author=A10&amp;scope=california">Grace Hopper<\/a>/);
+  assert.match(renderCoauthors(model), /href="https:\/\/plastiverse\.live\/author#author=A11&amp;scope=california">Katherine Johnson<\/a>/);
   assert.doesNotMatch(renderCoauthors(model), /<svg onload/);
+  assert.doesNotMatch(renderCoauthors(normaliseProfile({kind: "region"}, {author: {}, works: []})), /<details/);
+}
+
+{
+  const priorDocument = globalThis.document;
+  globalThis.document = {baseURI: "https://plastiverse.live/CA_Plastics_Research_Dash/authors/A1/"};
+  const prefixed = normaliseProfile({kind: "region", scope: "canada"}, {author: {author_id: "A1"}, works: [
+    {work_id: "W1", authorships: [{author_id: "A2", name: "Scoped Coauthor"}]},
+  ]});
+  assert.match(renderCoauthors(prefixed), /href="https:\/\/plastiverse\.live\/CA_Plastics_Research_Dash\/author#author=A2&amp;scope=canada"/);
+  const unscoped = normaliseProfile({kind: "gx3"}, {author: {author_id: "A1"}, works: [
+    {work_id: "W1", authorships: [{author_id: "A3", name: "Global Coauthor"}]},
+  ]});
+  assert.match(renderCoauthors(unscoped), /href="https:\/\/plastiverse\.live\/CA_Plastics_Research_Dash\/author#author=A3"/);
+  globalThis.document = priorDocument;
+}
+
+{
+  const model = normaliseProfile({kind: "gx3"}, {author: {author_id: "A1"}, works: [
+    {work_id: "OBJECTS", author_ids: ["A2", "A3"], authors: [
+      {id: "A2", name: "Object Name"}, {author_id: "A3", display_name: "Display Name"},
+    ]},
+    {work_id: "DIRECT", authors: [{id: "A4", name: "Direct Contributor"}]},
+    {work_id: "CA-NAMES", author_ids: ["A5", "A6"], author_names: ["California Name", "Second Name"]},
+    {work_id: "NO-NAME", author_ids: ["A7"], authors: [{}]},
+  ]});
+  const names = Object.fromEntries(model.coauthors.map(({id, name}) => [id, name]));
+  assert.equal(names.A2, "Object Name");
+  assert.equal(names.A3, "Display Name");
+  assert.equal(names.A4, "Direct Contributor");
+  assert.equal(names.A5, "California Name");
+  assert.equal(names.A6, "Second Name");
+  assert.equal(names.A7, "A7", "missing names fall back to the ID without stringifying objects");
+  assert.doesNotMatch(JSON.stringify(model.coauthors), /\[object Object\]/);
 }
 
 const ordered = normaliseProfile({kind: "gx3"}, {author: {author_id: "A1"}, works});
@@ -136,6 +176,27 @@ assert.match(fakeRoot.innerHTML, /author-profile__works/);
 clickHandler();
 assert.equal(topicButton.pressed, "true");
 assert.equal(topicReceived, "microplastics");
+
+{
+  let hash = "#from=2010&topic=old-topic";
+  const pressed = [];
+  globalThis.location = {hash, pathname: "/authors/A1/", search: "?scope=norway"};
+  globalThis.history = {replaceState(_state, _title, value) { hash = value.slice(value.indexOf("#")); globalThis.location.hash = hash; }};
+  globalThis.document = {querySelectorAll: () => [{dataset: {topic: "air"}, setAttribute: (_key, value) => pressed.push(value)}]};
+  const filters = {from: "2010", topic: "old-topic"};
+  const options = authorWorksOptions([], {scope: "norway"}, filters);
+  options.onFilter({key: "topic", label: "air"});
+  assert.equal(new URLSearchParams(hash.slice(1)).get("topic"), "air");
+  assert.equal(new URLSearchParams(hash.slice(1)).get("from"), "2010");
+  assert.equal(options.isFilterOn("topic", "air"), true);
+  assert.deepEqual(pressed, ["true"]);
+  options.onFilter({key: "clear"});
+  assert.equal(new URLSearchParams(hash.slice(1)).has("topic"), false);
+  assert.equal(options.isFilterOn("topic", "air"), false);
+  delete globalThis.location;
+  delete globalThis.history;
+  delete globalThis.document;
+}
 
 console.log("author profile runtime checks passed");
 

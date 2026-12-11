@@ -109,6 +109,12 @@ function rootUrl() {
   return new URL(page.pathname.startsWith(prefix) ? prefix : "/", page);
 }
 
+function authorShellHref(authorId, scope = "") {
+  const url = new URL(`author#author=${encodeURIComponent(authorId)}`, rootUrl());
+  if (scope) url.hash += `&scope=${encodeURIComponent(scope)}`;
+  return url.href;
+}
+
 function regionUrl(scope, file, registryEntry) {
   const root = rootUrl();
   const folder = registryEntry.hostingTier === "pages"
@@ -189,12 +195,29 @@ function authorFollowHtml(id) {
 export function authorWorksOptions(works, model, filters = {}, {registry, fetchImpl = globalThis.fetch} = {}) {
   const scope = model?.scope || "";
   const abstractRows = works.filter((work) => work.abstract);
+  const syncTopic = (event) => {
+    if (event?.key !== "topic" && event?.key !== "clear") return;
+    const topic = event.key === "topic" ? String(event.label || "") : "";
+    if (topic) filters.topic = topic;
+    else delete filters.topic;
+    const params = new URLSearchParams(String(globalThis.location?.hash || "").replace(/^#/, ""));
+    if (topic) params.set("topic", topic);
+    else params.delete("topic");
+    if (globalThis.history?.replaceState && globalThis.location) {
+      globalThis.history.replaceState(null, "", `${globalThis.location.pathname || ""}${globalThis.location.search || ""}${params.size ? `#${params}` : ""}`);
+    }
+    globalThis.document?.querySelectorAll?.(".author-profile [data-topic]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(Boolean(topic) && button.dataset.topic === topic));
+    });
+  };
   return {
     hint: "Filter and sort this author's published works.", profileMode: true,
     initialRows: works,
     topic: filters.topic || null,
     filters,
-    authorHref: (authorId) => new URL(`authors/${encodeURIComponent(authorId)}/${scope ? `?scope=${encodeURIComponent(scope)}` : ""}`, rootUrl()).href,
+    onFilter: syncTopic,
+    isFilterOn: (key, label) => key === "topic" && filters.topic === label,
+    authorHref: (authorId) => authorShellHref(authorId, scope),
     abstractLoader: async () => {
       const abstracts = Object.fromEntries(abstractRows.map((work) => [work.work_id || work.id, work.abstract]));
       if (scope && works.some((work) => !work.abstract)) {
@@ -242,7 +265,7 @@ export async function mountAuthorProfile(root, {id, scope = "", load = loadAutho
       back.hidden = false;
     }
   };
-  const model = await mountProfile(root, {id, scope, load, mountWorks: async (container, works, authorModel) => {
+  const model = await mountProfile(root, {id, scope, load, authorHref: authorShellHref, mountWorks: async (container, works, authorModel) => {
     const options = authorWorksOptions(works, authorModel, routeFilters, {registry, fetchImpl});
     if (mountWorks) return mountWorks(container, works, authorModel, options);
     return loadWorksTable(container, works, authorModel);

@@ -145,16 +145,33 @@ function normaliseCitations(author) {
 function normaliseCoauthors(works, ownId) {
   const byId = new Map();
   for (const work of works) {
+    const authors = list(work.authors);
+    const ids = list(work.author_ids);
+    const names = list(work.author_names);
+    const contributor = (value, fallbackId = "", fallbackName = "") => {
+      if (value && typeof value === "object") return {
+        id: value.author_id || value.id || value.author?.id || fallbackId,
+        name: value.name || value.display_name || value.author?.display_name || value.author?.name || fallbackName,
+      };
+      return {id: fallbackId || value, name: fallbackName};
+    };
+    const authorsAsContributors = authors.map((author, index) => contributor(author, ids[index], names[index]));
     const contributors = [
       ...list(work.authorships).map((entry) => ({id: entry?.author_id || entry?.author?.id, name: entry?.name || entry?.author?.display_name || entry?.author?.name})),
       ...list(work.bylines).map((entry) => ({id: entry?.author_id || entry?.id, name: entry?.name || entry?.display_name})),
-      ...list(work.author_ids).map((id, index) => ({id, name: list(work.author_names)[index]})),
+      ...authorsAsContributors,
+      ...ids.map((id, index) => contributor(id, "", (typeof authors[index] === "string" ? authors[index] : "") || names[index])),
     ];
     const seen = new Set();
     for (const entry of contributors) {
       const id = text(entry.id).replace(/^https?:\/\/openalex\.org\//, "");
-      const name = text(entry.name);
-      if (!id || id === ownId || seen.has(id)) continue;
+      const name = typeof entry.name === "string" ? text(entry.name) : "";
+      if (!id || id === ownId) continue;
+      if (seen.has(id)) {
+        const existing = byId.get(id);
+        if (existing && !existing.name && name) existing.name = name;
+        continue;
+      }
       seen.add(id);
       const old = byId.get(id) || {id, name, works: 0};
       if (!old.name && name) old.name = name;
@@ -162,7 +179,8 @@ function normaliseCoauthors(works, ownId) {
       byId.set(id, old);
     }
   }
-  return [...byId.values()].sort((a, b) => b.works - a.works || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+  return [...byId.values()].map((item) => ({...item, name: item.name || item.id}))
+    .sort((a, b) => b.works - a.works || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
 }
 
 export function normaliseProfile(source, raw) {
@@ -294,12 +312,12 @@ export function renderFunders(model) {
 
 export function renderDatasets(model) {
   const datasets = list(model?.datasets);
-  const body = datasets.length ? `<ul class="author-profile__datasets">${datasets.map((item) => {
+  const body = datasets.length ? `<details class="author-profile__disclosure"><summary>Datasets (${formatCount(datasets.length)})</summary><ul class="author-profile__datasets">${datasets.map((item) => {
     const url = safeHttps(item.url);
     const title = escapeHtml(item.title || "Untitled dataset");
     const facts = [item.publisher, item.year].filter((value) => value !== null && value !== undefined && text(value)).map(escapeHtml);
     return `<li><h3>${url ? `<a href="${escapeHtml(url)}" rel="noreferrer">${title}</a>` : title}</h3>${facts.length ? `<p>${facts.join(" · ")}</p>` : ""}</li>`;
-  }).join("")}</ul>` : '<p class="author-profile__empty">No datasets are recorded in this snapshot.</p>';
+  }).join("")}</ul></details>` : '<p class="author-profile__empty">No datasets are recorded in this snapshot.</p>';
   return section("Datasets", body, "author-profile__datasets-section");
 }
 
@@ -329,13 +347,28 @@ export function renderCitationSeries(model) {
   return section("Citations by year", `<div class="author-profile__chart-wrap">${svg}</div><p class="author-profile__note">Annual citations recorded by OpenAlex. ${escapeHtml(summary)}</p>`, "author-profile__citations-section");
 }
 
-export function renderCoauthors(model) {
+function defaultAuthorHref(id, scope = "") {
+  const base = new URL(globalThis.document?.baseURI || globalThis.location?.href || "https://plastiverse.live/");
+  const prefix = "/CA_Plastics_Research_Dash/";
+  const root = new URL(base.pathname.startsWith(prefix) ? prefix : "/", base);
+  const url = new URL(`author#author=${encodeURIComponent(id)}`, root);
+  if (scope) url.hash += `&scope=${encodeURIComponent(scope)}`;
+  return url.href;
+}
+
+export function renderCoauthors(model, {authorHref} = {}) {
   const coauthors = list(model?.coauthors);
-  const body = coauthors.length ? `<ol class="author-profile__coauthors">${coauthors.map((item) => `<li><span>${escapeHtml(item.name || item.id)}</span><span>${countNoun(item.works, "shared work", "shared works")}</span></li>`).join("")}</ol>` : '<p class="author-profile__empty">No co-authors are recorded in this snapshot.</p>';
+  const scope = text(model?.scope);
+  const body = coauthors.length ? `<details class="author-profile__disclosure"><summary>Co-authors (${formatCount(coauthors.length)})</summary><ol class="author-profile__coauthors">${coauthors.map((item) => {
+    const id = text(item.id);
+    const href = /^A\d+$/.test(id) ? (authorHref || defaultAuthorHref)(id, scope) : "";
+    const name = escapeHtml(item.name || id);
+    return `<li><span>${href ? `<a href="${escapeHtml(href)}">${name}</a>` : name}</span><span>${countNoun(item.works, "shared work", "shared works")}</span></li>`;
+  }).join("")}</ol></details>` : '<p class="author-profile__empty">No co-authors are recorded in this snapshot.</p>';
   return section("Co-authors", body, "author-profile__coauthors-section");
 }
 
-export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks, onMounted} = {}) {
+export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks, onMounted, authorHref} = {}) {
   if (!root || typeof load !== "function") throw new TypeError("A root element and load function are required");
   root.innerHTML = '<p class="author-profile__state" role="status">Loading author profile…</p>';
   try {
@@ -349,7 +382,7 @@ export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks
     const source = result.source || {kind: result.kind || "fallback", scope: result.scope || scope, supplement: result.supplement};
     const raw = result.raw || result.record || result;
     const model = normaliseProfile(source, raw);
-    root.innerHTML = `<div class="author-profile">${renderHeader(model)}${renderStats(model)}${renderTopics(model)}${renderInstitutionTimeline(model)}${renderFunders(model)}${renderDatasets(model)}${renderCitationSeries(model)}${renderCoauthors(model)}<section class="author-profile__section author-profile__works-section" aria-labelledby="author-profile-works-title"><h2 id="author-profile-works-title">Works</h2><div class="author-profile__works"></div></section></div>`;
+    root.innerHTML = `<div class="author-profile">${renderHeader(model)}${renderStats(model)}${renderTopics(model)}${renderInstitutionTimeline(model)}${renderFunders(model)}${renderDatasets(model)}${renderCitationSeries(model)}${renderCoauthors(model, {authorHref})}<section class="author-profile__section author-profile__works-section" aria-labelledby="author-profile-works-title"><h2 id="author-profile-works-title">Works</h2><div class="author-profile__works"></div></section></div>`;
     const worksRoot = root.querySelector(".author-profile__works");
     const worksController = typeof mountWorks === "function" ? await mountWorks(worksRoot, model.works, model) : null;
     root.querySelectorAll("[data-topic]").forEach((button) => button.addEventListener("click", () => {
@@ -368,7 +401,7 @@ export async function mountAuthorProfile(root, {id, scope = "", load, mountWorks
     const detail = hasStatic ? "The static profile remains available below." : "Check your connection and try again.";
     root.innerHTML = `<div class="author-profile__state" role="alert"><${heading}>Author profile unavailable</${heading}><p>This profile could not be loaded. ${detail}</p><button type="button" data-author-retry>Retry loading</button></div>`;
     root.querySelector("[data-author-retry]")?.addEventListener("click", () => {
-      void mountAuthorProfile(root, {id, scope, load, mountWorks, onMounted});
+      void mountAuthorProfile(root, {id, scope, load, mountWorks, onMounted, authorHref});
     });
     return null;
   }

@@ -543,3 +543,6 @@ Non-pilot addresses are dropped with no row. Browser autofill can submit a diffe
 - The `.gx` header differs per page (a bordered Regions button on explore/groups/funding/updates, a plain
   link on the reference pages), so a width that fits on one page can overflow on another. Sweep every page
   with this header from 360 to 1440 px (`scratch/nav_local_check.py`) after any header change.
+
+## 2026-12-11: Link only to pages that exist
+The hydration brief told workers to link authors to `/authors/<id>/`, but static pages exist only for the 43,259 GX-5 authors, so co-author links 404ed live. When a URL family is partial, link to the route that always resolves (the `/author#author=` shell redirects when the static page exists) and check one linked ID without a page in the browser pass.
