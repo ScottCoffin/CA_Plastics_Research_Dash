@@ -154,7 +154,7 @@ function headerHtml(institution) {
     openAlex ? `<a class="atlas-pill" href="${escapeHtml(openAlex)}">OpenAlex record</a>` : "",
   ].join("");
   return `<p class="inst-back"><a href="${escapeHtml(appUrl("institutions"))}">← All institutions</a></p>`
-    + `<header class="atlas-page-head inst-page-head"><span class="motif" aria-hidden="true"></span>`
+    + `<header class="atlas-page-head inst-page-head">`
     + `<p class="atlas-page-head__eyebrow">${icon("building").outerHTML}Institution</p>`
     + `<h1>${escapeHtml(name)}</h1>`
     + `<p class="atlas-page-head__lead">Plastic-related works, lead authors, topics and publications for this institution.</p>`

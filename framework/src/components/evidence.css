@@ -51,7 +51,7 @@
 #evidence-root .ev-option-name { min-width: 0; overflow-wrap: anywhere; }
 #evidence-root .topic-dot {
   display: inline-block; flex: 0 0 0.55rem; width: 0.55rem; height: 0.55rem; margin-inline-end: 0.35rem;
-  border-radius: 50%; background: var(--topic-color, currentColor); vertical-align: middle;
+  border-radius: 0; background: var(--topic-color, currentColor); vertical-align: middle;
 }
 #evidence-root .topic-dot.hatch { border: 1px solid var(--pv-ink-2); }
 #evidence-root .topic-dot.auxiliary { outline: 1px dashed var(--pv-ink-2); outline-offset: 1px; }

@@ -140,8 +140,8 @@
     return [...counts.entries()].sort((a, b) => b[1] - a[1] || order(a[0]) - order(b[0]));
   }
   const CSS = `
-.topic-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .6rem;border-radius:999px;font-size:.82rem;line-height:1.3;font-weight:600;color:#1d2a33;background:color-mix(in srgb,var(--topic,#8a9499) 14%,#fff);border:1px solid color-mix(in srgb,var(--topic,#8a9499) 45%,#fff);white-space:nowrap}
-.topic-chip .topic-dot{width:.6rem;height:.6rem;border-radius:999px;background:var(--topic,#8a9499);flex:none}
+.topic-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .6rem;border-radius:0;font-size:.82rem;line-height:1.3;font-weight:600;color:#1d2a33;background:color-mix(in srgb,var(--topic,#8a9499) 14%,#fff);border:1px solid color-mix(in srgb,var(--topic,#8a9499) 45%,#fff);white-space:nowrap}
+.topic-chip .topic-dot{width:.6rem;height:.6rem;border-radius:0;background:var(--topic,#8a9499);flex:none}
 .topic-chip.matrix{background:#fff;border:1px dashed #8a9499;color:#3b4850;font-weight:500}
 .topic-chip .topic-count{font-weight:700;color:#4a5860}
 .topic-chips{display:flex;flex-wrap:wrap;gap:.35rem}

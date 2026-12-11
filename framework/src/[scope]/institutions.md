@@ -9,7 +9,6 @@ title: ATLAS-SCOPE-NAME-TOKEN institutions
 
 <div id="institutions-root">
 <header class="atlas-page-head institutions-page-head">
-<span class="motif" aria-hidden="true"></span>
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-building"></use></svg>Explore</p>
 <h1>ATLAS-SCOPE-NAME-TOKEN institutions</h1>
 <p class="atlas-page-head__lead">ATLAS-SCOPE-NAME-TOKEN institutions on works found by the Plastiverse Live search: work counts, topic mix and recent activity.</p>

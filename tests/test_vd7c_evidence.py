@@ -147,7 +147,7 @@ def test_topic_filter_rows_get_decorative_colored_pattern_dots() -> None:
     assert "#evidence-root .topic-dot.auxiliary" in css
     dot = re.search(r"#evidence-root \.topic-dot\s*\{([^}]*)\}", css, flags=re.DOTALL)
     assert dot is not None
-    assert "border-radius: 50%" in dot.group(1)
+    assert "border-radius: 0" in dot.group(1)
 
 
 def test_trends_heatmap_and_publications_keep_runtime_targets_in_chart_cards() -> None:

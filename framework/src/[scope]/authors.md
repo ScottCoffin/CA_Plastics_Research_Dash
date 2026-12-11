@@ -9,7 +9,6 @@ title: Authors
 
 <div id="experts-root">
 <header class="atlas-page-head experts-page-head">
-<div class="motif" aria-hidden="true"></div>
 <p class="atlas-page-head__eyebrow">${icon("person")} Explore</p>
 <h1>Authors</h1>
 <p class="atlas-page-head__lead">Explore ATLAS-SCOPE-NAME-TOKEN-linked researchers and plastics topics. Filter the index or share a focused view by URL.</p>

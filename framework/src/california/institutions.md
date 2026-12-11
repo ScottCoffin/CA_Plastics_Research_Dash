@@ -9,7 +9,6 @@ title: Institutions
 
 <div id="institutions-root">
 <header class="atlas-page-head institutions-page-head">
-<span class="motif" aria-hidden="true"></span>
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-building"></use></svg>Explore</p>
 <h1>Institutions</h1>
 <p class="atlas-page-head__lead">California institutions compared by plastic-related work: fractional credit, topic mix and rank ranges.</p>
