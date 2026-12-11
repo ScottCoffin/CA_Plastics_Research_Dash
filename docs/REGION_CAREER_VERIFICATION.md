@@ -126,3 +126,30 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
 - Live, after Pages run 48447004724 for 80d60eccf (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and
   390 px): all six regions show the expected early-career counts, with no "not loaded" panel, no errors and no
   horizontal overflow.
+
+## Batch 7 (2026-12-11)
+
+- Fetch: 5,345 credits for the Netherlands, Portugal, Canada, Malaysia and Australia, in one run with no errors
+  (exit 0). The cache now holds 25,843 authors.
+- `--backfill-series` is a no-op here: no row in `data/interim/region_author_metrics.json` keeps `counts_by_year`
+  (0 of 25,843). Region rising scores come from the local partition, so nothing on the site depends on it.
+  Follow-up: stop the flag from forcing refetches that are never stored.
+- Rebuild: `build_region_batch.py --jobs 3` in 197 s, exit 0. 25 timestamp-only files were reverted (compared
+  as parsed JSON without `generated_at`). The only tracked change is each region's `search_index.json`, whose
+  author links move to `author#author=<id>&scope=<slug>` (AUTHOR-PROFILE-ONE). All five regions are R2-only.
+- Verifier (`scratch/check_region_career_batch.py`), with a first year / profiles and the early-career count:
+
+  | Region | With a first year / profiles | Early-career |
+  |---|---|---|
+  | Netherlands | 1,003 / 1,003 | 348 |
+  | Portugal | 918 / 919 | 218 |
+  | Canada | 1,357 / 1,357 | 522 |
+  | Malaysia | 1,323 / 1,323 | 426 |
+  | Australia | 1,404 / 1,405 | 387 |
+
+  In total, 6,005 of 6,007 profiles have a first year and 1,901 are early-career.
+- R2: a plan of 5,568 PUTs was applied as 5,568 PUTs, and the replay plan shows 0.
+- Coverage: 196 of 208 regions are complete. Australia, Portugal, Pakistan and Bulgaria still carry 1-2 profiles
+  that OpenAlex gives no first year for. Twelve large countries remain: France 1,642 profiles due, Japan 1,787,
+  Brazil 1,801, the United Kingdom 1,856, Spain 2,121, South Korea 2,124, Germany 2,195, Indonesia 2,988,
+  Italy 3,772, India 4,459, the United States 5,793 and China 20,548.
