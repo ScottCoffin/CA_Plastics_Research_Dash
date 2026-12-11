@@ -84,6 +84,30 @@ def _assert_no_email(value: Any, author_id: str, path: str = "") -> None:
             _assert_no_email(item, author_id, f"{path}.{key}" if path else key)
 
 
+def _scrub_shard_text(value: Any) -> tuple[Any, int]:
+    """Remove literal email addresses from free-text values before the final shard guard."""
+    if isinstance(value, str):
+        matches = list(EMAIL_RE.finditer(value))
+        return EMAIL_RE.sub("[email removed]", value), len(matches)
+    if isinstance(value, list):
+        cleaned = []
+        count = 0
+        for item in value:
+            scrubbed, item_count = _scrub_shard_text(item)
+            cleaned.append(scrubbed)
+            count += item_count
+        return cleaned, count
+    if isinstance(value, dict):
+        cleaned = {}
+        count = 0
+        for key, item in value.items():
+            scrubbed, item_count = _scrub_shard_text(item)
+            cleaned[key] = scrubbed
+            count += item_count
+        return cleaned, count
+    return value, 0
+
+
 def _rows(path: Path, columns: Sequence[str]) -> Iterator[dict[str, Any]]:
     with pq.ParquetFile(path) as table:
         for batch in table.iter_batches(columns=list(columns)):
@@ -171,18 +195,31 @@ def build_author_shards(
     shard_count: int = DEFAULT_SHARD_COUNT,
     raw_dir: Path | None = None,
     enrichment_path: Path | None = None,
+    suppressions_path: Path | None = None,
+    fallback: bool = False,
     generated_at: str | None = None,
 ) -> dict[str, Any]:
-    """Write all author shards and the populated search shards, then their manifest."""
+    """Write GX-3 author/search shards or profile-only shards for thin fallback authors."""
     if not 1 <= shard_count <= DEFAULT_SHARD_COUNT:
         raise ValueError(f"shard count must be between 1 and {DEFAULT_SHARD_COUNT}")
+    suppressed_authors = (
+        load_suppressions(suppressions_path)[0] if suppressions_path else frozenset()
+    )
     records = {}
     for record in pq.read_table(records_path).to_pylist():
-        if record["works_count"] >= MIN_WORKS:
+        eligible = (
+            1 <= record["works_count"] < MIN_WORKS
+            if fallback
+            else record["works_count"] >= MIN_WORKS
+        )
+        if eligible and record["author_id"] not in suppressed_authors:
             aid = record["author_id"]
             if not aid or aid in records:
                 raise ValueError("missing or duplicate author ID in author records")
             records[aid] = record
+
+    if fallback and not records:
+        raise ValueError("fallback needs records built with --min-works 1")
 
     enrichment: dict[str, dict[str, Any]] = {}
     if enrichment_path is not None and enrichment_path.exists():
@@ -220,6 +257,7 @@ def build_author_shards(
     )
     by_shard = defaultdict(list)
     search = defaultdict(list)
+    scrubbed_email_count = 0
     for aid, record in sorted(records.items()):
         work_ids = sorted(works_by_author[aid])
         name = record["name"] or aid
@@ -247,8 +285,9 @@ def build_author_shards(
             work_ids=work_ids,
         )
         by_shard[author_shard_key(aid, shard_count)].append(author)
-        for prefix in search_prefixes(record["name"] or ""):
-            search[prefix].append([aid, name, len(work_ids), top_country])
+        if not fallback:
+            for prefix in search_prefixes(record["name"] or ""):
+                search[prefix].append([aid, name, len(work_ids), top_country])
 
     objects = {}
     for index in range(shard_count):
@@ -271,6 +310,8 @@ def build_author_shards(
                 "countries": record["countries"] or [],
                 "top_topics": record["top_topics"] or [],
             }
+            if fallback:
+                payload["author"]["thin"] = True
             extra = enrichment.get(aid, {})
             for enrichment_key in ("profile", "photo", "datasets", "funders"):
                 value = _scrub_enrichment(extra.get(enrichment_key))
@@ -295,16 +336,22 @@ def build_author_shards(
                 {key: value for key, value in work.items() if value is not None}
                 for work in payload["works"]
             ]
+            payload, scrubbed_count = _scrub_shard_text(payload)
+            payloads[aid] = payload
+            scrubbed_email_count += scrubbed_count
             _assert_no_email(payload, aid)
         data = encode({"schema": SHARD_SCHEMA, "authors": payloads})
         _atomic_write_bytes(out_dir / key, data)
         objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}
-    for prefix, entries in sorted(search.items()):
-        key = f"search/{prefix}.json"
-        entries.sort(key=lambda entry: (entry[1].casefold(), entry[0]))
-        data = encode({"entries": entries})
-        _atomic_write_bytes(out_dir / key, data)
-        objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}
+    if scrubbed_email_count:
+        print(f"scrubbed {scrubbed_email_count} email(s) from work text")
+    if not fallback:
+        for prefix, entries in sorted(search.items()):
+            key = f"search/{prefix}.json"
+            entries.sort(key=lambda entry: (entry[1].casefold(), entry[0]))
+            data = encode({"entries": entries})
+            _atomic_write_bytes(out_dir / key, data)
+            objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}
 
     manifest = {
         "schema": MANIFEST_SCHEMA,

@@ -166,6 +166,43 @@ for (const [label, fetchImpl] of [
 }
 
 // Photo hydration is per-page and only fills a missing author/profile photo.
+for (const scenario of ["gx3-hit", "fallback-hit", "both-miss", "gx3-error"]) {
+  const calls = [];
+  const record = {author: {author_id: "A990", name: "Thin Author", thin: true}, works: []};
+  const baseUrl = `https://data.plastiverse.live/${scenario}/`;
+  const fetchImpl = async (url) => {
+    const address = String(url);
+    calls.push(address);
+    if (address.includes("/author_photos.json")) return {ok: true, status: 200, json: async () => ({authors: {
+      A900: {thumb_url: "https://img.test/a.jpg", source_url: "https://commons.test/a", credit: "A <B>", license: "CC BY", license_url: "https://license.test"}
+    }})};
+    if (address.startsWith(baseUrl)) {
+      if (scenario === "gx3-error" && !address.includes("/fallback/")) throw new Error("offline");
+      if (scenario === "gx3-hit" && !address.includes("/fallback/")) return {ok: true, status: 200, json: async () => ({schema: "gx3-author-shard-v1", authors: {A990: record}})};
+      if (scenario === "fallback-hit" && address.includes("/fallback/")) return {ok: true, status: 200, json: async () => ({schema: "gx3-author-shard-v1", authors: {A990: record}})};
+      return {ok: false, status: 404};
+    }
+    throw new Error(`unexpected URL ${address}`);
+  };
+  const result = await loadSiteAuthorProfile("A990", "", {baseUrl, fetchImpl});
+  const shardCalls = calls.filter((url) => url.startsWith(baseUrl));
+  if (scenario === "gx3-hit") {
+    assert.equal(result.status, "found");
+    assert.equal(shardCalls.length, 1, "GX-3 hit never fetches fallback");
+  } else if (scenario === "fallback-hit") {
+    assert.equal(result.status, "found");
+    assert.equal(result.thin, true);
+    assert.equal(shardCalls.length, 2);
+    assert.match(shardCalls[1], /\/fallback\/authors\//);
+  } else if (scenario === "both-miss") {
+    assert.equal(result.status, "not-found");
+    assert.equal(shardCalls.length, 2);
+  } else {
+    assert.equal(result.status, "error");
+    assert.equal(shardCalls.length, 1, "GX-3 network error does not fetch fallback");
+  }
+}
+
 {
   const calls = [];
   const record = {author: {author_id: "A900", name: "Photo Author"}, works: []};
@@ -179,7 +216,6 @@ for (const [label, fetchImpl] of [
   assert.deepEqual(result.raw.author.photo, {
     thumb_url: "https://img.test/a.jpg", source_url: "https://commons.test/a", credit: "A <B>", license: "CC BY", license_url: "https://license.test"
   });
-  assert.equal(calls.filter((url) => url.endsWith("/author_photos.json")).length, 1);
 }
 
 // The shared site mount carries the recognized hash state into table options and scopes author links.

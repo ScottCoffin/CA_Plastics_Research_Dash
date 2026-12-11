@@ -12,10 +12,19 @@ def _partition(path):
     pq.write_table(
         pa.table(
             {
-                "work_id": ["W1", "W1", "W2", "W3", "W3", "W4"],
-                "author_id": ["A001", "A001", "A001", "A001", "A001", "A002"],
-                "author_name": ["Alex", "Alex", "Alex", "A. Example", "A. Example", "Solo"],
-                "institution_id": ["I1", "I2", "I1", "I3", "I4", "I5"],
+                "work_id": ["W1", "W1", "W2", "W3", "W3", "W4", "W1", "W2"],
+                "author_id": ["A001", "A001", "A001", "A001", "A001", "A002", "A003", "A003"],
+                "author_name": [
+                    "Alex",
+                    "Alex",
+                    "Alex",
+                    "A. Example",
+                    "A. Example",
+                    "Solo",
+                    "Duo",
+                    "Duo",
+                ],
+                "institution_id": ["I1", "I2", "I1", "I3", "I4", "I5", "I6", "I6"],
             }
         ),
         path / "authorships.parquet",
@@ -71,6 +80,24 @@ def test_builds_deterministic_author_fields_from_fixture(tmp_path):
         "metrics_fetched_at": "2026-11-28",
         "counts_by_year": [],
     }
+
+
+def test_min_works_one_includes_one_and_two_work_authors(tmp_path):
+    partition = _partition(tmp_path / "global")
+    metrics = tmp_path / "metrics.json"
+    author_metrics.write_cache(metrics, {}, "2026-11-28", schema=author_metrics.SCHEMA)
+
+    rows = builder.build_records(partition, metrics, min_works=1)
+
+    assert [(row["author_id"], row["works_count"]) for row in rows] == [
+        ("A001", 3),
+        ("A002", 1),
+        ("A003", 2),
+    ]
+    path = tmp_path / "author_records_thin.parquet"
+    pq.write_table(pa.Table.from_pylist(rows, schema=builder.SCHEMA), path)
+    assert builder.check_records(path, min_works=1) == []
+    assert builder.main(["--output", str(path), "--min-works", "1", "--check"]) == 0
 
 
 def test_check_accepts_valid_output_and_rejects_schema_count_and_year_issues(tmp_path):

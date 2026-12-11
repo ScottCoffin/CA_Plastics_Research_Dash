@@ -18,20 +18,6 @@ Last updated: 2026-12-10.
 
 ## Do now
 
-### H90. Fix two R2 secrets so the shadow trial can plan (GLOBAL-CLOUD-REFRESH, about 3 minutes)
-
-The shadow trial now builds every region in the cloud (run 48663462153 built for 75 minutes, all phases passed).
-It stopped before planning because the GitHub secret `R2_ACCOUNT_ID` or `R2_BUCKET` (added for H86) has a
-character that is not a lowercase letter, digit or hyphen, such as a capital letter, a space or a pasted URL.
-
-1. In your terminal in the repo, show the two values that already work for local publishing:
-   `grep -E '^R2_(ACCOUNT_ID|BUCKET)=' .env`
-2. Open GitHub > the repo > Settings > Secrets and variables > Actions.
-3. Click `R2_ACCOUNT_ID` > Update secret. Paste only the value after `=` (32 characters, no quotes, no
-   `https://`, no `.r2.cloudflarestorage.com`). Save.
-4. Do the same for `R2_BUCKET` (only the bucket name, all lowercase).
-5. Tell the agent "H90 done". The agent re-runs the shadow trial as a plan only (no writes) and reports the PUT count.
-
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
@@ -304,6 +290,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H90 (2026-12-11): owner re-set the GitHub secrets `R2_ACCOUNT_ID` and `R2_BUCKET` (updated 05:04-05:05 UTC); the lead re-dispatched the shadow trial as a plan only (run 48718043902).
 - H77 (2026-12-01): owner re-set `ALERTS_UPLOAD_SECRET` on GitHub and the Worker. Rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` shows it `ready`, feed `complete`. Nothing is emailed while updates are closed.
 - H76 (2026-12-01): owner created the EU D1 `plastiverse-alerts` (213c9816-470b-456d-a75d-429bba3ff3c7) and set `ALERTS_HASH_KEY` and `ALERTS_UPLOAD_SECRET` (Worker, via the dashboard after the CLI refused) plus the GitHub secret `ALERTS_UPLOAD_SECRET`; the lead bound the database (own migrations folder), applied the alerts migration and kept `/alerts/*` closed with `ALERTS_OPEN = "false"`.
 - H69 (2026-11-30): owner approved the revised Get updates design (prototype `.impeccable/sketches/alerts.html`, `docs/ALERTS_GLOBAL_DESIGN.md`) including the recommended defaults for section 10 items 8 (journal screen off by default, optional 1.0 citedness suggestion, unknown values kept) and 9 (abstracts up to 80 words / 1,200 bytes with Read more). ALERTS-GLOBAL build is eligible per section 9.

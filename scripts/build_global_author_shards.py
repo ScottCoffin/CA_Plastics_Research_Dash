@@ -1,4 +1,10 @@
-"""Build GX-3 global author profile and name-search shards offline."""
+"""Build GX-3 author profile and name-search shards offline.
+
+To build the separate 1-2-work R2 fallback, first run
+``build_global_author_records.py --min-works 1 --output <partition>/author_records_thin.parquet``
+then run this script with ``--fallback``. The fallback reads those thin records
+and writes profile shards only; it does not add authors to GX-3 name search.
+"""
 
 from __future__ import annotations
 
@@ -21,8 +27,21 @@ from atlas.publish.r2 import PublishError  # noqa: E402
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--partition", type=Path, default=ROOT / "data/processed/global")
-    parser.add_argument("--records", type=Path, help="default: PARTITION/author_records.parquet")
+    parser.add_argument(
+        "--records",
+        type=Path,
+        help="default: PARTITION/author_records.parquet (fallback: author_records_thin.parquet)",
+    )
     parser.add_argument("--output", type=Path, help="default: PARTITION/author_shards")
+    parser.add_argument(
+        "--fallback",
+        action="store_true",
+        help=(
+            "build 1-2 work profile shards only; first build records with "
+            "build_global_author_records.py --min-works 1 --output "
+            "PARTITION/author_records_thin.parquet"
+        ),
+    )
     parser.add_argument("--shard-count", type=int, default=DEFAULT_SHARD_COUNT)
     parser.add_argument("--raw-dir", type=Path, help="optional local OpenAlex raw cache")
     parser.add_argument(
@@ -38,8 +57,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--seo-output", type=Path, help="default: PARTITION/author_seo_shards")
     parser.add_argument("--suppressions", type=Path, default=ROOT / "curation/suppressions.csv")
     args = parser.parse_args(argv)
-    out_dir = args.output or args.partition / "author_shards"
-    records = args.records or args.partition / "author_records.parquet"
+    out_dir = args.output or args.partition / (
+        "author_fallback_shards" if args.fallback else "author_shards"
+    )
+    records = args.records or args.partition / (
+        "author_records_thin.parquet" if args.fallback else "author_records.parquet"
+    )
     try:
         if args.seo_only:
             seo_dir = args.seo_output or args.partition / "author_seo_shards"
@@ -60,6 +83,8 @@ def main(argv: list[str] | None = None) -> int:
             shard_count=args.shard_count,
             raw_dir=args.raw_dir,
             enrichment_path=args.enrichment,
+            suppressions_path=args.suppressions if args.fallback else None,
+            fallback=args.fallback,
             generated_at=args.generated_at,
         )
     except (OSError, ValueError, PublishError) as exc:

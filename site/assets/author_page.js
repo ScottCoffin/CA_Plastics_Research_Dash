@@ -64,11 +64,13 @@ export async function loadGlobalAuthor(authorId, options = {}) {
   try {
     const authors = await fetchAuthorShard(authorId, options);
     const record = authors?.[String(authorId)];
-    if (record?.author && Array.isArray(record.works)) return {status: "found", record};
-    const path = await authorShardPath(authorId, options.cryptoApi || globalThis.crypto);
-    const fallback = await getJson(new URL(`data/global/author_fallback/${path.replace(/^authors\//, "")}`, rootUrl()).href, options.fetchImpl);
-    const fallbackRecord = fallback?.authors?.[String(authorId)] || fallback?.record || fallback;
-    if (fallbackRecord?.author && Array.isArray(fallbackRecord.works)) return {status: "found", record: fallbackRecord, kind: "fallback"};
+    if (record?.author && Array.isArray(record.works)) return {status: "found", record, kind: "gx3"};
+    const fallbackAuthors = await fetchAuthorShard(authorId, {
+      ...options,
+      baseUrl: new URL("fallback/", options.baseUrl || GX3_BASE_URL).href
+    });
+    const fallbackRecord = fallbackAuthors?.[String(authorId)];
+    if (fallbackRecord?.author && Array.isArray(fallbackRecord.works)) return {status: "found", record: fallbackRecord, kind: "gx3", thin: true};
     return {status: "not-found"};
   } catch (error) {
     return {status: "error", error};
@@ -153,7 +155,7 @@ export async function loadAuthorProfile(id, scope = "", options = {}) {
       license: photo.license, license_url: photo.license_url
     };
   }
-  return {status: "found", source: {
+  return {status: "found", thin: Boolean(global.thin || global.record?.author?.thin), source: {
     kind: scoped ? scope === "california" ? "california" : "region" : global.kind || "gx3",
     scope: scoped ? scope : "",
     scopeName: scoped ? scopeEntry?.name || "" : "",

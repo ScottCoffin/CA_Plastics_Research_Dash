@@ -56,6 +56,13 @@ def _partition(path, *, reverse=False):
     authorships.append(
         {"work_id": "W1", "author_id": "A3", "author_name": "Solo", "author_position": 2}
     )
+    authorships.extend(
+        {"work_id": wid, "author_id": "A4", "author_name": "Pair", "author_position": 3}
+        for wid in ("W1", "W2")
+    )
+    authorships.append(
+        {"work_id": "W2", "author_id": "A5", "author_name": "Solo two", "author_position": 4}
+    )
     records = [
         {
             "author_id": aid,
@@ -78,6 +85,8 @@ def _partition(path, *, reverse=False):
             ("A1", "Émile Ångström", 3),
             ("A2", "李小龍", 3),
             ("A3", "Solo", 1),
+            ("A4", "Pair", 2),
+            ("A5", "Solo two", 1),
         )
     ]
     regions = [
@@ -170,7 +179,7 @@ def test_profiles_and_search_are_deterministic(tmp_path):
     assert profile["works"][0]["oa_url"] == "https://example.org/work"
     assert profile["works"][0]["author_institution_ids"] == ["I1", "I2"]
     assert profile["works"][0]["author_ids"] == ["A1", "A2"]
-    assert profile["works"][1]["author_count"] == 3
+    assert profile["works"][1]["author_count"] == 4
     assert "year" not in profile["works"][2]
     for work in profile["works"]:
         assert work.keys() <= AUTHOR_FILE_WORK_KEYS - {"abstract"}
@@ -261,6 +270,95 @@ def test_enrichment_sidecar_merges_optional_fields_and_omits_missing_sources(tmp
     assert author["datasets"][0]["doi"] == "10.1234/data"
     assert author["funders"] == ["Funder [email removed]"]
     assert "profile" not in _json(output / author_shard_key("A2", 8))["authors"]["A2"]["author"]
+
+
+def test_fallback_shards_include_only_unsuppressed_thin_authors_and_preserve_gx3(tmp_path):
+    partition = _partition(tmp_path / "fixture")
+    gx3 = partition / "author_shards"
+    build_author_shards(
+        partition, partition / "author_records.parquet", gx3, shard_count=8, generated_at="fixed"
+    )
+    before = {path.relative_to(gx3): path.read_bytes() for path in gx3.rglob("*") if path.is_file()}
+    suppressions = tmp_path / "suppressions.csv"
+    suppressions.write_text(
+        "kind,id,reason,requested_at,reviewed_by\nauthor,A3,fixture,2026-01-01,reviewer\n",
+        encoding="utf-8",
+    )
+    fallback = partition / "author_fallback_shards"
+    manifest = build_author_shards(
+        partition,
+        partition / "author_records.parquet",
+        fallback,
+        shard_count=8,
+        suppressions_path=suppressions,
+        fallback=True,
+        generated_at="fixed",
+    )
+    assert manifest["author_count"] == 2
+    assert all(key.startswith("authors/") for key in manifest["objects"])
+    assert not list(fallback.glob("search/*.json"))
+    record = _json(fallback / author_shard_key("A4", 8))["authors"]["A4"]
+    assert record["author"]["thin"] is True
+    assert len(record["works"]) == 2
+    single = _json(fallback / author_shard_key("A5", 8))["authors"]["A5"]
+    assert single["author"]["thin"] is True and len(single["works"]) == 1
+    assert (
+        not (fallback / author_shard_key("A3", 8)).exists()
+        or "A3" not in _json(fallback / author_shard_key("A3", 8))["authors"]
+    )
+    assert "A1" not in _json(fallback / author_shard_key("A1", 8))["authors"]
+    assert before == {
+        path.relative_to(gx3): path.read_bytes() for path in gx3.rglob("*") if path.is_file()
+    }
+    assert len(json.dumps(record, separators=(",", ":")).encode()) / 2 < 2000
+
+
+def test_fallback_requires_thin_author_records(tmp_path):
+    partition = _partition(tmp_path / "fixture")
+    records_path = partition / "author_records_3_plus.parquet"
+    records_table = pq.read_table(partition / "author_records.parquet")
+    pq.write_table(
+        pa.Table.from_pylist(
+            [row for row in records_table.to_pylist() if row["works_count"] >= 3],
+            schema=records_table.schema,
+        ),
+        records_path,
+    )
+    with pytest.raises(ValueError, match="fallback needs records built with --min-works 1"):
+        build_author_shards(
+            partition,
+            records_path,
+            partition / "author_fallback_shards",
+            shard_count=8,
+            fallback=True,
+            generated_at="fixed",
+        )
+
+
+@pytest.mark.parametrize("fallback,author_id", [(False, "A1"), (True, "A4")])
+def test_build_scrubs_emails_from_work_text_before_guard(tmp_path, capsys, fallback, author_id):
+    partition = _partition(tmp_path / "fixture")
+    works_path = partition / "works.parquet"
+    works = pq.read_table(works_path).to_pylist()
+    works[0]["title"] = "A study by jane@example.org"
+    pq.write_table(pa.Table.from_pylist(works, schema=WORKS_SCHEMA), works_path)
+
+    output = partition / ("author_fallback_shards" if fallback else "author_shards")
+    build_author_shards(
+        partition,
+        partition / "author_records.parquet",
+        output,
+        shard_count=8,
+        fallback=fallback,
+        generated_at="fixed",
+    )
+
+    payload = _json(output / author_shard_key(author_id, 8))["authors"][author_id]
+    work = next(work for work in payload["works"] if work["work_id"] == "W1")
+    assert work["title"] == "A study by [email removed]"
+    output_text = capsys.readouterr().out
+    assert output_text.count("scrubbed ") == 1
+    assert "email(s) from work text" in output_text
 
 
 def test_shard_email_guard_reports_id_and_path_without_value():

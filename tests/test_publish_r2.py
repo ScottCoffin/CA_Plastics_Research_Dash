@@ -263,6 +263,44 @@ def test_cli_dry_run_with_local_manifest_needs_no_credentials(tmp_path, monkeypa
         == 0
     )
     assert "Dry run: 2 PUTs (1 shards)" in capsys.readouterr().out
+
+
+def test_cli_accepts_fallback_author_layout_and_r2_prefix(tmp_path, monkeypatch, capsys):
+    folder = tmp_path / "author_fallback_shards"
+    _manifest(folder, {FIRST: b'{"schema":"gx3-author-shard-v1","authors":{}}'})
+    manifest_path = folder / MANIFEST
+    manifest = json.loads(manifest_path.read_bytes())
+    manifest["shard_count"] = 1
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    counter = tmp_path / "counter"
+    prefixes = []
+
+    class FakeClient:
+        target_id = "fallback-test"
+
+        def __init__(self, _credentials, prefix):
+            prefixes.append(prefix)
+
+        def get_manifest(self):
+            return None
+
+    monkeypatch.setattr(publish_r2, "load_credentials", lambda _path: object())
+    monkeypatch.setattr(publish_r2, "R2Client", FakeClient)
+    assert (
+        publish_r2.main(
+            [
+                "--shards",
+                str(folder),
+                "--prefix",
+                "gx3/fallback/",
+                "--counter",
+                str(counter),
+            ]
+        )
+        == 0
+    )
+    assert prefixes == ["gx3/fallback/"]
+    assert "Dry run:" in capsys.readouterr().out
     assert not counter.exists()
 
 
