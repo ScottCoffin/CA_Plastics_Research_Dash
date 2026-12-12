@@ -139,3 +139,7 @@ Reading the code and the private store before the first live release found three
 7. **One job builds and releases.** Build takes about 110 minutes and a 60,000 PUT release about 55 minutes with 32 workers, which fits the
    330 minute job. Splitting them would move 2 GB of candidate files through an artifact for no gain. Publication credentials are
    given only to the publication steps.
+8. **The first full release needs a manual write cap.** Run 49026551819 stopped at the plan, before any write: 97,128 PUTs, about half of them
+   backup copies, because the live pages are 17 days behind. The 60,000 cap stays the default for scheduled runs (amendment 3); the first release is
+   started by hand with `max_puts=110000`. The shared ledger held about 527,000 PUTs for December, so it stays under the 800,000 limit.
+   Backups and their verification now use 32 workers, as publication does, so that the larger run fits the 270 minute publication budget.

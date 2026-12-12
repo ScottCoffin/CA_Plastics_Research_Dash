@@ -72,6 +72,7 @@ GENERATED = frozenset(
 ISSUE = "Weekly country refresh needs attention"
 LIVE = "https://data.plastiverse.live/regions"
 PAGES = "https://plastiverse.live"
+WORKERS = "32"
 LIMIT = 9_500_000_000
 
 
@@ -363,6 +364,11 @@ def make_plan(only: list[str], max_puts: int, mode: str = "delta") -> dict:
         backup += len(row.get("changed_objects", [])) + int(bool(row.get("manifest_put")))
     multiplier = 2 if only else 1
     planned = multiplier * (published["totals"]["puts"] + backup) + 6
+    print(
+        f"Release plan: {len(regions)} R2 regions, {len(pages)} Pages regions, "
+        f"{len(aggregates)} aggregates; {published['totals']['puts']} publication PUTs "
+        f"({published['totals'].get('bytes', 0)} bytes), {backup} backup PUTs, {planned} in total"
+    )
     plan = {
         "release_id": release_id,
         "revision": revision_id,
@@ -769,6 +775,8 @@ def promote(plan: dict, drill: bool = False) -> dict:
         "--aggregate-root",
         str(REFRESH / "aggregate"),
         "--apply",
+        "--workers",
+        WORKERS,
     ]
     for slug in plan["regions"]:
         backup += ["--region", slug]
@@ -776,7 +784,14 @@ def promote(plan: dict, drill: bool = False) -> dict:
         backup += ["--aggregate", slug]
     if "backup" not in plan["completed"]:
         command(*backup)
-        command("scripts/region_release.py", "verify", "--release-id", plan["release_id"])
+        command(
+            "scripts/region_release.py",
+            "verify",
+            "--release-id",
+            plan["release_id"],
+            "--workers",
+            WORKERS,
+        )
         plan["completed"].append("backup")
         save_plan(plan)
         report(plan)
@@ -798,7 +813,7 @@ def promote(plan: dict, drill: bool = False) -> dict:
                 plan["needs_owner"] = False
                 save_plan(plan)
                 raise Stop("time_budget", "job reached 270-minute publish budget")
-            args = ["scripts/publish_region_r2.py", "--apply", "--workers", "32"]
+            args = ["scripts/publish_region_r2.py", "--apply", "--workers", WORKERS]
             if slug in plan["aggregates"]:
                 args += [
                     "--aggregate",
