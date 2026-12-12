@@ -2,8 +2,7 @@
 
 ## In progress
 
-Nothing is running. `git status` should
-show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
+Nothing is running. `git status` should show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
 
 ## Done this session
 
@@ -17,9 +16,9 @@ show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
 
 ## Next task
 
-1. GLOBAL-CLOUD-REFRESH slice 3 cases 4, 7, 8 and 9 (interrupted upload, rollback, quota stop, retention): run them in a
-   small disposable shadow namespace with a fixture, not with a full build. Cases 1-3 passed on 2026-12-12.
-2. After H93: upload a new private seed (`scripts/global_store_r2.py pack`, then `upload --apply`), then the slice 4 workers.
+1. After H93: upload a new private seed (`scripts/global_store_r2.py pack`, then `upload --apply`), run the shadow build
+   again, and require `scripts/check_region_regression.py` to exit 0. Then the hosted S3 cases 5 and 6.
+2. Slice 4 workers per `docs/GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`. S3 cases 1-4, 7 and 8 have passed.
 3. REGION-CAREER batch 9 after 00:00 UTC: united-kingdom (~1,860 credits), then spain (~2,120). Check the free budget
    first and leave about 4,000 credits for CI.
 4. After H92: update `CITATION.cff` and README to the global site and prepare the Zenodo release.

@@ -480,3 +480,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-12 | GP-SCALE-2 registry script reads global_counts.json | Codex Luna (atlas143) | Countries with works and no page are proposed | Accepted first pass |
 | 2026-12-12 | GLOBAL-CLOUD-REFRESH slice 4 contract | Codex Sol (atlas145) | Cutover, guards, watchdog, rollback | Accepted with four lead amendments (stale cloud caches measured, backup budget) |
 | 2026-12-12 | Region regression guard | Codex Luna (atlas146) | Works, authors and metric coverage against live | Accepted after three lead fixes (missing author files read as zero, new countries hid a corpus loss, a wrong baseline passed) |
+| 2026-12-12 | Shadow publisher live drill | Codex Luna (atlas149) | Cases 3, 4, 7, 8, 9 on a small fixture | Accepted after lead fixes (real `list_keys` signature, rollback read-back, cleanup after a crash); passed live |

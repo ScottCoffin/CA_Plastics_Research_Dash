@@ -9,12 +9,12 @@ evidence has been recorded. The cases do not authorize production cutover.
 | 1. Baseline establishment | A clean namespace uploads and verifies all required shadow objects and manifests; no live key or pointer changes. | Full PUT plan, ledger entry, shadow manifest inventory, and live-pointer before/after digests. | **passed** 2026-12-12 (run 48915285006, below) |
 | 2. Identical repeat | The same revision and input digest plan zero object, manifest, and release-index PUTs; shadow `HEAD` is unchanged and the ledger records an idempotent completion. | Structured plan and provider operation counts. | **passed** 2026-12-12 (replay in run 48949961158) |
 | 3. Changed candidate | One changed fixture object uploads with its manifest and release metadata; the prior release remains retained. | Per-key checksums and exact PUT counts. | **passed** 2026-12-12 (run 48949961158) |
-| 4. Interrupted upload | Retry resumes the same release without re-uploading verified bytes, and `HEAD` does not advance before verification. | Both run-attempt ledger entries and checksums. | not run |
+| 4. Interrupted upload | Retry resumes the same release without re-uploading verified bytes, and `HEAD` does not advance before verification. | Both run-attempt ledger entries and checksums. | **passed** 2026-12-12 (live drill) |
 | 5. Concurrent California run | California and shadow runs do not cancel each other or overwrite shared keys; a changed candidate path causes stale-base rejection. | Actions timelines, changed-file list, and live manifest digests. | partly run: region publishing and an ingest overlapped the baseline without conflict; stale-base refusal passed in a local rehearsal; hosted handoff open |
 | 6. Deploy failure | A failed Pages build or deploy leaves existing Pages and live R2 pointers unchanged and records a failed handoff. | Workflow summary, deployment URL/version, and pointer digests. | not run |
-| 7. Rollback | A disposable test pointer returns to the prior verified manifest set and retained objects remain readable. | Before/after pointer values and checksum probes. Do not use the production pointer. | not run |
-| 8. Quota stop | Each fixture plan above a guardrail stops before any public write and reports the reason. | Operation-class totals, projected storage, and Actions summary. | not run |
-| 9. Retention | A replaced release remains retained through day 30 and becomes eligible only after expiry and reference checks. | Ledger deadlines and deletion dry-run plan. | not run |
+| 7. Rollback | A disposable test pointer returns to the prior verified manifest set and retained objects remain readable. | Before/after pointer values and checksum probes. Do not use the production pointer. | **passed** 2026-12-12 (live drill) |
+| 8. Quota stop | Each fixture plan above a guardrail stops before any public write and reports the reason. | Operation-class totals, projected storage, and Actions summary. | **passed** 2026-12-12 (live drill) |
+| 9. Retention | A replaced release remains retained through day 30 and becomes eligible only after expiry and reference checks. | Ledger deadlines and deletion dry-run plan. | partly: the 30-day deadline is recorded; no retirement code exists, so nothing can be deleted early (slice 4) |
 | 10. Pages/Worker isolation | The trial release is absent from live Pages paths and Workers continue resolving live manifests. | Artifact manifest, live file hashes, and Worker configuration diff. | **partly passed** 2026-12-12: no reader or Worker code names the shadow prefix and live pointers are unchanged; the Pages candidate was not packaged |
 
 ## How to run the cases
@@ -153,6 +153,19 @@ The build took 101 minutes this time, against 79 minutes for the baseline. Plan 
   untracked files, so it could never have succeeded. It now unpacks to the runner's temporary folder. A rehearsal in a
   disposable clone prepared the bot branch, and refused a base that `main` had changed.
 
-Open for a later hosted run: the packaged candidate artifact, case 4 (interrupted upload), case 5 (hosted handoff), case 6
-(failed deploy), case 7 (rollback), case 8 (quota stop) and case 9 (retention). Do not open the pull request from this
+Open for a later hosted run: the packaged candidate artifact, case 5 (hosted handoff) and case 6 (failed deploy). Do not open the pull request from this
 release: it holds the stale author caches.
+
+## Live drill (2026-12-12)
+
+`scripts/drill_shadow_publisher.py --apply` runs the failure cases against the real bucket with two made-up scopes of six small
+files, in its own namespace. It used 40 PUTs, 148 GETs, 144 HEADs and 22 DELETEs, then removed its 22 keys and confirmed
+that none were left.
+
+| Case | Result |
+| --- | --- |
+| 4. Interrupted upload | Stopped after 5 objects: no `HEAD`, run marked failed, 5 verified keys kept. The second attempt uploaded the other 7 and set `HEAD` |
+| 3. Changed candidate | Two changed files, two objects uploaded |
+| 7. Rollback | `HEAD` returned to the first release, and all 12 of its objects read back with the right checksum. Publishing the second release again wrote no objects |
+| 8. Quota stop | The write cap, the read limit and the storage limit each stopped the run with no PUT |
+| 9. Retention | Deadline recorded as 30 days after the replacement. The publisher has no delete path |
