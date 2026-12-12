@@ -9,14 +9,22 @@ Owner rule (2026-11-11): any human review with more than 10 cases gets a Streaml
 review app (one case per screen, one-click decisions saved at once), not a
 spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit.
 
-All commands run from the repository folder in Git Bash:
-`cd ~/CA_Plastics_Research_Dash`
+All commands run from the repository folder in a terminal:
+`cd ~/Documents/atlas/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-10.
+Last updated: 2026-12-12.
 
 ---
 
 ## Do now
+
+### H91. Sign in to GitHub on the Ubuntu laptop (about 2 minutes; blocks every push and cloud run)
+
+1. Open a new terminal and run `gh auth login`. Choose GitHub.com, HTTPS, "Yes" to authenticate Git, "Login with a web browser".
+2. Enter the code it shows in the browser page and approve.
+3. Run `gh auth status`. It should say "Logged in to github.com" and list the `repo` and `workflow` scopes.
+   If `workflow` is missing, run `gh auth refresh -s workflow`.
+4. Tell the agent "H91 done". It pushes the waiting commits and starts the global refresh run.
 
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 

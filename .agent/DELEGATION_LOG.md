@@ -471,3 +471,6 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-11 | AUTHOR-PROFILE-ONE fallback shards | Codex Luna (atlas121) | 1-2-work author shards on R2 gx3/fallback/ + client fallback fetch | Accepted after 2 correction rounds (thin records file default + no search shards; email scrub) |
 | 2026-12-11 | AUTHOR-PROFILE-ONE owner fixes (UI) | Codex Luna (atlas122) | Collapsible datasets/co-authors, co-author names, works topic filters | Accepted after 2 correction rounds (static-page 404 links; object-shaped names and lost row links) |
 | 2026-12-11 | AUTHOR-PROFILE-ONE citations by year | Codex Luna (atlas123) | GX-3 shards write citations_by_year from cached counts_by_year | Accepted first pass |
+| 2026-12-11 | LINUX-PORT browser tools | Codex Luna (atlas130) | Edge-or-Chromium launcher for ux19, sigma bench and the DOM smoke | Accepted first pass; lead checked it with a real browser |
+| 2026-12-11 | INGEST-COMMIT diagnosis | Codex Luna (atlas132, read-only) | Why the ingest commit step exits 128 | Cause right (lead reproduced it); wrongly said hosting_sizes.json is tracked |
+| 2026-12-11 | CI-RED + INGEST-COMMIT fix | Codex Luna (atlas132) | jsdom test split; stage route outputs | Accepted after a lead fix (guard the missing hosting_sizes.json, test for missing pathspecs) |

@@ -392,3 +392,4 @@
 | 2026-12-11 | AUTHOR-PROFILE-ONE hydration | static /authors/<id>/ pages hydrate in place; /author redirects only to existing pages, else mounts in place; batch 7 live check ALL_OK |
 | 2026-12-11 | AUTHOR-PROFILE-ONE fallback + owner fixes, H90 | thin profiles on R2 (281,811), GX-3 citations by year, collapsible sections, co-author names, works topic filters; shadow full run 48718043902 dispatched |
 | 2026-12-11 | Handoff for machine transfer | shadow plan 134,525 PUTs recorded; HANDOFF/RESUME_PROMPT rewritten for a new laptop; nothing running |
+| 2026-12-12 | LINUX-PORT, INGEST-COMMIT, CI-RED | Ubuntu laptop set up (gate 4,898 passed; CI parity 4,851 passed); daily ingest commit step and CI jsdom failure fixed; push waits for H91 |

@@ -6,6 +6,10 @@ pipeline for California plastic-related expertise, monitoring data, and funding.
 The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05).
 
 ## How to run (commands)
+- Ubuntu machine (since 2026-12-11; replaces the Windows paths in CLAUDE.md and below): `~/.local/bin/py` is a shim for
+  `~/.venvs/atlas` (3.14), so `py -3.14 ...` commands work as written; `~/.venvs/atlas311` matches CI. uv, gh, make and ffmpeg
+  are in `~/.local/bin`. Codex worktrees live in `~/codexws/` (bash briefs, no PowerShell). `scratch/gate_linux.sh <clean
+  worktree>` runs the full gate on 3.14 and then CI parity (3.11, no `framework/node_modules`).
 - Install: `make setup` or `python -m pip install -e ".[dev]"`.
 - Test: `make test` or `python -m pytest` (local Windows invocation: Known pitfalls, first bullet).
 - Lint: `make lint` or run Ruff check and format-check directly.

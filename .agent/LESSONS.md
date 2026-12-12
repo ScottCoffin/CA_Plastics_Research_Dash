@@ -1,5 +1,25 @@
 # Lessons (newest first; append-only)
 
+## 2026-12-12 — Generated files outside the ingest `git add` list stop the daily data commit
+
+Since `build_region_routes.py` writes live author and institution counts into `framework/src/components/region_registry.js`, every
+daily ingest that found new authors left that tracked file unstaged, and `git pull --rebase` exited 128. Runs on 12-08, 12-10 and
+12-11 refreshed the data and then lost it. A test in `tests/test_notify_ntfy.py` now derives the script's outputs and requires each
+one to be staged. The first fix also named a file that does not exist (`hosting_sizes.json`), which makes `git add` exit 128 too:
+replay a workflow's shell step against a local bare remote before trusting it.
+
+## 2026-12-12 — Gates with `framework/node_modules` hide CI failures
+
+A runtime test imported jsdom from `framework/node_modules`. Every local gate copies that folder, CI does not have it, so CI was
+red from 627d3c145 while the gate was green. Run the suite once without `node_modules` (`scratch/gate_linux.sh` does), and check
+the CI run after each push.
+
+## 2026-12-12 — Copied Windows checkouts keep CRLF files
+
+The folder copy carried 377 tracked files with CRLF. `git status` showed them clean, but shell scripts with a CRLF shebang failed
+("required file not found"). Check with `git ls-files --eol | grep w/crlf`, strip the carriage returns, then `git add` the files to
+refresh the index (nothing is staged).
+
 ## 2026-12-11 — Payload splits need a visual parity check, not only row counts
 
 PERF-1 split `/groups` data into an index plus per-scope files. The lead compared roster rows, section text and axe against live, and shipped; the World choropleth then lost every country fill (the map read `group_ids`/`coverage`, which the index no longer carried), and every country's label said "group count unavailable". Two Luna rounds also needed lead catches (lost small-country markers, empty World roster). When a change moves data a view depends on, compare live vs candidate on the view's computed output: fill-class or computed-style histograms for maps, option counts for filters, row counts for tables, before accepting.
