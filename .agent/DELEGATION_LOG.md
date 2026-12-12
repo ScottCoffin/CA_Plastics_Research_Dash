@@ -485,3 +485,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-12 | Live region backup and restore | Codex Luna twice, then Sol (atlas152) | Undo for fixed-key releases | Luna stopped incomplete twice; Sol finished it and added the aggregate scopes |
 | 2026-12-12 | Author snapshots, RELEASED pointer, delta base | Codex Sol (atlas153) | Cloud builds use current authors and papers | Accepted; lead added the safe move of newer local caches |
 | 2026-12-12 | Daily author upkeep | Codex Luna, then Sol (atlas154) | Career years without the laptop | Luna stopped early; Sol's version selects the same authors as the files of all 212 regions |
+| 2026-12-12 | Weekly country release workflow | Codex Sol, two rounds (atlas155) | Backup, publish, verify, restore from Actions | Accepted after lead fixes (a drill marked all countries released; porcelain parsing; new-month ledger) |
+| 2026-12-12 | Untrack exports of R2-tier regions | Codex Sol (atlas156) | 2,744 files, 120 MB less tracked | Accepted, simplified by the lead; missed that `build_region_pages.py` reads `works_detail.json` (found by the live drill) |
+| 2026-12-12 | Raw paper store contract | Codex Sol (atlas157) | Measured growth, option table | Accepted with a simpler lead decision |
+| 2026-12-12 | Raw paper store in private R2 | Codex Sol (atlas158) | `raw_store.py`, ingest steps, tests | Accepted; lead removed the seed step and lets restore replace a saved older copy |

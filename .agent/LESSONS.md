@@ -581,3 +581,6 @@ Packaging failed on `--candidate-root .`, and the pull request step would have r
 
 ## 2026-12-12: Check which copy of an input a restore really reads
 Uploading a fresh seed did not help delta builds: each stored revision names the seed it was born with, and its children inherit that name. The stale author caches would have returned on the first weekly run. After changing a stored input, restore it through the exact command of the consumer and compare checksums.
+
+## 2026-12-12: Before untracking a file, run every check on a clean checkout with the private inputs present
+The clean-checkout gate passed after the region exports left Git, because `build_region_pages.py --check` skips its freshness test without the private data. The cloud build has that data, so 200 unchanged regions looked stale after 77 minutes. Copy the private inputs into a clean worktree and run the release checks there.
