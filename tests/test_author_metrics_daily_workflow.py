@@ -18,3 +18,10 @@ def test_daily_author_upkeep_workflow():
     assert "GLOBAL_R2_SECRET_ACCESS_KEY" not in steps["Fetch author metrics"].get("env", {})
     assert "OPENALEX_API_KEY" not in steps["Upload caches"].get("env", {})
     assert steps["Alert on failure"]["if"] == "failure()"
+    # New papers come before the restore, so that the same run completes the authors they bring.
+    names = list(steps)
+    papers = steps["Fetch weekly paper changes"]
+    assert names.index("Fetch weekly paper changes") < names.index(
+        "Restore private inputs and caches"
+    )
+    assert '"$(date -u +%u)" != 2' in papers["run"] and "--requested 2000" in papers["run"]

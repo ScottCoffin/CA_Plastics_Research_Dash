@@ -14,8 +14,8 @@ class RegionRegressionLimits:
     works_loss_minimum: int = 20
     authors_loss_share: float = 0.05
     authors_loss_minimum: int = 20
-    metric_coverage_drop: float = 0.02
-    metric_minimum_authors: int = 20
+    metric_loss_share: float = 0.02
+    metric_loss_minimum: int = 2
     corpus_loss_share: float = 0.01
 
 
@@ -98,13 +98,16 @@ def compare(
         if field not in before or field not in after:
             continue
         old_count, new_count = before[field], after[field]
-        old_share = old_count / old_authors if old_authors else 0
-        new_share = new_count / new_authors if new_authors else 0
+        # Counts, not shares: new authors join without career data until the daily author job
+        # reaches them, which lowers the share although nothing is lost. An author who left takes
+        # their values along; the author limit above judges that.
+        allowed = max(
+            limits.metric_loss_share * old_count,
+            limits.metric_loss_minimum,
+            old_authors - new_authors,
+        )
         if old_count > 0 and new_count == 0:
             add(field, old_count, new_count, "must remain positive")
-        elif (
-            old_authors >= limits.metric_minimum_authors
-            and old_share - new_share > limits.metric_coverage_drop + 1e-12
-        ):
-            add(field, old_count, new_count, f"coverage drop > {limits.metric_coverage_drop:.0%}")
+        elif old_count - new_count > allowed:
+            add(field, old_count, new_count, f"values lost > {limits.metric_loss_share:.0%}")
     return findings

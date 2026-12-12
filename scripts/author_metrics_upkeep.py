@@ -11,7 +11,7 @@ from pathlib import Path
 from atlas.ingest.author_metrics import read_cache
 
 
-def effective_cap(requested: str, weekday: int, remaining: Decimal | None) -> int:
+def effective_cap(requested: str, remaining: Decimal | None) -> int:
     """Reserve 4,000 shared daily credits for the later works ingest."""
     try:
         value = int(requested)
@@ -20,8 +20,8 @@ def effective_cap(requested: str, weekday: int, remaining: Decimal | None) -> in
     if not 0 <= value <= 6000 or str(value) != requested:
         raise ValueError("max_credits must be an integer from 0 to 6000")
     if remaining is None or not remaining.is_finite() or remaining < 0:
-        return 0
-    return max(0, min(value, 1500 if weekday == 2 else 6000, int(remaining - 4000)))
+        raise ValueError("the OpenAlex allowance is unknown")
+    return max(0, min(value, int(remaining - 4000)))
 
 
 def cache_floor(before: dict, after: dict) -> None:
@@ -61,17 +61,13 @@ def main() -> int:
     summary.add_argument("--file", type=Path, required=True)
     args = parser.parse_args()
     if args.command == "cap":
-        from datetime import UTC, datetime
-
         try:
-            allowed = effective_cap(
-                args.requested, datetime.now(UTC).weekday(), provider_remaining()
-            )
+            allowed = effective_cap(args.requested, provider_remaining())
         except ValueError as exc:
             parser.error(str(exc))
         args.output.write_text(str(allowed), encoding="utf-8")
         if allowed == 0:
-            print("::notice::Author upkeep skipped: no safe OpenAlex allowance is known.")
+            print("::notice::Fetch skipped: the daily ingest needs the remaining OpenAlex credits.")
     elif args.command == "check":
         cache_floor(read_cache(args.before), read_cache(args.after))
     else:

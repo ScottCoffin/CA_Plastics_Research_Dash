@@ -13,8 +13,9 @@ on:
         type: string
         default: ""
       fetch:
+        description: "Fetch new papers first (the Tuesday author job normally does this)"
         type: boolean
-        default: true
+        default: false
       mode:
         type: choice
         options: [delta, full]
@@ -87,7 +88,9 @@ jobs:
               stream.write(f'ONLY_REGIONS={" ".join(only)}\n')
           PY
       - name: Fetch weekly delta
-        if: (github.event_name == 'schedule' && vars.ENABLE_GLOBAL_RELEASE == 'true') || (github.event_name == 'workflow_dispatch' && inputs.fetch == true)
+        # Papers fetched here bring authors without career data, so the schedule leaves the fetch to
+        # author_metrics_daily.yml on Tuesday, which then fetches those authors as well.
+        if: github.event_name == 'workflow_dispatch' && inputs.fetch == true
         env:
           GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
           GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}

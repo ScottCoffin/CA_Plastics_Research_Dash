@@ -10,6 +10,11 @@ on:
         required: false
         default: "4000"
         type: string
+      fetch_papers:
+        description: "Fetch the weekly paper changes first (as on Tuesdays)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -36,6 +41,29 @@ jobs:
             requirements/lock.txt
       - name: Install dependencies
         run: python -m pip install -c requirements/lock.txt -e .
+      # Tuesday: the papers of the week, so that the authors they bring are complete for the
+      # Wednesday release.
+      - name: Fetch weekly paper changes
+        env:
+          FETCH_PAPERS: ${{ inputs.fetch_papers }}
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ "$FETCH_PAPERS" != true && "$(date -u +%u)" != 2 ]]; then
+            echo 'Not Tuesday; no paper fetch.'
+            exit 0
+          fi
+          python scripts/author_metrics_upkeep.py cap --requested 2000 --output "$RUNNER_TEMP/paper_cap.txt"
+          cap="$(cat "$RUNNER_TEMP/paper_cap.txt")"
+          if [[ "$cap" == 0 ]]; then
+            echo '::notice::Paper fetch skipped: no safe OpenAlex allowance.'
+          else
+            python scripts/global_delta_fetch.py --max-credits "$cap"
+          fi
       - name: Restore private inputs and caches
         env:
           GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}

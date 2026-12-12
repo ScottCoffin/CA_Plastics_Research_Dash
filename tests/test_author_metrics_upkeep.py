@@ -42,11 +42,14 @@ def test_partition_selection_matches_export_rule(tmp_path):
 def test_order_cap_summary_and_floor():
     mapping = {"large": {"A1", "A2", "A3"}, "small": {"A2"}}
     assert career_order(mapping, {}, "2026-12-12") == ["A2", "A1", "A3"]
-    assert effective_cap("4000", 2, Decimal(10000)) == 1500
-    assert effective_cap("6000", 1, Decimal(5500)) == 1500
-    assert effective_cap("4000", 1, None) == 0
+    assert effective_cap("4000", Decimal(10000)) == 4000
+    assert effective_cap("6000", Decimal(5500)) == 1500
+    assert effective_cap("4000", Decimal(3999)) == 0
+    # An unknown allowance must raise the alert; a silent zero would stop the upkeep for good.
+    with pytest.raises(ValueError, match="allowance is unknown"):
+        effective_cap("4000", None)
     with pytest.raises(ValueError, match="integer"):
-        effective_cap("6001", 1, Decimal(10000))
+        effective_cap("6001", Decimal(10000))
     after = {"A1": {"first_pub_year": 2000}, "A2": {"first_pub_year": 2001}}
     summary = cache_summary(mapping, {}, after, Decimal(2), "deferred", "2026-12-12")
     assert summary["credits_spent"] == 2

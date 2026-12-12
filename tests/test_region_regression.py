@@ -362,3 +362,11 @@ def test_require_baseline_finds_missing_selected_region(tmp_path, capsys):
         == 1
     )
     assert "x:missing_baseline" in capsys.readouterr().out
+
+
+def test_new_authors_without_career_data_are_not_a_loss() -> None:
+    before = {"works": 100, "authors": 47, "h_index": 46}
+    assert compare(before, {"works": 120, "authors": 55, "h_index": 46}) == []
+    assert compare(before, {"works": 99, "authors": 44, "h_index": 43}) == []
+    lost = compare(before, {"works": 120, "authors": 55, "h_index": 40})
+    assert [finding["field"] for finding in lost] == ["h_index"]
