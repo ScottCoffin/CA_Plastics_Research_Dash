@@ -106,3 +106,36 @@ Before any live step, inspect the **actual** private revision index and runner f
 8. **The owner approved this contract on 2026-12-12** (ADR-GCR-CUTOVER-2026-12-12). Direct commits to `main` are allowed only inside
    GitHub's limits. The release job commits nothing and opens an issue if any file exceeds 50 MB, if the commit adds more than
    25 MB packed, or if the repository would pass 900 MB (`gh api repos/<repo> --jq .size`, in KB).
+
+## Lead addendum: data sources of a live release (2026-12-12; overrides the text above where it differs)
+
+Reading the code and the private store before the first live release found three gaps.
+
+| Gap | Evidence | Consequence |
+| --- | --- | --- |
+| A revision is tied to its first seed | CURRENT (`r20261208T0855Z-852362dc`) has `seed_prefix: seed/2026-12-02`; every child revision inherits it, and `_restore_revision` restores that seed | A delta build keeps using the stale author caches, whatever `seed/LATEST` says |
+| Mode `full` restores only the seed | `global_dryrun.py` runs `restore --prefix latest` | A full build shows the 2026-11-25 corpus and ignores every weekly delta |
+| Affected regions are computed against the parent revision | `restore_parent` uses `PARENT` | After a failed release, the next run omits the changes of the failed one |
+
+### Decisions
+
+1. **Author caches have their own snapshot line.** Key layout: `caches/archives/<sha256>.tar.gz` (stored once, reused while unchanged),
+   `caches/<UTC stamp>-<id>/index.json` and the pointer `caches/LATEST`.
+   It holds the inventory entries of kind `metrics` and the `author-enrichment` cache. A restore with a revision takes raw pages, state
+   and models from the revision's seed, and these caches from `caches/LATEST`, or from `seed/LATEST` while no cache snapshot exists.
+   The floors are checked after the overlay. Only the changed archive is uploaded after an author batch: about 7 MB of metrics instead of the
+   561 MB seed. The newest 10 snapshots and the released one are kept; a prune step removes older ones.
+2. **`full` uses `--revision CURRENT`** when a revision exists, and the seed otherwise.
+3. **The private pointer `shadow/<query hash>/RELEASED`** holds a JSON record: revision ID, cache snapshot prefix, commit, run ID and time of the last
+   complete live release. A delta build compares with RELEASED. While the pointer is missing, the comparison base is the seed, which is
+   the corpus that the live pages show today. Changes are the union over the lineage from RELEASED (exclusive) to CURRENT (inclusive).
+4. **Author changes also select regions.** A region is affected when one of its authors gained a cache row or a career start year since the released
+   snapshot. Changes of citation counts alone do not select a region; they arrive with its next rebuild.
+5. **Author upkeep runs in the cloud** in a separate daily workflow. It restores the membership and the caches, fetches missing basic rows first and then missing
+   career years, stops at its credit cap, and uploads a new cache snapshot. It also finishes the REGION-CAREER batches
+   without the laptop. Author IDs come from the private partition, since the author files of R2-tier regions are not in Git.
+6. **A laptop rebuild must start with `global_store_r2.py restore --revision CURRENT`** after the first live release. Without it, a laptop
+   publication would put the older corpus back.
+7. **One job builds and releases.** Build takes about 110 minutes and a 60,000 PUT release about 55 minutes with 32 workers, which fits the
+   330 minute job. Splitting them would move 2 GB of candidate files through an artifact for no gain. Publication credentials are
+   given only to the publication steps.

@@ -44,13 +44,18 @@ def load_inventory(path: Path = DEFAULT_INVENTORY) -> list[dict[str, Any]]:
     for entry in entries:
         if (
             not isinstance(entry, dict)
-            or set(entry) != {"path", "kind", "required", "archive", "why"}
+            or not {"path", "kind", "required", "archive", "why"} <= set(entry)
+            or set(entry)
+            - {"path", "kind", "required", "archive", "why", "min_bytes", "min_records"}
             or entry["kind"] not in {"raw", "state", "cache", "metrics", "model"}
             or type(entry["required"]) is not bool
             or not isinstance(entry["archive"], str)
             or not isinstance(entry["why"], str)
         ):
             raise ValueError("Invalid global store inventory entry.")
+        for floor in ("min_bytes", "min_records"):
+            if floor in entry and (type(entry[floor]) is not int or entry[floor] < 0):
+                raise ValueError("Invalid global store inventory floor.")
         name = _safe_member(entry["path"])
         if name in seen or name == ".env" or name.startswith("data/private/"):
             raise ValueError("Inventory paths must be unique and must exclude private secrets.")
@@ -79,6 +84,29 @@ def _files_for(root: Path, entry: dict[str, Any]) -> list[Path]:
     if target.is_dir():
         return sorted((p for p in target.rglob("*") if p.is_file()), key=lambda p: p.as_posix())
     return []
+
+
+def _check_floors(root: Path, entry: dict[str, Any]) -> None:
+    path = _safe_member(entry["path"])
+    files = _files_for(root, entry)
+    if "min_bytes" in entry:
+        if entry["path"].endswith("global_enrichment"):
+            target = root / path / "authors.json"
+            found = target.stat().st_size if target.is_file() else 0
+        else:
+            found = sum(file.stat().st_size for file in files)
+        if found < entry["min_bytes"]:
+            raise ValueError(f"{path}: found {found} bytes; floor {entry['min_bytes']} bytes")
+    if "min_records" in entry:
+        target = root.joinpath(*path.split("/"))
+        try:
+            payload = json.loads(target.read_text(encoding="utf-8"))
+            authors = payload.get("authors", {}) if isinstance(payload, dict) else {}
+            found = len(authors) if isinstance(authors, dict) else 0
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            found = 0
+        if found < entry["min_records"]:
+            raise ValueError(f"{path}: found {found} authors; floor {entry['min_records']} authors")
 
 
 def inventory(root: Path, entries: list[dict[str, Any]], check: bool = False) -> tuple[int, int]:
@@ -133,6 +161,8 @@ def pack(
 ) -> dict[str, Any]:
     if max_archive_bytes < 1024:
         raise ValueError("Archive limit must be at least 1024 bytes.")
+    for entry in entries:
+        _check_floors(root, entry)
     missing = [
         entry["path"] for entry in entries if entry["required"] and not _files_for(root, entry)
     ]
@@ -375,6 +405,7 @@ def verify(dest: Path, index: dict[str, Any], entries: list[dict[str, Any]]) -> 
             for name in index["members"]
         ):
             raise ValueError(f"Required inventory path is absent from the index: {entry['path']}")
+        _check_floors(dest, entry)
     return count
 
 

@@ -39,6 +39,7 @@ PHASE_ORDER = (
     "works_graph",
     "graph_exports",
     "checks",
+    "region_regression",
     "parity",
     "publish_plan",
     "churn",
@@ -56,6 +57,7 @@ DEFAULT_PHASES = (
     "works_graph",
     "graph_exports",
     "checks",
+    "region_regression",
     "publish_plan",
 )
 TIME_RE = re.compile(r"Maximum resident set size \(kbytes\):\s*(\d+)")
@@ -106,6 +108,17 @@ def _registry_slugs() -> list[str]:
 
 def _default_region_jobs() -> int:
     return min(4, os.cpu_count() or 1)
+
+
+def _save_pages_baseline_command(py: str) -> tuple[str, ...]:
+    return (
+        py,
+        "scripts/check_region_regression.py",
+        "--after",
+        "site/data",
+        "--save-baseline",
+        "data/interim/global_refresh/region_baseline",
+    )
 
 
 def _batches(values: Sequence[str], size: int = 25) -> list[tuple[str, ...]]:
@@ -263,8 +276,15 @@ def build_phase_plan(
     plan = {
         "restore": Phase(
             "restore",
-            ((py, "scripts/global_store_r2.py", "restore", "--dest", ".", "--prefix", "latest"),),
-            (Path("data/raw"), Path("data/interim")),
+            (
+                (py, "scripts/global_store_r2.py", "restore", "--dest", ".", "--prefix", "latest"),
+                _save_pages_baseline_command(py),
+            ),
+            (
+                Path("data/raw"),
+                Path("data/interim"),
+                Path("data/interim/global_refresh/region_baseline"),
+            ),
         ),
         "partition": Phase(
             "partition",
@@ -289,6 +309,38 @@ def build_phase_plan(
             (Path("site/data/california"),),
         ),
         "regions": Phase("regions", region_batches, (Path("site/data"),)),
+        "region_regression": Phase(
+            "region_regression",
+            (
+                (
+                    py,
+                    "scripts/check_region_regression.py",
+                    "--before",
+                    "https://data.plastiverse.live/regions",
+                    "--after",
+                    "site/data",
+                    "--report-json",
+                    "data/interim/global_refresh/region_regression.json",
+                    "@affected-r2-args@",
+                ),
+                (
+                    py,
+                    "scripts/check_region_regression.py",
+                    "--before",
+                    "data/interim/global_refresh/region_baseline",
+                    "--after",
+                    "site/data",
+                    "--require-baseline",
+                    "--report-json",
+                    "data/interim/global_refresh/region_regression_pages.json",
+                    "@affected-pages-args@",
+                ),
+            ),
+            (
+                Path("data/interim/global_refresh/region_regression.json"),
+                Path("data/interim/global_refresh/region_regression_pages.json"),
+            ),
+        ),
         "scope_overviews": Phase(
             "scope_overviews",
             ((py, "scripts/build_scope_overviews.py", "--scope", "all", "--site"),),
@@ -390,8 +442,13 @@ def build_phase_plan(
                             "--revision",
                             "CURRENT",
                         ),
+                        _save_pages_baseline_command(py),
                     ),
-                    (Path("data/raw"), refresh),
+                    (
+                        Path("data/raw"),
+                        refresh,
+                        Path("data/interim/global_refresh/region_baseline"),
+                    ),
                 ),
                 "affected": Phase(
                     "affected",
@@ -517,6 +574,7 @@ def parse_phase_selection(
                 "works_graph",
                 "graph_exports",
                 "checks",
+                "region_regression",
                 "parity",
                 "publish_plan",
             ]
@@ -551,6 +609,7 @@ def parse_phase_selection(
             "works_graph",
             "graph_exports",
             "checks",
+            "region_regression",
             "parity",
             "publish_plan",
         )
@@ -760,6 +819,62 @@ def execute(
     for index, name in enumerate(selected, start=1):
         phase = plan[name]
         parity_skipped = False
+        if name == "region_regression":
+            from atlas.regions.atlas import atlas_regions
+
+            regions = atlas_regions(ROOT)
+            pages = [
+                r.slug for r in regions if r.hosting_tier == "pages" and r.slug != "california"
+            ]
+            slugs = [r.slug for r in regions if r.hosting_tier == "r2" and r.slug != "california"]
+            if mode in {"delta", "replay"}:
+                try:
+                    affected = json.loads(
+                        (ROOT / "data/interim/global_refresh/affected.json").read_text(
+                            encoding="utf-8"
+                        )
+                    )
+                    if (
+                        not isinstance(affected, dict)
+                        or not isinstance(affected.get("slugs"), list)
+                        or any(not isinstance(slug, str) for slug in affected["slugs"])
+                    ):
+                        raise ValueError(
+                            "affected.json must be an object with a list of string slugs"
+                        )
+                    changed = set(affected["slugs"])
+                    if affected.get("full_rebuild"):
+                        changed = {*slugs, *pages}
+                    slugs = [slug for slug in slugs if slug in changed]
+                    pages = [slug for slug in pages if slug in changed]
+                except (OSError, ValueError, TypeError) as exc:
+                    phase = Phase(
+                        phase.name,
+                        ((sys.executable, "-c", f"raise SystemExit({str(exc)!r})"),),
+                        phase.outputs,
+                    )
+                    slugs, pages = [], []
+            expanded = []
+            for command in phase.commands:
+                target_slugs = slugs if "@affected-r2-args@" in command else pages
+                if "@affected-r2-args@" not in command and "@affected-pages-args@" not in command:
+                    expanded.append(command)
+                    continue
+                marker = (
+                    "@affected-r2-args@"
+                    if "@affected-r2-args@" in command
+                    else "@affected-pages-args@"
+                )
+                command = tuple(part for part in command if part != marker)
+                if marker == "@affected-pages-args@" or marker == "@affected-r2-args@":
+                    command = (
+                        *command,
+                        *(arg for slug in target_slugs for arg in ("--region", slug)),
+                    )
+                if not target_slugs:
+                    continue
+                expanded.append(command)
+            phase = Phase(phase.name, tuple(expanded), phase.outputs)
         if name == "aggregate_views" and mode in {"delta", "replay"}:
             affected_path = ROOT / "data/interim/global_refresh/affected.json"
             try:

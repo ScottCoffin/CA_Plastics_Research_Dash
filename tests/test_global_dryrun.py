@@ -58,6 +58,7 @@ def test_full_default_selection_stays_unchanged_and_delta_builds_california() ->
         "works_graph",
         "graph_exports",
         "checks",
+        "region_regression",
         "publish_plan",
     ]
     with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
@@ -96,6 +97,7 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
         "works_graph",
         "graph_exports",
         "checks",
+        "region_regression",
         "parity",
         "publish_plan",
     ]
@@ -121,6 +123,133 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
     assert replay["restore"].commands == plan["restore"].commands
     assert "@affected-aggregate-scopes@" in plan["aggregate_views"].commands[0]
     assert "--require-evidence" in plan["aggregate_views"].commands[-1]
+
+
+def test_region_regression_order_and_skip_in_every_mode() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        for mode in ("full", "delta", "replay"):
+            selected = dryrun.parse_phase_selection(
+                None, None, mode=mode, before_membership_exists=True
+            )
+            assert selected.index("regions") < selected.index("region_regression")
+            assert selected.index("checks") < selected.index("region_regression")
+            skipped = dryrun.parse_phase_selection(
+                None, "region_regression", mode=mode, before_membership_exists=True
+            )
+            assert "region_regression" not in skipped
+        full = dryrun.build_phase_plan()
+        delta = dryrun.build_phase_plan(mode="delta", before_membership_exists=True)
+    assert "region_baseline" in " ".join(full["restore"].commands[-1])
+    assert "region_baseline" in " ".join(delta["restore"].commands[-1])
+
+
+def test_delta_region_regression_only_targets_rebuilt_regions(tmp_path: Path) -> None:
+    affected_path = tmp_path / "data/interim/global_refresh/affected.json"
+    affected_path.parent.mkdir(parents=True)
+    affected_path.write_text(json.dumps({"slugs": ["norway"]}), encoding="utf-8")
+    plan = {
+        "region_regression": dryrun.Phase(
+            "region_regression",
+            (
+                (
+                    "python",
+                    "check.py",
+                    "--before",
+                    "https://data.plastiverse.live/regions",
+                    "@affected-r2-args@",
+                ),
+                ("python", "check.py", "--before", "baseline", "@affected-pages-args@"),
+            ),
+            (),
+        )
+    }
+    seen: list[list[str]] = []
+
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        seen.append(command)
+        return subprocess.CompletedProcess(command, 0, "PASS\n", "")
+
+    class Region:
+        def __init__(self, slug: str, tier: str):
+            self.slug = slug
+            self.hosting_tier = tier
+
+    with (
+        patch.object(dryrun, "ROOT", tmp_path),
+        patch(
+            "atlas.regions.atlas.atlas_regions",
+            return_value=[Region("norway", "r2"), Region("france", "pages")],
+        ),
+    ):
+        report = dryrun.execute(
+            ["region_regression"],
+            report_path=tmp_path / "report.json",
+            log_dir=tmp_path / "logs",
+            runner=fake_runner,
+            phase_plan=plan,
+            mode="delta",
+        )
+    assert report["exit_code"] == 0
+    assert len(seen) == 1
+    assert seen[0][-2:] == ["--region", "norway"]
+
+
+@pytest.mark.parametrize("content", [None, "{", "[]", '{"slugs": [1]}', '{"slugs": null}'])
+def test_delta_region_regression_fails_closed_for_invalid_affected(tmp_path: Path, content) -> None:
+    affected_path = tmp_path / "data/interim/global_refresh/affected.json"
+    affected_path.parent.mkdir(parents=True)
+    if content is not None:
+        affected_path.write_text(content, encoding="utf-8")
+    plan = {
+        "region_regression": dryrun.Phase(
+            "region_regression", (("python", "unused", "@affected-r2-args@"),), ()
+        )
+    }
+
+    class Region:
+        slug = "norway"
+        hosting_tier = "r2"
+
+    with (
+        patch.object(dryrun, "ROOT", tmp_path),
+        patch("atlas.regions.atlas.atlas_regions", return_value=[Region()]),
+    ):
+        report = dryrun.execute(
+            ["region_regression"],
+            report_path=tmp_path / "report.json",
+            log_dir=tmp_path / "logs",
+            phase_plan=plan,
+            mode="delta",
+        )
+    assert report["exit_code"] != 0
+
+
+def test_delta_region_regression_empty_affected_is_valid_skip(tmp_path: Path) -> None:
+    affected_path = tmp_path / "data/interim/global_refresh/affected.json"
+    affected_path.parent.mkdir(parents=True)
+    affected_path.write_text('{"slugs": []}', encoding="utf-8")
+    plan = {
+        "region_regression": dryrun.Phase(
+            "region_regression", (("python", "unused", "@affected-r2-args@"),), ()
+        )
+    }
+
+    class Region:
+        slug = "norway"
+        hosting_tier = "r2"
+
+    with (
+        patch.object(dryrun, "ROOT", tmp_path),
+        patch("atlas.regions.atlas.atlas_regions", return_value=[Region()]),
+    ):
+        report = dryrun.execute(
+            ["region_regression"],
+            report_path=tmp_path / "report.json",
+            log_dir=tmp_path / "logs",
+            phase_plan=plan,
+            mode="delta",
+        )
+    assert report["exit_code"] == 0
 
 
 def test_aggregate_phase_in_every_mode_and_affected_continents() -> None:
@@ -406,3 +535,52 @@ def test_workflow_is_dispatch_only_and_read_only() -> None:
     assert "OPENALEX_API_KEY_ALT" not in raw
     assert "actions/checkout@v7" in raw
     assert "actions/upload-artifact@v4" in raw
+
+
+def test_full_rebuild_region_regression_covers_both_tiers(tmp_path: Path) -> None:
+    affected_path = tmp_path / "data/interim/global_refresh/affected.json"
+    affected_path.parent.mkdir(parents=True)
+    affected_path.write_text(json.dumps({"slugs": [], "full_rebuild": True}), encoding="utf-8")
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        phase = dryrun.build_phase_plan()["region_regression"]
+    seen: list[list[str]] = []
+
+    def fake_runner(command: list[str], **kwargs: object) -> subprocess.CompletedProcess[str]:
+        seen.append(command)
+        return subprocess.CompletedProcess(command, 0, "PASS\n", "")
+
+    class Region:
+        def __init__(self, slug: str, tier: str):
+            self.slug = slug
+            self.hosting_tier = tier
+
+    with (
+        patch.object(dryrun, "ROOT", tmp_path),
+        patch(
+            "atlas.regions.atlas.atlas_regions",
+            return_value=[Region("france", "r2"), Region("norway", "pages")],
+        ),
+    ):
+        dryrun.execute(
+            ["region_regression"],
+            report_path=tmp_path / "report.json",
+            log_dir=tmp_path / "logs",
+            runner=fake_runner,
+            phase_plan={"region_regression": phase},
+            mode="delta",
+        )
+    assert [command[-1] for command in seen] == ["france", "norway"]
+
+
+def test_save_baseline_never_replaces_a_data_directory(tmp_path: Path) -> None:
+    from scripts import check_region_regression as check
+
+    refresh = tmp_path / "data/interim/global_refresh"
+    keep = tmp_path / "data/interim/keep.txt"
+    refresh.mkdir(parents=True)
+    keep.write_text("x", encoding="utf-8")
+    with patch.object(check, "ROOT", tmp_path):
+        for target in (refresh, refresh.parent, tmp_path):
+            with pytest.raises(ValueError, match="refusing"):
+                check.save_baseline(target)
+    assert keep.is_file()

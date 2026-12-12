@@ -6,6 +6,7 @@ import io
 import json
 import tarfile
 from contextlib import contextmanager
+from pathlib import Path
 
 import pytest
 import yaml
@@ -110,6 +111,16 @@ def test_archive_tampering_is_detected(fixture_tree, tmp_path):
         store.restore(tmp_path / "dest", "seed/test", client, entries)
 
 
+def test_required_path_without_index_member_is_rejected(fixture_tree, tmp_path):
+    _, entries = fixture_tree
+    with pytest.raises(ValueError, match="Required inventory path is absent from the index"):
+        store.verify(
+            tmp_path,
+            {"schema": store.SCHEMA, "members": {}},
+            entries,
+        )
+
+
 def test_traversal_member_rejected(fixture_tree, tmp_path):
     _, entries = fixture_tree
     output = io.BytesIO()
@@ -162,6 +173,82 @@ def test_inventory_check_fails_for_missing_required_input(tmp_path, capsys):
         == 1
     )
     assert "required paths missing: 1" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    ("path", "floor_value"),
+    [
+        ("data/interim/region_author_metrics.json", 70000),
+        ("data/interim/global_author_metrics.json", 50000),
+    ],
+)
+def test_metric_author_floors_at_pack_and_verify(tmp_path, path, floor_value):
+    entry = {
+        "path": path,
+        "kind": "metrics",
+        "required": True,
+        "archive": "metrics",
+        "why": "test",
+        "min_records": floor_value,
+    }
+    root = tmp_path / "repo"
+    target = root / path
+    target.parent.mkdir(parents=True)
+    target.write_text(json.dumps({"authors": {str(i): {} for i in range(floor_value - 1)}}))
+    with pytest.raises(
+        ValueError, match=f"{path}.*found {floor_value - 1} authors.*floor {floor_value} authors"
+    ):
+        store.pack(root, tmp_path / "bad", [entry])
+    target.write_text(json.dumps({"authors": {str(i): {} for i in range(floor_value)}}))
+    index = store.pack(root, tmp_path / "good", [entry])
+    expected_member = index["members"][path]
+    dest = tmp_path / "dest"
+    (dest / Path(path).parent).mkdir(parents=True)
+    (dest / path).write_text(json.dumps({"authors": {str(i): {} for i in range(floor_value - 1)}}))
+    name = Path(path).as_posix()
+    raw = (dest / path).read_bytes()
+    index["members"][name] = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+    with pytest.raises(
+        ValueError, match=f"{path}.*found {floor_value - 1} authors.*floor {floor_value} authors"
+    ):
+        store.verify(dest, index, [entry])
+    (dest / path).write_text(target.read_text())
+    index["members"][name] = expected_member
+    assert store.verify(dest, index, [entry]) == 1
+
+
+def test_enrichment_byte_floor_at_pack_and_verify(tmp_path):
+    path = "data/interim/global_enrichment"
+    entry = {
+        "path": path,
+        "kind": "cache",
+        "required": True,
+        "archive": "enrichment",
+        "why": "test",
+        "min_bytes": 8,
+    }
+    root = tmp_path / "repo"
+    authors = root / path / "authors.json"
+    authors.parent.mkdir(parents=True)
+    authors.write_bytes(b"1234567")
+    with pytest.raises(ValueError, match="global_enrichment.*found 7 bytes.*floor 8 bytes"):
+        store.pack(root, tmp_path / "bad", [entry])
+    authors.write_bytes(b"12345678")
+    index = store.pack(root, tmp_path / "good", [entry])
+    expected_member = index["members"][f"{path}/authors.json"]
+    dest = tmp_path / "dest"
+    restored = dest / path / "authors.json"
+    restored.parent.mkdir(parents=True)
+    restored.write_bytes(b"1234567")
+    index["members"][f"{path}/authors.json"] = {
+        "bytes": 7,
+        "sha256": hashlib.sha256(b"1234567").hexdigest(),
+    }
+    with pytest.raises(ValueError, match="global_enrichment.*found 7 bytes.*floor 8 bytes"):
+        store.verify(dest, index, [entry])
+    restored.write_bytes(b"12345678")
+    index["members"][f"{path}/authors.json"] = expected_member
+    assert store.verify(dest, index, [entry]) == 1
 
 
 def test_upload_budget_is_locked_and_charges_each_put_attempt(fixture_tree, tmp_path, monkeypatch):

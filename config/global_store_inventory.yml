@@ -20,19 +20,22 @@ entries:
     why: The query estimate is required before the global fetch can page.
   - path: data/interim/region_author_metrics.json
     kind: metrics
-    required: false
+    required: true
     archive: author-metrics
-    why: Cached career metrics enrich non-California regional author exports.
+    min_records: 70000
+    why: Without this cache, non-California author career year, early-career flag, h-index, m-quotient and yearly citation series are null or empty.
   - path: data/interim/global_author_metrics.json
     kind: metrics
-    required: false
+    required: true
     archive: author-metrics
-    why: Cached OpenAlex career metrics enrich global author records.
+    min_records: 50000
+    why: Without this cache, global author h-index, citation counts and yearly citation counts are null or empty.
   - path: data/interim/global_enrichment
     kind: cache
-    required: false
+    required: true
     archive: author-enrichment
-    why: Cached author enrichment feeds build_global_author_shards.py (GX-3 author pages on R2).
+    min_bytes: 25000000
+    why: Without authors.json, GX-3 author shards lose cached author enrichment fields.
   - path: data/interim/ambassador_domains
     kind: cache
     required: true

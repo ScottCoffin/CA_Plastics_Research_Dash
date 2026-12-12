@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from atlas.build.region_regression import DEFAULT_LIMITS, compare, summarize_region
+from scripts import check_region_regression
 from scripts.check_region_regression import main
 
 
@@ -309,3 +310,55 @@ def test_full_check_without_any_baseline_cannot_pass(tmp_path):
     _write_region(tmp_path / "after", "x")
     args = ["--before", str(tmp_path / "before"), "--after", str(tmp_path / "after")]
     assert main([*args, "--registry", str(registry)]) == 2
+
+
+def test_save_baseline_cli_copies_pages_metadata_and_regression_is_detected(tmp_path, monkeypatch):
+    monkeypatch.setattr(check_region_regression, "ROOT", tmp_path)
+    registry = tmp_path / "regions/_registry.yml"
+    registry.parent.mkdir()
+    registry.write_text(
+        "schema_version: 1\nregions:\n  - {slug: x, name: X, tier: A, parent: null, "
+        "status: active, site_data_dir: site/data/x, predicate: {}}\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr("atlas.regions.hosting.hosting_tier", lambda slug, size: "pages")
+    after = tmp_path / "site/data"
+    _write_region(after, "x", works=1000)
+    baseline = tmp_path / "saved"
+    assert main(["--after", str(after), "--save-baseline", str(baseline)]) == 0
+    for name in ("index.json", "region.json"):
+        assert (baseline / "x" / name).read_bytes() == (after / "x" / name).read_bytes()
+    (after / "x/region.json").write_text(
+        json.dumps({"stats": {"works_total": 0}}), encoding="utf-8"
+    )
+    assert main(["--before", str(baseline), "--after", str(after), "--region", "x"]) == 1
+
+
+def test_save_baseline_refuses_to_replace_outside_interim(tmp_path, monkeypatch):
+    monkeypatch.setattr(check_region_regression, "ROOT", tmp_path)
+    registry = tmp_path / "regions/_registry.yml"
+    registry.parent.mkdir()
+    registry.write_text(
+        "schema_version: 1\nregions:\n  - {slug: x, name: X, tier: A, parent: null, "
+        "status: active, site_data_dir: site/data/x, predicate: {}}\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr("atlas.regions.hosting.hosting_tier", lambda slug, size: "pages")
+    destination = tmp_path / "existing"
+    destination.mkdir()
+    assert main(["--save-baseline", str(destination)]) == 2
+    assert destination.is_dir()
+
+
+def test_require_baseline_finds_missing_selected_region(tmp_path, capsys):
+    after = tmp_path / "after"
+    _write_region(after, "x")
+    before = tmp_path / "before"
+    before.mkdir()
+    assert (
+        main(
+            ["--before", str(before), "--after", str(after), "--region", "x", "--require-baseline"]
+        )
+        == 1
+    )
+    assert "x:missing_baseline" in capsys.readouterr().out

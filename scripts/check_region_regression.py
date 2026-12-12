@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 import urllib.error
 import urllib.request
@@ -70,16 +71,75 @@ def _registry_slugs(path: Path) -> list[str]:
     ]
 
 
+def save_baseline(destination: Path, *, after: Path = Path("site/data")) -> int:
+    """Copy the Pages-tier region metadata into a replaceable baseline directory."""
+    from atlas.regions.hosting import hosting_sizes, hosting_tier, measure_payload
+    from atlas.regions.registry import load_registry
+
+    destination = destination.resolve()
+    interim = (ROOT / "data/interim/global_refresh").resolve()
+    if destination.exists():
+        # Strictly beneath global_refresh: replacing it must never remove a data directory.
+        if interim not in destination.parents:
+            raise ValueError(f"refusing to replace a baseline outside {interim}: {destination}")
+        if destination.is_dir():
+            shutil.rmtree(destination)
+        else:
+            destination.unlink()
+    destination.mkdir(parents=True, exist_ok=True)
+    registry = load_registry(ROOT / "regions/_registry.yml")
+    sizes = hosting_sizes(ROOT)
+    regions = []
+    for region in registry.regions:
+        if (
+            region.site_data_dir is None
+            or region.status == "retired"
+            or region.slug == "california"
+        ):
+            continue
+        folder = ROOT / region.site_data_dir
+        size = sizes.get(region.slug)
+        if region.slug not in sizes:
+            size = measure_payload(folder)
+        if hosting_tier(region.slug, size or (0, 0)) == "pages":
+            regions.append(region)
+    missing = []
+    copied = 0
+    for region in regions:
+        source = after / region.slug
+        index = source / "index.json"
+        if not index.is_file():
+            missing.append(region.slug)
+            continue
+        target = destination / region.slug
+        target.mkdir(parents=True, exist_ok=True)
+        for name in ("index.json", "region.json"):
+            member = source / name
+            if member.is_file():
+                shutil.copy2(member, target / name)
+                copied += 1
+    print(f"Saved {len(regions) - len(missing)} Pages-tier region(s) ({copied} files).")
+    if missing:
+        print("Pages-tier region missing index.json: " + ", ".join(missing), file=sys.stderr)
+    return 1 if not regions or missing else 0
+
+
 def main(argv=None, *, opener=urllib.request.urlopen) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--before", required=True, help="baseline directory or HTTPS base URL")
-    parser.add_argument("--after", required=True, help="candidate site/data directory")
+    parser.add_argument("--before", help="baseline directory or HTTPS base URL")
+    parser.add_argument("--after", default="site/data", help="candidate site/data directory")
+    parser.add_argument("--save-baseline", metavar="DIR", help="save Pages region metadata to DIR")
+    parser.add_argument("--require-baseline", action="store_true")
     parser.add_argument("--region", action="append", dest="regions")
     parser.add_argument("--registry", default=str(ROOT / "regions/_registry.yml"))
     parser.add_argument("--allow", action="append", default=[], metavar="SLUG:FIELD")
     parser.add_argument("--report-json")
     args = parser.parse_args(argv)
     try:
+        if args.save_baseline:
+            return save_baseline(Path(args.save_baseline), after=Path(args.after))
+        if not args.before:
+            parser.error("--before is required unless --save-baseline is used")
         slugs = args.regions or _registry_slugs(Path(args.registry))
         before_url = args.before.startswith("https://")
         after_root = Path(args.after)
@@ -92,6 +152,16 @@ def main(argv=None, *, opener=urllib.request.urlopen) -> int:
                 if before_url
                 else _read_dir(Path(args.before), slug)
             )
+            if old is None and args.require_baseline:
+                findings.append(
+                    {
+                        "slug": slug,
+                        "field": "missing_baseline",
+                        "before": "missing",
+                        "after": "unknown",
+                        "limit": "baseline required",
+                    }
+                )
             new = _read_dir(after_root, slug)
             if new is None:
                 findings.append(
@@ -110,6 +180,12 @@ def main(argv=None, *, opener=urllib.request.urlopen) -> int:
                 findings.extend(
                     {**finding, "slug": slug} for finding in compare(old, new, DEFAULT_LIMITS)
                 )
+        new_regions = [slug for slug in candidate_summaries if slug not in baseline_summaries]
+        if not args.require_baseline:
+            print(
+                f"New regions without baseline: {len(new_regions)}"
+                + (f" ({', '.join(new_regions)})" if new_regions else "")
+            )
         if not args.regions and not baseline_summaries:
             raise ValueError(f"no baseline region found under {args.before}")
         old_total, new_total = (
@@ -140,7 +216,9 @@ def main(argv=None, *, opener=urllib.request.urlopen) -> int:
             f"baseline works {old_total}; candidate works {new_total}; {len(findings)} finding(s)."
         )
         if args.report_json:
-            Path(args.report_json).write_text(
+            report_path = Path(args.report_json)
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(
                 json.dumps(
                     {"findings": findings, "before_works": old_total, "after_works": new_total},
                     indent=2,
