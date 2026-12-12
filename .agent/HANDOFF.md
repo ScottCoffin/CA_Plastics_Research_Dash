@@ -16,8 +16,7 @@ Nothing is running. `git status` should show only the owner's `AGENTS.md`/`CLAUD
 
 ## Next task
 
-1. After H93: upload a new private seed (`scripts/global_store_r2.py pack`, then `upload --apply`), run the shadow build
-   again, and require `scripts/check_region_regression.py` to exit 0. Then the hosted S3 cases 5 and 6.
+1. The new private seed is uploaded (`seed/2026-12-12`). Run the shadow build again and require `scripts/check_region_regression.py` to exit 0. Then the hosted S3 cases 5 and 6.
 2. Slice 4 workers per `docs/GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`. S3 cases 1-4, 7 and 8 have passed.
 3. REGION-CAREER batch 9 after 00:00 UTC: united-kingdom (~1,860 credits), then spain (~2,120). Check the free budget
    first and leave about 4,000 credits for CI.
@@ -42,5 +41,4 @@ Nothing is running. `git status` should show only the owner's `AGENTS.md`/`CLAUD
 
 ## Needs owner input
 
-HUMAN_TASKS "Do now": **H93 (approve automatic country refresh)**, **H92 (read the launch kit)**, H89, H87, H39, H28, H42; H58
-optional. The next Worker deploy needs `wrangler login`; until then ambassadors cannot pick the four new countries.
+HUMAN_TASKS "Do now": H89, H87, H39, H28, H42; H58 optional. H92, H93 and H94 were answered on 2026-12-12.

@@ -18,13 +18,6 @@ Last updated: 2026-12-12.
 
 ## Do now
 
-### H94. Sign wrangler in on this laptop (2 minutes; lets the agent deploy the Worker)
-
-1. Run `cd ~ && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler login`. It must run from your home folder: in
-   the repo folder wrangler reads the token in `.env` and refuses.
-2. Click Allow in the browser.
-3. Tell the agent "H94 done". It deploys the Worker so ambassadors can pick the four new countries.
-
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
@@ -297,6 +290,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H94 (2026-12-12): owner signed wrangler in on the Ubuntu laptop; the lead deployed Worker e4064463 (rollback: 2ef20ad1). Ambassadors can pick Cook Islands, Solomon Islands, Tonga and Tuvalu.
 - H93 (2026-12-12): owner approved the automatic country refresh (ADR-GCR-CUTOVER-2026-12-12); weekly commits only within GitHub's repository limits.
 - H92 (2026-12-12): owner chose to wait with the public launch until country pages refresh automatically. The agent raises it again then.
 - H91 (2026-12-11): owner signed in to GitHub on the Ubuntu laptop (`repo` and `workflow` scopes); the waiting commits were pushed and the daily ingest, CI and the global refresh run started.
