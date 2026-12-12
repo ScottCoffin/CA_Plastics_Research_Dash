@@ -262,8 +262,12 @@ def test_page_builder_omits_added_by_day_without_detail_and_uses_empty_object(
     monkeypatch.setattr(script, "ROOT", tmp_path)
     region = SimpleNamespace(slug="synthetic", site_data_dir="site/data/synthetic")
     assert script._added_by_day(region) is None
+    page = tmp_path / "site" / "data" / "synthetic" / "region.json"
+    page.parent.mkdir(parents=True)
+    page.write_text(json.dumps({"added_by_day": {"2026-12-01": 2}}), encoding="utf-8")
+    # A region served from R2 keeps its published counts while its detail file is not in Git.
+    assert script._added_by_day(region) == {"2026-12-01": 2}
     detail_path = tmp_path / "site" / "data" / "synthetic" / "works_detail.json"
-    detail_path.parent.mkdir(parents=True)
     detail_path.write_text(json.dumps({"works": []}), encoding="utf-8")
     assert script._added_by_day(region) == {}
 

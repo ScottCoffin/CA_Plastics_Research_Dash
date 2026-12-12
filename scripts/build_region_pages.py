@@ -137,11 +137,18 @@ def _output_path(region: Region) -> Path:
 
 
 def _added_by_day(region: Region) -> dict[str, int] | None:
-    """Read this region's evidence detail when the region exporter has produced it."""
+    """Read this region's evidence detail when the region exporter has produced it.
+
+    A region served from R2 has no detail file in Git, so an unchanged one keeps the counts
+    of its published page.
+    """
     folder = ROOT / (region.site_data_dir or f"site/data/{region.slug}")
     detail_path = folder / "works_detail.json"
     if not detail_path.is_file():
-        return None
+        page = _output_path(region)
+        if not page.is_file():
+            return None
+        return json.loads(page.read_text(encoding="utf-8")).get("added_by_day")
     detail = json.loads(detail_path.read_text(encoding="utf-8"))
     return added_by_day_from_detail(detail)
 

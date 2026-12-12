@@ -173,6 +173,7 @@ jobs:
             global_release_report.json
             global_release_report.md
             dryrun_report.json
+            dryrun_logs/*.log
           if-no-files-found: ignore
       - name: Alert or close issue
         if: always()
