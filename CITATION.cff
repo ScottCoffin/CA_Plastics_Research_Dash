@@ -1,10 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "CA Plastics Research Atlas"
+title: "Plastiverse Live: global plastics research evidence map"
 abstract: >-
-  Static, client-side atlas of California-connected plastic-pollution research
-  built from public OpenAlex bibliographic metadata, with provisional screening
-  labels, public grant records, and rights-cleared monitoring observations.
+  Plastiverse Live, formerly called "CA Plastics Research Atlas", is a public
+  evidence map of plastics research worldwide. Country, continent and world
+  pages bring together researchers, institutions, works and an evidence map
+  using public OpenAlex bibliographic metadata. The site also presents public
+  funding records. Automated screening labels are provisional. California is
+  one regional scope with additional monitoring data views.
 type: software
 authors:
   - family-names: Coffin
@@ -13,6 +16,10 @@ keywords:
   - microplastics
   - plastic pollution
   - California
+  - global research
+  - countries
+  - continents
+  - worldwide
   - bibliometrics
   - OpenAlex
 url: "https://plastiverse.live/"

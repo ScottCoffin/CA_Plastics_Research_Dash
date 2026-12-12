@@ -156,11 +156,12 @@ def _readme(version: str, source_commit: str | None, release_name: str | None = 
         )
     return "\n".join(
         [
-            "CA Plastics Research Atlas, release snapshot " + version,
+            "Plastiverse Live: global plastics research evidence map, release snapshot " + version,
             "=" * 60,
             "",
             "Citation:",
-            f"  Coffin, S. ({year}). CA Plastics Research Atlas (snapshot {version}).",
+            f"  Coffin, S. ({year}). Plastiverse Live: global plastics research evidence map "
+            f"(snapshot {version}).",
             f"  Software and derived data. {SITE_URL} Source: {REPO_URL}",
             "  DOI: assigned by Zenodo on deposit; see the release page.",
             "",

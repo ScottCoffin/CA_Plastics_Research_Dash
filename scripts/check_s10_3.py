@@ -55,7 +55,7 @@ def check_zenodo(root: Path) -> list[str]:
             errors.append(f".zenodo.json missing {key}")
     if payload.get("upload_type") != "software":
         errors.append(".zenodo.json upload_type must be software")
-    if payload.get("title") != "CA Plastics Research Atlas":
+    if payload.get("title") != "Plastiverse Live: global plastics research evidence map":
         errors.append(".zenodo.json title mismatch")
     if payload.get("creators") != [{"name": "Coffin, Scott"}]:
         errors.append(".zenodo.json creators mismatch")
