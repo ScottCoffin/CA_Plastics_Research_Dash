@@ -29,6 +29,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from browser_launch import launch_chromium  # noqa: E402
 from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import TimeoutError as PlaywrightTimeout
 from playwright.sync_api import sync_playwright
@@ -244,10 +246,11 @@ def main(argv: list[str] | None = None) -> int:
     server, base_url = start_server()
     runs: list[dict[str, Any]] = []
     browser_version = None
+    browser_name = None
     started_utc = datetime.now(UTC).isoformat(timespec="seconds")
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(channel="msedge", headless=True)
+            browser, browser_name = launch_chromium(p, headless=True)
             browser_version = browser.version
             try:
                 for mode in modes:
@@ -276,7 +279,7 @@ def main(argv: list[str] | None = None) -> int:
         "started_utc": started_utc,
         "machine": machine_info(),
         "browser": {
-            "name": "Microsoft Edge (Playwright channel msedge)",
+            "name": browser_name,
             "version": browser_version,
         },
         "libraries": {

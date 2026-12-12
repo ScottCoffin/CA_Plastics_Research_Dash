@@ -42,6 +42,14 @@ def find_browser() -> str | None:
     for candidate in [env, *BROWSERS] if env else BROWSERS:
         if candidate and (Path(candidate).is_file() or shutil.which(candidate)):
             return candidate
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return None
+    with sync_playwright() as pw:
+        executable = Path(pw.chromium.executable_path)
+        if executable.is_file():
+            return str(executable)
     return None
 
 

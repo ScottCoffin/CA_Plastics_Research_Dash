@@ -23,8 +23,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from browser_launch import launch_chromium  # noqa: E402
 
 AXE = Path.home() / "tools" / "ux-audit" / "node_modules" / "axe-core" / "axe.min.js"
 AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]
@@ -275,7 +279,7 @@ def main(argv: list[str] | None = None) -> int:
     rows: list[dict] = []
     summaries: list[dict] = []
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(channel="msedge")
+        browser, _ = launch_chromium(pw)
         for route in args.routes if args.routes is not None else ROUTES:
             found, summary = audit_route(browser, base, route)
             rows += found
