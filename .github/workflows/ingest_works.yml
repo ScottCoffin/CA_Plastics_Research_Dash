@@ -61,6 +61,15 @@ jobs:
       - name: Install package
         run: python -m pip install -c requirements/lock.txt -e ".[dev]"
 
+      - name: Restore raw works
+        id: restore_raw
+        env:
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+        run: python scripts/raw_store.py restore
+
       - name: Refresh OpenAlex works
         id: refresh
         env:
@@ -199,6 +208,16 @@ jobs:
         if: steps.refresh.outputs.status == 'success'
         run: python scripts/check_ci_guards.py --require-raw --require-normalized
 
+      - name: Save raw works
+        id: save_raw
+        if: steps.refresh.outputs.status == 'success' && vars.ENABLE_DATA_COMMITS == 'true'
+        env:
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+        run: python scripts/raw_store.py save
+
       # S10.1 run history. Placed after label so counts reflect this run; always runs so failures are recorded.
       - name: Record run status
         if: always()
@@ -213,13 +232,14 @@ jobs:
           esac
           python scripts/record_run_status.py --workflow ingest_works --run-id "${{ github.run_id }}" --status "$status" --since "$JOB_STARTED_UTC"
 
-      # 2026-11-17 failure alert. A failed refresh on a scheduled or manual run opens, or comments
+      # 2026-11-17 failure alert. A failed restore, refresh or save opens, or comments
       # on, one "Daily ingest failing" issue. Deferred (budget/429) runs stay quiet. The diagnostic
       # is the redacted note from run_daily_works.py; no key is printed or written to the issue.
-      - name: Alert on failed refresh
+      - name: Alert on failed ingest
         if: >-
           always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
-          && steps.refresh.outputs.status != 'success' && steps.refresh.outputs.status != 'deferred'
+          && (steps.restore_raw.outcome == 'failure' || steps.save_raw.outcome == 'failure'
+          || (steps.refresh.outputs.status != 'success' && steps.refresh.outputs.status != 'deferred'))
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -230,7 +250,7 @@ jobs:
           today=$(date -u +%F)
           body="$RUNNER_TEMP/ingest_alert_body.md"
           {
-            echo "The daily OpenAlex works refresh failed on $today."
+            echo "The daily OpenAlex works ingest failed on $today."
             echo
             echo "Run: $RUN_URL"
             echo
@@ -251,8 +271,9 @@ jobs:
           fi
 
       # The next successful refresh comments "Recovered on <date>" and closes any open alert issue.
-      - name: Close the ingest alert after a successful refresh
+      - name: Close the ingest alert after a successful run
         if: success() && steps.refresh.outputs.status == 'success'
+          && steps.restore_raw.outcome == 'success' && steps.save_raw.outcome != 'failure'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -269,6 +290,7 @@ jobs:
         run: echo "ENABLE_DATA_COMMITS is not true; generated outputs remain local to this run."
 
       - name: Commit generated outputs
+        id: commit_outputs
         if: steps.refresh.outputs.status == 'success' && vars.ENABLE_DATA_COMMITS == 'true'
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
@@ -278,7 +300,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f \
-            data/interim/works_raw.parquet \
             data/interim/openalex_works_high_water_mark.json \
             data/processed/normalized/*.parquet \
             data/processed/work_labels.parquet \
@@ -307,6 +328,7 @@ jobs:
             site/data/global/explore.json site/data/global/evidence_cells.json \
             site/data/global/denominators.json \
             site/data/california/network_metrics.json
+          git add data/interim/works_raw.pointer.json
           # The denominator cache is optional on the first run (created by the fetch above).
           if [[ -f data/interim/denominator_series_cache.json ]]; then git add -f data/interim/denominator_series_cache.json; fi
           git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views site/data/global/regions.json framework/src/components/region_registry.js worker/src/regions.generated.ts
@@ -317,6 +339,7 @@ jobs:
           git commit -m "chore: refresh OpenAlex works data"
           git pull --rebase origin "$DEFAULT_BRANCH"
           git push origin "HEAD:$DEFAULT_BRANCH"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
           # A GITHUB_TOKEN push does not trigger other workflows; dispatch the deploy.
           gh workflow run build_deploy.yml --ref "$DEFAULT_BRANCH"
 
@@ -338,3 +361,13 @@ jobs:
             exit 0
           fi
           python scripts/notify_ntfy.py --previous "$before"
+
+      - name: Prune old raw works objects
+        if: steps.commit_outputs.outputs.pushed == 'true'
+        continue-on-error: true
+        env:
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+        run: python scripts/raw_store.py prune --apply

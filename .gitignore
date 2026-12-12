@@ -30,6 +30,7 @@ data/raw/*
 !data/raw/.gitkeep
 data/interim/*
 !data/interim/.gitkeep
+!data/interim/works_raw.pointer.json
 data/logs/*
 !data/logs/.gitkeep
 data/processed/normalized/

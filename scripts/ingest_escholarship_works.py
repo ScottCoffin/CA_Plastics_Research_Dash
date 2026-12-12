@@ -50,6 +50,7 @@ def main() -> None:
     )
     if not args.dry_run and kept:
         added, total = audit.merge_works(kept, run_id="escholarship-ingest", output=RAW)
+        print("Raw store changed: run python scripts/raw_store.py save, then commit the pointer.")
         print(f"merged {added} new works; raw rows {total}")
     for work in kept:
         print(" ", oa.compact_openalex_id(work.get("id")), str(work.get("title"))[:80])

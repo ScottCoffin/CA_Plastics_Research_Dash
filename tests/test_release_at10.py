@@ -153,6 +153,16 @@ def test_missing_inputs_become_null_with_reason(tmp_path: Path) -> None:
     assert card["exclusions"]["reason"]
 
 
+def test_raw_pointer_supplies_count_when_parquet_absent(tmp_path: Path) -> None:
+    root = _fixture_root(tmp_path, interim=False, analytics=False)
+    pointer = root / "data/interim/works_raw.pointer.json"
+    pointer.parent.mkdir(parents=True, exist_ok=True)
+    pointer.write_text(json.dumps({"rows": 42}), encoding="utf-8")
+    raw_records = release.methods_card(root, release_date=DATE)["flow"]["raw_records"]
+    assert raw_records["value"] == 42
+    assert raw_records["source"] == "data/interim/works_raw.pointer.json rows"
+
+
 def test_bundle_manifest_exclusions_are_used_when_analytics_absent(tmp_path: Path) -> None:
     root = _fixture_root(tmp_path, analytics=False)
     (root / "site/data/california/bundle/manifest.json").write_text(

@@ -114,6 +114,7 @@ def main() -> None:
         inst = set(oa.load_institution_ids())
         kept = [w for w in plastic if audit.keep_for_corpus(w, inst)]
         added, total_rows = audit.merge_works(kept, run_id=run_id, output=RAW_OUT)
+        print("Raw store changed: run python scripts/raw_store.py save, then commit the pointer.")
         result.update(
             {
                 "run_id": run_id,

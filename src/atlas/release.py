@@ -33,6 +33,7 @@ DOI_PATTERN = re.compile(r"^10\.\d{4,9}/\S+$")
 QUERY_CONFIG = Path("config/queries.yml")
 AUDIT_DOC = Path("docs/QUERY_AUDIT.md")
 RAW_WORKS = Path("data/interim/works_raw.parquet")
+RAW_POINTER = Path("data/interim/works_raw.pointer.json")
 NORMALIZED_WORKS = Path("data/processed/normalized/works.parquet")
 # Region payloads sit in the region data folder (region_data_rel); release.json stays at the root.
 INDEX_JSON = Path(region_data_rel() / "index.json")
@@ -190,6 +191,13 @@ def _audit_precision(root: Path, version: str) -> tuple[float | None, str, str |
 
 def _flow(root: Path) -> dict[str, dict[str, Any]]:
     raw, raw_reason = _rows(root, RAW_WORKS)
+    raw_source = RAW_WORKS.as_posix() + " rows"
+    if raw is None:
+        pointer = _json_file(root, RAW_POINTER)
+        if pointer is not None and type(pointer.get("rows")) is int and pointer["rows"] >= 0:
+            raw = pointer["rows"]
+            raw_reason = None
+            raw_source = RAW_POINTER.as_posix() + " rows"
     dedup, dedup_reason = _rows(root, NORMALIZED_WORKS)
     ca, ca_reason = _true_count(root, NORMALIZED_WORKS, "ca_any_author")
     works, works_reason = _index_works(root)
@@ -208,7 +216,7 @@ def _flow(root: Path) -> dict[str, dict[str, Any]]:
         "(run scripts/build_analytics.py)"
     )
     return {
-        "raw_records": _field(raw, RAW_WORKS.as_posix() + " rows", raw_reason),
+        "raw_records": _field(raw, raw_source, raw_reason),
         "after_near_duplicate_collapse": _field(
             dedup, NORMALIZED_WORKS.as_posix() + " rows", dedup_reason
         ),

@@ -74,6 +74,7 @@ def main() -> None:
             region=region,
         )
     print(result)
+    print("Raw store changed: run python scripts/raw_store.py save, then commit the pointer.")
 
 
 if __name__ == "__main__":

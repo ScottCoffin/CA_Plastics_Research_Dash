@@ -16,6 +16,7 @@ build:
 	$(PYTHON) -m compileall -q src
 
 qc:
+	$(PYTHON) scripts/raw_store.py restore
 	$(PYTHON) scripts/normalize_openalex.py
 
 reproduce:
