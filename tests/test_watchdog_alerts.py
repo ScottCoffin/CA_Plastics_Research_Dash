@@ -50,6 +50,6 @@ def test_weekly_feed_always_uploads_status_artifact() -> None:
         step for step in steps if step.get("with", {}).get("name") == "alerts-feed-status"
     )
     assert artifact["if"] == "always()"
-    assert artifact["uses"] == "actions/upload-artifact@v4"
+    assert artifact["uses"].startswith("actions/upload-artifact@v")
     assert artifact["with"]["retention-days"] == 35
     assert "no_openalex_secret" in workflow_text

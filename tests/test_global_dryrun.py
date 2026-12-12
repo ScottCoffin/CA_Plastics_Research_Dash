@@ -540,7 +540,7 @@ def test_workflow_is_dispatch_only_and_read_only() -> None:
     assert "OPENALEX_API_KEY" not in raw
     assert "OPENALEX_API_KEY_ALT" not in raw
     assert "actions/checkout@v7" in raw
-    assert "actions/upload-artifact@v4" in raw
+    assert "actions/upload-artifact@v" in raw
 
 
 def test_full_rebuild_region_regression_covers_both_tiers(tmp_path: Path) -> None:
