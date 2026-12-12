@@ -474,3 +474,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-11 | LINUX-PORT browser tools | Codex Luna (atlas130) | Edge-or-Chromium launcher for ux19, sigma bench and the DOM smoke | Accepted first pass; lead checked it with a real browser |
 | 2026-12-11 | INGEST-COMMIT diagnosis | Codex Luna (atlas132, read-only) | Why the ingest commit step exits 128 | Cause right (lead reproduced it); wrongly said hosting_sizes.json is tracked |
 | 2026-12-11 | CI-RED + INGEST-COMMIT fix | Codex Luna (atlas132) | jsdom test split; stage route outputs | Accepted after a lead fix (guard the missing hosting_sizes.json, test for missing pathspecs) |
+| 2026-12-11 | GLOBAL-CLOUD-REFRESH parallel shadow publisher | Codex Luna (atlas140, 2 rounds), Codex Sol review and fixes | 32 workers, ledger checkpoints during upload, 412 recovery, replay step | Accepted after corrections: checkpoints came only after all uploads, env var on the wrong step, live default changed, writes counted twice |
+| 2026-12-11 | EXPLORE-DEEPDIVE slice 5 titles | Codex Luna (atlas141) | Unique title and description for every scope page in postbuild | Accepted without its explore.js title change |
+| 2026-12-11 | INGEST-DERIVED | Codex Luna (atlas142) | Countries past the 200-group cap, derived files in the ingest | Accepted after a weakened test was restored |
+| 2026-12-12 | GP-SCALE-2 registry script reads global_counts.json | Codex Luna (atlas143) | Countries with works and no page are proposed | Accepted first pass |

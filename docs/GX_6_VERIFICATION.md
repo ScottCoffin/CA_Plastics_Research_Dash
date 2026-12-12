@@ -10,7 +10,7 @@ plastics works). Four sources feed it; each one is cached under the ignored
 | ORCID public profiles (bio, links) | `fetch_global_author_enrichment.py --source orcid` | 830 on 2026-12-10 (the rest cached on 2026-11-29) | 35,596 of 35,612 with an ORCID |
 | OpenAlex funder acknowledgements | `--source funders` (local raw pages only) | 0 | 32,524 |
 | Wikidata and Wikimedia Commons photos | `--source wikidata` | 321 (200 ORCIDs per SPARQL query) | 273 usable photos |
-| DataCite datasets | `--source datacite` | running (one request per second, about 29,000 left on 2026-12-10) | 1,661 so far |
+| DataCite datasets | `--source datacite` | one per ORCID author (35,407 cached responses), finished 2026-12-10 23:36 | 7,592 |
 
 ## Photo rules
 
@@ -54,6 +54,12 @@ plastics works). Four sources feed it; each one is cached under the ignored
 - Publish: 2,131 PUTs (2,130 shards), 163,198,710 bytes; replay planned 0 PUTs. Eight live shards
   that hold a marker were fetched from `data.plastiverse.live`: 0 email addresses.
 
-## Still to do
+## DataCite closure (checked 2026-12-12)
 
-- Let the DataCite fetch finish, rebuild the shards and publish again (only changed shards upload).
+- The fetch finished with exit 0 on 2026-12-10. The shards built on 2026-12-11 already include it: 7,592 of 43,259
+  authors list at least one dataset.
+- `publish_r2.py --prefix gx3/` plans 0 PUTs, and five sampled live shards hold the same number of datasets as the
+  local ones.
+- The profile shards contain 0 email addresses and 0 `http:` links.
+- Live author A5090512845 shows its Datasets section at 1440 and 390 px with no page errors and no horizontal
+  overflow (five entries from six records; the page merges duplicates).

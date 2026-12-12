@@ -155,3 +155,21 @@ Published with OWNER-FIXES. 389 of 1,458 profiles were early-career matches at t
   Italy 3,772, India 4,459, the United States 5,793 and China 20,548.
 - Live, R2 data (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and 390 px): all five regions show the
   expected early-career counts, with no "not loaded" panel, no errors and no horizontal overflow.
+
+## Batch 8 and the yearly series (2026-12-12)
+
+- Fetch: yearly citation counts for the cached authors cost 757 credits in two runs; France, Japan and Brazil cost
+  5,218 credits. Of the 5,831 authors in this step, 18 have no yearly series in OpenAlex. Together with two daily
+  ingests (about 4,000 credits) this used the whole 10,000-credit day by 04:40 UTC. The second ingest still finished
+  with status `ok`. Later batches should stay under about 4,000 credits on a day with a manual ingest run.
+- Rebuild: all 208 regions with `build_region_batch.py --jobs 2` in 97 minutes, exit 0. Reverted as no real change:
+  1,039 files that differed only in `generated_at` and 147 bundle manifests that differed only in gzip size (the
+  compressed size depends on the platform's zlib).
+- Early-career authors / profiles: France 482 of 1,854, Japan 385 of 1,881, Brazil 749 of 2,117. Citation counts and
+  h-index values were also filled in for 133 countries whose files predated the cache.
+- R2: 80,470 PUTs across 196 regions (85 minutes), and the replay plan shows 0.
+- Live (`scratch/dec08_career_browser.py`, `#early=1` at 1440 and 390 px): the three regions and Kenya show the
+  expected early-career counts with no errors. Author profiles opened from France, Brazil and Afghanistan show the
+  citations-by-year chart, and their R2 files hold 7 to 10 yearly values.
+- Coverage: 199 of 208 regions are complete. Next: United Kingdom, Spain, South Korea, Germany, Indonesia, Italy,
+  India, the United States and China.

@@ -18,13 +18,13 @@ Last updated: 2026-12-12.
 
 ## Do now
 
-### H91. Sign in to GitHub on the Ubuntu laptop (about 2 minutes; blocks every push and cloud run)
+### H92. Read the launch kit and decide when to post (about 15 minutes)
 
-1. Open a new terminal and run `gh auth login`. Choose GitHub.com, HTTPS, "Yes" to authenticate Git, "Login with a web browser".
-2. Enter the code it shows in the browser page and approve.
-3. Run `gh auth status`. It should say "Logged in to github.com" and list the `repo` and `workflow` scopes.
-   If `workflow` is missing, run `gh auth refresh -s workflow`.
-4. Tell the agent "H91 done". It pushes the waiting commits and starts the global refresh run.
+1. Open `docs/LAUNCH_PLAN.md`. Read "Before the first post" and the three LinkedIn drafts. Edit the wording to sound like you.
+2. Decide two things: (a) wait for the automatic country refresh before posting (recommended), or post now;
+   (b) keep the 80-reader cap on email updates, or raise it.
+3. Tell the agent "H92: wait" or "H92: post now", plus the cap. The agent then updates the citation files and prepares
+   the Zenodo release for you to publish. You post from your own accounts.
 
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
@@ -298,6 +298,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H91 (2026-12-11): owner signed in to GitHub on the Ubuntu laptop (`repo` and `workflow` scopes); the waiting commits were pushed and the daily ingest, CI and the global refresh run started.
 - H90 (2026-12-11): owner re-set the GitHub secrets `R2_ACCOUNT_ID` and `R2_BUCKET` (updated 05:04-05:05 UTC); the lead re-dispatched the shadow trial as a plan only (run 48718043902).
 - H77 (2026-12-01): owner re-set `ALERTS_UPLOAD_SECRET` on GitHub and the Worker. Rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` shows it `ready`, feed `complete`. Nothing is emailed while updates are closed.
 - H76 (2026-12-01): owner created the EU D1 `plastiverse-alerts` (213c9816-470b-456d-a75d-429bba3ff3c7) and set `ALERTS_HASH_KEY` and `ALERTS_UPLOAD_SECRET` (Worker, via the dashboard after the CLI refused) plus the GitHub secret `ALERTS_UPLOAD_SECRET`; the lead bound the database (own migrations folder), applied the alerts migration and kept `/alerts/*` closed with `ALERTS_OPEN = "false"`.
