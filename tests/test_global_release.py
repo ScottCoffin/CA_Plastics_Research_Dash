@@ -638,3 +638,15 @@ def test_time_budget_stops_between_scopes_without_owner(monkeypatch, tmp_path):
     assert error.value.gate == "time_budget" and plan["needs_owner"] is False
     assert "mark-released" not in commands and "--apply" not in commands
     assert closed == [0]
+
+
+def test_lost_files_names_scope_files_that_were_not_rebuilt(tmp_path, monkeypatch):
+    monkeypatch.setattr(release, "ROOT", tmp_path)
+    folder = tmp_path / "site/data/united-states"
+    folder.mkdir(parents=True)
+    (folder / "index.json").write_text("{}")
+    live = ["index.json", "modules/funding.json", "network.json", "authors/A1.json", "views/x.json"]
+    assert release.lost_files(live, "united-states") == [
+        "united-states/modules/funding.json",
+        "united-states/network.json",
+    ]

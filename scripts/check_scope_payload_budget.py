@@ -36,7 +36,7 @@ def region_directory(root: Path, slug: str) -> Path:
 
 
 def committed_slugs(root: Path) -> list[str]:
-    """Return region slugs with tracked Authors summaries."""
+    """Return Pages region slugs with tracked Authors summaries."""
     output = subprocess.run(
         ["git", "ls-files", "site/data/*/views/authors_summary.json"],
         cwd=root,
@@ -44,7 +44,18 @@ def committed_slugs(root: Path) -> list[str]:
         capture_output=True,
         text=True,
     ).stdout
-    return list(dict.fromkeys(Path(line).parts[2] for line in output.splitlines() if line))
+    pages = (
+        {region.slug for region in atlas_regions(root) if region.hosting_tier == "pages"}
+        if (root / "regions/_registry.yml").is_file()
+        else None
+    )
+    return list(
+        dict.fromkeys(
+            Path(line).parts[2]
+            for line in output.splitlines()
+            if line and (pages is None or Path(line).parts[2] in pages)
+        )
+    )
 
 
 def selected_slugs(args: argparse.Namespace) -> list[str]:

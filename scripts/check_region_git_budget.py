@@ -1,4 +1,4 @@
-"""Report tracked Git/Pages bytes and reject tracked bulk data for R2 regions."""
+"""Report tracked Git/Pages bytes and reject R2 exports beyond metadata and Worker allowlists."""
 
 from __future__ import annotations
 
@@ -13,8 +13,6 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.regions.atlas import REGISTRY_RELPATH  # noqa: E402
 from atlas.regions.hosting import (  # noqa: E402
-    BULKY_FILE_LIMIT,
-    BULKY_FOLDERS,
     hosting_sizes,
     hosting_tier,
     measure_sizes,
@@ -22,6 +20,7 @@ from atlas.regions.hosting import (  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
 
 PAGES_BUDGET = 1_000_000_000
+R2_TRACKED_FILES = frozenset({"region.json", "ambassador_institutions.json"})
 
 
 def tracked_blob_sizes(root: Path) -> dict[PurePosixPath, int]:
@@ -88,13 +87,13 @@ def main(argv: list[str] | None = None) -> int:
         if tier == "r2":
             problems.extend(
                 folder / path
-                for path, count in files.items()
-                if path.parts[0] in BULKY_FOLDERS or count > BULKY_FILE_LIMIT
+                for path in files
+                if path.as_posix() not in R2_TRACKED_FILES and path.parts[0] != "modules"
             )
     for path in sorted(problems)[:25]:
-        print(f"Tracked bulky R2 file: {path}", file=sys.stderr)
+        print(f"Tracked R2 export outside metadata/Worker allowlist: {path}", file=sys.stderr)
     if problems:
-        print(f"{len(problems):,} bulky R2 file(s) are tracked.", file=sys.stderr)
+        print(f"{len(problems):,} R2 export file(s) are tracked.", file=sys.stderr)
     return int(bool(problems))
 
 

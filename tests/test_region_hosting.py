@@ -35,7 +35,9 @@ def test_measure_payload_recurses(tmp_path: Path):
     assert measure_payload(tmp_path) == (8, 5)
 
 
-def test_git_budget_uses_tracked_blob_sizes_and_keeps_small_files(tmp_path, monkeypatch, capsys):
+def test_git_budget_uses_tracked_blob_sizes_and_rejects_all_r2_exports(
+    tmp_path, monkeypatch, capsys
+):
     if shutil.which("git") is None:
         pytest.skip("Git is required for the index budget check")
     monkeypatch.setenv("GIT_CONFIG_GLOBAL", os.devnull)
@@ -78,11 +80,11 @@ def test_git_budget_uses_tracked_blob_sizes_and_keeps_small_files(tmp_path, monk
     write("regions/_registry.yml", json.dumps(registry).encode())
     write("site/data/california/authors/A1.json", b"{}")
     write("site/data/norway/work_text/abstracts.json", b"{}")
-    write("site/data/r2-country/small.json", b"0" * BULKY_FILE_LIMIT)
+    write("site/data/r2-country/region.json", b"{}")
     git("add", "site/data")
     assert check_region_git_budget.main(["--root", str(tmp_path)]) == 0
     report = capsys.readouterr().out
-    assert "Git index: 3 files, 1,000,004 uncompressed bytes" in report
+    assert "Git index: 3 files, 6 uncompressed bytes" in report
     assert "r2-country (r2)" in report
     assert "norway (pages)" in report
 
@@ -100,4 +102,3 @@ def test_git_budget_uses_tracked_blob_sizes_and_keeps_small_files(tmp_path, monk
         "index.json",
     ):
         assert f"site/data/r2-country/{path}" in errors
-    assert "small.json" not in errors

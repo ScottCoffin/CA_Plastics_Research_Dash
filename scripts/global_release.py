@@ -47,7 +47,7 @@ INGEST_GLOBAL = frozenset(
     }
 )
 # The daily ingest also writes regions.json and groups/, from countries.json. A release changes
-# countries.json, so it must ship them together; a concurrent ingest then stops the rebase, before R2.
+# countries.json, so it must ship them together. A concurrent ingest stops the rebase, before R2.
 RELEASE_GLOBAL = frozenset(
     {
         "countries.json",
@@ -323,6 +323,20 @@ def publisher_plan(regions: list[str], aggregates: list[str]) -> dict:
     return read("live_publish_plan.json")
 
 
+def lost_files(live_keys, slug: str) -> list[str]:
+    """Live scope files that this checkout did not build.
+
+    Shards of works and authors come and go. A scope's own files and modules do not, so a missing
+    one means that its builder did not run here.
+    """
+    return sorted(
+        f"{slug}/{key}"
+        for key in live_keys
+        if ("/" not in key or key.startswith("modules/"))
+        and not (ROOT / "site/data" / slug / key).is_file()
+    )
+
+
 def make_plan(only: list[str], max_puts: int, mode: str = "delta") -> dict:
     if mode not in {"delta", "replay", "full"}:
         raise Stop("inputs", "invalid release mode")
@@ -385,16 +399,21 @@ def make_plan(only: list[str], max_puts: int, mode: str = "delta") -> dict:
     if ledger["total"] + planned > 800_000:
         raise Stop("ledger_limit", "monthly PUT budget exceeded", 3)
     backup_bytes = 0
+    lost: list[str] = []
     for slug, row in published["regions"].items():
         old = public.get(f"regions/{slug}/manifest.json")
         if old:
             manifest = parse_manifest(old, slug)
+            if slug in regions:
+                lost += lost_files(manifest.objects, slug)
             backup_bytes += len(old)
             backup_bytes += sum(
                 manifest.objects[key].bytes
                 for key in row.get("changed_objects", [])
                 if key in manifest.objects
             )
+    if lost:
+        raise Stop("lost_files", "files would vanish from the live site: " + ", ".join(lost[:10]))
     current = storage_bytes(private) + storage_bytes(public)
     if current + published["totals"].get("bytes", 0) + backup_bytes > LIMIT:
         raise Stop("storage_limit", "projected storage exceeds 9.5 GB", 3)
