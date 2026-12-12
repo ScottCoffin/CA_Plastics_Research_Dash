@@ -163,6 +163,10 @@ def _retire_days(value: str) -> int:
     return int(match.group(1))
 
 
+def _worker_count(requested: int | None, *, shadow: bool) -> int:
+    return requested if requested is not None else (32 if shadow else 1)
+
+
 def _preflight_remote_retirement(budget, publish_puts: int, plans: list[RetirePlan]) -> None:
     writes = publish_puts + sum(len(plan.deletes) for plan in plans)
     writes += sum(plan.ledger_changed for plan in plans)
@@ -301,6 +305,7 @@ def _publish_shadow(args) -> int:
         input_digest=args.input_digest,
         baseline=args.shadow_baseline,
         max_writes=args.max_writes,
+        workers=_worker_count(args.workers, shadow=True),
     )
     try:
         result = publisher.run(apply=args.apply)
@@ -403,7 +408,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--retire-older-than", type=_retire_days, metavar="Nd")
     parser.add_argument("--max-deletes", type=int, default=2000)
     parser.add_argument(
-        "--workers", type=int, default=1, help="parallel PUT threads per region (default 1)"
+        "--workers", type=int, help="parallel publish workers (live default 1, shadow default 32)"
     )
     parser.add_argument("--full-rewrite", action="store_true", help="republish all current objects")
     args = parser.parse_args(argv)
@@ -663,7 +668,7 @@ def main(argv: list[str] | None = None) -> int:
             ceiling=args.ceiling,
             max_writes=args.max_writes,
             report=report,
-            workers=args.workers,
+            workers=_worker_count(args.workers, shadow=False),
             after_publish=retire if args.retire_older_than is not None else None,
         )
         if args.report_json and args.shadow_namespace is None:

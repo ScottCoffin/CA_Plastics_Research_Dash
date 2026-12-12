@@ -19,6 +19,11 @@ on:
         required: false
         type: boolean
         default: false
+      namespace:
+        description: "Existing shadow namespace (empty selects this run's trial namespace)"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -69,6 +74,15 @@ jobs:
           python -m pip install "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -c requirements/lock.txt -e ".[dev,ml]"
 
+      - name: Validate requested namespace
+        env:
+          REQUESTED_NAMESPACE: ${{ inputs.namespace }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$REQUESTED_NAMESPACE" ]]; then
+            PYTHONPATH=src python -c 'import os; from atlas.publish.shadow import validate_namespace; validate_namespace(os.environ["REQUESTED_NAMESPACE"])'
+          fi
+
       - name: Build candidate with the global dry-run harness
         id: dryrun
         env:
@@ -88,6 +102,8 @@ jobs:
       - name: Derive candidate identity and input digest
         id: identity
         if: always() && steps.dryrun.outcome == 'success'
+        env:
+          REQUESTED_NAMESPACE: ${{ inputs.namespace }}
         run: |
           set -euo pipefail
           base_sha="$(git rev-parse HEAD)"
@@ -98,8 +114,14 @@ jobs:
           print(json.loads(revision.read_text())['revision_id'] if revision.exists() else 'legacy-' + __import__('subprocess').check_output(['git', 'rev-parse', '--short=12', 'HEAD'], text=True).strip())
           PY
           )"
+          if [[ ! "$revision_id" =~ ^[A-Za-z0-9._-]{1,64}$ ]]; then
+            echo "::error::Invalid revision ID."
+            exit 1
+          fi
           digest="$(python scripts/global_shadow_publish.py digest --paths-root site/data --aggregate-root data/interim/global_refresh/aggregate)"
-          namespace="trial-${GITHUB_RUN_ID}-${revision_id}"
+          namespace="$REQUESTED_NAMESPACE"
+          if [[ -z "$namespace" ]]; then namespace="trial-${GITHUB_RUN_ID}-${revision_id}"; fi
+          REQUESTED_NAMESPACE="$namespace" PYTHONPATH=src python -c 'import os; from atlas.publish.shadow import validate_namespace; validate_namespace(os.environ["REQUESTED_NAMESPACE"])'
           echo "base_sha=$base_sha" >> "$GITHUB_OUTPUT"
           echo "revision_id=$revision_id" >> "$GITHUB_OUTPUT"
           echo "input_digest=$digest" >> "$GITHUB_OUTPUT"
@@ -127,10 +149,35 @@ jobs:
           if [[ "$BASELINE" == "true" ]]; then args+=(--baseline); fi
           python scripts/global_shadow_publish.py "${args[@]}"
 
+      - name: Replay the verified candidate
+        id: replay
+        if: inputs.apply == true && steps.shadow.outcome == 'success'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          SHADOW_NAMESPACE: ${{ steps.identity.outputs.namespace }}
+          REVISION_ID: ${{ steps.identity.outputs.revision_id }}
+          INPUT_DIGEST: ${{ steps.identity.outputs.input_digest }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          BASELINE: ${{ inputs.baseline }}
+        run: |
+          set -euo pipefail
+          args=(publish --namespace "$SHADOW_NAMESPACE" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" --revision-id "$REVISION_ID" --input-digest "$INPUT_DIGEST" --aggregate-root data/interim/global_refresh/aggregate --report-json global_shadow_replay.json)
+          if [[ "$BASELINE" == "true" ]]; then args+=(--baseline); fi
+          python scripts/global_shadow_publish.py "${args[@]}"
+          python - <<'PY'
+          import json
+          report = json.load(open('global_shadow_replay.json'))
+          assert report['puts']['objects'] == report['puts']['manifests'] == report['puts']['release_index'] == 0
+          PY
+
       - name: Package Pages candidate artifact
         id: pages
         # Only a successful shadow publish may produce a Pages handoff candidate.
-        if: inputs.apply == true && steps.identity.outcome == 'success' && steps.shadow.outcome == 'success'
+        if: inputs.apply == true && steps.identity.outcome == 'success' && steps.shadow.outcome == 'success' && steps.replay.outcome == 'success'
         env:
           BASE_SHA: ${{ steps.identity.outputs.base_sha }}
           REVISION_ID: ${{ steps.identity.outputs.revision_id }}
@@ -157,6 +204,7 @@ jobs:
             dryrun_report.json
             global_shadow_plan.json
             global_shadow_summary.md
+            global_shadow_replay.json
           if-no-files-found: warn
           retention-days: 30
 

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -229,7 +230,13 @@ def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
         Loader=yaml.BaseLoader,
     )
     assert set(workflow["on"]) == {"workflow_dispatch"}
-    assert set(workflow["on"]["workflow_dispatch"]["inputs"]) == {"mode", "apply", "baseline"}
+    assert set(workflow["on"]["workflow_dispatch"]["inputs"]) == {
+        "mode",
+        "apply",
+        "baseline",
+        "namespace",
+    }
+    assert workflow["on"]["workflow_dispatch"]["inputs"]["namespace"]["default"] == ""
     assert workflow["permissions"] == {"contents": "read"}
     assert workflow["concurrency"] == {"group": "global-refresh", "cancel-in-progress": "false"}
     job = workflow["jobs"]["publish"]
@@ -242,7 +249,7 @@ def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
         "R2_BUCKET",
     }
     for step in job["steps"]:
-        if step.get("id") != "shadow":
+        if step.get("id") not in {"shadow", "replay"}:
             assert not any(key.startswith("R2_") for key in step.get("env", {}))
     artifacts = [
         step["with"]["name"]
@@ -254,6 +261,17 @@ def test_workflow_contract_and_dryrun_remain_publish_free() -> None:
     package_step = next(step for step in job["steps"] if step.get("id") == "pages")
     assert "--publish-report global_shadow_plan.json" in package_step["run"]
     assert "inputs.apply == true" in package_step["if"]
+    assert "steps.replay.outcome == 'success'" in package_step["if"]
+    replay = next(step for step in job["steps"] if step.get("id") == "replay")
+    assert "global_shadow_replay.json" in replay["run"]
+    assert (
+        "global_shadow_replay.json"
+        in next(
+            step
+            for step in job["steps"]
+            if step.get("uses", "").startswith("actions/upload-artifact")
+        )["with"]["path"]
+    )
 
     dryrun_path = root / ".github/workflows/global_refresh_dryrun.yml"
     dryrun = yaml.load(dryrun_path.read_text(), Loader=yaml.BaseLoader)
@@ -294,9 +312,41 @@ def test_workflow_rejects_baseline_without_full_mode() -> None:
     )
     first = workflow["jobs"]["publish"]["steps"][0]
     assert first["name"] == "Check inputs"
-    assert first["env"] == {"MODE": "${{ inputs.mode }}", "BASELINE": "${{ inputs.baseline }}"}
+    assert first["env"] == {
+        "MODE": "${{ inputs.mode }}",
+        "BASELINE": "${{ inputs.baseline }}",
+    }
     assert '[ "$BASELINE" = "true" ] && [ "$MODE" != "full" ]' in first["run"]
     assert "exit 1" in first["run"]
+
+
+def test_shadow_workflow_shell_variables_are_defined_and_namespace_is_checked() -> None:
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/global_refresh_shadow.yml").read_text(),
+        Loader=yaml.BaseLoader,
+    )
+    for step in workflow["jobs"]["publish"]["steps"]:
+        script = step.get("run", "")
+        defined = set(step.get("env", {}))
+        defined.update(re.findall(r"(?m)^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)=", script))
+        referenced = set(re.findall(r"\$\{?([A-Za-z_][A-Za-z0-9_]*)", script))
+        allowed = {name for name in referenced if name.startswith(("GITHUB_", "RUNNER_"))}
+        assert referenced <= defined | allowed, (
+            f"{step.get('name')}: {referenced - defined - allowed}"
+        )
+    scripts = [step.get("run", "") for step in workflow["jobs"]["publish"]["steps"]]
+    # Python validation runs after checkout/setup and again before any GITHUB_OUTPUT write.
+    assert any("validate_namespace" in script for script in scripts)
+    identity = next(
+        step for step in workflow["jobs"]["publish"]["steps"] if step.get("id") == "identity"
+    )
+    assert "REQUESTED_NAMESPACE" in identity["env"]
+    assert identity["run"].index("validate_namespace") < identity["run"].index("GITHUB_OUTPUT")
+    publish = next(
+        step for step in workflow["jobs"]["publish"]["steps"] if step.get("id") == "shadow"
+    )
+    assert "SHADOW_NAMESPACE_INPUT" not in publish.get("env", {})
 
 
 def test_full_mode_skips_the_credentialed_harness_publish_plan() -> None:

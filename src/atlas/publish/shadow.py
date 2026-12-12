@@ -5,6 +5,9 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import threading
+import time
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -19,8 +22,9 @@ PREFIX = "global-refresh/shadow/"
 CLASS_A_LIMIT = 800_000
 CLASS_B_LIMIT = 8_000_000
 STORAGE_LIMIT = int(9.5 * 1_000_000_000)
-LEDGER_BATCH_SIZE = 500
+LEDGER_BATCH_SIZE = 5000
 LEDGER_BATCH_SECONDS = 30
+JOB_LIMIT_SECONDS = 330 * 60
 
 
 def validate_namespace(namespace: str) -> None:
@@ -65,6 +69,7 @@ class ShadowPublisher:
         input_digest: str,
         baseline: bool = False,
         max_writes: int | None = None,
+        workers: int = 32,
         clock=lambda: datetime.now(UTC),
     ) -> None:
         validate_namespace(namespace)
@@ -82,14 +87,68 @@ class ShadowPublisher:
         self.input_digest = input_digest
         self.baseline = baseline
         self.max_writes = max_writes
+        if not isinstance(workers, int) or workers < 1:
+            raise PublishError("Invalid shadow worker count.")
+        self.workers = workers
+        self._counter_lock = threading.Lock()
         self.clock = clock
         self.release_id = release_id(revision_id, input_digest)
         self.idempotency = idempotency_key(namespace, revision_id, input_digest)
         self.class_a = 0
         self.class_b = 0
         self.upload_bytes = 0
-        self.touched: list[str] = []
         self.puts = {"objects": 0, "manifests": 0, "release_index": 0, "ledger": 0, "head": 0}
+
+    def _parallel(self, items, function, phase: str):
+        """Run bounded calls and yield each completion on the consuming thread."""
+        items = tuple(items)
+        futures = {}
+        done = 0
+        last_progress = time.monotonic()
+        phase_started = last_progress
+        self._phase_started = phase_started
+        total = len(items)
+        failed = False
+        first_error = None
+        with ThreadPoolExecutor(max_workers=self.workers) as pool:
+
+            def fill():
+                while not failed and len(futures) < self.workers:
+                    index = next_index[0]
+                    if index >= total:
+                        break
+                    future = pool.submit(function, items[index])
+                    futures[future] = index
+                    next_index[0] += 1
+
+            next_index = [0]
+            fill()
+            while futures:
+                completed, _ = wait(tuple(futures), return_when=FIRST_COMPLETED)
+                for future in completed:
+                    item = items[futures.pop(future)]
+                    try:
+                        result = future.result()
+                    except BaseException as exc:
+                        failed = True
+                        first_error = first_error or exc
+                        for queued in futures:
+                            queued.cancel()
+                    else:
+                        done += 1
+                        now = time.monotonic()
+                        if done == total or now - last_progress >= 60:
+                            elapsed = int(now - phase_started)
+                            print(
+                                f"Shadow {phase}: {done}/{total} elapsed={elapsed}s",
+                                flush=True,
+                            )
+                            last_progress = now
+                        yield item, result
+                if not failed:
+                    fill()
+            if first_error is not None:
+                raise first_error
 
     def _key(self, key: str) -> str:
         if not key or key.startswith("/") or ".." in key.split("/") or "\\" in key:
@@ -101,14 +160,16 @@ class ShadowPublisher:
 
     def _get(self, key: str) -> bytes | None:
         def charge() -> None:
-            self.class_b += 1
+            with self._counter_lock:
+                self.class_b += 1
 
         result = self.client._request("GET", self._key(key), before_request=charge)
         return result if isinstance(result, bytes) else None
 
     def _head(self, key: str) -> dict[str, str] | None:
         def charge() -> None:
-            self.class_b += 1
+            with self._counter_lock:
+                self.class_b += 1
 
         result = self.client._request("HEAD", self._key(key), before_request=charge)
         return result if isinstance(result, dict) else None
@@ -116,28 +177,36 @@ class ShadowPublisher:
     def _put(self, key: str, body: bytes, *, etag: str | None = None, absent=False) -> None:
         headers = {"If-None-Match": "*"} if absent else {"If-Match": etag} if etag else {}
         full_key = self._key(key)
-        self.touched.append(self._key(key))
 
         def charge() -> None:
-            self.class_a += 1
-            self.upload_bytes += len(body)
-            if "/objects/" in full_key or "/failed/" in full_key:
-                self.puts["objects"] += 1
-            elif "/manifests/" in full_key:
-                self.puts["manifests"] += 1
-            elif "/releases/" in full_key:
-                self.puts["release_index"] += 1
-            elif full_key.endswith("/ledger.json"):
-                self.puts["ledger"] += 1
-            elif full_key.endswith("/HEAD"):
-                self.puts["head"] += 1
+            with self._counter_lock:
+                self.class_a += 1
+                self.upload_bytes += len(body)
+                if "/objects/" in full_key or "/failed/" in full_key:
+                    self.puts["objects"] += 1
+                elif "/manifests/" in full_key:
+                    self.puts["manifests"] += 1
+                elif "/releases/" in full_key:
+                    self.puts["release_index"] += 1
+                elif full_key.endswith("/ledger.json"):
+                    self.puts["ledger"] += 1
+                elif full_key.endswith("/HEAD"):
+                    self.puts["head"] += 1
 
         try:
             self.client._request(
                 "PUT", self._key(key), body, before_put=charge, extra_headers=headers
             )
+        except LeaseConflict:
+            if absent and ("/objects/" in full_key or "/manifests/" in full_key):
+                if self._get(key) == body:
+                    return
+            raise
         except PublishError as exc:
             if "HTTP 409" in str(exc) or "HTTP 412" in str(exc):
+                if absent and ("/objects/" in full_key or "/manifests/" in full_key):
+                    if self._get(key) == body:
+                        return
                 raise LeaseConflict("Conditional shadow write conflict.") from None
             raise
 
@@ -190,6 +259,8 @@ class ShadowPublisher:
         }
 
     def _save_ledger(self, ledger: dict[str, Any], etag: str | None) -> str:
+        for run in ledger.get("runs", []):
+            run["verified_keys"].sort()
         ledger["updated_at"] = self.clock().astimezone(UTC).isoformat()
         self._put("ledger.json", canonical(ledger), etag=etag, absent=etag is None)
         result = self._head("ledger.json")
@@ -256,6 +327,14 @@ class ShadowPublisher:
             except (ValueError, AttributeError):
                 raise PublishError("Malformed shadow release index.") from None
         if unchanged:
+            # A pointer alone cannot prove a replay: check every referenced key.
+            def present(key):
+                return self._head(key) is not None
+
+            keys = [*objects, *manifests]
+            for key, exists in self._parallel(keys, present, "replay inventory"):
+                if not exists:
+                    raise PublishError(f"Shadow replay is missing a referenced key: {key}")
             if oldrun is not None and oldrun.get("status") != "verified":
                 oldrun["status"] = "verified"
                 oldrun["completed_at"] = self.clock().astimezone(UTC).isoformat()
@@ -263,23 +342,45 @@ class ShadowPublisher:
             if ledger_needs_reconciliation:
                 ledger_etag = self._save_ledger(ledger, ledger_etag)
             return self._report("noop", verified_applied_release=True)
-        pending_object_keys = []
-        for key, (body, digest, _) in objects.items():
+
+        def scan_object(row):
+            key, (_, digest, _) = row
             actual = self._head(key)
             if actual is None:
-                pending_object_keys.append(key)
-            else:
-                found = self._get(key)
-                if found is None or hashlib.sha256(found).hexdigest() != digest:
-                    pending_object_keys.append(key)
+                return True
+            found = self._get(key)
+            return found is None or hashlib.sha256(found).hexdigest() != digest
+
+        pending_object_keys = [
+            key
+            for (key, _), pending in self._parallel(
+                list(objects.items()), scan_object, "pending-object scan"
+            )
+            if pending
+        ]
+        pending_object_keys.sort()
         manifest_meta: dict[str, tuple[dict[str, str] | None, bytes | None]] = {}
-        pending_manifest_keys = []
-        for key, body in manifests.items():
+
+        def scan_manifest(row):
+            key, body = row
             headers = self._head(key)
             prior = self._get(key) if headers is not None else None
-            manifest_meta[key] = (headers, prior)
-            if headers is None or prior != body:
-                pending_manifest_keys.append(key)
+            return headers, prior
+
+        manifest_meta.update(
+            {
+                key: value
+                for (key, _), value in self._parallel(
+                    list(manifests.items()), scan_manifest, "manifest scan"
+                )
+            }
+        )
+        pending_manifest_keys = [
+            key
+            for key, (headers, prior) in manifest_meta.items()
+            if headers is None or prior != manifests[key]
+        ]
+        pending_manifest_keys.sort()
         manifest_puts = len(pending_manifest_keys)
         release = canonical(
             {
@@ -299,7 +400,10 @@ class ShadowPublisher:
         if existing_release_index is not None and existing_release_index != release:
             raise PublishError("Shadow release index conflicts with this candidate.")
         release_puts = int(existing_release_index is None)
-        ledger_writes = 3 + (len(pending_object_keys) + LEDGER_BATCH_SIZE - 1) // LEDGER_BATCH_SIZE
+        pending_count = len(pending_object_keys)
+        batch_saves = (pending_count + LEDGER_BATCH_SIZE - 1) // LEDGER_BATCH_SIZE
+        time_saves = (JOB_LIMIT_SECONDS + LEDGER_BATCH_SECONDS - 1) // LEDGER_BATCH_SECONDS
+        ledger_writes = 3 + min(pending_count, batch_saves + time_saves)
         planned_a = len(pending_object_keys) + manifest_puts + release_puts + ledger_writes + 1
         planned_b = (
             self.class_b
@@ -318,7 +422,7 @@ class ShadowPublisher:
         projected_gb_month = storage / 1_000_000_000
         planned_upload_bytes = (
             added_storage
-            + (len(canonical(ledger)) + 256 * len(objects)) * ledger_writes
+            + (len(canonical(ledger)) + 512 * len(objects)) * ledger_writes
             + len(canonical({"release_id": self.release_id}))
         )
         if (
@@ -382,9 +486,11 @@ class ShadowPublisher:
         ledger_etag = self._save_ledger(ledger, ledger_etag)
         checkpoint_at = self.clock()
         since_checkpoint = 0
+        time_checkpoints = 0
         verified_set = set(run["verified_keys"])
         try:
-            for key in pending_object_keys:
+
+            def upload_one(key):
                 body, digest, _ = objects[key]
                 actual = self._head(key)
                 if actual:
@@ -398,23 +504,59 @@ class ShadowPublisher:
                         raise PublishError(
                             "Shadow object checksum mismatch quarantined; publish stopped."
                         )
+                    wrote = False
                 else:
                     self._put(key, body, absent=True)
                     check = self._get(key)
                     if check is None or hashlib.sha256(check).hexdigest() != digest:
                         raise PublishError("Uploaded shadow object checksum verification failed.")
-                    run["put_attempts"]["class_a"] += 1
-                if self._key(key) not in verified_set:
-                    run["verified_keys"].append(self._key(key))
-                    verified_set.add(self._key(key))
-                since_checkpoint += 1
-                if (
-                    since_checkpoint >= LEDGER_BATCH_SIZE
-                    or (self.clock() - checkpoint_at).total_seconds() >= LEDGER_BATCH_SECONDS
-                ):
-                    ledger_etag = self._save_ledger(ledger, ledger_etag)
-                    checkpoint_at = self.clock()
-                    since_checkpoint = 0
+                    wrote = True
+                return self._key(key), wrote
+
+            completed: dict[str, tuple[str, bool]] = {}
+            completed_lock = threading.Lock()
+            accounted: set[str] = set()
+            try:
+
+                def tracked_upload(key):
+                    result = upload_one(key)
+                    with completed_lock:
+                        completed[key] = result
+                    return result
+
+                uploads = self._parallel(pending_object_keys, tracked_upload, "upload and verify")
+                try:
+                    for key, (verified_key, wrote) in uploads:
+                        if verified_key not in verified_set:
+                            run["verified_keys"].append(verified_key)
+                            verified_set.add(verified_key)
+                        if wrote:
+                            run["put_attempts"]["class_a"] += 1
+                        accounted.add(key)
+                        since_checkpoint += 1
+                        timed = (
+                            self.clock() - checkpoint_at
+                        ).total_seconds() >= LEDGER_BATCH_SECONDS and time_checkpoints < time_saves
+                        if since_checkpoint >= LEDGER_BATCH_SIZE or timed:
+                            ledger_etag = self._save_ledger(ledger, ledger_etag)
+                            checkpoint_at = self.clock()
+                            since_checkpoint = 0
+                            if timed:
+                                time_checkpoints += 1
+                finally:
+                    uploads.close()
+            except (OSError, PublishError):
+                # Generator close waits for in-flight calls; count only completions
+                # not already consumed by the main thread.
+                for key in pending_object_keys:
+                    if key not in completed or key in accounted:
+                        continue
+                    verified_key, wrote = completed[key]
+                    if verified_key not in verified_set:
+                        run["verified_keys"].append(verified_key)
+                        verified_set.add(verified_key)
+                    run["put_attempts"]["class_a"] += int(wrote)
+                raise
         except (OSError, PublishError):
             run["status"] = "failed"
             run["last_error_code"] = run.get("last_error_code") or "upload_failed"
@@ -422,24 +564,40 @@ class ShadowPublisher:
             raise
         if since_checkpoint:
             ledger_etag = self._save_ledger(ledger, ledger_etag)
+
         # Verify every object, including resume objects, before writing any manifest.
-        for key, (body, digest, _) in objects.items():
+        def verify_object(row):
+            key, (_, digest, _) = row
             check = self._get(key)
             if check is None or hashlib.sha256(check).hexdigest() != digest:
                 raise PublishError("Shadow object checksum verification failed.")
-            if self._key(key) not in verified_set:
-                run["verified_keys"].append(self._key(key))
-                verified_set.add(self._key(key))
-        for key, body in manifests.items():
+            return self._key(key)
+
+        for _, verified_key in self._parallel(
+            list(objects.items()), verify_object, "final object verification"
+        ):
+            if verified_key not in verified_set:
+                run["verified_keys"].append(verified_key)
+                verified_set.add(verified_key)
+        run["verified_keys"].sort()
+
+        def write_manifest(row):
+            key, body = row
             existing, prior = manifest_meta[key]
             if existing is None:
                 self._put(key, body, absent=True)
             elif prior != body:
                 self._put(key, body, etag=existing.get("etag"))
-        for key, expected in manifests.items():
+
+        list(self._parallel(list(manifests.items()), write_manifest, "manifest writes"))
+
+        def verify_manifest(row):
+            key, expected = row
             verified = self._get(key)
             if verified != expected:
                 raise PublishError("Shadow manifest verification failed.")
+
+        list(self._parallel(list(manifests.items()), verify_manifest, "manifest verification"))
         if existing_release_index is None:
             self._put(release_key, release, absent=True)
         if self._get(release_key) != release:

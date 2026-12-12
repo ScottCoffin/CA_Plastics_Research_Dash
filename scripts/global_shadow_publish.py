@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from atlas.publish.shadow import validate_namespace
+
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHER = ROOT / "scripts" / "publish_region_r2.py"
 PAGES_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -176,6 +178,7 @@ def publish(
     runner: Any = subprocess.run,
 ) -> int:
     """Run remote planning first, then optional apply using identical inputs."""
+    validate_namespace(namespace)
     base = [
         sys.executable,
         str(PUBLISHER),
