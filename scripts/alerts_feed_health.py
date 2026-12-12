@@ -34,7 +34,7 @@ def _uploaded_week(run: dict[str, Any], artifact_root: Path | None) -> str | Non
         isinstance(status, dict)
         and status.get("schema") == "alerts-feed-status.v1"
         and status.get("uploaded") is True
-        and status.get("reason") == "uploaded"
+        and status.get("reason") in {"uploaded", "already_ready"}
     ):
         return status.get("week_start")
     return None

@@ -188,6 +188,22 @@ def test_409_surfaces_without_retry():
     assert len(post.calls) == 2
 
 
+def test_a_week_that_is_already_published_is_not_a_failure(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=1)), encoding="utf-8")
+    monkeypatch.setenv("ALERTS_UPLOAD_SECRET", SECRET)
+    args = ["--file", str(week), "--status-out", str(status)]
+    frozen = '{"ok":false,"error":"week_frozen"}'
+    monkeypatch.setattr(script, "http_post", lambda *_: (409, frozen))
+    assert script.main(args) == 0
+    assert _read_status(status)["reason"] == "already_ready"
+    assert _read_status(status)["uploaded"] is True
+    monkeypatch.setattr(script, "http_post", lambda *_: (409, '{"error":"chunk_conflict"}'))
+    assert script.main(args) == 1
+    assert _read_status(status)["reason"] == "upload_failed"
+
+
 def test_401_stops_at_once_and_never_prints_the_secret(capsys):
     post = FakePost([401])
     slept, sleep = _sleeps()

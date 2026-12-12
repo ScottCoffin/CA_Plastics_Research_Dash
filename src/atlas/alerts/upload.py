@@ -36,6 +36,10 @@ class UploadError(Exception):
     """The payload is invalid, or the Worker refused or failed the upload."""
 
 
+class WeekReadyError(UploadError):
+    """The Worker already serves another finished build of this week and keeps it."""
+
+
 def validate_payload(payload: Mapping[str, Any]) -> None:
     """Raise ``UploadError`` unless the file is a well-formed, checksummed week."""
 
@@ -110,7 +114,7 @@ def _post_with_retry(
     label = url.rsplit("/", 1)[-1]
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
-            status, _ = post(url, body, headers)
+            status, reply = post(url, body, headers)
         except OSError as error:
             # Connection errors and timeouts are retried; the message never carries the secret.
             reason = _redact(type(error).__name__, secret)
@@ -120,6 +124,8 @@ def _post_with_retry(
             continue
         if 200 <= status < 300:
             return
+        if status == 409 and "week_frozen" in str(reply):
+            raise WeekReadyError(f"{label}: HTTP 409, {STOP_STATUSES[409]}")
         if status in STOP_STATUSES:
             raise UploadError(f"{label}: HTTP {status}, {STOP_STATUSES[status]}")
         retryable = status == 429 or status >= 500

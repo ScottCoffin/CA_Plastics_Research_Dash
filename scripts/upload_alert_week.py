@@ -42,7 +42,7 @@ def http_post(url: str, body: Mapping[str, Any], headers: Mapping[str, str]) -> 
         with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # noqa: S310
             return response.status, response.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as error:
-        return error.code, ""
+        return error.code, error.read(500).decode("utf-8", errors="replace")
 
 
 def plan_summary(payload: Mapping[str, Any], sequence: Sequence[Mapping[str, Any]]) -> str:
@@ -121,6 +121,17 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     try:
         sent = upload.upload(payload, args.base, secret, post=http_post)
+    except upload.WeekReadyError:
+        # A repeated or late run builds slightly different data; readers keep the first build.
+        print(f"::notice::week {week_start} is already published; this build is not needed.")
+        write_status(
+            args.status_out,
+            uploaded=True,
+            week_start=week_start,
+            works=works,
+            reason="already_ready",
+        )
+        return 0
     except upload.UploadError as error:
         print(f"error: upload failed: {error}", file=sys.stderr)
         write_status(
