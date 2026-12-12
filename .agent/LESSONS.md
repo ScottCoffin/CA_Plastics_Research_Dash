@@ -566,3 +566,12 @@ Non-pilot addresses are dropped with no row. Browser autofill can submit a diffe
 
 ## 2026-12-11: Link only to pages that exist
 The hydration brief told workers to link authors to `/authors/<id>/`, but static pages exist only for the 43,259 GX-5 authors, so co-author links 404ed live. When a URL family is partial, link to the route that always resolves (the `/author#author=` shell redirects when the static page exists) and check one linked ID without a page in the browser pass.
+
+## 2026-12-12: A build that succeeds without an optional input can erase live data
+The cloud seed still held the 2026-12-02 author caches, and every build phase and check passed. Publishing that build would have emptied career years and citation charts on about 200 country pages. Mark an input optional only if its absence is harmless, and compare a candidate with the live data (`scripts/check_region_regression.py`) before any release.
+
+## 2026-12-12: Run workflow commands through the real argument parser
+A 3.5-hour run lost its replay step to a missing required option, although tests had checked the workflow text. A test now extracts each command and parses it with the script's own parser.
+
+## 2026-12-12: Add up every OpenAlex consumer before a large fetch
+A 5,200-credit fetch, a 760-credit backfill and two ingest runs (about 2,000 each) used the whole daily grant by 04:40 UTC. Count a manual ingest run as a full consumer.

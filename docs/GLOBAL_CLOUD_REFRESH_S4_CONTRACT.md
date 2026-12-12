@@ -96,3 +96,6 @@ Before any live step, inspect the **actual** private revision index and runner f
    Cap a scheduled run at 60,000 PUTs including backups. A larger plan stops and asks for a manual release. Files
    that differ only in `generated_at` must not count as changed, so worker 2 also makes the publisher ignore them.
 4. **The shadow reread is not part of the live path.** Objects are verified once, when they are written.
+5. **The regression guard exists.** `scripts/check_region_regression.py --before <dir or https base> --after <dir>` covers
+   works, authors, corpus and metric coverage. On the 2026-12-12 shadow copy of France it reports the loss described in
+   amendment 1. Worker 1 wires it into the release job; exit 1 and exit 2 both block.

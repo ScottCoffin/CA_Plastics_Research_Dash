@@ -5,8 +5,7 @@ You are the lead for Plastiverse Live in `/home/raccoon/Documents/atlas/CA_Plast
 - `git status --short | head -20` (expect only the owner's `AGENTS.md`/`CLAUDE.md` edits; never stage them), `git log --oneline -8` and `git status -sb | head -1` (commits may be waiting for a push).
 - Read `.agent/MEMORY.md` in full and `.agent/HANDOFF.md`.
 - `git diff HEAD -- .agent/QUESTIONS.md`.
-- `gh auth status`: if it is not logged in, H91 blocks pushes and workflow runs. Ask the owner and do offline work meanwhile.
-- Remind the owner of HUMAN_TASKS "Do now": H91, H89, H87, H39, H28, H42; optional H58.
+- Remind the owner of HUMAN_TASKS "Do now": H93, H92, H89, H87, H39, H28, H42; optional H58.
 
 ## Routing (owner: "make sure you're delegating to Codex as much as possible")
 
@@ -14,6 +13,6 @@ Every implementation step goes to Codex Luna: `codex exec --sandbox workspace-wr
 
 ## First task
 
-HANDOFF "Next task" item 1 (push, CI, one ingest run), then items 2-4 in order. Check the OpenAlex budget for free with `py -3.14 scratch/dec08_rate_limit.py scratch/<log>.jsonl`. OpenAlex may use up to the free daily limit; leave about half for CI.
+HANDOFF "Next task" item 1, then items 2-4 as the owner answers. Check the OpenAlex budget for free with `py -3.14 scratch/dec08_rate_limit.py scratch/<log>.jsonl`. Add up the ingest (about 2,000 credits a run) before a large fetch.
 
 Work continuously; commit, push and live-verify after each completed task.

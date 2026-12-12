@@ -358,3 +358,21 @@ def test_full_mode_skips_the_credentialed_harness_publish_plan() -> None:
     step = next(s for s in workflow["jobs"]["publish"]["steps"] if s.get("id") == "dryrun")
     assert 'if [[ "$MODE" == "full" ]]; then skip=(--skip publish_plan); fi' in step["run"]
     assert '"${skip[@]}"' in step["run"]
+
+
+def test_workflow_publish_commands_satisfy_the_real_parser(monkeypatch) -> None:
+    """The first live replay failed on a missing --summary (run 48915285006)."""
+    import shlex
+
+    from scripts import global_shadow_publish as module
+
+    calls = []
+    monkeypatch.setattr(module, "publish", lambda **kwargs: calls.append(kwargs) or 0)
+    text = Path(".github/workflows/global_refresh_shadow.yml").read_text(encoding="utf-8")
+    commands = re.findall(r"args=\((publish [^\n]*)\)\n", text)
+    assert len(commands) == 2
+    for command in commands:
+        assert module.main(shlex.split(command)) == 0
+    reports = [call["report_path"] for call in calls]
+    summaries = [call["summary_path"] for call in calls]
+    assert len(set(reports)) == len(set(summaries)) == 2

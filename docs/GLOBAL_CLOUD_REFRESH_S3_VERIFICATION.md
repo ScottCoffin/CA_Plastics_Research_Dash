@@ -6,8 +6,8 @@ evidence has been recorded. The cases do not authorize production cutover.
 
 | Case | Expected | Evidence to record | Status |
 | --- | --- | --- | --- |
-| 1. Baseline establishment | A clean namespace uploads and verifies all required shadow objects and manifests; no live key or pointer changes. | Full PUT plan, ledger entry, shadow manifest inventory, and live-pointer before/after digests. | not run |
-| 2. Identical repeat | The same revision and input digest plan zero object, manifest, and release-index PUTs; shadow `HEAD` is unchanged and the ledger records an idempotent completion. | Structured plan and provider operation counts. | not run |
+| 1. Baseline establishment | A clean namespace uploads and verifies all required shadow objects and manifests; no live key or pointer changes. | Full PUT plan, ledger entry, shadow manifest inventory, and live-pointer before/after digests. | **passed** 2026-12-12 (run 48915285006, below) |
+| 2. Identical repeat | The same revision and input digest plan zero object, manifest, and release-index PUTs; shadow `HEAD` is unchanged and the ledger records an idempotent completion. | Structured plan and provider operation counts. | open: the replay step stopped on a missing argument; fixed, needs a rerun |
 | 3. Changed candidate | One changed fixture object uploads with its manifest and release metadata; the prior release remains retained. | Per-key checksums and exact PUT counts. | not run |
 | 4. Interrupted upload | Retry resumes the same release without re-uploading verified bytes, and `HEAD` does not advance before verification. | Both run-attempt ledger entries and checksums. | not run |
 | 5. Concurrent California run | California and shadow runs do not cancel each other or overwrite shared keys; a changed candidate path causes stale-base rejection. | Actions timelines, changed-file list, and live manifest digests. | not run |
@@ -15,7 +15,7 @@ evidence has been recorded. The cases do not authorize production cutover.
 | 7. Rollback | A disposable test pointer returns to the prior verified manifest set and retained objects remain readable. | Before/after pointer values and checksum probes. Do not use the production pointer. | not run |
 | 8. Quota stop | Each fixture plan above a guardrail stops before any public write and reports the reason. | Operation-class totals, projected storage, and Actions summary. | not run |
 | 9. Retention | A replaced release remains retained through day 30 and becomes eligible only after expiry and reference checks. | Ledger deadlines and deletion dry-run plan. | not run |
-| 10. Pages/Worker isolation | The trial release is absent from live Pages paths and Workers continue resolving live manifests. | Artifact manifest, live file hashes, and Worker configuration diff. | not run |
+| 10. Pages/Worker isolation | The trial release is absent from live Pages paths and Workers continue resolving live manifests. | Artifact manifest, live file hashes, and Worker configuration diff. | **partly passed** 2026-12-12: no reader or Worker code names the shadow prefix and live pointers are unchanged; the Pages candidate was not packaged |
 
 ## How to run the cases
 
@@ -94,3 +94,33 @@ The six offline findings were repaired before any hosted shadow release:
 6. A candidate matching main now inspects the existing branch. The PR workflow closes it only when its exact diff against main is empty and all branch commits have the bot author name and email (`test_matching_main_refuses_non_bot_existing_branch`, `test_matching_main_retains_changed_bot_branch`).
 
 Offline acceptance: 65 focused/publisher tests passed. Ruff check, Ruff format check, `git diff --check`, and both workflow YAML parses passed. No hosted release was attempted; live verification cases above remain open.
+
+## First live baseline (2026-12-12, run 48915285006, commit 7b2cecd54)
+
+Inputs: mode `full`, baseline and apply on, namespace `trial-48915285006-legacy-7b2cecd54679`.
+
+| Measure | Value |
+| --- | --- |
+| Build and checks | 79 min (01:50 to 03:10 UTC); regions 47 min, aggregates 9 min; peak memory 3.3 GB |
+| Publish step | 143 min (03:10 to 05:33 UTC) with 32 workers: planning about 25 min, upload about 100 min, final reread about 15 min |
+| PUTs | 134,525 objects, 204 manifests, 1 release index, 185 ledger saves, 1 `HEAD`: 134,916 in total |
+| Reads | 538,700 |
+| Stored in the namespace | 2.00 GB (the public bucket is now 5.26 GB in 315,792 objects; the private bucket 0.54 GB) |
+| Sent | 9.96 GB, because the 43 MB ledger was saved 185 times. This is traffic, not storage |
+| Release | `ab317795336a...`, ledger status `verified`, 134,525 of 134,525 objects verified |
+
+**Case 1 passed.** The manifests of 218 live R2 scopes were hashed while the shadow upload was running (after the
+separate region publish of the same night) and again after it finished. All that could be read are identical. Eleven do
+not exist by design; five timed out in the second pass and were read again with the same hashes.
+
+**Case 2 is open.** The in-run replay stopped at once: the step did not pass the required `--summary`. The Pages candidate
+was skipped because it depends on the replay. `test_workflow_publish_commands_satisfy_the_real_parser` now runs every
+publish command in the workflow through the real argument parser.
+
+**This release must not be promoted.** The cloud store still holds author caches from 2026-12-02. The new
+`scripts/check_region_regression.py` compared the shadow copy of France with the live page: authors with a career
+start year fall from 1,854 to 0, and authors with a citation count from 1,848 to 146. The check exits 1. See the lead
+amendments in `GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`.
+
+Follow-ups for slice 4: the ledger should not repeat every key at each checkpoint (80% of the traffic), and the storage
+guard counts only its own namespace, not the whole account.

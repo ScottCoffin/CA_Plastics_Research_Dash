@@ -165,7 +165,7 @@ jobs:
           BASELINE: ${{ inputs.baseline }}
         run: |
           set -euo pipefail
-          args=(publish --namespace "$SHADOW_NAMESPACE" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" --revision-id "$REVISION_ID" --input-digest "$INPUT_DIGEST" --aggregate-root data/interim/global_refresh/aggregate --report-json global_shadow_replay.json)
+          args=(publish --namespace "$SHADOW_NAMESPACE" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" --revision-id "$REVISION_ID" --input-digest "$INPUT_DIGEST" --aggregate-root data/interim/global_refresh/aggregate --report-json global_shadow_replay.json --summary global_shadow_replay.md)
           if [[ "$BASELINE" == "true" ]]; then args+=(--baseline); fi
           python scripts/global_shadow_publish.py "${args[@]}"
           python - <<'PY'
@@ -193,6 +193,7 @@ jobs:
         if: always()
         run: |
           if [[ -f global_shadow_summary.md ]]; then cat global_shadow_summary.md >> "$GITHUB_STEP_SUMMARY"; else echo "## Global shadow publish" >> "$GITHUB_STEP_SUMMARY"; echo "Publish did not produce a summary." >> "$GITHUB_STEP_SUMMARY"; fi
+          if [[ -f global_shadow_replay.md ]]; then echo '### Replay' >> "$GITHUB_STEP_SUMMARY"; cat global_shadow_replay.md >> "$GITHUB_STEP_SUMMARY"; fi
           if [[ -f dryrun_report.json ]]; then echo "" >> "$GITHUB_STEP_SUMMARY"; echo 'Dry-run report: `dryrun_report.json` (in the evidence artifact)' >> "$GITHUB_STEP_SUMMARY"; fi
 
       - name: Upload shadow evidence and Pages candidate
@@ -205,6 +206,7 @@ jobs:
             global_shadow_plan.json
             global_shadow_summary.md
             global_shadow_replay.json
+            global_shadow_replay.md
           if-no-files-found: warn
           retention-days: 30
 

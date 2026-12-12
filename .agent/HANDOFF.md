@@ -1,33 +1,28 @@
-# Handoff — 2026-12-12 — Ubuntu laptop ready; ingest and CI fixes wait for a GitHub sign-in
+# Handoff — 2026-12-12 — Shadow baseline verified; cutover waits for H93
 
 ## In progress
 
-Two OpenAlex fetches fill the ignored cache `data/interim/region_author_metrics.json` (logs `scratch/backfill_series2.log`,
-`scratch/career_batch8_fetch.log`). They resume from the cache if interrupted. Local commits are NOT pushed: this machine has no
-GitHub sign-in (H91). `git status` should show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
+A plan-only shadow run in namespace `trial-48915285006-legacy-7b2cecd54679` may be running (`gh run list --workflow
+global_refresh_shadow.yml`). It shows how many objects a second build changes. Nothing else is running. `git status` should
+show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
 
 ## Done this session
 
-- Ubuntu 24.04 set up without sudo (details: MEMORY "How to run", first bullet). Clean-worktree gate: 4,898 passed, 20 skipped
-  (3.14); 4,851 passed, 47 skipped (CI parity, 3.11 without node_modules). Worker: 457 passed, tsc ok. Framework build: 2,391 pages.
-- INGEST-COMMIT: the daily ingest failed on 12-08, 12-10 and 12-11 at its commit step (exit 128: `region_registry.js` unstaged).
-  Reproduced and fixed against a local bare remote. The high-water mark lives in the lost commit, so the next good run re-reads
-  the missed window.
-- CI-RED: CI had failed since 627d3c145 (a runtime test needed jsdom, which CI does not install). Fixed.
-- LINUX-PORT: ux19, the sigma bench and `smoke_framework_pages.py` fall back to Playwright Chromium (`scripts/browser_launch.py`).
-- 377 tracked files had CRLF from the folder copy; now LF. Stale `C:/codexws` worktree records pruned.
+- Daily ingest repaired and green twice; countries past the 200-group cap are back in Explore.
+- GLOBAL-CLOUD-REFRESH: baseline applied (134,525 objects, 2.00 GB), live pointers unchanged. Slice 4 contract and a
+  regression guard are ready. The cloud store holds author caches from 2026-12-02, so its output must not go live yet.
+- REGION-CAREER batch 8 and yearly citations for every region are live (R2 80,470 PUTs, replay 0). 199 of 208 complete.
+- Cook Islands, Solomon Islands, Tonga and Tuvalu have pages (no works in the 2026-11-25 corpus yet).
+- EXPLORE-DEEPDIVE slice 5: 75 of 75 live views clean. GX-6 and AUTHOR-PROFILE-ONE closed. Launch kit drafted.
 
 ## Next task
 
-1. After H91: `git pull --rebase`, push, confirm CI is green, then `gh workflow run ingest_works.yml` and confirm that its
-   "Commit generated outputs" step passes.
-2. GLOBAL-CLOUD-REFRESH: `gh workflow run global_refresh_shadow.yml -f mode=full -f baseline=true -f apply=true` (about 135k PUTs;
-   local December counter 309,168 of the 800k ceiling), then the replay (must plan 0), then the slice 3 matrix in
-   `docs/GLOBAL_CLOUD_REFRESH_S3_VERIFICATION.md`. Then EXPLORE-DEEPDIVE slice 5.
-3. Regions: when both fetches are complete, rebuild with `build_region_batch.py --jobs 3` (all regions for the yearly series;
-   france, japan and brazil for batch 8), revert timestamp-only JSON (`scratch/ts_only.py`), publish with
-   `publish_region_r2.py --all --remote` then `--apply`, replay 0, live check.
-4. REGION-CAREER next: united-kingdom, spain, south-korea, germany, indonesia, italy, india, united-states, china.
+1. Read the plan-only run. If it plans few PUTs, dispatch the same inputs with `apply=true`; the in-run replay must be 0
+   (S3 case 2). If it plans most objects again, find the field that changes on each build (likely `generated_at`) first.
+2. After H93: upload a new private seed (`scripts/global_store_r2.py pack`, then `upload --apply`), then the slice 4 workers.
+3. REGION-CAREER batch 9 after 00:00 UTC: united-kingdom (~1,860 credits), then spain (~2,120). Check the free budget
+   first and leave about 4,000 credits for CI.
+4. After H92: update `CITATION.cff` and README to the global site and prepare the Zenodo release.
 
 ## Gotchas
 
@@ -48,5 +43,5 @@ GitHub sign-in (H91). `git status` should show only the owner's `AGENTS.md`/`CLA
 
 ## Needs owner input
 
-HUMAN_TASKS "Do now": **H91 (GitHub sign-in, blocks pushes and cloud runs)**, H89 (Search Console validation), H87 (113 national
-awards to review), H39, H28, H42; H58 optional. `wrangler login` is needed only before the next Worker deploy.
+HUMAN_TASKS "Do now": **H93 (approve automatic country refresh)**, **H92 (read the launch kit)**, H89, H87, H39, H28, H42; H58
+optional. The next Worker deploy needs `wrangler login`; until then ambassadors cannot pick the four new countries.
