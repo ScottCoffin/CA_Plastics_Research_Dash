@@ -80,5 +80,6 @@ in `scratch/finish_review/` and `scratch/plat2/` stand in as the fidelity eviden
 - Evidence-grid counts and the network are illustrative and labelled (PLAT-2b waits on H30).
 - `papers.json` licence sentences are truncated in the source `credits.json` (for example
   "CC-BY 4"); every page is CC BY (no NC), and the footer credits use full titles.
-- Country counts are capped at 200 countries by OpenAlex `group_by` (missing countries have at
-  most 1 work each).
+- OpenAlex `group_by` returns at most 200 groups per request. Full windows are supplemented for
+  known registry countries; `truncated_windows` lists only windows that remain incomplete after
+  those requests.

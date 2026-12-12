@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import fnmatch
 import importlib.util
 import json
 import sys
@@ -283,3 +284,50 @@ def test_ingest_commit_stages_every_region_route_output() -> None:
         assert any(path in line for line in add_lines), (
             f"{path} is not staged by the ingest commit step"
         )
+
+    def load(name: str, filename: str):
+        module_spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / filename)
+        assert module_spec is not None and module_spec.loader is not None
+        module = importlib.util.module_from_spec(module_spec)
+        sys.modules[name] = module
+        module_spec.loader.exec_module(module)
+        return module
+
+    profiles = load("build_region_profiles", "build_region_profiles.py")
+    profile_paths = {
+        *(ROOT / "site" / region.slug / "expert.html" for region in profiles.REGIONS),
+        profiles.PROFILE_CSS,
+        profiles.PROFILE_TOKENS_CSS,
+        profiles.RUNTIME_DIR / "atlas.js",
+        profiles.RUNTIME_DIR / "region_registry.js",
+    }
+    groups = load("build_groups", "build_groups.py")
+    roster = json.loads(groups.ROSTER_PATH.read_text(encoding="utf-8"))
+    group_paths = {
+        groups.GROUPS_DIR / name for name in groups.build_outputs(roster, groups.CURATION_DIR)
+    }
+    for path in profile_paths | group_paths:
+        relative = path.relative_to(ROOT).as_posix()
+        assert any(
+            relative in line
+            or any(fnmatch.fnmatchcase(relative, word.strip("'\"")) for word in line.split())
+            or path.parent.relative_to(ROOT).as_posix() in line
+            or any(
+                relative.startswith(word.strip("'\"").rstrip("/") + "/")
+                for word in line.split()
+                if word.strip("'\"").startswith("site/") and "*" not in word
+            )
+            for line in add_lines
+        ), f"{relative} is not staged by the ingest commit step"
+
+    all_runs = "\n".join(step.get("run", "") for step in steps)
+    route_at = all_runs.index("python scripts/build_region_routes.py\n")
+    explore_at = all_runs.index("python scripts/build_global_explore.py ||")
+    profile_at = all_runs.index("python scripts/build_region_profiles.py\n")
+    groups_at = all_runs.index("python scripts/build_groups.py\n")
+    check_at = all_runs.index("python scripts/build_region_routes.py --check")
+    commit_at = all_runs.index('git commit -m "chore: refresh OpenAlex works data"')
+    assert route_at < explore_at < profile_at < groups_at < check_at < commit_at
+    assert all_runs.index("python scripts/build_region_profiles.py --check") < commit_at
+    assert all_runs.index("python scripts/build_groups.py --check") < commit_at
+    assert all_runs.index("python scripts/build_global_explore.py --check") < commit_at

@@ -249,13 +249,14 @@ def test_a_full_group_limit_is_flagged_as_truncated(
     monkeypatch.setattr(bgc, "_request_json", fake)
     run = _run(tmp_path)
     try:
-        result = run.window_counts(config, bgc.windows(NOW)[0])
+        result = run.window_counts(config, bgc.windows(NOW)[0], known_codes=["ZZ"])
     finally:
         run.close()
     assert result.truncated is True
     assert len(result.counts) == 200
     assert result.works == 5000
-    assert len(fake.urls) == 1  # no page 2: OpenAlex refuses it
+    assert len(fake.urls) == 2
+    assert result.truncated is True
 
 
 def test_fewer_than_the_group_limit_is_complete(
@@ -263,7 +264,8 @@ def test_fewer_than_the_group_limit_is_complete(
 ) -> None:
     codes = [a + b for a in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" for b in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"]
     short = {"meta": {"count": 900}, "group_by": [{"key": c, "count": 1} for c in codes[:199]]}
-    monkeypatch.setattr(bgc, "_request_json", FakeOpenAlex({TOTAL: short}))
+    fake = FakeOpenAlex({TOTAL: short})
+    monkeypatch.setattr(bgc, "_request_json", fake)
     run = _run(tmp_path)
     try:
         result = run.window_counts(config, bgc.windows(NOW)[0])
@@ -271,6 +273,85 @@ def test_fewer_than_the_group_limit_is_complete(
         run.close()
     assert result.truncated is False
     assert len(result.counts) == 199
+    assert len(fake.urls) == 1
+
+
+def test_full_window_supplements_requested_codes_and_ignores_coauthor_leaks(
+    tmp_path: Path, config: dict[str, Any], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    primary_groups = [{"key": f"{i:02d}", "count": 1} for i in range(200)]
+    primary = {"meta": {"count": 5000}, "group_by": primary_groups}
+    supplement = {
+        "meta": {"count": 3},
+        "group_by": [
+            {"key": "CK", "count": 2},
+            {"key": "AA", "count": 99},  # co-author leakage outside the requested code set
+        ],
+    }
+
+    class Client:
+        urls: list[str] = []
+
+        def __call__(self, url: str, *, logger: Any, attempts: int = 4) -> dict[str, Any]:
+            self.urls.append(url)
+            query = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+            logger.record(
+                source="openalex",
+                method="GET",
+                url=url,
+                status_code=200,
+                credits=10,
+                cost_usd=Decimal("0.001"),
+            )
+            return supplement if "authorships.countries:CK" in query["filter"][0] else primary
+
+    client = Client()
+    monkeypatch.setattr(bgc, "_request_json", client)
+    run = _run(tmp_path)
+    try:
+        result = run.window_counts(config, bgc.windows(NOW)[0], known_codes=["CK"])
+    finally:
+        run.close()
+    assert result.counts["CK"] == 2
+    assert "AA" not in result.counts
+    assert result.truncated is False
+    assert len(client.urls) == 2
+
+
+def test_truncated_supplement_preserves_committed_count(
+    tmp_path: Path, config: dict[str, Any], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    primary = {
+        "meta": {"count": 5000},
+        "group_by": [{"key": f"{i:02d}", "count": 1} for i in range(200)],
+    }
+    supplement = {
+        "meta": {"count": 900},
+        "group_by": [{"key": f"X{i:02d}", "count": 1} for i in range(200)],
+    }
+
+    class Client:
+        def __init__(self) -> None:
+            self.urls: list[str] = []
+
+        def __call__(self, url: str, *, logger: Any, attempts: int = 4) -> dict[str, Any]:
+            self.urls.append(url)
+            query = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+            logger.record(source="openalex", method="GET", url=url, status_code=200, credits=10)
+            return supplement if "authorships.countries:CK" in query["filter"][0] else primary
+
+    client = Client()
+    monkeypatch.setattr(bgc, "_request_json", client)
+    run = _run(tmp_path)
+    try:
+        result = run.window_counts(
+            config, bgc.windows(NOW)[0], known_codes=["CK"], committed_counts={"CK": 7}
+        )
+    finally:
+        run.close()
+    assert result.counts["CK"] == 7
+    assert result.truncated is True
+    assert len(client.urls) == 2
 
 
 def test_a_run_never_starts_a_request_that_could_pass_60_credits(
@@ -278,6 +359,7 @@ def test_a_run_never_starts_a_request_that_could_pass_60_credits(
 ) -> None:
     # Each request costs 20 credits. After two, the spend is 40, and a third could take the
     # run to 70 in the worst case (3 attempts x 10), so it must not start.
+    monkeypatch.setattr(bgc, "RUN_CREDIT_CAP", Decimal(60))
     fake = FakeOpenAlex(_bodies(recorded), credits=20)
     monkeypatch.setattr(bgc, "_request_json", fake)
     run = _run(tmp_path)
@@ -294,9 +376,10 @@ def test_a_run_never_starts_a_request_that_could_pass_60_credits(
     assert len(fake.urls) == 2
 
 
-def test_the_fifth_request_is_refused(
+def test_budget_guard_refuses_requests_beyond_the_run_credit_cap(
     tmp_path: Path, config: dict[str, Any], monkeypatch: pytest.MonkeyPatch, recorded: dict
 ) -> None:
+    monkeypatch.setattr(bgc, "RUN_CREDIT_CAP", Decimal(60))
     fake = FakeOpenAlex(_bodies(recorded), credits=10)
     monkeypatch.setattr(bgc, "_request_json", fake)
     run = _run(tmp_path)
@@ -304,7 +387,7 @@ def test_the_fifth_request_is_refused(
     try:
         for label in ("a", "b", "c", "d"):
             run.get(url, label)
-        with pytest.raises(bgc.FetchError, match="request cap of 4"):
+        with pytest.raises(bgc.FetchError, match="run credit cap"):
             run.get(url, "e")
     finally:
         run.close()
@@ -387,7 +470,7 @@ def test_main_writes_the_payload_and_stays_under_the_run_cap(
     assert payload["totals"] == {"works_all": recorded["meta"]["count"], "works_week": 7}
     assert payload[WEEK] == {"IN": 2, "US": 4}
     assert payload[RECENT] == dict(sorted(_expected(recorded["group_by"][:3]).items()))
-    assert len(fake.urls) == 3
+    assert len(fake.urls) == 4
     assert (tmp_path / "raw" / f"{TOTAL}.json").exists()
     usage = tmp_path / "api_usage.jsonl"
     summary = [
@@ -395,8 +478,8 @@ def test_main_writes_the_payload_and_stays_under_the_run_cap(
         for line in usage.read_text(encoding="utf-8").splitlines()
         if '"run_summary"' in line
     ][-1]
-    assert summary["credits_total"] == 30.0
-    assert summary["request_count"] == 3
+    assert summary["credits_total"] == 40.0
+    assert summary["request_count"] == 4
 
 
 def test_main_serves_a_fresh_cache_without_a_call(
@@ -438,7 +521,7 @@ def test_main_force_refetches_a_fresh_cache(
     fake = FakeOpenAlex(_bodies(recorded))
     monkeypatch.setattr(bgc, "_request_json", fake)
     assert bgc.main([*_cli_args(tmp_path, out), "--force"]) == 0
-    assert len(fake.urls) == 3
+    assert len(fake.urls) == 4
 
 
 def test_dry_run_prints_redacted_urls_and_makes_no_call(

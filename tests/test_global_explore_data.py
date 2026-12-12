@@ -299,6 +299,15 @@ def _synthetic(tmp_path: Path, *, trend: Any = None) -> dict[str, Path]:
             {"query_version": "plastic-v3.1", "fetched_at": FETCHED_AT, "scopes": {}},
         ),
         "metadata": _write_json(tmp_path / "build_metadata.json", {"counts": {"works": 7}}),
+        "regions": _write_json(
+            tmp_path / "regions.json",
+            {
+                "regions": [
+                    {"kind": "country", "iso": code, "works": count}
+                    for code, count in {"AA": 10, "BB": 20, "SM": 3, "US": 5, "AG": 4}.items()
+                ]
+            },
+        ),
     }
 
 
@@ -370,8 +379,35 @@ def test_the_build_is_byte_identical_for_the_same_inputs(tmp_path: Path) -> None
     assert payload["sample"] == json.loads(paths["sample"].read_text(encoding="utf-8"))
 
 
-def test_check_passes_on_the_committed_explore_json() -> None:
-    assert build.main(["--check"]) == 0
+def test_registry_country_with_works_cannot_disappear_from_explore(tmp_path: Path) -> None:
+    paths = _synthetic(tmp_path)
+    paths["regions"].write_text(
+        json.dumps({"regions": [{"kind": "country", "iso": "CK", "works": 2}]}),
+        encoding="utf-8",
+    )
+    with pytest.raises(ValueError, match="registry countries with works > 0.*CK"):
+        build.build(**paths)
+
+
+def test_country_without_a_region_page_waits_with_a_warning(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    paths = _synthetic(tmp_path)
+    isos = [country["iso"] for country in build.build(**paths)["countries"]]
+    kept, dropped = isos[:-1], isos[-1]
+    paths["regions"].write_text(
+        json.dumps({"regions": [{"kind": "country", "iso": iso, "works": 1} for iso in kept]}),
+        encoding="utf-8",
+    )
+    capsys.readouterr()
+    assert [country["iso"] for country in build.build(**paths)["countries"]] == kept
+    assert f"left out of explore.json: {dropped}" in capsys.readouterr().err
+
+
+def test_committed_countries_have_a_name_and_a_continent() -> None:
+    for country in json.loads((GLOBAL / "explore.json").read_text(encoding="utf-8"))["countries"]:
+        assert country["name"] != country["iso"], country["iso"]
+        assert country["continent"] != "Other", country["iso"]
 
 
 def test_check_fails_on_a_modified_copy(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:

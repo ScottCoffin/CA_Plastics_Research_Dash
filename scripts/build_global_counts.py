@@ -7,13 +7,14 @@ One ``group_by=authorships.countries`` request per window, each under the active
 * ``recent_5y_by_country``: the current year and the four before it;
 * ``new_this_week_by_country``: publication date in the last seven days, today included.
 
-OpenAlex returns at most 200 groups per group_by and refuses page 2 (HTTP 400). A window that
-fills all 200 places is listed in ``truncated_windows``, and its smallest countries may be
-missing. The result is ``site/data/global/global_counts.json``. It is cached per query version
-and refreshed after seven days or with ``--force``. A run makes three OpenAlex requests, never
-spends more than 60 credits (``RUN_CREDIT_CAP``), and the daily ceilings in ``config/budget.yml``
-still apply. Each response is also saved under ``data/raw/global_counts/`` (git-ignored) as the
-record of what OpenAlex returned.
+OpenAlex returns at most 200 groups per group_by and refuses page 2 (HTTP 400). When a window
+fills all 200 places, supplementary country-filtered requests recover known registry countries
+missing from the first response. ``truncated_windows`` lists only windows that remain incomplete.
+The result is ``site/data/global/global_counts.json``. It is cached per query version
+and refreshed after seven days or with ``--force``. A run makes three base OpenAlex requests and
+one supplementary request per full window and batch, subject to the request, 120-credit
+(``RUN_CREDIT_CAP``), and daily budget guards. Each response is also saved under
+``data/raw/global_counts/`` (git-ignored) as the record of what OpenAlex returned.
 
 Usage:
     py -3.14 scripts/build_global_counts.py --dry-run   # print the redacted URLs, no call
@@ -54,13 +55,13 @@ from atlas.util.cost import ApiCostLogger  # noqa: E402
 SOURCE = (
     "OpenAlex works group_by=authorships.countries under the active query: all years; "
     "the last 5 publication years; publication date in the last 7 days; "
-    "at most 200 countries per window (the group_by limit)"
+    "at most 200 groups per request, supplemented for known registry countries when full"
 )
 GROUP_FIELD = "authorships.countries"
 # group_by returns at most this many groups, from page 1 only (page 2 is HTTP 400).
 GROUP_LIMIT = 200
 # Three windows make three requests; four is the ceiling.
-MAX_REQUESTS = 4
+MAX_REQUESTS = 20
 # One logical request is at most this many HTTP attempts through the shared request path.
 MAX_HTTP_ATTEMPTS = 3
 # A search-filter count costs 10 credits (measured 2026-11-09), and an attempt with unknown
@@ -68,7 +69,7 @@ MAX_HTTP_ATTEMPTS = 3
 ATTEMPT_CREDITS = UNKNOWN_429_CREDITS
 # Reserved before each logical request, so retries inside it cannot take the run past the cap.
 WORST_CASE_CREDITS = ATTEMPT_CREDITS * MAX_HTTP_ATTEMPTS
-RUN_CREDIT_CAP = Decimal(60)
+RUN_CREDIT_CAP = Decimal(120)
 RECENT_YEARS = 5
 NEW_DAYS = 7
 # The "new this week" window goes stale quickly, so cached results expire after a week.
@@ -76,6 +77,7 @@ MAX_AGE = timedelta(days=7)
 MAX_URL_CHARS = 8000
 COUNTRY_CODE = re.compile(r"[A-Z]{2}")
 DEFAULT_OUTPUT = ROOT / "site" / "data" / "global" / "global_counts.json"
+DEFAULT_REGIONS = ROOT / "site" / "data" / "global" / "regions.json"
 DEFAULT_CONFIG = ROOT / "config" / "queries.yml"
 DEFAULT_BUDGET = ROOT / "config" / "budget.yml"
 DEFAULT_USAGE_LOG = ROOT / "data" / "logs" / "api_usage.jsonl"
@@ -125,6 +127,35 @@ def build_url(config: Mapping[str, Any], window: Window) -> str:
     if len(url) > MAX_URL_CHARS:
         raise FetchError(f"request URL is {len(url)} characters; limit is {MAX_URL_CHARS}")
     return url
+
+
+def build_country_url(config: Mapping[str, Any], window: Window, codes: Sequence[str]) -> str:
+    """Build a group_by request restricted to a bounded OR batch of countries."""
+
+    filters = [openalex_filter(config), *type_filters(config), *window.extra_filters]
+    filters.append(f"authorships.countries:{'|'.join(codes)}")
+    params = {"filter": ",".join(filters), "group_by": GROUP_FIELD, "per_page": GROUP_LIMIT}
+    url = f"{OPENALEX_BASE}/works?{urllib.parse.urlencode(params)}"
+    if len(url) > MAX_URL_CHARS:
+        raise FetchError(f"request URL is {len(url)} characters; limit is {MAX_URL_CHARS}")
+    return url
+
+
+def registry_country_codes(path: Path = DEFAULT_REGIONS) -> list[str]:
+    """ISO codes for registry countries, excluding the California subregion."""
+
+    try:
+        regions = json.loads(path.read_text(encoding="utf-8"))["regions"]
+    except (OSError, json.JSONDecodeError, KeyError, TypeError) as exc:
+        raise FetchError(f"cannot read country registry {path}: {exc}") from exc
+    return sorted(
+        {
+            str(region.get("iso", "")).upper()
+            for region in regions
+            if str(region.get("iso", "")).upper() != "US-CA"
+            and COUNTRY_CODE.fullmatch(str(region.get("iso", "")).upper())
+        }
+    )
 
 
 def redact(url: str) -> str:
@@ -212,7 +243,7 @@ class BudgetedRun:
         budget_path: Path = DEFAULT_BUDGET,
         env_path: Path = DEFAULT_ENV,
     ) -> None:
-        # No caller cap here: the 60-credit cap is this run's own limit, and the daily
+        # No caller cap here: the 120-credit cap is this run's own limit, and the daily
         # ceilings in config/budget.yml must not shrink to it.
         self.budget = resolve_openalex_budget(budget_path)
         self.prior_cost, self.prior_credits = daily_logged_usage(
@@ -283,8 +314,15 @@ class BudgetedRun:
             raise FetchError(f"run credit cap exceeded: {self.spent_credits} credits spent")
         return body
 
-    def window_counts(self, config: Mapping[str, Any], window: Window) -> WindowResult:
-        """Country counts and the works total for one window, from its single group_by."""
+    def window_counts(
+        self,
+        config: Mapping[str, Any],
+        window: Window,
+        *,
+        known_codes: Sequence[str] = (),
+        committed_counts: Mapping[str, int] | None = None,
+    ) -> WindowResult:
+        """Country counts and total, supplementing full group_by pages for known countries."""
 
         body = self.get(build_url(config, window), window.name)
         counts, skipped = country_counts(body)
@@ -294,17 +332,53 @@ class BudgetedRun:
                 file=sys.stderr,
             )
         groups = body.get("group_by") or []
-        return WindowResult(
-            counts=counts,
-            works=works_total(body),
-            truncated=len(groups) >= GROUP_LIMIT,
+        truncated = False
+        if len(groups) >= GROUP_LIMIT:
+            requested = sorted(set(known_codes) - counts.keys())
+            for start in range(0, len(requested), 100):
+                batch = requested[start : start + 100]
+                supplement = self.get(
+                    build_country_url(config, window, batch),
+                    f"{window.name}-supplement-{start // 100 + 1}",
+                )
+                extra, extra_skipped = country_counts(supplement)
+                if extra_skipped:
+                    print(
+                        f"warning: {window.name} supplement: ignored non-country keys "
+                        f"{sorted(extra_skipped)}",
+                        file=sys.stderr,
+                    )
+                # Co-author countries are included in OpenAlex's response; accept only this batch.
+                counts.update({code: extra[code] for code in batch if code in extra})
+                if len(supplement.get("group_by") or []) >= GROUP_LIMIT:
+                    unresolved = set(batch) - extra.keys()
+                    for code in unresolved:
+                        if committed_counts and code in committed_counts:
+                            counts[code] = committed_counts[code]
+                    truncated = truncated or bool(unresolved)
+        return WindowResult(counts=counts, works=works_total(body), truncated=truncated)
+
+
+def collect(
+    config: Mapping[str, Any],
+    run: BudgetedRun,
+    now: datetime,
+    *,
+    known_codes: Sequence[str] = (),
+    committed: Mapping[str, Mapping[str, int]] | None = None,
+) -> dict[str, WindowResult]:
+    """Run the windows and return their results by window name."""
+
+    committed = committed or {}
+    return {
+        window.name: run.window_counts(
+            config,
+            window,
+            known_codes=known_codes,
+            committed_counts=committed.get(window.name),
         )
-
-
-def collect(config: Mapping[str, Any], run: BudgetedRun, now: datetime) -> dict[str, WindowResult]:
-    """Run the three windows in order and return their results by window name."""
-
-    return {window.name: run.window_counts(config, window) for window in windows(now)}
+        for window in windows(now)
+    }
 
 
 def sorted_counts(counts: Mapping[str, int]) -> dict[str, int]:
@@ -316,8 +390,8 @@ def build_payload(
 ) -> dict[str, Any]:
     """The global_counts.json payload. Countries with zero works are absent, not zero.
 
-    ``countries_with_works`` counts the countries in the total window. If that window is in
-    ``truncated_windows`` it is a lower bound, because OpenAlex stopped at 200 countries.
+    ``countries_with_works`` counts the countries in the total window. It is a lower bound only
+    when the total window remains in ``truncated_windows`` after supplementation.
     """
 
     total = results["total_by_country"]
@@ -372,7 +446,22 @@ def main(argv: Sequence[str] | None = None) -> int:
     run: BudgetedRun | None = None
     try:
         run = BudgetedRun(usage_log=args.usage_log, raw_dir=args.raw_dir, now=now)
-        payload = build_payload(version, now, collect(config, run, now))
+        previous = load_cache(args.output) or {}
+        committed = {
+            name: previous.get(name, {})
+            for name in ("total_by_country", "recent_5y_by_country", "new_this_week_by_country")
+        }
+        payload = build_payload(
+            version,
+            now,
+            collect(
+                config,
+                run,
+                now,
+                known_codes=registry_country_codes(),
+                committed=committed,
+            ),
+        )
     except (FetchError, ValueError) as exc:
         print(f"error: {exc}; no file written", file=sys.stderr)
         return 1

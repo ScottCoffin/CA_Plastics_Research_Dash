@@ -37,6 +37,7 @@ DEFAULT_COUNTS = GLOBAL / "global_counts.json"
 DEFAULT_TREND = ROOT / "site" / "data" / "global" / "trend_global.json"
 DEFAULT_SAMPLE = GLOBAL / "explore_sample.json"
 DEFAULT_OUTPUT = GLOBAL / "explore.json"
+DEFAULT_REGIONS = GLOBAL / "regions.json"
 
 CALIFORNIA = "US-CA"
 # The California atlas's own works count (counts.works in its build metadata, rebuilt daily).
@@ -48,15 +49,15 @@ NUM = re.compile(r"(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)")
 
 CONTINENTS = {
     "Africa": "AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG EH ER ET GA GH GM GN GQ GW KE KM LR LS LY "
-    "MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG ZA ZM ZW",
+    "MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW",
     "Asia": "AE AF AM AZ BD BH BN BT CN CY GE HK ID IL IN IQ IR JO JP KG KH KP KR KW KZ LA LB LK "
     "MM MN MO MV MY NP OM PH PK PS QA SA SG SY TH TJ TL TM TR TW UZ VN YE",
     "Europe": "AL AT BA BE BG BY CH CZ DE DK EE ES FI FO FR GB GI GR HR HU IE IS IT JE LT LU LV MC "
     "MD ME MK MT NL NO PL PT RO RS RU SE SI SJ SK SM UA XK",
     "North America": "AG AW BB BM BS BZ CA CR CU CW DM DO GD GL GP GT HN HT JM KN LC MX NI PA PR "
-    "SV TT US VI",
+    "SV TC TT US VG VI",
     "South America": "AR BO BR CL CO EC FK GF GY PE PY SR UY VE",
-    "Oceania": "AU FJ FM GU NC NZ PF PG PW SB VU",
+    "Oceania": "AU CK FJ FM GU KI MH NC NR NU NZ PF PG PW SB TO TV VU WS",
 }
 CONTINENT_OF = {c: k for k, v in CONTINENTS.items() for c in v.split()}
 
@@ -102,6 +103,7 @@ FALLBACK_NAMES = {
     "BB": "Barbados",
     "BH": "Bahrain",
     "BM": "Bermuda",
+    "CK": "Cook Islands",
     "CV": "Cabo Verde",
     "CW": "Curaçao",
     "DM": "Dominica",
@@ -128,8 +130,10 @@ FALLBACK_NAMES = {
     "SG": "Singapore",
     "SJ": "Svalbard and Jan Mayen",
     "SM": "San Marino",
+    "TC": "Turks and Caicos Islands",
     "VI": "U.S. Virgin Islands",
     "XK": "Kosovo",
+    "YT": "Mayotte",
 }
 
 
@@ -267,6 +271,7 @@ def build(
     trend: Path = DEFAULT_TREND,
     sample: Path = DEFAULT_SAMPLE,
     metadata: Path = DEFAULT_METADATA,
+    regions: Path = DEFAULT_REGIONS,
 ) -> dict[str, Any]:
     """The explore.json payload, rebuilt from the input files."""
 
@@ -275,6 +280,7 @@ def build(
     counts_doc = _load(counts)
     trend_doc = _load(trend)
     sample_doc = _load(sample)
+    registry = _load(regions).get("regions", [])
     california_works = (_load(metadata).get("counts") or {}).get("works")
 
     rows = raster_doc["world"].split("|")
@@ -308,6 +314,30 @@ def build(
         }
         for code in codes
     ]
+    # Every listed country links to its region page, so a country OpenAlex starts to report waits
+    # until it has an entry in regions/_registry.yml and a region build (docs/REGION_PAGES.md).
+    with_page = {region.get("iso") for region in registry if region.get("kind") == "country"}
+    waiting = [country["iso"] for country in countries if country["iso"] not in with_page]
+    if waiting:
+        print(
+            "::warning::countries with works but no region page, left out of explore.json: "
+            + ", ".join(waiting),
+            file=sys.stderr,
+        )
+        countries = [country for country in countries if country["iso"] in with_page]
+    country_rows = {country["iso"] for country in countries}
+    missing = sorted(
+        str(region.get("iso"))
+        for region in registry
+        if region.get("kind") == "country"
+        and region.get("iso") != CALIFORNIA
+        and int(region.get("works") or 0) > 0
+        and region.get("iso") not in country_rows
+    )
+    if missing:
+        raise ValueError(
+            "registry countries with works > 0 are missing from explore.json: " + ", ".join(missing)
+        )
     return {
         "grid": {"cols": ncols, "rows": len(rows), "u": u, "v": v, "y0": y0, "w": world_doc["w"]},
         "countries": countries,
@@ -344,6 +374,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--trend", type=Path, default=DEFAULT_TREND)
     ap.add_argument("--sample", type=Path, default=DEFAULT_SAMPLE)
     ap.add_argument("--metadata", type=Path, default=DEFAULT_METADATA)
+    ap.add_argument("--regions", type=Path, default=DEFAULT_REGIONS)
     ap.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     ap.add_argument(
         "--check", action="store_true", help="exit 1 unless the output matches a rebuild"
@@ -357,6 +388,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             counts=args.counts,
             trend=args.trend,
             sample=args.sample,
+            metadata=args.metadata,
+            regions=args.regions,
         )
     except (OSError, KeyError, ValueError) as exc:
         print(f"error: {exc}", file=sys.stderr)

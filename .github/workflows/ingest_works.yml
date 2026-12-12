@@ -167,6 +167,12 @@ jobs:
           # per-country map/count file built from them. A failure keeps yesterday's files.
           python scripts/fetch_global_explore_sample.py || echo "::warning::explore sample not refreshed; keeping the committed file"
           python scripts/build_global_explore.py || echo "::warning::explore.json not rebuilt; keeping the committed file"
+          python scripts/build_region_profiles.py
+          python scripts/build_groups.py
+          python scripts/build_region_routes.py --check
+          python scripts/build_region_profiles.py --check
+          python scripts/build_groups.py --check
+          python scripts/build_global_explore.py --check
           # PLAT-2b landing evidence grid: 30 count queries (~300 credits, daily cache). A failure keeps yesterday's file.
           python scripts/fetch_evidence_cells.py || echo "::warning::evidence cells not refreshed; keeping the committed file"
 
@@ -296,12 +302,15 @@ jobs:
             site/data/california/expert_badges.json \
             site/data/california/journal_metrics.json \
             site/data/global/global_counts.json \
-            site/data/global/world_raster.json             site/data/global/explore_sample.json             site/data/global/explore.json site/data/global/evidence_cells.json \
+            site/data/global/world_raster.json \
+            site/data/global/explore_sample.json \
+            site/data/global/explore.json site/data/global/evidence_cells.json \
             site/data/global/denominators.json \
             site/data/california/network_metrics.json
           # The denominator cache is optional on the first run (created by the fetch above).
           if [[ -f data/interim/denominator_series_cache.json ]]; then git add -f data/interim/denominator_series_cache.json; fi
           git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views site/data/global/regions.json framework/src/components/region_registry.js worker/src/regions.generated.ts
+          git add -A 'site/*/expert.html' site/assets/region-data site/assets/pv-profile.css site/assets/pv-tokens.css site/data/global/groups
           # build_region_routes.py writes this receipt only once a pilot region moves to R2.
           if [[ -f src/atlas/regions/hosting_sizes.json ]]; then git add src/atlas/regions/hosting_sizes.json; fi
           git diff --cached --quiet && echo "No generated output changes" && exit 0

@@ -16656,6 +16656,7 @@
         "cg_77e01bf9ceb18d9f",
         "cg_7b0fb4eb7afe8cdc",
         "cg_7bd6fd573cad79b9",
+        "cg_81c9a8c76b7b9444",
         "cg_85d1df911ecc9beb",
         "cg_8ae10b7c8231e372",
         "cg_8d02b88298b4817d",
@@ -16689,8 +16690,8 @@
       "coverage": {
         "schema": "cg-coverage-v1",
         "generated_from": "2026-12-06",
-        "denominator_note": "Based on 0 of 62 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
-        "roster_total": 62,
+        "denominator_note": "Based on 0 of 63 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "roster_total": 63,
         "tagged_total": 0,
         "by_region": {
           "Melanesia": {
@@ -16710,6 +16711,18 @@
             "tagged": 0,
             "status": {
               "unlabelled": 59,
+              "assigned": 0,
+              "ambassador_tagged": 0,
+              "reviewed": 0,
+              "group_confirmed": 0,
+              "cannot_determine": 0
+            }
+          },
+          "Polynesia": {
+            "roster": 1,
+            "tagged": 0,
+            "status": {
+              "unlabelled": 1,
               "assigned": 0,
               "ambassador_tagged": 0,
               "reviewed": 0,
@@ -16754,14 +16767,26 @@
               "group_confirmed": 0,
               "cannot_determine": 0
             }
+          },
+          "WS": {
+            "roster": 1,
+            "tagged": 0,
+            "status": {
+              "unlabelled": 1,
+              "assigned": 0,
+              "ambassador_tagged": 0,
+              "reviewed": 0,
+              "group_confirmed": 0,
+              "cannot_determine": 0
+            }
           }
         },
         "by_ambassador_region": {
           "none": {
-            "roster": 62,
+            "roster": 63,
             "tagged": 0,
             "status": {
-              "unlabelled": 62,
+              "unlabelled": 63,
               "assigned": 0,
               "ambassador_tagged": 0,
               "reviewed": 0,
@@ -16776,7 +16801,7 @@
       "tree": {
         "schema": "cg-tree-v1",
         "generated_from": "2026-12-06",
-        "denominator_note": "Based on 0 of 62 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "denominator_note": "Based on 0 of 63 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
         "default_hierarchy": "geography",
         "hierarchies": {
           "geography": {
@@ -16785,7 +16810,7 @@
             "label": "All roster organisations",
             "counts": {
               "tagged": 0,
-              "roster": 62,
+              "roster": 63,
               "distinct": 0
             },
             "children": [
@@ -16881,6 +16906,41 @@
                     ]
                   }
                 ]
+              },
+              {
+                "id": "geography/Polynesia",
+                "level": "region",
+                "label": "Polynesia",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Polynesia/WS",
+                    "level": "country",
+                    "label": "WS",
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    },
+                    "children": [
+                      {
+                        "id": "geography/Polynesia/WS/not_yet_tagged",
+                        "level": "not_yet_tagged",
+                        "label": "Not yet tagged (1)",
+                        "count": 1,
+                        "counts": {
+                          "tagged": 0,
+                          "roster": 1,
+                          "distinct": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -16890,18 +16950,18 @@
             "label": "function",
             "counts": {
               "tagged": 0,
-              "roster": 62,
+              "roster": 63,
               "distinct": 0
             },
             "children": [
               {
                 "id": "function/not_yet_tagged",
                 "level": "not_yet_tagged",
-                "label": "Not yet tagged (62)",
-                "count": 62,
+                "label": "Not yet tagged (63)",
+                "count": 63,
                 "counts": {
                   "tagged": 0,
-                  "roster": 62,
+                  "roster": 63,
                   "distinct": 0
                 }
               }
@@ -16913,18 +16973,18 @@
             "label": "centrality",
             "counts": {
               "tagged": 0,
-              "roster": 62,
+              "roster": 63,
               "distinct": 0
             },
             "children": [
               {
                 "id": "centrality/not_yet_tagged",
                 "level": "not_yet_tagged",
-                "label": "Not yet tagged (62)",
-                "count": 62,
+                "label": "Not yet tagged (63)",
+                "count": 63,
                 "counts": {
                   "tagged": 0,
-                  "roster": 62,
+                  "roster": 63,
                   "distinct": 0
                 }
               }
@@ -16938,18 +16998,18 @@
             "label": "function",
             "counts": {
               "tagged": 0,
-              "roster": 62,
+              "roster": 63,
               "distinct": 0
             },
             "children": [
               {
                 "id": "function/not_yet_tagged",
                 "level": "not_yet_tagged",
-                "label": "Not yet tagged (62)",
-                "count": 62,
+                "label": "Not yet tagged (63)",
+                "count": 63,
                 "counts": {
                   "tagged": 0,
-                  "roster": 62,
+                  "roster": 63,
                   "distinct": 0
                 }
               }
@@ -16961,18 +17021,18 @@
             "label": "centrality",
             "counts": {
               "tagged": 0,
-              "roster": 62,
+              "roster": 63,
               "distinct": 0
             },
             "children": [
               {
                 "id": "centrality/not_yet_tagged",
                 "level": "not_yet_tagged",
-                "label": "Not yet tagged (62)",
-                "count": 62,
+                "label": "Not yet tagged (63)",
+                "count": 63,
                 "counts": {
                   "tagged": 0,
-                  "roster": 62,
+                  "roster": 63,
                   "distinct": 0
                 }
               }
@@ -16983,7 +17043,7 @@
       "flows": {
         "schema": "cg-flows-v1",
         "generated_from": "2026-12-06",
-        "denominator_note": "Based on 0 of 62 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "denominator_note": "Based on 0 of 63 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
         "sankey": {
           "stages": [
             "sector",
@@ -17019,7 +17079,7 @@
       "graph": {
         "schema": "cg-graph-v1",
         "generated_from": "2026-12-06",
-        "denominator_note": "Based on 0 of 62 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "denominator_note": "Based on 0 of 63 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
         "edge_types": [
           "assignment",
           "affiliation",
@@ -60650,6 +60710,149 @@
       }
     },
     {
+      "key": "country:TC",
+      "kind": "country",
+      "label": "Turks and Caicos Islands",
+      "parent": "continent:North America",
+      "iso": "TC",
+      "group_ids": [],
+      "coverage": {
+        "schema": "cg-coverage-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "roster_total": 0,
+        "tagged_total": 0,
+        "by_region": {},
+        "by_country": {},
+        "by_ambassador_region": {},
+        "weekly_tagged": [],
+        "languages": {}
+      },
+      "tree": {
+        "schema": "cg-tree-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "default_hierarchy": "geography",
+        "hierarchies": {
+          "geography": {
+            "id": "geography",
+            "level": "root",
+            "label": "All roster organisations",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          }
+        },
+        "hierarchies_all_activities": {
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          }
+        }
+      },
+      "flows": {
+        "schema": "cg-flows-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "sankey": {
+          "stages": [
+            "sector",
+            "centrality",
+            "activity"
+          ],
+          "nodes": [],
+          "links": []
+        },
+        "participation": {
+          "research_monitoring_n": 0,
+          "with_f5_value_n": 0,
+          "counts": {
+            "contractual": 0,
+            "contributory": 0,
+            "collaborative": 0,
+            "co_created": 0,
+            "collegial": 0,
+            "not_applicable": 0,
+            "not_set": 0
+          }
+        },
+        "activity_combinations": {
+          "min_group_size": 3,
+          "ordering": "by frequency of tag combinations",
+          "combinations": [],
+          "other": {
+            "combinations": 0,
+            "groups": 0
+          }
+        }
+      },
+      "graph": {
+        "schema": "cg-graph-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "edge_types": [
+          "assignment",
+          "affiliation",
+          "co_occurrence"
+        ],
+        "layout": {
+          "algorithm": "ForceAtlas2 (networkx)",
+          "seed": 42,
+          "iterations": 200,
+          "edge_types": [
+            "assignment",
+            "affiliation"
+          ]
+        },
+        "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+        "nodes": [],
+        "edges": []
+      }
+    },
+    {
       "key": "country:TD",
       "kind": "country",
       "label": "Chad",
@@ -65940,6 +66143,274 @@
       }
     },
     {
+      "key": "country:WS",
+      "kind": "country",
+      "label": "Samoa",
+      "parent": "continent:Oceania",
+      "iso": "WS",
+      "group_ids": [
+        "cg_81c9a8c76b7b9444"
+      ],
+      "coverage": {
+        "schema": "cg-coverage-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "roster_total": 1,
+        "tagged_total": 0,
+        "by_region": {
+          "Polynesia": {
+            "roster": 1,
+            "tagged": 0,
+            "status": {
+              "unlabelled": 1,
+              "assigned": 0,
+              "ambassador_tagged": 0,
+              "reviewed": 0,
+              "group_confirmed": 0,
+              "cannot_determine": 0
+            }
+          }
+        },
+        "by_country": {
+          "WS": {
+            "roster": 1,
+            "tagged": 0,
+            "status": {
+              "unlabelled": 1,
+              "assigned": 0,
+              "ambassador_tagged": 0,
+              "reviewed": 0,
+              "group_confirmed": 0,
+              "cannot_determine": 0
+            }
+          }
+        },
+        "by_ambassador_region": {
+          "none": {
+            "roster": 1,
+            "tagged": 0,
+            "status": {
+              "unlabelled": 1,
+              "assigned": 0,
+              "ambassador_tagged": 0,
+              "reviewed": 0,
+              "group_confirmed": 0,
+              "cannot_determine": 0
+            }
+          }
+        },
+        "weekly_tagged": [],
+        "languages": {}
+      },
+      "tree": {
+        "schema": "cg-tree-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "default_hierarchy": "geography",
+        "hierarchies": {
+          "geography": {
+            "id": "geography",
+            "level": "root",
+            "label": "All roster organisations",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Polynesia",
+                "level": "region",
+                "label": "Polynesia",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Polynesia/WS",
+                    "level": "country",
+                    "label": "WS",
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    },
+                    "children": [
+                      {
+                        "id": "geography/Polynesia/WS/not_yet_tagged",
+                        "level": "not_yet_tagged",
+                        "label": "Not yet tagged (1)",
+                        "count": 1,
+                        "counts": {
+                          "tagged": 0,
+                          "roster": 1,
+                          "distinct": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "function/not_yet_tagged",
+                "level": "not_yet_tagged",
+                "label": "Not yet tagged (1)",
+                "count": 1,
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                }
+              }
+            ]
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "centrality/not_yet_tagged",
+                "level": "not_yet_tagged",
+                "label": "Not yet tagged (1)",
+                "count": 1,
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                }
+              }
+            ]
+          }
+        },
+        "hierarchies_all_activities": {
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "function/not_yet_tagged",
+                "level": "not_yet_tagged",
+                "label": "Not yet tagged (1)",
+                "count": 1,
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                }
+              }
+            ]
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "centrality/not_yet_tagged",
+                "level": "not_yet_tagged",
+                "label": "Not yet tagged (1)",
+                "count": 1,
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                }
+              }
+            ]
+          }
+        }
+      },
+      "flows": {
+        "schema": "cg-flows-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "sankey": {
+          "stages": [
+            "sector",
+            "centrality",
+            "activity"
+          ],
+          "nodes": [],
+          "links": []
+        },
+        "participation": {
+          "research_monitoring_n": 0,
+          "with_f5_value_n": 0,
+          "counts": {
+            "contractual": 0,
+            "contributory": 0,
+            "collaborative": 0,
+            "co_created": 0,
+            "collegial": 0,
+            "not_applicable": 0,
+            "not_set": 0
+          }
+        },
+        "activity_combinations": {
+          "min_group_size": 3,
+          "ordering": "by frequency of tag combinations",
+          "combinations": [],
+          "other": {
+            "combinations": 0,
+            "groups": 0
+          }
+        }
+      },
+      "graph": {
+        "schema": "cg-graph-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "edge_types": [
+          "assignment",
+          "affiliation",
+          "co_occurrence"
+        ],
+        "layout": {
+          "algorithm": "ForceAtlas2 (networkx)",
+          "seed": 42,
+          "iterations": 200,
+          "edge_types": [
+            "assignment",
+            "affiliation"
+          ]
+        },
+        "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+        "nodes": [],
+        "edges": []
+      }
+    },
+    {
       "key": "country:XK",
       "kind": "country",
       "label": "Kosovo",
@@ -66088,6 +66559,149 @@
       "label": "Yemen",
       "parent": "continent:Asia",
       "iso": "YE",
+      "group_ids": [],
+      "coverage": {
+        "schema": "cg-coverage-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "roster_total": 0,
+        "tagged_total": 0,
+        "by_region": {},
+        "by_country": {},
+        "by_ambassador_region": {},
+        "weekly_tagged": [],
+        "languages": {}
+      },
+      "tree": {
+        "schema": "cg-tree-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "default_hierarchy": "geography",
+        "hierarchies": {
+          "geography": {
+            "id": "geography",
+            "level": "root",
+            "label": "All roster organisations",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          }
+        },
+        "hierarchies_all_activities": {
+          "function": {
+            "id": "function",
+            "level": "root",
+            "label": "function",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          },
+          "centrality": {
+            "id": "centrality",
+            "level": "root",
+            "label": "centrality",
+            "counts": {
+              "tagged": 0,
+              "roster": 0,
+              "distinct": 0
+            },
+            "children": []
+          }
+        }
+      },
+      "flows": {
+        "schema": "cg-flows-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "sankey": {
+          "stages": [
+            "sector",
+            "centrality",
+            "activity"
+          ],
+          "nodes": [],
+          "links": []
+        },
+        "participation": {
+          "research_monitoring_n": 0,
+          "with_f5_value_n": 0,
+          "counts": {
+            "contractual": 0,
+            "contributory": 0,
+            "collaborative": 0,
+            "co_created": 0,
+            "collegial": 0,
+            "not_applicable": 0,
+            "not_set": 0
+          }
+        },
+        "activity_combinations": {
+          "min_group_size": 3,
+          "ordering": "by frequency of tag combinations",
+          "combinations": [],
+          "other": {
+            "combinations": 0,
+            "groups": 0
+          }
+        }
+      },
+      "graph": {
+        "schema": "cg-graph-v1",
+        "generated_from": "2026-12-06",
+        "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+        "edge_types": [
+          "assignment",
+          "affiliation",
+          "co_occurrence"
+        ],
+        "layout": {
+          "algorithm": "ForceAtlas2 (networkx)",
+          "seed": 42,
+          "iterations": 200,
+          "edge_types": [
+            "assignment",
+            "affiliation"
+          ]
+        },
+        "caution": "The view reflects tagged groups only; absence of edges reflects missing data. Co-occurrence of tags is not a partnership.",
+        "nodes": [],
+        "edges": []
+      }
+    },
+    {
+      "key": "country:YT",
+      "kind": "country",
+      "label": "Mayotte",
+      "parent": "continent:Africa",
+      "iso": "YT",
       "group_ids": [],
       "coverage": {
         "schema": "cg-coverage-v1",
