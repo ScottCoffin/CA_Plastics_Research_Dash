@@ -5,7 +5,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2087; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- Works in the v3.1 corpus: 2090; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
 - California institutions with at least one non-excluded v3.1 work: 210.
 - Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 210, one row each in `config/institution_types.csv`.
 - type_source: owner_override 60, owner_reviewed 58, rule 92.
@@ -13,7 +13,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 - Old top-100 review list: 100 institutions; 54 remain in the v3.1 top 100; 46 drop out. 72 of the old list are on the site.
 - Newly in the v3.1 top 100: 46; written to `data/processed/institution_review_needs_v31.csv`.
 - Owner overrides: 71 rows; 60 apply to site institutions. Not used on the site (no v3.1 works): I1295908608, I204866599, I2801272649, I2801403999, I2802673095, I4210094059, I4210110459, I4210117038, I4210133819, I4210161945, I4405283712.
-- Rank 100 is a tie: 27 institutions share the cut-off count of 2 work(s) (ranks 94 to 120); ties are ordered by inst_id, so membership at the boundary is arbitrary.
+- Rank 100 is a tie: 28 institutions share the cut-off count of 2 work(s) (ranks 94 to 121); ties are ordered by inst_id, so membership at the boundary is arbitrary.
 
 ## Method
 
@@ -32,13 +32,13 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 2 | I97018004 | Stanford University | 183 | private | owner_reviewed | old top 100 |
 | 3 | I95457486 | University of California, Berkeley | 164 | UC | owner_reviewed | old top 100 |
 | 4 | I103635307 | University of California, Riverside | 130 | UC | owner_reviewed | old top 100 |
-| 5 | I36258959 | University of California San Diego | 112 | UC | owner_reviewed | old top 100 |
+| 5 | I36258959 | University of California San Diego | 113 | UC | owner_reviewed | old top 100 |
 | 6 | I154570441 | University of California, Santa Barbara | 111 | UC | owner_reviewed | old top 100 |
 | 7 | I161318765 | University of California, Los Angeles | 102 | UC | owner_reviewed | old top 100 |
 | 8 | I1174212 | University of Southern California | 70 | private | owner_reviewed | old top 100 |
-| 9 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
-| 10 | I150209017 | Scripps Institution of Oceanography | 65 | UC | owner_reviewed | old top 100 |
-| 11 | I180670191 | University of California, San Francisco | 51 | UC | owner_reviewed | old top 100 |
+| 9 | I150209017 | Scripps Institution of Oceanography | 66 | UC | owner_reviewed | old top 100 |
+| 10 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
+| 11 | I180670191 | University of California, San Francisco | 52 | UC | owner_reviewed | old top 100 |
 | 12 | I204250578 | University of California, Irvine | 47 | UC | owner_reviewed | old top 100 |
 | 13 | I11006740 | Southern California Coastal Water Research Project | 44 | JPA | owner_override | new |
 | 14 | I185103710 | University of California, Santa Cruz | 44 | UC | owner_reviewed | old top 100 |
