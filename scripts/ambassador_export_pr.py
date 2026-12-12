@@ -1861,7 +1861,9 @@ def run(args: argparse.Namespace) -> int:
         append_merges(args.group_merges_file, merge_rows)
     if args.summary_file:
         write_text(args.summary_file, summary_markdown(applier, since, newest))
-    write_text(args.since_file, json.dumps(new_state, indent=2) + "\n")
+    # An unchanged watermark keeps its bytes: a reformatted file would open an empty pull request.
+    if (newest, sorted(new_boundary)) != (since, sorted(boundary)) or not args.since_file.exists():
+        write_text(args.since_file, json.dumps(new_state, indent=2) + "\n")
     labels_state = "updated" if applier.labels_changed else "unchanged"
     additions_state = "updated" if applier.additions_changed else "unchanged"
     print(

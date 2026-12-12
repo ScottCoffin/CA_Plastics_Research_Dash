@@ -112,6 +112,15 @@ def _labels(root: Path) -> list[dict]:
         return list(csv.DictReader(h))
 
 
+def test_empty_export_changes_no_file(work: Path) -> None:
+    """An empty export must not open a pull request, so no tracked file may change."""
+    export = {"submissions": [], "case_answers": []}
+    (work / "export.json").write_text(json.dumps(export), "utf-8")
+    before = {p: p.read_bytes() for p in work.rglob("*") if p.is_file()}
+    assert MOD.main(_args(work)) == 0
+    assert {p: p.read_bytes() for p in work.rglob("*") if p.is_file()} == before
+
+
 def test_confirm_sets_status_and_credit(work: Path, capsys) -> None:
     assert MOD.main(_args(work)) == 0
     funding = _section(_region(work), "funding")
