@@ -1,0 +1,39 @@
+{
+  "accuracy_rule": "Validated requires human-labelled gold data; no regional gold labels are available. Small counts are marked insufficient data; other tags are experimental.",
+  "as_of": "2026-11-26T01:15:33Z",
+  "cooccurrence": {
+    "min_pair_n": 5,
+    "pairs": [],
+    "variant": "unscreened_domain_tags",
+    "window": "complete_years",
+    "window_years": {
+      "from": null,
+      "to": null
+    }
+  },
+  "generated_at": "2026-12-12T04:43:55+00:00",
+  "last_complete_year": null,
+  "lens": {
+    "caption": "Lens counts are not available for this regional export.",
+    "framing_rule": "not computed",
+    "message": "No regional analytic lens is computed.",
+    "series": [],
+    "status": "not_available"
+  },
+  "notice": "These are unscreened OpenAlex query hits. Topic tags are provisional domain labels; no regional relevance screening has been applied.",
+  "page_scope": "Counts and shares of unscreened Tonga works by publication year. This is not a measure of importance.",
+  "plastic_related_by_year": [],
+  "region_name": "Tonga",
+  "schema": "bq4-v1",
+  "scope": "tonga",
+  "tags": [],
+  "tags_excluded": [],
+  "unit": "unscreened Tonga work",
+  "version": {
+    "builder": "scripts/build_topics_json.py",
+    "file": "topics_timeseries.json",
+    "region": "tonga",
+    "schema": "bq4-v1",
+    "source": "region index domain_tags"
+  }
+}

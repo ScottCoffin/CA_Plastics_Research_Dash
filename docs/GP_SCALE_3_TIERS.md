@@ -102,3 +102,12 @@ rebuilt group files passed `scripts/build_groups.py --check`.
 The clean snapshot passed 4,534 Python tests, 411 Worker tests, and the Framework build. R2
 published 29 objects totaling 15,754 bytes, and a comparison against the new manifest planned
 zero additional writes.
+
+## Cook Islands, Solomon Islands, Tonga and Tuvalu on 2026-12-12
+
+The supplementary country count (INGEST-DERIVED) found two works each for these four countries, which had no region
+page and were therefore left out of Explore with a warning. `scripts/add_registry_countries.py` now also reads
+`global_counts.json`, so its `--check` reports any country in that state. All four are registered. The pinned global
+partition has no works for them yet, so their pages say that none were found in the current search and invite a local
+collaborator. The cloud refresh builds registered countries only, so registration had to come first; the pages gain
+their works once a refreshed partition includes them.

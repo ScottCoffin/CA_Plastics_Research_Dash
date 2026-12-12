@@ -1,10 +1,11 @@
 """Add one planned registry entry per country missing from ``regions/_registry.yml`` (GP-SCALE-2).
 
-Country sources: ``site/data/global/explore.json`` (``countries``: iso, name) and
-``site/data/global/countries.json`` (``countries``: iso, works_total). Countries are matched on
-ISO code. A country is already covered when a registry entry's predicate lists its code in
-``country_codes`` and carries no subdivision filter (so California, which lists ``US`` with
-subdivision rules, does not cover the United States).
+Country sources: ``site/data/global/explore.json`` (``countries``: iso, name),
+``site/data/global/countries.json`` (``countries``: iso, works_total), and
+``site/data/global/global_counts.json`` (``total_by_country``: ISO code to works). Countries are
+matched on ISO code. A country is already covered when a registry entry's predicate lists its
+code in ``country_codes`` and carries no subdivision filter (so California, which lists ``US``
+with subdivision rules, does not cover the United States).
 
 New entries are appended as text, after every existing line, so existing entries, comments and
 order are untouched. Each entry: tier B when countries.json has 50 or more works (else C),
@@ -39,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_REGISTRY = ROOT / "regions" / "_registry.yml"
 DEFAULT_EXPLORE = ROOT / "site" / "data" / "global" / "explore.json"
 DEFAULT_COUNTRIES = ROOT / "site" / "data" / "global" / "countries.json"
+DEFAULT_COUNTS = ROOT / "site" / "data" / "global" / "global_counts.json"
 DEFAULT_FRAMEWORK_SRC = ROOT / "framework" / "src"
 
 TIER_B_MIN_WORKS = 50
@@ -57,6 +59,10 @@ NAME_OVERRIDES = {
     "VI": "U.S. Virgin Islands",
     "WS": "Samoa",
     "YT": "Mayotte",
+    "CK": "Cook Islands",
+    "SB": "Solomon Islands",
+    "TO": "Tonga",
+    "TV": "Tuvalu",
 }
 # Predicate keys that narrow a region below a whole country.
 SUBDIVISION_KEYS = (
@@ -108,8 +114,8 @@ def _read_json(path: Path) -> dict:
         return json.load(handle)
 
 
-def load_countries(explore_path: Path, countries_path: Path) -> list[Country]:
-    """Union of explore.json and countries.json by ISO code, skipping pseudo-countries."""
+def load_countries(explore_path: Path, countries_path: Path, counts_path: Path) -> list[Country]:
+    """Union the three country sources by ISO code, skipping pseudo-countries and zero counts."""
     names: dict[str, str] = {}
     for entry in _read_json(explore_path)["countries"]:
         names.setdefault(entry.get("iso") or "", (entry.get("name") or "").strip())
@@ -118,12 +124,18 @@ def load_countries(explore_path: Path, countries_path: Path) -> list[Country]:
         iso = entry.get("iso") or ""
         works[iso] = int(entry.get("works_total") or 0)
         names.setdefault(iso, (entry.get("name") or "").strip())
+    for iso, value in _read_json(counts_path)["total_by_country"].items():
+        count = int(value or 0)
+        if count <= 0:
+            continue
+        works.setdefault(iso, count)
+        names.setdefault(iso, "")
 
     countries: list[Country] = []
     for iso in sorted(names):
         if not re.fullmatch(r"[A-Z]{2}", iso) or iso in PSEUDO_CODES:
             continue
-        name = NAME_OVERRIDES.get(iso) or names[iso]
+        name = NAME_OVERRIDES.get(iso) or ("" if names[iso] == iso else names[iso])
         if not name:
             raise RefusedError(f"country {iso} has no name in the source files")
         countries.append(Country(iso=iso, name=name, works=works.get(iso, 0)))
@@ -225,7 +237,7 @@ def _select(
 def run(args: argparse.Namespace) -> int:
     registry_path = Path(args.registry)
     regions = load_registry(registry_path).regions
-    countries = load_countries(Path(args.explore), Path(args.countries))
+    countries = load_countries(Path(args.explore), Path(args.countries), Path(args.counts))
     missing = plan_entries(countries, regions, reserved_slugs(Path(args.framework_src)))
 
     if args.check:
@@ -265,6 +277,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--registry", default=str(DEFAULT_REGISTRY))
     parser.add_argument("--explore", default=str(DEFAULT_EXPLORE))
     parser.add_argument("--countries", default=str(DEFAULT_COUNTRIES))
+    parser.add_argument("--counts", default=str(DEFAULT_COUNTS))
     parser.add_argument("--framework-src", default=str(DEFAULT_FRAMEWORK_SRC))
     parser.add_argument(
         "--limit", type=int, default=None, help="add only the first N new countries"

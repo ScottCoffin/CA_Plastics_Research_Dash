@@ -134,6 +134,7 @@ FALLBACK_NAMES = {
     "VI": "U.S. Virgin Islands",
     "XK": "Kosovo",
     "YT": "Mayotte",
+    "TV": "Tuvalu",
 }
 
 

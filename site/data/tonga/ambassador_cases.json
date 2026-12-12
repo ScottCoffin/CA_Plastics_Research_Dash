@@ -1,0 +1,46 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-12T04:44:29Z",
+  "region": "tonga",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-a3edcdeb97ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Tonga?",
+      "evidence": {
+        "institution_id": "I44666525",
+        "institution_name": "University of the South Pacific",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Tonga\""
+        ],
+        "affiliation_examples": [
+          "The University of the South Pacific, Tonga Campus, Taufa’ahau Road, Tongatapu, Tonga"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

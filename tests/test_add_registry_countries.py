@@ -87,6 +87,9 @@ def workdir(tmp_path: Path) -> Path:
     (tmp_path / "regions" / "_registry.yml").write_text(TINY_REGISTRY, encoding="utf-8")
     (tmp_path / "explore.json").write_text(json.dumps(EXPLORE), encoding="utf-8")
     (tmp_path / "countries.json").write_text(json.dumps(COUNTRIES), encoding="utf-8")
+    (tmp_path / "global_counts.json").write_text(
+        json.dumps({"total_by_country": {}}), encoding="utf-8"
+    )
     (tmp_path / "framework" / "src").mkdir(parents=True)
     return tmp_path
 
@@ -99,6 +102,8 @@ def _args(workdir: Path, *extra: str) -> list[str]:
         str(workdir / "explore.json"),
         "--countries",
         str(workdir / "countries.json"),
+        "--counts",
+        str(workdir / "global_counts.json"),
         "--framework-src",
         str(workdir / "framework" / "src"),
         *extra,
@@ -235,6 +240,41 @@ def test_check_exits_one_while_missing_and_zero_after_write(workdir):
     assert _registry_text(workdir) == before
     script.main(_args(workdir))
     assert script.main(_args(workdir, "--check")) == 0
+
+
+def test_counts_only_country_is_proposed_and_check_exits_one(workdir, capsys):
+    (workdir / "global_counts.json").write_text(
+        json.dumps({"total_by_country": {"CK": 18}}), encoding="utf-8"
+    )
+    assert script.main(_args(workdir, "--dry-run")) == 0
+    assert "cook-islands  tier C  CK  Cook Islands" in capsys.readouterr().out
+    assert script.main(_args(workdir, "--check")) == 1
+
+
+def test_zero_work_counts_code_is_ignored(workdir, capsys):
+    (workdir / "global_counts.json").write_text(
+        json.dumps({"total_by_country": {"CK": 0}}), encoding="utf-8"
+    )
+    assert script.main(_args(workdir, "--dry-run")) == 0
+    assert "cook-islands" not in capsys.readouterr().out
+
+
+def test_unknown_counts_code_without_name_is_refused(workdir, capsys):
+    (workdir / "global_counts.json").write_text(
+        json.dumps({"total_by_country": {"QQ": 3}}), encoding="utf-8"
+    )
+    assert script.main(_args(workdir, "--dry-run")) == 2
+    assert "QQ has no name" in capsys.readouterr().err
+
+
+def test_pseudo_codes_from_counts_are_skipped(workdir, capsys):
+    (workdir / "global_counts.json").write_text(
+        json.dumps({"total_by_country": {"XX": 3, "EU": 5}}), encoding="utf-8"
+    )
+    assert script.main(_args(workdir, "--dry-run")) == 0
+    out = capsys.readouterr().out
+    assert "pseudo-region" not in out
+    assert "european-union" not in out
 
 
 def test_collision_with_framework_route_is_refused(workdir):

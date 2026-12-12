@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Author profile · Plastiverse Live</title>
+  <link rel="icon" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/region_shell.css">
+</head>
+<body>
+  <main>
+    <h1>Opening author profile</h1>
+    <p id="redirect-message">Each author now has one interactive profile with research topics, institution years, citations by year and a sortable table of works. Continue to the author profile.</p>
+    <p><a id="profile-fallback" href="../author">Open the author profile</a></p>
+  </main>
+  <script>
+    (() => {
+      const pathParts = location.pathname.split("/").filter(Boolean);
+      const scope = pathParts.length > 1 ? pathParts[pathParts.length - 2] : "";
+      const hash = new URLSearchParams(location.hash.slice(1));
+      const query = new URLSearchParams(location.search);
+      const id = (hash.get("author") || query.get("author") || query.get("id") || "").trim();
+      const recognised = ["q", "from", "to", "topic", "sort"];
+      const target = new URL("../author", location.href);
+      const next = new URLSearchParams({author: id, scope});
+      recognised.forEach((key) => {
+        if (hash.has(key)) next.set(key, hash.get(key));
+      });
+      const fallback = document.getElementById("profile-fallback");
+      if (/^[a-z0-9-]+$/.test(scope) && /^A\d+$/.test(id)) {
+        target.hash = next.toString();
+        fallback.href = target.href;
+        location.replace(target.href);
+      } else {
+        document.getElementById("redirect-message").textContent = "This author link is missing a valid author ID. Browse the region's authors list, or use the header search to find any author by name.";
+        fallback.href = new URL("authors", location.href).href;
+        fallback.textContent = "Browse authors";
+      }
+    })();
+  </script>
+</body>
+</html>
