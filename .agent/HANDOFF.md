@@ -1,26 +1,29 @@
-# Handoff — 2026-12-12 — Shadow baseline verified; cutover waits for H93
+# Handoff — 2026-12-12 — Cloud inputs are fixed; the weekly live release is being built
 
 ## In progress
 
-Nothing is running. `git status` should show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
+- Codex Sol `atlas155` (worktree `~/codexws/atlas155`, brief `scratch/brief_atlas155b.md`): `scripts/global_release.py`,
+  `global_release_weekly.yml` and the watchdog job. Review the 13 points of the brief before integration.
+- Codex Sol `atlas156` (brief `scratch/brief_atlas156.md`): stop tracking the exports of R2-tier regions in Git.
+- Hosted delta dry run 48997441041 on the current revision with the fresh author caches; the new `region_regression` phase must pass.
 
 ## Done this session
 
-- Daily ingest repaired and green twice; countries past the 200-group cap are back in Explore.
-- GLOBAL-CLOUD-REFRESH: baseline applied (134,525 objects, 2.00 GB), second release 1,119 objects,
-  replay 0, live pointers unchanged. Slice 4 contract and a
-  regression guard are ready. The cloud store holds author caches from 2026-12-02, so its output must not go live yet.
-- REGION-CAREER batch 8 and yearly citations for every region are live (R2 80,470 PUTs, replay 0). 199 of 208 complete.
-- Cook Islands, Solomon Islands, Tonga and Tuvalu have pages (no works in the 2026-11-25 corpus yet).
-- EXPLORE-DEEPDIVE slice 5: 75 of 75 live views clean. GX-6 and AUTHOR-PROFILE-ONE closed. Launch kit drafted.
+- The private store requires all three author caches above a size floor, and every cloud build compares its regions with the live site.
+- Author caches have their own snapshots (`caches/LATEST`), full builds restore CURRENT, and a delta build compares with RELEASED.
+- `scripts/region_release.py` backs up and restores live regions, aggregates and `_shared`.
+- `author_metrics_daily.yml` (04:40 UTC) fetches missing author rows and career years in the cloud.
+- Worker deployed (`e4064463`), private seed `seed/2026-12-12`, shadow live drill passed.
 
 ## Next task
 
-1. The new private seed is uploaded (`seed/2026-12-12`). Run the shadow build again and require `scripts/check_region_regression.py` to exit 0. Then the hosted S3 cases 5 and 6.
-2. Slice 4 workers per `docs/GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`. S3 cases 1-4, 7 and 8 have passed.
-3. REGION-CAREER batch 9 after 00:00 UTC: united-kingdom (~1,860 credits), then spain (~2,120). Check the free budget
-   first and leave about 4,000 credits for CI.
-4. After H92: update `CITATION.cff` and README to the global site and prepare the Zenodo release.
+1. Integrate atlas155 and atlas156, gate, push. `git rm --cached` the paths in `scratch/r2_untrack.txt` of atlas156.
+2. Seed the shared monthly PUT ledger: `global_release.py seed --month 2026-12 --writes <count in data/interim/r2_writes.json>`.
+3. Two-country live drill from Actions (`global_release_weekly.yml`, `only: uruguay jordan`, `apply: true`). It backs up, publishes, restores
+   and publishes again. The agent may undo this drill without asking; a larger rollback needs the owner.
+4. First full country release, then set the repository variable `ENABLE_GLOBAL_RELEASE=true`. Retire laptop publication after two healthy weeks.
+5. Check the first real run of `author_metrics_daily.yml` on 2026-12-13. Do NOT run REGION-CAREER batches on the laptop any more.
+6. After that: H92 again, `CITATION.cff`, README and the Zenodo release.
 
 ## Gotchas
 

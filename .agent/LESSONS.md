@@ -578,3 +578,6 @@ A 5,200-credit fetch, a 760-credit backfill and two ingest runs (about 2,000 eac
 
 ## 2026-12-12: Rehearse workflow steps from the repo root with the workflow's own arguments
 Packaging failed on `--candidate-root .`, and the pull request step would have refused its own unpacked folder. Unit tests used absolute temporary paths and saw neither. Run each late step of a long workflow locally, with its exact arguments and folder layout, before spending hours on a hosted run.
+
+## 2026-12-12: Check which copy of an input a restore really reads
+Uploading a fresh seed did not help delta builds: each stored revision names the seed it was born with, and its children inherit that name. The stale author caches would have returned on the first weekly run. After changing a stored input, restore it through the exact command of the consumer and compare checksums.
