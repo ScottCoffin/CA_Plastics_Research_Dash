@@ -78,6 +78,9 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
       (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
     );
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
+  if (scope && scope.slug !== "california") {
+    fixed = addScopePageMetadata(fixed, scope, scopeView || "index");
+  }
   const pageParts = page.split("/");
   const pageScope = registry.find(({slug}) => slug === pageParts[0]);
   const isEmptyScopeView = pageScope?.kind === "country" && (
@@ -132,6 +135,70 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
     throw new Error(`Unreplaced scope placeholder in ${page}`);
   }
   return output;
+}
+
+const SCOPE_VIEW_LABELS = Object.freeze({
+  index: "Overview",
+  evidence: "Evidence map",
+  authors: "Authors",
+  institutions: "Institutions",
+  network: "Collaboration network",
+  topics: "Topics",
+  about: "About",
+  search: "Search",
+  glossary: "Glossary",
+  institution: "Institution",
+  funding: "Funding",
+  monitoring: "Monitoring",
+  policy: "Policy",
+  resources: "Resources",
+});
+
+// "{where}" becomes "in <scope>" or "worldwide", so every indexable scope page has its own description.
+const SCOPE_VIEW_DESCRIPTIONS = Object.freeze({
+  index: "Plastics research {where}: an overview of publications, researchers, institutions and topics.",
+  evidence: "Evidence map of plastics research {where}: filter studies by topic, year and source.",
+  authors: "Find researchers who study plastics {where}, with their publications and topics.",
+  institutions: "Institutions that publish plastics research {where}, with their publications and topics.",
+  network: "Who works with whom in plastics research {where}: co-authorship between researchers.",
+  topics: "How the topics of plastics research {where} change over time.",
+  funding: "Who funds plastics research {where}: awards and acknowledged funders.",
+  about: "How the evidence on plastics research {where} is collected, screened and updated.",
+  glossary: "Plain-language definitions of terms used in the evidence on plastics research {where}.",
+  search: "Search publications, researchers and institutions in plastics research {where}.",
+});
+
+function escapeAttribute(value) {
+  return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    .replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function addScopePageMetadata(html, scope, view) {
+  const label = SCOPE_VIEW_LABELS[view] || "Research";
+  const title = view === "index"
+    ? `${scope.name} | Plastiverse Live`
+    : `${label} · ${scope.name} | Plastiverse Live`;
+  const where = scope.kind === "world" ? "worldwide" : `in ${scope.name}`;
+  const description = (SCOPE_VIEW_DESCRIPTIONS[view] || `${label} for plastics research {where}.`)
+    .replace("{where}", () => where);
+  const safeTitle = escapeAttribute(title);
+  const safeDescription = escapeAttribute(description);
+  let fixed = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${safeTitle}</title>`);
+  if (/<meta\b(?=[^>]*\bname=["']description["'])[^>]*>/i.test(fixed)) {
+    fixed = fixed.replace(/<meta\b(?=[^>]*\bname=["']description["'])[^>]*>/i,
+      `<meta name="description" content="${safeDescription}">`);
+  } else {
+    fixed = fixed.replace("</head>", `<meta name="description" content="${safeDescription}">\n</head>`);
+  }
+  if (/<meta\b(?=[^>]*\bproperty=["']og:title["'])[^>]*>/i.test(fixed)) {
+    fixed = fixed.replace(/<meta\b(?=[^>]*\bproperty=["']og:title["'])[^>]*>/i,
+      `<meta property="og:title" content="${safeTitle}">`);
+  }
+  if (/<meta\b(?=[^>]*\bproperty=["']og:description["'])[^>]*>/i.test(fixed)) {
+    fixed = fixed.replace(/<meta\b(?=[^>]*\bproperty=["']og:description["'])[^>]*>/i,
+      `<meta property="og:description" content="${safeDescription}">`);
+  }
+  return fixed;
 }
 
 // data/ and assets/ stay at the site root, so a page in a subfolder needs ../assets/ where the

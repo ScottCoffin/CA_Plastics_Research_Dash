@@ -330,7 +330,11 @@ const authors = fixHtml(
   authorsHtml,
   "kenya/authors"
 );
-assert.ok(authors.includes("<title>Authors | Plastiverse Live</title>"));
+assert.ok(authors.includes("<title>Authors · Kenya | Plastiverse Live</title>"));
+assert.ok(authors.includes(
+  '<meta name="description" content="Find researchers who study plastics in Kenya, ' +
+  'with their publications and topics.">'
+));
 assert.ok(authors.includes("Kenya</body>"));
 const aggregate = fixHtml(
   "<html><head></head><body>World</body></html>",
@@ -339,6 +343,26 @@ const aggregate = fixHtml(
 );
 assert.ok(aggregate.includes(
   '<link rel="canonical" href="https://plastiverse.live/world/evidence">'
+));
+const social = fixHtml(
+  '<html><head><title>Evidence | Plastiverse Live</title>' +
+    '<meta name="description" content="Generic.">' +
+    '<meta property="og:title" content="Evidence">' +
+    '<meta property="og:description" content="Generic."></head><body></body></html>',
+  "a-b/evidence",
+  [{slug: "a-b", name: "A & B", kind: "continent", templated: true}]
+);
+assert.ok(social.includes("<title>Evidence map · A &amp; B | Plastiverse Live</title>"));
+assert.ok(social.includes(
+  '<meta name="description" content="Evidence map of plastics research in A &amp; B: ' +
+  'filter studies by topic, year and source.">'
+));
+assert.ok(social.includes(
+  '<meta property="og:title" content="Evidence map · A &amp; B | Plastiverse Live">'
+));
+assert.ok(social.includes(
+  '<meta property="og:description" content="Evidence map of plastics research in A &amp; B: ' +
+  'filter studies by topic, year and source.">'
 ));
 const countryIndex = fixHtml(
   "<html><head></head><body>Kenya</body></html>",
@@ -421,14 +445,14 @@ const overview = fixHtml(
   "kenya/index"
 );
 // The brand is named once: the Framework " | Plastiverse Live" suffix is dropped.
-assert.ok(overview.includes("<title>Kenya \u00b7 Plastiverse Live</title>"));
+assert.ok(overview.includes("<title>Kenya | Plastiverse Live</title>"));
 const coteHtml = '<html><head><title>ATLAS-SCOPE-NAME-TOKEN \u00b7 Plastiverse Live | ' +
   'Plastiverse Live</title></head><body></body></html>';
 const cote = fixHtml(
   coteHtml,
   "cote-d-ivoire/index"
 );
-assert.ok(cote.includes("<title>C\u00f4te d&#x27;Ivoire \u00b7 Plastiverse Live</title>"));
+assert.ok(cote.includes("<title>C\u00f4te d&#x27;Ivoire | Plastiverse Live</title>"));
 assert.throws(
   () => fixHtml(
     "<html><head></head><body>" + "ATLAS-SCOPE-NAME-TOKEN</body></html>",
