@@ -169,3 +169,23 @@ that none were left.
 | 7. Rollback | `HEAD` returned to the first release, and all 12 of its objects read back with the right checksum. Publishing the second release again wrote no objects |
 | 8. Quota stop | The write cap, the read limit and the storage limit each stopped the run with no PUT |
 | 9. Retention | Deadline recorded as 30 days after the replacement. The publisher has no delete path |
+
+## Two-country live drill from GitHub Actions (2026-12-12)
+
+`global_release_weekly.yml` with `apply: true` and `only: uruguay jordan` published both countries to the live keys, checked them, and
+restored the old version.
+
+| Run | Result |
+| --- | --- |
+| 49006679051 | Stopped in the `checks` phase after 77 minutes, before any live write. About 200 regions that the release does not rebuild looked stale, because `works_detail.json` had left Git and the daily counts are read from it. `_added_by_day` in `build_region_pages.py` now falls back to the published `region.json` |
+| 49015494661 | `drill_complete` in 108 minutes. Jordan changed 32 files and Uruguay 11; the first publication took 45 PUTs, and 186 were planned for backup, publication and restore |
+
+Checks after the second run:
+
+- The job compared both restored manifests with the originals byte for byte and read back every object with its checksum.
+- A separate read from the laptop gave the same hashes for all 218 live pointers as before the drill. Eleven of them do not exist by design.
+- `/uruguay/` and `/jordan/` answer 200.
+
+S3 cases 5 (hosted handoff) and 6 (failed deploy) were planned for the shadow pull request, which the weekly release no longer uses: it
+commits Pages data directly and waits for the deployment before it promotes R2 data. A failed deployment is covered by offline tests only;
+it has not been provoked live.
