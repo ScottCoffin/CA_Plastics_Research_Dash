@@ -7,6 +7,7 @@ import gzip
 import hashlib
 import io
 import json
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -46,11 +47,12 @@ def load_inventory(path: Path = DEFAULT_INVENTORY) -> list[dict[str, Any]]:
             not isinstance(entry, dict)
             or not {"path", "kind", "required", "archive", "why"} <= set(entry)
             or set(entry)
-            - {"path", "kind", "required", "archive", "why", "min_bytes", "min_records"}
+            - {"path", "kind", "required", "archive", "why", "min_bytes", "min_records", "snapshot"}
             or entry["kind"] not in {"raw", "state", "cache", "metrics", "model"}
             or type(entry["required"]) is not bool
             or not isinstance(entry["archive"], str)
             or not isinstance(entry["why"], str)
+            or ("snapshot" in entry and entry["snapshot"] != "caches")
         ):
             raise ValueError("Invalid global store inventory entry.")
         for floor in ("min_bytes", "min_records"):
@@ -297,6 +299,102 @@ def upload(
     return len(planned), size, written
 
 
+def upload_caches(
+    source: Path, client: Any, *, apply: bool = False, counter_path: Path | None = None
+) -> tuple[int, int, int]:
+    index = json.loads((source / "index.json").read_text())
+    if index.get("schema") != SCHEMA:
+        raise ValueError("Invalid cache index")
+    current = _cache_prefix(client) if client else None
+    if current and _index(client, current)[1]["members"] == index["members"]:
+        print("unchanged")
+        return 0, 0, 0
+    stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
+    objects = []
+    for name, info in sorted(index["archives"].items()):
+        body = (source / name).read_bytes()
+        if hashlib.sha256(body).hexdigest() != info["sha256"]:
+            raise ValueError(f"Local archive checksum mismatch: {name}")
+        key = f"caches/archives/{info['sha256']}.tar.gz"
+        existing = client.get(key) if client else None
+        if existing is not None and hashlib.sha256(existing).hexdigest() != info["sha256"]:
+            raise ValueError(f"Existing cache archive checksum mismatch: {key}")
+        if existing is None:
+            objects.append((key, body))
+    # Snapshot indexes refer to the content-addressed archive names.
+    snapshot_index = dict(index)
+    snapshot_index["archives"] = {
+        f"{info['sha256']}.tar.gz": info for info in index["archives"].values()
+    }
+    snapshot_body = (
+        json.dumps(snapshot_index, sort_keys=True, separators=(",", ":")) + "\n"
+    ).encode()
+    prefix = f"caches/{stamp}-{hashlib.sha256(snapshot_body).hexdigest()[:8]}"
+    index_key = f"{prefix}/index.json"
+    existing_index = client.get(index_key) if client else None
+    if existing_index is not None and existing_index != snapshot_body:
+        raise ValueError(f"Immutable cache index already differs: {index_key}")
+    if existing_index is None:
+        objects.append((index_key, snapshot_body))
+    objects.append(("caches/LATEST", (prefix + "\n").encode()))
+    size = sum(len(body) for _, body in objects)
+    print(f"cache upload plan: {len(objects)} PUTs, {size} bytes, prefix {prefix}")
+    if not apply:
+        return len(objects), size, 0
+    from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+    counter = counter_path or ROOT / "data/interim/r2_writes.json"
+    with _publish_lock(counter):
+        budget = WriteBudget(counter, DEFAULT_CEILING, None)
+        budget.preflight(len(objects))
+        for key, body in objects:
+            digest = hashlib.sha256(body).hexdigest()
+            client.put(key, body, budget.reserve_attempt, metadata={"sha256": digest})
+            if client.get(key) != body:
+                raise ValueError(f"Cache read-after-write mismatch: {key}")
+    return len(objects), size, len(objects)
+
+
+def prune_caches(
+    client: Any,
+    query_hash: str,
+    *,
+    keep: int = 10,
+    apply: bool = False,
+    counter_path: Path | None = None,
+) -> list[str]:
+    if keep < 3:
+        raise ValueError("Cache snapshot retention must be at least 3")
+    keys = [key for key, _ in client.list_keys("caches/", lambda: None)]
+    indexes = sorted(key.removesuffix("/index.json") for key in keys if key.endswith("/index.json"))
+    latest = _cache_prefix(client)
+    released = released_record(client, query_hash)
+    retained = set(indexes[-keep:]) | {
+        prefix for prefix in (latest, released.get("caches") if released else None) if prefix
+    }
+    archives = set()
+    for prefix in retained:
+        if prefix in indexes:
+            archives.update(
+                f"caches/archives/{name}" for name in _index(client, prefix)[1]["archives"]
+            )
+    deletions = sorted(
+        [f"{prefix}/index.json" for prefix in indexes if prefix not in retained]
+        + [key for key in keys if key.startswith("caches/archives/") and key not in archives]
+    )
+    print(json.dumps({"delete": deletions, "count": len(deletions)}))
+    if apply and deletions:
+        from atlas.publish.r2 import DEFAULT_CEILING, WriteBudget, _publish_lock
+
+        counter = counter_path or ROOT / "data/interim/r2_writes.json"
+        with _publish_lock(counter):
+            budget = WriteBudget(counter, DEFAULT_CEILING, None)
+            budget.preflight(len(deletions))
+            for key in deletions:
+                client.delete(key, budget.reserve_attempt)
+    return deletions
+
+
 def _index(client: Any, prefix: str) -> tuple[str, dict[str, Any]]:
     prefix = _normalize_prefix(prefix)
     if prefix == "latest":
@@ -317,6 +415,105 @@ def _index(client: Any, prefix: str) -> tuple[str, dict[str, Any]]:
     return prefix, index
 
 
+def _cache_prefix(client: Any, value: str = "latest") -> str | None:
+    if value == "latest":
+        value = _get_text(client, "caches/LATEST") or ""
+    if not value:
+        return None
+    value = _normalize_prefix(value)
+    if not value.startswith("caches/") or value in {"caches/archives", "caches/LATEST"}:
+        raise ValueError("Invalid cache snapshot prefix")
+    return value
+
+
+def _cache_entries(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [entry for entry in entries if entry.get("snapshot") == "caches"]
+
+
+def _write_merged_index(dest: Path, index: dict[str, Any], entries: list[dict[str, Any]]) -> None:
+    path = dest / ".global_store/index.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(index, sort_keys=True, separators=(",", ":")) + "\n")
+    verify(dest, index, entries)
+
+
+def _clear_cache(dest: Path, entry: dict[str, Any]) -> None:
+    """Remove a restored cache; move one that holds local work aside instead.
+
+    A laptop can hold author metrics newer than the snapshot. Only files that still match the
+    last restore may be deleted.
+    """
+    target = dest / entry["path"]
+    if not target.exists():
+        return
+    try:
+        members = json.loads((dest / ".global_store/index.json").read_text())["members"]
+    except (OSError, ValueError, KeyError):
+        members = {}
+    if all(
+        hashlib.sha256(file.read_bytes()).hexdigest()
+        == members.get(file.relative_to(dest).as_posix(), {}).get("sha256")
+        for file in _files_for(dest, entry)
+    ):
+        if target.is_dir():
+            shutil.rmtree(target)
+        else:
+            target.unlink()
+        return
+    stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%S%fZ")
+    kept = dest / ".global_store/replaced" / stamp / entry["path"]
+    kept.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(target, kept)
+    print(f"kept the local {entry['path']} at {kept}")
+
+
+def restore_with_caches(
+    dest: Path,
+    seed_prefix: str,
+    client: Any,
+    entries: list[dict[str, Any]],
+    *,
+    cache_prefix: str | None = None,
+) -> tuple[int, float]:
+    caches = _cache_entries(entries)
+    chosen = _cache_prefix(client, cache_prefix or "latest")
+    seed_name, seed_index = _index(client, seed_prefix)
+    overlay_prefix = chosen or ("latest" if caches else None)
+    if caches:
+        for entry in caches:
+            _clear_cache(dest, entry)
+    received, elapsed = restore(dest, seed_name, client, entries, exclude=caches, check=False)
+    merged = dict(seed_index)
+    merged["members"] = {
+        name: info for name, info in seed_index["members"].items() if not _allowed(name, caches)
+    }
+    overlay_name = seed_name
+    if overlay_prefix:
+        overlay_name, cache_index = _index(client, overlay_prefix)
+        if chosen and any(not _allowed(name, caches) for name in cache_index["members"]):
+            raise ValueError("Cache snapshot has a member outside cache inventory")
+        got, spent = restore(
+            dest,
+            overlay_name,
+            client,
+            entries,
+            exclude=[e for e in entries if e not in caches],
+            check=False,
+        )
+        received += got
+        elapsed += spent
+        merged["members"].update(
+            {name: info for name, info in cache_index["members"].items() if _allowed(name, caches)}
+        )
+    _write_merged_index(dest, merged, entries)
+    refresh = dest / "data/interim/global_refresh"
+    refresh.mkdir(parents=True, exist_ok=True)
+    (refresh / "caches.json").write_text(
+        json.dumps({"schema": "global-caches.v1", "prefix": overlay_name}) + "\n"
+    )
+    return received, elapsed
+
+
 def _allowed(name: str, entries: list[dict[str, Any]]) -> bool:
     return any(
         name == entry["path"] or name.startswith(entry["path"].rstrip("/") + "/")
@@ -325,7 +522,13 @@ def _allowed(name: str, entries: list[dict[str, Any]]) -> bool:
 
 
 def restore(
-    dest: Path, prefix: str, client: Any, entries: list[dict[str, Any]]
+    dest: Path,
+    prefix: str,
+    client: Any,
+    entries: list[dict[str, Any]],
+    *,
+    exclude: list[dict[str, Any]] | None = None,
+    check: bool = True,
 ) -> tuple[int, float]:
     started = time.monotonic()
     prefix, index = _index(client, prefix)
@@ -334,7 +537,12 @@ def restore(
     for name, info in sorted(index["archives"].items()):
         if Path(name).name != name or not name.endswith(".tar.gz"):
             raise ValueError("Unsafe archive name in global store index.")
-        body = client.get(f"{prefix}/archives/{name}")
+        archive_key = (
+            f"caches/archives/{name}"
+            if prefix.startswith("caches/")
+            else f"{prefix}/archives/{name}"
+        )
+        body = client.get(archive_key)
         if (
             body is None
             or len(body) != info.get("bytes")
@@ -366,6 +574,8 @@ def restore(
                     data
                 ).hexdigest() != expected.get("sha256"):
                     raise ValueError(f"Member checksum mismatch: {member_name}")
+                if exclude and _allowed(member_name, exclude):
+                    continue
                 target = dest.joinpath(*member_name.split("/"))
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(data)
@@ -376,7 +586,8 @@ def restore(
     (store_dir / "index.json").write_text(
         json.dumps(index, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8"
     )
-    verify(dest, index, entries)
+    if check:
+        verify(dest, index, entries)
     elapsed = time.monotonic() - started
     print(
         f"restored {len(index['members'])} members, downloaded {received} bytes in {elapsed:.2f}s"
@@ -483,6 +694,105 @@ def revision_index(client: Any, query_hash: str, revision: str = "CURRENT") -> d
     return index
 
 
+def released_record(client: Any, query_hash: str) -> dict[str, Any] | None:
+    raw = client.get(f"{_private_prefix(query_hash)}/RELEASED")
+    if raw is None:
+        return None
+    record = json.loads(raw)
+    if record.get("schema") != "global-released.v1":
+        raise ValueError("Invalid RELEASED record")
+    return record
+
+
+def _ancestor_ids(client: Any, query_hash: str, revision: str) -> list[str]:
+    ids = []
+    while revision:
+        if revision in ids:
+            raise ValueError("Revision lineage cycle")
+        ids.append(revision)
+        revision = revision_index(client, query_hash, revision).get("parent_revision")
+    return ids
+
+
+def mark_released(
+    client: Any,
+    query_hash: str,
+    revision: str,
+    caches: str,
+    commit: str,
+    run_id: str,
+    *,
+    apply: bool = False,
+    allow_rollback: bool = False,
+    counter_path: Path | None = None,
+) -> dict[str, Any]:
+    revision_index(client, query_hash, revision)
+    prefix = _cache_prefix(client, caches)
+    if prefix is None:
+        raise ValueError("Cache snapshot is missing")
+    _index(client, prefix)
+    current = revision_index(client, query_hash)["revision_id"]
+    prior = released_record(client, query_hash)
+    if (
+        not allow_rollback
+        and revision != current
+        and (not prior or prior["revision_id"] not in _ancestor_ids(client, query_hash, revision))
+    ):
+        raise ValueError("RELEASED target is neither CURRENT nor a descendant of RELEASED")
+    record = {
+        "schema": "global-released.v1",
+        "revision_id": revision,
+        "caches": prefix,
+        "commit": commit,
+        "run_id": str(run_id),
+        "released_at": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+    }
+    if apply:
+        put_mutable(
+            client,
+            f"{_private_prefix(query_hash)}/RELEASED",
+            (json.dumps(record, sort_keys=True, separators=(",", ":")) + "\n").encode(),
+            counter_path=counter_path,
+        )
+    return record
+
+
+def union_changes(
+    steps: list[dict[str, Any]], revision_id: str, base: str | None
+) -> dict[str, Any]:
+    states: dict[str, str] = {}
+    removed: dict[str, dict[str, Any]] = {}
+    reason = None
+    for step in steps:
+        if step.get("full_rebuild_required"):
+            reason = reason or step.get("reason") or "lineage_full_rebuild"
+        for name in ("added", "updated"):
+            for work_id in step.get(name, []):
+                states[work_id] = (
+                    "updated" if states.get(work_id) == "removed" else states.get(work_id, name)
+                )
+                removed.pop(work_id, None)
+        for item in step.get("removed", []):
+            work_id = item["id"]
+            states[work_id] = "removed"
+            removed[work_id] = item
+    added = sorted(key for key, state in states.items() if state == "added")
+    updated = sorted(key for key, state in states.items() if state == "updated")
+    gone = [removed[key] for key in sorted(removed)]
+    return {
+        "schema": "global-changes.v1",
+        "revision_id": revision_id,
+        "parent_revision": steps[-1].get("parent_revision") if steps else base,
+        "base_revision": base,
+        "full_rebuild_required": reason is not None,
+        "reason": reason,
+        "added": added,
+        "updated": updated,
+        "removed": gone,
+        "counts": {"added": len(added), "updated": len(updated), "removed": len(gone)},
+    }
+
+
 def set_revision_pointers(
     client: Any,
     query_hash: str,
@@ -559,7 +869,15 @@ def _put_pointer(client: Any, key: str, value: str, counter_path: Path | None) -
 def _restore_revision(
     dest: Path, query_hash: str, revision: str, client: Any, entries: list[dict[str, Any]]
 ) -> tuple[int, float]:
-    if revision == "PARENT":
+    released = released_record(client, query_hash) if revision in {"CURRENT", "RELEASED"} else None
+    if revision == "RELEASED" and released is None:
+        current_index = revision_index(client, query_hash, "CURRENT")
+        index = None
+        seed_prefix = current_index.get("seed_prefix", "latest")
+    elif revision == "RELEASED":
+        index = revision_index(client, query_hash, released["revision_id"])
+        seed_prefix = index.get("seed_prefix", "latest")
+    elif revision == "PARENT":
         current_index = revision_index(client, query_hash, "CURRENT")
         parent_id = current_index.get("parent_revision")
         index = revision_index(client, query_hash, parent_id) if parent_id else None
@@ -652,8 +970,22 @@ def _restore_revision(
             raise ValueError(f"Invalid revision changes: {revision_item['revision_id']}")
         changes_by_revision[revision_item["revision_id"]] = parsed
     changes = changes_by_revision[index["revision_id"]] if index is not None else None
+    if revision == "CURRENT" and index is not None:
+        base = released["revision_id"] if released else None
+        lineage_ids = [item["revision_id"] for item in lineage]
+        if base and base not in lineage_ids:
+            raise ValueError("RELEASED is not an ancestor of CURRENT")
+        start = lineage_ids.index(base) + 1 if base else 0
+        changes = union_changes(
+            [changes_by_revision[item["revision_id"]] for item in lineage[start:]],
+            index["revision_id"],
+            base,
+        )
     # All remote lineage material is now verified; seed and delta writes may begin.
-    seed_received, elapsed = restore(dest, seed_prefix, client, entries)
+    cache_prefix = released["caches"] if revision == "RELEASED" and released else None
+    seed_received, elapsed = restore_with_caches(
+        dest, seed_prefix, client, entries, cache_prefix=cache_prefix
+    )
     received += seed_received
     pages.mkdir(parents=True, exist_ok=True)
     for name, page_bytes in desired_pages.items():
@@ -707,14 +1039,35 @@ def main(argv: list[str] | None = None) -> int:
     packer = sub.add_parser("pack")
     packer.add_argument("--out", type=Path, required=True)
     packer.add_argument("--root", type=Path, default=ROOT)
+    cache_packer = sub.add_parser("pack-caches")
+    cache_packer.add_argument("--out", type=Path, required=True)
+    cache_packer.add_argument("--root", type=Path, default=ROOT)
     uploader = sub.add_parser("upload")
     uploader.add_argument("--from", dest="source", type=Path, required=True)
     uploader.add_argument("--prefix", default="")
     uploader.add_argument("--apply", action="store_true")
+    cache_uploader = sub.add_parser("upload-caches")
+    cache_uploader.add_argument("--from", dest="source", type=Path, required=True)
+    cache_uploader.add_argument("--apply", action="store_true")
+    cache_pruner = sub.add_parser("prune-caches")
+    cache_pruner.add_argument("--keep", type=int, default=10)
+    cache_pruner.add_argument("--apply", action="store_true")
+    cache_restorer = sub.add_parser("restore-caches")
+    cache_restorer.add_argument("--dest", type=Path, required=True)
+    cache_restorer.add_argument("--snapshot", default="latest")
     restorer = sub.add_parser("restore")
     restorer.add_argument("--dest", type=Path, required=True)
     restorer.add_argument("--prefix", default="latest")
     restorer.add_argument("--revision", help="restore a private revision ID or CURRENT")
+    restorer.add_argument("--or-seed", action="store_true")
+    marker = sub.add_parser("mark-released")
+    marker.add_argument("--revision", required=True)
+    marker.add_argument("--caches", required=True)
+    marker.add_argument("--commit", required=True)
+    marker.add_argument("--run-id", required=True)
+    marker.add_argument("--allow-rollback", action="store_true")
+    marker.add_argument("--apply", action="store_true")
+    sub.add_parser("status")
     verifier = sub.add_parser("verify")
     verifier.add_argument("--dest", type=Path, required=True)
     verifier.add_argument("--index", type=Path)
@@ -728,6 +1081,9 @@ def main(argv: list[str] | None = None) -> int:
             pack(args.root, args.out, entries)
             print(f"packed seed into {args.out}")
             return 0
+        if args.command == "pack-caches":
+            pack(args.root, args.out, _cache_entries(entries))
+            return 0
         if args.command == "verify":
             index_path = args.index or args.dest / ".global_store" / "index.json"
             count = verify(args.dest, json.loads(index_path.read_text(encoding="utf-8")), entries)
@@ -736,16 +1092,64 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "upload":
             client = _client(ROOT / ".env") if args.apply else None
             upload(args.source, args.prefix, client, apply=args.apply)
+        elif args.command == "upload-caches":
+            client = _client(ROOT / ".env") if args.apply else None
+            upload_caches(args.source, client, apply=args.apply)
         else:
             client = _client(ROOT / ".env")
-            if args.revision:
-                from atlas.ingest.global_raw import query_hash
-                from atlas.query import load_query_config
+            from atlas.ingest.global_raw import query_hash
+            from atlas.query import load_query_config
 
-                qhash = query_hash(load_query_config(ROOT / "config/queries.yml"))
-                _restore_revision(args.dest, qhash, args.revision, client, entries)
-            else:
-                restore(args.dest, args.prefix, client, entries)
+            qhash = query_hash(load_query_config(ROOT / "config/queries.yml"))
+            if args.command == "restore":
+                if args.revision:
+                    if args.or_seed and client.get(f"{_private_prefix(qhash)}/CURRENT") is None:
+                        restore_with_caches(args.dest, "latest", client, entries)
+                    else:
+                        _restore_revision(args.dest, qhash, args.revision, client, entries)
+                else:
+                    restore_with_caches(args.dest, args.prefix, client, entries)
+            elif args.command == "restore-caches":
+                prefix = _cache_prefix(client, args.snapshot)
+                if prefix is None:
+                    raise ValueError("Cache latest pointer is missing")
+                restore(args.dest, prefix, client, _cache_entries(entries))
+            elif args.command == "prune-caches":
+                prune_caches(client, qhash, keep=args.keep, apply=args.apply)
+            elif args.command == "mark-released":
+                print(
+                    json.dumps(
+                        mark_released(
+                            client,
+                            qhash,
+                            args.revision,
+                            args.caches,
+                            args.commit,
+                            args.run_id,
+                            apply=args.apply,
+                            allow_rollback=args.allow_rollback,
+                        )
+                    )
+                )
+            elif args.command == "status":
+                current = _get_text(client, f"{_private_prefix(qhash)}/CURRENT")
+                released = released_record(client, qhash)
+                lineage = _ancestor_ids(client, qhash, current) if current else []
+                base = released["revision_id"] if released else None
+                if base and base not in lineage:
+                    raise ValueError("RELEASED is not an ancestor of CURRENT")
+                print(
+                    json.dumps(
+                        {
+                            "current": current,
+                            "released": base,
+                            "caches": _cache_prefix(client),
+                            "pending_lineage": len(lineage[: lineage.index(base)])
+                            if base
+                            else len(lineage),
+                        }
+                    )
+                )
         return 0
     except (OSError, ValueError, KeyError, tarfile.TarError, PublishError) as exc:
         print(f"global store: {exc}", file=sys.stderr)

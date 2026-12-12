@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import json
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 import pyarrow.parquet as pq
 
+from atlas.build.region_export import MIN_AUTHOR_WORKS
 from atlas.regions.atlas import atlas_regions
 from atlas.regions.registry import REPO_ROOT, load_registry
 
@@ -22,6 +24,8 @@ def select_affected_regions(
     after_rows: list[dict[str, Any]],
     *,
     root: Path = REPO_ROOT,
+    author_regions: dict[str, set[str]] | None = None,
+    changed_authors: set[str] | None = None,
 ) -> tuple[dict[str, Any], list[str]]:
     """Return the contract output and unknown country codes found in changed membership."""
     change_ids: dict[str, set[str]] = defaultdict(set)
@@ -81,6 +85,9 @@ def select_affected_regions(
                     reasons[slug].add("work_removed_last")
                 else:
                     reasons[slug].add(reason)
+    for author_id in changed_authors or set():
+        for slug in (author_regions or {}).get(author_id, set()) & exported:
+            reasons[slug].add("author_metrics")
 
     is_fallback = bool(changes.get("full_rebuild_required"))
     fallback_reason = changes.get("reason") if is_fallback else None
@@ -108,8 +115,56 @@ def affected_from_files(
     after_path: str | Path,
     *,
     root: Path = REPO_ROOT,
+    before_metrics: str | Path | None = None,
+    after_metrics: str | Path | None = None,
 ) -> tuple[dict[str, Any], list[str]]:
-    import json
-
     changes = json.loads(Path(changes_path).read_text(encoding="utf-8"))
-    return select_affected_regions(changes, _rows(before_path), _rows(after_path), root=root)
+    changed: set[str] = set()
+    regions: dict[str, set[str]] = defaultdict(set)
+    if before_metrics and after_metrics:
+        old = json.loads(Path(before_metrics).read_text(encoding="utf-8")).get("authors", {})
+        new = json.loads(Path(after_metrics).read_text(encoding="utf-8")).get("authors", {})
+        changed = {
+            author_id
+            for author_id, row in new.items()
+            if isinstance(row, dict)
+            and (
+                (author_id not in old and any(value is not None for value in row.values()))
+                or (
+                    author_id in old
+                    and row.get("first_pub_year") != old[author_id].get("first_pub_year")
+                )
+            )
+        }
+        if changed:
+            partition = root / "data/processed/global"
+            work_codes: dict[str, set[str]] = defaultdict(set)
+            for row in _rows(after_path):
+                if row.get("region_kind") == "country":
+                    work_codes[row["work_id"]].add(str(row["region_code"]).upper())
+            registry = load_registry(root / "regions" / "_registry.yml")
+            code_slugs: dict[str, set[str]] = defaultdict(set)
+            for region in registry.regions:
+                if region.predicate:
+                    for code in region.predicate.country_codes:
+                        code_slugs[code.upper()].add(region.slug)
+            author_works: dict[tuple[str, str], set[str]] = defaultdict(set)
+            for row in pq.read_table(
+                partition / "authorships.parquet", columns=["work_id", "author_id"]
+            ).to_pylist():
+                author_id = row.get("author_id")
+                if author_id in changed:
+                    for code in work_codes.get(row["work_id"], set()):
+                        for slug in code_slugs.get(code, set()):
+                            author_works[(author_id, slug)].add(row["work_id"])
+            for (author_id, slug), works in author_works.items():
+                if len(works) >= MIN_AUTHOR_WORKS:
+                    regions[author_id].add(slug)
+    return select_affected_regions(
+        changes,
+        _rows(before_path),
+        _rows(after_path),
+        root=root,
+        author_regions=regions,
+        changed_authors=changed,
+    )

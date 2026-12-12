@@ -708,10 +708,9 @@ def test_delta_produces_revision_restores_partitions_and_replays_safely(tmp_path
         "W1": {"reason": "deleted", "alias_of": None},
         "W3": {"reason": "merged", "alias_of": "W2"},
     }
-    assert (
-        json.loads((dest / "data/interim/global_refresh/changes.json").read_text(encoding="utf-8"))
-        == changes
-    )
+    assert json.loads(
+        (dest / "data/interim/global_refresh/changes.json").read_text(encoding="utf-8")
+    ) == {**changes, "base_revision": None}
     partition = build_partition(dest / "data/raw/openalex_global", dest / "data/processed/global")
     works = {row["work_id"]: row for row in pq.read_table(partition.works_path).to_pylist()}
     assert sorted(works) == ["W2", "W4"]

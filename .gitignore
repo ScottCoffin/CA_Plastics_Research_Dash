@@ -94,3 +94,6 @@ data/raw/bffp/
 data/interim/bffp/
 **/roster_manifest.local.json
 **/roster_quarantine.csv
+
+# Restore receipts and replaced local caches of scripts/global_store_r2.py
+/.global_store/

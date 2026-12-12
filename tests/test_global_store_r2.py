@@ -36,6 +36,15 @@ class FakeR2:
         }
         self.writes += 1
 
+    def list_keys(self, prefix: str, before_request):
+        before_request()
+        return [(key, None) for key in sorted(self.objects) if key.startswith(prefix)]
+
+    def delete(self, key: str, before_request) -> None:
+        before_request()
+        self.objects.pop(key, None)
+        self.metadata.pop(key, None)
+
 
 @pytest.fixture
 def fixture_tree(tmp_path):
@@ -707,3 +716,151 @@ def test_restore_verifies_all_changes_before_writing_delta_pages(fixture_tree, t
         store._restore_revision(dest, query_hash, "CURRENT", client, entries)
     assert not list((dest / "data/raw/openalex_global/pages").glob("zdelta_*.jsonl.gz"))
     assert not (dest / "data/interim/global_refresh/revision.json").exists()
+
+
+def test_cache_overlay_replaces_stale_seed_and_unchanged_upload_is_free(tmp_path):
+    root = tmp_path / "repo"
+    raw = root / "data/raw/openalex_global/pages"
+    raw.mkdir(parents=True)
+    (raw / "old.jsonl.gz").write_bytes(b"raw-old")
+    metric = root / "data/interim/region_author_metrics.json"
+    metric.parent.mkdir(parents=True)
+    metric.write_text('{"authors":{"A1":{}}}')
+    entries = [
+        {
+            "path": "data/raw/openalex_global/pages",
+            "kind": "raw",
+            "required": True,
+            "archive": "raw",
+            "why": "test",
+        },
+        {
+            "path": "data/interim/region_author_metrics.json",
+            "kind": "metrics",
+            "snapshot": "caches",
+            "required": True,
+            "archive": "metrics",
+            "why": "test",
+        },
+    ]
+    client = FakeR2()
+    old = tmp_path / "old"
+    store.pack(root, old, entries)
+    store.upload(old, "seed/old", client, apply=True, counter_path=tmp_path / "counter")
+    (raw / "old.jsonl.gz").write_bytes(b"raw-new")
+    metric.write_text('{"authors":{"A1":{},"A2":{}}}')
+    fresh = tmp_path / "fresh"
+    store.pack(root, fresh, entries)
+    store.upload(fresh, "seed/new", client, apply=True, counter_path=tmp_path / "counter")
+    cache_pack = tmp_path / "cache-pack"
+    store.pack(root, cache_pack, store._cache_entries(entries))
+    assert (
+        store.upload_caches(cache_pack, client, apply=True, counter_path=tmp_path / "counter")[2]
+        == 3
+    )
+    writes = client.writes
+    assert store.upload_caches(
+        cache_pack, client, apply=True, counter_path=tmp_path / "counter"
+    ) == (0, 0, 0)
+    assert client.writes == writes
+    entries[1]["min_records"] = 2
+    dest = tmp_path / "dest"
+    store.restore_with_caches(dest, "seed/old", client, entries)
+    assert (dest / "data/raw/openalex_global/pages/old.jsonl.gz").read_bytes() == b"raw-old"
+    assert json.loads((dest / "data/interim/region_author_metrics.json").read_text())[
+        "authors"
+    ] == {"A1": {}, "A2": {}}
+    assert (
+        store.verify(dest, json.loads((dest / ".global_store/index.json").read_text()), entries)
+        == 2
+    )
+    client.objects.pop("caches/LATEST")
+    fallback = tmp_path / "fallback"
+    store.restore_with_caches(fallback, "seed/old", client, entries)
+    assert (fallback / "data/raw/openalex_global/pages/old.jsonl.gz").read_bytes() == b"raw-old"
+    assert json.loads((fallback / "data/interim/region_author_metrics.json").read_text())[
+        "authors"
+    ] == {"A1": {}, "A2": {}}
+
+
+def test_union_changes():
+    steps = [
+        {"added": ["A"], "removed": [{"id": "B", "reason": "deleted", "alias_of": None}]},
+        {"added": ["B"], "removed": [{"id": "A", "reason": "merged", "alias_of": "B"}]},
+    ]
+    result = store.union_changes(steps, "r2", "r0")
+    assert result["added"] == []
+    assert result["updated"] == ["B"]
+    assert result["removed"] == [{"id": "A", "reason": "merged", "alias_of": "B"}]
+    assert result["base_revision"] == "r0"
+
+
+def test_missing_released_restores_seed_and_unrelated_released_fails(fixture_tree, tmp_path):
+    root, entries = fixture_tree
+    client = _revision_store_fixture(root, entries, tmp_path)
+    query_hash = "release-base"
+    _install_revision(client, query_hash, "r-current", None, "b-current", "W10", [])
+    _install_revision(client, query_hash, "r-unrelated", None, "b-unrelated", "W11", [])
+    client.objects[f"shadow/{query_hash}/CURRENT"] = b"r-current\n"
+    seed_dest = tmp_path / "released-seed"
+    store._restore_revision(seed_dest, query_hash, "RELEASED", client, entries)
+    assert not list((seed_dest / "data/raw/openalex_global/pages").glob("zdelta_*.jsonl.gz"))
+    client.objects[f"shadow/{query_hash}/RELEASED"] = json.dumps(
+        {"schema": "global-released.v1", "revision_id": "r-unrelated", "caches": "caches/example"}
+    ).encode()
+    with pytest.raises(ValueError, match="not an ancestor"):
+        store._restore_revision(tmp_path / "bad", query_hash, "CURRENT", client, entries)
+
+
+def test_interrupted_cache_upload_preserves_latest(tmp_path):
+    root = tmp_path / "root"
+    metric = root / "data/interim/region_author_metrics.json"
+    metric.parent.mkdir(parents=True)
+    entry = {
+        "path": "data/interim/region_author_metrics.json",
+        "kind": "metrics",
+        "snapshot": "caches",
+        "required": True,
+        "archive": "metrics",
+        "why": "test",
+    }
+    metric.write_text('{"authors":{"A1":{}}}')
+    first = tmp_path / "first"
+    store.pack(root, first, [entry])
+    client = FakeR2()
+    store.upload_caches(first, client, apply=True, counter_path=tmp_path / "counter")
+    latest = client.get("caches/LATEST")
+    metric.write_text('{"authors":{"A1":{},"A2":{}}}')
+    second = tmp_path / "second"
+    store.pack(root, second, [entry])
+    original_put = client.put
+
+    def interrupt(key, body, before_put, *, metadata=None):
+        if key.endswith("/index.json"):
+            raise OSError("upload interrupted")
+        original_put(key, body, before_put, metadata=metadata)
+
+    client.put = interrupt
+    with pytest.raises(OSError, match="interrupted"):
+        store.upload_caches(second, client, apply=True, counter_path=tmp_path / "counter")
+    assert client.get("caches/LATEST") == latest
+
+
+def test_restore_keeps_newer_local_caches_aside(tmp_path):
+    entry = {"path": "data/interim/region_author_metrics.json", "snapshot": "caches"}
+    target = tmp_path / entry["path"]
+    target.parent.mkdir(parents=True)
+    target.write_text("newer local work")
+    store._clear_cache(tmp_path, entry)
+    assert not target.exists()
+    kept = list((tmp_path / ".global_store/replaced").rglob("region_author_metrics.json"))
+    assert [path.read_text() for path in kept] == ["newer local work"]
+
+    target.write_text("restored")
+    digest = hashlib.sha256(b"restored").hexdigest()
+    (tmp_path / ".global_store/index.json").write_text(
+        json.dumps({"members": {entry["path"]: {"bytes": 8, "sha256": digest}}})
+    )
+    store._clear_cache(tmp_path, entry)
+    assert not target.exists()
+    assert len(list((tmp_path / ".global_store/replaced").rglob("*.json"))) == 1

@@ -20,18 +20,21 @@ entries:
     why: The query estimate is required before the global fetch can page.
   - path: data/interim/region_author_metrics.json
     kind: metrics
+    snapshot: caches
     required: true
     archive: author-metrics
     min_records: 70000
     why: Without this cache, non-California author career year, early-career flag, h-index, m-quotient and yearly citation series are null or empty.
   - path: data/interim/global_author_metrics.json
     kind: metrics
+    snapshot: caches
     required: true
     archive: author-metrics
     min_records: 50000
     why: Without this cache, global author h-index, citation counts and yearly citation counts are null or empty.
   - path: data/interim/global_enrichment
     kind: cache
+    snapshot: caches
     required: true
     archive: author-enrichment
     min_bytes: 25000000

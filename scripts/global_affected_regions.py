@@ -33,11 +33,17 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--after", type=Path)
     parser.add_argument("--out", type=Path)
     parser.add_argument("--save-before", type=Path, metavar="DEST")
+    parser.add_argument("--before-metrics", type=Path)
+    parser.add_argument("--after-metrics", type=Path)
     args = parser.parse_args(argv)
     if args.save_before:
         source = ROOT / "data/processed/global/work_regions.parquet"
         try:
             save_before_membership(source, args.save_before)
+            if args.before_metrics:
+                save_before_membership(
+                    ROOT / "data/interim/region_author_metrics.json", args.before_metrics
+                )
         except OSError as error:
             print(f"Cannot save before-membership: {error}", file=sys.stderr)
             return 1
@@ -45,7 +51,14 @@ def main(argv: list[str] | None = None) -> int:
     if not all((args.changes, args.before, args.after, args.out)):
         parser.error("--changes, --before, --after and --out are required for selection")
     try:
-        result, unknown = affected_from_files(args.changes, args.before, args.after, root=ROOT)
+        result, unknown = affected_from_files(
+            args.changes,
+            args.before,
+            args.after,
+            root=ROOT,
+            before_metrics=args.before_metrics,
+            after_metrics=args.after_metrics,
+        )
     except (OSError, ValueError, json.JSONDecodeError) as error:
         print(f"Affected-region selection failed: {error}", file=sys.stderr)
         return 1

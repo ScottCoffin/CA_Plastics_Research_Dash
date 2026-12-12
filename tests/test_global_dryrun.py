@@ -101,14 +101,14 @@ def test_delta_and_replay_plans_are_selected_and_safe() -> None:
         "parity",
         "publish_plan",
     ]
-    assert "PARENT" in plan["restore_parent"].commands[0]
+    assert "RELEASED" in plan["restore_parent"].commands[0]
     assert plan["partition_before"].commands[0][-1] == "scripts/partition_global.py"
     side_table = Path("data/processed/global/work_raw_fields.parquet")
     assert side_table in plan["partition_before"].outputs
     assert side_table in plan["partition"].outputs
     assert "--revision" in plan["restore"].commands[0]
     assert "CURRENT" in plan["restore"].commands[0]
-    assert "work_regions_before.parquet" in plan["save_before"].commands[0][-1]
+    assert any("work_regions_before.parquet" in part for part in plan["save_before"].commands[0])
     assert "--regions-file" in plan["regions"].commands[0]
     assert plan["regions"].commands[0][1:4] == (
         "scripts/build_region_batch.py",
@@ -306,6 +306,12 @@ def test_warm_runner_skips_parent_restore_and_partition() -> None:
         )
     assert not {"restore_parent", "partition_before", "save_before"} & plan.keys()
     assert selected[:4] == ["restore", "partition", "affected", "countries"]
+
+
+def test_full_restore_uses_current_with_seed_fallback() -> None:
+    with patch.object(dryrun, "_registry_slugs", return_value=["norway"]):
+        command = dryrun.build_phase_plan(mode="full")["restore"].commands[0]
+    assert command[-3:] == ("--revision", "CURRENT", "--or-seed")
 
 
 def test_parity_skips_and_records_when_reference_is_absent(tmp_path: Path) -> None:

@@ -277,7 +277,16 @@ def build_phase_plan(
         "restore": Phase(
             "restore",
             (
-                (py, "scripts/global_store_r2.py", "restore", "--dest", ".", "--prefix", "latest"),
+                (
+                    py,
+                    "scripts/global_store_r2.py",
+                    "restore",
+                    "--dest",
+                    ".",
+                    "--revision",
+                    "CURRENT",
+                    "--or-seed",
+                ),
                 _save_pages_baseline_command(py),
             ),
             (
@@ -404,7 +413,7 @@ def build_phase_plan(
                             "--dest",
                             ".",
                             "--revision",
-                            "PARENT",
+                            "RELEASED",
                         ),
                     ),
                     (Path("data/raw"), refresh),
@@ -426,6 +435,8 @@ def build_phase_plan(
                             "scripts/global_affected_regions.py",
                             "--save-before",
                             str(before_membership),
+                            "--before-metrics",
+                            str(refresh / "region_author_metrics_before.json"),
                         ),
                     ),
                     (before_membership,),
@@ -462,6 +473,10 @@ def build_phase_plan(
                             str(refresh / "work_regions_before.parquet"),
                             "--after",
                             "data/processed/global/work_regions.parquet",
+                            "--before-metrics",
+                            str(refresh / "region_author_metrics_before.json"),
+                            "--after-metrics",
+                            "data/interim/region_author_metrics.json",
                             "--out",
                             str(refresh / "affected.json"),
                         ),
@@ -524,7 +539,9 @@ def build_phase_plan(
             }
         )
         if before_membership_exists is None:
-            before_membership_exists = (ROOT / before_membership).is_file()
+            before_membership_exists = (ROOT / before_membership).is_file() and (
+                ROOT / refresh / "region_author_metrics_before.json"
+            ).is_file()
         if before_membership_exists:
             plan.pop("restore_parent")
             plan.pop("partition_before")

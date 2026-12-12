@@ -1,8 +1,13 @@
 from __future__ import annotations
 
+import json
+
+import pyarrow as pa
+import pyarrow.parquet as pq
 import pytest
 
-from atlas.regions.affected import select_affected_regions
+from atlas.regions import affected
+from atlas.regions.affected import affected_from_files, select_affected_regions
 from scripts import build_region_batch, global_affected_regions
 
 
@@ -60,6 +65,64 @@ def test_full_rebuild_fallback_selects_all_exported_regions() -> None:
     assert result["fallback_reason"] == "missing_prior_state"
     assert result["slugs"]
     assert "california" not in result["slugs"]
+
+
+def test_author_metrics_alone_selects_exported_region() -> None:
+    changes = {"revision_id": "r2", "added": [], "updated": [], "removed": []}
+    result, unknown = select_affected_regions(
+        changes,
+        [],
+        [],
+        author_regions={"A1": {"norway", "california"}},
+        changed_authors={"A1"},
+    )
+    assert unknown == []
+    assert result["slugs"] == ["norway"]
+    assert result["reasons"] == {"norway": ["author_metrics"]}
+    empty, _ = select_affected_regions(changes, [], [])
+    assert empty["slugs"] == []
+
+
+def test_author_metrics_from_partition_selects_only_career_change(tmp_path, monkeypatch) -> None:
+    changes = tmp_path / "changes.json"
+    changes.write_text(json.dumps({"revision_id": "r2", "added": [], "updated": [], "removed": []}))
+    membership = tmp_path / "membership.parquet"
+    pq.write_table(pa.Table.from_pylist([row("W1", "NO"), row("W2", "NO")]), membership)
+    before = tmp_path / "before.json"
+    after = tmp_path / "after.json"
+    before.write_text(
+        json.dumps({"authors": {"A1": {"first_pub_year": 2010}, "A2": {"first_pub_year": 2010}}})
+    )
+    after.write_text(
+        json.dumps(
+            {
+                "authors": {
+                    "A1": {"first_pub_year": 2009},
+                    "A2": {"first_pub_year": 2010, "cited_by_count": 99},
+                }
+            }
+        )
+    )
+    real_read = affected.pq.read_table
+
+    def read_table(path, *args, **kwargs):
+        if str(path).endswith("authorships.parquet"):
+            return pa.Table.from_pylist(
+                [
+                    {"work_id": "W1", "author_id": "A1"},
+                    {"work_id": "W2", "author_id": "A1"},
+                    {"work_id": "W1", "author_id": "A2"},
+                    {"work_id": "W2", "author_id": "A2"},
+                ]
+            )
+        return real_read(path, *args, **kwargs)
+
+    monkeypatch.setattr(affected.pq, "read_table", read_table)
+    result, _ = affected_from_files(
+        changes, membership, membership, before_metrics=before, after_metrics=after
+    )
+    assert result["slugs"] == ["norway"]
+    assert result["reasons"] == {"norway": ["author_metrics"]}
 
 
 def test_batch_selection_uses_all_slugs_for_fallback_and_empty_for_noop(
