@@ -7,6 +7,7 @@ lists are fetched from OpenAlex in batches of 100 and refreshed every 30 days.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
@@ -15,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
+from atlas.build.region_export import partition_region_author_ids  # noqa: E402
 from atlas.ingest.author_metrics import (  # noqa: E402
     AUTHOR_ID,
     REGION_SCHEMA,
@@ -42,8 +44,10 @@ CAREER_MAX_AGE_DAYS = 180
 SCHEMA = REGION_SCHEMA
 
 
-def region_author_ids(regions: list[str] | None = None) -> list[str]:
-    """Return author ids with region author files, excluding California."""
+def region_author_map(
+    regions: list[str] | None = None, *, source="site", partition=Path("data/processed/global")
+) -> dict[str, set[str]]:
+    """Return author IDs by non-California region."""
     available = {region.slug for region in atlas_regions(ROOT) if region.slug != "california"}
     selected = set(regions) if regions else available
     unknown = selected - available
@@ -51,14 +55,76 @@ def region_author_ids(regions: list[str] | None = None) -> list[str]:
         raise ValueError(
             f"unknown or unavailable non-California region(s): {', '.join(sorted(unknown))}"
         )
-    return sorted(
-        {
+    if source == "partition":
+        from atlas.regions.registry import load_registry
+
+        registry = load_registry(ROOT / "regions/_registry.yml")
+        codes = {
+            r.slug: set(r.predicate.country_codes)
+            for r in registry.regions
+            if r.slug in selected and r.predicate
+        }
+        return partition_region_author_ids(partition, codes)
+    return {
+        slug: {
             path.stem
-            for slug in selected
             for path in (ROOT / "site" / "data" / slug / "authors").glob("*.json")
             if AUTHOR_ID.fullmatch(path.stem)
         }
+        for slug in sorted(selected)
+    }
+
+
+def region_author_ids(
+    regions: list[str] | None = None, *, source="site", partition=Path("data/processed/global")
+) -> list[str]:
+    return sorted(
+        set().union(*region_author_map(regions, source=source, partition=partition).values())
     )
+
+
+def career_order(mapping: dict[str, set[str]], cache: dict[str, dict], stamp: str) -> list[str]:
+    cutoff = date.fromisoformat(stamp) - timedelta(days=CAREER_MAX_AGE_DAYS)
+    pending = {
+        aid
+        for ids in mapping.values()
+        for aid in ids
+        if aid not in cache or _career_stale(cache[aid], cutoff)
+    }
+    ordered = []
+    seen = set()
+    for slug in sorted(mapping, key=lambda s: (len(mapping[s] & pending), s)):
+        next_ids = sorted((mapping[slug] & pending) - seen)
+        ordered.extend(next_ids)
+        seen.update(next_ids)
+    return ordered
+
+
+def cache_summary(
+    mapping: dict[str, set[str]],
+    before: dict,
+    after: dict,
+    credits: Decimal,
+    status: str,
+    stamp: str,
+) -> dict:
+    cutoff = date.fromisoformat(stamp) - timedelta(days=CAREER_MAX_AGE_DAYS)
+    pending = {
+        slug: sum(aid not in after or _career_stale(after[aid], cutoff) for aid in ids)
+        for slug, ids in sorted(mapping.items())
+    }
+    return {
+        "credits_spent": float(credits),
+        "rows_added": len(set(after) - set(before)),
+        "career_years_added": sum(
+            after[aid].get("first_pub_year") is not None
+            and (aid not in before or before[aid].get("first_pub_year") is None)
+            for aid in after
+        ),
+        "pending_per_region": pending,
+        "regions_completed": sorted(slug for slug, count in pending.items() if count == 0),
+        "status": status,
+    }
 
 
 # Kept as a compatibility alias for callers and tests of the former region module.
@@ -102,6 +168,7 @@ def fetch_region_career_metrics(
     max_credits: Decimal | None = None,
     fetched_at: str | None = None,
     save=None,
+    preserve_order: bool = False,
 ) -> tuple[dict[str, dict], Decimal]:
     """Fetch stale career starts one author at a time, preserving progress on a stop."""
     stamp = fetched_at or datetime.now(UTC).date().isoformat()
@@ -111,6 +178,9 @@ def fetch_region_career_metrics(
         for author_id in set(author_ids)
         if author_id not in cache or _career_stale(cache[author_id], cutoff)
     )
+    if preserve_order:
+        pending_set = set(pending)
+        pending = [author_id for author_id in dict.fromkeys(author_ids) if author_id in pending_set]
     if not pending:
         return cache, Decimal(0)
     if logger is None or budget is None:
@@ -160,6 +230,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--usage-log", type=Path, default=USAGE_LOG)
     parser.add_argument("--region", action="append", help="region slug; repeat to select several")
+    parser.add_argument("--authors-from", choices=("site", "partition"), default="site")
+    parser.add_argument("--smallest-region-first", action="store_true")
+    parser.add_argument("--basic-first", action="store_true")
+    parser.add_argument("--summary-json", type=Path)
     parser.add_argument("--offline", action="store_true", help="use the cache without requests")
     parser.add_argument("--max-credits", type=Decimal, help="maximum OpenAlex credits for this run")
     parser.add_argument("--career", action="store_true", help="refresh robust career start years")
@@ -173,20 +247,39 @@ def main(argv: list[str] | None = None) -> int:
     if args.max_credits is not None and args.max_credits < 0:
         parser.error("--max-credits must be non-negative")
     try:
-        ids = region_author_ids(args.region)
+        mapping = region_author_map(args.region, source=args.authors_from)
+        ids = sorted(set().union(*mapping.values()))
     except ValueError as exc:
         print(f"region author metrics: {exc}", file=sys.stderr)
         return 2
     cache = read_cache(args.output)
+    before = {aid: dict(row) for aid, row in cache.items()}
     stamp = datetime.now(UTC).date().isoformat()
 
     def save(rows, fetched):
         write_cache(args.output, rows, fetched, schema=REGION_SCHEMA)
 
+    def emit_summary(credits, status):
+        if args.summary_json:
+            args.summary_json.parent.mkdir(parents=True, exist_ok=True)
+            args.summary_json.write_text(
+                json.dumps(
+                    cache_summary(mapping, before, cache, credits, status, stamp), sort_keys=True
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
     if args.offline:
         write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics offline: {len(cache)} cached authors; {len(ids)} requested")
         _report_series_coverage(cache, ids)
+        emit_summary(Decimal(0), "offline")
+        return 0
+
+    if args.max_credits == 0:
+        print("region author metrics deferred: --max-credits is zero")
+        emit_summary(Decimal(0), "deferred")
         return 0
 
     if args.career:
@@ -202,7 +295,8 @@ def main(argv: list[str] | None = None) -> int:
         with ApiCostLogger(f"region-author-career-{started}", args.usage_log) as logger:
             try:
                 series_spent = Decimal(0)
-                if args.backfill_series:
+                if args.basic_first or args.backfill_series:
+                    # Missing rows and rows older than 30 days, so citation counts stay current.
                     cache, series_spent = fetch_author_metrics(
                         ids,
                         cache,
@@ -213,11 +307,15 @@ def main(argv: list[str] | None = None) -> int:
                         max_credits=args.max_credits,
                         fetched_at=stamp,
                         save=save,
-                        force=[i for i in ids if i in cache and "counts_by_year" not in cache[i]],
+                        force=(
+                            [i for i in ids if i in cache and "counts_by_year" not in cache[i]]
+                            if args.backfill_series
+                            else ()
+                        ),
                     )
                 spent = series_spent
                 cache, career_spent = fetch_region_career_metrics(
-                    ids,
+                    career_order(mapping, cache, stamp) if args.smallest_region_first else ids,
                     cache,
                     config=config,
                     logger=logger,
@@ -229,11 +327,18 @@ def main(argv: list[str] | None = None) -> int:
                     ),
                     fetched_at=stamp,
                     save=save,
+                    preserve_order=args.smallest_region_first,
                 )
                 spent += career_spent
             except Stop as exc:
-                status = f"deferred ({exc})"
+                status = "deferred"
                 save(cache, stamp)
+                print(f"region author metrics deferred: {exc}")
+            spent = sum(
+                (Decimal(str(record.get("credits") or 10)) for record in logger.request_metrics),
+                Decimal(0),
+            )
+        emit_summary(spent, status)
         print(f"region author metrics {status}: {len(cache)} cached authors; {spent} credits")
         _report_series_coverage(cache, ids)
         return 0
@@ -249,6 +354,7 @@ def main(argv: list[str] | None = None) -> int:
         write_cache(args.output, cache, stamp, schema=REGION_SCHEMA)
         print(f"region author metrics complete: {len(cache)} cached authors; no refresh needed")
         _report_series_coverage(cache, ids)
+        emit_summary(Decimal(0), "complete")
         return 0
     load_openalex_key()
     budget = resolve_openalex_budget()
@@ -277,8 +383,14 @@ def main(argv: list[str] | None = None) -> int:
                 ),
             )
         except Stop as exc:
-            status = f"deferred ({exc})"
+            status = "deferred"
             save(cache, stamp)
+            print(f"region author metrics deferred: {exc}")
+        spent = sum(
+            (Decimal(str(record.get("credits") or 10)) for record in logger.request_metrics),
+            Decimal(0),
+        )
+    emit_summary(spent, status)
     print(f"region author metrics {status}: {len(cache)} cached authors; {spent} credits")
     _report_series_coverage(cache, ids)
     return 0

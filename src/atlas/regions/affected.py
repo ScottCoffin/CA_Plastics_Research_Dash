@@ -9,7 +9,7 @@ from typing import Any
 
 import pyarrow.parquet as pq
 
-from atlas.build.region_export import MIN_AUTHOR_WORKS
+from atlas.build.region_export import partition_region_author_ids
 from atlas.regions.atlas import atlas_regions
 from atlas.regions.registry import REPO_ROOT, load_registry
 
@@ -138,27 +138,15 @@ def affected_from_files(
         }
         if changed:
             partition = root / "data/processed/global"
-            work_codes: dict[str, set[str]] = defaultdict(set)
-            for row in _rows(after_path):
-                if row.get("region_kind") == "country":
-                    work_codes[row["work_id"]].add(str(row["region_code"]).upper())
             registry = load_registry(root / "regions" / "_registry.yml")
-            code_slugs: dict[str, set[str]] = defaultdict(set)
+            region_codes: dict[str, set[str]] = {}
             for region in registry.regions:
                 if region.predicate:
-                    for code in region.predicate.country_codes:
-                        code_slugs[code.upper()].add(region.slug)
-            author_works: dict[tuple[str, str], set[str]] = defaultdict(set)
-            for row in pq.read_table(
-                partition / "authorships.parquet", columns=["work_id", "author_id"]
-            ).to_pylist():
-                author_id = row.get("author_id")
-                if author_id in changed:
-                    for code in work_codes.get(row["work_id"], set()):
-                        for slug in code_slugs.get(code, set()):
-                            author_works[(author_id, slug)].add(row["work_id"])
-            for (author_id, slug), works in author_works.items():
-                if len(works) >= MIN_AUTHOR_WORKS:
+                    region_codes[region.slug] = set(region.predicate.country_codes)
+            for slug, authors in partition_region_author_ids(
+                partition, region_codes, author_filter=changed
+            ).items():
+                for author_id in authors:
                     regions[author_id].add(slug)
     return select_affected_regions(
         changes,

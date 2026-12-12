@@ -103,23 +103,32 @@ def test_author_metrics_from_partition_selects_only_career_change(tmp_path, monk
             }
         )
     )
-    real_read = affected.pq.read_table
-
-    def read_table(path, *args, **kwargs):
-        if str(path).endswith("authorships.parquet"):
-            return pa.Table.from_pylist(
-                [
-                    {"work_id": "W1", "author_id": "A1"},
-                    {"work_id": "W2", "author_id": "A1"},
-                    {"work_id": "W1", "author_id": "A2"},
-                    {"work_id": "W2", "author_id": "A2"},
-                ]
-            )
-        return real_read(path, *args, **kwargs)
-
-    monkeypatch.setattr(affected.pq, "read_table", read_table)
+    part = tmp_path / "data/processed/global"
+    part.mkdir(parents=True)
+    registry = tmp_path / "regions/_registry.yml"
+    registry.parent.mkdir(parents=True)
+    registry.write_bytes((affected.REPO_ROOT / "regions/_registry.yml").read_bytes())
+    site = tmp_path / "site/data/norway/index.json"
+    site.parent.mkdir(parents=True)
+    site.write_text("{}")
+    pq.write_table(pq.read_table(membership), part / "work_regions.parquet")
+    pq.write_table(
+        pa.Table.from_pylist(
+            [
+                {
+                    "work_id": wid,
+                    "author_id": aid,
+                    "institution_country": country,
+                    "author_countries": [],
+                }
+                for wid in ("W1", "W2")
+                for aid, country in (("A1", "NO"), ("A2", "US"))
+            ]
+        ),
+        part / "authorships.parquet",
+    )
     result, _ = affected_from_files(
-        changes, membership, membership, before_metrics=before, after_metrics=after
+        changes, membership, membership, before_metrics=before, after_metrics=after, root=tmp_path
     )
     assert result["slugs"] == ["norway"]
     assert result["reasons"] == {"norway": ["author_metrics"]}

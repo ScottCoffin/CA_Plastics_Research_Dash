@@ -1105,6 +1105,7 @@ def _index_authors(
     raw: Mapping[str, RawWorkFields] | None = None,
 ) -> list[dict[str, Any]]:
     """Region authors on included works, with all their included works and institutions."""
+    selected_author_ids = region_export_author_ids(included, region_iso, rows_by_work)
     work_ids: defaultdict[str, set[str]] = defaultdict(set)
     inst_ids: defaultdict[str, set[str]] = defaultdict(set)
     in_region: set[str] = set()
@@ -1117,9 +1118,7 @@ def _index_authors(
             if not aid:
                 continue
             work_ids[aid].add(wid)
-            if _country(row.get("institution_country")) == region_iso or region_iso in {
-                code for value in row.get("author_countries") or [] if (code := _country(value))
-            }:
+            if author_has_region_affiliation(row, region_iso):
                 in_region.add(aid)
             inst = _text(row.get("institution_id"))
             if inst:
@@ -1143,7 +1142,7 @@ def _index_authors(
                 yearly[year] += count
         plastic_by_year[aid] = dict(yearly)
     rising = expert_metrics.rising_scores(plastic_by_year, current_year)
-    for aid in sorted(work_ids.keys() & in_region):
+    for aid in sorted(selected_author_ids):
         ys = years.get(aid, [])
         first = min(ys) if ys else None
         citation_counts = [works_by_id[wid].get("cited_by_count") for wid in work_ids[aid]]
@@ -1191,6 +1190,80 @@ def _index_authors(
             }
         )
     return authors
+
+
+def region_export_author_ids(
+    included: Iterable[str],
+    region_iso: str,
+    rows_by_work: Mapping[str, Sequence[Mapping[str, Any]]],
+) -> set[str]:
+    """IDs that receive region author files: two region works plus a regional affiliation."""
+    counts: defaultdict[str, set[str]] = defaultdict(set)
+    in_region: set[str] = set()
+    for work_id in included:
+        for row in rows_by_work.get(work_id, ()):
+            author_id = _text(row.get("author_id"))
+            if not author_id:
+                continue
+            counts[author_id].add(work_id)
+            if author_has_region_affiliation(row, region_iso):
+                in_region.add(author_id)
+    return {
+        author_id
+        for author_id in counts.keys() & in_region
+        if len(counts[author_id]) >= MIN_AUTHOR_WORKS
+    }
+
+
+def author_has_region_affiliation(row: Mapping[str, Any], region_iso: str) -> bool:
+    """Whether an authorship shows an affiliation in the region."""
+    return _country(row.get("institution_country")) == region_iso or region_iso in {
+        code for value in row.get("author_countries") or [] if (code := _country(value))
+    }
+
+
+def partition_region_author_ids(
+    partition_dir: str | Path,
+    region_codes: Mapping[str, set[str]],
+    *,
+    author_filter: set[str] | None = None,
+) -> dict[str, set[str]]:
+    """Stream projected authorships once and apply the export author-file rule per region."""
+    folder = Path(partition_dir)
+    code_slugs: defaultdict[str, set[str]] = defaultdict(set)
+    for slug, codes in region_codes.items():
+        for code in codes:
+            code_slugs[code.upper()].add(slug)
+    work_codes: defaultdict[str, set[str]] = defaultdict(set)
+    regions_file = pq.ParquetFile(folder / "work_regions.parquet")
+    for batch in regions_file.iter_batches(columns=["work_id", "region_kind", "region_code"]):
+        for row in batch.to_pylist():
+            if row["region_kind"] == "country":
+                code = str(row["region_code"]).upper()
+                if code in code_slugs:
+                    work_codes[row["work_id"]].add(code)
+    counts: defaultdict[tuple[str, str], set[str]] = defaultdict(set)
+    affiliated: set[tuple[str, str]] = set()
+    authorships = pq.ParquetFile(folder / "authorships.parquet")
+    columns = ["work_id", "author_id", "institution_country", "author_countries"]
+    for batch in authorships.iter_batches(columns=columns, batch_size=8192):
+        for row in batch.to_pylist():
+            author_id = _text(row.get("author_id"))
+            work_id = row.get("work_id")
+            if not author_id or (author_filter is not None and author_id not in author_filter):
+                continue
+            for code in work_codes.get(work_id, ()):
+                key = (code, author_id)
+                if len(counts[key]) < MIN_AUTHOR_WORKS:
+                    counts[key].add(work_id)
+                if author_has_region_affiliation(row, code):
+                    affiliated.add(key)
+    result = {slug: set() for slug in region_codes}
+    for (code, author_id), works in counts.items():
+        if len(works) >= MIN_AUTHOR_WORKS and (code, author_id) in affiliated:
+            for slug in code_slugs[code]:
+                result[slug].add(author_id)
+    return result
 
 
 def _read_region_author_metrics(path: str | Path) -> dict[str, dict[str, Any]]:

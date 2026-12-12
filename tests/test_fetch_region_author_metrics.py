@@ -330,7 +330,9 @@ def _patch_career_cli(monkeypatch, requests):
     def fetch_career(*args, **kwargs):
         return real_career_fetch(*args, request_json=request, **kwargs)
 
-    monkeypatch.setattr(fetcher, "region_author_ids", lambda _regions: ["A001"])
+    monkeypatch.setattr(
+        fetcher, "region_author_map", lambda _regions, **_kwargs: {"norway": {"A001"}}
+    )
     monkeypatch.setattr(fetcher, "load_openalex_key", lambda: None)
     monkeypatch.setattr(fetcher, "resolve_openalex_budget", lambda: FakeBudget())
     monkeypatch.setattr(
