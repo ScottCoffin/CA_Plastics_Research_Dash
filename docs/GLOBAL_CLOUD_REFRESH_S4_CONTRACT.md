@@ -99,3 +99,7 @@ Before any live step, inspect the **actual** private revision index and runner f
 5. **The regression guard exists.** `scripts/check_region_regression.py --before <dir or https base> --after <dir>` covers
    works, authors, corpus and metric coverage. On the 2026-12-12 shadow copy of France it reports the loss described in
    amendment 1. Worker 1 wires it into the release job; exit 1 and exit 2 both block.
+6. **The stale-base check will fire often.** The daily ingest commits files under `site/data/global/`, and a refresh takes
+   three hours. Worker 3 must rebuild or leave out the global files that the ingest owns, instead of refusing the release.
+7. **Repeated builds are nearly identical.** The second full build changed 1,119 of 134,625 objects, so a weekly release
+   writes roughly what the new data changes. The 60,000 PUT cap in amendment 3 leaves ample room.

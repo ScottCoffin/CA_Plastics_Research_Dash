@@ -40,7 +40,8 @@ jobs:
           name: global-pages-candidate-${{ env.RUN_ID }}
           run-id: ${{ env.RUN_ID }}
           github-token: ${{ github.token }}
-          path: candidate
+          # Outside the checkout: the handoff refuses a worktree with untracked files.
+          path: ${{ runner.temp }}/candidate
 
       - name: Read and validate candidate identity
         id: candidate
@@ -52,7 +53,7 @@ jobs:
           python - <<'PY'
           import json, os, re
           from pathlib import Path
-          meta = json.loads(Path("candidate/release_meta.json").read_text(encoding="utf-8"))
+          meta = json.loads(Path(os.environ["RUNNER_TEMP"], "candidate", "release_meta.json").read_text(encoding="utf-8"))
           if meta.get("schema") != "global-pages-candidate.v1":
               raise SystemExit("unsupported candidate metadata schema")
           if meta.get("shadow_release_verified") is not True:
@@ -85,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/global_pages_handoff.py \
-            --candidate candidate \
+            --candidate "$RUNNER_TEMP/candidate" \
             --repo . \
             --expected-base "$BASE_SHA" \
             --branch "$BRANCH"

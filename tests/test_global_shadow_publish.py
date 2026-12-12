@@ -376,3 +376,39 @@ def test_workflow_publish_commands_satisfy_the_real_parser(monkeypatch) -> None:
     reports = [call["report_path"] for call in calls]
     summaries = [call["summary_path"] for call in calls]
     assert len(set(reports)) == len(set(summaries)) == 2
+
+
+def test_pack_pages_accepts_the_relative_root_the_workflow_passes(tmp_path, monkeypatch) -> None:
+    """Run 48949961158 failed because "--candidate-root ." met an absolute repo root."""
+    repo = tmp_path / "repo"
+    rows = [{"slug": "kenya", "kind": "country", "hostingTier": "pages"}]
+    _write(repo / "site/data/global/regions.json", json.dumps(rows).encode())
+    _write(repo / "site/data/kenya/index.json", b"{}")
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    subprocess.run(["git", "-C", str(repo), "add", "."], check=True)
+    identity = {
+        "release_id": "release",
+        "namespace": "trial-1-rev",
+        "revision_id": "rev",
+        "input_digest": "d" * 64,
+    }
+    report = repo / "plan.json"
+    report.write_text(
+        json.dumps({"status": "verified", "verified_applied_release": True, **identity}),
+        encoding="utf-8",
+    )
+    monkeypatch.chdir(repo)
+    shadow.pack_pages(
+        Path("."),
+        Path("out"),
+        base_sha="abc",
+        run_id="1",
+        revision_id="rev",
+        input_digest_value="d" * 64,
+        namespace="trial-1-rev",
+        release_id="release",
+        publish_report=Path("plan.json"),
+        repo_root=repo,
+    )
+    assert (repo / "out/site/data/kenya/index.json").is_file()
+    assert (repo / "out/site/data/global/regions.json").is_file()

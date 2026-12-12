@@ -575,3 +575,6 @@ A 3.5-hour run lost its replay step to a missing required option, although tests
 
 ## 2026-12-12: Add up every OpenAlex consumer before a large fetch
 A 5,200-credit fetch, a 760-credit backfill and two ingest runs (about 2,000 each) used the whole daily grant by 04:40 UTC. Count a manual ingest run as a full consumer.
+
+## 2026-12-12: Rehearse workflow steps from the repo root with the workflow's own arguments
+Packaging failed on `--candidate-root .`, and the pull request step would have refused its own unpacked folder. Unit tests used absolute temporary paths and saw neither. Run each late step of a long workflow locally, with its exact arguments and folder layout, before spending hours on a hosted run.

@@ -311,3 +311,11 @@ def test_workflow_dispatch_permissions_and_concurrency() -> None:
     text = WORKFLOW.read_text(encoding="utf-8")
     assert "global-pages-candidate-${{ env.RUN_ID }}" in text
     assert "pull_request" not in workflow["on"]
+
+
+def test_workflow_keeps_the_candidate_outside_the_checkout() -> None:
+    """A candidate inside the checkout is untracked, so the clean-worktree check refuses it."""
+    text = Path(".github/workflows/global_refresh_pages_pr.yml").read_text(encoding="utf-8")
+    assert "path: ${{ runner.temp }}/candidate" in text
+    assert '--candidate "$RUNNER_TEMP/candidate"' in text
+    assert "--candidate candidate" not in text

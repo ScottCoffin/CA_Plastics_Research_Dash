@@ -82,6 +82,8 @@ def pack_pages(
         or report.get("input_digest") != input_digest_value
     ):
         raise ValueError("Pages candidate requires a verified applied shadow release")
+    # The workflow passes "--candidate-root .", which relative_to cannot mix with an absolute root.
+    candidate_root, repo_root = candidate_root.resolve(), repo_root.resolve()
     data_root = candidate_root / "site" / "data"
     if not data_root.is_dir():
         raise ValueError(f"Candidate site/data is missing: {data_root}")

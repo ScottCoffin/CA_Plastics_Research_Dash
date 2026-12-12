@@ -2,14 +2,14 @@
 
 ## In progress
 
-A plan-only shadow run in namespace `trial-48915285006-legacy-7b2cecd54679` may be running (`gh run list --workflow
-global_refresh_shadow.yml`). It shows how many objects a second build changes. Nothing else is running. `git status` should
+Nothing is running. `git status` should
 show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
 
 ## Done this session
 
 - Daily ingest repaired and green twice; countries past the 200-group cap are back in Explore.
-- GLOBAL-CLOUD-REFRESH: baseline applied (134,525 objects, 2.00 GB), live pointers unchanged. Slice 4 contract and a
+- GLOBAL-CLOUD-REFRESH: baseline applied (134,525 objects, 2.00 GB), second release 1,119 objects,
+  replay 0, live pointers unchanged. Slice 4 contract and a
   regression guard are ready. The cloud store holds author caches from 2026-12-02, so its output must not go live yet.
 - REGION-CAREER batch 8 and yearly citations for every region are live (R2 80,470 PUTs, replay 0). 199 of 208 complete.
 - Cook Islands, Solomon Islands, Tonga and Tuvalu have pages (no works in the 2026-11-25 corpus yet).
@@ -17,8 +17,8 @@ show only the owner's `AGENTS.md`/`CLAUDE.md` edits (never stage them).
 
 ## Next task
 
-1. Read the plan-only run. If it plans few PUTs, dispatch the same inputs with `apply=true`; the in-run replay must be 0
-   (S3 case 2). If it plans most objects again, find the field that changes on each build (likely `generated_at`) first.
+1. GLOBAL-CLOUD-REFRESH slice 3 cases 4, 7, 8 and 9 (interrupted upload, rollback, quota stop, retention): run them in a
+   small disposable shadow namespace with a fixture, not with a full build. Cases 1-3 passed on 2026-12-12.
 2. After H93: upload a new private seed (`scripts/global_store_r2.py pack`, then `upload --apply`), then the slice 4 workers.
 3. REGION-CAREER batch 9 after 00:00 UTC: united-kingdom (~1,860 credits), then spain (~2,120). Check the free budget
    first and leave about 4,000 credits for CI.
