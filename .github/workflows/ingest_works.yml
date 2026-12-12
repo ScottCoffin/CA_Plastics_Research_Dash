@@ -301,7 +301,9 @@ jobs:
             site/data/california/network_metrics.json
           # The denominator cache is optional on the first run (created by the fetch above).
           if [[ -f data/interim/denominator_series_cache.json ]]; then git add -f data/interim/denominator_series_cache.json; fi
-          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views site/data/global/regions.json
+          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views site/data/global/regions.json framework/src/components/region_registry.js worker/src/regions.generated.ts
+          # build_region_routes.py writes this receipt only once a pilot region moves to R2.
+          if [[ -f src/atlas/regions/hosting_sizes.json ]]; then git add src/atlas/regions/hosting_sizes.json; fi
           git diff --cached --quiet && echo "No generated output changes" && exit 0
           git commit -m "chore: refresh OpenAlex works data"
           git pull --rebase origin "$DEFAULT_BRANCH"

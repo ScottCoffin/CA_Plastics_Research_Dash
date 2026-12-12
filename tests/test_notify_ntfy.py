@@ -254,3 +254,32 @@ def test_workflow_alerts_only_after_the_data_commit_and_never_blocks() -> None:
     assert "vars.ENABLE_DATA_COMMITS == 'true'" in step["if"]
     assert "scripts/notify_ntfy.py --previous" in step["run"]
     assert "${{ github.sha }}" in step["env"]["RUN_SHA"]
+
+
+def test_ingest_commit_stages_every_region_route_output() -> None:
+    sys.path.insert(0, str(ROOT / "src"))
+    spec = importlib.util.spec_from_file_location(
+        "build_region_routes", ROOT / "scripts" / "build_region_routes.py"
+    )
+    assert spec is not None and spec.loader is not None
+    routes = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = routes
+    spec.loader.exec_module(routes)
+    generated = routes.expected_outputs(ROOT)
+    paths = {path.relative_to(ROOT).as_posix() for path in generated}
+
+    workflow = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+    steps = workflow["jobs"]["ingest"]["steps"]
+    commit = next(step for step in steps if step["name"] == "Commit generated outputs")
+    add_lines = [line for line in commit["run"].splitlines() if "git add" in line]
+    assert paths
+    # An unguarded pathspec with no match makes `git add` exit 128, like the dirty tree did.
+    for line in add_lines:
+        if not line.strip().startswith("if [["):
+            for word in line.split("git add", 1)[1].split():
+                if "/" in word and "*" not in word:
+                    assert (ROOT / word).exists(), f"{word} is staged but does not exist"
+    for path in paths:
+        assert any(path in line for line in add_lines), (
+            f"{path} is not staged by the ingest commit step"
+        )

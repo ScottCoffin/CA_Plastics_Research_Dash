@@ -5,9 +5,13 @@ import shutil
 import subprocess
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 COMPONENTS = ROOT / "framework" / "src" / "components"
 RUNTIME_CHECK = ROOT / "tests" / "framework_ev_table_runtime.mjs"
+DOM_RUNTIME_CHECK = ROOT / "tests" / "framework_ev_table_dom_runtime.mjs"
+JSDOM_API = ROOT / "framework" / "node_modules" / "jsdom" / "lib" / "api.js"
 MODEL = COMPONENTS / "ev_table_model.js"
 VIEW = COMPONENTS / "ev_table.js"
 CSS = COMPONENTS / "ev_table.css"
@@ -25,6 +29,20 @@ def test_framework_ev_table_runtime_helpers() -> None:
             "install Node.js 20 or newer and ensure `node` is on PATH."
         )
     subprocess.run([node, str(RUNTIME_CHECK)], cwd=ROOT, check=True)
+
+
+def test_framework_ev_table_dom_runtime_helpers() -> None:
+    if not JSDOM_API.is_file():
+        pytest.skip(
+            "jsdom is not installed at framework/node_modules/jsdom; DOM runtime checks skipped"
+        )
+    node = shutil.which("node")
+    if node is None:
+        raise AssertionError(
+            "Node.js is required for tests/framework_ev_table_dom_runtime.mjs; "
+            "install Node.js 20 or newer and ensure `node` is on PATH."
+        )
+    subprocess.run([node, str(DOM_RUNTIME_CHECK)], cwd=ROOT, check=True)
 
 
 def test_model_has_no_dom_access_or_imports() -> None:
