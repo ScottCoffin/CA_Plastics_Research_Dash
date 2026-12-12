@@ -9,8 +9,64 @@ on:
 permissions:
   actions: write
   contents: read
+  issues: write
 
 jobs:
+  weekly-country-release:
+    name: Check weekly country release and live manifests
+    if: vars.ENABLE_GLOBAL_RELEASE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install the manifest reader
+        run: python -m pip install --quiet -c requirements/lock.txt -e .
+      - name: Probe last release and ten random manifests
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title='Weekly country refresh needs attention'
+          issue="$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)"
+          good="$(gh run list --workflow global_release_weekly.yml --status success --limit 50 --json createdAt,databaseId,displayTitle --jq '[.[] | select(.displayTitle == "Country release")][0] // {}')"
+          if ! LAST_GOOD="$good" python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          row = json.loads(os.environ['LAST_GOOD'])
+          stamp = row.get('createdAt')
+          if not stamp or (datetime.now(timezone.utc) - datetime.fromisoformat(stamp.replace('Z', '+00:00'))).total_seconds() > 8 * 86400:
+              raise SystemExit(1)
+          PY
+          then
+            gate='weekly_run_stale'
+          elif ! python scripts/global_release.py watch
+          then
+            gate='live_manifests'
+          else
+            gate=''
+          fi
+          if [[ -n "$gate" ]]; then
+            last="$(jq -r '.databaseId // "none"' <<<"$good")"
+            last_release='unknown'
+            if [[ "$last" != none ]]; then
+              mkdir -p scratch/last-good
+              if gh run download "$last" -n global-release-report -D scratch/last-good; then
+                last_release="$(jq -r '.release_id // "unknown"' scratch/last-good/global_release_report.json 2>/dev/null || echo unknown)"
+              fi
+            fi
+            body="Failed gate: $gate. Last good release: $last_release (run $last). Watchdog run: $RUN_URL"
+            if [[ -n "$issue" ]]; then gh issue comment "$issue" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+            exit 1
+          fi
+
   watchdog:
     name: Recover a missed Pages build
     if: github.event.schedule != '47 13 * * 1'
