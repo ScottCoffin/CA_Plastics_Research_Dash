@@ -19,3 +19,7 @@ has no access to the Worker `plastiverse-ambassadors`, so `wrangler secret put` 
 Git Bash). Put that prefix directly in HUMAN_TASKS steps. If the agent's own shell ever shows those variables, use
 the same prefix. R2 buckets and R2 API tokens must be made by the owner in the Cloudflare dashboard (OAuth lacks R2).
 Related: [[no-local-machine-for-recurring-jobs]].
+
+**Folder matters too (verified 2026-12-12, wrangler 4.173.1 on Ubuntu):** wrangler also loads `.env` from the folder it runs
+in, and the repo root `.env` holds a Cloudflare token. `env -u` alone still fails there with "You are logged in with an
+API Token". Run `wrangler login` from `~`, and run Worker commands from `worker/`, both with the `env -u` prefix. Never from the repo root.

@@ -103,3 +103,6 @@ Before any live step, inspect the **actual** private revision index and runner f
    three hours. Worker 3 must rebuild or leave out the global files that the ingest owns, instead of refusing the release.
 7. **Repeated builds are nearly identical.** The second full build changed 1,119 of 134,625 objects, so a weekly release
    writes roughly what the new data changes. The 60,000 PUT cap in amendment 3 leaves ample room.
+8. **The owner approved this contract on 2026-12-12** (ADR-GCR-CUTOVER-2026-12-12). Direct commits to `main` are allowed only inside
+   GitHub's limits. The release job commits nothing and opens an issue if any file exceeds 50 MB, if the commit adds more than
+   25 MB packed, or if the repository would pass 900 MB (`gh api repos/<repo> --jq .size`, in KB).

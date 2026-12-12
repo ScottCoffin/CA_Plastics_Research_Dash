@@ -18,26 +18,12 @@ Last updated: 2026-12-12.
 
 ## Do now
 
-### H92. Read the launch kit and decide when to post (about 15 minutes)
+### H94. Sign wrangler in on this laptop (2 minutes; lets the agent deploy the Worker)
 
-1. Open `docs/LAUNCH_PLAN.md`. Read "Before the first post" and the three LinkedIn drafts. Edit the wording to sound like you.
-2. Decide two things: (a) wait for the automatic country refresh before posting (recommended), or post now;
-   (b) keep the 80-reader cap on email updates, or raise it.
-3. Tell the agent "H92: wait" or "H92: post now", plus the cap. The agent then updates the citation files and prepares
-   the Zenodo release for you to publish. You post from your own accounts.
-
-### H93. Approve the switch to automatic country refresh (about 5 minutes)
-
-Country pages still show data fetched on 2026-11-25. The next step lets GitHub refresh them every week at no cost.
-Nothing live changes until you answer. Details: `docs/GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`.
-Reply "H93: all yes", or answer by number:
-
-1. May GitHub publish changed country data straight to the live site, after a test on two small countries? (recommended: yes)
-2. May the bot commit the generated data files to `main` each week, as the daily ingest does? (recommended: yes)
-3. May the agent upload the current author caches from this laptop to your private storage bucket? Without them the
-   refresh would remove career years and citation charts. (recommended: yes)
-4. Run on Wednesdays at 15:30 UTC with at most 2,000 OpenAlex credits? (recommended: yes)
-5. May the agent undo a failed two-country test without asking, and ask you before any larger undo? (recommended: yes)
+1. Run `cd ~ && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler login`. It must run from your home folder: in
+   the repo folder wrangler reads the token in `.env` and refuses.
+2. Click Allow in the browser.
+3. Tell the agent "H94 done". It deploys the Worker so ambassadors can pick the four new countries.
 
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
@@ -311,6 +297,8 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H93 (2026-12-12): owner approved the automatic country refresh (ADR-GCR-CUTOVER-2026-12-12); weekly commits only within GitHub's repository limits.
+- H92 (2026-12-12): owner chose to wait with the public launch until country pages refresh automatically. The agent raises it again then.
 - H91 (2026-12-11): owner signed in to GitHub on the Ubuntu laptop (`repo` and `workflow` scopes); the waiting commits were pushed and the daily ingest, CI and the global refresh run started.
 - H90 (2026-12-11): owner re-set the GitHub secrets `R2_ACCOUNT_ID` and `R2_BUCKET` (updated 05:04-05:05 UTC); the lead re-dispatched the shadow trial as a plan only (run 48718043902).
 - H77 (2026-12-01): owner re-set `ALERTS_UPLOAD_SECRET` on GitHub and the Worker. Rerun 46650629125 uploaded week 2026-11-23 (5 chunks, 457 works, 255 sources); EU D1 `alert_weeks` shows it `ready`, feed `complete`. Nothing is emailed while updates are closed.

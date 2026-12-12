@@ -1069,3 +1069,22 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - Context: owner asked for one site-wide Get updates page offering email, a feed and phone alerts with the same granular filters, name-based pickers instead of OpenAlex IDs, and California's own updates section removed.
 - Decision: the feed is a stateless public Worker route (`/alerts/atom`) built from stored weekly works with the digest matcher; phone alerts use first-party ntfy topics registered per anonymous rule (option a of the Sol contract), not an RSS-to-ntfy bridge, because a bridge needs third-party setup. Topics hold no personal data (rule hash, canonical rule, random topic, dates); caps 500 topics, 100 pushes/day, 365-day expiry with renewal. Name search goes from the browser to OpenAlex (disclosed in the privacy notice). The frozen California feed and topic stay for existing subscribers.
 - Consequences: Worker deploy, D1 0006 and the ALERTS_NTFY_KEY secret are owner steps (H81); channels stay hidden behind `ALERTS_CHANNELS_OPEN` until then.
+
+## ADR-GCR-CUTOVER-2026-12-12 — Automatic country refresh goes live from GitHub Actions
+
+- **Status:** accepted by the owner 2026-12-12 (H93), with one condition on item 2.
+- **Decision:**
+  1. Actions publishes changed regions to the existing live R2 keys, after a drill on two small countries.
+  2. The bot may commit generated data to `main` weekly **only while it conforms to GitHub's limits for the repository**.
+  3. The lead uploads the laptop author caches to the private bucket.
+  4. Weekly run on Wednesday 15:30 UTC, at most 2,000 OpenAlex credits.
+  5. The agent may undo a failed two-country drill; larger rollbacks need the owner.
+- **Limits applied to item 2:** GitHub blocks files over 100 MB and recommends a repository under 1 GB. The release job
+  stops, commits nothing and opens an issue when any file exceeds 50 MB, when the commit adds more than 25 MB packed, or
+  when the repository would pass 900 MB.
+- **Measured 2026-12-12:** repository 328 MB; a full rewrite of the weekly files is 20 MB packed (12 Pages countries about
+  10 MB, global files 9.8 MB); the Pages artifact is 96 MB. Daily ingest commits grow the repository faster:
+  `data/interim/works_raw.parquet` alone holds 84 MB in 26 versions.
+- **Consequence:** REPO-GROWTH (TODO) moves that file out of Git history growth; the 12 Pages countries may move to R2 to halve
+  the weekly commit.
+- **H92:** the public launch waits for the automatic refresh. The 80-reader cap on email updates stays (not answered, default).
