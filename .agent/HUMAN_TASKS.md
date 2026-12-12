@@ -26,6 +26,19 @@ Last updated: 2026-12-12.
 3. Tell the agent "H92: wait" or "H92: post now", plus the cap. The agent then updates the citation files and prepares
    the Zenodo release for you to publish. You post from your own accounts.
 
+### H93. Approve the switch to automatic country refresh (about 5 minutes)
+
+Country pages still show data fetched on 2026-11-25. The next step lets GitHub refresh them every week at no cost.
+Nothing live changes until you answer. Details: `docs/GLOBAL_CLOUD_REFRESH_S4_CONTRACT.md`.
+Reply "H93: all yes", or answer by number:
+
+1. May GitHub publish changed country data straight to the live site, after a test on two small countries? (recommended: yes)
+2. May the bot commit the generated data files to `main` each week, as the daily ingest does? (recommended: yes)
+3. May the agent upload the current author caches from this laptop to your private storage bucket? Without them the
+   refresh would remove career years and citation charts. (recommended: yes)
+4. Run on Wednesdays at 15:30 UTC with at most 2,000 OpenAlex credits? (recommended: yes)
+5. May the agent undo a failed two-country test without asking, and ask you before any larger undo? (recommended: yes)
+
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).

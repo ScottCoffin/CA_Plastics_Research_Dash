@@ -478,3 +478,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-11 | EXPLORE-DEEPDIVE slice 5 titles | Codex Luna (atlas141) | Unique title and description for every scope page in postbuild | Accepted without its explore.js title change |
 | 2026-12-11 | INGEST-DERIVED | Codex Luna (atlas142) | Countries past the 200-group cap, derived files in the ingest | Accepted after a weakened test was restored |
 | 2026-12-12 | GP-SCALE-2 registry script reads global_counts.json | Codex Luna (atlas143) | Countries with works and no page are proposed | Accepted first pass |
+| 2026-12-12 | GLOBAL-CLOUD-REFRESH slice 4 contract | Codex Sol (atlas145) | Cutover, guards, watchdog, rollback | Accepted with four lead amendments (stale cloud caches measured, backup budget) |
