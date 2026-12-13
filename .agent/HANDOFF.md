@@ -12,8 +12,10 @@
 
 ## Next task
 
-1. Read the first sweep in the next run of `author_metrics_daily.yml` (04:40 UTC): status `sweep_progress`, credits at most 2,500, and the author job after it.
-2. Wednesday 2026-12-16, 15:30 UTC: first scheduled release. `max_puts` is 60,000 until H95 is answered. If it stops on `max_puts`, dispatch by hand with
+1. First sweep passed (run 49079158986, started by hand): 2,500 credits, 841 new and 22,022 changed works, back to 2026-01-11; its batch is 83 MB, so a
+   full cycle adds about 0.5 GB to private storage. Five or six more runs finish the cycle. The 04:40 UTC schedule did not fire on 2026-12-13; check it on 2026-12-14.
+2. Wednesday 2026-12-16, 15:30 UTC: first scheduled release. Without H95 item 1 it will probably stop on `storage_limit` (8.2 GB used, about 1.5 GB
+   needed, limit 9.5 GB); deleting the trial needs the owner's word. `max_puts` is 60,000 until H95 is answered. If it stops on `max_puts`, dispatch by hand with
    `apply=true`, `max_puts=110000`; the monthly ledger must stay under 800,000.
 3. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE.
 4. When the first sweep cycle is complete, compare yearly counts with OpenAlex, then raise H92 (public launch) again and prepare the Zenodo release.

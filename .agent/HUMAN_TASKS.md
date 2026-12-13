@@ -18,9 +18,10 @@ Last updated: 2026-12-13.
 
 ## Do now
 
-### H95. Three settings for the weekly country refresh (1 minute)
+### H95. Three settings for the weekly country refresh (1 minute; please answer before Wednesday 2026-12-16, 15:30 UTC)
 The first full refresh went live on 2026-12-13. Storage is free up to 10 GB; the refresh stops itself at 9.5 GB. It now uses about
-8.1 GB, and each refresh keeps about 1.4 GB of safety copies for 30 days, so the second or third refresh from now would stop.
+8.2 GB, and each refresh keeps about 1.4 GB of safety copies for 30 days, so Wednesday's refresh will probably stop (nothing breaks; the
+country pages just stay as they are).
 Reply "H95: all yes", or answer by number:
 1. May the agent delete the trial copy of the site (about 2 GB, made on 2026-12-12 to test publishing)? No page reads it. (recommended: yes)
 2. May safety copies be kept for 14 days instead of 30? Two weekly versions would still be there to go back to. (recommended: yes)
