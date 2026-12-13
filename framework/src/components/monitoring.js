@@ -35,6 +35,7 @@ const state = {
   view: null, // null means the extent's own view; otherwise the user's zoom and pan
   hidden: new Set(), // matrix labels hidden with the legend toggles
   selection: null, // { rows } for the selected marker
+  detailsShown: 25,
   rendered: [], // clusters from the last draw; markers index into this
   mapExpanded: false, // map full screen via the viewport fallback when the Fullscreen API is unavailable
   frame: 0
@@ -180,6 +181,11 @@ function drawMonitoringMap() {
   $("monitoring-map-note").textContent = `${samples.length} observations match; ${located.length} have valid coordinate pairs; ${inExtent} fall inside the ${extent.label} extent. Zoom ${monitoringMap.zoomScale(view).toFixed(1)}x${hiddenCount ? `; ${hiddenCount} matrix${hiddenCount === 1 ? "" : "es"} hidden from the map` : ""}. Dots are coloured by matrix, and nearby samples are grouped into numbered clusters that split as you zoom in. The basemap is a simplified outline of California land and state waters. ${basemapNote}`.trim();
 }
 
+export function monitoringMapDetailsPage(rows, limit = 25) {
+  const shown = rows.slice(0, limit);
+  return { shown, remaining: Math.max(0, rows.length - shown.length), unit: sharedUnit(shown, "concentration_unit") };
+}
+
 function renderMapDetails() {
   const panel = $("monitoring-map-details");
   const rows = state.selection ? state.selection.rows : [];
@@ -188,9 +194,8 @@ function renderMapDetails() {
     return;
   }
   const payload = state.data;
-  const shown = rows.slice(0, 25);
-  const shownUnit = sharedUnit(shown, "concentration_unit");
-  panel.innerHTML = `<div class="map-details-card"><div class="map-details-head"><h2>${rows.length} sample${rows.length === 1 ? "" : "s"} selected</h2><div class="map-details-actions"><button type="button" data-map-fit>Zoom to these</button><button type="button" data-map-close>Close</button></div></div><div class="monitoring-table-wrap" role="region" tabindex="0" aria-label="Selected observation details"><table class="monitoring-table"><thead><tr><th>Date</th><th>Matrix</th><th>Region</th><th>Method</th><th>Particle count</th><th>Concentration${shownUnit ? ` (${escapeHtml(shownUnit)})` : ""}</th><th>Citation</th></tr></thead><tbody>${shown.map((row) => { const source = (payload.datasets || []).find((dataset) => dataset.id === row.dataset_id); return `<tr><td>${escapeHtml(formatSampleDate(row))}</td><td>${escapeHtml(monitoringView.matrix(row) || "Unknown matrix")}</td><td>${escapeHtml(monitoringView.region(row).replaceAll("_", " "))}</td><td>${escapeHtml(row.method || "unknown")}</td><td>${escapeHtml(monitoringView.displayValue(row.particle_count, "unknown"))}</td><td>${escapeHtml(monitoringView.displayValue(row.concentration_value, "not available"))}${shownUnit ? "" : ` ${escapeHtml(row.concentration_unit || "")}`}</td><td>${escapeHtml(row.citation || source?.citation || "Citation unavailable")}</td></tr>`; }).join("")}</tbody></table></div>${rows.length > 25 ? `<p class="data-note">+${rows.length - 25} more</p>` : ""}</div>`;
+  const { shown, remaining, unit: shownUnit } = monitoringMapDetailsPage(rows, state.detailsShown);
+  panel.innerHTML = `<div class="map-details-card"><div class="map-details-head"><h2>${rows.length} sample${rows.length === 1 ? "" : "s"} selected</h2><div class="map-details-actions"><button type="button" data-map-fit>Zoom to these</button><button type="button" data-map-close>Close</button></div></div><div class="monitoring-table-wrap" role="region" tabindex="0" aria-label="Selected observation details"><table class="monitoring-table"><thead><tr><th>Date</th><th>Matrix</th><th>Region</th><th>Method</th><th>Particle count</th><th>Concentration${shownUnit ? ` (${escapeHtml(shownUnit)})` : ""}</th><th>Citation</th></tr></thead><tbody>${shown.map((row) => { const source = (payload.datasets || []).find((dataset) => dataset.id === row.dataset_id); return `<tr><td>${escapeHtml(formatSampleDate(row))}</td><td>${escapeHtml(monitoringView.matrix(row) || "Unknown matrix")}</td><td>${escapeHtml(monitoringView.region(row).replaceAll("_", " "))}</td><td>${escapeHtml(row.method || "unknown")}</td><td>${escapeHtml(monitoringView.displayValue(row.particle_count, "unknown"))}</td><td>${escapeHtml(monitoringView.displayValue(row.concentration_value, "not available"))}${shownUnit ? "" : ` ${escapeHtml(row.concentration_unit || "")}`}</td><td>${escapeHtml(row.citation || source?.citation || "Citation unavailable")}</td></tr>`; }).join("")}</tbody></table></div><p class="data-note" aria-live="polite">Showing ${shown.length} of ${rows.length} selected samples.</p>${remaining ? `<button type="button" data-map-more>Show 25 more (${remaining} left)</button>` : ""}</div>`;
 }
 
 // Licence cell: the structured id (when recorded) with its plain-language gloss, plus the free-text terms.
@@ -225,6 +230,7 @@ function selectCluster(index) {
   const cluster = state.rendered[index];
   if (!cluster) return;
   state.selection = { rows: cluster.rows.slice() };
+  state.detailsShown = 25;
   renderMapDetails();
   drawMonitoringMap();
 }
@@ -475,6 +481,12 @@ function bindEvents() {
     if (again) again.focus();
   });
   $("monitoring-map-details").addEventListener("click", (event) => {
+    if (event.target.closest("[data-map-more]")) {
+      state.detailsShown = Math.min(state.detailsShown + 25, state.selection?.rows.length || 0);
+      renderMapDetails();
+      const next = $("monitoring-map-details").querySelector("[data-map-more]");
+      (next || $("monitoring-map-details").querySelector('[role="region"]'))?.focus({ preventScroll: true });
+    }
     if (event.target.closest("[data-map-fit]")) fitMapToSelection();
     if (event.target.closest("[data-map-close]")) {
       state.selection = null;

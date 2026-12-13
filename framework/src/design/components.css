@@ -61,11 +61,6 @@
   display: none;
 }
 
-/* The radial motif is retired; pages may still carry the empty span, which stays hidden. */
-.atlas-page-head > .motif {
-  display: none;
-}
-
 .atlas-page-head__eyebrow {
   display: flex;
   align-items: center;

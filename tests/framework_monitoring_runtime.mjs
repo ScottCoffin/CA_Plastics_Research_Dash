@@ -5,7 +5,23 @@ import assert from "node:assert/strict";
 import vm from "node:vm";
 import {monitoringView} from "../framework/src/components/monitoring_view.js";
 import {attachMapInteractions, monitoringMap} from "../framework/src/components/svg_map.js";
-import {nearestMonitoringMarker, preventMonitoringFilterSubmit} from "../framework/src/components/monitoring.js";
+import {monitoringMapDetailsPage, nearestMonitoringMarker, preventMonitoringFilterSubmit} from "../framework/src/components/monitoring.js";
+
+const detailRows = Array.from({length: 60}, (_, index) => ({
+  id: index,
+  concentration_unit: index < 25 ? "particles/L" : index < 50 ? "mg/L" : "particles/L"
+}));
+const firstDetailsPage = monitoringMapDetailsPage(detailRows);
+assert.equal(firstDetailsPage.shown.length, 25);
+assert.equal(firstDetailsPage.remaining, 35);
+assert.equal(firstDetailsPage.unit, "particles/L");
+const secondDetailsPage = monitoringMapDetailsPage(detailRows, firstDetailsPage.shown.length + 25);
+assert.equal(secondDetailsPage.shown.length, 50);
+assert.equal(secondDetailsPage.remaining, 10);
+assert.equal(secondDetailsPage.unit, null);
+const resetDetailsPage = monitoringMapDetailsPage(detailRows, 25);
+assert.equal(resetDetailsPage.shown.length, 25);
+assert.equal(resetDetailsPage.remaining, 35);
 
 const context = vm.createContext({monitoringView, monitoringMap});
 context.rows = [

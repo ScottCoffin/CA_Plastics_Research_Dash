@@ -217,7 +217,7 @@
 #institution-root .inst-topic-chip.matrix { border-style: dashed; }
 #institution-root .inst-topic-chip[aria-pressed="true"] { border-color: var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); }
 #institution-root .inst-topic-chip[aria-pressed="true"] .inst-topic-count { color: var(--pv-paper); }
-#institution-root .inst-topic-chip .topic-dot { width: 0.55rem; height: 0.55rem; flex: none; }
+#institution-root .inst-topic-chip .topic-dot { width: 0.55rem; height: 0.55rem; flex: none; border-radius: 0; }
 #institution-root .inst-topic-count { color: var(--pv-ink-2); font: 400 0.68rem var(--pv-mono); }
 #institution-root .inst-filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center; margin-top: 0.8rem; }
 #institution-root .inst-filter-note { margin: 0.5rem 0; color: var(--pv-ink-2); font-size: 0.875rem; }

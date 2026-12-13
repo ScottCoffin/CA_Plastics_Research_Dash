@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found · Plastiverse Live</title>
+  <link rel="stylesheet" href="/assets/pv-tokens.css">
+  <link rel="stylesheet" href="/assets/region_shell.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 18rem; color: var(--pv-ink); background: var(--pv-ground); font: 1rem/1.5 var(--pv-sans, system-ui, sans-serif); }
+    a { color: var(--pv-ink); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--pv-coral); outline-offset: 3px; }
+    .skip { position: absolute; z-index: 2; top: .5rem; left: .5rem; padding: .55rem .8rem; transform: translateY(-160%); color: var(--pv-paper); background: var(--pv-ink); }
+    .skip:focus { transform: translateY(0); }
+    .pv-region-header { padding: .75rem max(1rem, calc((100% - 70rem) / 2)); border-bottom: 1px solid var(--pv-line); }
+    main { width: min(48rem, calc(100% - 2rem)); min-height: 55vh; margin: 0 auto; padding: clamp(2rem, 8vw, 5rem) 0; }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1.08; }
+    p { max-width: 38rem; }
+    .suggestion { margin: 1.5rem 0; }
+    .suggestion[hidden] { display: none; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: .6rem 0 0; padding: 0; list-style: none; }
+    footer { padding: 1rem; border-top: 1px solid var(--pv-line); color: var(--pv-ink-2); font-size: .9rem; }
+    footer p { width: min(70rem, 100%); margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="pv-region-header">
+    <a class="pv-region-brand" href="/" aria-label="Plastiverse Live home">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g><line x1="20.6" y1="13" x2="23.4" y2="13"/><line x1="15.9" y1="20" x2="17.4" y2="23.7"/><line x1="10.1" y1="20" x2="8.6" y2="23.7"/><line x1="5.4" y1="13" x2="2.6" y2="13"/><line x1="10.1" y1="6" x2="8.6" y2="2.3"/><line x1="15.9" y1="6" x2="17.4" y2="2.3"/></g></svg>
+      <span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span>
+    </a>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Page not found</h1>
+    <p>This address does not exist; it may have moved.</p>
+    <p id="not-found-suggestion" class="suggestion" hidden></p>
+    <nav aria-label="Explore Plastiverse Live">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/explore">Explore the data</a></li>
+        <li><a href="/world/authors">World authors</a></li>
+        <li><a href="/funding">Funding</a></li>
+        <li><a href="/methods">Methods</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer><p>Plastiverse Live · A global evidence map of plastics research.</p></footer>
+  <script src="/assets/not_found.js" defer></script>
+</body>
+</html>

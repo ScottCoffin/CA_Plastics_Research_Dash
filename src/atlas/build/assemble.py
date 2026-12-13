@@ -105,6 +105,9 @@ def assemble(site: Path, dist: Path, out: Path, *, base_url: str = BASE_URL) -> 
             f"{dist} has no index.html or {REGION}/index.html; build the Framework app first"
         )
     extras = home_head_extras(site / "index.html", base_url)
+    # GitHub Pages serves this root file as its custom error document. Keep the
+    # hand-written version even if a Framework build happens to contain a 404.
+    not_found = (site / "404.html").read_bytes() if (site / "404.html").is_file() else None
     if out.resolve() != site.resolve():
         if out.exists():
             shutil.rmtree(out)
@@ -125,6 +128,8 @@ def assemble(site: Path, dist: Path, out: Path, *, base_url: str = BASE_URL) -> 
             path.unlink()
             removed += 1
     shutil.copytree(dist, out, dirs_exist_ok=True)
+    if not_found is not None:
+        _write(out / "404.html", not_found.decode("utf-8"))
     patch_head(out / REGION / "index.html", extras)
     patch_head(out / "index.html", root_head_extras(base_url))
     return {"pages": len(_framework_pages(dist)), "removed": removed}

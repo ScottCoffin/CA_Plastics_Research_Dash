@@ -40,6 +40,7 @@ def layout(tmp_path: Path) -> tuple[Path, Path, Path]:
             "california/experts/A1/index.html": "seo expert",
             "california/institutions/I1/index.html": "seo institution",
             "status.html": "status",
+            "404.html": "custom not found",
             "feed.xml": "<feed/>",
             "data/index.json": "{}",
             "experts/A1/index.html": "stale root seo expert",
@@ -72,6 +73,7 @@ def test_global_page_at_root_and_california_pages_below(layout) -> None:
     assert (out / "_import" / "components" / "atlas.js").is_file()
     for kept in (
         "status.html",
+        "404.html",
         "feed.xml",
         "data/index.json",
         "california/expert.html",
@@ -80,6 +82,7 @@ def test_global_page_at_root_and_california_pages_below(layout) -> None:
     ):
         assert (out / kept).is_file(), kept
     assert counts["pages"] == 4
+    assert (out / "404.html").read_text(encoding="utf-8") == "custom not found"
     # The source tree is left untouched.
     assert (site / "grants.html").read_text(encoding="utf-8") == "classic grants"
 
@@ -117,6 +120,7 @@ def test_in_place_assembly_for_the_deploy(layout) -> None:
         assert not (site / name).exists(), name
     assert counts["removed"] == 5  # app, grants, sem, root expert.html, root experts/
     assert (site / "california" / "expert.html").is_file()
+    assert (site / "404.html").read_text(encoding="utf-8") == "custom not found"
 
 
 def test_missing_build_is_an_error(tmp_path: Path) -> None:

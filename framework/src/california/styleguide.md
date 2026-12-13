@@ -9,7 +9,6 @@ import "../components/shared/topics.js";
 ```
 
 <div class="atlas-page-head">
-  <span class="motif" aria-hidden="true"></span>
   <p class="atlas-page-head__eyebrow">${icon("grid")} Reference</p>
   <h1>Shared components</h1>
   <p class="atlas-page-head__lead">A living reference for the shared Plastiverse Live interface. Examples use the California snapshot and remain separate from the research views.</p>

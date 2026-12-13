@@ -110,7 +110,6 @@ title: Authors
 <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
 <aside id="researcher-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
 <header class="atlas-page-head drawer-header">
-<div class="motif" aria-hidden="true"></div>
 <div class="drawer-heading">
 <p class="atlas-page-head__eyebrow">${icon("person")} Researcher detail</p>
 <h2 id="drawer-title">Researcher</h2>

@@ -179,6 +179,7 @@ body.monitoring-map-expanded #observablehq-header { visibility: hidden; }
 #monitoring-root .map-details-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; }
 #monitoring-root .map-details-head h2 { margin: 0; font-size: 1rem; }
 #monitoring-root .map-details-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+#monitoring-root [data-map-more] { min-height: 2.75rem; margin-top: 0.5rem; border: 1px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink); padding: 0.45rem 0.8rem; font: inherit; font-weight: 500; cursor: pointer; }
 #monitoring-root .map-details-actions button { min-height: 2.5rem; border: 1px solid var(--pv-ink); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); padding: 0.45rem 0.8rem; font: inherit; font-size: 0.9rem; font-weight: 500; cursor: pointer; }
 
 #monitoring-root .monitoring-table-wrap { max-width: 100%; min-width: 0; overflow-x: auto; }
