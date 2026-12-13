@@ -93,6 +93,37 @@ def patch_head(page: Path, extras: str) -> None:
     _write(page, text.replace("</head>", f"{MARKER}\n{extras}\n</head>", 1))
 
 
+def _ensure_social_head(page: Path, base_url: str) -> None:
+    """Give a home page exactly one of each link preview tag, from its own title and description."""
+    text = page.read_text(encoding="utf-8")
+    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', text)
+    title = re.search(r"<title>(.*?)</title>", text, re.S)
+    if not canonical or not title:
+        return
+    description = re.search(r'<meta name="description" content="([^"]*)"', text)
+    fallback = (
+        "California plastics research: publications, researchers and institutions "
+        "in a living evidence map."
+    )
+    # Values come from the page itself, so they are already escaped.
+    values = {
+        "og:type": "website",
+        "og:site_name": "Plastiverse Live",
+        "og:title": title.group(1).strip().replace('"', "&quot;"),
+        "og:description": description.group(1) if description else fallback,
+        "og:url": canonical.group(1),
+        "og:image": f"{base_url.rstrip('/')}/assets/social_card.jpg",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Plastiverse Live: plastics research evidence map",
+    }
+    old = r"<meta\b(?=[^>]*\b(?:property|name)=[\"'](?:og|twitter):[^>]*)[^>]*>\n?"
+    text = re.sub(old, "", text, flags=re.IGNORECASE)
+    tags = [f'<meta property="{key}" content="{value}">' for key, value in values.items()]
+    tags.append('<meta name="twitter:card" content="summary_large_image">')
+    _write(page, text.replace("</head>", "\n".join(tags) + "\n</head>", 1))
+
+
 def assemble(site: Path, dist: Path, out: Path, *, base_url: str = BASE_URL) -> dict[str, int]:
     """Build ``out`` = classic ``site`` + Framework ``dist``, without the retired addresses.
 
@@ -131,5 +162,7 @@ def assemble(site: Path, dist: Path, out: Path, *, base_url: str = BASE_URL) -> 
     if not_found is not None:
         _write(out / "404.html", not_found.decode("utf-8"))
     patch_head(out / REGION / "index.html", extras)
+    _ensure_social_head(out / REGION / "index.html", base_url)
     patch_head(out / "index.html", root_head_extras(base_url))
+    _ensure_social_head(out / "index.html", base_url)
     return {"pages": len(_framework_pages(dist)), "removed": removed}

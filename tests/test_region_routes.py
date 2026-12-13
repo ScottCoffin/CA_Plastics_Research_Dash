@@ -324,6 +324,21 @@ def test_postbuild_preserves_framework_titles_and_replaces_all_scope_tokens() ->
     script = r"""
 import assert from "node:assert/strict";
 import {fixHtml} from "./scripts/postbuild.mjs";
+function socialOnce(html) {
+  for (const key of ["og:type", "og:site_name", "og:title", "og:description", "og:url",
+    "og:image", "og:image:width", "og:image:height", "og:image:alt"]) {
+    assert.equal((html.match(new RegExp(`property=\\"${key}\\"`, "g")) || []).length, 1, key);
+  }
+  assert.equal((html.match(/name="twitter:card"/g) || []).length, 1);
+  assert.ok(html.includes("summary_large_image"));
+}
+const globalHome = fixHtml(
+  '<html><head><title>Plastiverse Live</title>' +
+    '<meta name="description" content="A living evidence map."></head><body></body></html>',
+  "index"
+);
+socialOnce(globalHome);
+assert.ok(globalHome.includes('property="og:url" content="https://plastiverse.live/"'));
 const authorsHtml = '<html><head><title>Authors | Plastiverse Live</title></head>' +
   '<body>ATLAS-SCOPE-NAME-TOKEN</body></html>';
 const authors = fixHtml(
@@ -336,6 +351,7 @@ assert.ok(authors.includes(
   'with their publications and topics.">'
 ));
 assert.ok(authors.includes("Kenya</body>"));
+socialOnce(authors);
 const aggregate = fixHtml(
   "<html><head></head><body>World</body></html>",
   "world/evidence",
@@ -357,6 +373,8 @@ assert.ok(social.includes(
   '<meta name="description" content="Evidence map of plastics research in A &amp; B: ' +
   'filter studies by topic, year and source.">'
 ));
+socialOnce(social);
+assert.ok(social.includes('property="og:image" content="https://plastiverse.live/assets/social_card.jpg"'));
 assert.ok(social.includes(
   '<meta property="og:title" content="Evidence map · A &amp; B | Plastiverse Live">'
 ));
@@ -372,6 +390,14 @@ const countryIndex = fixHtml(
 assert.ok(countryIndex.includes(
   '<link rel="canonical" href="https://plastiverse.live/kenya/">'
 ));
+const countryWithTitle = fixHtml(
+  '<html><head><title>Kenya</title>' +
+    '<meta name="description" content="Country view."></head><body></body></html>',
+  "kenya/index",
+  [{slug: "kenya", name: "Kenya", kind: "country", templated: true}]
+);
+socialOnce(countryWithTitle);
+assert.ok(countryWithTitle.includes('property="og:title" content="Kenya | Plastiverse Live"'));
 const countryModule = fixHtml(
   "<html><head></head><body>Kenya monitoring</body></html>",
   "kenya/monitoring",
@@ -411,6 +437,7 @@ const styleguide = fixHtml(
   [{slug: "california", name: "California", kind: "country", templated: false}]
 );
 assert.ok(!styleguide.includes('rel="canonical"'));
+assert.ok(!styleguide.includes('property="og:type"'));
 const quality = fixHtml(
   "<html><head></head><body>Internal dashboard</body></html>",
   "california/quality",
@@ -432,6 +459,7 @@ const worldSearch = fixHtml(
 assert.ok(worldSearch.includes(
   '<link rel="canonical" href="https://plastiverse.live/world/search">'
 ));
+assert.ok(!worldSearch.includes('property="og:type"'));
 const unknownScope = fixHtml(
   "<html><head></head><body>Unknown</body></html>",
   "unknown/evidence",

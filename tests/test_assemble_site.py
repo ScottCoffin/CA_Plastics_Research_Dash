@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pytest
@@ -102,6 +103,20 @@ def test_california_home_keeps_metadata_retargeted(layout) -> None:
     home = (out / "california" / "index.html").read_text(encoding="utf-8")
     assert '<link rel="canonical" href="https://plastiverse.live/california/">' in home
     assert '<meta property="og:url" content="https://plastiverse.live/california/">' in home
+    for key in (
+        "og:type",
+        "og:site_name",
+        "og:title",
+        "og:description",
+        "og:url",
+        "og:image",
+        "og:image:width",
+        "og:image:height",
+        "og:image:alt",
+    ):
+        assert len(re.findall(rf'<meta property="{re.escape(key)}"(?=\s|>)', home)) == 1, key
+    assert home.count('<meta name="twitter:card"') == 1
+    assert 'name="twitter:card" content="summary_large_image"' in home
     assert '"url": "https://plastiverse.live/california/"' in home
     assert 'href="../feed.xml"' in home
     root = (out / "index.html").read_text(encoding="utf-8")

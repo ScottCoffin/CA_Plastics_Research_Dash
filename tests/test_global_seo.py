@@ -226,6 +226,11 @@ def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
     canonical = f"{BASE}/authors/A2/"
     html = (site / "authors" / "A2" / "index.html").read_text(encoding="utf-8")
     assert f'<link rel="canonical" href="{canonical}">' in html
+    assert html.count('property="og:type"') == 1
+    assert 'property="og:type" content="profile"' in html
+    assert html.count('property="og:image"') == 1
+    assert html.count('name="twitter:card"') == 1
+    assert 'name="twitter:card" content="summary_large_image"' in html
     assert 'href="#author-profile-root">Jump to the interactive profile</a>' in html
     assert 'href="../../assets/pv-profile.css"' in html
     assert 'href="../../assets/author_profile.css"' in html

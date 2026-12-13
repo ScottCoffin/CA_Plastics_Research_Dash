@@ -117,6 +117,25 @@ export function fixHtml(html, page, registry = ATLAS_REGIONS) {
       fixed = fixed.replace("</head>", `<link rel="canonical" href="${canonical}">\n</head>`);
     }
   }
+  // Social metadata follows the final canonical and description. Internal/noindex pages and
+  // utility redirects should not advertise a preview.
+  const scopeRecord = registry.find(({slug}) => slug === metadataSlug);
+  const emptyCountry = scopeRecord?.kind === "country" && (
+    scopeRecord.works === 0 ||
+    ((scopeView === "authors" || scopeView === "network") && scopeRecord.authors === 0)
+  );
+  if (!hasNoindex && !emptyCountry &&
+      !/<meta\b(?=[^>]*\bhttp-equiv=["']refresh["'])[^>]*>/i.test(fixed)) {
+    const canonical = fixed.match(/<link\b(?=[^>]*\brel=["']canonical["'])(?=[^>]*\bhref=["']([^"']+)["'])[^>]*>/i)?.[1];
+    const pageTitle = fixed.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
+    const description = fixed.match(/<meta\b(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent="([^"]*)")[^>]*>/i)?.[1];
+    if (canonical && pageTitle && description) {
+      fixed = setSocialMetadata(fixed, {
+        type: page.startsWith("author/") ? "profile" : "website",
+        title: pageTitle, description, canonical,
+      });
+    }
+  }
   if (page === "about" && fixed.includes('data-coverage="works"')) {
     fixed = fillAboutCoverage(fixed);
   }
@@ -171,6 +190,35 @@ const SCOPE_VIEW_DESCRIPTIONS = Object.freeze({
 function escapeAttribute(value) {
   return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     .replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function decodeAttribute(value) {
+  return value.replace(/&(?:amp|quot|#x27|lt|gt);/g, entity => ({
+    "&amp;": "&", "&quot;": '"', "&#x27;": "'", "&lt;": "<", "&gt;": ">",
+  })[entity]);
+}
+
+function setSocialMetadata(html, {type, title, description, canonical}) {
+  const tags = [
+    ["property", "og:type", type], ["property", "og:site_name", "Plastiverse Live"],
+    ["property", "og:title", title], ["property", "og:description", description],
+    ["property", "og:url", canonical], ["property", "og:image", "https://plastiverse.live/assets/social_card.jpg"],
+    ["property", "og:image:width", "1200"], ["property", "og:image:height", "630"],
+    ["property", "og:image:alt", "Plastiverse Live: plastics research evidence map"],
+    ["name", "twitter:card", "summary_large_image"],
+  ];
+  for (const [attribute, key, value] of tags) {
+    const re = new RegExp(`<meta\\b(?=[^>]*\\b${attribute}=["\\\x27]${key}["\\\x27])[^>]*>`, "gi");
+    const tag = `<meta ${attribute}="${key}" content="${escapeAttribute(decodeAttribute(value))}">`;
+    let inserted = false;
+    html = html.replace(re, () => {
+      if (inserted) return "";
+      inserted = true;
+      return tag;
+    });
+    if (!inserted) html = html.replace("</head>", () => `${tag}\n</head>`);
+  }
+  return html;
 }
 
 function addScopePageMetadata(html, scope, view) {
@@ -314,6 +362,10 @@ export const PAGE_DESCRIPTIONS = {
   "california/policy": "Timeline of California and related policies on plastics, with dates and the sources behind each entry.",
   "california/resources": "Related resources on plastics in California, including data portals, reports and the organisations that maintain them.",
   "california/about": "About the California evidence map: what it covers, how the data is sourced, and how to cite it.",
+  explore: "Explore plastics research by country, topic and year: publications, authors, institutions and evidence from open data.",
+  funding: "Open federal calls and past federal awards for plastics research in the United States, with the source of every entry.",
+  groups: "Community groups around the world that work on plastic pollution, on one map, with links to each group.",
+  glossary: "Plain-language definitions of the terms used on Plastiverse Live.",
   quality: "How accurate the global plastics search is: a labelled sample will show precision and recall, and no figure is published until it is complete.",
   "california/quality": "How accurate the California evidence map labels are, how the labelled sample is built, and the current status of the checks.",
   "california/topics": "How California plastics research topics change by year, which appear together, and which show a rising share, with each label's accuracy.",

@@ -195,7 +195,21 @@ def test_head_tags_are_unique_and_canonical_is_absolute(built) -> None:
     assert '<html lang="en">' in html
     assert html.count('<meta name="description"') == 1
     assert '<link rel="canonical" href="https://plastiverse.live/california/experts/A1/">' in html
-    assert 'name="twitter:card" content="summary"' in html
+    assert 'name="twitter:card" content="summary_large_image"' in html
+    assert html.count('property="og:image"') == 1
+    assert 'property="og:image:width" content="1200"' in html
+    for key in (
+        "og:type",
+        "og:site_name",
+        "og:title",
+        "og:description",
+        "og:url",
+        "og:image:width",
+        "og:image:height",
+        "og:image:alt",
+    ):
+        assert html.count(f'property="{key}"') == 1, key
+    assert 'property="og:image" content="https://plastiverse.live/assets/social_card.jpg"' in html
     description = re.search(r'<meta name="description" content="([^"]*)"', html)
     assert description is not None
     assert len(html_module.unescape(description.group(1))) <= 160
