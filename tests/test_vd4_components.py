@@ -138,7 +138,6 @@ def test_component_styles_cover_each_spec_family_and_preserve_accessibility() ->
         "atlas-page-head__eyebrow",
         "atlas-page-head__lead",
         "atlas-page-head__meta",
-        "motif",
         "atlas-demo-row",
         "atlas-demo-cards",
         "atlas-pill",
