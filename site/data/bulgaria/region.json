@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "bulgaria",
   "name": "Bulgaria",
   "iso": "BG",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 132,
+    "works_total": 134,
     "first_year": 1997,
     "last_complete_year": 2025,
     "works_with_pmid": 27
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 37,
+      "count": 39,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 75
+      "count": 76
     },
     {
       "id": "T10661",
@@ -361,14 +361,14 @@
       "name": "Bulgarian Academy of Sciences",
       "ror": "https://ror.org/01x8hew03",
       "type": "government",
-      "works": 49
+      "works": 50
     },
     {
       "id": "I4210158346",
       "name": "Institute of Oceanology",
       "ror": "https://ror.org/058sshm54",
       "type": "facility",
-      "works": 16
+      "works": 17
     },
     {
       "id": "I58918642",
@@ -448,17 +448,17 @@
       "works": 5
     },
     {
-      "id": "I39995536",
-      "name": "Shumen University",
-      "ror": "https://ror.org/03yht3k11",
+      "id": "I173112312",
+      "name": "Trakia University",
+      "ror": "https://ror.org/04p2cym91",
       "type": "education",
       "works": 4
     },
     {
-      "id": "I4210117426",
-      "name": "Institute of Biology and Immunology of Reproduction",
-      "ror": "https://ror.org/02c2e2v80",
-      "type": "facility",
+      "id": "I39995536",
+      "name": "Shumen University",
+      "ror": "https://ror.org/03yht3k11",
+      "type": "education",
       "works": 4
     }
   ],
@@ -481,17 +481,17 @@
     {
       "id": "A5001010268",
       "name": "Violin Raykov",
-      "works": 5
+      "works": 6
     },
     {
       "id": "A5001708925",
       "name": "Svetlana Mihova",
-      "works": 5
+      "works": 6
     },
     {
       "id": "A5057585469",
       "name": "Valentina G. Doncheva",
-      "works": 5
+      "works": 6
     },
     {
       "id": "A5133243289",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

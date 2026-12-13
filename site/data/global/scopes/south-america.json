@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "south-america",
   "name": "South America",
   "iso": "AA",
@@ -11,10 +11,12 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 5509,
+    "works_total": 5545,
+    "authors_total": 18809,
+    "institutions_total": 3284,
     "first_year": 1967,
     "last_complete_year": 2025,
-    "works_with_pmid": 1952
+    "works_with_pmid": 1969
   },
   "works_by_year": [
     {
@@ -243,7 +245,7 @@
     },
     {
       "year": 2026,
-      "count": 1041,
+      "count": 1077,
       "partial": true
     }
   ],
@@ -251,17 +253,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 2947
+      "count": 2964
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 301
+      "count": 304
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 217
+      "count": 218
     },
     {
       "id": "T10389",
@@ -271,7 +273,7 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 105
+      "count": 106
     },
     {
       "id": "T10435",
@@ -305,14 +307,14 @@
       "name": "Universidade de São Paulo",
       "ror": "https://ror.org/036rp1748",
       "type": "education",
-      "works": 492
+      "works": 495
     },
     {
       "id": "I151201029",
       "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
       "ror": "https://ror.org/03cqe8w59",
       "type": "government",
-      "works": 416
+      "works": 421
     },
     {
       "id": "I879563668",
@@ -326,49 +328,49 @@
       "name": "Universidade Federal do Rio de Janeiro",
       "ror": "https://ror.org/03490as77",
       "type": "education",
-      "works": 217
+      "works": 220
     },
     {
       "id": "I177909021",
       "name": "Universidade Federal de São Carlos",
       "ror": "https://ror.org/00qdc6m37",
       "type": "education",
-      "works": 176
+      "works": 177
     },
     {
       "id": "I25112270",
       "name": "Universidade Federal de Pernambuco",
       "ror": "https://ror.org/047908t24",
       "type": "education",
-      "works": 167
+      "works": 168
     },
     {
       "id": "I181391015",
       "name": "Universidade Estadual de Campinas (UNICAMP)",
       "ror": "https://ror.org/04wffgt70",
       "type": "education",
-      "works": 153
+      "works": 155
     },
     {
       "id": "I161127581",
       "name": "Universidade Federal Fluminense",
       "ror": "https://ror.org/02rjhbb08",
       "type": "education",
-      "works": 149
+      "works": 151
     },
     {
       "id": "I274899335",
       "name": "Universidad del Atlántico",
       "ror": "https://ror.org/05mm1w714",
       "type": "education",
-      "works": 137
+      "works": 138
     },
     {
       "id": "I271457894",
       "name": "Universidad San Ignacio de Loyola",
       "ror": "https://ror.org/03vgk3f90",
       "type": "education",
-      "works": 132
+      "works": 133
     },
     {
       "id": "I2802166871",
@@ -378,44 +380,44 @@
       "works": 127
     },
     {
-      "id": "I126460647",
-      "name": "Universidade Federal do Rio Grande",
-      "ror": "https://ror.org/05hpfkn88",
-      "type": "education",
-      "works": 123
-    },
-    {
       "id": "I59606676",
       "name": "Universidade Federal do Pará",
       "ror": "https://ror.org/03q9sr818",
       "type": "education",
-      "works": 123
+      "works": 125
+    },
+    {
+      "id": "I126460647",
+      "name": "Universidade Federal do Rio Grande",
+      "ror": "https://ror.org/05hpfkn88",
+      "type": "education",
+      "works": 124
     },
     {
       "id": "I130442723",
       "name": "Universidade Federal do Rio Grande do Sul",
       "ror": "https://ror.org/041yk2d64",
       "type": "education",
-      "works": 122
+      "works": 123
     },
     {
-      "id": "I40034438",
-      "name": "Universidade do Estado do Rio de Janeiro",
-      "ror": "https://ror.org/0198v2949",
+      "id": "I243754102",
+      "name": "Universidade Federal do Ceará",
+      "ror": "https://ror.org/03srtnf24",
       "type": "education",
-      "works": 120
+      "works": 121
     }
   ],
   "top_researchers": [
     {
       "id": "A5034142580",
       "name": "Gabriel Enrique De-la-Torre",
-      "works": 117
+      "works": 118
     },
     {
       "id": "A5057210692",
       "name": "Nelson Guillermo Rangel-Buitrago",
-      "works": 108
+      "works": 109
     },
     {
       "id": "A5012886667",
@@ -435,7 +437,7 @@
     {
       "id": "A5004995990",
       "name": "Tommaso Giarrizzo",
-      "works": 53
+      "works": 54
     },
     {
       "id": "A5014854455",
@@ -468,46 +470,46 @@
       "works": 35
     },
     {
+      "id": "A5002651709",
+      "name": "Victor Vasques Ribeiro",
+      "works": 33
+    },
+    {
       "id": "A5003090183",
       "name": "Rômulo A. Ando",
       "works": 33
     },
     {
-      "id": "A5002651709",
-      "name": "Victor Vasques Ribeiro",
-      "works": 31
-    },
-    {
       "id": "A5069983910",
       "name": "Marcelo de Oliveira Soares",
-      "works": 31
+      "works": 32
     }
   ],
   "partner_countries": [
     {
       "iso": "US",
       "name": "United States",
-      "works": 464
+      "works": 467
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 409
+      "works": 412
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 260
+      "works": 262
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 259
+      "works": 261
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 197
+      "works": 199
     },
     {
       "iso": "FR",
@@ -517,12 +519,12 @@
     {
       "iso": "PT",
       "name": "Portugal",
-      "works": 178
+      "works": 179
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 142
+      "works": 143
     },
     {
       "iso": "AU",
@@ -609,317 +611,319 @@
   ],
   "recent_works": [
     {
-      "id": "W7238828201",
-      "doi": "https://doi.org/10.1007/s43615-026-01185-7",
-      "title": "E-waste Plastics in Concrete: A Systematic Review of Applications, Mechanical Performance, and Critical Research Gaps",
-      "date": "2026-11-23",
+      "id": "W7242454517",
+      "doi": "https://doi.org/10.1039/d6ra09871a",
+      "title": "Trash to treasure: upcycled waste-polystyrene supported ZnO/TiO 2 floating photocatalysts for rapid solar water remediation",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Marcela Martins Carrara",
-      "n_authors": 4,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7237780407",
-      "doi": "https://doi.org/10.66221/5za78x61",
-      "title": "AVALIAÇÃO DA SENSIBILIDADE DE Daphnia similis APÓS A EXPOSIÇÃO À ALIMENTO CONTAMINADO COM MICROPLÁSTICOS E BENZO[A]PIRENO POR GERAÇÕES CONSECUTIVAS",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Paloma Choueri",
-      "n_authors": 3,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7237820943",
-      "doi": "https://doi.org/10.66221/d4d7ck15",
-      "title": "INFLUÊNCIA DA COMPOSIÇÃO DAS MICROFIBRAS TÊXTEIS SOBRE PARÂMETROS MORFOMÉTRICOS E BIOQUÍMICOS BRANQUIAIS DE Danio rerio",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Renata de Britto Mari",
-      "n_authors": 4,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7237931383",
-      "doi": "https://doi.org/10.66221/k8qas685",
-      "title": "AVALIAÇÃO DA PEROXIDAÇÃO LIPÍDICA (LPO) COMO BIOMARCADOR DE ESTRESSE OXIDATIVO EM UCIDES CORDATUS EXPOSTOS A MICROFIBRAS SINTÉTICAS E NATURAIS",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Ana Passarelli",
-      "n_authors": 3,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7238252927",
-      "doi": "https://doi.org/10.66221/p6jsby69",
-      "title": "MICROPLÁSTICOS E SAÚDE HUMANA: MECANISMOS BIOLÓGICOS ENVOLVIDOS E POTENCIAIS IMPLICAÇÕES PARA SAÚDE PÚBLICA",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Bruno Silva",
-      "n_authors": 3,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7238263601",
-      "doi": "https://doi.org/10.66221/h5v2dg45",
-      "title": "UMA AVALIAÇÃO PRELIMINAR DOS DETRITOS (LIXO) NAS AREIAS DAS PRAIAS DE SANTOS – SP",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Jorge Santos",
-      "n_authors": 2,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7238463691",
-      "doi": "https://doi.org/10.22490/26194759.12256",
-      "title": "Plantas medicinales frente a la contaminación por microplásticos: implicaciones para la calidad de la materia prima vegetal y oportunidades de innovación mediante bioplásticos y economía circular",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Vicky Consuelo Caycedo Rodríguez",
+      "first_author": "Sapana Jadoun",
       "n_authors": 1,
       "countries": [
-        "CO"
+        "CL"
       ]
     },
     {
-      "id": "W7237348390",
-      "doi": "https://doi.org/10.56238/rcsv16n11-011",
-      "title": "PLASTIC PARTICLES IN INSECTS: A CRITICAL SYSTEMATIC REVIEW OF TOXICOLOGICAL EFFECTS, SPECIES SUSCEPTIBILITY, AND ECOLOGICAL CONSEQUENCES ACROSS SIX ORDERS",
-      "date": "2026-11-21",
+      "id": "W7242109799",
+      "doi": "https://doi.org/10.1007/s10661-026-16251-8",
+      "title": "Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs",
+      "date": "2026-12-02",
       "source": null,
-      "first_author": "M.S. Fernandes",
+      "first_author": "Salatiel Wohlmuth da Silva",
       "n_authors": 5,
       "countries": [
         "BR"
       ]
     },
     {
-      "id": "W7236994076",
-      "doi": "https://doi.org/10.1080/10942912.2026.2765060",
-      "title": "Preliminary assessment of suspected microplastic-like particles in herbal teas",
-      "date": "2026-11-20",
+      "id": "W7242132735",
+      "doi": "https://doi.org/10.57647/ijrowa.27.0197",
+      "title": "Sustainable Valorization of Agro-Industrial and Urban Organic Wastes via Composting Processes: A Scientometric Perspective (2010–2024)",
+      "date": "2026-12-02",
       "source": null,
-      "first_author": "Azam Mohammadi",
-      "n_authors": 6,
-      "countries": [
-        "DE",
-        "IR",
-        "PE"
-      ]
-    },
-    {
-      "id": "W7236108491",
-      "doi": "https://doi.org/10.5194/ar-2026-44",
-      "title": "Anthropogenic Particles in the Urban Atmosphere: Evidence of microplastics and textile fibers in the air of Rionegro, Colombia",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "María Isabel Ríos-Pulgarín",
-      "n_authors": 5,
-      "countries": [
-        "CO",
-        "MX"
-      ]
-    },
-    {
-      "id": "W7236320796",
-      "doi": "https://doi.org/10.1007/s11356-026-38384-6",
-      "title": "Plastic pollution in Brazilian fish: distribution, risk factors, and implications across inland and coastal waters",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Guilherme José da Costa Silva",
-      "n_authors": 3,
+      "first_author": "Elen Raquel Ferreira Maciel",
+      "n_authors": 13,
       "countries": [
         "BR"
       ]
     },
     {
-      "id": "W7236372148",
-      "doi": "https://doi.org/10.3390/foods15224142",
-      "title": "A Practical Guide to Risk Assessment Indices for Microplastics in Food",
-      "date": "2026-11-18",
+      "id": "W7242281218",
+      "doi": "https://doi.org/10.1080/07388551.2026.2759142",
+      "title": "Engineering fungal cell factories for the circular bioeconomy: plastic biodegradation and biopolymer synthesis from a synthetic biology perspective",
+      "date": "2026-12-02",
       "source": null,
-      "first_author": "Adriano V.B. Chagas",
-      "n_authors": 8,
+      "first_author": "Isidro G. Collado",
+      "n_authors": 4,
+      "countries": [
+        "CO",
+        "ES"
+      ]
+    },
+    {
+      "id": "W7241671776",
+      "doi": "https://doi.org/10.1007/s10661-026-16208-x",
+      "title": "Occurrence and temporal variability of micropollutants during 2024 in a southern Brazilian watershed",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Silvana Isabel Schneider",
+      "n_authors": 12,
       "countries": [
         "BR"
       ]
     },
     {
-      "id": "W7236596863",
-      "doi": "https://doi.org/10.1002/jat.70513",
-      "title": "Exploratory Assessment of Biochemical and Behavioral Profiles in a Tropical Freshwater Fish ( Astyanax sp.) Exposed to Fire‐Derived Microplastics",
-      "date": "2026-11-18",
+      "id": "W7241940400",
+      "doi": "https://doi.org/10.1016/j.jenvman.2026.131439",
+      "title": "Polystyrene pyrolysis from micro to pilot scale: Product evolution and environmental implications",
+      "date": "2026-12-01",
       "source": null,
-      "first_author": "Herbert Júnior Dias",
-      "n_authors": 11,
-      "countries": [
-        "BR",
-        "MX"
-      ]
-    },
-    {
-      "id": "W7234731065",
-      "doi": "https://doi.org/10.1016/j.ces.2026.125605",
-      "title": "From fabrication to application: A decision-guided framework for microreactor design in complex wastewater treatment-A comprehensive review",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Mouslim Messali",
-      "n_authors": 8,
-      "countries": [
-        "CO",
-        "MA",
-        "SA"
-      ]
-    },
-    {
-      "id": "W7234773065",
-      "doi": "https://doi.org/10.1016/j.etap.2026.105234",
-      "title": "Microplastics and nanoplastics in soils: Inconsistent evidence and unresolved toxicological risks for terrestrial invertebrates",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Marinaldo Pacífico Cavalcanti Neto",
+      "first_author": "Larissa L. de A. Carvalho",
       "n_authors": 9,
       "countries": [
         "BR"
       ]
     },
     {
-      "id": "W7235149188",
-      "doi": "https://doi.org/10.3390/microorganisms14112663",
-      "title": "Environmental and Nutritional Regulation of Polyhydroxybutyrate Biosynthesis in Microalgae: A Comparative Study of Chlorella vulgaris and Scenedesmus obliquus with Integrated Polymer Characterisation",
-      "date": "2026-11-17",
+      "id": "W7241971369",
+      "doi": "https://doi.org/10.1007/s10661-026-16243-8",
+      "title": "Urban landscape features as drivers of cigarette butt accumulation: evidence from tree basins in Spain",
+      "date": "2026-12-01",
       "source": null,
-      "first_author": "Ravuri Jaya Madhuri",
-      "n_authors": 4,
+      "first_author": "Victor Vasques Ribeiro",
+      "n_authors": 3,
       "countries": [
-        "EC",
-        "IN"
+        "BR",
+        "US"
       ]
     },
     {
-      "id": "W7235425683",
-      "doi": "https://doi.org/10.3389/fbuil.2026.1978455",
-      "title": "Toward sustainable gypsum-based building materials: combined effects of expanded clay and polypropylene fiber reinforcement",
-      "date": "2026-11-17",
+      "id": "W7241981819",
+      "doi": "https://doi.org/10.1016/j.rsma.2026.105749",
+      "title": "MARINE DEBRIS INGESTION BY SEABIRDS AND COASTAL BIRDS IN NORTHERN ARGENTINE PATAGONIA",
+      "date": "2026-12-01",
       "source": null,
-      "first_author": "Hasan Mostafaei",
-      "n_authors": 5,
+      "first_author": "Alan Rosenthal",
+      "n_authors": 3,
       "countries": [
-        "AU",
+        "AR"
+      ]
+    },
+    {
+      "id": "W7241998696",
+      "doi": "https://doi.org/10.1016/j.cattod.2026.116086",
+      "title": "Upcycling multilayer plastic packaging residue into jet fuel-range hydrocarbons using construction waste-derived catalysts",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Dulce Maria de Araújo Melo",
+      "n_authors": 7,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7242008345",
+      "doi": "https://doi.org/10.1021/acsfoodscitech.6c00643",
+      "title": "Microplastics in Food: A Review of Microplastic–Toxic Chemical Interactions, Green Analytical Methods, and Toxicological Risk",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Marciane Magnani",
+      "n_authors": 8,
+      "countries": [
         "BR",
-        "ES",
         "PT"
       ]
     },
     {
-      "id": "W7235781693",
-      "doi": "https://doi.org/10.1016/j.jclepro.2026.149969",
-      "title": "Attributional and consequential life cycle assessment of end-of-life options for flexible pipelines from oil well decommissioning",
-      "date": "2026-11-17",
+      "id": "W7242203352",
+      "doi": "https://doi.org/10.1080/10643389.2026.2768478",
+      "title": "Prenatal exposure to selected contaminant mixtures: Non-targeted HRMS, omics, and causal inference to inform maternal–fetal risk assessment",
+      "date": "2026-12-01",
       "source": null,
-      "first_author": "Dejair de Pontes Souza",
+      "first_author": "Vanessa Theodoro Rezende",
+      "n_authors": 9,
+      "countries": [
+        "BR",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242482102",
+      "doi": "https://doi.org/10.1016/j.oceram.2026.101097",
+      "title": "INFLUENCE OF INDUSTRIAL PLASTIC WASTE ADDITIONS ON THE PROPERTIES OF SOIL-CEMENT BRICKS",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Ricardo Peixoto Suassuna Dutra",
+      "n_authors": 2,
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "W7247102022",
+      "doi": "https://doi.org/10.1016/j.hazadv.2026.101847",
+      "title": "Floodplain soils as a promising matrix for monitoring microplastics and emerging-concern microparticles in an endorheic basin in central Argentina",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Mariana González",
+      "n_authors": 7,
+      "countries": [
+        "AR",
+        "BR"
+      ]
+    },
+    {
+      "id": "W7241572702",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11877259/v1",
+      "title": "Benthic macroinvertebrates and microplastics in water and sediment of the lower basin of the Chillón, Rímac and Lurín rivers in Lima and Callao, Peru",
+      "date": "2026-11-30",
+      "source": null,
+      "first_author": "Lorena Alvariño F.",
+      "n_authors": 8,
+      "countries": [
+        "MX",
+        "PE"
+      ]
+    },
+    {
+      "id": "W7241575690",
+      "doi": "https://doi.org/10.3390/microplastics5040241",
+      "title": "Marine and Coastal Microplastics from Environmental Occurrence to Dietary Exposure in a Systematic Literature Review",
+      "date": "2026-11-30",
+      "source": null,
+      "first_author": "Jorge Luis Leiva-Piedra",
+      "n_authors": 4,
+      "countries": [
+        "PE"
+      ]
+    },
+    {
+      "id": "W7241582809",
+      "doi": "https://doi.org/10.3390/pr14233851",
+      "title": "From Plastic Waste to Building Blocks: Enzymatic Degradation of PET by PET Hydrolases",
+      "date": "2026-11-30",
+      "source": null,
+      "first_author": "Cintia M. Romero",
+      "n_authors": 5,
+      "countries": [
+        "AR"
+      ]
+    },
+    {
+      "id": "W7241625235",
+      "doi": "https://doi.org/10.1016/j.chemosphere.2026.145161",
+      "title": "Beyond avoidance: context-dependent foraging behavior to microplastic contamination in Vespula germanica",
+      "date": "2026-11-30",
+      "source": null,
+      "first_author": "Mariana Lozada",
+      "n_authors": 5,
+      "countries": [
+        "AR"
+      ]
+    },
+    {
+      "id": "W7241633514",
+      "doi": "https://doi.org/10.1016/j.jenvman.2026.131485",
+      "title": "Size- and age-dependent impacts of micro/nanoplastics on micropollutant removal and disinfection efficiency during ozonation",
+      "date": "2026-11-30",
+      "source": null,
+      "first_author": "Rodrigo Pereira Cavalcante",
+      "n_authors": 7,
+      "countries": [
+        "BR",
+        "ES"
+      ]
+    },
+    {
+      "id": "W7240941679",
+      "doi": "https://doi.org/10.53588/340516",
+      "title": "Efectos de los micro y nanoplásticos en la salud reproductiva, inmune y digestiva: Evidencia en modelos animales y sus implicaciones en bovinos",
+      "date": "2026-11-29",
+      "source": null,
+      "first_author": "Jorge Alejandro García Zumalacarregui",
+      "n_authors": 3,
+      "countries": [
+        "EC"
+      ]
+    },
+    {
+      "id": "W7240533748",
+      "doi": "https://doi.org/10.25259/ajc_158_2026",
+      "title": "Microplastics as co-transport vectors for environmental contaminants: Implications for human health",
+      "date": "2026-11-28",
+      "source": null,
+      "first_author": "Zahid Ullah",
+      "n_authors": 6,
+      "countries": [
+        "CL",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7152602516",
+      "doi": "https://doi.org/10.5802/crgeos.320",
+      "title": "A journey from lead to plastics in the Haut-Vicdessos",
+      "date": "2026-11-27",
+      "source": null,
+      "first_author": "Laure Gandois",
       "n_authors": 6,
       "countries": [
         "BR",
-        "DK"
+        "ES",
+        "FR"
       ]
     },
     {
-      "id": "W7234303720",
-      "doi": "https://doi.org/10.3390/plants15223589",
-      "title": "Role of Macrophyte Identity and Hydraulic Configuration in the Apparent Removal of 1–10 µm Microplastics by Tropical Constructed Wetlands",
-      "date": "2026-11-16",
+      "id": "W7240215477",
+      "doi": "https://doi.org/10.3390/jox16080233",
+      "title": "Micro- and Nanoplastics in Maintenance Hemodialysis",
+      "date": "2026-11-27",
       "source": null,
-      "first_author": "Florentina Zurita",
-      "n_authors": 5,
+      "first_author": "Luca Soraci",
+      "n_authors": 9,
       "countries": [
-        "CO",
-        "MX"
+        "BR",
+        "DE",
+        "GB",
+        "IT"
       ]
     },
     {
-      "id": "W7234328622",
-      "doi": "https://doi.org/10.1007/s11356-026-38340-4",
-      "title": "Artificial intelligence classification of scanning electron microscopy images of atmospheric particles: enhancing morphology analysis",
-      "date": "2026-11-16",
+      "id": "W7240224354",
+      "doi": "https://doi.org/10.20935/acadbiol8670",
+      "title": "Micro- and nanoplastics, gut microbiome, and reproductive health: a scoping review",
+      "date": "2026-11-27",
       "source": null,
-      "first_author": "Boris R. Galvis",
-      "n_authors": 3,
+      "first_author": "Otniel Alencar Bandeira",
+      "n_authors": 16,
+      "countries": [
+        "BR",
+        "CR",
+        "ES"
+      ]
+    },
+    {
+      "id": "W7240229936",
+      "doi": "https://doi.org/10.1017/plc.2026.10072",
+      "title": "Transboundary marine litter in the western South Atlantic: Forensic traceability of global marine pollution across oceanic boundaries",
+      "date": "2026-11-27",
+      "source": null,
+      "first_author": "Tommaso Giarrizzo",
+      "n_authors": 11,
       "countries": [
         "BR",
         "CO"
       ]
     },
     {
-      "id": "W7215750217",
-      "doi": "https://doi.org/10.21741/9781644904374-1",
-      "title": "Microplastics in Indoor Environments: Contamination, Toxicity and Mitigation Strategies",
-      "date": "2026-11-15",
+      "id": "W7240259100",
+      "doi": "https://doi.org/10.1002/pen.71051",
+      "title": "Experimental Evaluation of Energy Consumption in Laboratory‐Scale Polyolefin Pyrolysis",
+      "date": "2026-11-27",
       "source": null,
-      "first_author": "Janet de los Angeles Chinellato Díaz",
-      "n_authors": 1,
-      "countries": [
-        "AR"
-      ]
-    },
-    {
-      "id": "W7216055840",
-      "doi": "https://doi.org/10.21741/9781644904374-11",
-      "title": "Toxicological Impacts of Fish Contaminated by MPs and Effects on Human Health",
-      "date": "2026-11-15",
-      "source": null,
-      "first_author": "Bárbara Classen",
-      "n_authors": 1,
+      "first_author": "Débora Micheline Vaz de Miranda",
+      "n_authors": 9,
       "countries": [
         "BR"
-      ]
-    },
-    {
-      "id": "W7216113856",
-      "doi": "https://doi.org/10.21741/9781644904374-7",
-      "title": "The dangers of Microplastics in Drinking Water, Beverages and Refreshments",
-      "date": "2026-11-15",
-      "source": null,
-      "first_author": "J.R. Barbosa",
-      "n_authors": 1,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7233755363",
-      "doi": "https://doi.org/10.3390/su182211627",
-      "title": "Public Connection with Sandy Beaches: From Flagship Species to Ecosystem Services and Conservation Engagement",
-      "date": "2026-11-15",
-      "source": null,
-      "first_author": "Ilana Rosental Zalmon",
-      "n_authors": 4,
-      "countries": [
-        "BR"
-      ]
-    },
-    {
-      "id": "W7226001348",
-      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120568",
-      "title": "Allochthonous marine litter as a threat to the Brazilian Amazon coast: Distribution, sources and origin",
-      "date": "2026-11-14",
-      "source": null,
-      "first_author": "Andrés Velástegui-Montoya",
-      "n_authors": 6,
-      "countries": [
-        "BR",
-        "EC"
       ]
     }
   ],
@@ -927,17 +931,17 @@
     {
       "a": "BR",
       "b": "CO",
-      "works": 52
+      "works": 53
     },
     {
       "a": "AR",
       "b": "BR",
-      "works": 50
+      "works": 51
     },
     {
       "a": "BR",
       "b": "PE",
-      "works": 50
+      "works": 51
     },
     {
       "a": "BR",

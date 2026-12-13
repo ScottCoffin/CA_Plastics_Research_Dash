@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "germany",
   "name": "Germany",
   "iso": "DE",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 5124,
+    "works_total": 5154,
     "first_year": 1975,
     "last_complete_year": 2025,
-    "works_with_pmid": 2081
+    "works_with_pmid": 2091
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 833,
+      "count": 863,
       "partial": true
     }
   ],
@@ -307,17 +307,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 2886
+      "count": 2899
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 272
+      "count": 275
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 145
+      "count": 150
     },
     {
       "id": "T10435",
@@ -345,13 +345,13 @@
       "count": 37
     },
     {
-      "id": "T10898",
-      "name": "Pro-Environmental Behavior and Attitudes",
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
       "count": 35
     },
     {
-      "id": "T14179",
-      "name": "Waste Management and Recycling",
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
       "count": 35
     }
   ],
@@ -361,7 +361,7 @@
       "name": "University of Bayreuth",
       "ror": "https://ror.org/0234wmv40",
       "type": "education",
-      "works": 413
+      "works": 415
     },
     {
       "id": "I887968799",
@@ -375,7 +375,7 @@
       "name": "Freie Universität Berlin",
       "ror": "https://ror.org/046ak2485",
       "type": "education",
-      "works": 245
+      "works": 247
     },
     {
       "id": "I137479271",
@@ -399,18 +399,18 @@
       "works": 195
     },
     {
+      "id": "I102335020",
+      "name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "type": "education",
+      "works": 136
+    },
+    {
       "id": "I2800614204",
       "name": "Leibniz Institute for Baltic Sea Research Warnemünde",
       "ror": "https://ror.org/03xh9nq73",
       "type": "facility",
       "works": 133
-    },
-    {
-      "id": "I102335020",
-      "name": "Karlsruhe Institute of Technology",
-      "ror": "https://ror.org/04t3en479",
-      "type": "education",
-      "works": 132
     },
     {
       "id": "I129877168",
@@ -445,7 +445,7 @@
       "name": "Universität Hamburg",
       "ror": "https://ror.org/00g30e956",
       "type": "education",
-      "works": 108
+      "works": 109
     },
     {
       "id": "I1330165540",
@@ -459,7 +459,7 @@
       "name": "University of Duisburg-Essen",
       "ror": "https://ror.org/04mz5ra38",
       "type": "education",
-      "works": 101
+      "works": 103
     }
   ],
   "top_researchers": [
@@ -476,7 +476,7 @@
     {
       "id": "A5010958197",
       "name": "Martin G. J. Löder",
-      "works": 85
+      "works": 86
     },
     {
       "id": "A5054142461",
@@ -514,14 +514,14 @@
       "works": 40
     },
     {
-      "id": "A5035597074",
-      "name": "Christina Bogner",
+      "id": "A5007700138",
+      "name": "Wendel Wohlleben",
       "works": 38
     },
     {
-      "id": "A5007700138",
-      "name": "Wendel Wohlleben",
-      "works": 37
+      "id": "A5035597074",
+      "name": "Christina Bogner",
+      "works": 38
     },
     {
       "id": "A5009350958",
@@ -543,32 +543,32 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 450
+      "works": 452
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 417
+      "works": 421
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 409
+      "works": 410
     },
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 342
+      "works": 343
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 278
+      "works": 281
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 260
+      "works": 261
     },
     {
       "iso": "FR",
@@ -578,12 +578,12 @@
     {
       "iso": "NO",
       "name": "Norway",
-      "works": 203
+      "works": 204
     },
     {
       "iso": "DK",
       "name": "Denmark",
-      "works": 179
+      "works": 180
     },
     {
       "iso": "CH",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 27
+  }
 }

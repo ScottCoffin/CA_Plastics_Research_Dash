@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:44:09Z",
+  "generated_at": "2026-12-13T01:04:14Z",
   "region": "pakistan",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I61623833",
       "name": "University of Agriculture Faisalabad",
       "type": "education",
-      "works": 138,
+      "works": 140,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/054d77k59",
@@ -30,7 +30,7 @@
       "id": "I194348271",
       "name": "Government College University, Faisalabad",
       "type": "education",
-      "works": 137,
+      "works": 138,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/051zgra59",
@@ -42,7 +42,7 @@
       "id": "I172780181",
       "name": "University of the Punjab",
       "type": "education",
-      "works": 128,
+      "works": 129,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/011maz450",
@@ -54,7 +54,7 @@
       "id": "I16076960",
       "name": "COMSATS University Islamabad",
       "type": "education",
-      "works": 91,
+      "works": 92,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00nqqvk19",
@@ -68,7 +68,7 @@
       "id": "I929597975",
       "name": "National University of Sciences and Technology",
       "type": "education",
-      "works": 86,
+      "works": 88,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03w2j5y17",
@@ -82,7 +82,7 @@
       "id": "I12469534",
       "name": "Quaid-i-Azam University",
       "type": "education",
-      "works": 77,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04s9hft57",
@@ -94,7 +94,7 @@
       "id": "I43879129",
       "name": "Government College University, Lahore",
       "type": "education",
-      "works": 71,
+      "works": 72,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/040gec961",
@@ -106,7 +106,7 @@
       "id": "I142204992",
       "name": "University of Lahore",
       "type": "education",
-      "works": 57,
+      "works": 58,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/051jrjw38",
@@ -120,7 +120,7 @@
       "id": "I79839403",
       "name": "University of Veterinary and Animal Sciences",
       "type": "education",
-      "works": 53,
+      "works": 55,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00g325k81",
@@ -134,7 +134,7 @@
       "id": "I174731842",
       "name": "Islamia University of Bahawalpur",
       "type": "education",
-      "works": 52,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/002rc4w13",
@@ -146,7 +146,7 @@
       "id": "I193670377",
       "name": "University of Karachi",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05bbbc791",
@@ -158,7 +158,7 @@
       "id": "I5100685",
       "name": "University of Education",
       "type": "education",
-      "works": 48,
+      "works": 49,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/052z7nw84",
@@ -241,6 +241,18 @@
       "source": "openalex"
     },
     {
+      "id": "I505182",
+      "name": "National Textile University",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030dak672",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I99165933",
       "name": "University of Gujrat",
       "type": "education",
@@ -253,13 +265,13 @@
       "source": "openalex"
     },
     {
-      "id": "I505182",
-      "name": "National Textile University",
+      "id": "I246743127",
+      "name": "The University of Agriculture, Peshawar",
       "type": "education",
       "works": 30,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/030dak672",
+      "ror": "https://ror.org/02sp3q482",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -291,22 +303,10 @@
       "source": "openalex"
     },
     {
-      "id": "I246743127",
-      "name": "The University of Agriculture, Peshawar",
-      "type": "education",
-      "works": 29,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02sp3q482",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3130814776",
       "name": "University of Okara",
       "type": "education",
-      "works": 27,
+      "works": 28,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02fmg6q11",
@@ -330,7 +330,7 @@
       "id": "I161237661",
       "name": "Lahore College for Women University",
       "type": "education",
-      "works": 24,
+      "works": 25,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02bf6br77",
@@ -342,7 +342,7 @@
       "id": "I200749728",
       "name": "Pir Mehr Ali Shah Arid Agriculture University",
       "type": "education",
-      "works": 22,
+      "works": 23,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035zn2q74",
@@ -354,7 +354,7 @@
       "id": "I4405286083",
       "name": "COMSATS University Islamabad, Lahore Campus",
       "type": "education",
-      "works": 20,
+      "works": 21,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/012zjsd73",
@@ -399,6 +399,18 @@
       "source": "openalex"
     },
     {
+      "id": "I143719379",
+      "name": "Balochistan University of Information Technology, Engineering and Management Sciences",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vf56d70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I180291457",
       "name": "Mehran University of Engineering and Technology",
       "type": "education",
@@ -406,6 +418,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0575ttm03",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210096473",
+      "name": "Muhammad Nawaz Shareef University of Agriculture",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00vmr6593",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -423,25 +447,13 @@
       "source": "openalex"
     },
     {
-      "id": "I143719379",
-      "name": "Balochistan University of Information Technology, Engineering and Management Sciences",
+      "id": "I6292670",
+      "name": "Fatima Jinnah Women University",
       "type": "education",
       "works": 15,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01vf56d70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210096473",
-      "name": "Muhammad Nawaz Shareef University of Agriculture",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00vmr6593",
+      "ror": "https://ror.org/009026n40",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -490,18 +502,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/030xw6n96",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I6292670",
-      "name": "Fatima Jinnah Women University",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/009026n40",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -607,6 +607,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210102737",
+      "name": "Khwaja Fareed University of Engineering and Information Technology",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0161dyt30",
+      "acronyms": [
+        "KFUEIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I207789805",
       "name": "Lahore University of Management Sciences",
       "type": "education",
@@ -629,20 +643,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/01sb6ek09",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210102737",
-      "name": "Khwaja Fareed University of Engineering and Information Technology",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0161dyt30",
-      "acronyms": [
-        "KFUEIT"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -721,6 +721,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4387155661",
+      "name": "University of Mianwali",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05h6gbr15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210142599",
       "name": "University of Swabi",
       "type": "education",
@@ -728,6 +740,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04ez8az68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210116806",
+      "name": "Ghazi University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023a7t361",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -783,18 +807,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4387155661",
-      "name": "University of Mianwali",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05h6gbr15",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I192891849",
       "name": "University of Wah",
       "type": "education",
@@ -802,18 +814,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/020we4134",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210116806",
-      "name": "Ghazi University",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/023a7t361",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1512,6 +1512,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00gt6pp04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405264131",
+      "name": "University of Jhang",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01214gr97",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

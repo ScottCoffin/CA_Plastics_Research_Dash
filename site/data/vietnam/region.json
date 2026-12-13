@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "vietnam",
   "name": "Vietnam",
   "iso": "VN",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 791,
+    "works_total": 793,
     "first_year": 2006,
     "last_complete_year": 2025,
     "works_with_pmid": 200
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 151,
+      "count": 153,
       "partial": true
     }
   ],
@@ -361,14 +361,14 @@
       "name": "Vietnam Academy of Science and Technology",
       "ror": "https://ror.org/02wsd5p50",
       "type": "government",
-      "works": 130
+      "works": 132
     },
     {
       "id": "I123565023",
       "name": "Vietnam National University Ho Chi Minh City",
       "ror": "https://ror.org/00waaqh38",
       "type": "education",
-      "works": 120
+      "works": 122
     },
     {
       "id": "I177233841",
@@ -459,7 +459,7 @@
       "name": "Ho Chi Minh City University of Science",
       "ror": "https://ror.org/05jfbgm49",
       "type": "education",
-      "works": 37
+      "works": 38
     }
   ],
   "top_researchers": [
@@ -558,7 +558,7 @@
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 56
+      "works": 57
     },
     {
       "iso": "FR",
@@ -568,7 +568,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 39
+      "works": 40
     },
     {
       "iso": "CN",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:22:41Z",
+  "generated_at": "2026-12-13T00:49:09Z",
   "region": "germany",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I54009628",
       "name": "University of Bayreuth",
       "type": "education",
-      "works": 413,
+      "works": 415,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0234wmv40",
@@ -42,7 +42,7 @@
       "id": "I75951250",
       "name": "Freie Universität Berlin",
       "type": "education",
-      "works": 245,
+      "works": 247,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/046ak2485",
@@ -93,6 +93,20 @@
       "source": "openalex"
     },
     {
+      "id": "I102335020",
+      "name": "Karlsruhe Institute of Technology",
+      "type": "education",
+      "works": 136,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t3en479",
+      "acronyms": [
+        "KIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2800614204",
       "name": "Leibniz Institute for Baltic Sea Research Warnemünde",
       "type": "facility",
@@ -102,20 +116,6 @@
       "ror": "https://ror.org/03xh9nq73",
       "acronyms": [
         "IOW"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I102335020",
-      "name": "Karlsruhe Institute of Technology",
-      "type": "education",
-      "works": 132,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04t3en479",
-      "acronyms": [
-        "KIT"
       ],
       "aliases": [],
       "source": "openalex"
@@ -162,7 +162,7 @@
       "id": "I159176309",
       "name": "Universität Hamburg",
       "type": "education",
-      "works": 108,
+      "works": 109,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00g30e956",
@@ -188,7 +188,7 @@
       "id": "I62318514",
       "name": "University of Duisburg-Essen",
       "type": "education",
-      "works": 101,
+      "works": 103,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04mz5ra38",
@@ -200,7 +200,7 @@
       "id": "I114112103",
       "name": "Leibniz University Hannover",
       "type": "education",
-      "works": 98,
+      "works": 99,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0304hq317",
@@ -287,6 +287,18 @@
       "source": "openalex"
     },
     {
+      "id": "I31512782",
+      "name": "Technische Universität Darmstadt",
+      "type": "education",
+      "works": 84,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n911h24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I171892758",
       "name": "Forschungszentrum Jülich",
       "type": "facility",
@@ -306,18 +318,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04cvxnb49",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I31512782",
-      "name": "Technische Universität Darmstadt",
-      "type": "education",
-      "works": 83,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05n911h24",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -434,7 +434,7 @@
       "id": "I4210139239",
       "name": "Helmholtz-Zentrum Hereon",
       "type": "government",
-      "works": 64,
+      "works": 65,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03qjp1d79",
@@ -469,6 +469,18 @@
       "source": "openalex"
     },
     {
+      "id": "I100066346",
+      "name": "University of Stuttgart",
+      "type": "education",
+      "works": 56,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vnq7t77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I180437899",
       "name": "University of Bremen",
       "type": "education",
@@ -490,18 +502,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00rcxh774",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I100066346",
-      "name": "University of Stuttgart",
-      "type": "education",
-      "works": 55,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04vnq7t77",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -647,6 +647,18 @@
       "source": "openalex"
     },
     {
+      "id": "I197323543",
+      "name": "Johannes Gutenberg University Mainz",
+      "type": "education",
+      "works": 44,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023b0x485",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I179225836",
       "name": "University of Augsburg",
       "type": "education",
@@ -673,18 +685,6 @@
       "source": "openalex"
     },
     {
-      "id": "I197323543",
-      "name": "Johannes Gutenberg University Mainz",
-      "type": "education",
-      "works": 42,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/023b0x485",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210094097",
       "name": "Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT",
       "type": "facility",
@@ -700,7 +700,7 @@
       "id": "I39343248",
       "name": "Humboldt-Universität zu Berlin",
       "type": "education",
-      "works": 40,
+      "works": 41,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01hcx6992",
@@ -745,6 +745,20 @@
       "source": "openalex"
     },
     {
+      "id": "I904495901",
+      "name": "Ruhr University Bochum",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04tsk2644",
+      "acronyms": [
+        "RUB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210093792",
       "name": "Johann Heinrich von Thünen-Institut",
       "type": "government",
@@ -753,20 +767,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/00mr84n67",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I904495901",
-      "name": "Ruhr University Bochum",
-      "type": "education",
-      "works": 37,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04tsk2644",
-      "acronyms": [
-        "RUB"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -800,7 +800,7 @@
       "id": "I189991",
       "name": "University of Veterinary Medicine Hannover, Foundation",
       "type": "education",
-      "works": 34,
+      "works": 35,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/015qjqf64",
@@ -812,7 +812,7 @@
       "id": "I76198965",
       "name": "Friedrich Schiller University Jena",
       "type": "education",
-      "works": 33,
+      "works": 34,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05qpz1x62",
@@ -897,6 +897,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210165059",
+      "name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05q5pk319",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210134473",
       "name": "Fraunhofer Institute for Molecular Biology and Applied Ecology",
       "type": "facility",
@@ -945,6 +957,18 @@
       "source": "openalex"
     },
     {
+      "id": "I44260953",
+      "name": "Heinrich Heine University Düsseldorf",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024z2rq82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210135900",
       "name": "Hochschule Fresenius",
       "type": "education",
@@ -952,18 +976,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03hj50651",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210165059",
-      "name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05q5pk319",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -993,18 +1005,6 @@
       "acronyms": [
         "DFKI"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I44260953",
-      "name": "Heinrich Heine University Düsseldorf",
-      "type": "education",
-      "works": 21,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/024z2rq82",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1059,6 +1059,18 @@
       "source": "openalex"
     },
     {
+      "id": "I200332995",
+      "name": "TU Dortmund University",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01k97gp34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I89864525",
       "name": "Universität Trier",
       "type": "education",
@@ -1083,13 +1095,13 @@
       "source": "openalex"
     },
     {
-      "id": "I200332995",
-      "name": "TU Dortmund University",
+      "id": "I193619901",
+      "name": "Constructor University",
       "type": "education",
-      "works": 19,
+      "works": 18,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01k97gp34",
+      "ror": "https://ror.org/02yrs2n53",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1116,18 +1128,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035dq5k54",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I193619901",
-      "name": "Constructor University",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02yrs2n53",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1221,6 +1221,20 @@
       "source": "openalex"
     },
     {
+      "id": "I2801349226",
+      "name": "Leibniz Institute of Photonic Technology",
+      "type": "facility",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02se0t636",
+      "acronyms": [
+        "IPHT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I51441396",
       "name": "Bauhaus-Universität Weimar",
       "type": "education",
@@ -1230,20 +1244,6 @@
       "ror": "https://ror.org/033bb5z47",
       "acronyms": [
         "BUW"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2801349226",
-      "name": "Leibniz Institute of Photonic Technology",
-      "type": "facility",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02se0t636",
-      "acronyms": [
-        "IPHT"
       ],
       "aliases": [],
       "source": "openalex"
@@ -1373,6 +1373,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210127591",
+      "name": "German Centre for Cardiovascular Research",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/031t5w623",
+      "acronyms": [
+        "DZHK"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210124929",
       "name": "Helmholtz Centre for Infection Research",
       "type": "facility",
@@ -1381,6 +1395,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/03d0p2685",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801798921",
+      "name": "Helmholtz-Zentrum Dresden-Rossendorf",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zy2cs03",
+      "acronyms": [
+        "HZDR"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1395,6 +1423,18 @@
       "acronyms": [
         "TROPOS"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101048",
+      "name": "Leibniz Institute of Environmental Medicine",
+      "type": "nonprofit",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0163xqp73",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1507,34 +1547,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210127591",
-      "name": "German Centre for Cardiovascular Research",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/031t5w623",
-      "acronyms": [
-        "DZHK"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2801798921",
-      "name": "Helmholtz-Zentrum Dresden-Rossendorf",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01zy2cs03",
-      "acronyms": [
-        "HZDR"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210089414",
       "name": "Leibniz Institute for Plasma Science and Technology",
       "type": "facility",
@@ -1545,18 +1557,6 @@
       "acronyms": [
         "INP"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210101048",
-      "name": "Leibniz Institute of Environmental Medicine",
-      "type": "nonprofit",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0163xqp73",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1597,6 +1597,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210136950",
+      "name": "Hochschule Aalen",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gg60e72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210113269",
       "name": "Hochschule Niederrhein",
       "type": "education",
@@ -1604,6 +1616,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/027b9qx26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405289105",
+      "name": "Institut für Terrestrische und Aquatische Wildtierforschung",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dkkvw89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1723,18 +1747,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210136950",
-      "name": "Hochschule Aalen",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04gg60e72",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I155417937",
       "name": "Hochschule Bonn-Rhein-Sieg",
       "type": "education",
@@ -1754,18 +1766,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01zsj3z24",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405289105",
-      "name": "Institut für Terrestrische und Aquatische Wildtierforschung",
-      "type": "facility",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01dkkvw89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2201,6 +2201,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210110444",
+      "name": "Max Planck Institute for Chemical Energy Conversion",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01y9arx16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210166203",
       "name": "Max Planck Institute for Terrestrial Microbiology",
       "type": "facility",
@@ -2283,6 +2295,18 @@
       "acronyms": [
         "PIK"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57589565",
+      "name": "Reutlingen University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00q644y50",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -2517,18 +2541,6 @@
       "source": "openalex"
     },
     {
-      "id": "I57589565",
-      "name": "Reutlingen University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00q644y50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I249157770",
       "name": "SRH University Berlin",
       "type": "education",
@@ -2737,18 +2749,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210110444",
-      "name": "Max Planck Institute for Chemical Energy Conversion",
-      "type": "facility",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01y9arx16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210113422",
       "name": "Max Planck Institute for Chemistry",
       "type": "facility",
@@ -2917,6 +2917,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2801876189",
+      "name": "Deutsches Elektronen-Synchrotron DESY",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01js2sh04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210092428",
       "name": "Deutsches Textilforschungszentrum Nord-West",
       "type": "facility",
@@ -3036,6 +3048,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00csq2k70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100731",
+      "name": "Fraunhofer Institute for Interfacial Engineering and Biotechnology",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0131dra29",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3244,6 +3268,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03ggzay52",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I5209920",
+      "name": "Ostwestfalen-Lippe University of Applied Sciences and Arts",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04eka8j06",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

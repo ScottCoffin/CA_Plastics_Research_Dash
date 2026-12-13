@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "timor-leste",
   "name": "Timor-Leste",
   "iso": "TL",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3,
+    "works_total": 4,
     "first_year": 2023,
     "last_complete_year": 2025,
     "works_with_pmid": 0
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 0,
+      "count": 1,
       "partial": true
     }
   ],
@@ -308,6 +308,11 @@
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
       "count": 2
+    },
+    {
+      "id": "T13485",
+      "name": "Coastal Fisheries and Human Impacts",
+      "count": 1
     },
     {
       "id": "T14179",
@@ -322,9 +327,21 @@
       "ror": "https://ror.org/026hhvp67",
       "type": "education",
       "works": 3
+    },
+    {
+      "id": "I4405277895",
+      "name": "Universidade Oriental Timor Lorosa'e",
+      "ror": "https://ror.org/0478zb655",
+      "type": "education",
+      "works": 1
     }
   ],
   "top_researchers": [
+    {
+      "id": "A5008781545",
+      "name": "Mateus Salvador",
+      "works": 1
+    },
     {
       "id": "A5025929009",
       "name": "Juvencio de Castro Ruas",
@@ -336,6 +353,11 @@
       "works": 1
     },
     {
+      "id": "A5078541614",
+      "name": "Domingos Soares",
+      "works": 1
+    },
+    {
       "id": "A5091162411",
       "name": "Luís Costa",
       "works": 1
@@ -343,6 +365,16 @@
     {
       "id": "A5109525922",
       "name": "Lana Zanetti Tavares",
+      "works": 1
+    },
+    {
+      "id": "A5166378244",
+      "name": "Deti Triani",
+      "works": 1
+    },
+    {
+      "id": "A5166724469",
+      "name": "Simão da Costa Fina",
       "works": 1
     }
   ],
@@ -407,5 +439,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

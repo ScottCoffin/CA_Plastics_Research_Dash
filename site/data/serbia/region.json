@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "serbia",
   "name": "Serbia",
   "iso": "RS",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 271,
+    "works_total": 277,
     "first_year": 2005,
     "last_complete_year": 2025,
-    "works_with_pmid": 91
+    "works_with_pmid": 92
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 63,
+      "count": 69,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 141
+      "count": 142
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 12
+      "count": 13
     },
     {
       "id": "T10324",
@@ -361,28 +361,28 @@
       "name": "University of Belgrade",
       "ror": "https://ror.org/02qsmb048",
       "type": "education",
-      "works": 143
+      "works": 146
     },
     {
       "id": "I170726198",
       "name": "University of Novi Sad",
       "ror": "https://ror.org/00xa57a59",
       "type": "education",
-      "works": 74
+      "works": 76
     },
     {
       "id": "I4391768169",
       "name": "Institute of Molecular Genetics and Genetic Engineering",
       "ror": "https://ror.org/026ynmk26",
       "type": "government",
-      "works": 26
+      "works": 27
     },
     {
       "id": "I14245010",
       "name": "University of Kragujevac",
       "ror": "https://ror.org/04f7vj627",
       "type": "education",
-      "works": 23
+      "works": 24
     },
     {
       "id": "I152518017",
@@ -396,7 +396,7 @@
       "name": "Institute for Biological Research “Siniša Stanković”",
       "ror": "https://ror.org/044qmqe70",
       "type": "education",
-      "works": 19
+      "works": 20
     },
     {
       "id": "I1338511612",
@@ -514,6 +514,11 @@
       "works": 7
     },
     {
+      "id": "A5016972307",
+      "name": "Margareta Kračun‐Kolarević",
+      "works": 7
+    },
+    {
       "id": "A5031703018",
       "name": "Jelena J. Mutić",
       "works": 7
@@ -532,11 +537,6 @@
       "id": "A5100608827",
       "name": "Jelena Stanković",
       "works": 7
-    },
-    {
-      "id": "A5016972307",
-      "name": "Margareta Kračun‐Kolarević",
-      "works": 6
     }
   ],
   "partner_countries": [
@@ -581,14 +581,14 @@
       "works": 12
     },
     {
-      "iso": "SI",
-      "name": "Slovenia",
+      "iso": "PT",
+      "name": "Portugal",
       "works": 12
     },
     {
-      "iso": "HR",
-      "name": "Croatia",
-      "works": 11
+      "iso": "SI",
+      "name": "Slovenia",
+      "works": 12
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 6
+  }
 }

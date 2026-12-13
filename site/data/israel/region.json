@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "israel",
   "name": "Israel",
   "iso": "IL",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 251,
+    "works_total": 252,
     "first_year": 1959,
     "last_complete_year": 2025,
-    "works_with_pmid": 108
+    "works_with_pmid": 110
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 44,
+      "count": 45,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 120
+      "count": 121
     },
     {
       "id": "T10661",
@@ -368,7 +368,7 @@
       "name": "University of Haifa",
       "ror": "https://ror.org/02f009v59",
       "type": "education",
-      "works": 44
+      "works": 45
     },
     {
       "id": "I124227911",
@@ -466,7 +466,7 @@
     {
       "id": "A5021596267",
       "name": "Dror L. Angel",
-      "works": 18
+      "works": 19
     },
     {
       "id": "A5021194062",
@@ -524,6 +524,11 @@
       "works": 6
     },
     {
+      "id": "A5069486631",
+      "name": "Ioannis Savva",
+      "works": 6
+    },
+    {
       "id": "A5002593425",
       "name": "Xi Gao",
       "works": 5
@@ -531,11 +536,6 @@
     {
       "id": "A5008299813",
       "name": "Sabrina Spatari",
-      "works": 5
-    },
-    {
-      "id": "A5039659189",
-      "name": "Verena Levy Sturm",
       "works": 5
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

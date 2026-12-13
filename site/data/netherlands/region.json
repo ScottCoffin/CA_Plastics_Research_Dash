@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "netherlands",
   "name": "Netherlands",
   "iso": "NL",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 2559,
+    "works_total": 2577,
     "first_year": 1980,
     "last_complete_year": 2025,
-    "works_with_pmid": 1017
+    "works_with_pmid": 1023
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 385,
+      "count": 403,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1588
+      "count": 1597
     },
     {
       "id": "T10661",
@@ -317,7 +317,7 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 83
+      "count": 85
     },
     {
       "id": "T10389",
@@ -342,7 +342,7 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 18
+      "count": 19
     },
     {
       "id": "T10810",
@@ -361,21 +361,21 @@
       "name": "Wageningen University & Research",
       "ror": "https://ror.org/04qw24q55",
       "type": "education",
-      "works": 838
+      "works": 843
     },
     {
       "id": "I193662353",
       "name": "Utrecht University",
       "ror": "https://ror.org/04pp8hn57",
       "type": "education",
-      "works": 359
+      "works": 362
     },
     {
       "id": "I98358874",
       "name": "Delft University of Technology",
       "ror": "https://ror.org/02e2c7k09",
       "type": "education",
-      "works": 229
+      "works": 230
     },
     {
       "id": "I865915315",
@@ -389,42 +389,42 @@
       "name": "Leiden University",
       "ror": "https://ror.org/027bh9e22",
       "type": "education",
-      "works": 196
+      "works": 198
     },
     {
       "id": "I4210086468",
       "name": "The Ocean Cleanup",
       "ror": "https://ror.org/000jqa749",
       "type": "nonprofit",
-      "works": 156
+      "works": 157
     },
     {
       "id": "I34352273",
       "name": "Maastricht University",
       "ror": "https://ror.org/02jz4aj89",
       "type": "education",
-      "works": 125
+      "works": 127
     },
     {
       "id": "I887064364",
       "name": "University of Amsterdam",
       "ror": "https://ror.org/04dkp9463",
       "type": "education",
-      "works": 122
+      "works": 124
     },
     {
       "id": "I4210104433",
       "name": "National Institute for Public Health and the Environment",
       "ror": "https://ror.org/01cesdt21",
       "type": "facility",
-      "works": 110
+      "works": 111
     },
     {
       "id": "I169381384",
       "name": "University of Groningen",
       "ror": "https://ror.org/012p63287",
       "type": "education",
-      "works": 101
+      "works": 102
     },
     {
       "id": "I4210103266",
@@ -452,7 +452,7 @@
       "name": "Netherlands Organisation for Applied Scientific Research",
       "ror": "https://ror.org/01bnjb948",
       "type": "nonprofit",
-      "works": 83
+      "works": 84
     },
     {
       "id": "I4210107283",
@@ -466,7 +466,7 @@
     {
       "id": "A5023220319",
       "name": "Tim H. M. van Emmerik",
-      "works": 187
+      "works": 188
     },
     {
       "id": "A5001483262",
@@ -484,13 +484,13 @@
       "works": 72
     },
     {
-      "id": "A5050157218",
-      "name": "Laurent Lebreton",
-      "works": 69
-    },
-    {
       "id": "A5089672201",
       "name": "Willie J.G.M. Peijnenburg",
+      "works": 70
+    },
+    {
+      "id": "A5050157218",
+      "name": "Laurent Lebreton",
       "works": 69
     },
     {
@@ -543,7 +543,7 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 342
+      "works": 343
     },
     {
       "iso": "GB",
@@ -553,17 +553,17 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 243
+      "works": 247
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 243
+      "works": 245
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 210
+      "works": 212
     },
     {
       "iso": "IT",
@@ -573,12 +573,12 @@
     {
       "iso": "BE",
       "name": "Belgium",
-      "works": 193
+      "works": 194
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 168
+      "works": 170
     },
     {
       "iso": "NO",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 17
+  }
 }

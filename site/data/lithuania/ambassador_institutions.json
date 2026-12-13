@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:11:11Z",
+  "generated_at": "2026-12-13T00:56:57Z",
   "region": "lithuania",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -28,11 +28,25 @@
       "id": "I172574986",
       "name": "Kaunas University of Technology",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01me6gb93",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210087412",
+      "name": "Center for Physical Sciences and Technology",
+      "type": "facility",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010310r32",
+      "acronyms": [
+        "FTMC"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -45,20 +59,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/02x3e4q36",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210087412",
-      "name": "Center for Physical Sciences and Technology",
-      "type": "facility",
-      "works": 30,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/010310r32",
-      "acronyms": [
-        "FTMC"
-      ],
       "aliases": [],
       "source": "openalex"
     },

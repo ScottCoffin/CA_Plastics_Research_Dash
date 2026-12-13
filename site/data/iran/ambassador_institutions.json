@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:40:43Z",
+  "generated_at": "2026-12-13T00:51:55Z",
   "region": "iran",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I23946033",
       "name": "University of Tehran",
       "type": "education",
-      "works": 181,
+      "works": 182,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05vf56z40",
@@ -40,7 +40,7 @@
       "id": "I52623189",
       "name": "Bushehr University of Medical Sciences",
       "type": "education",
-      "works": 80,
+      "works": 81,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02y18ts25",
@@ -204,7 +204,7 @@
       "id": "I165560825",
       "name": "Mashhad University of Medical Sciences",
       "type": "education",
-      "works": 40,
+      "works": 41,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04sfka033",
@@ -275,22 +275,10 @@
       "source": "openalex"
     },
     {
-      "id": "I163205636",
-      "name": "Tabriz University of Medical Sciences",
-      "type": "education",
-      "works": 30,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04krpx645",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I38476204",
       "name": "Urmia University",
       "type": "education",
-      "works": 30,
+      "works": 31,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/032fk0x53",
@@ -302,13 +290,25 @@
       "id": "I170013655",
       "name": "Isfahan University of Technology",
       "type": "education",
-      "works": 29,
+      "works": 30,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00af3sa43",
       "acronyms": [
         "IUT"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I163205636",
+      "name": "Tabriz University of Medical Sciences",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04krpx645",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -397,6 +397,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210133472",
+      "name": "Zahedan University of Medical Sciences",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03r42d171",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I86958956",
       "name": "Ferdowsi University of Mashhad",
       "type": "education",
@@ -409,13 +421,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210133472",
-      "name": "Zahedan University of Medical Sciences",
+      "id": "I115566878",
+      "name": "Shahid Bahonar University of Kerman",
       "type": "education",
       "works": 21,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03r42d171",
+      "ror": "https://ror.org/04zn42r77",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -428,18 +440,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02kxbqc24",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I115566878",
-      "name": "Shahid Bahonar University of Kerman",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04zn42r77",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -567,6 +567,18 @@
       "source": "openalex"
     },
     {
+      "id": "I223669574",
+      "name": "Shahid Sadoughi University of Medical Sciences and Health Services",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zby9g91",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I167694869",
       "name": "Bu-Ali Sina University",
       "type": "education",
@@ -574,18 +586,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04ka8rx28",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I223669574",
-      "name": "Shahid Sadoughi University of Medical Sciences and Health Services",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01zby9g91",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -749,6 +749,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2802694670",
+      "name": "Academic Center for Education, Culture and Research",
+      "type": "nonprofit",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0126z4b94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I84248293",
       "name": "Babol Noshirvani University of Technology",
       "type": "education",
@@ -771,6 +783,18 @@
       "acronyms": [
         "BUMS"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210096424",
+      "name": "Chabahar Maritime University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rs50b76",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -873,18 +897,6 @@
       "source": "openalex"
     },
     {
-      "id": "I2802694670",
-      "name": "Academic Center for Education, Culture and Research",
-      "type": "nonprofit",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0126z4b94",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4392738095",
       "name": "Ardakan University",
       "type": "education",
@@ -954,6 +966,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/042hptv04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405272741",
+      "name": "Neyshabur University of Medical Sciences",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04n65fn83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1029,18 +1053,6 @@
       "acronyms": [
         "ABRII"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210096424",
-      "name": "Chabahar Maritime University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00rs50b76",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1136,18 +1148,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035t7rn63",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405272741",
-      "name": "Neyshabur University of Medical Sciences",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04n65fn83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1273,6 +1273,18 @@
       "source": "openalex"
     },
     {
+      "id": "I1312987727",
+      "name": "University of Neyshabur",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01x41eb05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I198873322",
       "name": "Golestan University",
       "type": "education",
@@ -1357,6 +1369,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2800262513",
+      "name": "Jahrom University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xp8p672",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I198876898",
       "name": "Kashan University of Medical Sciences",
       "type": "education",
@@ -1405,18 +1429,6 @@
       "acronyms": [
         "USERN"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1312987727",
-      "name": "University of Neyshabur",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01x41eb05",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1479,6 +1491,18 @@
       "acronyms": [
         "AUSMT"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51301133",
+      "name": "Azarbaijan Shahid Madani University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05pg2cw06",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1638,18 +1662,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01y4xm534",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2800262513",
-      "name": "Jahrom University",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03xp8p672",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

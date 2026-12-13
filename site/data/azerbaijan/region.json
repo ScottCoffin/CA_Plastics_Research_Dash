@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "azerbaijan",
   "name": "Azerbaijan",
   "iso": "AZ",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 72,
+    "works_total": 73,
     "first_year": 1996,
     "last_complete_year": 2025,
-    "works_with_pmid": 10
+    "works_with_pmid": 11
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 31,
+      "count": 32,
       "partial": true
     }
   ],
@@ -307,12 +307,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 28
+      "count": 27
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
       "count": 5
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 3
     },
     {
       "id": "T11108",
@@ -327,11 +332,6 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 2
-    },
-    {
-      "id": "T10435",
-      "name": "Environmental Impact and Sustainability",
       "count": 2
     },
     {
@@ -361,14 +361,14 @@
       "name": "Azerbaijan State Oil and Industry University",
       "ror": "https://ror.org/05mmnns11",
       "type": "education",
-      "works": 18
+      "works": 19
     },
     {
       "id": "I4210086371",
       "name": "Azerbaijan State University of Economics",
       "ror": "https://ror.org/000y2g343",
       "type": "education",
-      "works": 12
+      "works": 13
     },
     {
       "id": "I3130874397",
@@ -448,18 +448,18 @@
       "works": 2
     },
     {
+      "id": "I4405257902",
+      "name": "Qarabağ University",
+      "ror": "https://ror.org/05sz0hh57",
+      "type": "education",
+      "works": 2
+    },
+    {
       "id": "I4405272164",
       "name": "Institute of Catalysis and Inorganic Chemistry",
       "ror": "https://ror.org/03nw7e324",
       "type": "education",
       "works": 2
-    },
-    {
-      "id": "I194342707",
-      "name": "Baku State University",
-      "ror": "https://ror.org/054gw3b40",
-      "type": "education",
-      "works": 1
     }
   ],
   "top_researchers": [
@@ -481,6 +481,11 @@
     {
       "id": "A5024197711",
       "name": "Simuzar S. Mammadova",
+      "works": 3
+    },
+    {
+      "id": "A5089142283",
+      "name": "Rashid Iqbal",
       "works": 3
     },
     {
@@ -509,13 +514,13 @@
       "works": 2
     },
     {
-      "id": "A5089142283",
-      "name": "Rashid Iqbal",
+      "id": "A5094262656",
+      "name": "Ramil Vasif Yaqubov",
       "works": 2
     },
     {
-      "id": "A5094262656",
-      "name": "Ramil Vasif Yaqubov",
+      "id": "A5111185426",
+      "name": "Nizami Allahverdi Zeynalov",
       "works": 2
     },
     {
@@ -532,28 +537,23 @@
       "id": "A5007321610",
       "name": "Almaz Mehdiyeva",
       "works": 1
-    },
-    {
-      "id": "A5011929551",
-      "name": "Adem Ozdogan",
-      "works": 1
     }
   ],
   "partner_countries": [
-    {
-      "iso": "IN",
-      "name": "India",
-      "works": 11
-    },
     {
       "iso": "TR",
       "name": "Türkiye",
       "works": 11
     },
     {
+      "iso": "IN",
+      "name": "India",
+      "works": 10
+    },
+    {
       "iso": "PK",
       "name": "Pakistan",
-      "works": 7
+      "works": 8
     },
     {
       "iso": "DE",
@@ -566,14 +566,14 @@
       "works": 6
     },
     {
-      "iso": "CN",
-      "name": "China",
-      "works": 5
-    },
-    {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 5
+      "works": 6
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 4
     },
     {
       "iso": "EG",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

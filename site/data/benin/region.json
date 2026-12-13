@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "benin",
   "name": "Benin",
   "iso": "BJ",
@@ -294,12 +294,12 @@
     },
     {
       "year": 2025,
-      "count": 8,
+      "count": 7,
       "partial": false
     },
     {
       "year": 2026,
-      "count": 9,
+      "count": 10,
       "partial": true
     }
   ],
@@ -361,7 +361,21 @@
       "name": "Université d'Abomey-Calavi",
       "ror": "https://ror.org/03gzr6j88",
       "type": "education",
-      "works": 29
+      "works": 30
+    },
+    {
+      "id": "I4210134560",
+      "name": "National University of Sciences, Technologies, Engineering and Mathematics",
+      "ror": "https://ror.org/0421qr997",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4405261460",
+      "name": "Université Nationale d'Agriculture",
+      "ror": "https://ror.org/05b2p8944",
+      "type": "education",
+      "works": 4
     },
     {
       "id": "I1306264927",
@@ -374,20 +388,6 @@
       "id": "I4210113655",
       "name": "Université de Parakou",
       "ror": "https://ror.org/025wndx93",
-      "type": "education",
-      "works": 3
-    },
-    {
-      "id": "I4210134560",
-      "name": "National University of Sciences, Technologies, Engineering and Mathematics",
-      "ror": "https://ror.org/0421qr997",
-      "type": "education",
-      "works": 3
-    },
-    {
-      "id": "I4405261460",
-      "name": "Université Nationale d'Agriculture",
-      "ror": "https://ror.org/05b2p8944",
       "type": "education",
       "works": 3
     },
@@ -436,11 +436,6 @@
       "works": 2
     },
     {
-      "id": "A5065344815",
-      "name": "Maurille T. Elégbédé",
-      "works": 2
-    },
-    {
       "id": "A5074956187",
       "name": "Jacques K. Fatombi",
       "works": 2
@@ -473,6 +468,11 @@
     {
       "id": "A5005814655",
       "name": "Paulin Azokpota",
+      "works": 1
+    },
+    {
+      "id": "A5006311823",
+      "name": "Fèmi E. Hounnou",
       "works": 1
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:19:09Z",
+  "generated_at": "2026-12-13T01:17:42Z",
   "region": "united-kingdom",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -28,7 +28,7 @@
       "id": "I23923803",
       "name": "University of Exeter",
       "type": "education",
-      "works": 382,
+      "works": 384,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03yghzc09",
@@ -52,7 +52,7 @@
       "id": "I47508984",
       "name": "Imperial College London",
       "type": "education",
-      "works": 272,
+      "works": 274,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/041kmwe10",
@@ -76,7 +76,7 @@
       "id": "I45129253",
       "name": "University College London",
       "type": "education",
-      "works": 211,
+      "works": 213,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02jx3x895",
@@ -154,7 +154,7 @@
       "id": "I126231945",
       "name": "Queen's University Belfast",
       "type": "education",
-      "works": 144,
+      "works": 147,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00hswnk62",
@@ -166,7 +166,7 @@
       "id": "I142263535",
       "name": "University of Nottingham",
       "type": "education",
-      "works": 127,
+      "works": 128,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01ee9ar58",
@@ -178,7 +178,7 @@
       "id": "I7882870",
       "name": "University of Glasgow",
       "type": "education",
-      "works": 125,
+      "works": 127,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00vtgdb53",
@@ -190,7 +190,7 @@
       "id": "I98677209",
       "name": "University of Edinburgh",
       "type": "education",
-      "works": 117,
+      "works": 118,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01nrxwf90",
@@ -214,10 +214,22 @@
       "id": "I43439940",
       "name": "University of Southampton",
       "type": "education",
-      "works": 105,
+      "works": 106,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01ryk1543",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28290843",
+      "name": "University of Surrey",
+      "type": "education",
+      "works": 101,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ks66431",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -249,18 +261,6 @@
       "source": "openalex"
     },
     {
-      "id": "I28290843",
-      "name": "University of Surrey",
-      "type": "education",
-      "works": 98,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00ks66431",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I63072094",
       "name": "University of Portsmouth",
       "type": "education",
@@ -268,6 +268,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03ykbk197",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1332124652",
+      "name": "Centre for Environment, Fisheries and Aquaculture Science",
+      "type": "facility",
+      "works": 96,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04r7rxc53",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -300,7 +312,7 @@
       "id": "I79510175",
       "name": "Cardiff University",
       "type": "education",
-      "works": 94,
+      "works": 95,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03kk7td41",
@@ -309,34 +321,10 @@
       "source": "openalex"
     },
     {
-      "id": "I1332124652",
-      "name": "Centre for Environment, Fisheries and Aquaculture Science",
-      "type": "facility",
-      "works": 94,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04r7rxc53",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I143804889",
-      "name": "Loughborough University",
-      "type": "education",
-      "works": 91,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04vg4w365",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I1319328641",
       "name": "British Antarctic Survey",
       "type": "government",
-      "works": 90,
+      "works": 92,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01rhff309",
@@ -347,10 +335,22 @@
       "source": "openalex"
     },
     {
+      "id": "I143804889",
+      "name": "Loughborough University",
+      "type": "education",
+      "works": 92,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vg4w365",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I36234482",
       "name": "University of Bristol",
       "type": "education",
-      "works": 87,
+      "works": 88,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0524sp257",
@@ -483,6 +483,20 @@
       "source": "openalex"
     },
     {
+      "id": "I11983389",
+      "name": "Manchester Metropolitan University",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02hstj355",
+      "acronyms": [
+        "MMU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I39586589",
       "name": "Swansea University",
       "type": "education",
@@ -507,20 +521,6 @@
       "source": "openalex"
     },
     {
-      "id": "I11983389",
-      "name": "Manchester Metropolitan University",
-      "type": "education",
-      "works": 52,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02hstj355",
-      "acronyms": [
-        "MMU"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I146655781",
       "name": "University of Liverpool",
       "type": "education",
@@ -536,7 +536,7 @@
       "id": "I169199633",
       "name": "Aston University",
       "type": "education",
-      "works": 49,
+      "works": 50,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05j0ve876",
@@ -629,6 +629,18 @@
       "source": "openalex"
     },
     {
+      "id": "I51216347",
+      "name": "Anglia Ruskin University",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0009t4v78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4392738229",
       "name": "MRC Centre for Environment and Health",
       "type": "facility",
@@ -653,13 +665,13 @@
       "source": "openalex"
     },
     {
-      "id": "I51216347",
-      "name": "Anglia Ruskin University",
+      "id": "I153648349",
+      "name": "University of Leicester",
       "type": "education",
       "works": 36,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0009t4v78",
+      "ror": "https://ror.org/04h699437",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -701,18 +713,6 @@
       "acronyms": [
         "LJMU"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I153648349",
-      "name": "University of Leicester",
-      "type": "education",
-      "works": 35,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04h699437",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -793,6 +793,18 @@
       "source": "openalex"
     },
     {
+      "id": "I522815984",
+      "name": "Robert Gordon University",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04f0qj703",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I52590639",
       "name": "Nottingham Trent University",
       "type": "education",
@@ -800,18 +812,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04xyxjd90",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I522815984",
-      "name": "Robert Gordon University",
-      "type": "education",
-      "works": 27,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04f0qj703",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -853,6 +853,18 @@
       "source": "openalex"
     },
     {
+      "id": "I138801177",
+      "name": "University of Ulster",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01yp9g959",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I184558857",
       "name": "Royal Holloway University of London",
       "type": "education",
@@ -860,18 +872,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04g2vpn86",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I138801177",
-      "name": "University of Ulster",
-      "type": "education",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01yp9g959",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -965,6 +965,18 @@
       "source": "openalex"
     },
     {
+      "id": "I15477984",
+      "name": "James Hutton Institute",
+      "type": "nonprofit",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rzp5127",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I184903800",
       "name": "Environment Agency",
       "type": "government",
@@ -996,18 +1008,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01k2y1055",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I15477984",
-      "name": "James Hutton Institute",
-      "type": "nonprofit",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03rzp5127",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1063,6 +1063,18 @@
       "source": "openalex"
     },
     {
+      "id": "I128993996",
+      "name": "University of South Wales",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mzn7s88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4387153084",
       "name": "UK Health Security Agency",
       "type": "government",
@@ -1099,18 +1111,6 @@
       "source": "openalex"
     },
     {
-      "id": "I128993996",
-      "name": "University of South Wales",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02mzn7s88",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I141584323",
       "name": "University of Hertfordshire",
       "type": "education",
@@ -1118,6 +1118,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0267vjk41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I66943878",
+      "name": "De Montfort University",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0312pnr83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1154,18 +1166,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/044dmqn91",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I66943878",
-      "name": "De Montfort University",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0312pnr83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1375,6 +1375,20 @@
       "source": "openalex"
     },
     {
+      "id": "I2801630795",
+      "name": "Joint Nature Conservation Committee",
+      "type": "government",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tzsrw37",
+      "acronyms": [
+        "JNCC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I909854389",
       "name": "London School of Economics and Political Science",
       "type": "education",
@@ -1461,20 +1475,6 @@
       "source": "openalex"
     },
     {
-      "id": "I2801630795",
-      "name": "Joint Nature Conservation Committee",
-      "type": "government",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05tzsrw37",
-      "acronyms": [
-        "JNCC"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I126193024",
       "name": "London Metropolitan University",
       "type": "education",
@@ -1549,6 +1549,18 @@
       "source": "openalex"
     },
     {
+      "id": "I22128151",
+      "name": "University of Derby",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02yhrrk59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210129077",
       "name": "Institute of Occupational Medicine",
       "type": "nonprofit",
@@ -1559,18 +1571,6 @@
       "acronyms": [
         "IOM"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I22128151",
-      "name": "University of Derby",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02yhrrk59",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1819,6 +1819,18 @@
       "source": "openalex"
     },
     {
+      "id": "I86211378",
+      "name": "University of the Arts London",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04cnfrn26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I877506347",
       "name": "Abertay University",
       "type": "education",
@@ -1910,18 +1922,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035dkdb55",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I86211378",
-      "name": "University of the Arts London",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04cnfrn26",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

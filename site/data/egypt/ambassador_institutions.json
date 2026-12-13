@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:52:21Z",
+  "generated_at": "2026-12-13T00:44:54Z",
   "region": "egypt",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I184834183",
       "name": "Al-Azhar University",
       "type": "education",
-      "works": 118,
+      "works": 119,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05fnp1145",
@@ -40,7 +40,7 @@
       "id": "I91041137",
       "name": "Assiut University",
       "type": "education",
-      "works": 91,
+      "works": 92,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01jaj8n65",
@@ -52,7 +52,7 @@
       "id": "I4210131959",
       "name": "National Research Centre",
       "type": "facility",
-      "works": 90,
+      "works": 91,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02n85j827",
@@ -66,7 +66,7 @@
       "id": "I145487455",
       "name": "Cairo University",
       "type": "education",
-      "works": 87,
+      "works": 88,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03q21mh05",
@@ -78,7 +78,7 @@
       "id": "I84524832",
       "name": "Alexandria University",
       "type": "education",
-      "works": 86,
+      "works": 87,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00mzz1w90",
@@ -102,7 +102,7 @@
       "id": "I97455420",
       "name": "Sohag University",
       "type": "education",
-      "works": 60,
+      "works": 61,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02wgx3e98",
@@ -126,7 +126,7 @@
       "id": "I3163904508",
       "name": "National Institute of Oceanography and Fisheries",
       "type": "facility",
-      "works": 50,
+      "works": 51,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/052cjbe24",
@@ -166,7 +166,7 @@
       "id": "I130309236",
       "name": "Kafrelsheikh University",
       "type": "education",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04a97mm30",
@@ -240,7 +240,7 @@
       "id": "I4210101365",
       "name": "City of Scientific Research and Technological Applications",
       "type": "facility",
-      "works": 22,
+      "works": 23,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00pft3n23",
@@ -314,7 +314,7 @@
       "id": "I59272784",
       "name": "Arab Academy for Science, Technology, and Maritime Transport",
       "type": "education",
-      "works": 15,
+      "works": 16,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0004vyj87",
@@ -326,11 +326,25 @@
       "id": "I126427551",
       "name": "Damietta University",
       "type": "education",
-      "works": 15,
+      "works": 16,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035h3r191",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I186217134",
+      "name": "Future University in Egypt",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s8c2x09",
+      "acronyms": [
+        "FUE"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -368,20 +382,6 @@
       "ror": "https://ror.org/0066fxv63",
       "acronyms": [
         "BUE"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I186217134",
-      "name": "Future University in Egypt",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03s8c2x09",
-      "acronyms": [
-        "FUE"
       ],
       "aliases": [],
       "source": "openalex"
@@ -589,6 +589,32 @@
       "source": "openalex"
     },
     {
+      "id": "I4210112040",
+      "name": "National Research Institute of Astronomy and Geophysics",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cb2rv04",
+      "acronyms": [
+        "NRIAG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155039",
+      "name": "New Valley University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04349ry21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210118384",
       "name": "Academy of Scientific Research and Technology",
       "type": "nonprofit",
@@ -655,20 +681,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210112040",
-      "name": "National Research Institute of Astronomy and Geophysics",
-      "type": "facility",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01cb2rv04",
-      "acronyms": [
-        "NRIAG"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405261678",
       "name": "New Giza University",
       "type": "education",
@@ -679,18 +691,6 @@
       "acronyms": [
         "NGU"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387155039",
-      "name": "New Valley University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04349ry21",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },

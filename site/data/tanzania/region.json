@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "tanzania",
   "name": "Tanzania",
   "iso": "TZ",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 113,
+    "works_total": 114,
     "first_year": 2013,
     "last_complete_year": 2025,
     "works_with_pmid": 32
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 41,
+      "count": 42,
       "partial": true
     }
   ],
@@ -330,6 +330,11 @@
       "count": 2
     },
     {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 2
+    },
+    {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
       "count": 2
@@ -348,11 +353,6 @@
       "id": "T10005",
       "name": "Ecology and Vegetation Dynamics Studies",
       "count": 1
-    },
-    {
-      "id": "T10016",
-      "name": "Adsorption and biosorption for pollutant removal",
-      "count": 1
     }
   ],
   "top_institutions": [
@@ -361,7 +361,7 @@
       "name": "University of Dar es Salaam",
       "ror": "https://ror.org/0479aed98",
       "type": "education",
-      "works": 43
+      "works": 44
     },
     {
       "id": "I28285804",
@@ -382,14 +382,14 @@
       "name": "Open University of Tanzania",
       "ror": "https://ror.org/02m6yfe37",
       "type": "education",
-      "works": 12
+      "works": 13
     },
     {
       "id": "I97231232",
       "name": "Nelson Mandela African Institution of Science and Technology",
       "ror": "https://ror.org/041vsn055",
       "type": "education",
-      "works": 11
+      "works": 12
     },
     {
       "id": "I140534913",
@@ -494,6 +494,11 @@
       "works": 5
     },
     {
+      "id": "A5034054370",
+      "name": "James Joseph Mwesiga",
+      "works": 4
+    },
+    {
       "id": "A5040398789",
       "name": "Jacob Mabula Kihila",
       "works": 4
@@ -529,11 +534,6 @@
       "works": 3
     },
     {
-      "id": "A5034054370",
-      "name": "James Joseph Mwesiga",
-      "works": 3
-    },
-    {
       "id": "A5048057138",
       "name": "Kessy F. Kilulya",
       "works": 3
@@ -553,7 +553,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 8
+      "works": 9
     },
     {
       "iso": "IN",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

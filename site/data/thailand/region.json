@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "thailand",
   "name": "Thailand",
   "iso": "TH",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1556,
+    "works_total": 1571,
     "first_year": 1991,
     "last_complete_year": 2025,
-    "works_with_pmid": 418
+    "works_with_pmid": 420
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 320,
+      "count": 335,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 588
+      "count": 594
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 202
+      "count": 203
     },
     {
       "id": "T10488",
@@ -327,7 +327,7 @@
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 52
+      "count": 53
     },
     {
       "id": "T10435",
@@ -347,12 +347,12 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 21
+      "count": 22
     },
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 17
+      "count": 18
     }
   ],
   "top_institutions": [
@@ -361,21 +361,21 @@
       "name": "Chulalongkorn University",
       "ror": "https://ror.org/028wp3y58",
       "type": "education",
-      "works": 388
+      "works": 389
     },
     {
       "id": "I198105771",
       "name": "Kasetsart University",
       "ror": "https://ror.org/05gzceg21",
       "type": "education",
-      "works": 199
+      "works": 202
     },
     {
       "id": "I131868736",
       "name": "Prince of Songkla University",
       "ror": "https://ror.org/0575ycz84",
       "type": "education",
-      "works": 155
+      "works": 157
     },
     {
       "id": "I25399158",
@@ -389,7 +389,7 @@
       "name": "Thammasat University",
       "ror": "https://ror.org/002yp7f20",
       "type": "education",
-      "works": 115
+      "works": 117
     },
     {
       "id": "I48076826",
@@ -403,7 +403,7 @@
       "name": "King Mongkut's University of Technology North Bangkok",
       "ror": "https://ror.org/04fy6jb97",
       "type": "education",
-      "works": 68
+      "works": 71
     },
     {
       "id": "I123096312",
@@ -438,7 +438,7 @@
       "name": "King Mongkut's University of Technology Thonburi",
       "ror": "https://ror.org/0057ax056",
       "type": "education",
-      "works": 48
+      "works": 49
     },
     {
       "id": "I10245363",
@@ -452,14 +452,14 @@
       "name": "Walailak University",
       "ror": "https://ror.org/04b69g067",
       "type": "education",
-      "works": 43
+      "works": 44
     },
     {
       "id": "I129488602",
       "name": "Burapha University",
       "ror": "https://ror.org/01ff74m36",
       "type": "education",
-      "works": 41
+      "works": 42
     }
   ],
   "top_researchers": [
@@ -553,32 +553,32 @@
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 82
+      "works": 84
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 75
+      "works": 76
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 71
+      "works": 73
     },
     {
       "iso": "ID",
       "name": "Indonesia",
-      "works": 56
+      "works": 57
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 46
+      "works": 47
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 45
+      "works": 46
     },
     {
       "iso": "TW",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 15
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:37:31Z",
+  "generated_at": "2026-12-13T01:15:17Z",
   "region": "thailand",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I158708052",
       "name": "Chulalongkorn University",
       "type": "education",
-      "works": 388,
+      "works": 389,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/028wp3y58",
@@ -28,7 +28,7 @@
       "id": "I198105771",
       "name": "Kasetsart University",
       "type": "education",
-      "works": 199,
+      "works": 202,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05gzceg21",
@@ -42,7 +42,7 @@
       "id": "I131868736",
       "name": "Prince of Songkla University",
       "type": "education",
-      "works": 155,
+      "works": 157,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0575ycz84",
@@ -68,7 +68,7 @@
       "id": "I108108428",
       "name": "Thammasat University",
       "type": "education",
-      "works": 115,
+      "works": 117,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/002yp7f20",
@@ -92,7 +92,7 @@
       "id": "I82828225",
       "name": "King Mongkut's University of Technology North Bangkok",
       "type": "education",
-      "works": 68,
+      "works": 71,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04fy6jb97",
@@ -158,7 +158,7 @@
       "id": "I60837268",
       "name": "King Mongkut's University of Technology Thonburi",
       "type": "education",
-      "works": 48,
+      "works": 49,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0057ax056",
@@ -184,7 +184,7 @@
       "id": "I96916377",
       "name": "Walailak University",
       "type": "education",
-      "works": 43,
+      "works": 44,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04b69g067",
@@ -196,7 +196,7 @@
       "id": "I129488602",
       "name": "Burapha University",
       "type": "education",
-      "works": 41,
+      "works": 42,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01ff74m36",
@@ -208,7 +208,7 @@
       "id": "I76920116",
       "name": "Srinakharinwirot University",
       "type": "education",
-      "works": 39,
+      "works": 40,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04718hx42",
@@ -231,6 +231,18 @@
       "source": "openalex"
     },
     {
+      "id": "I86677382",
+      "name": "Silpakorn University",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02d0tyt78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2800945716",
       "name": "Thailand National Metal and Materials Technology Center",
       "type": "facility",
@@ -238,18 +250,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/041j7s452",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I86677382",
-      "name": "Silpakorn University",
-      "type": "education",
-      "works": 36,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02d0tyt78",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -305,6 +305,18 @@
       "source": "openalex"
     },
     {
+      "id": "I34002243",
+      "name": "Mae Fah Luang University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mwhaw71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405269862",
       "name": "Thailand Science Park",
       "type": "facility",
@@ -312,18 +324,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05fntp585",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I34002243",
-      "name": "Mae Fah Luang University",
-      "type": "education",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00mwhaw71",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -453,6 +453,20 @@
       "source": "openalex"
     },
     {
+      "id": "I159665162",
+      "name": "National Institute of Development Administration",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010g30191",
+      "acronyms": [
+        "NIDA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210153049",
       "name": "Vidyasirimedhi Institute of Science and Technology",
       "type": "education",
@@ -462,20 +476,6 @@
       "ror": "https://ror.org/053jehz60",
       "acronyms": [
         "VISTEC"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I159665162",
-      "name": "National Institute of Development Administration",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/010g30191",
-      "acronyms": [
-        "NIDA"
       ],
       "aliases": [],
       "source": "openalex"
@@ -805,6 +805,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210105946",
+      "name": "Suan Sunandha Rajabhat University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01sj5ez28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I13590829",
       "name": "Dhurakij Pundit University",
       "type": "education",
@@ -865,13 +877,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210105946",
-      "name": "Suan Sunandha Rajabhat University",
+      "id": "I4210092041",
+      "name": "Suratthani Rajabhat University",
       "type": "education",
       "works": 4,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01sj5ez28",
+      "ror": "https://ror.org/00mmgx583",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -989,14 +1001,16 @@
       "source": "openalex"
     },
     {
-      "id": "I4210092041",
-      "name": "Suratthani Rajabhat University",
-      "type": "education",
+      "id": "I126954138",
+      "name": "Thailand Institute of Scientific and Technological Research",
+      "type": "facility",
       "works": 3,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00mmgx583",
-      "acronyms": [],
+      "ror": "https://ror.org/042pbz202",
+      "acronyms": [
+        "TISTR"
+      ],
       "aliases": [],
       "source": "openalex"
     },

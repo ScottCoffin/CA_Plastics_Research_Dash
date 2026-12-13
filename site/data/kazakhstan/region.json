@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "kazakhstan",
   "name": "Kazakhstan",
   "iso": "KZ",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 161,
+    "works_total": 165,
     "first_year": 2015,
     "last_complete_year": 2025,
     "works_with_pmid": 32
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 54,
+      "count": 58,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 55
+      "count": 56
     },
     {
       "id": "T10488",
@@ -327,7 +327,7 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 6
+      "count": 8
     },
     {
       "id": "T14179",
@@ -361,14 +361,14 @@
       "name": "Al-Farabi Kazakh National University",
       "ror": "https://ror.org/03q0vrn42",
       "type": "education",
-      "works": 38
+      "works": 41
     },
     {
       "id": "I204275683",
       "name": "Satbayev University",
       "ror": "https://ror.org/020cpsb96",
       "type": "education",
-      "works": 34
+      "works": 35
     },
     {
       "id": "I60559429",
@@ -389,7 +389,7 @@
       "name": "Kokshetau State University",
       "ror": "https://ror.org/02bvwpb24",
       "type": "education",
-      "works": 14
+      "works": 15
     },
     {
       "id": "I4210124329",
@@ -466,7 +466,7 @@
     {
       "id": "A5057669893",
       "name": "Сейтхан Азат",
-      "works": 12
+      "works": 13
     },
     {
       "id": "A5005357976",
@@ -474,24 +474,24 @@
       "works": 11
     },
     {
+      "id": "A5038664417",
+      "name": "Kalampyr Bexeitova",
+      "works": 10
+    },
+    {
       "id": "A5089778444",
       "name": "Ulan Zhantikeyev",
       "works": 10
     },
     {
-      "id": "A5038664417",
-      "name": "Kalampyr Bexeitova",
-      "works": 9
+      "id": "A5025987708",
+      "name": "Kainaubek Toshtay",
+      "works": 8
     },
     {
       "id": "A5095041836",
       "name": "Lyudmila A. Makeyeva",
       "works": 7
-    },
-    {
-      "id": "A5025987708",
-      "name": "Kainaubek Toshtay",
-      "works": 6
     },
     {
       "id": "A5031882298",
@@ -543,7 +543,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 17
+      "works": 18
     },
     {
       "iso": "ES",
@@ -553,7 +553,7 @@
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 9
+      "works": 10
     },
     {
       "iso": "US",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

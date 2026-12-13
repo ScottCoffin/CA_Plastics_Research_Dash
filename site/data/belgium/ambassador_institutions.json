@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T01:57:36Z",
+  "generated_at": "2026-12-13T00:36:27Z",
   "region": "belgium",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I32597200",
       "name": "Ghent University",
       "type": "education",
-      "works": 445,
+      "works": 449,
       "domains": [
         "ugent.be"
       ],
@@ -30,7 +30,7 @@
       "id": "I99464096",
       "name": "KU Leuven",
       "type": "education",
-      "works": 186,
+      "works": 188,
       "domains": [
         "kuleuven.be"
       ],
@@ -60,7 +60,7 @@
       "id": "I149213910",
       "name": "University of Antwerp",
       "type": "education",
-      "works": 104,
+      "works": 105,
       "domains": [
         "uantwerpen.be"
       ],
@@ -90,7 +90,7 @@
       "id": "I1293303778",
       "name": "Flanders Marine Institute",
       "type": "nonprofit",
-      "works": 82,
+      "works": 83,
       "domains": [
         "vliz.be"
       ],
@@ -122,7 +122,7 @@
       "id": "I130929987",
       "name": "University of Mons",
       "type": "education",
-      "works": 68,
+      "works": 69,
       "domains": [
         "ac.be"
       ],
@@ -465,6 +465,20 @@
       "needs_domain": false,
       "ror": "https://ror.org/03rhhdt14",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210111539",
+      "name": "Public Waste Agency of Flanders",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zq0ty45",
+      "acronyms": [
+        "OVAM"
+      ],
       "aliases": [],
       "source": "openalex"
     }

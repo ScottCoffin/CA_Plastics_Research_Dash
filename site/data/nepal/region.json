@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "nepal",
   "name": "Nepal",
   "iso": "NP",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 118,
+    "works_total": 119,
     "first_year": 2019,
     "last_complete_year": 2025,
     "works_with_pmid": 28
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 31,
+      "count": 32,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 64
+      "count": 65
     },
     {
       "id": "T11108",
@@ -361,7 +361,7 @@
       "name": "Tribhuvan University",
       "ror": "https://ror.org/02rg1r889",
       "type": "education",
-      "works": 74
+      "works": 75
     },
     {
       "id": "I4405259864",
@@ -378,16 +378,16 @@
       "works": 16
     },
     {
-      "id": "I4405263138",
-      "name": "Pulchowk Campus",
-      "ror": "https://ror.org/034bmrt60",
-      "type": "education",
-      "works": 13
-    },
-    {
       "id": "I47881588",
       "name": "Kathmandu University",
       "ror": "https://ror.org/036xnae80",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I4405263138",
+      "name": "Pulchowk Campus",
+      "ror": "https://ror.org/034bmrt60",
       "type": "education",
       "works": 13
     },
@@ -427,6 +427,13 @@
       "works": 4
     },
     {
+      "id": "I4210142290",
+      "name": "Nepal Agricultural Research Council",
+      "ror": "https://ror.org/05aqbwk58",
+      "type": "government",
+      "works": 3
+    },
+    {
       "id": "I4405267409",
       "name": "National College",
       "ror": "https://ror.org/02mkrbg52",
@@ -438,13 +445,6 @@
       "name": "Agriculture and Forestry University",
       "ror": "https://ror.org/01f60xs15",
       "type": "education",
-      "works": 2
-    },
-    {
-      "id": "I4210142290",
-      "name": "Nepal Agricultural Research Council",
-      "ror": "https://ror.org/05aqbwk58",
-      "type": "government",
       "works": 2
     },
     {
@@ -529,13 +529,13 @@
       "works": 3
     },
     {
-      "id": "A5076937107",
-      "name": "Mahesh Kumar Joshi",
+      "id": "A5047061953",
+      "name": "Roshan Babu Ojha",
       "works": 3
     },
     {
-      "id": "A5101573555",
-      "name": "Bikash Adhikari",
+      "id": "A5076937107",
+      "name": "Mahesh Kumar Joshi",
       "works": 3
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "czechia",
   "name": "Czechia",
   "iso": "CZ",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 916,
+    "works_total": 919,
     "first_year": 1995,
     "last_complete_year": 2025,
-    "works_with_pmid": 306
+    "works_with_pmid": 307
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 173,
+      "count": 176,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 412
+      "count": 413
     },
     {
       "id": "T10661",
@@ -327,7 +327,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 19
+      "count": 20
     },
     {
       "id": "T10488",
@@ -361,7 +361,14 @@
       "name": "Brno University of Technology",
       "ror": "https://ror.org/03613d656",
       "type": "education",
-      "works": 143
+      "works": 144
+    },
+    {
+      "id": "I21449261",
+      "name": "Masaryk University",
+      "ror": "https://ror.org/02j46qs45",
+      "type": "education",
+      "works": 113
     },
     {
       "id": "I142208455",
@@ -371,25 +378,18 @@
       "works": 112
     },
     {
-      "id": "I21449261",
-      "name": "Masaryk University",
-      "ror": "https://ror.org/02j46qs45",
-      "type": "education",
-      "works": 112
-    },
-    {
       "id": "I56081889",
       "name": "Mendel University in Brno",
       "ror": "https://ror.org/058aeep47",
       "type": "education",
-      "works": 103
+      "works": 104
     },
     {
       "id": "I21250087",
       "name": "Charles University",
       "ror": "https://ror.org/024d6js02",
       "type": "education",
-      "works": 99
+      "works": 100
     },
     {
       "id": "I4210113999",
@@ -399,17 +399,17 @@
       "works": 81
     },
     {
-      "id": "I147009085",
-      "name": "Technical University of Liberec",
-      "ror": "https://ror.org/02jtk7k02",
-      "type": "education",
-      "works": 74
-    },
-    {
       "id": "I202391551",
       "name": "Czech Academy of Sciences",
       "ror": "https://ror.org/053avzc18",
       "type": "government",
+      "works": 75
+    },
+    {
+      "id": "I147009085",
+      "name": "Technical University of Liberec",
+      "ror": "https://ror.org/02jtk7k02",
+      "type": "education",
       "works": 74
     },
     {
@@ -438,7 +438,7 @@
       "name": "Central European Institute of Technology",
       "ror": "https://ror.org/01p7k1986",
       "type": "education",
-      "works": 49
+      "works": 50
     },
     {
       "id": "I44504214",
@@ -481,7 +481,7 @@
     {
       "id": "A5047164995",
       "name": "Jiří Kučerík",
-      "works": 23
+      "works": 24
     },
     {
       "id": "A5077439582",
@@ -496,7 +496,7 @@
     {
       "id": "A5089170651",
       "name": "Martin Brtnický",
-      "works": 16
+      "works": 17
     },
     {
       "id": "A5009277865",
@@ -516,7 +516,7 @@
     {
       "id": "A5056520026",
       "name": "Tomáš Cajthaml",
-      "works": 14
+      "works": 15
     },
     {
       "id": "A5077513667",
@@ -543,7 +543,7 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 77
+      "works": 78
     },
     {
       "iso": "NO",
@@ -563,7 +563,7 @@
     {
       "iso": "SI",
       "name": "Slovenia",
-      "works": 59
+      "works": 60
     },
     {
       "iso": "US",
@@ -578,7 +578,7 @@
     {
       "iso": "AT",
       "name": "Austria",
-      "works": 48
+      "works": 47
     },
     {
       "iso": "GB",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

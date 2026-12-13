@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "switzerland",
   "name": "Switzerland",
   "iso": "CH",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1101,
+    "works_total": 1106,
     "first_year": 1985,
     "last_complete_year": 2025,
     "works_with_pmid": 503
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 178,
+      "count": 183,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 534
+      "count": 536
     },
     {
       "id": "T10661",
@@ -317,7 +317,7 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 34
+      "count": 35
     },
     {
       "id": "T10389",
@@ -361,14 +361,14 @@
       "name": "ETH Zurich",
       "ror": "https://ror.org/05a28rw58",
       "type": "education",
-      "works": 317
+      "works": 319
     },
     {
       "id": "I71824836",
       "name": "Empa",
       "ror": "https://ror.org/02x681a42",
       "type": "facility",
-      "works": 142
+      "works": 143
     },
     {
       "id": "I5124864",
@@ -396,7 +396,7 @@
       "name": "University of Bern",
       "ror": "https://ror.org/02k7v4d05",
       "type": "education",
-      "works": 74
+      "works": 75
     },
     {
       "id": "I202697423",
@@ -466,12 +466,12 @@
     {
       "id": "A5012865656",
       "name": "Denise M. Mitrano",
-      "works": 75
+      "works": 76
     },
     {
       "id": "A5042798563",
       "name": "Bernd Nowack",
-      "works": 44
+      "works": 45
     },
     {
       "id": "A5067466628",
@@ -568,17 +568,17 @@
     {
       "iso": "FR",
       "name": "France",
-      "works": 91
+      "works": 92
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 88
+      "works": 90
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 83
+      "works": 84
     },
     {
       "iso": "SE",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

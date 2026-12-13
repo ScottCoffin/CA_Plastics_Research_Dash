@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "peru",
   "name": "Peru",
   "iso": "PE",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 401,
+    "works_total": 405,
     "first_year": 2012,
     "last_complete_year": 2025,
     "works_with_pmid": 139
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 88,
+      "count": 92,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 253
+      "count": 256
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 13
+      "count": 14
     },
     {
       "id": "T10661",
@@ -361,7 +361,7 @@
       "name": "Universidad San Ignacio de Loyola",
       "ror": "https://ror.org/03vgk3f90",
       "type": "education",
-      "works": 132
+      "works": 133
     },
     {
       "id": "I65285256",
@@ -375,21 +375,28 @@
       "name": "Universidad Científica del Sur",
       "ror": "https://ror.org/04xr5we72",
       "type": "education",
-      "works": 41
+      "works": 42
     },
     {
       "id": "I4210148428",
       "name": "Universidad Tecnológica del Perú",
       "ror": "https://ror.org/0406pmf58",
       "type": "education",
-      "works": 28
+      "works": 29
     },
     {
       "id": "I192513696",
       "name": "National University of San Marcos",
       "ror": "https://ror.org/006vs7897",
       "type": "education",
-      "works": 23
+      "works": 24
+    },
+    {
+      "id": "I115253235",
+      "name": "Federico Villarreal National University",
+      "ror": "https://ror.org/015wdp703",
+      "type": "education",
+      "works": 20
     },
     {
       "id": "I2802656227",
@@ -397,13 +404,6 @@
       "ror": "https://ror.org/0297axj39",
       "type": "education",
       "works": 20
-    },
-    {
-      "id": "I115253235",
-      "name": "Federico Villarreal National University",
-      "ror": "https://ror.org/015wdp703",
-      "type": "education",
-      "works": 19
     },
     {
       "id": "I3130590570",
@@ -434,17 +434,17 @@
       "works": 15
     },
     {
-      "id": "I4210105401",
-      "name": "Instituto del Mar del Peru",
-      "ror": "https://ror.org/01gbk3827",
-      "type": "government",
-      "works": 14
-    },
-    {
       "id": "I62520931",
       "name": "National University of Engineering",
       "ror": "https://ror.org/006v63s16",
       "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I4210105401",
+      "name": "Instituto del Mar del Peru",
+      "ror": "https://ror.org/01gbk3827",
+      "type": "government",
       "works": 14
     },
     {
@@ -466,7 +466,7 @@
     {
       "id": "A5034142580",
       "name": "Gabriel Enrique De-la-Torre",
-      "works": 117
+      "works": 118
     },
     {
       "id": "A5017309754",
@@ -496,7 +496,7 @@
     {
       "id": "A5085260987",
       "name": "José Iannacone‍",
-      "works": 12
+      "works": 13
     },
     {
       "id": "A5067655864",
@@ -543,17 +543,17 @@
     {
       "iso": "BR",
       "name": "Brazil",
-      "works": 50
+      "works": 51
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 47
+      "works": 48
     },
     {
       "iso": "IR",
       "name": "Iran",
-      "works": 41
+      "works": 42
     },
     {
       "iso": "AR",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

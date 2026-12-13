@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:04:09Z",
+  "generated_at": "2026-12-13T00:33:07Z",
   "region": "algeria",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -195,6 +195,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210135256",
+      "name": "University Mohamed El Bachir El Ibrahimi of Bordj Bou Arreridj",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03e75b898",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210097536",
       "name": "University of Guelma",
       "type": "education",
@@ -214,18 +226,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04tz4vh74",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210135256",
-      "name": "University Mohamed El Bachir El Ibrahimi of Bordj Bou Arreridj",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03e75b898",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -291,6 +291,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210143099",
+      "name": "Ecole Nationale Supérieure des Sciences de la Mer et de l'Aménagement du Littoral",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/046eg6x37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210145508",
       "name": "University Mohamed Boudiaf of M'sila",
       "type": "education",
@@ -322,18 +334,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03mwqca46",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210143099",
-      "name": "Ecole Nationale Supérieure des Sciences de la Mer et de l'Aménagement du Littoral",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/046eg6x37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

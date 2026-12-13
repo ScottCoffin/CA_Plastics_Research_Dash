@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "argentina",
   "name": "Argentina",
   "iso": "AR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 491,
+    "works_total": 496,
     "first_year": 1997,
     "last_complete_year": 2025,
-    "works_with_pmid": 234
+    "works_with_pmid": 235
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 87,
+      "count": 92,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 296
+      "count": 299
     },
     {
       "id": "T10661",
@@ -361,7 +361,7 @@
       "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
       "ror": "https://ror.org/03cqe8w59",
       "type": "government",
-      "works": 416
+      "works": 421
     },
     {
       "id": "I56858762",
@@ -382,14 +382,21 @@
       "name": "National University of Mar del Plata",
       "ror": "https://ror.org/055eqsb67",
       "type": "education",
-      "works": 67
+      "works": 69
     },
     {
       "id": "I166401450",
       "name": "Universidad Nacional de Córdoba",
       "ror": "https://ror.org/056tb7j80",
       "type": "education",
-      "works": 64
+      "works": 65
+    },
+    {
+      "id": "I4210135039",
+      "name": "Institute of Marine and Coastal Research",
+      "ror": "https://ror.org/03h0e2s88",
+      "type": "facility",
+      "works": 51
     },
     {
       "id": "I24354313",
@@ -399,11 +406,11 @@
       "works": 50
     },
     {
-      "id": "I4210135039",
-      "name": "Institute of Marine and Coastal Research",
-      "ror": "https://ror.org/03h0e2s88",
-      "type": "facility",
-      "works": 50
+      "id": "I874386039",
+      "name": "Universidad Nacional de La Plata",
+      "ror": "https://ror.org/01tjs6929",
+      "type": "education",
+      "works": 38
     },
     {
       "id": "I3121987637",
@@ -418,13 +425,6 @@
       "ror": "https://ror.org/034s8ev31",
       "type": "government",
       "works": 37
-    },
-    {
-      "id": "I874386039",
-      "name": "Universidad Nacional de La Plata",
-      "ror": "https://ror.org/01tjs6929",
-      "type": "education",
-      "works": 36
     },
     {
       "id": "I4210133753",
@@ -548,7 +548,7 @@
     {
       "iso": "BR",
       "name": "Brazil",
-      "works": 50
+      "works": 51
     },
     {
       "iso": "US",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

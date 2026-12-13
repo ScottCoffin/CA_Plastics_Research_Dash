@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:34:03Z",
+  "generated_at": "2026-12-13T01:06:41Z",
   "region": "portugal",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I60858718",
       "name": "University of Aveiro",
       "type": "education",
-      "works": 390,
+      "works": 393,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00nt41z93",
@@ -30,7 +30,7 @@
       "id": "I182534213",
       "name": "Universidade do Porto",
       "type": "education",
-      "works": 333,
+      "works": 334,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/043pwc612",
@@ -42,7 +42,7 @@
       "id": "I4387155229",
       "name": "Centro de Estudos do Ambiente e do Mar",
       "type": "facility",
-      "works": 261,
+      "works": 264,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03q36qm19",
@@ -68,7 +68,7 @@
       "id": "I141596103",
       "name": "University of Lisbon",
       "type": "education",
-      "works": 205,
+      "works": 207,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01c27hj86",
@@ -80,7 +80,7 @@
       "id": "I83558840",
       "name": "Universidade Nova de Lisboa",
       "type": "education",
-      "works": 190,
+      "works": 192,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02xankh89",
@@ -132,7 +132,7 @@
       "id": "I4387152517",
       "name": "Instituto Superior Técnico",
       "type": "education",
-      "works": 104,
+      "works": 105,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03db2by73",
@@ -170,7 +170,7 @@
       "id": "I4391767730",
       "name": "LAQV Requimte",
       "type": "facility",
-      "works": 67,
+      "works": 68,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/047td8p12",
@@ -206,7 +206,7 @@
       "id": "I155381812",
       "name": "University of Trás-os-Montes and Alto Douro",
       "type": "education",
-      "works": 45,
+      "works": 46,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03qc8vh97",
@@ -305,6 +305,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405261177",
+      "name": "Laboratório de Análises LAQV-REQUIMTE",
+      "type": "facility",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xe2fg96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210125590",
       "name": "Institute for Systems Engineering and Computers",
       "type": "nonprofit",
@@ -312,18 +324,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/033wn8m60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405261177",
-      "name": "Laboratório de Análises LAQV-REQUIMTE",
-      "type": "facility",
-      "works": 25,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04xe2fg96",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -377,6 +377,18 @@
       "source": "openalex"
     },
     {
+      "id": "I21803372",
+      "name": "University of Évora",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02gyps716",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I161321875",
       "name": "University of Beira Interior",
       "type": "education",
@@ -387,18 +399,6 @@
       "acronyms": [
         "UBI"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I21803372",
-      "name": "University of Évora",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02gyps716",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -601,6 +601,32 @@
       "source": "openalex"
     },
     {
+      "id": "I4387154429",
+      "name": "Centro de Recursos Naturais e Ambiente",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jf9jv39",
+      "acronyms": [
+        "CERENA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405278324",
+      "name": "Instituto de Tecnologia Química e Biológica António Xavier",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05qd25g49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210091373",
       "name": "Instituto Hidrográfico",
       "type": "facility",
@@ -639,20 +665,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4387154429",
-      "name": "Centro de Recursos Naturais e Ambiente",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01jf9jv39",
-      "acronyms": [
-        "CERENA"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210121509",
       "name": "Institute of Mechanical Engineering and Industrial Mangement",
       "type": "facility",
@@ -660,18 +672,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02pk7c879",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405278324",
-      "name": "Instituto de Tecnologia Química e Biológica António Xavier",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05qd25g49",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -791,6 +791,18 @@
       "source": "openalex"
     },
     {
+      "id": "I56125125",
+      "name": "Universidade Politécnica de Viseu",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0235kxk33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405264366",
       "name": "Universidade Técnica de Lisboa",
       "type": "education",
@@ -874,18 +886,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03w6kry90",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I56125125",
-      "name": "Universidade Politécnica de Viseu",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0235kxk33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

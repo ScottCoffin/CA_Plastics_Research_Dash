@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T01:53:29Z",
+  "generated_at": "2026-12-13T01:05:45Z",
   "region": "norway",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I204778367",
       "name": "Norwegian University of Science and Technology",
       "type": "education",
-      "works": 337,
+      "works": 339,
       "domains": [
         "ntnu.no"
       ],
@@ -32,7 +32,7 @@
       "id": "I2802939387",
       "name": "Norwegian Institute for Water Research",
       "type": "nonprofit",
-      "works": 300,
+      "works": 301,
       "domains": [
         "niva.no"
       ],
@@ -78,7 +78,7 @@
       "id": "I67061984",
       "name": "NILU",
       "type": "nonprofit",
-      "works": 99,
+      "works": 100,
       "domains": [
         "nilu.com",
         "nilu.no"
@@ -121,7 +121,7 @@
       "id": "I2802153510",
       "name": "Norwegian Institute of Marine Research",
       "type": "facility",
-      "works": 93,
+      "works": 94,
       "domains": [
         "hi.no"
       ],
@@ -151,7 +151,7 @@
       "id": "I184942183",
       "name": "University of Oslo",
       "type": "education",
-      "works": 63,
+      "works": 64,
       "domains": [
         "uio.no"
       ],
@@ -179,7 +179,7 @@
       "id": "I4210163231",
       "name": "The FRAM Centre",
       "type": "facility",
-      "works": 53,
+      "works": 54,
       "domains": [
         "framsenteret.no"
       ],
@@ -193,7 +193,7 @@
       "id": "I87302398",
       "name": "Norwegian Polar Institute",
       "type": "facility",
-      "works": 45,
+      "works": 46,
       "domains": [
         "npolar.no"
       ],
@@ -384,6 +384,20 @@
       "source": "openalex"
     },
     {
+      "id": "I1315672318",
+      "name": "Norwegian Public Roads Administration",
+      "type": "government",
+      "works": 7,
+      "domains": [
+        "vegvesen.no"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/009kqch10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2799966484",
       "name": "Bjerknes Centre for Climate Research",
       "type": "facility",
@@ -393,20 +407,6 @@
       ],
       "needs_domain": false,
       "ror": "https://ror.org/011n96f14",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1315672318",
-      "name": "Norwegian Public Roads Administration",
-      "type": "government",
-      "works": 6,
-      "domains": [
-        "vegvesen.no"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/009kqch10",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

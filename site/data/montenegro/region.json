@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "montenegro",
   "name": "Montenegro",
   "iso": "ME",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 36,
+    "works_total": 37,
     "first_year": 2018,
     "last_complete_year": 2025,
     "works_with_pmid": 17
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 8,
+      "count": 9,
       "partial": true
     }
   ],
@@ -325,6 +325,11 @@
       "count": 1
     },
     {
+      "id": "T10079",
+      "name": "Nanoparticles: synthesis and applications",
+      "count": 1
+    },
+    {
       "id": "T10447",
       "name": "Environmental Toxicology and Ecotoxicology",
       "count": 1
@@ -346,7 +351,7 @@
       "name": "University of Montenegro",
       "ror": "https://ror.org/02drrjp49",
       "type": "education",
-      "works": 36
+      "works": 37
     },
     {
       "id": "I4210106873",
@@ -437,7 +442,7 @@
     {
       "iso": "SI",
       "name": "Slovenia",
-      "works": 17
+      "works": 18
     },
     {
       "iso": "IT",

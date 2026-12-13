@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "chile",
   "name": "Chile",
   "iso": "CL",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 550,
+    "works_total": 553,
     "first_year": 1996,
     "last_complete_year": 2025,
-    "works_with_pmid": 272
+    "works_with_pmid": 274
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 104,
+      "count": 107,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 341
+      "count": 342
     },
     {
       "id": "T10661",
@@ -325,6 +325,11 @@
       "count": 11
     },
     {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 5
+    },
+    {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
       "count": 5
@@ -338,11 +343,6 @@
       "id": "T10898",
       "name": "Pro-Environmental Behavior and Attitudes",
       "count": 5
-    },
-    {
-      "id": "T10078",
-      "name": "Advanced Photocatalysis Techniques",
-      "count": 4
     },
     {
       "id": "T10230",
@@ -403,7 +403,7 @@
       "name": "Universidad Austral de Chile",
       "ror": "https://ror.org/029ycp228",
       "type": "education",
-      "works": 28
+      "works": 29
     },
     {
       "id": "I69737025",
@@ -434,6 +434,13 @@
       "works": 24
     },
     {
+      "id": "I185652977",
+      "name": "Universidad de Tarapacá",
+      "ror": "https://ror.org/04xe01d27",
+      "type": "education",
+      "works": 24
+    },
+    {
       "id": "I38685851",
       "name": "Universidad Católica de la Santísima Concepción",
       "ror": "https://ror.org/03y6k2j68",
@@ -444,13 +451,6 @@
       "id": "I116419501",
       "name": "Universidad Mayor",
       "ror": "https://ror.org/00pn44t17",
-      "type": "education",
-      "works": 23
-    },
-    {
-      "id": "I185652977",
-      "name": "Universidad de Tarapacá",
-      "ror": "https://ror.org/04xe01d27",
       "type": "education",
       "works": 23
     },
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

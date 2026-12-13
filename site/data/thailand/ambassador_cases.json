@@ -1,6 +1,6 @@
 {
   "schema": "amb-cases-v1",
-  "generated_at": "2026-12-03T02:37:31Z",
+  "generated_at": "2026-12-13T01:15:17Z",
   "region": "thailand",
   "caps": {
     "institution_in_region": 200,
@@ -10,13 +10,13 @@
   "available": {
     "institution_in_region": 157,
     "institution_type": 1,
-    "local_language_relevance": 122,
+    "local_language_relevance": 124,
     "local_terms": 0
   },
   "counts": {
     "institution_in_region": 157,
     "institution_type": 1,
-    "local_language_relevance": 122,
+    "local_language_relevance": 124,
     "local_terms": 0
   },
   "cases": [
@@ -71,6 +71,31 @@
       ]
     },
     {
+      "case_id": "amb-929f6adb5628",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-e9b3dcf6736c",
       "kind": "institution_in_region",
       "question": "Is this institution in Thailand?",
@@ -86,31 +111,6 @@
           "Center of Excellence in Fungal Research, Mae Fah Luang University, Chiang Rai, Thailand",
           "Department of Environmental Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Thailand",
           "Key Laboratory of Aquatic Botany and Watershed Ecology, Wuhan Botanical Garden, Chinese Academy of Sciences, Lumo Road No.1, Wuchang District, Wuhan, 430074, Ch"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-929f6adb5628",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Thailand?",
-      "evidence": {
-        "institution_id": "I130343225",
-        "institution_name": "Universiti Putra Malaysia",
-        "works": 18,
-        "signals": [
-          "affiliation mentions \"Thailand\"",
-          "author country TH"
-        ],
-        "affiliation_examples": [
-          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
-          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
-          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
         ]
       },
       "current_value": "not in region",
@@ -539,6 +539,31 @@
       ]
     },
     {
+      "case_id": "amb-e87a0127bbfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-27bb0593a1d8",
       "kind": "institution_in_region",
       "question": "Is this institution in Thailand?",
@@ -614,21 +639,21 @@
       ]
     },
     {
-      "case_id": "amb-e87a0127bbfd",
+      "case_id": "amb-6de474377b91",
       "kind": "institution_in_region",
       "question": "Is this institution in Thailand?",
       "evidence": {
-        "institution_id": "I4576418",
-        "institution_name": "University of Technology Malaysia",
+        "institution_id": "I37490319",
+        "institution_name": "Ajayi Crowther University",
         "works": 7,
         "signals": [
           "affiliation mentions \"Thailand\"",
           "author country TH"
         ],
         "affiliation_examples": [
-          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
-          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
-          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
+          "Biochemical Toxicology Laboratory, Department of Environmental Health Sciences, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, Nigeria",
+          "Biochemical/EnTox Lab, Department of Environmental Health Science, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, 211001, Oyo State, Nigeria",
+          "Biomedical Technology Research Group for Vulnerable Populations and School of Health Science, Mae Fah Luang University, Chiang Rai, Thailand"
         ]
       },
       "current_value": "not in region",
@@ -885,6 +910,31 @@
       ]
     },
     {
+      "case_id": "amb-73f046c8eb11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Global Food Security, Thammasat University, PathumThani, Thailand",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, Belfast, United Kingdom; School of Food Science and Technology, F",
+          "Institute for Global Food Security, School of Biological Sciences, Queen’s University Belfast, Belfast, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-96742ea62283",
       "kind": "institution_in_region",
       "question": "Is this institution in Thailand?",
@@ -1007,31 +1057,6 @@
       ]
     },
     {
-      "case_id": "amb-6de474377b91",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Thailand?",
-      "evidence": {
-        "institution_id": "I37490319",
-        "institution_name": "Ajayi Crowther University",
-        "works": 5,
-        "signals": [
-          "affiliation mentions \"Thailand\"",
-          "author country TH"
-        ],
-        "affiliation_examples": [
-          "Biochemical Toxicology Laboratory, Department of Environmental Health Sciences, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, Nigeria",
-          "Biochemical/EnTox Lab, Department of Environmental Health Science, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, 211001, Oyo State, Nigeria",
-          "Biomedical Technology Research Group for Vulnerable Populations and School of Health Science, Mae Fah Luang University, Chiang Rai, Thailand"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
       "case_id": "amb-f51619bc3df1",
       "kind": "institution_in_region",
       "question": "Is this institution in Thailand?",
@@ -1121,31 +1146,6 @@
           "Interdisciplinary Graduate School of Engineering Sciences, Kyushu University, 6-1 Kasuga-Koen, Kasuga 816-8580, Japan",
           "Southeast Asian Fisheries Development Center (SEAFDEC), Phrasamutchedi, Samutprakan 10290, Thailand",
           "Southeast Asian Fisheries Development Center, Phrasamutchedi, Samutprakan 10290, Thailand"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-73f046c8eb11",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Thailand?",
-      "evidence": {
-        "institution_id": "I126231945",
-        "institution_name": "Queen's University Belfast",
-        "works": 4,
-        "signals": [
-          "affiliation mentions \"Thailand\"",
-          "author country TH"
-        ],
-        "affiliation_examples": [
-          "Center of Excellence in Global Food Security, Thammasat University, PathumThani, Thailand",
-          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, Belfast, United Kingdom; School of Food Science and Technology, F",
-          "School of Biological Sciences and Institute for Global Food Security, Queen’s University Belfast, Belfast, NI, UK"
         ]
       },
       "current_value": "not in region",
@@ -5771,6 +5771,38 @@
       "evidence": {
         "work_id": "W7223165614",
         "title": "การสำรวจเบื้องต้นการปนเปื้อนไมโครพลาสติกในผักสลัดที่ปลูกในระบบไฮโดรโปนิกส์ที่จำหน่ายในซูเปอร์มาร์เก็ต",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c8632b2d407",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7242658476",
+        "title": "การเปรียบเทียบการสะสมและสัณฐานวิทยาของไมโครพลาสติกในตะกอน ชายหาดนราทัศน์และอ่าวมะนาว จังหวัดนราธิวาส",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0791bf8bdd38",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7245390192",
+        "title": "แนวทางการพัฒนาการจัดการขยะทะเลตามแนวคิดเศรษฐกิจหมุนเวียน: กรณีศึกษาชุมชนชายฝั่ง คลองเสาธง อำเภอเมืองสมุทรปราการ จังหวัดสมุทรปราการ",
         "language": "th"
       },
       "current_value": "language th",

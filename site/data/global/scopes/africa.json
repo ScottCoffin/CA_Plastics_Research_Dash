@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "africa",
   "name": "Africa",
   "iso": "AA",
@@ -11,10 +11,12 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 5435,
+    "works_total": 5506,
+    "authors_total": 19460,
+    "institutions_total": 4074,
     "first_year": 1974,
     "last_complete_year": 2025,
-    "works_with_pmid": 1392
+    "works_with_pmid": 1407
   },
   "works_by_year": [
     {
@@ -239,11 +241,11 @@
     },
     {
       "year": 2025,
-      "count": 1044
+      "count": 1043
     },
     {
       "year": 2026,
-      "count": 1231,
+      "count": 1303,
       "partial": true
     }
   ],
@@ -251,52 +253,52 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 2439
+      "count": 2464
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 336
+      "count": 339
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 191
+      "count": 193
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 178
+      "count": 180
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 170
+      "count": 173
     },
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 118
+      "count": 119
     },
     {
       "id": "T11672",
       "name": "Recycling and utilization of industrial and municipal waste in materials production",
-      "count": 96
+      "count": 97
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 83
+      "count": 85
     },
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 71
+      "count": 73
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 64
+      "count": 65
     }
   ],
   "top_institutions": [
@@ -312,14 +314,14 @@
       "name": "University of Johannesburg",
       "ror": "https://ror.org/04z6c2n17",
       "type": "education",
-      "works": 159
+      "works": 161
     },
     {
       "id": "I184834183",
       "name": "Al-Azhar University",
       "ror": "https://ror.org/05fnp1145",
       "type": "education",
-      "works": 118
+      "works": 119
     },
     {
       "id": "I21376657",
@@ -329,6 +331,13 @@
       "works": 102
     },
     {
+      "id": "I177181097",
+      "name": "Durban University of Technology",
+      "ror": "https://ror.org/0303y7a51",
+      "type": "education",
+      "works": 96
+    },
+    {
       "id": "I95023434",
       "name": "University of KwaZulu-Natal",
       "ror": "https://ror.org/04qzfn040",
@@ -336,32 +345,25 @@
       "works": 96
     },
     {
-      "id": "I177181097",
-      "name": "Durban University of Technology",
-      "ror": "https://ror.org/0303y7a51",
-      "type": "education",
-      "works": 95
-    },
-    {
       "id": "I91041137",
       "name": "Assiut University",
       "ror": "https://ror.org/01jaj8n65",
       "type": "education",
-      "works": 91
+      "works": 92
     },
     {
       "id": "I4210131959",
       "name": "National Research Centre",
       "ror": "https://ror.org/02n85j827",
       "type": "facility",
-      "works": 90
+      "works": 91
     },
     {
       "id": "I145487455",
       "name": "Cairo University",
       "ror": "https://ror.org/03q21mh05",
       "type": "education",
-      "works": 87
+      "works": 88
     },
     {
       "id": "I165390105",
@@ -371,32 +373,32 @@
       "works": 87
     },
     {
+      "id": "I181631907",
+      "name": "University of Ibadan",
+      "ror": "https://ror.org/03wx2rr30",
+      "type": "education",
+      "works": 87
+    },
+    {
       "id": "I26092322",
       "name": "Stellenbosch University",
       "ror": "https://ror.org/05bk57929",
       "type": "education",
-      "works": 86
+      "works": 87
     },
     {
       "id": "I84524832",
       "name": "Alexandria University",
       "ror": "https://ror.org/00mzz1w90",
       "type": "education",
-      "works": 86
-    },
-    {
-      "id": "I181631907",
-      "name": "University of Ibadan",
-      "ror": "https://ror.org/03wx2rr30",
-      "type": "education",
-      "works": 85
+      "works": 87
     },
     {
       "id": "I203238179",
       "name": "Rhodes University",
       "ror": "https://ror.org/016sewp10",
       "type": "education",
-      "works": 83
+      "works": 85
     },
     {
       "id": "I166928557",
@@ -415,7 +417,7 @@
     {
       "id": "A5003571565",
       "name": "Mohamed Bannı",
-      "works": 52
+      "works": 53
     },
     {
       "id": "A5087760800",
@@ -487,12 +489,12 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 409
+      "works": 415
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 384
+      "works": 390
     },
     {
       "iso": "IN",
@@ -502,37 +504,37 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 309
+      "works": 313
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 306
+      "works": 307
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 281
+      "works": 286
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 218
+      "works": 221
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 198
+      "works": 200
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 150
+      "works": 154
     },
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 145
+      "works": 149
     }
   ],
   "sections": [
@@ -647,321 +649,333 @@
   ],
   "recent_works": [
     {
-      "id": "W7238261997",
-      "doi": "https://doi.org/10.1038/s41598-026-65376-w",
-      "title": "Effects of spectroscopically and thermochemically characterized dietary microplastics on growth, feeding behavior, and tissue histology of tilapia (Oreochromis niloticus)",
-      "date": "2026-11-23",
+      "id": "W7246744914",
+      "doi": "https://doi.org/10.5281/zenodo.24899726",
+      "title": "Detection and Risk Assessment of Microplastics in Bottled Water Sold in Lagos State, Nigeria.",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Imrana Amir",
-      "n_authors": 7,
-      "countries": [
-        "CD",
-        "PK"
-      ]
-    },
-    {
-      "id": "W7238872406",
-      "doi": "https://doi.org/10.5281/zenodo.24475285",
-      "title": "Performance Evaluation of Cementitious Interlocking Blocks Incorporating Recycled Mixed Plastic Waste as Partial Sand Replacement.",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Sylvester Augustine Eneje",
-      "n_authors": 1,
-      "countries": [
-        "NG"
-      ]
-    },
-    {
-      "id": "W7237729776",
-      "doi": "https://doi.org/10.1016/j.bbrep.2026.102907",
-      "title": "Biochemical and biophysical determinants of microplastic–persistent organic pollutant interactions: from polymer partitioning to internal chemical dose",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Esther Ugo Alum",
-      "n_authors": 2,
-      "countries": [
-        "NG",
-        "UG"
-      ]
-    },
-    {
-      "id": "W7237347807",
-      "doi": "https://doi.org/10.1016/j.conbuildmat.2026.148955",
-      "title": "Durability performance and optimization of quicklime-soil-stabilized adobe bricks reinforced with recycled agricultural LDPE fibers using response surface methodology",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Abderrahmane Sahraoui",
+      "first_author": "Victoria Obey",
       "n_authors": 3,
       "countries": [
-        "DZ"
-      ]
-    },
-    {
-      "id": "W7237357266",
-      "doi": "https://doi.org/10.1038/s41598-026-80766-w",
-      "title": "Identification and characterization of unique plastic degrading bacteria from the east Kolkata wetlands",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Arup Kumar Mitra",
-      "n_authors": 8,
-      "countries": [
-        "IN",
-        "NG",
-        "UG"
-      ]
-    },
-    {
-      "id": "W7237366224",
-      "doi": "https://doi.org/10.56919/usci.2655.016",
-      "title": "Spatial and Temporal Variation in Physicochemical Parameters and Microplastic Occurrence in an Urban Reach of Kaduna River, Northwestern Nigeria",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Solomon Bitrus",
-      "n_authors": 5,
-      "countries": [
         "NG"
       ]
     },
     {
-      "id": "W7237078428",
-      "doi": "https://doi.org/10.3390/constrmater6060108",
-      "title": "A Critical Review of the Use of Modifiers in Improving the Fatigue Life of Flexible Pavements in Moisture-Prone Areas: Implications for Nigeria’s Niger Delta",
-      "date": "2026-11-20",
+      "id": "W7242628938",
+      "doi": "https://doi.org/10.1016/j.firesaf.2026.105017",
+      "title": "Fire behavior of waste filled plastic bottles (Ecobricks) as an infill building material",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Thankgod Ode",
-      "n_authors": 4,
-      "countries": [
-        "GB",
-        "NG"
-      ]
-    },
-    {
-      "id": "W7237161238",
-      "doi": "https://doi.org/10.33003/fjs-2026-1024-6472",
-      "title": "Environmental Microbiology and Neuroscience: The Nexus",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Chinyere Augusta Ajuzieogu",
-      "n_authors": 1,
-      "countries": [
-        "NG"
-      ]
-    },
-    {
-      "id": "W7236642224",
-      "doi": "https://doi.org/10.3389/fpubh.2026.2007938",
-      "title": "Integrating microplastic analysis, artificial intelligence, and governance in wastewater systems: a narrative review for LMICs",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Mike Onyewelehi Ojemaye",
-      "n_authors": 6,
-      "countries": [
-        "US",
-        "ZA"
-      ]
-    },
-    {
-      "id": "W7236719307",
-      "doi": "https://doi.org/10.1016/j.heliyon.2026.e45754",
-      "title": "Valorization of waste plastics into useful gaseous fuels using fast pyrolysis process",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Ange Nzihou",
-      "n_authors": 9,
-      "countries": [
-        "FR",
-        "GH"
-      ]
-    },
-    {
-      "id": "W7234878495",
-      "doi": "https://doi.org/10.1016/j.envres.2026.126228",
-      "title": "From environment to biota: Distribution, characteristics, ecological risk of microplastics and the bioindicator potential of freshwater mussels in the Nile River",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Ali Ashry",
-      "n_authors": 2,
-      "countries": [
-        "EG",
-        "LT"
-      ]
-    },
-    {
-      "id": "W7235349325",
-      "doi": "https://doi.org/10.1007/698_2026_1302",
-      "title": "Freshwater Plastisphere: A Review on Microbial Community Composition, Functional Roles, Drivers, and Potential Implications",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Pule P. Mpopetsi",
-      "n_authors": 4,
-      "countries": [
-        "ZA"
-      ]
-    },
-    {
-      "id": "W7235989887",
-      "doi": "https://doi.org/10.56201/rjpst.v7.no6.2024.pg9.21",
-      "title": "Assessing Concentrations of Microplastics as Emerging Environmental Pollutants, A Case Study of Otuoke River",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Isaac U. Isaac",
-      "n_authors": 1,
-      "countries": [
-        "NG"
-      ]
-    },
-    {
-      "id": "W7236000107",
-      "doi": "https://doi.org/10.21203/rs.3.rs-11129181/v1",
-      "title": "Blue-Green Acupuncture: Transforming Stormwater Ponds into Multifunctional Green Infrastructure in Cape Town",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Kathryn Ewing",
+      "first_author": "Adewumi John Babafemi",
       "n_authors": 3,
       "countries": [
         "ZA"
       ]
     },
     {
-      "id": "W7236032285",
-      "doi": "https://doi.org/10.1186/s11671-026-05151-y",
-      "title": "Macrofungi derived green nanoparticles for active and intelligent food packaging through biosynthesis mechanisms functional performance and industrial applications",
-      "date": "2026-11-18",
+      "id": "W7243089003",
+      "doi": "https://doi.org/10.1007/s13201-026-02995-8",
+      "title": "Upcycling of polyethylene terephthalate (PET) wastes as pristine and composite biochar for simulating nitrate removal from water",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Neela  Kumar Satheesh",
-      "n_authors": 7,
-      "countries": [
-        "CN",
-        "ET",
-        "IN"
-      ]
-    },
-    {
-      "id": "W7236078314",
-      "doi": "https://doi.org/10.3390/cleantechnol8060189",
-      "title": "The Fate of Microplastics During Physicochemical and Biological Wastewater Treatment: A Critical Review of Pathways and Mechanisms",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Muhammad Shariq Vohra",
-      "n_authors": 3,
-      "countries": [
-        "SA",
-        "TZ"
-      ]
-    },
-    {
-      "id": "W7236128142",
-      "doi": "https://doi.org/10.58216/kjri.v16i3.843",
-      "title": "Community Perceptions, Pollution Pathways, and Governance Factors Influencing Microplastic Pollution Management in Lake Naivasha Basin, Kenya",
-      "date": "2026-11-18",
-      "source": null,
-      "first_author": "Rose Nyakemiso Sagwe",
-      "n_authors": 3,
-      "countries": [
-        "KE"
-      ]
-    },
-    {
-      "id": "W7234277539",
-      "doi": "https://doi.org/10.1007/s10532-026-10408-5",
-      "title": "Microplastic-degrading enzymes: polymer-specific evidence, molecular mechanisms, multi-omics discovery and biodegradation validation",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Timoth Mkilima",
+      "first_author": "Alaa El Din Mahmoud",
       "n_authors": 1,
-      "countries": [
-        "TZ"
-      ]
-    },
-    {
-      "id": "W7234731065",
-      "doi": "https://doi.org/10.1016/j.ces.2026.125605",
-      "title": "From fabrication to application: A decision-guided framework for microreactor design in complex wastewater treatment-A comprehensive review",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Mouslim Messali",
-      "n_authors": 8,
-      "countries": [
-        "CO",
-        "MA",
-        "SA"
-      ]
-    },
-    {
-      "id": "W7235394942",
-      "doi": "https://doi.org/10.56201/rjpst.vol.9.no10.2026.pg1.20",
-      "title": "Microplastics in Sachet Drinking Water in Lagos, Nigeria: Occurrence, Packaging-Related Release Mechanism, and Implications for Human Exposure",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Chinedu Franklin Elechi",
-      "n_authors": 1,
-      "countries": [
-        "NG"
-      ]
-    },
-    {
-      "id": "W7235595499",
-      "doi": "https://doi.org/10.33003/fjs-2026-1024-6554",
-      "title": "Characterization of Plastic-Associated Microplastics in Cooked Foods using FTIR Spectroscopy and Scanning Electron Microscopy",
-      "date": "2026-11-17",
-      "source": null,
-      "first_author": "Amina Ibrahim Malumfashi",
-      "n_authors": 5,
-      "countries": [
-        "NG"
-      ]
-    },
-    {
-      "id": "W7234163591",
-      "doi": "https://doi.org/10.1007/s43621-026-04956-2",
-      "title": "Artificial intelligence for marine pollution monitoring and control",
-      "date": "2026-11-16",
-      "source": null,
-      "first_author": "Ahmed El-Zeiny",
-      "n_authors": 2,
       "countries": [
         "EG"
       ]
     },
     {
-      "id": "W7233584867",
-      "doi": "https://doi.org/10.53982/ajerd.2026.0903.23-j",
-      "title": "Synthesis and Characterization of Bioplastic from Potato Peels Starch and Watermelon Rinds",
-      "date": "2026-11-15",
+      "id": "W7243907415",
+      "doi": "https://doi.org/10.70382/tijbees.v14i4.0114",
+      "title": "IMPACT OF PLASTIC WASTE RECYCLING ON THE ENVIRONMENT AND LIVELIHOOD IN KONTAGORA LOCAL GOVERNMENT AREA, NIGER STATE, NIGERIA",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Ogirima Olawole Olanipekun",
+      "first_author": "Habibat Suberu",
       "n_authors": 4,
       "countries": [
         "NG"
       ]
     },
     {
-      "id": "W7224280212",
-      "doi": "https://doi.org/10.1080/15376516.2026.2755752",
-      "title": "Nanoplastics as hepatic toxicant vectors: interactions with environmental chemicals, organelle dysfunction, and regulated cell death",
-      "date": "2026-11-14",
+      "id": "W7244277891",
+      "doi": "https://doi.org/10.1038/s41598-026-83673-2",
+      "title": "Recycling plastic waste into high-performance asphalt through RSM-optimized HDPE/PET hybrid modification for enhanced marshall and volumetric properties",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Ahmed M. Hjazi",
-      "n_authors": 10,
+      "first_author": "Chalachew Nigussie Checol",
+      "n_authors": 1,
       "countries": [
-        "EG",
-        "IN",
-        "IQ",
-        "JO",
-        "SA",
-        "UZ"
+        "ET"
       ]
     },
     {
-      "id": "W7230749292",
-      "doi": "https://doi.org/10.9734/ajrn/2026/v9i1134",
-      "title": "Evaluation of the Nephrotoxic and Oxidative Stress Effects of Polyethylene Terephthalate 1 Microplastics and Cornstarch-Based Bioplastics in Albino Rats",
-      "date": "2026-11-14",
+      "id": "W7244571359",
+      "doi": "https://doi.org/10.1007/s10653-026-03629-3",
+      "title": "Micro- and nanoplastics in multi-stressor marine environments: ecosystem and human health implications",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Ibioku Elekima",
+      "first_author": "Gratien Twagirayezu",
+      "n_authors": 10,
+      "countries": [
+        "CN",
+        "PL",
+        "RW"
+      ]
+    },
+    {
+      "id": "W7242536138",
+      "doi": "https://doi.org/10.1007/s43939-026-01116-1",
+      "title": "Experimental investigation of waste glass powder reinforced recycled HDPE composite for lightweight concrete formwork applications",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Berhanu Tolessa Amena",
       "n_authors": 3,
       "countries": [
+        "ET"
+      ]
+    },
+    {
+      "id": "W7242584054",
+      "doi": "https://doi.org/10.1038/s44454-026-00080-y",
+      "title": "Monitoring plastics in the high seas for an effective global treaty",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Ryan P. Bos",
+      "n_authors": 22,
+      "countries": [
+        "AT",
+        "AU",
+        "CN",
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "JP",
+        "KR",
+        "MY",
+        "NG",
+        "NO",
+        "PL",
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7242603918",
+      "doi": "https://doi.org/10.3390/polym18233071",
+      "title": "Impact of Recycled Industrial Polymer on Performance of Hollow Concrete Blocks for Roofing Applications",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Layachi Guelmine",
+      "n_authors": 3,
+      "countries": [
+        "DZ",
+        "SA"
+      ]
+    },
+    {
+      "id": "W7242605007",
+      "doi": "https://doi.org/10.1007/s41783-026-00224-w",
+      "title": "A Critical Review of PLA, PHA, TPS, PBS, and PCL Bioplastics for Food and Beverage Packaging: A Strategic Roadmap to Sustainability",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Nnamdi Lawrence Obasi",
+      "n_authors": 8,
+      "countries": [
         "NG"
+      ]
+    },
+    {
+      "id": "W7242648822",
+      "doi": "https://doi.org/10.1177/25148486261513001",
+      "title": "Sorting subjects: A social semiotic analysis of children's toys as waste pedagogy and pastoral power",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Crispin Thurlow",
+      "n_authors": 1,
+      "countries": [
+        "CH",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7242421900",
+      "doi": "https://doi.org/10.1007/s12011-026-05386-x",
+      "title": "Carcinogenicity and Economic Cost of Exposure to Metals, Other Than Lead From Consumption of Spices and Other Staple Food Products in Nigeria: A Systematic and Meta-analysis Review",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Judith Njideka Esievo",
+      "n_authors": 11,
+      "countries": [
+        "BZ",
+        "GB",
+        "IT",
+        "JM",
+        "NG",
+        "TR"
+      ]
+    },
+    {
+      "id": "W7242456723",
+      "doi": "https://doi.org/10.64388/ire1725491",
+      "title": "Feedstock-Matched Valorization of Organic and Plastic Solid Waste: An Indicative Techno-Economic Comparison of Four Routes",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Joseph Abutu",
+      "n_authors": 4,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7242536656",
+      "doi": "https://doi.org/10.56201/wjimt.v10.no11.2026.pg104.118",
+      "title": "Circular Economy Strategy for Municipal Solid Waste Management in Yenagoa, Bayelsa State, Nigeria",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "E. C. Osagede",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7204774227",
+      "doi": "https://doi.org/10.1186/s12302-026-01584-5",
+      "title": "Microplastic pollution in Ethiopian irrigated farmlands: FTIR characterization, random forest classification, and farmer perceptions",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Abebe Getachew",
+      "n_authors": 4,
+      "countries": [
+        "ET"
+      ]
+    },
+    {
+      "id": "W7241943774",
+      "doi": "https://doi.org/10.1007/978-3-032-43396-1_22",
+      "title": "Effect of Talc and CaCO3 Fillers on the Mechanical and Moisture Performance of Virgin and Recycled Polypropylene Wood–Plastic Composites",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Charaf Lazrak",
+      "n_authors": 4,
+      "countries": [
+        "GB",
+        "MA",
+        "SK",
+        "UA"
+      ]
+    },
+    {
+      "id": "W7242137943",
+      "doi": "https://doi.org/10.56201/ijemt.v10.no10.2024.pg17.28",
+      "title": "Development and Optimization of Polypropylene-Chitosan Composites with Conductive Fillers for Improved Biodegradability",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Stephen Adebayo",
+      "n_authors": 1,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7242233149",
+      "doi": "https://doi.org/10.51244/ijrsi.2026.1311000103",
+      "title": "Comparative Assessment of Household Solid Waste Management Practices and Their Environmental Implications in Abakaliki and Onueke, Ebonyi State, Nigeria.",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Friday Chizoba Aya",
+      "n_authors": 4,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7242264299",
+      "doi": "https://doi.org/10.33003/fjs-2026-1024-6655",
+      "title": "Optimizing Moisture Uptake in Pineapple Peel and Chitosan-Reinforced Cassava Starch Bioplastic Films Using Response Surface Methodology",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Ufedo Ruby Awodi",
+      "n_authors": 4,
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "id": "W7242304839",
+      "doi": "https://doi.org/10.3390/molecules31234426",
+      "title": "Phytochemical Modulators of Mitochondrial Bioenergetics: Mechanistic Insights into Plant-Derived Compounds as Countermeasures Against Environmental Toxicant-Induced Organelle Dysfunction",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Surasak Limsuwan",
+      "n_authors": 5,
+      "countries": [
+        "NG",
+        "TH"
+      ]
+    },
+    {
+      "id": "W4413850446",
+      "doi": "https://doi.org/10.1016/j.rechem.2026.104125",
+      "title": "Identification and analysis of plastic packaging used for food products in Benin: Integrated approaches using visual observation, NIR spectroscopy, and pyrolysis-GC/MS",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Maurille Elegbede",
+      "n_authors": 8,
+      "countries": [
+        "BJ",
+        "FR"
+      ]
+    },
+    {
+      "id": "W7225324059",
+      "doi": "https://doi.org/10.13189/eer.2026.140603",
+      "title": "Pollutants in Surface Water: Toxicological Consequences, Challenges, and Measures towards Conserving Water Quality",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "H. Elmsellem",
+      "n_authors": 4,
+      "countries": [
+        "MA"
+      ]
+    },
+    {
+      "id": "W7241957501",
+      "doi": "https://doi.org/10.1016/j.clwas.2026.100604",
+      "title": "Designing Adaptive Value Chains for Bioplastics Production in Africa",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Noluthando V. Gamede",
+      "n_authors": 4,
+      "countries": [
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7241957690",
+      "doi": "https://doi.org/10.1371/journal.pwat.0000627",
+      "title": "Microplastic contamination in commercial drinking water and packaged foods in Sub-Saharan Africa: A systematic review of human exposure risks",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Lydia Otoo Amponsah",
+      "n_authors": 2,
+      "countries": [
+        "GH"
+      ]
+    },
+    {
+      "id": "W7241964184",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136372",
+      "title": "Engineered biochar for circular water treatment: From laboratory performance to field-scale implementation",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Marietjie Schutte‐Smith",
+      "n_authors": 9,
+      "countries": [
+        "IR",
+        "US",
+        "ZA"
       ]
     }
   ],
@@ -969,7 +983,7 @@
     {
       "a": "NG",
       "b": "ZA",
-      "works": 87
+      "works": 89
     },
     {
       "a": "KE",

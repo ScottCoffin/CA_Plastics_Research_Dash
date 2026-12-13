@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "ecuador",
   "name": "Ecuador",
   "iso": "EC",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 350,
+    "works_total": 352,
     "first_year": 2005,
     "last_complete_year": 2025,
-    "works_with_pmid": 97
+    "works_with_pmid": 98
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 99,
+      "count": 101,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 172
+      "count": 174
     },
     {
       "id": "T10661",
@@ -389,7 +389,7 @@
       "name": "Universidad Ecotec",
       "ror": "https://ror.org/04pe1sa24",
       "type": "education",
-      "works": 22
+      "works": 23
     },
     {
       "id": "I4210091861",
@@ -448,25 +448,25 @@
       "works": 11
     },
     {
+      "id": "I189914110",
+      "name": "University of Cuenca",
+      "ror": "https://ror.org/04r23zn56",
+      "type": "education",
+      "works": 10
+    },
+    {
       "id": "I4210102282",
       "name": "Universidad de Las Américas",
       "ror": "https://ror.org/0198j4566",
       "type": "education",
       "works": 10
-    },
-    {
-      "id": "I189914110",
-      "name": "University of Cuenca",
-      "ror": "https://ror.org/04r23zn56",
-      "type": "education",
-      "works": 9
     }
   ],
   "top_researchers": [
     {
       "id": "A5078421218",
       "name": "Rafael Luque",
-      "works": 18
+      "works": 19
     },
     {
       "id": "A5080826465",
@@ -548,7 +548,7 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 51
+      "works": 52
     },
     {
       "iso": "CL",
@@ -558,7 +558,7 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 20
+      "works": 21
     },
     {
       "iso": "MX",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

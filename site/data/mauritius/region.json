@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "mauritius",
   "name": "Mauritius",
   "iso": "MU",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 38,
+    "works_total": 39,
     "first_year": 2008,
     "last_complete_year": 2025,
     "works_with_pmid": 15
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 5,
+      "count": 6,
       "partial": true
     }
   ],
@@ -361,7 +361,7 @@
       "name": "University of Mauritius",
       "ror": "https://ror.org/05cyprz33",
       "type": "education",
-      "works": 33
+      "works": 34
     },
     {
       "id": "I91216915",
@@ -399,13 +399,13 @@
       "works": 6
     },
     {
-      "id": "A5002082162",
-      "name": "Toolseeram Ramjeawon",
-      "works": 5
-    },
-    {
       "id": "A5082275541",
       "name": "Chandani Appadoo",
+      "works": 6
+    },
+    {
+      "id": "A5002082162",
+      "name": "Toolseeram Ramjeawon",
       "works": 5
     },
     {
@@ -575,5 +575,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

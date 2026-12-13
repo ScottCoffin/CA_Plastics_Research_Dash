@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "jamaica",
   "name": "Jamaica",
   "iso": "JM",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 12,
+    "works_total": 13,
     "first_year": 2019,
     "last_complete_year": 2025,
-    "works_with_pmid": 4
+    "works_with_pmid": 5
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 4,
+      "count": 5,
       "partial": true
     }
   ],
@@ -330,6 +330,11 @@
       "count": 1
     },
     {
+      "id": "T10790",
+      "name": "Heavy Metal Exposure and Toxicity",
+      "count": 1
+    },
+    {
       "id": "T11390",
       "name": "Seaweed-derived Bioactive Compounds",
       "count": 1
@@ -346,7 +351,7 @@
       "name": "University of the West Indies",
       "ror": "https://ror.org/03fkc8c64",
       "type": "education",
-      "works": 11
+      "works": 12
     },
     {
       "id": "I137799390",
@@ -364,6 +369,11 @@
     }
   ],
   "top_researchers": [
+    {
+      "id": "A5028110117",
+      "name": "Chukwuemeka R. Nwokocha",
+      "works": 2
+    },
     {
       "id": "A5051783882",
       "name": "Mona Webber",
@@ -392,11 +402,6 @@
     {
       "id": "A5023856022",
       "name": "Darren Fletcher",
-      "works": 1
-    },
-    {
-      "id": "A5028110117",
-      "name": "Chukwuemeka R. Nwokocha",
       "works": 1
     },
     {
@@ -447,8 +452,23 @@
       "works": 2
     },
     {
+      "iso": "BZ",
+      "name": "Belize",
+      "works": 2
+    },
+    {
       "iso": "ID",
       "name": "Indonesia",
+      "works": 2
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 2
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
       "works": 2
     },
     {
@@ -467,11 +487,6 @@
       "works": 1
     },
     {
-      "iso": "BZ",
-      "name": "Belize",
-      "works": 1
-    },
-    {
       "iso": "CO",
       "name": "Colombia",
       "works": 1
@@ -479,16 +494,6 @@
     {
       "iso": "FR",
       "name": "France",
-      "works": 1
-    },
-    {
-      "iso": "GP",
-      "name": "Guadeloupe",
-      "works": 1
-    },
-    {
-      "iso": "IN",
-      "name": "India",
       "works": 1
     }
   ],
@@ -546,5 +551,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

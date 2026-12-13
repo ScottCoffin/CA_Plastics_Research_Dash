@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "austria",
   "name": "Austria",
   "iso": "AT",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1029,
+    "works_total": 1036,
     "first_year": 1977,
     "last_complete_year": 2025,
-    "works_with_pmid": 385
+    "works_with_pmid": 386
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 196,
+      "count": 203,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 491
+      "count": 494
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 77
+      "count": 78
     },
     {
       "id": "T10389",
@@ -361,35 +361,35 @@
       "name": "University of Vienna",
       "ror": "https://ror.org/03prydq77",
       "type": "education",
-      "works": 242
+      "works": 243
     },
     {
       "id": "I145847075",
       "name": "TU Wien",
       "ror": "https://ror.org/04d836q62",
       "type": "education",
-      "works": 147
+      "works": 149
     },
     {
       "id": "I92869138",
       "name": "BOKU University",
       "ror": "https://ror.org/057ff4y42",
       "type": "education",
-      "works": 128
+      "works": 130
     },
     {
       "id": "I182712176",
       "name": "Montanuniversität Leoben",
       "ror": "https://ror.org/02fhfw393",
       "type": "education",
-      "works": 89
+      "works": 90
     },
     {
       "id": "I1281029379",
       "name": "International Atomic Energy Agency",
       "ror": "https://ror.org/02zt1gg83",
       "type": "nonprofit",
-      "works": 73
+      "works": 74
     },
     {
       "id": "I121883995",
@@ -403,7 +403,7 @@
       "name": "University of Graz",
       "ror": "https://ror.org/01faaaf77",
       "type": "education",
-      "works": 61
+      "works": 62
     },
     {
       "id": "I76134821",
@@ -424,7 +424,7 @@
       "name": "Graz University of Technology",
       "ror": "https://ror.org/00d7xrm67",
       "type": "education",
-      "works": 34
+      "works": 35
     },
     {
       "id": "I150540706",
@@ -469,13 +469,13 @@
       "works": 42
     },
     {
-      "id": "A5031569482",
-      "name": "Thorsten Hüffer",
-      "works": 34
-    },
-    {
       "id": "A5079133372",
       "name": "Marc Métian",
+      "works": 35
+    },
+    {
+      "id": "A5031569482",
+      "name": "Thorsten Hüffer",
       "works": 34
     },
     {
@@ -496,12 +496,12 @@
     {
       "id": "A5102825632",
       "name": "Martin Koller",
-      "works": 25
+      "works": 26
     },
     {
       "id": "A5008436036",
       "name": "Vasiliki‐Maria Archodoulaki",
-      "works": 22
+      "works": 23
     },
     {
       "id": "A5045794499",
@@ -543,22 +543,22 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 162
+      "works": 166
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 104
+      "works": 106
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 77
+      "works": 78
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 71
+      "works": 72
     },
     {
       "iso": "NL",
@@ -568,17 +568,17 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 62
+      "works": 63
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 56
+      "works": 57
     },
     {
       "iso": "NO",
       "name": "Norway",
-      "works": 52
+      "works": 53
     },
     {
       "iso": "SE",
@@ -586,8 +586,8 @@
       "works": 50
     },
     {
-      "iso": "CZ",
-      "name": "Czechia",
+      "iso": "FR",
+      "name": "France",
       "works": 48
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 8
+  }
 }

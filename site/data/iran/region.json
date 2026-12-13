@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "iran",
   "name": "Iran",
   "iso": "IR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1452,
+    "works_total": 1464,
     "first_year": 1999,
     "last_complete_year": 2025,
-    "works_with_pmid": 608
+    "works_with_pmid": 609
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 301,
+      "count": 313,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 857
+      "count": 864
     },
     {
       "id": "T10488",
@@ -337,7 +337,7 @@
     {
       "id": "T10016",
       "name": "Adsorption and biosorption for pollutant removal",
-      "count": 16
+      "count": 17
     },
     {
       "id": "T10264",
@@ -361,7 +361,7 @@
       "name": "University of Tehran",
       "ror": "https://ror.org/05vf56z40",
       "type": "education",
-      "works": 181
+      "works": 182
     },
     {
       "id": "I166459259",
@@ -375,7 +375,7 @@
       "name": "Bushehr University of Medical Sciences",
       "ror": "https://ror.org/02y18ts25",
       "type": "education",
-      "works": 80
+      "works": 81
     },
     {
       "id": "I70640408",
@@ -486,7 +486,7 @@
     {
       "id": "A5056425151",
       "name": "Ziaeddin Bonyadi",
-      "works": 26
+      "works": 27
     },
     {
       "id": "A5008000810",
@@ -553,12 +553,12 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 96
+      "works": 97
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 82
+      "works": 83
     },
     {
       "iso": "IN",
@@ -568,7 +568,7 @@
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 62
+      "works": 63
     },
     {
       "iso": "AU",
@@ -583,7 +583,7 @@
     {
       "iso": "PE",
       "name": "Peru",
-      "works": 41
+      "works": 42
     },
     {
       "iso": "PL",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 11
+  }
 }

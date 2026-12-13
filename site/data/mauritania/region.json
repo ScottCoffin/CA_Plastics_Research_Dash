@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "mauritania",
   "name": "Mauritania",
   "iso": "MR",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 4,
+    "works_total": 5,
     "first_year": 2022,
     "last_complete_year": 2025,
     "works_with_pmid": 1
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 2,
+      "count": 3,
       "partial": true
     }
   ],
@@ -312,6 +312,11 @@
     {
       "id": "T10197",
       "name": "Membrane Separation Technologies",
+      "count": 1
+    },
+    {
+      "id": "T10341",
+      "name": "Coral and Marine Ecosystems Studies",
       "count": 1
     }
   ],
@@ -328,7 +333,7 @@
       "name": "Institut Mauritanien de Recherches Océanographiques et des Pêches",
       "ror": "https://ror.org/04xghb049",
       "type": "facility",
-      "works": 2
+      "works": 3
     }
   ],
   "top_researchers": [
@@ -375,6 +380,16 @@
   ],
   "partner_countries": [
     {
+      "iso": "FR",
+      "name": "France",
+      "works": 2
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 2
+    },
+    {
       "iso": "TN",
       "name": "Tunisia",
       "works": 2
@@ -387,11 +402,6 @@
     {
       "iso": "DZ",
       "name": "Algeria",
-      "works": 1
-    },
-    {
-      "iso": "FR",
-      "name": "France",
       "works": 1
     },
     {
@@ -412,11 +422,6 @@
     {
       "iso": "MA",
       "name": "Morocco",
-      "works": 1
-    },
-    {
-      "iso": "NO",
-      "name": "Norway",
       "works": 1
     },
     {

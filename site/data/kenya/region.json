@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "kenya",
   "name": "Kenya",
   "iso": "KE",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 266,
+    "works_total": 268,
     "first_year": 1990,
     "last_complete_year": 2025,
-    "works_with_pmid": 71
+    "works_with_pmid": 72
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 46,
+      "count": 48,
       "partial": true
     }
   ],
@@ -322,7 +322,7 @@
     {
       "id": "T10419",
       "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 6
+      "count": 7
     },
     {
       "id": "T10661",
@@ -368,14 +368,14 @@
       "name": "University of Nairobi",
       "ror": "https://ror.org/02y9nww90",
       "type": "education",
-      "works": 30
+      "works": 31
     },
     {
       "id": "I26805570",
       "name": "Jomo Kenyatta University of Agriculture and Technology",
       "ror": "https://ror.org/015h5sy57",
       "type": "education",
-      "works": 27
+      "works": 28
     },
     {
       "id": "I4210165525",
@@ -543,7 +543,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 38
+      "works": 39
     },
     {
       "iso": "US",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

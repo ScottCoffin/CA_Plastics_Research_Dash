@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "spain",
   "name": "Spain",
   "iso": "ES",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 4444,
+    "works_total": 4473,
     "first_year": 1986,
     "last_complete_year": 2025,
-    "works_with_pmid": 1990
+    "works_with_pmid": 1997
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 799,
+      "count": 828,
       "partial": true
     }
   ],
@@ -307,22 +307,22 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 2382
+      "count": 2396
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 320
-    },
-    {
-      "id": "T10389",
-      "name": "Polymer crystallization and properties",
-      "count": 122
+      "count": 322
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 121
+      "count": 124
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 123
     },
     {
       "id": "T10488",
@@ -337,6 +337,11 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
+      "count": 40
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
       "count": 39
     },
     {
@@ -348,11 +353,6 @@
       "id": "T10686",
       "name": "Effects and risks of endocrine disrupting chemicals",
       "count": 38
-    },
-    {
-      "id": "T11108",
-      "name": "Municipal Solid Waste Management",
-      "count": 38
     }
   ],
   "top_institutions": [
@@ -361,42 +361,42 @@
       "name": "Consejo Superior de Investigaciones Científicas",
       "ror": "https://ror.org/02gfc7t72",
       "type": "government",
-      "works": 675
+      "works": 680
     },
     {
       "id": "I39147953",
       "name": "Universidad de Cádiz",
       "ror": "https://ror.org/04mxxkb11",
       "type": "education",
-      "works": 262
+      "works": 264
     },
     {
       "id": "I4210091775",
       "name": "Instituto Español de Oceanografía",
       "ror": "https://ror.org/00f3x4340",
       "type": "government",
-      "works": 259
+      "works": 260
     },
     {
       "id": "I123044942",
       "name": "Universitat Autònoma de Barcelona",
       "ror": "https://ror.org/052g8jq94",
       "type": "education",
-      "works": 234
+      "works": 235
     },
     {
       "id": "I169108374",
       "name": "University of the Basque Country",
       "ror": "https://ror.org/000xsnr85",
       "type": "education",
-      "works": 222
+      "works": 225
     },
     {
       "id": "I71999127",
       "name": "Universitat de Barcelona",
       "ror": "https://ror.org/021018s57",
       "type": "education",
-      "works": 210
+      "works": 213
     },
     {
       "id": "I4210143256",
@@ -410,7 +410,7 @@
       "name": "Universitat Politècnica de Catalunya",
       "ror": "https://ror.org/03mb6wj31",
       "type": "education",
-      "works": 180
+      "works": 181
     },
     {
       "id": "I60053951",
@@ -431,14 +431,14 @@
       "name": "Universidad de Sevilla",
       "ror": "https://ror.org/03yxnpp24",
       "type": "education",
-      "works": 151
+      "works": 153
     },
     {
       "id": "I189268942",
       "name": "Universidad de Alcalá",
       "ror": "https://ror.org/04pmn0e78",
       "type": "education",
-      "works": 150
+      "works": 151
     },
     {
       "id": "I6289922",
@@ -459,7 +459,7 @@
       "name": "Universidad Autónoma de Madrid",
       "ror": "https://ror.org/01cby8j38",
       "type": "education",
-      "works": 126
+      "works": 127
     }
   ],
   "top_researchers": [
@@ -476,7 +476,7 @@
     {
       "id": "A5033934354",
       "name": "Roberto Rosal",
-      "works": 62
+      "works": 63
     },
     {
       "id": "A5000064654",
@@ -491,12 +491,12 @@
     {
       "id": "A5020495424",
       "name": "Andrés Cózar",
-      "works": 50
+      "works": 51
     },
     {
       "id": "A5062438200",
       "name": "Miguel González-Pleiter",
-      "works": 50
+      "works": 51
     },
     {
       "id": "A5084236493",
@@ -506,12 +506,12 @@
     {
       "id": "A5060003673",
       "name": "Salud Deudero",
-      "works": 47
+      "works": 48
     },
     {
       "id": "A5024068434",
       "name": "Francisca Fernández‐Piñas",
-      "works": 46
+      "works": 47
     },
     {
       "id": "A5089072746",
@@ -526,69 +526,69 @@
     {
       "id": "A5003110581",
       "name": "Alberto Romero",
-      "works": 43
+      "works": 44
     },
     {
       "id": "A5058027949",
       "name": "Carme Alomar",
-      "works": 42
+      "works": 43
     },
     {
       "id": "A5009936560",
       "name": "Haritz Sardón",
-      "works": 41
+      "works": 42
     }
   ],
   "partner_countries": [
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 500
+      "works": 507
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 300
+      "works": 302
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 299
+      "works": 301
     },
     {
       "iso": "PT",
       "name": "Portugal",
-      "works": 298
+      "works": 299
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 269
+      "works": 272
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 260
+      "works": 261
     },
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 210
+      "works": 212
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 187
+      "works": 188
     },
     {
       "iso": "BE",
       "name": "Belgium",
-      "works": 131
+      "works": 133
     },
     {
       "iso": "BR",
       "name": "Brazil",
-      "works": 127
+      "works": 129
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 27
+  }
 }

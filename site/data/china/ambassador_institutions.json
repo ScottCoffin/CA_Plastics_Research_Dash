@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:22:01Z",
+  "generated_at": "2026-12-13T00:45:35Z",
   "region": "china",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I19820366",
       "name": "Chinese Academy of Sciences",
       "type": "government",
-      "works": 2970,
+      "works": 3000,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/034t30j35",
@@ -33,7 +33,7 @@
       "id": "I4210165038",
       "name": "University of Chinese Academy of Sciences",
       "type": "education",
-      "works": 1240,
+      "works": 1255,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05qbk4x57",
@@ -47,7 +47,7 @@
       "id": "I76130692",
       "name": "Zhejiang University",
       "type": "education",
-      "works": 773,
+      "works": 782,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00a2xv884",
@@ -59,7 +59,7 @@
       "id": "I4210151987",
       "name": "Ministry of Agriculture and Rural Affairs",
       "type": "government",
-      "works": 608,
+      "works": 612,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ckt8b96",
@@ -73,7 +73,7 @@
       "id": "I99065089",
       "name": "Tsinghua University",
       "type": "education",
-      "works": 580,
+      "works": 584,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03cve4549",
@@ -85,7 +85,7 @@
       "id": "I66867065",
       "name": "East China Normal University",
       "type": "education",
-      "works": 567,
+      "works": 570,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02n96ep67",
@@ -97,7 +97,7 @@
       "id": "I89652312",
       "name": "Northwest A&F University",
       "type": "education",
-      "works": 564,
+      "works": 569,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0051rme32",
@@ -111,7 +111,7 @@
       "id": "I205237279",
       "name": "Nankai University",
       "type": "education",
-      "works": 554,
+      "works": 559,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01y1kjr75",
@@ -123,7 +123,7 @@
       "id": "I881766915",
       "name": "Nanjing University",
       "type": "education",
-      "works": 538,
+      "works": 542,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01rxvg760",
@@ -135,7 +135,7 @@
       "id": "I116953780",
       "name": "Tongji University",
       "type": "education",
-      "works": 495,
+      "works": 497,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03rc6as71",
@@ -147,7 +147,7 @@
       "id": "I59028903",
       "name": "Ocean University of China",
       "type": "education",
-      "works": 457,
+      "works": 459,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04rdtx186",
@@ -156,22 +156,10 @@
       "source": "openalex"
     },
     {
-      "id": "I162868743",
-      "name": "Tianjin University",
-      "type": "education",
-      "works": 446,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/012tb2g32",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I24185976",
       "name": "Sichuan University",
       "type": "education",
-      "works": 445,
+      "works": 451,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/011ashp19",
@@ -180,10 +168,22 @@
       "source": "openalex"
     },
     {
+      "id": "I162868743",
+      "name": "Tianjin University",
+      "type": "education",
+      "works": 448,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012tb2g32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I101479585",
       "name": "South China Agricultural University",
       "type": "education",
-      "works": 431,
+      "works": 433,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05v9jqt67",
@@ -192,10 +192,24 @@
       "source": "openalex"
     },
     {
+      "id": "I183067930",
+      "name": "Shanghai Jiao Tong University",
+      "type": "education",
+      "works": 427,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0220qvk04",
+      "acronyms": [
+        "SJTU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210090489",
       "name": "State Key Laboratory of Pollution Control and Resource Reuse",
       "type": "facility",
-      "works": 421,
+      "works": 423,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00073tb80",
@@ -207,7 +221,7 @@
       "id": "I154099455",
       "name": "Shandong University",
       "type": "education",
-      "works": 420,
+      "works": 422,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0207yh398",
@@ -216,24 +230,10 @@
       "source": "openalex"
     },
     {
-      "id": "I183067930",
-      "name": "Shanghai Jiao Tong University",
-      "type": "education",
-      "works": 420,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0220qvk04",
-      "acronyms": [
-        "SJTU"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I211433327",
       "name": "Ministry of Natural Resources",
       "type": "government",
-      "works": 418,
+      "works": 421,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02kxqx159",
@@ -247,7 +247,7 @@
       "id": "I163340411",
       "name": "Hohai University",
       "type": "education",
-      "works": 417,
+      "works": 418,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01wd4xt90",
@@ -259,7 +259,7 @@
       "id": "I4210144289",
       "name": "Research Center for Eco-Environmental Sciences",
       "type": "facility",
-      "works": 403,
+      "works": 408,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03rpsvy57",
@@ -271,7 +271,7 @@
       "id": "I204710742",
       "name": "Ministry of Ecology and Environment",
       "type": "government",
-      "works": 365,
+      "works": 371,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gwbew76",
@@ -285,7 +285,7 @@
       "id": "I204983213",
       "name": "Harbin Institute of Technology",
       "type": "education",
-      "works": 362,
+      "works": 368,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01yqg2h08",
@@ -299,10 +299,22 @@
       "id": "I52158045",
       "name": "China Agricultural University",
       "type": "education",
-      "works": 360,
+      "works": 361,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04v3ywz14",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I20231570",
+      "name": "Peking University",
+      "type": "education",
+      "works": 358,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02v51f717",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -322,22 +334,10 @@
       "source": "openalex"
     },
     {
-      "id": "I20231570",
-      "name": "Peking University",
-      "type": "education",
-      "works": 354,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02v51f717",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391768061",
       "name": "State Key Laboratory of Estuarine and Coastal Research",
       "type": "facility",
-      "works": 350,
+      "works": 352,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04d0j0m16",
@@ -349,7 +349,7 @@
       "id": "I90610280",
       "name": "South China University of Technology",
       "type": "education",
-      "works": 344,
+      "works": 348,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0530pts50",
@@ -363,7 +363,7 @@
       "id": "I111599522",
       "name": "Jiangnan University",
       "type": "education",
-      "works": 333,
+      "works": 334,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04mkzax54",
@@ -375,7 +375,7 @@
       "id": "I25254941",
       "name": "Beijing Normal University",
       "type": "education",
-      "works": 330,
+      "works": 332,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/022k4wk35",
@@ -389,7 +389,7 @@
       "id": "I191208505",
       "name": "Xiamen University",
       "type": "education",
-      "works": 328,
+      "works": 331,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00mcjh785",
@@ -398,22 +398,10 @@
       "source": "openalex"
     },
     {
-      "id": "I159948400",
-      "name": "Jinan University",
-      "type": "education",
-      "works": 319,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02xe5ns62",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I20942203",
       "name": "Hainan University",
       "type": "education",
-      "works": 318,
+      "works": 321,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03q648j11",
@@ -422,10 +410,22 @@
       "source": "openalex"
     },
     {
+      "id": "I159948400",
+      "name": "Jinan University",
+      "type": "education",
+      "works": 321,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xe5ns62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210119653",
       "name": "Institute of Urban Environment",
       "type": "facility",
-      "works": 310,
+      "works": 313,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/025gq5q04",
@@ -437,7 +437,7 @@
       "id": "I167027274",
       "name": "Nanjing Forestry University",
       "type": "education",
-      "works": 300,
+      "works": 303,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03m96p165",
@@ -451,7 +451,7 @@
       "id": "I76569877",
       "name": "Southeast University",
       "type": "education",
-      "works": 294,
+      "works": 298,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04ct4d772",
@@ -463,7 +463,7 @@
       "id": "I157773358",
       "name": "Sun Yat-sen University",
       "type": "education",
-      "works": 292,
+      "works": 297,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0064kty71",
@@ -477,7 +477,7 @@
       "id": "I44675526",
       "name": "Shanghai Ocean University",
       "type": "education",
-      "works": 290,
+      "works": 291,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04n40zv07",
@@ -489,7 +489,7 @@
       "id": "I55712492",
       "name": "Zhejiang University of Technology",
       "type": "education",
-      "works": 287,
+      "works": 290,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02djqfd08",
@@ -503,7 +503,7 @@
       "id": "I115592961",
       "name": "Jiangsu University",
       "type": "education",
-      "works": 286,
+      "works": 289,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03jc41j30",
@@ -527,7 +527,7 @@
       "id": "I24943067",
       "name": "Fudan University",
       "type": "education",
-      "works": 278,
+      "works": 281,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/013q1eq08",
@@ -551,7 +551,7 @@
       "id": "I4210138501",
       "name": "Chinese Academy of Agricultural Sciences",
       "type": "government",
-      "works": 266,
+      "works": 270,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0313jb750",
@@ -565,7 +565,7 @@
       "id": "I38877650",
       "name": "Zhengzhou University",
       "type": "education",
-      "works": 242,
+      "works": 248,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04ypx8c21",
@@ -577,7 +577,7 @@
       "id": "I78978612",
       "name": "Yangzhou University",
       "type": "education",
-      "works": 239,
+      "works": 242,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03tqb8s11",
@@ -589,7 +589,7 @@
       "id": "I126520041",
       "name": "University of Science and Technology of China",
       "type": "education",
-      "works": 236,
+      "works": 238,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04c4dkn09",
@@ -601,7 +601,7 @@
       "id": "I27357992",
       "name": "Dalian University of Technology",
       "type": "education",
-      "works": 231,
+      "works": 232,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/023hj5876",
@@ -624,22 +624,10 @@
       "source": "openalex"
     },
     {
-      "id": "I75390827",
-      "name": "Beijing University of Chemical Technology",
-      "type": "education",
-      "works": 224,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00df5yc52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I194450716",
       "name": "Jilin University",
       "type": "education",
-      "works": 224,
+      "works": 227,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00js3aw79",
@@ -650,10 +638,22 @@
       "source": "openalex"
     },
     {
+      "id": "I75390827",
+      "name": "Beijing University of Chemical Technology",
+      "type": "education",
+      "works": 226,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00df5yc52",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I181326427",
       "name": "Donghua University",
       "type": "education",
-      "works": 219,
+      "works": 222,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035psfh38",
@@ -665,7 +665,7 @@
       "id": "I158842170",
       "name": "Chongqing University",
       "type": "education",
-      "works": 218,
+      "works": 221,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/023rhb549",
@@ -677,10 +677,22 @@
       "id": "I139660479",
       "name": "Central South University",
       "type": "education",
-      "works": 215,
+      "works": 218,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00f1zfq44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I180726961",
+      "name": "Shenzhen University",
+      "type": "education",
+      "works": 215,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vy4gh70",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -698,22 +710,10 @@
       "source": "openalex"
     },
     {
-      "id": "I180726961",
-      "name": "Shenzhen University",
-      "type": "education",
-      "works": 213,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01vy4gh70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210113896",
       "name": "Qingdao National Laboratory for Marine Science and Technology",
       "type": "facility",
-      "works": 212,
+      "works": 213,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/026sv7t11",
@@ -725,7 +725,7 @@
       "id": "I76214153",
       "name": "Lanzhou University",
       "type": "education",
-      "works": 210,
+      "works": 212,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01mkqqe32",
@@ -737,7 +737,7 @@
       "id": "I46529539",
       "name": "Chinese Academy of Fishery Sciences",
       "type": "nonprofit",
-      "works": 204,
+      "works": 206,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02bwk9n38",
@@ -763,7 +763,7 @@
       "id": "I143413998",
       "name": "Qingdao University of Science and Technology",
       "type": "education",
-      "works": 201,
+      "works": 204,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/041j8js14",
@@ -777,7 +777,7 @@
       "id": "I200845125",
       "name": "Nanjing University of Information Science and Technology",
       "type": "education",
-      "works": 200,
+      "works": 203,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02y0rxk19",
@@ -791,7 +791,7 @@
       "id": "I134687103",
       "name": "Nanjing Tech University",
       "type": "education",
-      "works": 199,
+      "works": 201,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03sd35x91",
@@ -803,7 +803,7 @@
       "id": "I150807315",
       "name": "Guangxi University",
       "type": "education",
-      "works": 197,
+      "works": 199,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02c9qn167",
@@ -815,7 +815,7 @@
       "id": "I4210165559",
       "name": "Institute of Soil Science",
       "type": "facility",
-      "works": 197,
+      "works": 198,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05nj8ma95",
@@ -829,7 +829,7 @@
       "id": "I108688024",
       "name": "Qingdao University",
       "type": "education",
-      "works": 197,
+      "works": 198,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/021cj6z65",
@@ -841,7 +841,7 @@
       "id": "I119454577",
       "name": "Nanjing Agricultural University",
       "type": "education",
-      "works": 193,
+      "works": 195,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05td3s095",
@@ -852,29 +852,29 @@
       "source": "openalex"
     },
     {
-      "id": "I47720641",
-      "name": "Huazhong University of Science and Technology",
-      "type": "education",
-      "works": 182,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00p991c53",
-      "acronyms": [
-        "HUST"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I87445476",
       "name": "Xi'an Jiaotong University",
       "type": "education",
-      "works": 180,
+      "works": 185,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/017zhmm22",
       "acronyms": [
         "XJTU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I47720641",
+      "name": "Huazhong University of Science and Technology",
+      "type": "education",
+      "works": 184,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00p991c53",
+      "acronyms": [
+        "HUST"
       ],
       "aliases": [],
       "source": "openalex"
@@ -921,7 +921,7 @@
       "id": "I3045169105",
       "name": "Southern University of Science and Technology",
       "type": "education",
-      "works": 170,
+      "works": 171,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/049tv2d57",
@@ -930,22 +930,10 @@
       "source": "openalex"
     },
     {
-      "id": "I79223203",
-      "name": "Guangdong Ocean University",
-      "type": "education",
-      "works": 159,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0462wa640",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I92403157",
       "name": "University of Science and Technology Beijing",
       "type": "education",
-      "works": 159,
+      "works": 162,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02egmk993",
@@ -956,22 +944,10 @@
       "source": "openalex"
     },
     {
-      "id": "I3124059619",
-      "name": "China University of Geosciences",
-      "type": "education",
-      "works": 158,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04gcegc37",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I47689461",
       "name": "Northeast Forestry University",
       "type": "education",
-      "works": 158,
+      "works": 161,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02yxnh564",
@@ -982,10 +958,34 @@
       "source": "openalex"
     },
     {
+      "id": "I3124059619",
+      "name": "China University of Geosciences",
+      "type": "education",
+      "works": 160,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gcegc37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79223203",
+      "name": "Guangdong Ocean University",
+      "type": "education",
+      "works": 160,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0462wa640",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I74485261",
       "name": "Shandong Agricultural University",
       "type": "education",
-      "works": 152,
+      "works": 154,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ke8fw32",
@@ -997,7 +997,7 @@
       "id": "I169572211",
       "name": "Northeast Agricultural University",
       "type": "education",
-      "works": 151,
+      "works": 153,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0515nd386",
@@ -1011,7 +1011,7 @@
       "id": "I113940042",
       "name": "Shanghai University",
       "type": "education",
-      "works": 151,
+      "works": 153,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/006teas31",
@@ -1023,7 +1023,7 @@
       "id": "I178232147",
       "name": "Guizhou University",
       "type": "education",
-      "works": 149,
+      "works": 150,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02wmsc916",
@@ -1035,7 +1035,7 @@
       "id": "I109935558",
       "name": "Ningbo University",
       "type": "education",
-      "works": 146,
+      "works": 150,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03et85d35",
@@ -1047,7 +1047,7 @@
       "id": "I4210130999",
       "name": "South China Institute Of Environmental Sciences",
       "type": "nonprofit",
-      "works": 145,
+      "works": 146,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03x05n260",
@@ -1061,7 +1061,7 @@
       "id": "I4210101301",
       "name": "Northeast Institute of Geography and Agroecology",
       "type": "facility",
-      "works": 143,
+      "works": 145,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01a9z1q73",
@@ -1073,7 +1073,7 @@
       "id": "I3923682",
       "name": "Soochow University",
       "type": "education",
-      "works": 143,
+      "works": 144,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05t8y2r12",
@@ -1097,7 +1097,7 @@
       "id": "I308837",
       "name": "Suzhou University of Science and Technology",
       "type": "education",
-      "works": 137,
+      "works": 138,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04en8wb91",
@@ -1133,10 +1133,22 @@
       "id": "I4391767931",
       "name": "State Key Laboratory of Environmental Chemistry and Ecotoxicology",
       "type": "facility",
-      "works": 131,
+      "works": 133,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/003v6nj12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1284762954",
+      "name": "Zhejiang A & F University",
+      "type": "education",
+      "works": 129,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02vj4rn06",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1157,22 +1169,10 @@
       "source": "openalex"
     },
     {
-      "id": "I1284762954",
-      "name": "Zhejiang A & F University",
-      "type": "education",
-      "works": 126,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02vj4rn06",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405255216",
       "name": "State Key Laboratory of Polymer Materials Engineering",
       "type": "facility",
-      "works": 124,
+      "works": 125,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02rbzhv36",
@@ -1181,10 +1181,22 @@
       "source": "openalex"
     },
     {
+      "id": "I91125648",
+      "name": "Wuhan Institute of Technology",
+      "type": "education",
+      "works": 124,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04jcykh16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I10660446",
       "name": "Kunming University of Science and Technology",
       "type": "education",
-      "works": 121,
+      "works": 122,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00xyeez13",
@@ -1208,7 +1220,7 @@
       "id": "I80947539",
       "name": "Fuzhou University",
       "type": "education",
-      "works": 118,
+      "works": 119,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/011xvna82",
@@ -1217,22 +1229,10 @@
       "source": "openalex"
     },
     {
-      "id": "I91125648",
-      "name": "Wuhan Institute of Technology",
-      "type": "education",
-      "works": 118,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04jcykh16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I204823248",
       "name": "Huazhong Agricultural University",
       "type": "education",
-      "works": 117,
+      "works": 119,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/023b72294",
@@ -1244,10 +1244,22 @@
       "id": "I4210166709",
       "name": "Nanjing Institute of Environmental Sciences",
       "type": "facility",
-      "works": 117,
+      "works": 118,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ycd7562",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165264",
+      "name": "Guangxi Academy of Sciences",
+      "type": "government",
+      "works": 115,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054x1kd82",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1265,13 +1277,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210165264",
-      "name": "Guangxi Academy of Sciences",
+      "id": "I4210103524",
+      "name": "Guangdong Academy of Sciences",
       "type": "government",
       "works": 114,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/054x1kd82",
+      "ror": "https://ror.org/01g9hkj35",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1289,22 +1301,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4210103524",
-      "name": "Guangdong Academy of Sciences",
-      "type": "government",
-      "works": 112,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01g9hkj35",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I96908189",
       "name": "Xinjiang University",
       "type": "education",
-      "works": 110,
+      "works": 113,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059gw8r13",
@@ -1313,10 +1313,22 @@
       "source": "openalex"
     },
     {
+      "id": "I4391767883",
+      "name": "State Key Laboratory of Marine Environmental Science",
+      "type": "facility",
+      "works": 111,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04em2sh18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I31683504",
       "name": "Beijing Forestry University",
       "type": "education",
-      "works": 109,
+      "works": 110,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04xv2pc41",
@@ -1328,22 +1340,10 @@
       "id": "I4210103685",
       "name": "South China Sea Institute Of Oceanology",
       "type": "facility",
-      "works": 109,
+      "works": 110,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0192yj155",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391767883",
-      "name": "State Key Laboratory of Marine Environmental Science",
-      "type": "facility",
-      "works": 109,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04em2sh18",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1361,22 +1361,10 @@
       "source": "openalex"
     },
     {
-      "id": "I38706770",
-      "name": "Guilin University of Technology",
-      "type": "education",
-      "works": 103,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03z391397",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I9224756",
       "name": "Northeastern University",
       "type": "education",
-      "works": 103,
+      "works": 105,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03awzbc87",
@@ -1385,10 +1373,22 @@
       "source": "openalex"
     },
     {
+      "id": "I38706770",
+      "name": "Guilin University of Technology",
+      "type": "education",
+      "works": 104,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03z391397",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I43337087",
       "name": "Hebei University",
       "type": "education",
-      "works": 102,
+      "works": 104,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01p884a79",
@@ -1421,6 +1421,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4405263052",
+      "name": "Tsinghua Shenzhen International Graduate School",
+      "type": "education",
+      "works": 100,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vceef04",
+      "acronyms": [
+        "SIGS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1328775524",
       "name": "Zhejiang Sci-Tech University",
       "type": "education",
@@ -1433,16 +1447,28 @@
       "source": "openalex"
     },
     {
-      "id": "I4405263052",
-      "name": "Tsinghua Shenzhen International Graduate School",
-      "type": "education",
-      "works": 99,
+      "id": "I4210116048",
+      "name": "Beijing National Laboratory for Molecular Sciences",
+      "type": "facility",
+      "works": 98,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01vceef04",
+      "ror": "https://ror.org/02601yx74",
       "acronyms": [
-        "SIGS"
+        "BNLMS"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I179026463",
+      "name": "Beijing Technology and Business University",
+      "type": "education",
+      "works": 97,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013e0zm98",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1459,16 +1485,14 @@
       "source": "openalex"
     },
     {
-      "id": "I4210116048",
-      "name": "Beijing National Laboratory for Molecular Sciences",
-      "type": "facility",
-      "works": 96,
+      "id": "I187400657",
+      "name": "South China Normal University",
+      "type": "education",
+      "works": 97,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02601yx74",
-      "acronyms": [
-        "BNLMS"
-      ],
+      "ror": "https://ror.org/01kq0pv72",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1480,18 +1504,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01kj4z117",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I179026463",
-      "name": "Beijing Technology and Business University",
-      "type": "education",
-      "works": 95,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013e0zm98",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1509,13 +1521,37 @@
       "source": "openalex"
     },
     {
-      "id": "I187400657",
-      "name": "South China Normal University",
+      "id": "I37987034",
+      "name": "Guangzhou University",
       "type": "education",
-      "works": 95,
+      "works": 94,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01kq0pv72",
+      "ror": "https://ror.org/05ar8rn06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I88830068",
+      "name": "Shaanxi Normal University",
+      "type": "education",
+      "works": 94,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0170z8493",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I132369690",
+      "name": "Tianjin University of Science and Technology",
+      "type": "education",
+      "works": 94,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/018rbtf37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1533,34 +1569,10 @@
       "source": "openalex"
     },
     {
-      "id": "I88830068",
-      "name": "Shaanxi Normal University",
-      "type": "education",
-      "works": 93,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0170z8493",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I132369690",
-      "name": "Tianjin University of Science and Technology",
-      "type": "education",
-      "works": 93,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/018rbtf37",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I168879160",
       "name": "Zhejiang University of Science and Technology",
       "type": "education",
-      "works": 93,
+      "works": 94,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05mx0wr29",
@@ -1583,6 +1595,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4391768075",
+      "name": "State Key Laboratory of Materials-Oriented Chemical Engineering",
+      "type": "facility",
+      "works": 92,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00s0wpd42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I196699116",
       "name": "Wuhan University of Technology",
       "type": "education",
@@ -1595,25 +1619,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210114556",
-      "name": "First Institute of Oceanography",
-      "type": "facility",
-      "works": 90,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01y34t753",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I37987034",
-      "name": "Guangzhou University",
+      "id": "I61057504",
+      "name": "Fujian Agriculture and Forestry University",
       "type": "education",
-      "works": 90,
+      "works": 91,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05ar8rn06",
+      "ror": "https://ror.org/04kx2sy84",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1622,7 +1634,7 @@
       "id": "I75955062",
       "name": "Henan Normal University",
       "type": "education",
-      "works": 90,
+      "works": 91,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00s13br28",
@@ -1631,13 +1643,25 @@
       "source": "openalex"
     },
     {
-      "id": "I4391768075",
-      "name": "State Key Laboratory of Materials-Oriented Chemical Engineering",
+      "id": "I63371133",
+      "name": "Chongqing Jiaotong University",
+      "type": "education",
+      "works": 90,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01t001k65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114556",
+      "name": "First Institute of Oceanography",
       "type": "facility",
       "works": 90,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00s0wpd42",
+      "ror": "https://ror.org/01y34t753",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1657,34 +1681,10 @@
       "source": "openalex"
     },
     {
-      "id": "I63371133",
-      "name": "Chongqing Jiaotong University",
-      "type": "education",
-      "works": 89,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01t001k65",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I61057504",
-      "name": "Fujian Agriculture and Forestry University",
-      "type": "education",
-      "works": 89,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04kx2sy84",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I51622183",
       "name": "Shaanxi University of Science and Technology",
       "type": "education",
-      "works": 88,
+      "works": 89,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/034t3zs45",
@@ -1693,22 +1693,10 @@
       "source": "openalex"
     },
     {
-      "id": "I28006308",
-      "name": "Shandong Normal University",
-      "type": "education",
-      "works": 87,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01wy3h363",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I183519381",
       "name": "Capital Medical University",
       "type": "education",
-      "works": 85,
+      "works": 88,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/013xs5b60",
@@ -1717,13 +1705,37 @@
       "source": "openalex"
     },
     {
+      "id": "I28006308",
+      "name": "Shandong Normal University",
+      "type": "education",
+      "works": 88,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01wy3h363",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I37574244",
       "name": "Sichuan Agricultural University",
+      "type": "education",
+      "works": 87,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0388c3403",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16365422",
+      "name": "Hefei University of Technology",
       "type": "education",
       "works": 85,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0388c3403",
+      "ror": "https://ror.org/02czkny70",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1741,22 +1753,10 @@
       "source": "openalex"
     },
     {
-      "id": "I16365422",
-      "name": "Hefei University of Technology",
-      "type": "education",
-      "works": 84,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02czkny70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391767712",
       "name": "State Key Laboratory of Soil and Sustainable Agriculture",
       "type": "facility",
-      "works": 82,
+      "works": 83,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00jhf9987",
@@ -1777,6 +1777,30 @@
       "source": "openalex"
     },
     {
+      "id": "I119273862",
+      "name": "Central South University of Forestry and Technology",
+      "type": "education",
+      "works": 81,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02czw2k81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I173899330",
+      "name": "Henan University",
+      "type": "education",
+      "works": 81,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003xyzq10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I83519826",
       "name": "Nanjing Medical University",
       "type": "education",
@@ -1784,6 +1808,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059gcgy73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I153473198",
+      "name": "North China Electric Power University",
+      "type": "education",
+      "works": 81,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04qr5t414",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1801,13 +1837,13 @@
       "source": "openalex"
     },
     {
-      "id": "I173899330",
-      "name": "Henan University",
-      "type": "education",
+      "id": "I3018690959",
+      "name": "Guangzhou Institute of Geochemistry",
+      "type": "facility",
       "works": 80,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/003xyzq10",
+      "ror": "https://ror.org/0356cst02",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1820,18 +1856,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/048nm8g63",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I153473198",
-      "name": "North China Electric Power University",
-      "type": "education",
-      "works": 80,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04qr5t414",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1873,13 +1897,13 @@
       "source": "openalex"
     },
     {
-      "id": "I119273862",
-      "name": "Central South University of Forestry and Technology",
-      "type": "education",
-      "works": 79,
+      "id": "I4391767770",
+      "name": "State Key Laboratory of Urban Water Resources and Water Environment",
+      "type": "facility",
+      "works": 80,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02czw2k81",
+      "ror": "https://ror.org/05s6mpv98",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1909,18 +1933,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4391767770",
-      "name": "State Key Laboratory of Urban Water Resources and Water Environment",
-      "type": "facility",
-      "works": 79,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05s6mpv98",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I34949971",
       "name": "University of Jinan",
       "type": "education",
@@ -1945,22 +1957,10 @@
       "source": "openalex"
     },
     {
-      "id": "I3018690959",
-      "name": "Guangzhou Institute of Geochemistry",
-      "type": "facility",
-      "works": 78,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0356cst02",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I92178344",
       "name": "Anhui University of Technology",
       "type": "education",
-      "works": 77,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02qdtrq21",
@@ -1972,7 +1972,7 @@
       "id": "I56934997",
       "name": "Changsha University of Science and Technology",
       "type": "education",
-      "works": 76,
+      "works": 77,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03yph8055",
@@ -1984,7 +1984,7 @@
       "id": "I4210128615",
       "name": "Chinese Academy of Forestry",
       "type": "government",
-      "works": 76,
+      "works": 77,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0360dkv71",
@@ -2007,6 +2007,18 @@
       "source": "openalex"
     },
     {
+      "id": "I37802460",
+      "name": "Northwest University",
+      "type": "education",
+      "works": 76,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00z3td547",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210092888",
       "name": "Changchun Institute of Applied Chemistry",
       "type": "facility",
@@ -2019,18 +2031,6 @@
       "source": "openalex"
     },
     {
-      "id": "I37802460",
-      "name": "Northwest University",
-      "type": "education",
-      "works": 75,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00z3td547",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405272298",
       "name": "Shanghai Key Laboratory for Urban Ecological Processes and Eco-Restoration",
       "type": "facility",
@@ -2038,6 +2038,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03yd05g41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105229",
+      "name": "City University of Hong Kong, Shenzhen Research Institute",
+      "type": "education",
+      "works": 73,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xc0ma20",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2067,13 +2079,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210105229",
-      "name": "City University of Hong Kong, Shenzhen Research Institute",
+      "id": "I4210131919",
+      "name": "Xi'an University of Technology",
       "type": "education",
-      "works": 72,
+      "works": 73,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00xc0ma20",
+      "ror": "https://ror.org/038avdt50",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2082,7 +2094,7 @@
       "id": "I75059550",
       "name": "Zhejiang Gongshang University",
       "type": "education",
-      "works": 72,
+      "works": 73,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0569mkk41",
@@ -2098,6 +2110,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/020azk594",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405277275",
+      "name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
+      "type": "facility",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023rw3q48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3133134087",
+      "name": "Lanzhou Jiaotong University",
+      "type": "education",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03144pv92",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2127,13 +2163,37 @@
       "source": "openalex"
     },
     {
-      "id": "I4210131919",
-      "name": "Xi'an University of Technology",
+      "id": "I181877577",
+      "name": "Shanxi University",
       "type": "education",
       "works": 71,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/038avdt50",
+      "ror": "https://ror.org/03y3e3s17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189210763",
+      "name": "Yunnan University",
+      "type": "education",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0040axw97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I91656880",
+      "name": "China Medical University",
+      "type": "education",
+      "works": 70,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032d4f246",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2151,25 +2211,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405277275",
-      "name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
-      "type": "facility",
-      "works": 70,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/023rw3q48",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I181877577",
-      "name": "Shanxi University",
+      "id": "I36399199",
+      "name": "Nanjing University of Science and Technology",
       "type": "education",
       "works": 70,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03y3e3s17",
+      "ror": "https://ror.org/00xp9wg62",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2199,26 +2247,28 @@
       "source": "openalex"
     },
     {
-      "id": "I189210763",
-      "name": "Yunnan University",
+      "id": "I3125743391",
+      "name": "China University of Geosciences (Beijing)",
       "type": "education",
-      "works": 70,
+      "works": 69,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0040axw97",
+      "ror": "https://ror.org/04q6c7p66",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I91656880",
-      "name": "China Medical University",
+      "id": "I25757504",
+      "name": "China University of Mining and Technology",
       "type": "education",
       "works": 69,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/032d4f246",
-      "acronyms": [],
+      "ror": "https://ror.org/01xt2dr21",
+      "acronyms": [
+        "CUMT"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2230,30 +2280,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/013wv8d67",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3133134087",
-      "name": "Lanzhou Jiaotong University",
-      "type": "education",
-      "works": 69,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03144pv92",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I36399199",
-      "name": "Nanjing University of Science and Technology",
-      "type": "education",
-      "works": 69,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00xp9wg62",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2271,14 +2297,28 @@
       "source": "openalex"
     },
     {
-      "id": "I3125743391",
-      "name": "China University of Geosciences (Beijing)",
-      "type": "education",
+      "id": "I4405270648",
+      "name": "Collaborative Innovation Center for Water Treatment Technology and Materials",
+      "type": "facility",
       "works": 68,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04q6c7p66",
+      "ror": "https://ror.org/013jgcw07",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I180585399",
+      "name": "Dalian Institute of Chemical Physics",
+      "type": "facility",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00prkya54",
+      "acronyms": [
+        "DICP"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2290,6 +2330,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01dzed356",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I135836153",
+      "name": "Shenyang Agricultural University",
+      "type": "education",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01n7x9n08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2319,51 +2371,37 @@
       "source": "openalex"
     },
     {
-      "id": "I4405270648",
-      "name": "Collaborative Innovation Center for Water Treatment Technology and Materials",
-      "type": "facility",
-      "works": 67,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013jgcw07",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I180585399",
-      "name": "Dalian Institute of Chemical Physics",
-      "type": "facility",
-      "works": 67,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00prkya54",
-      "acronyms": [
-        "DICP"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I135836153",
-      "name": "Shenyang Agricultural University",
+      "id": "I140221134",
+      "name": "Anhui Agricultural University",
       "type": "education",
       "works": 67,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01n7x9n08",
+      "ror": "https://ror.org/0327f3359",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I140221134",
-      "name": "Anhui Agricultural University",
+      "id": "I163151501",
+      "name": "Hangzhou Normal University",
+      "type": "education",
+      "works": 67,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014v1mr15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I31595395",
+      "name": "Chengdu University of Technology",
       "type": "education",
       "works": 66,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0327f3359",
+      "ror": "https://ror.org/05pejbw21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2377,20 +2415,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/03czfbj71",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I25757504",
-      "name": "China University of Mining and Technology",
-      "type": "education",
-      "works": 65,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xt2dr21",
-      "acronyms": [
-        "CUMT"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2409,6 +2433,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405271766",
+      "name": "State Key Laboratory of Chemical Resource Engineering",
+      "type": "facility",
+      "works": 65,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030ec4b63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391767660",
       "name": "State Key Laboratory of Fine Chemicals",
       "type": "facility",
@@ -2416,30 +2452,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03j33bp92",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I31595395",
-      "name": "Chengdu University of Technology",
-      "type": "education",
-      "works": 64,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05pejbw21",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I163151501",
-      "name": "Hangzhou Normal University",
-      "type": "education",
-      "works": 64,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/014v1mr15",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2457,14 +2469,28 @@
       "source": "openalex"
     },
     {
-      "id": "I4405271766",
-      "name": "State Key Laboratory of Chemical Resource Engineering",
+      "id": "I4210140689",
+      "name": "Technical Institute of Physics and Chemistry",
       "type": "facility",
       "works": 64,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/030ec4b63",
+      "ror": "https://ror.org/04akaak77",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82880672",
+      "name": "Beihang University",
+      "type": "education",
+      "works": 63,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00wk2mp56",
+      "acronyms": [
+        "BUAA"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2483,28 +2509,14 @@
       "source": "openalex"
     },
     {
-      "id": "I4210140689",
-      "name": "Technical Institute of Physics and Chemistry",
-      "type": "facility",
+      "id": "I148099405",
+      "name": "Xi'an University of Architecture and Technology",
+      "type": "education",
       "works": 63,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04akaak77",
+      "ror": "https://ror.org/04v2j2k71",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I82880672",
-      "name": "Beihang University",
-      "type": "education",
-      "works": 62,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00wk2mp56",
-      "acronyms": [
-        "BUAA"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2516,6 +2528,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05gbn2817",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210155088",
+      "name": "Institute of Chemistry",
+      "type": "facility",
+      "works": 62,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048y1rc66",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2547,13 +2571,27 @@
       "source": "openalex"
     },
     {
-      "id": "I148099405",
-      "name": "Xi'an University of Architecture and Technology",
+      "id": "I17145004",
+      "name": "Northwestern Polytechnical University",
       "type": "education",
       "works": 62,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04v2j2k71",
+      "ror": "https://ror.org/01y0j0j86",
+      "acronyms": [
+        "NPU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210163399",
+      "name": "Shandong First Medical University",
+      "type": "education",
+      "works": 62,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05jb9pq57",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2579,32 +2617,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/04eq83d71",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210155088",
-      "name": "Institute of Chemistry",
-      "type": "facility",
-      "works": 61,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/048y1rc66",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I17145004",
-      "name": "Northwestern Polytechnical University",
-      "type": "education",
-      "works": 61,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01y0j0j86",
-      "acronyms": [
-        "NPU"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2657,25 +2669,49 @@
       "source": "openalex"
     },
     {
-      "id": "I4210163399",
-      "name": "Shandong First Medical University",
-      "type": "education",
+      "id": "I4210165339",
+      "name": "Ningbo Institute of Industrial Technology",
+      "type": "facility",
       "works": 60,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05jb9pq57",
+      "ror": "https://ror.org/05nqg3g04",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I4210165339",
-      "name": "Ningbo Institute of Industrial Technology",
-      "type": "facility",
+      "id": "I4210153482",
+      "name": "Changzhou University",
+      "type": "education",
       "works": 59,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05nqg3g04",
+      "ror": "https://ror.org/04ymgwq66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210119942",
+      "name": "Wuhan Textile University",
+      "type": "education",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02jgsf398",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I135237710",
+      "name": "Zhejiang Normal University",
+      "type": "education",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vevwk45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2693,6 +2729,18 @@
       "source": "openalex"
     },
     {
+      "id": "I50760025",
+      "name": "Hangzhou Dianzi University",
+      "type": "education",
+      "works": 58,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0576gt767",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391767671",
       "name": "State Key Laboratory of Clean Energy Utilization",
       "type": "facility",
@@ -2705,42 +2753,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210119942",
-      "name": "Wuhan Textile University",
-      "type": "education",
-      "works": 58,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02jgsf398",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I135237710",
-      "name": "Zhejiang Normal University",
-      "type": "education",
-      "works": 58,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01vevwk45",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210153482",
-      "name": "Changzhou University",
-      "type": "education",
-      "works": 57,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04ymgwq66",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210092032",
       "name": "China Institute of Water Resources and Hydropower Research",
       "type": "facility",
@@ -2748,6 +2760,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00m4czf33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I119045251",
+      "name": "Huaqiao University",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03frdh605",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2777,18 +2801,6 @@
       "source": "openalex"
     },
     {
-      "id": "I119045251",
-      "name": "Huaqiao University",
-      "type": "education",
-      "works": 56,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03frdh605",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210158139",
       "name": "Qingdao Institute of Bioenergy and Bioprocess Technology",
       "type": "facility",
@@ -2813,18 +2825,6 @@
       "source": "openalex"
     },
     {
-      "id": "I50760025",
-      "name": "Hangzhou Dianzi University",
-      "type": "education",
-      "works": 55,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0576gt767",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I53592917",
       "name": "Jiangxi Normal University",
       "type": "education",
@@ -2832,6 +2832,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05nkgk822",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I91935597",
+      "name": "University of South China",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03mqfn238",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2861,6 +2873,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210086659",
+      "name": "Jilin Jianzhu University",
+      "type": "education",
+      "works": 54,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002hbfc50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391768235",
       "name": "State Key Laboratory of Heavy Oil",
       "type": "facility",
@@ -2873,37 +2897,37 @@
       "source": "openalex"
     },
     {
-      "id": "I91935597",
-      "name": "University of South China",
-      "type": "education",
-      "works": 54,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03mqfn238",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210086659",
-      "name": "Jilin Jianzhu University",
-      "type": "education",
-      "works": 52,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/002hbfc50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210106526",
       "name": "Northwest Institute of Eco-Environment and Resources",
       "type": "facility",
-      "works": 52,
+      "works": 53,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01jz1e142",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261380",
+      "name": "Yellow Sea Fisheries Research Institute",
+      "type": "facility",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0578w5a44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80143920",
+      "name": "Shandong University of Science and Technology",
+      "type": "education",
+      "works": 52,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gtjhw98",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2921,13 +2945,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405261380",
-      "name": "Yellow Sea Fisheries Research Institute",
-      "type": "facility",
+      "id": "I13591777",
+      "name": "University of Nottingham Ningbo China",
+      "type": "education",
       "works": 52,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0578w5a44",
+      "ror": "https://ror.org/03y4dt428",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2959,13 +2983,13 @@
       "source": "openalex"
     },
     {
-      "id": "I13591777",
-      "name": "University of Nottingham Ningbo China",
+      "id": "I27781120",
+      "name": "Wenzhou Medical University",
       "type": "education",
       "works": 51,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03y4dt428",
+      "ror": "https://ror.org/00rd5t069",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2995,25 +3019,25 @@
       "source": "openalex"
     },
     {
-      "id": "I80143920",
-      "name": "Shandong University of Science and Technology",
+      "id": "I119203015",
+      "name": "Shandong University of Technology",
       "type": "education",
       "works": 50,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04gtjhw98",
+      "ror": "https://ror.org/02mr3ar13",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I27781120",
-      "name": "Wenzhou Medical University",
+      "id": "I40963666",
+      "name": "Central China Normal University",
       "type": "education",
-      "works": 50,
+      "works": 49,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00rd5t069",
+      "ror": "https://ror.org/03x1jna21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3031,18 +3055,6 @@
       "source": "openalex"
     },
     {
-      "id": "I119203015",
-      "name": "Shandong University of Technology",
-      "type": "education",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02mr3ar13",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405270833",
       "name": "State Key Laboratory of Marine Resource Utilization in South China Sea",
       "type": "facility",
@@ -3055,13 +3067,25 @@
       "source": "openalex"
     },
     {
-      "id": "I40963666",
-      "name": "Central China Normal University",
+      "id": "I200296433",
+      "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
       "type": "education",
       "works": 48,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03x1jna21",
+      "ror": "https://ror.org/02drdmm93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123021",
+      "name": "Chongqing Institute of Green and Intelligent Technology",
+      "type": "facility",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/031npqv35",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3079,6 +3103,30 @@
       "source": "openalex"
     },
     {
+      "id": "I192209268",
+      "name": "Shaoxing University",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0435tej63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4610292",
+      "name": "Xiangtan University",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xsfaz62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I102345215",
       "name": "Xihua University",
       "type": "education",
@@ -3091,25 +3139,37 @@
       "source": "openalex"
     },
     {
-      "id": "I200296433",
-      "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+      "id": "I154893126",
+      "name": "Guizhou Normal University",
       "type": "education",
       "works": 47,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02drdmm93",
+      "ror": "https://ror.org/02x1pa065",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I192209268",
-      "name": "Shaoxing University",
+      "id": "I21642278",
+      "name": "Ningxia University",
       "type": "education",
       "works": 47,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0435tej63",
+      "ror": "https://ror.org/04j7b2v61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I44445938",
+      "name": "Shandong Jianzhu University",
+      "type": "education",
+      "works": 47,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gbfax37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3151,14 +3211,16 @@
       "source": "openalex"
     },
     {
-      "id": "I4210123021",
-      "name": "Chongqing Institute of Green and Intelligent Technology",
-      "type": "facility",
-      "works": 46,
+      "id": "I114539943",
+      "name": "Zhejiang Chinese Medical University",
+      "type": "education",
+      "works": 47,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/031npqv35",
-      "acronyms": [],
+      "ror": "https://ror.org/04epb4p87",
+      "acronyms": [
+        "ZCMU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -3170,18 +3232,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00c7x4a95",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I154893126",
-      "name": "Guizhou Normal University",
-      "type": "education",
-      "works": 46,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02x1pa065",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3199,18 +3249,6 @@
       "source": "openalex"
     },
     {
-      "id": "I44445938",
-      "name": "Shandong Jianzhu University",
-      "type": "education",
-      "works": 46,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01gbfax37",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391768186",
       "name": "State Key Laboratory of Organic Geochemistry",
       "type": "facility",
@@ -3223,28 +3261,52 @@
       "source": "openalex"
     },
     {
-      "id": "I4610292",
-      "name": "Xiangtan University",
+      "id": "I9086337",
+      "name": "Taiyuan University of Technology",
       "type": "education",
       "works": 46,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00xsfaz62",
+      "ror": "https://ror.org/03kv08d37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I114539943",
-      "name": "Zhejiang Chinese Medical University",
+      "id": "I11849452",
+      "name": "Tianjin Agricultural University",
       "type": "education",
       "works": 46,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04epb4p87",
+      "ror": "https://ror.org/0010b6s72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I148128674",
+      "name": "University of Shanghai for Science and Technology",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ay9v204",
       "acronyms": [
-        "ZCMU"
+        "USST"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I195019228",
+      "name": "Yunnan Agricultural University",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04dpa3g90",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -3256,6 +3318,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02yj0p855",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4399598474",
+      "name": "China University of Mining and Technology - Beijing",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003ncxf91",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3297,13 +3371,13 @@
       "source": "openalex"
     },
     {
-      "id": "I21642278",
-      "name": "Ningxia University",
+      "id": "I44468530",
+      "name": "Qingdao University of Technology",
       "type": "education",
       "works": 45,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04j7b2v61",
+      "ror": "https://ror.org/01qzc0f54",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3321,6 +3395,30 @@
       "source": "openalex"
     },
     {
+      "id": "I141962983",
+      "name": "Shanghai University of Engineering Science",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0557b9y08",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I42852656",
+      "name": "Shenyang University",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ddfwm68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I25399270",
       "name": "Southwest Forestry University",
       "type": "education",
@@ -3328,56 +3426,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03dfa9f06",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I11849452",
-      "name": "Tianjin Agricultural University",
-      "type": "education",
-      "works": 45,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0010b6s72",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I148128674",
-      "name": "University of Shanghai for Science and Technology",
-      "type": "education",
-      "works": 45,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00ay9v204",
-      "acronyms": [
-        "USST"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I195019228",
-      "name": "Yunnan Agricultural University",
-      "type": "education",
-      "works": 45,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04dpa3g90",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4399598474",
-      "name": "China University of Mining and Technology - Beijing",
-      "type": "education",
-      "works": 44,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/003ncxf91",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3407,30 +3455,6 @@
       "source": "openalex"
     },
     {
-      "id": "I141962983",
-      "name": "Shanghai University of Engineering Science",
-      "type": "education",
-      "works": 44,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0557b9y08",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I42852656",
-      "name": "Shenyang University",
-      "type": "education",
-      "works": 44,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04ddfwm68",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391768076",
       "name": "State Key Laboratory for Modification of Chemical Fibers and Polymer Materials",
       "type": "facility",
@@ -3455,13 +3479,25 @@
       "source": "openalex"
     },
     {
-      "id": "I9086337",
-      "name": "Taiyuan University of Technology",
-      "type": "education",
-      "works": 44,
+      "id": "I4210124140",
+      "name": "CAS Key Laboratory of Urban Pollutant Conversion",
+      "type": "facility",
+      "works": 43,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03kv08d37",
+      "ror": "https://ror.org/02w5xy446",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210166499",
+      "name": "Henan Polytechnic University",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vr1c885",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3491,18 +3527,6 @@
       "source": "openalex"
     },
     {
-      "id": "I44468530",
-      "name": "Qingdao University of Technology",
-      "type": "education",
-      "works": 43,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01qzc0f54",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I161350542",
       "name": "China Three Gorges University",
       "type": "education",
@@ -3510,18 +3534,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0419nfc77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210166499",
-      "name": "Henan Polytechnic University",
-      "type": "education",
-      "works": 42,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05vr1c885",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3539,6 +3551,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4210103115",
+      "name": "Xinjiang Institute of Ecology and Geography",
+      "type": "facility",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01a8ev928",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94357780",
+      "name": "Zhongkai University of Agriculture and Engineering",
+      "type": "education",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000b7ms85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I184681353",
       "name": "Anhui University of Science and Technology",
       "type": "education",
@@ -3551,13 +3587,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210124140",
-      "name": "CAS Key Laboratory of Urban Pollutant Conversion",
-      "type": "facility",
+      "id": "I22716506",
+      "name": "Lanzhou University of Technology",
+      "type": "education",
       "works": 41,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02w5xy446",
+      "ror": "https://ror.org/03panb555",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3601,30 +3637,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210103115",
-      "name": "Xinjiang Institute of Ecology and Geography",
-      "type": "facility",
-      "works": 41,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01a8ev928",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I94357780",
-      "name": "Zhongkai University of Agriculture and Engineering",
-      "type": "education",
-      "works": 41,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/000b7ms85",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210125143",
       "name": "Chengdu University",
       "type": "education",
@@ -3644,18 +3656,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/036h65h05",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I22716506",
-      "name": "Lanzhou University of Technology",
-      "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03panb555",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3685,6 +3685,18 @@
       "source": "openalex"
     },
     {
+      "id": "I92039509",
+      "name": "Guangzhou Medical University",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00zat6v61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I31590910",
       "name": "Jianghan University",
       "type": "education",
@@ -3704,6 +3716,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00j2a7k55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I198645480",
+      "name": "North China University of Water Resources and Electric Power",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03acrzv41",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3771,13 +3795,25 @@
       "source": "openalex"
     },
     {
-      "id": "I92039509",
-      "name": "Guangzhou Medical University",
+      "id": "I167383011",
+      "name": "Henan University of Science and Technology",
       "type": "education",
       "works": 38,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00zat6v61",
+      "ror": "https://ror.org/05d80kz58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135735",
+      "name": "Institute of Geochemistry",
+      "type": "facility",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/049d6bh38",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3807,18 +3843,6 @@
       "source": "openalex"
     },
     {
-      "id": "I198645480",
-      "name": "North China University of Water Resources and Electric Power",
-      "type": "education",
-      "works": 38,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03acrzv41",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I29739308",
       "name": "Guangxi Normal University",
       "type": "education",
@@ -3826,30 +3850,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02frt9q65",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I167383011",
-      "name": "Henan University of Science and Technology",
-      "type": "education",
-      "works": 37,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05d80kz58",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210135735",
-      "name": "Institute of Geochemistry",
-      "type": "facility",
-      "works": 37,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/049d6bh38",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3990,6 +3990,18 @@
       "source": "openalex"
     },
     {
+      "id": "I119868032",
+      "name": "Shanxi Agricultural University",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05e9f5362",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405270187",
       "name": "Guangdong Key Laboratory of Solid Waste Pollution Control and Recycling",
       "type": "facility",
@@ -4014,6 +4026,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2799736854",
+      "name": "Nanjing Institute of Technology",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00n6txq60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I202126657",
       "name": "Qufu Normal University",
       "type": "education",
@@ -4033,18 +4057,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02as5yg64",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I119868032",
-      "name": "Shanxi Agricultural University",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05e9f5362",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4076,6 +4088,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210152908",
+      "name": "Chengdu Institute of Biology",
+      "type": "education",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04w5etv87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210099004",
       "name": "Guangdong Academy of Agricultural Sciences",
       "type": "government",
@@ -4100,13 +4124,13 @@
       "source": "openalex"
     },
     {
-      "id": "I2799736854",
-      "name": "Nanjing Institute of Technology",
+      "id": "I4510145",
+      "name": "Jiangxi University of Science and Technology",
       "type": "education",
       "works": 33,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00n6txq60",
+      "ror": "https://ror.org/03q0t9252",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4148,18 +4172,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210152908",
-      "name": "Chengdu Institute of Biology",
-      "type": "education",
-      "works": 32,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04w5etv87",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I79731167",
       "name": "Hainan Medical University",
       "type": "education",
@@ -4179,6 +4191,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00s7tkw17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210111959",
+      "name": "Shanghai Advanced Research Institute",
+      "type": "facility",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02br7py06",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4208,25 +4232,25 @@
       "source": "openalex"
     },
     {
-      "id": "I4510145",
-      "name": "Jiangxi University of Science and Technology",
-      "type": "education",
+      "id": "I2800556661",
+      "name": "China Tobacco",
+      "type": "government",
       "works": 31,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03q0t9252",
+      "ror": "https://ror.org/030d08e08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I4210111959",
-      "name": "Shanghai Advanced Research Institute",
+      "id": "I4210159790",
+      "name": "Institute of Earth Environment",
       "type": "facility",
       "works": 31,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02br7py06",
+      "ror": "https://ror.org/04nps9965",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4251,18 +4275,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02q9ddr54",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2800556661",
-      "name": "China Tobacco",
-      "type": "government",
-      "works": 30,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/030d08e08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4340,13 +4352,73 @@
       "source": "openalex"
     },
     {
-      "id": "I4210159790",
-      "name": "Institute of Earth Environment",
+      "id": "I4210090744",
+      "name": "Guangzhou Marine Geological Survey",
+      "type": "government",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00jaxam28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161346416",
+      "name": "Jimei University",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hknyb50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I67001856",
+      "name": "Shanghai Institute of Technology",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00fjzqj15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I30809798",
+      "name": "ShanghaiTech University",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030bhh786",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391768259",
+      "name": "State Key Laboratory of Environmental Geochemistry",
       "type": "facility",
       "works": 29,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04nps9965",
+      "ror": "https://ror.org/04gq84p09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I46305995",
+      "name": "Taiyuan University of Science and Technology",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01wcbdc92",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4371,18 +4443,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/039xnh269",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210090744",
-      "name": "Guangzhou Marine Geological Survey",
-      "type": "government",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00jaxam28",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4424,30 +4484,6 @@
       "source": "openalex"
     },
     {
-      "id": "I161346416",
-      "name": "Jimei University",
-      "type": "education",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03hknyb50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I67001856",
-      "name": "Shanghai Institute of Technology",
-      "type": "education",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00fjzqj15",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4400600915",
       "name": "Shenzhen Ruipuxun Academy for Stem Cell & Regenerative Medicine",
       "type": "nonprofit",
@@ -4455,30 +4491,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01hyzmp36",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391768259",
-      "name": "State Key Laboratory of Environmental Geochemistry",
-      "type": "facility",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04gq84p09",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I46305995",
-      "name": "Taiyuan University of Science and Technology",
-      "type": "education",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01wcbdc92",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4508,6 +4520,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405254399",
+      "name": "Changjiang River Scientific Research Institute",
+      "type": "government",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ry9c816",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210165547",
       "name": "Dezhou University",
       "type": "education",
@@ -4532,6 +4556,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210134982",
+      "name": "Institute of Microbiology",
+      "type": "facility",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047yhep71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I187175081",
       "name": "Shaanxi University of Technology",
       "type": "education",
@@ -4544,18 +4580,6 @@
       "source": "openalex"
     },
     {
-      "id": "I30809798",
-      "name": "ShanghaiTech University",
-      "type": "education",
-      "works": 27,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/030bhh786",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391767645",
       "name": "State Key Laboratory of Biogeology and Environmental Geology",
       "type": "facility",
@@ -4563,18 +4587,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02q1jkh03",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405254399",
-      "name": "Changjiang River Scientific Research Institute",
-      "type": "government",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01ry9c816",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4604,6 +4616,42 @@
       "source": "openalex"
     },
     {
+      "id": "I149137203",
+      "name": "Guiyang Medical University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035y7a716",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55022517",
+      "name": "Heilongjiang University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zyhq975",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091706",
+      "name": "Henan Academy of Sciences",
+      "type": "facility",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00hy87220",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I31637741",
       "name": "Inner Mongolia University of Science and Technology",
       "type": "education",
@@ -4611,18 +4659,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/044rgx723",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210134982",
-      "name": "Institute of Microbiology",
-      "type": "facility",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/047yhep71",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4702,6 +4738,20 @@
       "source": "openalex"
     },
     {
+      "id": "I184490438",
+      "name": "Chinese Center For Disease Control and Prevention",
+      "type": "government",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04wktzw65",
+      "acronyms": [
+        "CDC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210138813",
       "name": "Guangdong Technion-Israel Institute of Technology",
       "type": "education",
@@ -4728,18 +4778,6 @@
       "source": "openalex"
     },
     {
-      "id": "I149137203",
-      "name": "Guiyang Medical University",
-      "type": "education",
-      "works": 25,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/035y7a716",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I151727225",
       "name": "Harbin Engineering University",
       "type": "education",
@@ -4752,13 +4790,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210091706",
-      "name": "Henan Academy of Sciences",
-      "type": "facility",
+      "id": "I156144747",
+      "name": "Harbin Medical University",
+      "type": "education",
       "works": 25,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00hy87220",
+      "ror": "https://ror.org/05jscf583",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4771,6 +4809,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/025yysc67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I13850615",
+      "name": "Kunming Institute of Botany",
+      "type": "facility",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e5hx313",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4824,6 +4874,18 @@
       "source": "openalex"
     },
     {
+      "id": "I5740404",
+      "name": "Tianjin Medical University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mh8wx89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210108723",
       "name": "Changzhou Institute of Technology",
       "type": "education",
@@ -4872,30 +4934,6 @@
       "source": "openalex"
     },
     {
-      "id": "I55022517",
-      "name": "Heilongjiang University",
-      "type": "education",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04zyhq975",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I13850615",
-      "name": "Kunming Institute of Botany",
-      "type": "facility",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02e5hx313",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210120522",
       "name": "Shantou University Medical College",
       "type": "education",
@@ -4932,18 +4970,6 @@
       "source": "openalex"
     },
     {
-      "id": "I5740404",
-      "name": "Tianjin Medical University",
-      "type": "education",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02mh8wx89",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I140786321",
       "name": "Tibet University",
       "type": "education",
@@ -4968,16 +4994,14 @@
       "source": "openalex"
     },
     {
-      "id": "I184490438",
-      "name": "Chinese Center For Disease Control and Prevention",
-      "type": "government",
+      "id": "I39774598",
+      "name": "Hefei University",
+      "type": "education",
       "works": 23,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04wktzw65",
-      "acronyms": [
-        "CDC"
-      ],
+      "ror": "https://ror.org/01f5rdf64",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -5001,6 +5025,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03v8tnc06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I196934937",
+      "name": "Liaocheng University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03yh0n709",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I118803816",
+      "name": "Liaoning University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xpwj629",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5090,18 +5138,6 @@
       "source": "openalex"
     },
     {
-      "id": "I156144747",
-      "name": "Harbin Medical University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05jscf583",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I111381250",
       "name": "Hebei Medical University",
       "type": "education",
@@ -5109,18 +5145,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04eymdx19",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I39774598",
-      "name": "Hefei University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01f5rdf64",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5174,30 +5198,6 @@
       "source": "openalex"
     },
     {
-      "id": "I196934937",
-      "name": "Liaocheng University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03yh0n709",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I118803816",
-      "name": "Liaoning University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03xpwj629",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I15823474",
       "name": "Linyi University",
       "type": "education",
@@ -5210,6 +5210,18 @@
       "source": "openalex"
     },
     {
+      "id": "I96733725",
+      "name": "Shanghai Maritime University",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04z7qrj66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391767933",
       "name": "State Key Laboratory of Coal Combustion",
       "type": "facility",
@@ -5217,6 +5229,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03y1aw075",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155973",
+      "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s7w3c34",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5332,6 +5356,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210153869",
+      "name": "Huai'an University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0555ezg60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1285929390",
       "name": "Hubei University of Medicine",
       "type": "education",
@@ -5382,13 +5418,25 @@
       "source": "openalex"
     },
     {
-      "id": "I96733725",
-      "name": "Shanghai Maritime University",
+      "id": "I48780066",
+      "name": "Shenyang University of Chemical Technology",
       "type": "education",
       "works": 21,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04z7qrj66",
+      "ror": "https://ror.org/03dbpdh75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391767884",
+      "name": "State Key Laboratory of Microbial Metabolism",
+      "type": "facility",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t3q5q03",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5454,18 +5502,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210153869",
-      "name": "Huai'an University",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0555ezg60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210144214",
       "name": "Jiangsu University of Technology",
       "type": "education",
@@ -5473,6 +5509,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04jabhf80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254534",
+      "name": "NingboTech University",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xx18q52",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5502,37 +5550,13 @@
       "source": "openalex"
     },
     {
-      "id": "I48780066",
-      "name": "Shenyang University of Chemical Technology",
-      "type": "education",
+      "id": "I2799449666",
+      "name": "State Ethnic Affairs Commission",
+      "type": "government",
       "works": 20,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03dbpdh75",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387155973",
-      "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection",
-      "type": "facility",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03s7w3c34",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391767884",
-      "name": "State Key Laboratory of Microbial Metabolism",
-      "type": "facility",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04t3q5q03",
+      "ror": "https://ror.org/01p9g6b97",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5706,30 +5730,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405254534",
-      "name": "NingboTech University",
-      "type": "education",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xx18q52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799449666",
-      "name": "State Ethnic Affairs Commission",
-      "type": "government",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01p9g6b97",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210134523",
       "name": "State Forestry and Grassland Administration",
       "type": "government",
@@ -5792,6 +5792,18 @@
       "source": "openalex"
     },
     {
+      "id": "I102882674",
+      "name": "Beijing Institute of Fashion Technology",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hgxtg28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210149874",
       "name": "Beijing Research Center for Agricultural and Standards and Testing",
       "type": "facility",
@@ -5799,6 +5811,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/048mjnv22",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122612",
+      "name": "Chinese Academy for Environmental Planning",
+      "type": "government",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02baj1350",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5823,6 +5847,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/036mbz113",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83791580",
+      "name": "Fujian University of Technology",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03c8fdb16",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5909,6 +5945,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0369pvp92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391768149",
+      "name": "Shanghai Synchrotron Radiation Facility",
+      "type": "facility",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ys41z83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6046,30 +6094,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210122612",
-      "name": "Chinese Academy for Environmental Planning",
-      "type": "government",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02baj1350",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I83791580",
-      "name": "Fujian University of Technology",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03c8fdb16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210095439",
       "name": "Guizhou Minzu University",
       "type": "education",
@@ -6089,6 +6113,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04j3vr751",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152758",
+      "name": "Institute of Atmospheric Physics",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0424h4e32",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6168,13 +6204,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4391768149",
-      "name": "Shanghai Synchrotron Radiation Facility",
-      "type": "facility",
+      "id": "I165745306",
+      "name": "Southwest Petroleum University",
+      "type": "education",
       "works": 17,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02ys41z83",
+      "ror": "https://ror.org/03h17x602",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6204,6 +6240,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4391768123",
+      "name": "State Key Laboratory of Supramolecular Structure and Materials",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xf8rf51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210136416",
+      "name": "Zhejiang Center for Disease Control and Prevention",
+      "type": "government",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03f015z81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2802541053",
       "name": "Academy of Military Medical Sciences",
       "type": "facility",
@@ -6211,18 +6271,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02bv3c993",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I102882674",
-      "name": "Beijing Institute of Fashion Technology",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03hgxtg28",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6247,6 +6295,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02d5ks197",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210107284",
+      "name": "Chongqing Academy of Science and Technology",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gnzp994",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6285,18 +6345,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/053w1zy07",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210152758",
-      "name": "Institute of Atmospheric Physics",
-      "type": "facility",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0424h4e32",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6350,6 +6398,30 @@
       "source": "openalex"
     },
     {
+      "id": "I166846921",
+      "name": "Liaoning Shihua University",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00k6c4h29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I124644866",
+      "name": "Northwest Minzu University",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04cyy9943",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405260819",
       "name": "Pearl River Fisheries Research Institute",
       "type": "facility",
@@ -6374,13 +6446,13 @@
       "source": "openalex"
     },
     {
-      "id": "I165745306",
-      "name": "Southwest Petroleum University",
-      "type": "education",
+      "id": "I4391767821",
+      "name": "State Key Laboratory of Loess and Quaternary Geology",
+      "type": "facility",
       "works": 16,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03h17x602",
+      "ror": "https://ror.org/03t0yb134",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6410,18 +6482,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210136416",
-      "name": "Zhejiang Center for Disease Control and Prevention",
-      "type": "government",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03f015z81",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I121691239",
       "name": "Beihua University",
       "type": "education",
@@ -6446,6 +6506,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4385474403",
+      "name": "Changchun University of Technology",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052pakb34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210141683",
       "name": "China Academy of Chinese Medical Sciences",
       "type": "education",
@@ -6453,18 +6525,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/042pgcv68",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210107284",
-      "name": "Chongqing Academy of Science and Technology",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01gnzp994",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6501,6 +6561,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/030ffke25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I167274908",
+      "name": "Guangxi Minzu University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0495efn48",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6578,18 +6650,6 @@
       "source": "openalex"
     },
     {
-      "id": "I166846921",
-      "name": "Liaoning Shihua University",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00k6c4h29",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I131434179",
       "name": "Nanjing University of Chinese Medicine",
       "type": "education",
@@ -6602,13 +6662,27 @@
       "source": "openalex"
     },
     {
-      "id": "I124644866",
-      "name": "Northwest Minzu University",
+      "id": "I41198531",
+      "name": "Nanjing University of Posts and Telecommunications",
       "type": "education",
       "works": 15,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04cyy9943",
+      "ror": "https://ror.org/043bpky34",
+      "acronyms": [
+        "NJUPT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I151013683",
+      "name": "Shandong University of Aeronautics",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05frpfj73",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6650,25 +6724,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4391767821",
-      "name": "State Key Laboratory of Loess and Quaternary Geology",
+      "id": "I4391768041",
+      "name": "State Key Laboratory of Diagnosis and Treatment of Infectious Diseases",
       "type": "facility",
       "works": 15,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03t0yb134",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391768123",
-      "name": "State Key Laboratory of Supramolecular Structure and Materials",
-      "type": "facility",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02xf8rf51",
+      "ror": "https://ror.org/00325dg83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6720,18 +6782,6 @@
       "acronyms": [
         "AAAS"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4385474403",
-      "name": "Changchun University of Technology",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/052pakb34",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -6798,32 +6848,6 @@
       "source": "openalex"
     },
     {
-      "id": "I41198531",
-      "name": "Nanjing University of Posts and Telecommunications",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/043bpky34",
-      "acronyms": [
-        "NJUPT"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I151013683",
-      "name": "Shandong University of Aeronautics",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05frpfj73",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I6645349",
       "name": "Southwest Minzu University",
       "type": "education",
@@ -6855,18 +6879,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/010m3gk75",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391768041",
-      "name": "State Key Laboratory of Diagnosis and Treatment of Infectious Diseases",
-      "type": "facility",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00325dg83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6927,18 +6939,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03dveyr97",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I167274908",
-      "name": "Guangxi Minzu University",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0495efn48",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7088,6 +7088,18 @@
       "source": "openalex"
     },
     {
+      "id": "I64449678",
+      "name": "Putian University",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00jmsxk74",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I20616075",
       "name": "Qinghai Normal University",
       "type": "education",
@@ -7124,6 +7136,30 @@
       "source": "openalex"
     },
     {
+      "id": "I157507598",
+      "name": "Shenyang University of Technology",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00d7f8730",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405271515",
+      "name": "SINOPEC Shanghai Research Institute of Petrochemical Technology",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j4d7716",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405273223",
       "name": "State Key Laboratory of Advanced Separation Membrane Materials",
       "type": "facility",
@@ -7148,6 +7184,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4391767646",
+      "name": "State Key Laboratory of Medicinal Chemical Biology",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032p70522",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210159340",
       "name": "The Synergetic Innovation Center for Advanced Materials",
       "type": "facility",
@@ -7155,6 +7203,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05nzc1r88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130541836",
+      "name": "Beijing Institute of Petrochemical Technology",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/025s55q11",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7172,6 +7232,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4210088485",
+      "name": "Gansu Academy of Sciences",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003cbyt26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165441",
+      "name": "Hangzhou Medical College",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05gpas306",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210122157",
       "name": "Hubei Polytechnic University",
       "type": "education",
@@ -7179,6 +7263,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01z07eq06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094438",
+      "name": "Institute of Bast Fiber Crops",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mzyf059",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7220,6 +7316,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405271128",
+      "name": "Key Laboratory of Leather Chemistry and Engineering of Ministry of Education",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xsqhy43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210111986",
       "name": "Nanjing Hydraulic Research Institute",
       "type": "facility",
@@ -7244,18 +7352,6 @@
       "source": "openalex"
     },
     {
-      "id": "I64449678",
-      "name": "Putian University",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00jmsxk74",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405263408",
       "name": "Qinghai Institute of Salt Lakes",
       "type": "education",
@@ -7275,18 +7371,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0523y5c19",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I157507598",
-      "name": "Shenyang University of Technology",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00d7f8730",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7330,6 +7414,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4391767958",
+      "name": "State Key Laboratory of Coal Mine Disaster Dynamics and Control",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00725gb29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391768020",
       "name": "State Key Laboratory of High Performance Ceramics and Superfine Microstructure",
       "type": "facility",
@@ -7342,13 +7438,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4391767646",
-      "name": "State Key Laboratory of Medicinal Chemical Biology",
+      "id": "I4391768096",
+      "name": "State Key Laboratory of Inorganic Synthesis and Preparative Chemistry",
       "type": "facility",
       "works": 12,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/032p70522",
+      "ror": "https://ror.org/03ed91q10",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7462,18 +7558,6 @@
       "source": "openalex"
     },
     {
-      "id": "I130541836",
-      "name": "Beijing Institute of Petrochemical Technology",
-      "type": "education",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/025s55q11",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I202028630",
       "name": "Changchun Normal University",
       "type": "education",
@@ -7493,6 +7577,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/007mntk44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210140646",
+      "name": "Chinese National Engineering Research Center for Control and Treatment of Heavy Metal Pollution",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0373ev724",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210092944",
+      "name": "Dalian University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00g2ypp58",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7522,18 +7630,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210088485",
-      "name": "Gansu Academy of Sciences",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/003cbyt26",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405270321",
       "name": "Guangdong Provincial Key Laboratory of Durability for Marine Civil Engineering",
       "type": "facility",
@@ -7546,13 +7642,25 @@
       "source": "openalex"
     },
     {
-      "id": "I4210165441",
-      "name": "Hangzhou Medical College",
+      "id": "I4210135312",
+      "name": "Guangzhou Quality Supervision, Inspection and Research Institute",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03mzdwb95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41208885",
+      "name": "Harbin University of Commerce",
       "type": "education",
       "works": 11,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05gpas306",
+      "ror": "https://ror.org/03zsxkw25",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7594,13 +7702,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210094438",
-      "name": "Institute of Bast Fiber Crops",
+      "id": "I4210159903",
+      "name": "Institute of Coal Chemistry",
       "type": "facility",
       "works": 11,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00mzyf059",
+      "ror": "https://ror.org/05j73fd60",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7625,18 +7733,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/045yewh40",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405271128",
-      "name": "Key Laboratory of Leather Chemistry and Engineering of Ministry of Education",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xsqhy43",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7740,13 +7836,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405271515",
-      "name": "SINOPEC Shanghai Research Institute of Petrochemical Technology",
-      "type": "facility",
+      "id": "I4210152380",
+      "name": "Shenzhen Technology University",
+      "type": "education",
       "works": 11,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02j4d7716",
+      "ror": "https://ror.org/04qzpec27",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7764,30 +7860,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4391767958",
-      "name": "State Key Laboratory of Coal Mine Disaster Dynamics and Control",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00725gb29",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391768096",
-      "name": "State Key Laboratory of Inorganic Synthesis and Preparative Chemistry",
-      "type": "facility",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03ed91q10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391767867",
       "name": "State Key Laboratory of Optoelectronic Materials and Technology",
       "type": "facility",
@@ -7800,6 +7872,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4391768207",
+      "name": "State Key Laboratory of Solidification Processing",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024dcqa50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102609",
+      "name": "Tianjin Centers for Disease Control and Prevention",
+      "type": "government",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01h547a76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210102774",
       "name": "Tianjin Research Institute of Water Transport Engineering",
       "type": "facility",
@@ -7807,6 +7903,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/018ha0a04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I17747738",
+      "name": "Beijing University of Chinese Medicine",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05damtm70",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7831,18 +7939,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/052acn261",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210140646",
-      "name": "Chinese National Engineering Research Center for Control and Treatment of Heavy Metal Pollution",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0373ev724",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7896,18 +7992,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210092944",
-      "name": "Dalian University",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00g2ypp58",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210119674",
       "name": "East China University of Technology",
       "type": "education",
@@ -7915,6 +7999,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/027385r44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132195",
+      "name": "Guangdong Province Environmental Monitoring Center",
+      "type": "government",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03gfeke93",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7932,25 +8028,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210135312",
-      "name": "Guangzhou Quality Supervision, Inspection and Research Institute",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03mzdwb95",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I41208885",
-      "name": "Harbin University of Commerce",
+      "id": "I196038209",
+      "name": "Hunan University of Arts and Science",
       "type": "education",
       "works": 10,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03zsxkw25",
+      "ror": "https://ror.org/01ggnn306",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7980,18 +8064,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210159903",
-      "name": "Institute of Coal Chemistry",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05j73fd60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I1336964347",
       "name": "International Bamboo and Rattan Organization",
       "type": "government",
@@ -8016,6 +8088,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210142396",
+      "name": "Oil Crops Research Institute",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0354r6c10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210108370",
       "name": "Panzhihua University",
       "type": "education",
@@ -8028,6 +8112,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4210139510",
+      "name": "Research Institute of Wood Industry",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q3hjg87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405273381",
+      "name": "Shandong Provincial Key Laboratory of Eco-environmental Science for Yellow River Delta",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05r5axe79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405273327",
       "name": "Shenyang National Laboratory for Materials Science",
       "type": "facility",
@@ -8035,18 +8143,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05nkvrx25",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210152380",
-      "name": "Shenzhen Technology University",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04qzpec27",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8124,25 +8220,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4391768207",
-      "name": "State Key Laboratory of Solidification Processing",
-      "type": "facility",
+      "id": "I66883779",
+      "name": "Weifang University",
+      "type": "education",
       "works": 10,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/024dcqa50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210102609",
-      "name": "Tianjin Centers for Disease Control and Prevention",
-      "type": "government",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01h547a76",
+      "ror": "https://ror.org/01frp7483",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8208,18 +8292,6 @@
       "source": "openalex"
     },
     {
-      "id": "I17747738",
-      "name": "Beijing University of Chinese Medicine",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05damtm70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210160531",
       "name": "Chinese People's Liberation Army",
       "type": "government",
@@ -8227,18 +8299,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05tf9r976",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210132195",
-      "name": "Guangdong Province Environmental Monitoring Center",
-      "type": "government",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03gfeke93",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8280,18 +8340,6 @@
       "source": "openalex"
     },
     {
-      "id": "I196038209",
-      "name": "Hunan University of Arts and Science",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01ggnn306",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405261497",
       "name": "Innovation Academy for Precision Measurement Science and Technology, CAS",
       "type": "facility",
@@ -8316,18 +8364,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210142396",
-      "name": "Oil Crops Research Institute",
-      "type": "facility",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0354r6c10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210105365",
       "name": "Qujing Normal University",
       "type": "education",
@@ -8340,13 +8376,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210139510",
-      "name": "Research Institute of Wood Industry",
+      "id": "I4210138971",
+      "name": "Shandong Academy of Environmental Science",
       "type": "facility",
       "works": 9,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03q3hjg87",
+      "ror": "https://ror.org/044yb1859",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8359,18 +8395,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01848hk04",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405273381",
-      "name": "Shandong Provincial Key Laboratory of Eco-environmental Science for Yellow River Delta",
-      "type": "facility",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05r5axe79",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8486,18 +8510,6 @@
       "source": "openalex"
     },
     {
-      "id": "I66883779",
-      "name": "Weifang University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01frp7483",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405270142",
       "name": "Wenzhou Institute, University of Chinese Academy of Sciences",
       "type": "facility",
@@ -8505,6 +8517,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/004vy8c88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405280361",
+      "name": "Xiamen Huaxia University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02v5a5z29",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8553,6 +8577,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03w8m2977",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125520",
+      "name": "Yunnan Academy of Agricultural Sciences",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02z2d6373",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8798,6 +8834,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405281878",
+      "name": "Moutai Institute",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/050ky1v94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391768004",
       "name": "National Laboratory of Solid State Microstructures",
       "type": "facility",
@@ -8812,13 +8860,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210138971",
-      "name": "Shandong Academy of Environmental Science",
-      "type": "facility",
+      "id": "I4405281795",
+      "name": "Shandong Huayu University of Technology",
+      "type": "education",
       "works": 8,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/044yb1859",
+      "ror": "https://ror.org/04x3snb65",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8872,6 +8920,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405270546",
+      "name": "State Key Laboratory of Advanced Marine Materials",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x1m8x94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391768068",
       "name": "State Key Laboratory of Applied Organic Chemistry",
       "type": "facility",
@@ -8896,6 +8956,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4391768258",
+      "name": "State Key Laboratory of Coal Conversion",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hmrs507",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391767756",
       "name": "State Key Laboratory of Geomechanics and Geotechnical Engineering",
       "type": "facility",
@@ -8915,18 +8987,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03grx7119",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405280361",
-      "name": "Xiamen Huaxia University",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02v5a5z29",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8980,13 +9040,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210125520",
-      "name": "Yunnan Academy of Agricultural Sciences",
-      "type": "facility",
+      "id": "I4210160030",
+      "name": "Zhejiang University of Water Resource and Electric Power",
+      "type": "education",
       "works": 8,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02z2d6373",
+      "ror": "https://ror.org/04dg5b632",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9143,6 +9203,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02caqw325",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I100188998",
+      "name": "Harbin University of Science and Technology",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04e6y1282",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I95946905",
+      "name": "Hebei GEO University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013x4kb81",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9306,6 +9390,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210126248",
+      "name": "Jiyang College of Zhejiang A&F University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032sv9d33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I146071755",
       "name": "Kunming University",
       "type": "education",
@@ -9325,18 +9421,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01h6ecw13",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405281878",
-      "name": "Moutai Institute",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/050ky1v94",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9414,13 +9498,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405281795",
-      "name": "Shandong Huayu University of Technology",
+      "id": "I169019527",
+      "name": "Quanzhou Normal University",
       "type": "education",
       "works": 7,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04x3snb65",
+      "ror": "https://ror.org/006ak0b38",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9486,18 +9570,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405270546",
-      "name": "State Key Laboratory of Advanced Marine Materials",
-      "type": "facility",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00x1m8x94",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405271183",
       "name": "State Key Laboratory of Biocatalysis and Enzyme Engineering",
       "type": "facility",
@@ -9505,18 +9577,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/020tz4h34",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4391768258",
-      "name": "State Key Laboratory of Coal Conversion",
-      "type": "facility",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01hmrs507",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9637,18 +9697,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01rxaf991",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210160030",
-      "name": "Zhejiang University of Water Resource and Electric Power",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04dg5b632",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9834,18 +9882,6 @@
       "source": "openalex"
     },
     {
-      "id": "I100188998",
-      "name": "Harbin University of Science and Technology",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04e6y1282",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210160206",
       "name": "Hebei Academy of Agriculture and Forestry Sciences",
       "type": "facility",
@@ -9853,18 +9889,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/051p3cy55",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I95946905",
-      "name": "Hebei GEO University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013x4kb81",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9942,6 +9966,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405281421",
+      "name": "Jiangsu Open University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04an55a47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405279780",
       "name": "Jiangxi Water Resources Institute",
       "type": "education",
@@ -9973,18 +10009,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05em1gq62",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210126248",
-      "name": "Jiyang College of Zhejiang A&F University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/032sv9d33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -10081,18 +10105,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02zvhxb95",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I169019527",
-      "name": "Quanzhou Normal University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/006ak0b38",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -10254,6 +10266,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210128208",
+      "name": "Tongren University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035hxad97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210153668",
       "name": "Wenzhou-Kean University",
       "type": "education",
@@ -10323,6 +10347,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/017px4740",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I78675632",
+      "name": "Beijing Information Science & Technology University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xnqep60",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -10448,6 +10484,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210119098",
+      "name": "Fujian Institute of Research on the Structure of Matter",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j89k719",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210092839",
       "name": "Gansu University of Traditional Chinese Medicine",
       "type": "education",
@@ -10539,18 +10587,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ce9qs13",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405281421",
-      "name": "Jiangsu Open University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04an55a47",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -10652,6 +10688,18 @@
       "source": "openalex"
     },
     {
+      "id": "I68986083",
+      "name": "Northwest Normal University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00gx3j908",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405279923",
       "name": "Ordos Institute of Technology",
       "type": "education",
@@ -10671,6 +10719,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/027fn9x30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405279728",
+      "name": "Qilu Medical University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xbh9923",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -10978,18 +11038,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210128208",
-      "name": "Tongren University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/035hxad97",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210114105",
       "name": "Tsinghua–Berkeley Shenzhen Institute",
       "type": "facility",
@@ -10997,6 +11045,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hhwwz98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3133090473",
+      "name": "Weinan Normal University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00n2kc060",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -11134,18 +11194,6 @@
       "source": "openalex"
     },
     {
-      "id": "I78675632",
-      "name": "Beijing Information Science & Technology University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04xnqep60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I139759216",
       "name": "Beijing University of Posts and Telecommunications",
       "type": "education",
@@ -11242,18 +11290,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210119098",
-      "name": "Fujian Institute of Research on the Structure of Matter",
-      "type": "facility",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02j89k719",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I118783713",
       "name": "Fujian University of Traditional Chinese Medicine",
       "type": "education",
@@ -11285,6 +11321,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01hdgge16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210113348",
+      "name": "Guangxi University of Chinese Medicine",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024v0gx67",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -11506,6 +11554,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4210158190",
+      "name": "Institute of Crop Sciences",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051abs833",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210099012",
+      "name": "Institute of Food Science and Technology",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01s5dew76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210147708",
       "name": "Institute of Medicinal Plant Development",
       "type": "facility",
@@ -11710,25 +11782,13 @@
       "source": "openalex"
     },
     {
-      "id": "I68986083",
-      "name": "Northwest Normal University",
+      "id": "I4210097715",
+      "name": "Qilu Normal University",
       "type": "education",
       "works": 4,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00gx3j908",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405279728",
-      "name": "Qilu Medical University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xbh9923",
+      "ror": "https://ror.org/00wztsq19",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -12113,18 +12173,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ex0md65",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3133090473",
-      "name": "Weinan Normal University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00n2kc060",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -12552,6 +12600,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405272605",
+      "name": "Fujian Science and Technology Innovation Laboratory for Optoelectronic Information of China",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04dtz2k95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210113195",
       "name": "Gannan Medical University",
       "type": "education",
@@ -12600,6 +12660,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405281474",
+      "name": "Guangling College of Yangzhou University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04d0cr296",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210126897",
       "name": "Guangxi Academy of Fishery Sciences",
       "type": "facility",
@@ -12619,18 +12691,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00ff97g12",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210113348",
-      "name": "Guangxi University of Chinese Medicine",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/024v0gx67",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -12876,30 +12936,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210158190",
-      "name": "Institute of Crop Sciences",
-      "type": "nonprofit",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/051abs833",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210099012",
-      "name": "Institute of Food Science and Technology",
-      "type": "facility",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01s5dew76",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210114698",
       "name": "Institute of Plasma Physics",
       "type": "facility",
@@ -13063,6 +13099,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ggaqt78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210138370",
+      "name": "Liupanshui Normal University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038d7ve10",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -13248,18 +13296,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210097715",
-      "name": "Qilu Normal University",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00wztsq19",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210101675",
       "name": "Research Center for Ecology and Environment of Central Asia",
       "type": "facility",
@@ -13411,6 +13447,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02423gm04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1099802",
+      "name": "Shenyang Medical College",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02y9xvd02",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -13663,6 +13711,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035gwtk09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12411659",
+      "name": "Tianjin University of Traditional Chinese Medicine",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dfcz246",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

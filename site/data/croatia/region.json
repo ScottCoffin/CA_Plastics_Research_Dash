@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "croatia",
   "name": "Croatia",
   "iso": "HR",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 313,
+    "works_total": 317,
     "first_year": 2003,
     "last_complete_year": 2025,
     "works_with_pmid": 99
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 56,
+      "count": 60,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 199
+      "count": 201
     },
     {
       "id": "T10389",
@@ -361,7 +361,7 @@
       "name": "University of Zagreb",
       "ror": "https://ror.org/00mv6sv71",
       "type": "education",
-      "works": 146
+      "works": 150
     },
     {
       "id": "I4210123216",
@@ -424,7 +424,7 @@
       "name": "Hrvatski zavod za javno zdravstvo",
       "ror": "https://ror.org/00h4fkb86",
       "type": "other",
-      "works": 10
+      "works": 11
     },
     {
       "id": "I4210112525",
@@ -514,6 +514,11 @@
       "works": 10
     },
     {
+      "id": "A5078985615",
+      "name": "Tanja Pušić",
+      "works": 10
+    },
+    {
       "id": "A5085265547",
       "name": "Dubravka Bojanić Varezić",
       "works": 10
@@ -532,11 +537,6 @@
       "id": "A5037836527",
       "name": "Nikolina Peranić",
       "works": 9
-    },
-    {
-      "id": "A5044074517",
-      "name": "Lucija Božičević",
-      "works": 9
     }
   ],
   "partner_countries": [
@@ -548,7 +548,7 @@
     {
       "iso": "SI",
       "name": "Slovenia",
-      "works": 37
+      "works": 39
     },
     {
       "iso": "DE",
@@ -581,13 +581,13 @@
       "works": 13
     },
     {
-      "iso": "AU",
-      "name": "Australia",
-      "works": 11
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 12
     },
     {
-      "iso": "NL",
-      "name": "Netherlands",
+      "iso": "AU",
+      "name": "Australia",
       "works": 11
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

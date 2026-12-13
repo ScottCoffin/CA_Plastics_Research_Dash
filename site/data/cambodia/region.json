@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "cambodia",
   "name": "Cambodia",
   "iso": "KH",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 22,
+    "works_total": 23,
     "first_year": 2016,
     "last_complete_year": 2025,
     "works_with_pmid": 4
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 5,
+      "count": 6,
       "partial": true
     }
   ],
@@ -318,6 +318,11 @@
       "id": "T10264",
       "name": "Asphalt Pavement Performance Evaluation",
       "count": 2
+    },
+    {
+      "id": "T10324",
+      "name": "Microbial bioremediation and biosurfactants",
+      "count": 1
     },
     {
       "id": "T10880",
@@ -358,6 +363,13 @@
       "works": 2
     },
     {
+      "id": "I2802342089",
+      "name": "Royal University of Agriculture, Cambodia",
+      "ror": "https://ror.org/033dmae14",
+      "type": "education",
+      "works": 1
+    },
+    {
       "id": "I3132432724",
       "name": "National University of Management",
       "ror": "https://ror.org/01e4tbd96",
@@ -376,6 +388,13 @@
       "name": "Institut Pasteur du Cambodge",
       "ror": "https://ror.org/03ht2dx40",
       "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4405276948",
+      "name": "University of Kratie",
+      "ror": "https://ror.org/00yabqe43",
+      "type": "education",
       "works": 1
     },
     {
@@ -569,5 +588,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "amb-cases-v1",
-  "generated_at": "2026-12-03T03:12:45Z",
+  "generated_at": "2026-12-13T00:56:03Z",
   "region": "kenya",
   "caps": {
     "institution_in_region": 200,
@@ -27,7 +27,7 @@
       "evidence": {
         "institution_id": "I19820366",
         "institution_name": "Chinese Academy of Sciences",
-        "works": 34,
+        "works": 35,
         "signals": [
           "affiliation mentions \"Kenya\"",
           "author country KE"
@@ -1271,7 +1271,7 @@
       "evidence": {
         "institution_id": "I4210165038",
         "institution_name": "University of Chinese Academy of Sciences",
-        "works": 21,
+        "works": 22,
         "signals": [
           "author country KE"
         ],

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "libya",
   "name": "Libya",
   "iso": "LY",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 43,
+    "works_total": 44,
     "first_year": 2014,
     "last_complete_year": 2025,
     "works_with_pmid": 5
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 9,
+      "count": 10,
       "partial": true
     }
   ],
@@ -361,7 +361,7 @@
       "name": "University of Zawia",
       "ror": "https://ror.org/01vnv1744",
       "type": "education",
-      "works": 9
+      "works": 10
     },
     {
       "id": "I299799659",
@@ -548,7 +548,7 @@
     {
       "iso": "ID",
       "name": "Indonesia",
-      "works": 5
+      "works": 6
     },
     {
       "iso": "MY",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

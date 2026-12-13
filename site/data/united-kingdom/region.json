@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "united-kingdom",
   "name": "United Kingdom",
   "iso": "GB",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 5701,
+    "works_total": 5735,
     "first_year": 1956,
     "last_complete_year": 2025,
-    "works_with_pmid": 2322
+    "works_with_pmid": 2338
   },
   "works_by_year": [
     {
@@ -289,7 +289,7 @@
     },
     {
       "year": 2024,
-      "count": 715,
+      "count": 714,
       "partial": false
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 871,
+      "count": 906,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 3062
+      "count": 3079
     },
     {
       "id": "T10661",
@@ -317,7 +317,7 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 147
+      "count": 148
     },
     {
       "id": "T10389",
@@ -368,7 +368,7 @@
       "name": "University of Exeter",
       "ror": "https://ror.org/03yghzc09",
       "type": "education",
-      "works": 382
+      "works": 384
     },
     {
       "id": "I79619799",
@@ -382,7 +382,7 @@
       "name": "Imperial College London",
       "ror": "https://ror.org/041kmwe10",
       "type": "education",
-      "works": 272
+      "works": 274
     },
     {
       "id": "I28407311",
@@ -396,7 +396,7 @@
       "name": "University College London",
       "ror": "https://ror.org/02jx3x895",
       "type": "education",
-      "works": 211
+      "works": 213
     },
     {
       "id": "I130828816",
@@ -427,6 +427,13 @@
       "works": 154
     },
     {
+      "id": "I126231945",
+      "name": "Queen's University Belfast",
+      "ror": "https://ror.org/00hswnk62",
+      "type": "education",
+      "works": 147
+    },
+    {
       "id": "I2802566253",
       "name": "Plymouth Marine Laboratory",
       "ror": "https://ror.org/05av9mn02",
@@ -434,32 +441,25 @@
       "works": 147
     },
     {
-      "id": "I126231945",
-      "name": "Queen's University Belfast",
-      "ror": "https://ror.org/00hswnk62",
-      "type": "education",
-      "works": 144
-    },
-    {
       "id": "I142263535",
       "name": "University of Nottingham",
       "ror": "https://ror.org/01ee9ar58",
       "type": "education",
-      "works": 127
+      "works": 128
     },
     {
       "id": "I7882870",
       "name": "University of Glasgow",
       "ror": "https://ror.org/00vtgdb53",
       "type": "education",
-      "works": 125
+      "works": 127
     },
     {
       "id": "I98677209",
       "name": "University of Edinburgh",
       "ror": "https://ror.org/01nrxwf90",
       "type": "education",
-      "works": 117
+      "works": 118
     }
   ],
   "top_researchers": [
@@ -543,22 +543,22 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 654
+      "works": 661
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 580
+      "works": 585
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 417
+      "works": 421
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 352
+      "works": 354
     },
     {
       "iso": "NL",
@@ -568,27 +568,27 @@
     {
       "iso": "FR",
       "name": "France",
-      "works": 328
+      "works": 329
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 300
+      "works": 302
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 267
+      "works": 271
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 228
+      "works": 229
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 200
+      "works": 201
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 32
+  }
 }

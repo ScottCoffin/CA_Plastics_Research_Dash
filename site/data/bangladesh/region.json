@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "bangladesh",
   "name": "Bangladesh",
   "iso": "BD",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1142,
+    "works_total": 1154,
     "first_year": 2007,
     "last_complete_year": 2025,
     "works_with_pmid": 318
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 302,
+      "count": 314,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 715
+      "count": 722
     },
     {
       "id": "T10488",
@@ -322,7 +322,7 @@
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 27
+      "count": 28
     },
     {
       "id": "T10513",
@@ -332,12 +332,12 @@
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 24
+      "count": 25
     },
     {
       "id": "T10036",
       "name": "Advanced Neural Network Applications",
-      "count": 15
+      "count": 17
     },
     {
       "id": "T11847",
@@ -361,14 +361,14 @@
       "name": "University of Dhaka",
       "ror": "https://ror.org/05wv2vq37",
       "type": "education",
-      "works": 136
+      "works": 137
     },
     {
       "id": "I315729180",
       "name": "Noakhali Science and Technology University",
       "ror": "https://ror.org/05q9we431",
       "type": "education",
-      "works": 125
+      "works": 126
     },
     {
       "id": "I46080048",
@@ -389,7 +389,7 @@
       "name": "Bangladesh Council of Scientific and Industrial Research",
       "ror": "https://ror.org/03njdre41",
       "type": "government",
-      "works": 90
+      "works": 91
     },
     {
       "id": "I894293524",
@@ -403,28 +403,28 @@
       "name": "Khulna University of Engineering and Technology",
       "ror": "https://ror.org/04y58d606",
       "type": "education",
-      "works": 55
+      "works": 57
     },
     {
       "id": "I923003605",
       "name": "Jashore University of Science and Technology",
       "ror": "https://ror.org/04eqvyq94",
       "type": "education",
-      "works": 53
+      "works": 54
     },
     {
       "id": "I135366938",
       "name": "Sylhet Agricultural University",
       "ror": "https://ror.org/000n1k313",
       "type": "education",
-      "works": 49
+      "works": 50
     },
     {
       "id": "I183697816",
       "name": "Bangladesh University of Engineering and Technology",
       "ror": "https://ror.org/05a1qpv97",
       "type": "education",
-      "works": 47
+      "works": 50
     },
     {
       "id": "I133190216",
@@ -481,12 +481,12 @@
     {
       "id": "A5084960904",
       "name": "Gopal Chandra Ghosh",
-      "works": 26
+      "works": 27
     },
     {
       "id": "A5003294835",
       "name": "Tapos Kumar Chakraborty",
-      "works": 25
+      "works": 26
     },
     {
       "id": "A5038855458",
@@ -543,17 +543,17 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 144
+      "works": 146
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 113
+      "works": 115
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 88
+      "works": 89
     },
     {
       "iso": "MY",
@@ -563,12 +563,12 @@
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 79
+      "works": 80
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 78
+      "works": 79
     },
     {
       "iso": "GB",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 12
+  }
 }

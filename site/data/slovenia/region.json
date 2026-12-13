@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "slovenia",
   "name": "Slovenia",
   "iso": "SI",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 465,
+    "works_total": 471,
     "first_year": 1998,
     "last_complete_year": 2025,
     "works_with_pmid": 177
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 103,
+      "count": 109,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 308
+      "count": 313
     },
     {
       "id": "T10435",
@@ -361,7 +361,14 @@
       "name": "University of Ljubljana",
       "ror": "https://ror.org/05njb9z20",
       "type": "education",
-      "works": 240
+      "works": 242
+    },
+    {
+      "id": "I37696226",
+      "name": "University of Maribor",
+      "ror": "https://ror.org/01d5jce07",
+      "type": "education",
+      "works": 59
     },
     {
       "id": "I4210140619",
@@ -371,32 +378,25 @@
       "works": 59
     },
     {
-      "id": "I37696226",
-      "name": "University of Maribor",
-      "ror": "https://ror.org/01d5jce07",
-      "type": "education",
-      "works": 56
-    },
-    {
       "id": "I4210152560",
       "name": "National Institute of Chemistry",
       "ror": "https://ror.org/050mac570",
       "type": "facility",
-      "works": 56
+      "works": 57
     },
     {
       "id": "I4210113529",
       "name": "Jožef Stefan International Postgraduate School",
       "ror": "https://ror.org/01hdkb925",
       "type": "education",
-      "works": 37
+      "works": 39
     },
     {
       "id": "I3006985408",
       "name": "Jožef Stefan Institute",
       "ror": "https://ror.org/05060sz93",
       "type": "facility",
-      "works": 36
+      "works": 38
     },
     {
       "id": "I192455894",
@@ -466,7 +466,7 @@
     {
       "id": "A5066336265",
       "name": "Gabriela Kalčíková",
-      "works": 78
+      "works": 79
     },
     {
       "id": "A5086458138",
@@ -524,6 +524,11 @@
       "works": 13
     },
     {
+      "id": "A5090734159",
+      "name": "Lidija Čuček",
+      "works": 13
+    },
+    {
       "id": "A5046964085",
       "name": "Annamaria Vujanović",
       "works": 12
@@ -532,23 +537,18 @@
       "id": "A5049572529",
       "name": "Andrijana Sever Škapin",
       "works": 12
-    },
-    {
-      "id": "A5090734159",
-      "name": "Lidija Čuček",
-      "works": 12
     }
   ],
   "partner_countries": [
     {
-      "iso": "IT",
-      "name": "Italy",
+      "iso": "CZ",
+      "name": "Czechia",
       "works": 60
     },
     {
-      "iso": "CZ",
-      "name": "Czechia",
-      "works": 59
+      "iso": "IT",
+      "name": "Italy",
+      "works": 60
     },
     {
       "iso": "DE",
@@ -558,7 +558,7 @@
     {
       "iso": "HR",
       "name": "Croatia",
-      "works": 37
+      "works": 39
     },
     {
       "iso": "ES",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "uganda",
   "name": "Uganda",
   "iso": "UG",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 115,
+    "works_total": 116,
     "first_year": 1999,
     "last_complete_year": 2025,
-    "works_with_pmid": 18
+    "works_with_pmid": 20
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 36,
+      "count": 37,
       "partial": true
     }
   ],
@@ -385,6 +385,13 @@
       "works": 7
     },
     {
+      "id": "I141930137",
+      "name": "Mbarara University of Science and Technology",
+      "ror": "https://ror.org/01bkn5154",
+      "type": "education",
+      "works": 5
+    },
+    {
       "id": "I3132131080",
       "name": "Ndejje University",
       "ror": "https://ror.org/00nmq1179",
@@ -395,13 +402,6 @@
       "id": "I133388076",
       "name": "Gulu University",
       "ror": "https://ror.org/042vepq05",
-      "type": "education",
-      "works": 4
-    },
-    {
-      "id": "I141930137",
-      "name": "Mbarara University of Science and Technology",
-      "ror": "https://ror.org/01bkn5154",
       "type": "education",
       "works": 4
     },
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

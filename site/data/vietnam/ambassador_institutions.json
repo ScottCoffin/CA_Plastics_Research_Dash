@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:55:28Z",
+  "generated_at": "2026-12-13T01:20:13Z",
   "region": "vietnam",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I70349855",
       "name": "Vietnam Academy of Science and Technology",
       "type": "government",
-      "works": 130,
+      "works": 132,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02wsd5p50",
@@ -30,7 +30,7 @@
       "id": "I123565023",
       "name": "Vietnam National University Ho Chi Minh City",
       "type": "education",
-      "works": 120,
+      "works": 122,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00waaqh38",
@@ -193,7 +193,7 @@
       "id": "I23582244",
       "name": "Ho Chi Minh City University of Science",
       "type": "education",
-      "works": 37,
+      "works": 38,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05jfbgm49",
@@ -374,6 +374,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405278084",
+      "name": "Viện Hóa học",
+      "type": "facility",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04x07t723",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I29199639",
       "name": "Hanoi University of Mining and Geology",
       "type": "education",
@@ -388,22 +400,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4405278084",
-      "name": "Viện Hóa học",
-      "type": "facility",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04x07t723",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4391012539",
       "name": "Thu Dau Mot University",
       "type": "education",
-      "works": 13,
+      "works": 14,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/010y5b925",
@@ -586,6 +586,18 @@
       "source": "openalex"
     },
     {
+      "id": "I45756140",
+      "name": "Hanoi University of Industry",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hhz4s12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4389425394",
       "name": "Institute for Tropical Technology",
       "type": "government",
@@ -643,18 +655,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/019sx5d52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I45756140",
-      "name": "Hanoi University of Industry",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05hhz4s12",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -722,6 +722,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405277533",
+      "name": "Viện Vật lý",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0310z3y33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I135822937",
       "name": "Hanoi National University of Education",
       "type": "education",
@@ -753,18 +765,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04h4y6q56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405277533",
-      "name": "Viện Vật lý",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0310z3y33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -803,6 +803,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02c6yhw44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405272066",
+      "name": "Institute of Advanced Technology",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03gmpnw94",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1021,18 +1033,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/003szmg30",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405272066",
-      "name": "Institute of Advanced Technology",
-      "type": "facility",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03gmpnw94",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

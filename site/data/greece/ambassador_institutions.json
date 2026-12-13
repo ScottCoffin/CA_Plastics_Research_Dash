@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:51:16Z",
+  "generated_at": "2026-12-13T00:48:54Z",
   "region": "greece",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I21370196",
       "name": "Aristotle University of Thessaloniki",
       "type": "education",
-      "works": 186,
+      "works": 189,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02j61yw88",
@@ -28,7 +28,7 @@
       "id": "I174458059",
       "name": "National Technical University of Athens",
       "type": "education",
-      "works": 126,
+      "works": 127,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03cx6bg69",
@@ -68,7 +68,7 @@
       "id": "I200777214",
       "name": "National and Kapodistrian University of Athens",
       "type": "education",
-      "works": 83,
+      "works": 84,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gnjpq42",
@@ -207,6 +207,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210134249",
+      "name": "Centre for Research and Technology Hellas",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03bndpq63",
+      "acronyms": [
+        "CERTH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I8901234",
       "name": "Foundation for Research and Technology Hellas",
       "type": "facility",
@@ -216,20 +230,6 @@
       "ror": "https://ror.org/052rphn09",
       "acronyms": [
         "FORTH"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210134249",
-      "name": "Centre for Research and Technology Hellas",
-      "type": "facility",
-      "works": 21,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03bndpq63",
-      "acronyms": [
-        "CERTH"
       ],
       "aliases": [],
       "source": "openalex"
@@ -383,6 +383,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405260454",
+      "name": "iSea",
+      "type": "nonprofit",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s9nma38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I158716096",
       "name": "University of Peloponnese",
       "type": "education",
@@ -414,18 +426,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0069akp70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405260454",
-      "name": "iSea",
-      "type": "nonprofit",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03s9nma38",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

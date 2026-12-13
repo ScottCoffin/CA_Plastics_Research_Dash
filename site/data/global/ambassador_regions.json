@@ -4,7 +4,7 @@
       "country_codes": [
         "AF"
       ],
-      "eligible_institutions": 2,
+      "eligible_institutions": 3,
       "name": "Afghanistan",
       "page": "./afghanistan/",
       "slug": "afghanistan",
@@ -147,7 +147,7 @@
       "country_codes": [
         "BD"
       ],
-      "eligible_institutions": 78,
+      "eligible_institutions": 79,
       "name": "Bangladesh",
       "page": "./bangladesh/",
       "slug": "bangladesh",
@@ -180,7 +180,7 @@
       "country_codes": [
         "BE"
       ],
-      "eligible_institutions": 31,
+      "eligible_institutions": 32,
       "name": "Belgium",
       "page": "./belgium/",
       "slug": "belgium",
@@ -413,7 +413,7 @@
       "country_codes": [
         "CN"
       ],
-      "eligible_institutions": 1145,
+      "eligible_institutions": 1150,
       "name": "China",
       "page": "./china/",
       "slug": "china",
@@ -501,7 +501,7 @@
       "country_codes": [
         "CY"
       ],
-      "eligible_institutions": 13,
+      "eligible_institutions": 14,
       "name": "Cyprus",
       "page": "./cyprus/",
       "slug": "cyprus",
@@ -710,7 +710,7 @@
       "country_codes": [
         "FR"
       ],
-      "eligible_institutions": 464,
+      "eligible_institutions": 465,
       "name": "France",
       "page": "./france/",
       "slug": "france",
@@ -776,7 +776,7 @@
       "country_codes": [
         "DE"
       ],
-      "eligible_institutions": 268,
+      "eligible_institutions": 271,
       "name": "Germany",
       "page": "./germany/",
       "slug": "germany",
@@ -963,7 +963,7 @@
       "country_codes": [
         "IN"
       ],
-      "eligible_institutions": 868,
+      "eligible_institutions": 873,
       "name": "India",
       "page": "./india/",
       "slug": "india",
@@ -974,7 +974,7 @@
       "country_codes": [
         "ID"
       ],
-      "eligible_institutions": 421,
+      "eligible_institutions": 423,
       "name": "Indonesia",
       "page": "./indonesia/",
       "slug": "indonesia",
@@ -985,7 +985,7 @@
       "country_codes": [
         "IR"
       ],
-      "eligible_institutions": 140,
+      "eligible_institutions": 141,
       "name": "Iran",
       "page": "./iran/",
       "slug": "iran",
@@ -996,7 +996,7 @@
       "country_codes": [
         "IQ"
       ],
-      "eligible_institutions": 61,
+      "eligible_institutions": 62,
       "name": "Iraq",
       "page": "./iraq/",
       "slug": "iraq",
@@ -1029,7 +1029,7 @@
       "country_codes": [
         "IT"
       ],
-      "eligible_institutions": 187,
+      "eligible_institutions": 190,
       "name": "Italy",
       "page": "./italy/",
       "slug": "italy",
@@ -1227,7 +1227,7 @@
       "country_codes": [
         "MO"
       ],
-      "eligible_institutions": 4,
+      "eligible_institutions": 5,
       "name": "Macao",
       "page": "./macao/",
       "slug": "macao",
@@ -1315,7 +1315,7 @@
       "country_codes": [
         "MR"
       ],
-      "eligible_institutions": 1,
+      "eligible_institutions": 2,
       "name": "Mauritania",
       "page": "./mauritania/",
       "slug": "mauritania",
@@ -1458,7 +1458,7 @@
       "country_codes": [
         "NP"
       ],
-      "eligible_institutions": 11,
+      "eligible_institutions": 12,
       "name": "Nepal",
       "page": "./nepal/",
       "slug": "nepal",
@@ -1524,7 +1524,7 @@
       "country_codes": [
         "NG"
       ],
-      "eligible_institutions": 147,
+      "eligible_institutions": 151,
       "name": "Nigeria",
       "page": "./nigeria/",
       "slug": "nigeria",
@@ -1568,7 +1568,7 @@
       "country_codes": [
         "PK"
       ],
-      "eligible_institutions": 124,
+      "eligible_institutions": 125,
       "name": "Pakistan",
       "page": "./pakistan/",
       "slug": "pakistan",
@@ -1656,7 +1656,7 @@
       "country_codes": [
         "PL"
       ],
-      "eligible_institutions": 107,
+      "eligible_institutions": 108,
       "name": "Poland",
       "page": "./poland/",
       "slug": "poland",
@@ -1711,7 +1711,7 @@
       "country_codes": [
         "RO"
       ],
-      "eligible_institutions": 47,
+      "eligible_institutions": 48,
       "name": "Romania",
       "page": "./romania/",
       "slug": "romania",
@@ -1722,7 +1722,7 @@
       "country_codes": [
         "RU"
       ],
-      "eligible_institutions": 150,
+      "eligible_institutions": 152,
       "name": "Russia",
       "page": "./russia/",
       "slug": "russia",
@@ -1733,7 +1733,7 @@
       "country_codes": [
         "RW"
       ],
-      "eligible_institutions": 3,
+      "eligible_institutions": 4,
       "name": "Rwanda",
       "page": "./rwanda/",
       "slug": "rwanda",
@@ -1799,7 +1799,7 @@
       "country_codes": [
         "SA"
       ],
-      "eligible_institutions": 38,
+      "eligible_institutions": 39,
       "name": "Saudi Arabia",
       "page": "./saudi-arabia/",
       "slug": "saudi-arabia",
@@ -1997,7 +1997,7 @@
       "country_codes": [
         "CH"
       ],
-      "eligible_institutions": 60,
+      "eligible_institutions": 61,
       "name": "Switzerland",
       "page": "./switzerland/",
       "slug": "switzerland",
@@ -2052,7 +2052,7 @@
       "country_codes": [
         "TH"
       ],
-      "eligible_institutions": 83,
+      "eligible_institutions": 84,
       "name": "Thailand",
       "page": "./thailand/",
       "slug": "thailand",
@@ -2096,7 +2096,7 @@
       "country_codes": [
         "TN"
       ],
-      "eligible_institutions": 25,
+      "eligible_institutions": 26,
       "name": "Tunisia",
       "page": "./tunisia/",
       "slug": "tunisia",
@@ -2107,7 +2107,7 @@
       "country_codes": [
         "TR"
       ],
-      "eligible_institutions": 143,
+      "eligible_institutions": 144,
       "name": "Türkiye",
       "page": "./turkiye/",
       "slug": "turkiye",
@@ -2195,7 +2195,7 @@
       "country_codes": [
         "US"
       ],
-      "eligible_institutions": 735,
+      "eligible_institutions": 742,
       "name": "United States",
       "page": "./united-states/",
       "slug": "united-states",

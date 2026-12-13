@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "finland",
   "name": "Finland",
   "iso": "FI",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 867,
+    "works_total": 869,
     "first_year": 1992,
     "last_complete_year": 2025,
-    "works_with_pmid": 309
+    "works_with_pmid": 311
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 174,
+      "count": 176,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 402
+      "count": 403
     },
     {
       "id": "T10435",
@@ -361,14 +361,14 @@
       "name": "University of Eastern Finland",
       "ror": "https://ror.org/00cyydd11",
       "type": "education",
-      "works": 154
+      "works": 155
     },
     {
       "id": "I133731052",
       "name": "University of Helsinki",
       "ror": "https://ror.org/040af2s02",
       "type": "education",
-      "works": 145
+      "works": 146
     },
     {
       "id": "I2800424308",
@@ -382,7 +382,7 @@
       "name": "VTT Technical Research Centre of Finland",
       "ror": "https://ror.org/04b181w54",
       "type": "nonprofit",
-      "works": 97
+      "works": 98
     },
     {
       "id": "I9927081",
@@ -548,7 +548,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 85
+      "works": 86
     },
     {
       "iso": "ES",
@@ -558,7 +558,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 69
+      "works": 70
     },
     {
       "iso": "NL",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

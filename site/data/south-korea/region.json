@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "south-korea",
   "name": "South Korea",
   "iso": "KR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3657,
+    "works_total": 3683,
     "first_year": 1993,
     "last_complete_year": 2025,
-    "works_with_pmid": 1660
+    "works_with_pmid": 1673
   },
   "works_by_year": [
     {
@@ -229,7 +229,7 @@
     },
     {
       "year": 2012,
-      "count": 15,
+      "count": 14,
       "partial": false
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 753,
+      "count": 780,
       "partial": true
     }
   ],
@@ -307,17 +307,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1824
+      "count": 1833
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 289
+      "count": 291
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 105
+      "count": 107
     },
     {
       "id": "T10488",
@@ -327,7 +327,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 87
+      "count": 89
     },
     {
       "id": "T11108",
@@ -337,12 +337,12 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 35
+      "count": 36
     },
     {
       "id": "T10324",
       "name": "Microbial bioremediation and biosurfactants",
-      "count": 29
+      "count": 30
     },
     {
       "id": "T10016",
@@ -361,14 +361,14 @@
       "name": "Korea University",
       "ror": "https://ror.org/047dqcg40",
       "type": "education",
-      "works": 372
+      "works": 379
     },
     {
       "id": "I88761825",
       "name": "Korea University of Science and Technology",
       "ror": "https://ror.org/000qzf213",
       "type": "education",
-      "works": 308
+      "works": 310
     },
     {
       "id": "I133437993",
@@ -396,7 +396,7 @@
       "name": "Seoul National University",
       "ror": "https://ror.org/04h9pn542",
       "type": "education",
-      "works": 178
+      "works": 180
     },
     {
       "id": "I35928602",
@@ -410,7 +410,7 @@
       "name": "Konkuk University",
       "ror": "https://ror.org/025h1m602",
       "type": "education",
-      "works": 171
+      "works": 172
     },
     {
       "id": "I4575257",
@@ -438,7 +438,7 @@
       "name": "Chonnam National University",
       "ror": "https://ror.org/05kzjxq56",
       "type": "education",
-      "works": 134
+      "works": 136
     },
     {
       "id": "I28777354",
@@ -452,7 +452,7 @@
       "name": "Chungnam National University",
       "ror": "https://ror.org/0227as991",
       "type": "education",
-      "works": 126
+      "works": 127
     },
     {
       "id": "I4921948",
@@ -519,46 +519,46 @@
       "works": 37
     },
     {
+      "id": "A5068541370",
+      "name": "Dongyeop X. Oh",
+      "works": 37
+    },
+    {
       "id": "A5033936963",
       "name": "Jechan Lee",
       "works": 36
     },
     {
-      "id": "A5068541370",
-      "name": "Dongyeop X. Oh",
-      "works": 36
+      "id": "A5035660410",
+      "name": "Jeyoung Park",
+      "works": 31
     },
     {
       "id": "A5113955747",
       "name": "Young Kyoung Song",
       "works": 31
-    },
-    {
-      "id": "A5035660410",
-      "name": "Jeyoung Park",
-      "works": 30
     }
   ],
   "partner_countries": [
     {
       "iso": "CN",
       "name": "China",
-      "works": 341
+      "works": 343
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 304
+      "works": 307
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 267
+      "works": 270
     },
     {
       "iso": "TW",
       "name": "Taiwan",
-      "works": 98
+      "works": 99
     },
     {
       "iso": "SA",
@@ -568,7 +568,7 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 77
+      "works": 78
     },
     {
       "iso": "CA",
@@ -578,17 +578,17 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 68
+      "works": 70
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 65
+      "works": 67
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 64
+      "works": 66
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 26
+  }
 }

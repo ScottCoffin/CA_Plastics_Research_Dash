@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:24:24Z",
+  "generated_at": "2026-12-13T01:12:25Z",
   "region": "south-korea",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I197347611",
       "name": "Korea University",
       "type": "education",
-      "works": 372,
+      "works": 379,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/047dqcg40",
@@ -28,7 +28,7 @@
       "id": "I88761825",
       "name": "Korea University of Science and Technology",
       "type": "education",
-      "works": 308,
+      "works": 310,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/000qzf213",
@@ -83,7 +83,7 @@
       "id": "I139264467",
       "name": "Seoul National University",
       "type": "education",
-      "works": 178,
+      "works": 180,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04h9pn542",
@@ -109,7 +109,7 @@
       "id": "I24062138",
       "name": "Konkuk University",
       "type": "education",
-      "works": 171,
+      "works": 172,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/025h1m602",
@@ -157,7 +157,7 @@
       "id": "I111277659",
       "name": "Chonnam National University",
       "type": "education",
-      "works": 134,
+      "works": 136,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05kzjxq56",
@@ -181,7 +181,7 @@
       "id": "I196345858",
       "name": "Chungnam National University",
       "type": "education",
-      "works": 126,
+      "works": 127,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0227as991",
@@ -209,7 +209,7 @@
       "id": "I58716616",
       "name": "Korea Institute of Science and Technology",
       "type": "facility",
-      "works": 120,
+      "works": 121,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05kzfa883",
@@ -223,7 +223,7 @@
       "id": "I4210151417",
       "name": "Korea Research Institute of Chemical Technology",
       "type": "facility",
-      "works": 117,
+      "works": 118,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/043k4kk20",
@@ -237,10 +237,22 @@
       "id": "I165507594",
       "name": "Kangwon National University",
       "type": "education",
-      "works": 109,
+      "works": 110,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01mh5ph17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I124633538",
+      "name": "University of Seoul",
+      "type": "education",
+      "works": 93,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05en5nh73",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -254,6 +266,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/0433kqc49",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146429904",
+      "name": "Incheon National University",
+      "type": "education",
+      "works": 91,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xf7p935",
+      "acronyms": [
+        "INU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -272,36 +298,10 @@
       "source": "openalex"
     },
     {
-      "id": "I124633538",
-      "name": "University of Seoul",
-      "type": "education",
-      "works": 91,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05en5nh73",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I146429904",
-      "name": "Incheon National University",
-      "type": "education",
-      "works": 90,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02xf7p935",
-      "acronyms": [
-        "INU"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I80611190",
       "name": "Jeonbuk National University",
       "type": "education",
-      "works": 85,
+      "works": 87,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05q92br09",
@@ -313,7 +313,7 @@
       "id": "I67900169",
       "name": "Chung-Ang University",
       "type": "education",
-      "works": 84,
+      "works": 85,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01r024a98",
@@ -352,7 +352,7 @@
       "id": "I83202590",
       "name": "Jeju National University",
       "type": "education",
-      "works": 68,
+      "works": 69,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05hnb4n85",
@@ -364,13 +364,25 @@
       "id": "I4210100168",
       "name": "Korea Institute of Toxicology",
       "type": "facility",
-      "works": 67,
+      "works": 68,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0159w2913",
       "acronyms": [
         "KIT"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55240360",
+      "name": "Yeungnam University",
+      "type": "education",
+      "works": 67,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05yc6p159",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -389,14 +401,16 @@
       "source": "openalex"
     },
     {
-      "id": "I55240360",
-      "name": "Yeungnam University",
-      "type": "education",
-      "works": 64,
+      "id": "I73616290",
+      "name": "Korea Research Institute of Bioscience and Biotechnology",
+      "type": "facility",
+      "works": 62,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05yc6p159",
-      "acronyms": [],
+      "ror": "https://ror.org/03ep23f07",
+      "acronyms": [
+        "KRIBB"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -415,24 +429,10 @@
       "source": "openalex"
     },
     {
-      "id": "I73616290",
-      "name": "Korea Research Institute of Bioscience and Biotechnology",
-      "type": "facility",
-      "works": 60,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03ep23f07",
-      "acronyms": [
-        "KRIBB"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I57664883",
       "name": "Ajou University",
       "type": "education",
-      "works": 56,
+      "works": 57,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03tzb2h73",
@@ -444,7 +444,7 @@
       "id": "I189442560",
       "name": "Gyeongsang National University",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00saywf64",
@@ -458,7 +458,7 @@
       "id": "I64946176",
       "name": "National Institute of Environmental Research",
       "type": "government",
-      "works": 52,
+      "works": 53,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02xhmzq41",
@@ -472,7 +472,7 @@
       "id": "I148751991",
       "name": "Sogang University",
       "type": "education",
-      "works": 48,
+      "works": 49,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/056tn4839",
@@ -546,7 +546,7 @@
       "id": "I39534123",
       "name": "Gwangju Institute of Science and Technology",
       "type": "education",
-      "works": 36,
+      "works": 37,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/024kbgz78",
@@ -560,7 +560,7 @@
       "id": "I3019177047",
       "name": "Korea Institute of Civil Engineering and Building Technology",
       "type": "government",
-      "works": 35,
+      "works": 36,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035enhp47",
@@ -586,7 +586,7 @@
       "id": "I87111246",
       "name": "Catholic University of Korea",
       "type": "education",
-      "works": 31,
+      "works": 32,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01fpnj063",
@@ -612,7 +612,7 @@
       "id": "I11893660",
       "name": "Mokpo National University",
       "type": "education",
-      "works": 28,
+      "works": 29,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00v81k483",
@@ -873,6 +873,20 @@
       "source": "openalex"
     },
     {
+      "id": "I113409471",
+      "name": "Kumoh National Institute of Technology",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dkjfz60",
+      "acronyms": [
+        "KIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210090949",
       "name": "Korea Environment Institute",
       "type": "government",
@@ -882,20 +896,6 @@
       "ror": "https://ror.org/00bxeqa64",
       "acronyms": [
         "KEI"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I113409471",
-      "name": "Kumoh National Institute of Technology",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05dkjfz60",
-      "acronyms": [
-        "KIT"
       ],
       "aliases": [],
       "source": "openalex"
@@ -1169,6 +1169,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210110928",
+      "name": "Korea Institute of Ceramic Engineering and Technology",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024t5tt95",
+      "acronyms": [
+        "KICET"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I118722661",
       "name": "Kyungsung University",
       "type": "education",
@@ -1177,20 +1191,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/05h9pgm95",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210110928",
-      "name": "Korea Institute of Ceramic Engineering and Technology",
-      "type": "facility",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/024t5tt95",
-      "acronyms": [
-        "KICET"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1403,6 +1403,20 @@
       "source": "openalex"
     },
     {
+      "id": "I2799611809",
+      "name": "Korea Research Institute of Standards and Science",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01az7b475",
+      "acronyms": [
+        "KRISS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I71007489",
       "name": "Kyungnam University",
       "type": "education",
@@ -1424,20 +1438,6 @@
       "ror": "https://ror.org/04gzcxt97",
       "acronyms": [
         "KRRI"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799611809",
-      "name": "Korea Research Institute of Standards and Science",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01az7b475",
-      "acronyms": [
-        "KRISS"
       ],
       "aliases": [],
       "source": "openalex"

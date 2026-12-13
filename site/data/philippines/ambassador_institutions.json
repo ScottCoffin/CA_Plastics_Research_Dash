@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:47:11Z",
+  "generated_at": "2026-12-13T01:05:18Z",
   "region": "philippines",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I24245652",
       "name": "Mindanao State University – Iligan Institute of Technology",
       "type": "education",
-      "works": 83,
+      "works": 85,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00qemyc07",
@@ -28,7 +28,7 @@
       "id": "I5996616",
       "name": "De La Salle University",
       "type": "education",
-      "works": 57,
+      "works": 58,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04xftk194",
@@ -66,7 +66,7 @@
       "id": "I354071399",
       "name": "Mindanao State University",
       "type": "education",
-      "works": 34,
+      "works": 35,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/026441d17",
@@ -78,7 +78,7 @@
       "id": "I222344740",
       "name": "Mindanao State University Naawan",
       "type": "education",
-      "works": 31,
+      "works": 32,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01f51gm92",
@@ -339,6 +339,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210118924",
+      "name": "Department of Education",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029705428",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I99714305",
       "name": "Silliman University",
       "type": "education",
@@ -346,18 +358,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01ry6r150",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210118924",
-      "name": "Department of Education",
-      "type": "government",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/029705428",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -775,6 +775,18 @@
       "source": "openalex"
     },
     {
+      "id": "I262857778",
+      "name": "University of Mindanao",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mpnf546",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I189869855",
       "name": "Cebu Normal University",
       "type": "education",
@@ -942,18 +954,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03aabbc27",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I262857778",
-      "name": "University of Mindanao",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00mpnf546",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

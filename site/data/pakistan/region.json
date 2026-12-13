@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "pakistan",
   "name": "Pakistan",
   "iso": "PK",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1349,
+    "works_total": 1365,
     "first_year": 2003,
     "last_complete_year": 2025,
-    "works_with_pmid": 384
+    "works_with_pmid": 387
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 323,
+      "count": 339,
       "partial": true
     }
   ],
@@ -307,17 +307,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 650
+      "count": 659
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 114
+      "count": 115
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 58
+      "count": 59
     },
     {
       "id": "T11672",
@@ -361,84 +361,84 @@
       "name": "University of Agriculture Faisalabad",
       "ror": "https://ror.org/054d77k59",
       "type": "education",
-      "works": 138
+      "works": 140
     },
     {
       "id": "I194348271",
       "name": "Government College University, Faisalabad",
       "ror": "https://ror.org/051zgra59",
       "type": "education",
-      "works": 137
+      "works": 138
     },
     {
       "id": "I172780181",
       "name": "University of the Punjab",
       "ror": "https://ror.org/011maz450",
       "type": "education",
-      "works": 128
+      "works": 129
     },
     {
       "id": "I16076960",
       "name": "COMSATS University Islamabad",
       "ror": "https://ror.org/00nqqvk19",
       "type": "education",
-      "works": 91
+      "works": 92
     },
     {
       "id": "I929597975",
       "name": "National University of Sciences and Technology",
       "ror": "https://ror.org/03w2j5y17",
       "type": "education",
-      "works": 86
+      "works": 88
     },
     {
       "id": "I12469534",
       "name": "Quaid-i-Azam University",
       "ror": "https://ror.org/04s9hft57",
       "type": "education",
-      "works": 77
+      "works": 78
     },
     {
       "id": "I43879129",
       "name": "Government College University, Lahore",
       "ror": "https://ror.org/040gec961",
       "type": "education",
-      "works": 71
+      "works": 72
     },
     {
       "id": "I142204992",
       "name": "University of Lahore",
       "ror": "https://ror.org/051jrjw38",
       "type": "education",
-      "works": 57
+      "works": 58
     },
     {
       "id": "I79839403",
       "name": "University of Veterinary and Animal Sciences",
       "ror": "https://ror.org/00g325k81",
       "type": "education",
-      "works": 53
+      "works": 55
     },
     {
       "id": "I174731842",
       "name": "Islamia University of Bahawalpur",
       "ror": "https://ror.org/002rc4w13",
       "type": "education",
-      "works": 52
+      "works": 54
     },
     {
       "id": "I193670377",
       "name": "University of Karachi",
       "ror": "https://ror.org/05bbbc791",
       "type": "education",
-      "works": 51
+      "works": 52
     },
     {
       "id": "I5100685",
       "name": "University of Education",
       "ror": "https://ror.org/052z7nw84",
       "type": "education",
-      "works": 48
+      "works": 49
     },
     {
       "id": "I4387153245",
@@ -543,17 +543,17 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 366
+      "works": 370
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 204
+      "works": 207
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 93
+      "works": 95
     },
     {
       "iso": "MY",
@@ -563,7 +563,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 64
+      "works": 65
     },
     {
       "iso": "KR",
@@ -578,7 +578,7 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 48
+      "works": 49
     },
     {
       "iso": "DE",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 16
+  }
 }

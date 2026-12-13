@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "mexico",
   "name": "Mexico",
   "iso": "MX",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1099,
+    "works_total": 1114,
     "first_year": 1988,
     "last_complete_year": 2025,
-    "works_with_pmid": 389
+    "works_with_pmid": 393
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 239,
+      "count": 254,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 577
+      "count": 589
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 71
+      "count": 72
     },
     {
       "id": "T10488",
@@ -322,7 +322,7 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 19
+      "count": 20
     },
     {
       "id": "T10389",
@@ -361,14 +361,14 @@
       "name": "Universidad Nacional Autónoma de México",
       "ror": "https://ror.org/01tmp8f25",
       "type": "education",
-      "works": 267
+      "works": 271
     },
     {
       "id": "I59361560",
       "name": "Instituto Politécnico Nacional",
       "ror": "https://ror.org/059sp8j34",
       "type": "education",
-      "works": 183
+      "works": 185
     },
     {
       "id": "I98461037",
@@ -382,35 +382,35 @@
       "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
       "ror": "https://ror.org/009eqmr18",
       "type": "facility",
-      "works": 98
+      "works": 100
     },
     {
       "id": "I4210090124",
       "name": "Tecnológico Nacional de México",
       "ror": "https://ror.org/00davry38",
       "type": "government",
-      "works": 97
+      "works": 98
     },
     {
       "id": "I4405269384",
       "name": "Instituto de Ciencias del Mar y Limnología",
       "ror": "https://ror.org/040wdye98",
       "type": "facility",
-      "works": 76
+      "works": 78
     },
     {
       "id": "I200362191",
       "name": "Universidad Autónoma Metropolitana",
       "ror": "https://ror.org/02kta5139",
       "type": "education",
-      "works": 61
+      "works": 62
     },
     {
       "id": "I4210165284",
       "name": "El Colegio de la Frontera Sur",
       "ror": "https://ror.org/05bpb0y22",
       "type": "facility",
-      "works": 55
+      "works": 56
     },
     {
       "id": "I193181351",
@@ -431,28 +431,28 @@
       "name": "Universidad Autónoma de Baja California",
       "ror": "https://ror.org/05xwcq167",
       "type": "education",
-      "works": 51
+      "works": 52
     },
     {
       "id": "I129858807",
       "name": "Universidad de Guanajuato",
       "ror": "https://ror.org/058cjye32",
       "type": "education",
-      "works": 40
+      "works": 43
     },
     {
       "id": "I169046204",
       "name": "Universidad Autónoma de Nuevo León",
       "ror": "https://ror.org/01fh86n78",
       "type": "education",
-      "works": 40
+      "works": 41
     },
     {
       "id": "I196375840",
       "name": "Universidad Autónoma de Sinaloa",
       "ror": "https://ror.org/05g1mh260",
       "type": "education",
-      "works": 38
+      "works": 39
     },
     {
       "id": "I196664497",
@@ -466,12 +466,12 @@
     {
       "id": "A5114219774",
       "name": "V.C. Shruti",
-      "works": 57
+      "works": 58
     },
     {
       "id": "A5030240930",
       "name": "Gurusamy Kutralam-Muniasamy",
-      "works": 55
+      "works": 56
     },
     {
       "id": "A5071913656",
@@ -486,17 +486,17 @@
     {
       "id": "A5037643486",
       "name": "Mariana V. Capparelli",
-      "works": 29
+      "works": 30
+    },
+    {
+      "id": "A5033688749",
+      "name": "Alethia Vázquez‐Morillas",
+      "works": 23
     },
     {
       "id": "A5079149819",
       "name": "Juan Carlos Álvarez‐Zeferino",
       "works": 23
-    },
-    {
-      "id": "A5033688749",
-      "name": "Alethia Vázquez‐Morillas",
-      "works": 22
     },
     {
       "id": "A5076385686",
@@ -529,13 +529,13 @@
       "works": 15
     },
     {
-      "id": "A5000965589",
-      "name": "José R. Rivera-Hernández",
-      "works": 14
+      "id": "A5034301149",
+      "name": "Gladys Valencia-Castañeda",
+      "works": 15
     },
     {
-      "id": "A5004720639",
-      "name": "Francisco Rodríguez‐González",
+      "id": "A5000965589",
+      "name": "José R. Rivera-Hernández",
       "works": 14
     }
   ],
@@ -548,7 +548,7 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 90
+      "works": 91
     },
     {
       "iso": "IN",
@@ -588,7 +588,7 @@
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 29
+      "works": 30
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 14
+  }
 }

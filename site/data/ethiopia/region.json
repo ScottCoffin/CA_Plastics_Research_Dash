@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "ethiopia",
   "name": "Ethiopia",
   "iso": "ET",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 247,
+    "works_total": 252,
     "first_year": 2002,
     "last_complete_year": 2025,
     "works_with_pmid": 58
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 53,
+      "count": 58,
       "partial": true
     }
   ],
@@ -312,7 +312,7 @@
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 27
+      "count": 28
     },
     {
       "id": "T10513",
@@ -340,6 +340,11 @@
       "count": 5
     },
     {
+      "id": "T10783",
+      "name": "Additive Manufacturing and 3D Printing Technologies",
+      "count": 5
+    },
+    {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
       "count": 5
@@ -347,11 +352,6 @@
     {
       "id": "T11672",
       "name": "Recycling and utilization of industrial and municipal waste in materials production",
-      "count": 5
-    },
-    {
-      "id": "T12920",
-      "name": "Healthcare and Environmental Waste Management",
       "count": 5
     }
   ],
@@ -361,14 +361,14 @@
       "name": "Bahir Dar University",
       "ror": "https://ror.org/01670bg46",
       "type": "education",
-      "works": 45
+      "works": 47
     },
     {
       "id": "I1443707",
       "name": "Jimma University",
       "ror": "https://ror.org/05eer8g02",
       "type": "education",
-      "works": 30
+      "works": 31
     },
     {
       "id": "I4537092",
@@ -382,7 +382,7 @@
       "name": "Adama Science and Technology University",
       "ror": "https://ror.org/02ccba128",
       "type": "education",
-      "works": 16
+      "works": 17
     },
     {
       "id": "I4210129636",
@@ -441,6 +441,13 @@
       "works": 7
     },
     {
+      "id": "I301615471",
+      "name": "Wollega University",
+      "ror": "https://ror.org/00316zc91",
+      "type": "education",
+      "works": 6
+    },
+    {
       "id": "I4210101494",
       "name": "Wolaita Sodo University",
       "ror": "https://ror.org/0106a2j17",
@@ -451,13 +458,6 @@
       "id": "I4387155077",
       "name": "Kombolcha Institute of Technology",
       "ror": "https://ror.org/0527hfq87",
-      "type": "education",
-      "works": 6
-    },
-    {
-      "id": "I4405257672",
-      "name": "Oda Bultum University",
-      "ror": "https://ror.org/05j2hty04",
       "type": "education",
       "works": 6
     }
@@ -499,6 +499,11 @@
       "works": 3
     },
     {
+      "id": "A5033001816",
+      "name": "Asmare Tezera Admase",
+      "works": 3
+    },
+    {
       "id": "A5045683676",
       "name": "Tabarak Malik",
       "works": 3
@@ -531,11 +536,6 @@
     {
       "id": "A5001732918",
       "name": "Lejalem Haile Zegeye",
-      "works": 2
-    },
-    {
-      "id": "A5002755129",
-      "name": "Zewdu Teshome Awlachew",
       "works": 2
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

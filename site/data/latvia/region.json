@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "latvia",
   "name": "Latvia",
   "iso": "LV",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 125,
+    "works_total": 128,
     "first_year": 1991,
     "last_complete_year": 2025,
     "works_with_pmid": 23
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 21,
+      "count": 24,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 49
+      "count": 52
     },
     {
       "id": "T10435",
@@ -368,14 +368,14 @@
       "name": "University of Latvia",
       "ror": "https://ror.org/05g3mes96",
       "type": "education",
-      "works": 44
+      "works": 45
     },
     {
       "id": "I4210119855",
       "name": "Latvian Institute of Aquatic Ecology",
       "ror": "https://ror.org/02m6g7c72",
       "type": "facility",
-      "works": 21
+      "works": 22
     },
     {
       "id": "I4210115056",
@@ -396,7 +396,14 @@
       "name": "Daugavpils University",
       "ror": "https://ror.org/01mrkb883",
       "type": "education",
-      "works": 6
+      "works": 7
+    },
+    {
+      "id": "I4210088510",
+      "name": "Institute of Food Safety, Animal Health and Environment “BIOR”",
+      "ror": "https://ror.org/0041k0688",
+      "type": "facility",
+      "works": 5
     },
     {
       "id": "I4210102248",
@@ -404,13 +411,6 @@
       "ror": "https://ror.org/01a92vw29",
       "type": "facility",
       "works": 4
-    },
-    {
-      "id": "I4210088510",
-      "name": "Institute of Food Safety, Animal Health and Environment “BIOR”",
-      "ror": "https://ror.org/0041k0688",
-      "type": "facility",
-      "works": 3
     },
     {
       "id": "I4210095284",
@@ -466,7 +466,7 @@
     {
       "id": "A5061388987",
       "name": "Inta Dimante‐Deimantovica",
-      "works": 15
+      "works": 16
     },
     {
       "id": "A5007290911",
@@ -476,7 +476,7 @@
     {
       "id": "A5034606752",
       "name": "Ieva Putna-Nīmane",
-      "works": 8
+      "works": 9
     },
     {
       "id": "A5002821020",
@@ -548,12 +548,12 @@
     {
       "iso": "DK",
       "name": "Denmark",
-      "works": 11
+      "works": 12
     },
     {
       "iso": "PL",
       "name": "Poland",
-      "works": 11
+      "works": 12
     },
     {
       "iso": "NO",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

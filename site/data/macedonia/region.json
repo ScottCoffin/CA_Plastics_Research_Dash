@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "macedonia",
   "name": "Macedonia",
   "iso": "MK",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 22,
+    "works_total": 23,
     "first_year": 2007,
     "last_complete_year": 2025,
     "works_with_pmid": 5
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 9,
+      "count": 10,
       "partial": true
     }
   ],
@@ -335,6 +335,11 @@
       "count": 1
     },
     {
+      "id": "T11002",
+      "name": "Indoor Air Quality and Microbial Exposure",
+      "count": 1
+    },
+    {
       "id": "T11528",
       "name": "Lichen and fungal ecology",
       "count": 1
@@ -347,11 +352,6 @@
     {
       "id": "T12095",
       "name": "Vehicle emissions and performance",
-      "count": 1
-    },
-    {
-      "id": "T12938",
-      "name": "Material Selection and Properties",
       "count": 1
     }
   ],
@@ -388,6 +388,13 @@
       "id": "I124793430",
       "name": "State University of Tetova",
       "ror": "https://ror.org/01e4kx996",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4387156202",
+      "name": "International Vision University",
+      "ror": "https://ror.org/04xfnd416",
       "type": "education",
       "works": 1
     },
@@ -589,5 +596,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

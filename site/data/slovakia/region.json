@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "slovakia",
   "name": "Slovakia",
   "iso": "SK",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 174,
+    "works_total": 175,
     "first_year": 2005,
     "last_complete_year": 2025,
-    "works_with_pmid": 41
+    "works_with_pmid": 42
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 36,
+      "count": 37,
       "partial": true
     }
   ],
@@ -337,7 +337,7 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 3
+      "count": 4
     },
     {
       "id": "T10687",
@@ -375,7 +375,7 @@
       "name": "Technical University of Košice",
       "ror": "https://ror.org/05xm08015",
       "type": "education",
-      "works": 28
+      "works": 29
     },
     {
       "id": "I128193699",
@@ -563,7 +563,7 @@
     {
       "iso": "UA",
       "name": "Ukraine",
-      "works": 6
+      "works": 7
     },
     {
       "iso": "CA",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

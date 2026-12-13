@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "qatar",
   "name": "Qatar",
   "iso": "QA",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 223,
+    "works_total": 226,
     "first_year": 2010,
     "last_complete_year": 2025,
-    "works_with_pmid": 72
+    "works_with_pmid": 75
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 46,
+      "count": 49,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 91
+      "count": 93
     },
     {
       "id": "T10435",
@@ -317,7 +317,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 10
+      "count": 11
     },
     {
       "id": "T10661",
@@ -361,28 +361,28 @@
       "name": "Qatar University",
       "ror": "https://ror.org/00yhnba62",
       "type": "education",
-      "works": 137
+      "works": 139
     },
     {
       "id": "I4210144839",
       "name": "Hamad bin Khalifa University",
       "ror": "https://ror.org/03eyq4y97",
       "type": "education",
-      "works": 78
+      "works": 81
     },
     {
       "id": "I92528248",
       "name": "Qatar Foundation",
       "ror": "https://ror.org/01cawbq05",
       "type": "nonprofit",
-      "works": 53
+      "works": 54
     },
     {
       "id": "I58152225",
       "name": "Texas A&M University at Qatar",
       "ror": "https://ror.org/03vb4dm14",
       "type": "education",
-      "works": 11
+      "works": 13
     },
     {
       "id": "I4210136017",
@@ -410,6 +410,13 @@
       "name": "ExxonMobil (Qatar)",
       "ror": "https://ror.org/00pfnk039",
       "type": "company",
+      "works": 2
+    },
+    {
+      "id": "I4210105992",
+      "name": "Qatar Science and Technology Park",
+      "ror": "https://ror.org/01gshyb58",
+      "type": "archive",
       "works": 2
     },
     {
@@ -453,13 +460,6 @@
       "ror": "https://ror.org/00j4as432",
       "type": "government",
       "works": 1
-    },
-    {
-      "id": "I4210105992",
-      "name": "Qatar Science and Technology Park",
-      "ror": "https://ror.org/01gshyb58",
-      "type": "archive",
-      "works": 1
     }
   ],
   "top_researchers": [
@@ -481,7 +481,7 @@
     {
       "id": "A5044263788",
       "name": "Zubair Khalid Baig Moghal",
-      "works": 23
+      "works": 24
     },
     {
       "id": "A5069459556",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

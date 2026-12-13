@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "new-zealand",
   "name": "New Zealand",
   "iso": "NZ",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 592,
+    "works_total": 601,
     "first_year": 1963,
     "last_complete_year": 2025,
-    "works_with_pmid": 206
+    "works_with_pmid": 207
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 69,
+      "count": 78,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 331
+      "count": 336
     },
     {
       "id": "T10661",
@@ -361,7 +361,7 @@
       "name": "University of Auckland",
       "ror": "https://ror.org/03b94tp07",
       "type": "education",
-      "works": 181
+      "works": 183
     },
     {
       "id": "I185492890",
@@ -375,7 +375,7 @@
       "name": "University of Otago",
       "ror": "https://ror.org/01jmxt844",
       "type": "education",
-      "works": 69
+      "works": 71
     },
     {
       "id": "I51158804",
@@ -396,7 +396,7 @@
       "name": "University of Waikato",
       "ror": "https://ror.org/013fsnh78",
       "type": "education",
-      "works": 40
+      "works": 41
     },
     {
       "id": "I154136665",
@@ -445,20 +445,20 @@
       "name": "Lincoln University",
       "ror": "https://ror.org/04ps1r162",
       "type": "education",
-      "works": 14
-    },
-    {
-      "id": "I45935490",
-      "name": "National Institute of Water and Atmospheric Research",
-      "ror": "https://ror.org/04hxcaz34",
-      "type": "facility",
-      "works": 13
+      "works": 15
     },
     {
       "id": "I99121787",
       "name": "MacDiarmid Institute for Advanced Materials and Nanotechnology",
       "ror": "https://ror.org/04gjfdj81",
       "type": "facility",
+      "works": 15
+    },
+    {
+      "id": "I4405260297",
+      "name": "Bioeconomy Science Institute",
+      "ror": "https://ror.org/03j13xx78",
+      "type": "government",
       "works": 13
     }
   ],
@@ -489,14 +489,14 @@
       "works": 19
     },
     {
-      "id": "A5062336642",
-      "name": "Gavin Lear",
+      "id": "A5025275857",
+      "name": "Simon F. Thrush",
       "works": 16
     },
     {
-      "id": "A5025275857",
-      "name": "Simon F. Thrush",
-      "works": 15
+      "id": "A5062336642",
+      "name": "Gavin Lear",
+      "works": 16
     },
     {
       "id": "A5033118920",
@@ -546,24 +546,24 @@
       "works": 108
     },
     {
+      "iso": "CN",
+      "name": "China",
+      "works": 83
+    },
+    {
       "iso": "GB",
       "name": "United Kingdom",
       "works": 80
     },
     {
-      "iso": "CN",
-      "name": "China",
-      "works": 79
-    },
-    {
       "iso": "US",
       "name": "United States",
-      "works": 71
+      "works": 72
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 44
+      "works": 45
     },
     {
       "iso": "DE",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 7
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "cyprus",
   "name": "Cyprus",
   "iso": "CY",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 163,
+    "works_total": 167,
     "first_year": 1991,
     "last_complete_year": 2025,
-    "works_with_pmid": 41
+    "works_with_pmid": 43
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 35,
+      "count": 39,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 90
+      "count": 93
     },
     {
       "id": "T11375",
@@ -361,14 +361,14 @@
       "name": "Near East University",
       "ror": "https://ror.org/02x8svs93",
       "type": "education",
-      "works": 36
+      "works": 37
     },
     {
       "id": "I34771391",
       "name": "University of Cyprus",
       "ror": "https://ror.org/02qjrjx09",
       "type": "education",
-      "works": 33
+      "works": 34
     },
     {
       "id": "I163151358",
@@ -389,14 +389,14 @@
       "name": "Cyprus International University",
       "ror": "https://ror.org/04mk5mk38",
       "type": "education",
-      "works": 11
+      "works": 12
     },
     {
       "id": "I17389662",
       "name": "University of Nicosia",
       "ror": "https://ror.org/04v18t651",
       "type": "education",
-      "works": 10
+      "works": 11
     },
     {
       "id": "I36515993",
@@ -410,12 +410,19 @@
       "name": "Frederick University",
       "ror": "https://ror.org/05d8tf882",
       "type": "education",
-      "works": 6
+      "works": 7
     },
     {
       "id": "I4210118953",
       "name": "Department of Fisheries and Marine Research",
       "ror": "https://ror.org/02b5y2p11",
+      "type": "government",
+      "works": 7
+    },
+    {
+      "id": "I4210155077",
+      "name": "Ministry of Agriculture, Natural Resources and Environment",
+      "ror": "https://ror.org/048fraw27",
       "type": "government",
       "works": 6
     },
@@ -425,13 +432,6 @@
       "ror": "https://ror.org/03fh6pa75",
       "type": "nonprofit",
       "works": 6
-    },
-    {
-      "id": "I4210155077",
-      "name": "Ministry of Agriculture, Natural Resources and Environment",
-      "ror": "https://ror.org/048fraw27",
-      "type": "government",
-      "works": 5
     },
     {
       "id": "I4210165134",
@@ -455,10 +455,10 @@
       "works": 3
     },
     {
-      "id": "I4405259283",
-      "name": "Citizens in Power",
-      "ror": "https://ror.org/020tvxc43",
-      "type": "nonprofit",
+      "id": "I201118511",
+      "name": "European University Cyprus",
+      "ror": "https://ror.org/04xp48827",
+      "type": "education",
       "works": 3
     }
   ],
@@ -543,7 +543,7 @@
     {
       "iso": "GR",
       "name": "Greece",
-      "works": 45
+      "works": 48
     },
     {
       "iso": "GB",
@@ -568,7 +568,7 @@
     {
       "iso": "NG",
       "name": "Nigeria",
-      "works": 13
+      "works": 14
     },
     {
       "iso": "TR",
@@ -576,19 +576,19 @@
       "works": 11
     },
     {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 10
+    },
+    {
       "iso": "IN",
       "name": "India",
       "works": 9
     },
     {
-      "iso": "SA",
-      "name": "Saudi Arabia",
+      "iso": "IQ",
+      "name": "Iraq",
       "works": 9
-    },
-    {
-      "iso": "CN",
-      "name": "China",
-      "works": 8
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 4
+  }
 }

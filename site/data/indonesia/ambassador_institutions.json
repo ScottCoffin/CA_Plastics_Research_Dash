@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:13:18Z",
+  "generated_at": "2026-12-13T00:53:33Z",
   "region": "indonesia",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I4387154144",
       "name": "National Research and Innovation Agency",
       "type": "government",
-      "works": 389,
+      "works": 391,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hmjzt55",
@@ -30,7 +30,7 @@
       "id": "I11855966",
       "name": "Diponegoro University",
       "type": "education",
-      "works": 307,
+      "works": 312,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/056bjta22",
@@ -44,7 +44,7 @@
       "id": "I98301867",
       "name": "Hasanuddin University",
       "type": "education",
-      "works": 270,
+      "works": 271,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00da1gf19",
@@ -70,7 +70,7 @@
       "id": "I177055848",
       "name": "University of Brawijaya",
       "type": "education",
-      "works": 238,
+      "works": 240,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01wk3d929",
@@ -79,25 +79,25 @@
       "source": "openalex"
     },
     {
-      "id": "I205133468",
-      "name": "Universitas Airlangga",
+      "id": "I21881038",
+      "name": "IPB University",
       "type": "education",
-      "works": 210,
+      "works": 211,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04ctejd88",
+      "ror": "https://ror.org/05smgpd89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I21881038",
-      "name": "IPB University",
+      "id": "I205133468",
+      "name": "Universitas Airlangga",
       "type": "education",
-      "works": 209,
+      "works": 211,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05smgpd89",
+      "ror": "https://ror.org/04ctejd88",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -132,7 +132,7 @@
       "id": "I165230279",
       "name": "Universitas Gadjah Mada",
       "type": "education",
-      "works": 169,
+      "works": 170,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03ke6d638",
@@ -160,7 +160,7 @@
       "id": "I91819753",
       "name": "Padjadjaran University",
       "type": "education",
-      "works": 153,
+      "works": 154,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00xqf8t64",
@@ -210,7 +210,7 @@
       "id": "I92961808",
       "name": "Riau University",
       "type": "education",
-      "works": 127,
+      "works": 128,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00nk7p507",
@@ -222,7 +222,7 @@
       "id": "I168180000",
       "name": "University of Mataram",
       "type": "education",
-      "works": 124,
+      "works": 126,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00fq07k50",
@@ -246,7 +246,7 @@
       "id": "I3129486149",
       "name": "Universitas Jember",
       "type": "education",
-      "works": 94,
+      "works": 96,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/049f0ha78",
@@ -286,7 +286,7 @@
       "id": "I271888150",
       "name": "Sriwijaya University",
       "type": "education",
-      "works": 89,
+      "works": 90,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/030bmb197",
@@ -314,6 +314,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05sbm1c04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105059",
+      "name": "Universitas Muhammadiyah Malang",
+      "type": "education",
+      "works": 70,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01j1wt659",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -367,18 +379,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210105059",
-      "name": "Universitas Muhammadiyah Malang",
-      "type": "education",
-      "works": 68,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01j1wt659",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I35304288",
       "name": "Universitas Halu Oleo",
       "type": "education",
@@ -427,6 +427,18 @@
       "source": "openalex"
     },
     {
+      "id": "I166073570",
+      "name": "Binus University",
+      "type": "education",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03zmf4s77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210086941",
       "name": "Ministry of Marine Affairs and Fisheries",
       "type": "government",
@@ -441,13 +453,13 @@
       "source": "openalex"
     },
     {
-      "id": "I166073570",
-      "name": "Binus University",
+      "id": "I4210120396",
+      "name": "Sumatera Institute of Technology",
       "type": "education",
       "works": 58,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03zmf4s77",
+      "ror": "https://ror.org/02jktx121",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -460,18 +472,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01jf74q70",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210120396",
-      "name": "Sumatera Institute of Technology",
-      "type": "education",
-      "works": 56,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02jktx121",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -518,7 +518,7 @@
       "id": "I3130588412",
       "name": "Sultan Ageng Tirtayasa University",
       "type": "education",
-      "works": 49,
+      "works": 50,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05dmr4w13",
@@ -530,10 +530,34 @@
       "id": "I12176630",
       "name": "Tanjungpura University",
       "type": "education",
-      "works": 49,
+      "works": 50,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04exz5k48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3020190299",
+      "name": "Universitas Islam Negeri Maulana Malik Ibrahim",
+      "type": "education",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03a8hhw69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I42264441",
+      "name": "Lambung Mangkurat University",
+      "type": "education",
+      "works": 49,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01khn0w07",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -551,30 +575,6 @@
       "source": "openalex"
     },
     {
-      "id": "I3020190299",
-      "name": "Universitas Islam Negeri Maulana Malik Ibrahim",
-      "type": "education",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03a8hhw69",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I42264441",
-      "name": "Lambung Mangkurat University",
-      "type": "education",
-      "works": 48,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01khn0w07",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I261079859",
       "name": "Jenderal Soedirman University",
       "type": "education",
@@ -582,6 +582,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02fckb719",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130850664",
+      "name": "Malikussaleh University",
+      "type": "education",
+      "works": 47,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03c21xx79",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -599,18 +611,6 @@
       "source": "openalex"
     },
     {
-      "id": "I3130850664",
-      "name": "Malikussaleh University",
-      "type": "education",
-      "works": 46,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03c21xx79",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I2608206482",
       "name": "Universitas Ahmad Dahlan",
       "type": "education",
@@ -618,6 +618,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03hn13397",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4429535",
+      "name": "State University of Makassar",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05fzw1z08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -635,13 +647,25 @@
       "source": "openalex"
     },
     {
-      "id": "I4429535",
-      "name": "State University of Makassar",
+      "id": "I4210137904",
+      "name": "Universitas Islam Negeri Sumatera Utara",
       "type": "education",
-      "works": 44,
+      "works": 43,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05fzw1z08",
+      "ror": "https://ror.org/03z1wm043",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3133131564",
+      "name": "Universitas Pattimura",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0091hm651",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -654,30 +678,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/000pmrk50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3133131564",
-      "name": "Universitas Pattimura",
-      "type": "education",
-      "works": 42,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0091hm651",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210137904",
-      "name": "Universitas Islam Negeri Sumatera Utara",
-      "type": "education",
-      "works": 41,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03z1wm043",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -710,7 +710,7 @@
       "id": "I4210153860",
       "name": "State University of Gorontalo",
       "type": "education",
-      "works": 38,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05417j740",
@@ -734,7 +734,7 @@
       "id": "I140942544",
       "name": "Tadulako University",
       "type": "education",
-      "works": 37,
+      "works": 38,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01z0mc198",
@@ -746,7 +746,7 @@
       "id": "I4210127958",
       "name": "Universitas Dian Nuswantoro",
       "type": "education",
-      "works": 36,
+      "works": 37,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02csxcg02",
@@ -779,6 +779,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4405261658",
+      "name": "Politeknik Negeri Malang",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n29k456",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1102219",
+      "name": "Tarumanagara University",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04r0rbk24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I47755478",
       "name": "University of Bengkulu",
       "type": "education",
@@ -798,30 +822,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00vc1fz20",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405261658",
-      "name": "Politeknik Negeri Malang",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05n29k456",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1102219",
-      "name": "Tarumanagara University",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04r0rbk24",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -911,6 +911,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210113440",
+      "name": "Institut Teknologi Kalimantan",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xcgh759",
+      "acronyms": [
+        "ITK"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210139804",
       "name": "Universitas Tidar",
       "type": "education",
@@ -931,20 +945,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/03zwesg40",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210113440",
-      "name": "Institut Teknologi Kalimantan",
-      "type": "education",
-      "works": 25,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xcgh759",
-      "acronyms": [
-        "ITK"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1021,6 +1021,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405254668",
+      "name": "Politeknik Negeri Lhokseumawe",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023p80x55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210100705",
       "name": "Universitas Muhammadiyah Sidoarjo",
       "type": "education",
@@ -1045,6 +1057,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210087129",
+      "name": "University of Muhammadiyah Mataram",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0037nyg09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210116576",
       "name": "Universitas Muslim Indonesia",
       "type": "education",
@@ -1057,13 +1081,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210087129",
-      "name": "University of Muhammadiyah Mataram",
+      "id": "I4210158908",
+      "name": "Universitas Pembangunan Nasional Veteran Jakarta",
       "type": "education",
       "works": 21,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0037nyg09",
+      "ror": "https://ror.org/05b4za178",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1088,18 +1112,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05007jy86",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405254668",
-      "name": "Politeknik Negeri Lhokseumawe",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/023p80x55",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1141,18 +1153,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210158908",
-      "name": "Universitas Pembangunan Nasional Veteran Jakarta",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05b4za178",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3131189940",
       "name": "University of National Education",
       "type": "education",
@@ -1189,6 +1189,18 @@
       "source": "openalex"
     },
     {
+      "id": "I102669525",
+      "name": "Pelita Harapan University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02qhjtc16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405259419",
       "name": "Politeknik Perkapalan Negeri Surabaya",
       "type": "education",
@@ -1196,6 +1208,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/027fxah32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I190243414",
+      "name": "President University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04w4pwd42",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1225,30 +1249,6 @@
       "source": "openalex"
     },
     {
-      "id": "I102669525",
-      "name": "Pelita Harapan University",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02qhjtc16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I190243414",
-      "name": "President University",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04w4pwd42",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4387155854",
       "name": "Universitas Nahdlatul Ulama Surabaya",
       "type": "education",
@@ -1273,6 +1273,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210157166",
+      "name": "Universitas Pamulang",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05x6rt433",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I161010349",
       "name": "Atma Jaya Catholic University of Indonesia",
       "type": "education",
@@ -1280,6 +1292,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hd2zk59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210096893",
+      "name": "North Sumatra Islamic University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00tas1680",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1381,13 +1405,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210096893",
-      "name": "North Sumatra Islamic University",
+      "id": "I4210113684",
+      "name": "Universitas Ciputra",
       "type": "education",
       "works": 14,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00tas1680",
+      "ror": "https://ror.org/01zj4g759",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1424,18 +1448,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05qbksn05",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210157166",
-      "name": "Universitas Pamulang",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05x6rt433",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1484,18 +1496,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03r7ras86",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210113684",
-      "name": "Universitas Ciputra",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01zj4g759",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1803,6 +1803,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210157038",
+      "name": "Siliwangi University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05efq3455",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405279387",
       "name": "Universitas Bina Bangsa",
       "type": "education",
@@ -1995,18 +2007,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210157038",
-      "name": "Siliwangi University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05efq3455",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3132714249",
       "name": "Universitas Borneo Tarakan",
       "type": "education",
@@ -2014,6 +2014,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/031jjng67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094250",
+      "name": "Universitas Dehasen Bengkulu",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00hy0st98",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2134,6 +2146,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00eb9kv84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405274936",
+      "name": "Politeknik Negeri Manado",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mmcvq08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2321,18 +2345,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405274936",
-      "name": "Politeknik Negeri Manado",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02mmcvq08",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405276578",
       "name": "Politeknik Negeri Padang",
       "type": "education",
@@ -2381,18 +2393,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210094250",
-      "name": "Universitas Dehasen Bengkulu",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00hy0st98",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4401200288",
       "name": "Universitas Gorontalo",
       "type": "education",
@@ -2412,6 +2412,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ghynn27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405260600",
+      "name": "Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040k7wk82",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2719,13 +2731,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405260600",
-      "name": "Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan",
+      "id": "I4405258964",
+      "name": "Universitas Hamzanwadi",
       "type": "education",
       "works": 6,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/040k7wk82",
+      "ror": "https://ror.org/01g3c3365",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2959,6 +2971,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405273672",
+      "name": "Institut Agama Islam Negeri Bone",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008qz6n94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210111398",
       "name": "Institut Seni Indonesia Denpasar",
       "type": "education",
@@ -3187,18 +3211,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405258964",
-      "name": "Universitas Hamzanwadi",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01g3c3365",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210104490",
       "name": "Universitas Islam Jember",
       "type": "education",
@@ -3242,6 +3254,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/009an6378",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210150796",
+      "name": "Universitas Islam Negeri Sunan Kudus",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vhdrp61",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3338,6 +3362,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00pv6h884",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086301",
+      "name": "Universitas Muhammadiyah Luwuk Banggai",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/001gw2c60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091008",
+      "name": "Universitas Nahdlatul Ulama Indonesia",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ezd5874",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3451,18 +3499,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405273672",
-      "name": "Institut Agama Islam Negeri Bone",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/008qz6n94",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210155147",
       "name": "Institut Seni Indonesia Yogyakarta",
       "type": "education",
@@ -3511,6 +3547,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210088835",
+      "name": "Muhammadiyah University of North Maluku",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007hp0t61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I3132172362",
       "name": "Musamus Merauke University",
       "type": "education",
@@ -3530,6 +3578,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/049j1tf72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153613",
+      "name": "Politeknik Elektronika Negeri Surabaya",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00cf3sf89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3859,18 +3919,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210150796",
-      "name": "Universitas Islam Negeri Sunan Kudus",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05vhdrp61",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210164558",
       "name": "Universitas Katolik Darma Cendika",
       "type": "education",
@@ -3979,18 +4027,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210086301",
-      "name": "Universitas Muhammadiyah Luwuk Banggai",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/001gw2c60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3130508606",
       "name": "Universitas Muhammadiyah Magelang",
       "type": "education",
@@ -4010,18 +4046,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/033243786",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210091008",
-      "name": "Universitas Nahdlatul Ulama Indonesia",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00ezd5874",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4154,6 +4178,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/029tp8j70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405276571",
+      "name": "Akademi Farmasi Yamasi Makassar",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05pzs8080",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4363,18 +4399,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210088835",
-      "name": "Muhammadiyah University of North Maluku",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/007hp0t61",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210166730",
       "name": "Muria Kudus University",
       "type": "education",
@@ -4394,18 +4418,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03r86hv50",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387153613",
-      "name": "Politeknik Elektronika Negeri Surabaya",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00cf3sf89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4982,6 +4994,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/021a5w723",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154162",
+      "name": "Universitas Pembangunan Panca Budi Medan",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051t2jr69",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

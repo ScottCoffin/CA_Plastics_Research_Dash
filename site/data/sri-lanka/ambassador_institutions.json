@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:07:02Z",
+  "generated_at": "2026-12-13T01:11:58Z",
   "region": "sri-lanka",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -28,7 +28,7 @@
       "id": "I111199411",
       "name": "University of Peradeniya",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/025h79t26",
@@ -42,7 +42,7 @@
       "id": "I195740183",
       "name": "University of Moratuwa",
       "type": "education",
-      "works": 40,
+      "works": 41,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0491f5305",
@@ -78,7 +78,7 @@
       "id": "I90678064",
       "name": "University of Colombo",
       "type": "education",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02phn5242",
@@ -114,7 +114,7 @@
       "id": "I142651801",
       "name": "University of Kelaniya",
       "type": "education",
-      "works": 24,
+      "works": 25,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02r91my29",
@@ -211,6 +211,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210155182",
+      "name": "Sri Lanka Institute of Nanotechnology",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bnbgj20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I3129956861",
       "name": "National Institute of Fundamental Studies",
       "type": "facility",
@@ -221,18 +233,6 @@
       "acronyms": [
         "NIFS"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210155182",
-      "name": "Sri Lanka Institute of Nanotechnology",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05bnbgj20",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },

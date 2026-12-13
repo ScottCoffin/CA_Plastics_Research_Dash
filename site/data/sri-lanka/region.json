@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "sri-lanka",
   "name": "Sri Lanka",
   "iso": "LK",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 371,
+    "works_total": 373,
     "first_year": 2012,
     "last_complete_year": 2025,
     "works_with_pmid": 84
@@ -289,7 +289,7 @@
     },
     {
       "year": 2024,
-      "count": 58,
+      "count": 57,
       "partial": false
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 83,
+      "count": 86,
       "partial": true
     }
   ],
@@ -312,7 +312,7 @@
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 14
+      "count": 15
     },
     {
       "id": "T14179",
@@ -368,14 +368,14 @@
       "name": "University of Peradeniya",
       "ror": "https://ror.org/025h79t26",
       "type": "education",
-      "works": 53
+      "works": 54
     },
     {
       "id": "I195740183",
       "name": "University of Moratuwa",
       "ror": "https://ror.org/0491f5305",
       "type": "education",
-      "works": 40
+      "works": 41
     },
     {
       "id": "I128559575",
@@ -396,7 +396,7 @@
       "name": "University of Colombo",
       "ror": "https://ror.org/02phn5242",
       "type": "education",
-      "works": 32
+      "works": 33
     },
     {
       "id": "I181714291",
@@ -417,7 +417,7 @@
       "name": "University of Kelaniya",
       "ror": "https://ror.org/02r91my29",
       "type": "education",
-      "works": 24
+      "works": 25
     },
     {
       "id": "I192365124",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

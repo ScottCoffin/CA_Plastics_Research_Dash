@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:50:04Z",
+  "generated_at": "2026-12-13T00:51:34Z",
   "region": "iraq",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -40,7 +40,7 @@
       "id": "I12150220",
       "name": "University of Mosul",
       "type": "education",
-      "works": 38,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/039cf4q47",
@@ -52,11 +52,37 @@
       "id": "I126633494",
       "name": "University of Basrah",
       "type": "education",
-      "works": 28,
+      "works": 29,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00840ea57",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I64952554",
+      "name": "University of Sulaimani",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00saanr69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154453",
+      "name": "Al-Ayen Iraqi University",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02t6wt791",
+      "acronyms": [
+        "AUIQ"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -69,32 +95,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/024dzaa63",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I64952554",
-      "name": "University of Sulaimani",
-      "type": "education",
-      "works": 27,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00saanr69",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387154453",
-      "name": "Al-Ayen Iraqi University",
-      "type": "education",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02t6wt791",
-      "acronyms": [
-        "AUIQ"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -174,7 +174,7 @@
       "id": "I56409017",
       "name": "Nahrain University",
       "type": "education",
-      "works": 15,
+      "works": 16,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05v2p9075",
@@ -198,7 +198,7 @@
       "id": "I4400573189",
       "name": "Al-Mustaqbal University",
       "type": "education",
-      "works": 13,
+      "works": 14,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/023a3xe97",
@@ -329,6 +329,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4392738253",
+      "name": "Charmo University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04htg4q18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210143651",
       "name": "Northern Technical University",
       "type": "education",
@@ -396,18 +408,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/032b60f45",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4392738253",
-      "name": "Charmo University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04htg4q18",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -485,6 +485,30 @@
       "source": "openalex"
     },
     {
+      "id": "I3132703562",
+      "name": "University of Raparin",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00fs9wb06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I72539421",
+      "name": "University of Tikrit",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zfzax10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405254421",
       "name": "National University of Science and Technology",
       "type": "education",
@@ -516,30 +540,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ypa8k59",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3132703562",
-      "name": "University of Raparin",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00fs9wb06",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I72539421",
-      "name": "University of Tikrit",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01zfzax10",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -672,6 +672,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0183g0e10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4399598378",
+      "name": "Al-Qalam University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c3vyb44",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

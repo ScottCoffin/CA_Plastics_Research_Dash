@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "india",
   "name": "India",
   "iso": "IN",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 10034,
+    "works_total": 10117,
     "first_year": 1981,
     "last_complete_year": 2025,
-    "works_with_pmid": 2211
+    "works_with_pmid": 2232
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 2457,
+      "count": 2540,
       "partial": true
     }
   ],
@@ -307,37 +307,37 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 4550
+      "count": 4585
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 776
+      "count": 777
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 563
+      "count": 566
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 186
+      "count": 189
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 170
+      "count": 172
     },
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 161
+      "count": 162
     },
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 160
+      "count": 162
     },
     {
       "id": "T10389",
@@ -347,7 +347,7 @@
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 117
+      "count": 118
     },
     {
       "id": "T10324",
@@ -361,49 +361,49 @@
       "name": "Saveetha University",
       "ror": "https://ror.org/0034me914",
       "type": "education",
-      "works": 333
+      "works": 337
     },
     {
       "id": "I876193797",
       "name": "Vellore Institute of Technology University",
       "ror": "https://ror.org/00qzypv28",
       "type": "education",
-      "works": 310
+      "works": 311
     },
     {
       "id": "I99364266",
       "name": "Academy of Scientific and Innovative Research",
       "ror": "https://ror.org/053rcsq61",
       "type": "education",
-      "works": 249
+      "works": 250
     },
     {
       "id": "I110360157",
       "name": "Lovely Professional University",
       "ror": "https://ror.org/00et6q107",
       "type": "education",
-      "works": 233
+      "works": 234
     },
     {
       "id": "I145286018",
       "name": "SRM Institute of Science and Technology",
       "ror": "https://ror.org/050113w36",
       "type": "education",
-      "works": 232
+      "works": 233
     },
     {
       "id": "I191972202",
       "name": "Amity University",
       "ror": "https://ror.org/02n9z0v62",
       "type": "education",
-      "works": 200
+      "works": 201
     },
     {
       "id": "I66760702",
       "name": "Council of Scientific and Industrial Research",
       "ror": "https://ror.org/021wm7p51",
       "type": "government",
-      "works": 184
+      "works": 185
     },
     {
       "id": "I101407740",
@@ -417,7 +417,14 @@
       "name": "University of Delhi",
       "ror": "https://ror.org/04gzb2213",
       "type": "education",
-      "works": 155
+      "works": 157
+    },
+    {
+      "id": "I5847235",
+      "name": "University of Petroleum and Energy Studies",
+      "ror": "https://ror.org/04q2jes40",
+      "type": "education",
+      "works": 151
     },
     {
       "id": "I164861460",
@@ -425,13 +432,6 @@
       "ror": "https://ror.org/02xzytt36",
       "type": "education",
       "works": 149
-    },
-    {
-      "id": "I5847235",
-      "name": "University of Petroleum and Energy Studies",
-      "ror": "https://ror.org/04q2jes40",
-      "type": "education",
-      "works": 148
     },
     {
       "id": "I68891433",
@@ -445,14 +445,14 @@
       "name": "Indian Institute of Technology Kharagpur",
       "ror": "https://ror.org/03w5sq511",
       "type": "education",
-      "works": 123
+      "works": 124
     },
     {
       "id": "I154851008",
       "name": "Indian Institute of Technology Roorkee",
       "ror": "https://ror.org/00582g326",
       "type": "education",
-      "works": 122
+      "works": 124
     },
     {
       "id": "I91357014",
@@ -524,13 +524,13 @@
       "works": 24
     },
     {
-      "id": "A5032667138",
-      "name": "Thanamegam Kaviarasan",
-      "works": 22
-    },
-    {
       "id": "A5044875412",
       "name": "Suryasarathi Bose",
+      "works": 23
+    },
+    {
+      "id": "A5032667138",
+      "name": "Thanamegam Kaviarasan",
       "works": 22
     },
     {
@@ -543,27 +543,27 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 381
+      "works": 385
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 304
+      "works": 307
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 274
+      "works": 276
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 250
+      "works": 251
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 228
+      "works": 229
     },
     {
       "iso": "MY",
@@ -573,17 +573,17 @@
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 199
+      "works": 201
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 114
     },
     {
       "iso": "TW",
       "name": "Taiwan",
       "works": 114
-    },
-    {
-      "iso": "DE",
-      "name": "Germany",
-      "works": 112
     },
     {
       "iso": "CA",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 82
+  }
 }

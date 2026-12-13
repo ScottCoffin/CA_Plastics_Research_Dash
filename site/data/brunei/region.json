@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "brunei",
   "name": "Brunei",
   "iso": "BN",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 87,
+    "works_total": 89,
     "first_year": 2018,
     "last_complete_year": 2025,
     "works_with_pmid": 27
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 20,
+      "count": 22,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 62
+      "count": 64
     },
     {
       "id": "T10488",
@@ -361,7 +361,7 @@
       "name": "Universiti Brunei Darussalam",
       "ror": "https://ror.org/02qnf3n86",
       "type": "education",
-      "works": 61
+      "works": 63
     },
     {
       "id": "I200859690",
@@ -396,16 +396,16 @@
     {
       "id": "A5008388431",
       "name": "Takaomi Arai",
-      "works": 32
-    },
-    {
-      "id": "A5006512745",
-      "name": "Shahriar Shams",
-      "works": 5
+      "works": 33
     },
     {
       "id": "A5062132336",
       "name": "Jose Hernandez Santos",
+      "works": 6
+    },
+    {
+      "id": "A5006512745",
+      "name": "Shahriar Shams",
       "works": 5
     },
     {
@@ -414,13 +414,13 @@
       "works": 5
     },
     {
-      "id": "A5017510185",
-      "name": "Mohamed Hasnain Isa",
-      "works": 3
-    },
-    {
       "id": "A5036505076",
       "name": "Mohammad Mansoob Khan",
+      "works": 4
+    },
+    {
+      "id": "A5017510185",
+      "name": "Mohamed Hasnain Isa",
       "works": 3
     },
     {
@@ -473,7 +473,7 @@
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 37
+      "works": 38
     },
     {
       "iso": "BD",
@@ -493,7 +493,7 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 14
+      "works": 15
     },
     {
       "iso": "PK",
@@ -516,9 +516,9 @@
       "works": 6
     },
     {
-      "iso": "GB",
-      "name": "United Kingdom",
-      "works": 4
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 5
     }
   ],
   "sections": [
@@ -575,5 +575,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

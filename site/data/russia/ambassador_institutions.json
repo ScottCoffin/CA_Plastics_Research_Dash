@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:45:59Z",
+  "generated_at": "2026-12-13T01:09:38Z",
   "region": "russia",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I1313323035",
       "name": "Russian Academy of Sciences",
       "type": "government",
-      "works": 331,
+      "works": 337,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05qrfxd25",
@@ -43,7 +43,7 @@
       "id": "I19880235",
       "name": "Lomonosov Moscow State University",
       "type": "education",
-      "works": 101,
+      "works": 103,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/010pmpe69",
@@ -55,7 +55,7 @@
       "id": "I196355604",
       "name": "National Research Tomsk State University",
       "type": "education",
-      "works": 58,
+      "works": 60,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02he2nc27",
@@ -79,7 +79,7 @@
       "id": "I172901346",
       "name": "St Petersburg University",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/023znxa73",
@@ -112,6 +112,18 @@
       "source": "openalex"
     },
     {
+      "id": "I149643846",
+      "name": "Immanuel Kant Baltic Federal University",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0421w8947",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210147092",
       "name": "V.I. Il'ichev Pacific Oceanological Institute",
       "type": "facility",
@@ -122,18 +134,6 @@
       "acronyms": [
         "POI"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I149643846",
-      "name": "Immanuel Kant Baltic Federal University",
-      "type": "education",
-      "works": 31,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0421w8947",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -162,6 +162,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210090160",
+      "name": "All-Russian Research Institute Fisheries and Oceanography",
+      "type": "facility",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00apb0c64",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210148470",
       "name": "Far Eastern Branch of the Russian Academy of Sciences",
       "type": "facility",
@@ -174,13 +186,37 @@
       "source": "openalex"
     },
     {
+      "id": "I4210149923",
+      "name": "Severtsov Institute of Ecology and Evolution",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0577sef82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I95568926",
       "name": "Ioffe Institute",
       "type": "facility",
-      "works": 21,
+      "works": 22,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05dkdaa55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I204947315",
+      "name": "Far Eastern Federal University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0412y9z21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -198,18 +234,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210149923",
-      "name": "Severtsov Institute of Ecology and Evolution",
-      "type": "facility",
-      "works": 21,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0577sef82",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I173089394",
       "name": "ITMO University",
       "type": "education",
@@ -217,6 +241,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04txgxn49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21203515",
+      "name": "Kazan Federal University",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05256ym39",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -248,30 +284,6 @@
       "source": "openalex"
     },
     {
-      "id": "I204947315",
-      "name": "Far Eastern Federal University",
-      "type": "education",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0412y9z21",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I21203515",
-      "name": "Kazan Federal University",
-      "type": "education",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05256ym39",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210128313",
       "name": "Institute of Water Problems of the North Karelian Research Centre",
       "type": "facility",
@@ -280,6 +292,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/03ww91346",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107640659",
+      "name": "South Ural State University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03sfk2504",
+      "acronyms": [
+        "NRU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -308,18 +334,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210090160",
-      "name": "All-Russian Research Institute Fisheries and Oceanography",
-      "type": "facility",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00apb0c64",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210097717",
       "name": "Don State Technical University",
       "type": "education",
@@ -328,20 +342,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/00x5je630",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I107640659",
-      "name": "South Ural State University",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03sfk2504",
-      "acronyms": [
-        "NRU"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -384,6 +384,30 @@
       "source": "openalex"
     },
     {
+      "id": "I212220629",
+      "name": "Peter the Great St. Petersburg Polytechnic University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02x91aj62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I17877952",
+      "name": "Sechenov University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02yqqv993",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2801076587",
       "name": "Semenov Institute of Chemical Physics",
       "type": "facility",
@@ -408,18 +432,6 @@
       "source": "openalex"
     },
     {
-      "id": "I212220629",
-      "name": "Peter the Great St. Petersburg Polytechnic University",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02x91aj62",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I103031861",
       "name": "Plekhanov Russian University of Economics",
       "type": "education",
@@ -427,18 +439,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04pbtsc74",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I17877952",
-      "name": "Sechenov University",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02yqqv993",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -528,6 +528,18 @@
       "source": "openalex"
     },
     {
+      "id": "I118501908",
+      "name": "National Research University Higher School of Economics",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/055f7t516",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210118772",
       "name": "Roshydromet",
       "type": "government",
@@ -564,18 +576,6 @@
       "source": "openalex"
     },
     {
-      "id": "I118501908",
-      "name": "National Research University Higher School of Economics",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/055f7t516",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4853710",
       "name": "Siberian Federal University",
       "type": "education",
@@ -600,6 +600,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4391768082",
+      "name": "Institute of Limnology of the Russian Academy of Sciences",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04prhhh77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2800235667",
       "name": "Kurchatov Institute",
       "type": "facility",
@@ -607,6 +619,42 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00n1nz186",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210158073",
+      "name": "National Research Institute of Public Health named after N.A. Semashko",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05pc7fv53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210093356",
+      "name": "Ufa Research Institute of Occupational Health and Human Ecology",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ktvw306",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210103175",
+      "name": "Voronezh State University of Forestry and Technologies",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00r0vv945",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -624,18 +672,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4391768082",
-      "name": "Institute of Limnology of the Russian Academy of Sciences",
-      "type": "facility",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04prhhh77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210091702",
       "name": "Institute of Macromolecular Compounds",
       "type": "facility",
@@ -643,18 +679,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00hgmwb30",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210158073",
-      "name": "National Research Institute of Public Health named after N.A. Semashko",
-      "type": "facility",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05pc7fv53",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -708,18 +732,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210093356",
-      "name": "Ufa Research Institute of Occupational Health and Human Ecology",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00ktvw306",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I7901131",
       "name": "Ufa State Petroleum Technological University",
       "type": "education",
@@ -739,18 +751,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02s4h3z39",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210103175",
-      "name": "Voronezh State University of Forestry and Technologies",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00r0vv945",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -866,6 +866,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2799343180",
+      "name": "Southern Scientific Center",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053nrfb18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I127366699",
       "name": "Tula State University",
       "type": "education",
@@ -957,18 +969,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03f9nc143",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799343180",
-      "name": "Southern Scientific Center",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/053nrfb18",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1101,6 +1101,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03paz2a60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210093485",
+      "name": "Murmansk Marine Biological Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00hqnxt08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1293,18 +1305,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04zn7jb34",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210093485",
-      "name": "Murmansk Marine Biological Institute",
-      "type": "facility",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00hqnxt08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1540,6 +1540,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210089881",
+      "name": "Chelyabinsk State Agroengineering Academy",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0095v1k44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I64264942",
       "name": "Federal Medical-Biological Agency",
       "type": "government",
@@ -1715,6 +1727,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01pytr632",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210088206",
+      "name": "N.D. Zelinsky Institute of Organic Chemistry",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007phxq15",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

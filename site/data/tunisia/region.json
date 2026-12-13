@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "tunisia",
   "name": "Tunisia",
   "iso": "TN",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 271,
+    "works_total": 273,
     "first_year": 2008,
     "last_complete_year": 2025,
-    "works_with_pmid": 131
+    "works_with_pmid": 132
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 54,
+      "count": 56,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 173
+      "count": 175
     },
     {
       "id": "T10661",
@@ -382,14 +382,14 @@
       "name": "Tunis El Manar University",
       "ror": "https://ror.org/029cgt552",
       "type": "education",
-      "works": 44
+      "works": 45
     },
     {
       "id": "I4210144488",
       "name": "Institut National des Sciences et Technologies de la Mer",
       "ror": "https://ror.org/04abnen92",
       "type": "facility",
-      "works": 42
+      "works": 43
     },
     {
       "id": "I142899784",
@@ -410,7 +410,7 @@
       "name": "University of Gabès",
       "ror": "https://ror.org/022efad20",
       "type": "education",
-      "works": 15
+      "works": 16
     },
     {
       "id": "I54316950",
@@ -466,7 +466,7 @@
     {
       "id": "A5003571565",
       "name": "Mohamed Bannı",
-      "works": 52
+      "works": 53
     },
     {
       "id": "A5040896603",
@@ -504,8 +504,18 @@
       "works": 8
     },
     {
+      "id": "A5009807006",
+      "name": "Sana Ben Ismail",
+      "works": 8
+    },
+    {
       "id": "A5052265281",
       "name": "Mohamed Allouche",
+      "works": 8
+    },
+    {
+      "id": "A5061105009",
+      "name": "Najoua Trigui El Menif",
       "works": 8
     },
     {
@@ -519,18 +529,8 @@
       "works": 7
     },
     {
-      "id": "A5009807006",
-      "name": "Sana Ben Ismail",
-      "works": 7
-    },
-    {
       "id": "A5009932651",
       "name": "Youssef Lahbib",
-      "works": 7
-    },
-    {
-      "id": "A5061105009",
-      "name": "Najoua Trigui El Menif",
       "works": 7
     },
     {
@@ -558,7 +558,7 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 24
+      "works": 25
     },
     {
       "iso": "MA",
@@ -568,7 +568,7 @@
     {
       "iso": "PT",
       "name": "Portugal",
-      "works": 20
+      "works": 21
     },
     {
       "iso": "TR",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

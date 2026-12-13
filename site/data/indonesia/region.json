@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "indonesia",
   "name": "Indonesia",
   "iso": "ID",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 7341,
+    "works_total": 7401,
     "first_year": 1986,
     "last_complete_year": 2025,
-    "works_with_pmid": 319
+    "works_with_pmid": 321
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 1398,
+      "count": 1458,
       "partial": true
     }
   ],
@@ -307,22 +307,22 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 2214
+      "count": 2227
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 1594
+      "count": 1611
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 494
+      "count": 497
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 415
+      "count": 417
     },
     {
       "id": "T10880",
@@ -332,7 +332,7 @@
     {
       "id": "T12165",
       "name": "Environmental Education in Latin America",
-      "count": 144
+      "count": 146
     },
     {
       "id": "T10513",
@@ -347,12 +347,12 @@
     {
       "id": "T10610",
       "name": "Advanced Cellulose Research Studies",
-      "count": 77
+      "count": 78
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 76
+      "count": 77
     }
   ],
   "top_institutions": [
@@ -361,21 +361,21 @@
       "name": "National Research and Innovation Agency",
       "ror": "https://ror.org/02hmjzt55",
       "type": "government",
-      "works": 389
+      "works": 391
     },
     {
       "id": "I11855966",
       "name": "Diponegoro University",
       "ror": "https://ror.org/056bjta22",
       "type": "education",
-      "works": 307
+      "works": 312
     },
     {
       "id": "I98301867",
       "name": "Hasanuddin University",
       "ror": "https://ror.org/00da1gf19",
       "type": "education",
-      "works": 270
+      "works": 271
     },
     {
       "id": "I29617571",
@@ -389,21 +389,21 @@
       "name": "University of Brawijaya",
       "ror": "https://ror.org/01wk3d929",
       "type": "education",
-      "works": 238
+      "works": 240
     },
     {
       "id": "I205133468",
       "name": "Universitas Airlangga",
       "ror": "https://ror.org/04ctejd88",
       "type": "education",
-      "works": 210
+      "works": 211
     },
     {
       "id": "I21881038",
       "name": "IPB University",
       "ror": "https://ror.org/05smgpd89",
       "type": "education",
-      "works": 209
+      "works": 211
     },
     {
       "id": "I134635517",
@@ -424,7 +424,7 @@
       "name": "Universitas Gadjah Mada",
       "ror": "https://ror.org/03ke6d638",
       "type": "education",
-      "works": 169
+      "works": 170
     },
     {
       "id": "I166843116",
@@ -438,7 +438,7 @@
       "name": "Padjadjaran University",
       "ror": "https://ror.org/00xqf8t64",
       "type": "education",
-      "works": 153
+      "works": 154
     },
     {
       "id": "I126826664",
@@ -509,19 +509,19 @@
       "works": 29
     },
     {
+      "id": "A5021549385",
+      "name": "Etty Riani",
+      "works": 26
+    },
+    {
       "id": "A5030830423",
       "name": "Rossy Choerun Nissa",
       "works": 26
     },
     {
-      "id": "A5021549385",
-      "name": "Etty Riani",
-      "works": 25
-    },
-    {
       "id": "A5050587453",
       "name": "Adian Khoironi",
-      "works": 25
+      "works": 26
     },
     {
       "id": "A5054596655",
@@ -534,8 +534,8 @@
       "works": 24
     },
     {
-      "id": "A5049758571",
-      "name": "Emenda Sembiring",
+      "id": "A5016105917",
+      "name": "Yulianto Suteja",
       "works": 23
     }
   ],
@@ -543,7 +543,7 @@
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 325
+      "works": 329
     },
     {
       "iso": "JP",
@@ -576,13 +576,13 @@
       "works": 65
     },
     {
-      "iso": "CN",
-      "name": "China",
-      "works": 56
-    },
-    {
       "iso": "TH",
       "name": "Thailand",
+      "works": 57
+    },
+    {
+      "iso": "CN",
+      "name": "China",
       "works": 56
     },
     {
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 59
+  }
 }

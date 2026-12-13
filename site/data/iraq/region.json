@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "iraq",
   "name": "Iraq",
   "iso": "IQ",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 500,
+    "works_total": 506,
     "first_year": 1983,
     "last_complete_year": 2025,
     "works_with_pmid": 41
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 97,
+      "count": 103,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 131
+      "count": 133
     },
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 57
+      "count": 59
     },
     {
       "id": "T10687",
@@ -375,14 +375,28 @@
       "name": "University of Mosul",
       "ror": "https://ror.org/039cf4q47",
       "type": "education",
-      "works": 38
+      "works": 39
     },
     {
       "id": "I126633494",
       "name": "University of Basrah",
       "ror": "https://ror.org/00840ea57",
       "type": "education",
+      "works": 29
+    },
+    {
+      "id": "I64952554",
+      "name": "University of Sulaimani",
+      "ror": "https://ror.org/00saanr69",
+      "type": "education",
       "works": 28
+    },
+    {
+      "id": "I4387154453",
+      "name": "Al-Ayen Iraqi University",
+      "ror": "https://ror.org/02t6wt791",
+      "type": "education",
+      "works": 27
     },
     {
       "id": "I4405259362",
@@ -390,20 +404,6 @@
       "ror": "https://ror.org/024dzaa63",
       "type": "education",
       "works": 27
-    },
-    {
-      "id": "I64952554",
-      "name": "University of Sulaimani",
-      "ror": "https://ror.org/00saanr69",
-      "type": "education",
-      "works": 27
-    },
-    {
-      "id": "I4387154453",
-      "name": "Al-Ayen Iraqi University",
-      "ror": "https://ror.org/02t6wt791",
-      "type": "education",
-      "works": 26
     },
     {
       "id": "I27768575",
@@ -448,16 +448,16 @@
       "works": 17
     },
     {
-      "id": "I36162470",
-      "name": "University of Zakho",
-      "ror": "https://ror.org/05sd1pz50",
-      "type": "education",
-      "works": 15
-    },
-    {
       "id": "I56409017",
       "name": "Nahrain University",
       "ror": "https://ror.org/05v2p9075",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I36162470",
+      "name": "University of Zakho",
+      "ror": "https://ror.org/05sd1pz50",
       "type": "education",
       "works": 15
     }
@@ -543,12 +543,12 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 67
+      "works": 68
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 39
+      "works": 41
     },
     {
       "iso": "MY",
@@ -558,12 +558,12 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 23
+      "works": 24
     },
     {
       "iso": "EG",
       "name": "Egypt",
-      "works": 19
+      "works": 20
     },
     {
       "iso": "IR",
@@ -573,12 +573,12 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 15
+      "works": 16
     },
     {
       "iso": "PK",
       "name": "Pakistan",
-      "works": 14
+      "works": 15
     },
     {
       "iso": "TR",
@@ -588,7 +588,7 @@
     {
       "iso": "AE",
       "name": "United Arab Emirates",
-      "works": 12
+      "works": 13
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 6
+  }
 }

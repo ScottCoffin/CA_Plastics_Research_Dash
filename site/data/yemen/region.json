@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "yemen",
   "name": "Yemen",
   "iso": "YE",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 31,
+    "works_total": 33,
     "first_year": 2011,
     "last_complete_year": 2025,
     "works_with_pmid": 8
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 7,
+      "count": 9,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 8
+      "count": 9
     },
     {
       "id": "T10264",
@@ -340,6 +340,11 @@
       "count": 2
     },
     {
+      "id": "T12682",
+      "name": "Smart Materials for Construction",
+      "count": 2
+    },
+    {
       "id": "T10050",
       "name": "Multi-Criteria Decision Making",
       "count": 1
@@ -347,11 +352,6 @@
     {
       "id": "T10197",
       "name": "Membrane Separation Technologies",
-      "count": 1
-    },
-    {
-      "id": "T10270",
-      "name": "Blockchain Technology Applications and Security",
       "count": 1
     }
   ],
@@ -361,7 +361,7 @@
       "name": "Sana'a University",
       "ror": "https://ror.org/04hcvaf32",
       "type": "education",
-      "works": 10
+      "works": 11
     },
     {
       "id": "I288216842",
@@ -369,6 +369,13 @@
       "ror": "https://ror.org/04tsbkh63",
       "type": "education",
       "works": 6
+    },
+    {
+      "id": "I36197038",
+      "name": "Taiz University",
+      "ror": "https://ror.org/03jwcxq96",
+      "type": "education",
+      "works": 4
     },
     {
       "id": "I4210160302",
@@ -385,13 +392,6 @@
       "works": 3
     },
     {
-      "id": "I36197038",
-      "name": "Taiz University",
-      "ror": "https://ror.org/03jwcxq96",
-      "type": "education",
-      "works": 3
-    },
-    {
       "id": "I4388482659",
       "name": "Albaydha University",
       "ror": "https://ror.org/0505vtn61",
@@ -402,6 +402,13 @@
       "id": "I31605765",
       "name": "Hodeidah University",
       "ror": "https://ror.org/05fkpm735",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210117152",
+      "name": "Yemeni Jordanian University",
+      "ror": "https://ror.org/02ggf1973",
       "type": "education",
       "works": 1
     },
@@ -431,7 +438,7 @@
     {
       "id": "A5028266299",
       "name": "Ahmed Al-Mansour",
-      "works": 3
+      "works": 4
     },
     {
       "id": "A5029749829",
@@ -506,19 +513,19 @@
   ],
   "partner_countries": [
     {
+      "iso": "CN",
+      "name": "China",
+      "works": 8
+    },
+    {
       "iso": "SA",
       "name": "Saudi Arabia",
       "works": 8
     },
     {
-      "iso": "CN",
-      "name": "China",
-      "works": 7
-    },
-    {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 5
+      "works": 6
     },
     {
       "iso": "PK",
@@ -531,13 +538,13 @@
       "works": 4
     },
     {
-      "iso": "IN",
-      "name": "India",
-      "works": 3
-    },
-    {
       "iso": "KR",
       "name": "South Korea",
+      "works": 4
+    },
+    {
+      "iso": "IN",
+      "name": "India",
       "works": 3
     },
     {
@@ -551,8 +558,8 @@
       "works": 2
     },
     {
-      "iso": "IQ",
-      "name": "Iraq",
+      "iso": "GB",
+      "name": "United Kingdom",
       "works": 2
     }
   ],
@@ -610,5 +617,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

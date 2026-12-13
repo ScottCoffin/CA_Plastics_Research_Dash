@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "nigeria",
   "name": "Nigeria",
   "iso": "NG",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1427,
+    "works_total": 1457,
     "first_year": 1988,
     "last_complete_year": 2025,
-    "works_with_pmid": 196
+    "works_with_pmid": 202
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 420,
+      "count": 450,
       "partial": true
     }
   ],
@@ -307,27 +307,27 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 636
+      "count": 651
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 86
+      "count": 87
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 84
+      "count": 86
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 67
+      "count": 70
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 48
+      "count": 49
     },
     {
       "id": "T11672",
@@ -347,7 +347,7 @@
     {
       "id": "T10419",
       "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 18
+      "count": 19
     },
     {
       "id": "T11847",
@@ -361,49 +361,56 @@
       "name": "University of Ibadan",
       "ror": "https://ror.org/03wx2rr30",
       "type": "education",
-      "works": 85
+      "works": 87
     },
     {
       "id": "I197610006",
       "name": "University of Lagos",
       "ror": "https://ror.org/05rk03822",
       "type": "education",
-      "works": 76
+      "works": 78
     },
     {
       "id": "I180664298",
       "name": "Federal University of Technology",
       "ror": "https://ror.org/01pvx8v81",
       "type": "education",
-      "works": 70
+      "works": 73
     },
     {
       "id": "I11892038",
       "name": "University of Nigeria",
       "ror": "https://ror.org/01sn1yx84",
       "type": "education",
-      "works": 62
+      "works": 64
     },
     {
       "id": "I186771145",
       "name": "Covenant University",
       "ror": "https://ror.org/00frr1n84",
       "type": "education",
-      "works": 62
-    },
-    {
-      "id": "I100116408",
-      "name": "University of Port Harcourt",
-      "ror": "https://ror.org/005bw2d06",
-      "type": "education",
-      "works": 53
+      "works": 63
     },
     {
       "id": "I16443873",
       "name": "Federal University of Technology Owerri",
       "ror": "https://ror.org/05xzf9508",
       "type": "education",
-      "works": 52
+      "works": 57
+    },
+    {
+      "id": "I100116408",
+      "name": "University of Port Harcourt",
+      "ror": "https://ror.org/005bw2d06",
+      "type": "education",
+      "works": 54
+    },
+    {
+      "id": "I207227095",
+      "name": "Nnamdi Azikiwe University",
+      "ror": "https://ror.org/02r6pfc06",
+      "type": "education",
+      "works": 53
     },
     {
       "id": "I76661892",
@@ -413,53 +420,46 @@
       "works": 52
     },
     {
-      "id": "I207227095",
-      "name": "Nnamdi Azikiwe University",
-      "ror": "https://ror.org/02r6pfc06",
-      "type": "education",
-      "works": 51
-    },
-    {
       "id": "I134542131",
       "name": "University of Ilorin",
       "ror": "https://ror.org/032kdwk38",
       "type": "education",
-      "works": 49
+      "works": 50
     },
     {
       "id": "I45711476",
       "name": "Obafemi Awolowo University",
       "ror": "https://ror.org/04snhqa82",
       "type": "education",
-      "works": 46
+      "works": 47
     },
     {
       "id": "I6406202",
       "name": "University of Benin",
       "ror": "https://ror.org/04mznrw11",
       "type": "education",
-      "works": 41
+      "works": 42
     },
     {
       "id": "I166934088",
       "name": "Imo State University",
       "ror": "https://ror.org/0257ekp23",
       "type": "education",
-      "works": 38
+      "works": 39
     },
     {
       "id": "I3970730",
       "name": "University of Calabar",
       "ror": "https://ror.org/05qderh61",
       "type": "education",
-      "works": 35
+      "works": 36
     },
     {
       "id": "I96576516",
       "name": "Rivers State University",
       "ror": "https://ror.org/01kr7aq59",
       "type": "education",
-      "works": 35
+      "works": 36
     }
   ],
   "top_researchers": [
@@ -504,14 +504,14 @@
       "works": 12
     },
     {
-      "id": "A5070225954",
-      "name": "Gideon Aina Idowu",
+      "id": "A5057047276",
+      "name": "Emmanuel Sunday Okeke",
       "works": 11
     },
     {
-      "id": "A5057047276",
-      "name": "Emmanuel Sunday Okeke",
-      "works": 10
+      "id": "A5070225954",
+      "name": "Gideon Aina Idowu",
+      "works": 11
     },
     {
       "id": "A5060655208",
@@ -534,8 +534,8 @@
       "works": 9
     },
     {
-      "id": "A5061143093",
-      "name": "Adekunle Akanni Adeleke",
+      "id": "A5051356555",
+      "name": "David Chinonso Anih",
       "works": 9
     }
   ],
@@ -543,27 +543,27 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 138
+      "works": 141
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 104
+      "works": 106
     },
     {
       "iso": "ZA",
       "name": "South Africa",
-      "works": 87
+      "works": 89
     },
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 80
+      "works": 84
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 63
+      "works": 66
     },
     {
       "iso": "IN",
@@ -573,22 +573,22 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 42
+      "works": 44
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 32
+      "works": 34
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 32
+      "works": 34
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 27
+      "works": 28
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 29
+  }
 }

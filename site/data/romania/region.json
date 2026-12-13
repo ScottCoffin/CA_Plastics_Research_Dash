@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "romania",
   "name": "Romania",
   "iso": "RO",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 492,
+    "works_total": 495,
     "first_year": 2003,
     "last_complete_year": 2025,
     "works_with_pmid": 132
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 86,
+      "count": 89,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 206
+      "count": 207
     },
     {
       "id": "T10661",
@@ -361,14 +361,14 @@
       "name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
       "ror": "https://ror.org/0558j5q12",
       "type": "education",
-      "works": 64
+      "works": 66
     },
     {
       "id": "I138164181",
       "name": "Alexandru Ioan Cuza University",
       "ror": "https://ror.org/022kvet57",
       "type": "education",
-      "works": 42
+      "works": 43
     },
     {
       "id": "I3125347698",
@@ -452,7 +452,7 @@
       "name": "Romanian Academy",
       "ror": "https://ror.org/0561n6946",
       "type": "archive",
-      "works": 16
+      "works": 17
     },
     {
       "id": "I124121301",
@@ -471,7 +471,7 @@
     {
       "id": "A5002400468",
       "name": "Mircea Nicoară",
-      "works": 12
+      "works": 13
     },
     {
       "id": "A5041642920",
@@ -489,13 +489,18 @@
       "works": 10
     },
     {
+      "id": "A5021997766",
+      "name": "Maria Râpă",
+      "works": 10
+    },
+    {
       "id": "A5064031719",
       "name": "Cătălin Fetecău",
       "works": 10
     },
     {
-      "id": "A5021997766",
-      "name": "Maria Râpă",
+      "id": "A5031366933",
+      "name": "Alin Stelian Ciobica",
       "works": 9
     },
     {
@@ -521,11 +526,6 @@
     {
       "id": "A5014273058",
       "name": "Raluca Maria Ştirbescu",
-      "works": 8
-    },
-    {
-      "id": "A5031366933",
-      "name": "Alin Stelian Ciobica",
       "works": 8
     },
     {
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:57:06Z",
+  "generated_at": "2026-12-13T00:52:42Z",
   "region": "ireland",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -30,7 +30,7 @@
       "id": "I205274468",
       "name": "Trinity College Dublin",
       "type": "education",
-      "works": 109,
+      "works": 111,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02tyrky19",
@@ -82,11 +82,25 @@
       "id": "I42934936",
       "name": "Dublin City University",
       "type": "education",
-      "works": 38,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04a1a1e81",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152698",
+      "name": "Atlantic Technological University",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0458dap48",
+      "acronyms": [
+        "ATU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -105,24 +119,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4387152698",
-      "name": "Atlantic Technological University",
-      "type": "education",
-      "works": 36,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0458dap48",
-      "acronyms": [
-        "ATU"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4387152804",
       "name": "Technological University of the Shannon: Midlands Midwest",
       "type": "education",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04efm0253",
@@ -269,6 +269,18 @@
       "source": "openalex"
     },
     {
+      "id": "I142762351",
+      "name": "Royal College of Surgeons in Ireland",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hxy9878",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I94876832",
       "name": "Dundalk Institute of Technology",
       "type": "education",
@@ -276,18 +288,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01800zd49",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I142762351",
-      "name": "Royal College of Surgeons in Ireland",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01hxy9878",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

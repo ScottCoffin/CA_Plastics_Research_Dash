@@ -1,6 +1,6 @@
 {
   "schema": "amb-cases-v1",
-  "generated_at": "2026-12-03T01:53:29Z",
+  "generated_at": "2026-12-13T01:05:45Z",
   "region": "norway",
   "caps": {
     "institution_in_region": 200,
@@ -8,13 +8,13 @@
     "local_language_relevance": 200
   },
   "available": {
-    "institution_in_region": 156,
+    "institution_in_region": 160,
     "institution_type": 7,
     "local_language_relevance": 12,
     "local_terms": 4
   },
   "counts": {
-    "institution_in_region": 156,
+    "institution_in_region": 160,
     "institution_type": 7,
     "local_language_relevance": 12,
     "local_terms": 4
@@ -27,7 +27,7 @@
       "evidence": {
         "institution_id": "I19820366",
         "institution_name": "Chinese Academy of Sciences",
-        "works": 2662,
+        "works": 2688,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -50,7 +50,7 @@
       "evidence": {
         "institution_id": "I1294671590",
         "institution_name": "Centre National de la Recherche Scientifique",
-        "works": 1307,
+        "works": 1315,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -75,7 +75,7 @@
       "evidence": {
         "institution_id": "I4210155236",
         "institution_name": "National Research Council",
-        "works": 644,
+        "works": 647,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -100,7 +100,7 @@
       "evidence": {
         "institution_id": "I913481162",
         "institution_name": "Wageningen University & Research",
-        "works": 549,
+        "works": 554,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -119,38 +119,13 @@
       ]
     },
     {
-      "case_id": "amb-46c545478e31",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I66867065",
-        "institution_name": "East China Normal University",
-        "works": 521,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
-          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
-          "Norwegian Institute for Water Research, 94 Økernveien, Oslo 0579, Norway"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
       "case_id": "amb-454c518513f4",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I134820265",
         "institution_name": "Consejo Superior de Investigaciones Científicas",
-        "works": 520,
+        "works": 526,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -169,13 +144,38 @@
       ]
     },
     {
+      "case_id": "amb-46c545478e31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 524,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
+          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
+          "Norwegian Institute for Water Research, 94 Økernveien, Oslo 0579, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-b33b6476c952",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I205237279",
         "institution_name": "Nankai University",
-        "works": 512,
+        "works": 516,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -199,7 +199,7 @@
       "evidence": {
         "institution_id": "I211433327",
         "institution_name": "Ministry of Natural Resources",
-        "works": 379,
+        "works": 381,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -218,13 +218,36 @@
       ]
     },
     {
+      "case_id": "amb-cc4fda808280",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 348,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Research (NIVA), Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-c5a867b59960",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I4210166444",
         "institution_name": "Institut de Recherche pour le Développement",
-        "works": 346,
+        "works": 347,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -243,19 +266,21 @@
       ]
     },
     {
-      "case_id": "amb-cc4fda808280",
+      "case_id": "amb-059fc61226ac",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
-        "institution_id": "I151201029",
-        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
-        "works": 345,
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 327,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
         ],
         "affiliation_examples": [
-          "Norwegian Institute for Water Research (NIVA), Oslo, Norway"
+          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
+          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
+          "Norwegian Institute for Water Research, 94 Økernveien, Oslo 0579, Norway"
         ]
       },
       "current_value": "not in region",
@@ -291,38 +316,13 @@
       ]
     },
     {
-      "case_id": "amb-059fc61226ac",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I4391768061",
-        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
-        "works": 325,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
-          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
-          "Norwegian Institute for Water Research, 94 Økernveien, Oslo 0579, Norway"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
       "case_id": "amb-54c01887679b",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I204983213",
         "institution_name": "Harbin Institute of Technology",
-        "works": 308,
+        "works": 313,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -339,13 +339,38 @@
       ]
     },
     {
+      "case_id": "amb-e86f35dc865f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 301,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Institut Mauritanien de Recherches Océanographiques et des Pêches (IMROP), Nouadhibou, Mauritania",
+          "Institute of Marine Research (IMR), Bergen, Norway",
+          "Univ Brest, Institut de Recherche pour le Développement (IRD), Centre National de la Recherche Scientifique (CNRS), Institut Français de Recherche pour l'Exploi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-192c0f010c1f",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I96673099",
         "institution_name": "Technical University of Denmark",
-        "works": 299,
+        "works": 301,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -370,7 +395,7 @@
       "evidence": {
         "institution_id": "I165143802",
         "institution_name": "The University of Queensland",
-        "works": 286,
+        "works": 290,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -395,7 +420,7 @@
       "evidence": {
         "institution_id": "I193662353",
         "institution_name": "Utrecht University",
-        "works": 278,
+        "works": 279,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -420,7 +445,7 @@
       "evidence": {
         "institution_id": "I1313323035",
         "institution_name": "Russian Academy of Sciences",
-        "works": 238,
+        "works": 244,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -470,7 +495,7 @@
       "evidence": {
         "institution_id": "I9360294",
         "institution_name": "University of Bologna",
-        "works": 221,
+        "works": 223,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -495,7 +520,7 @@
       "evidence": {
         "institution_id": "I82951845",
         "institution_name": "RMIT University",
-        "works": 218,
+        "works": 221,
         "signals": [
           "affiliation mentions \"Norway\""
         ],
@@ -519,7 +544,7 @@
       "evidence": {
         "institution_id": "I204337017",
         "institution_name": "Aarhus University",
-        "works": 208,
+        "works": 209,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -569,7 +594,7 @@
       "evidence": {
         "institution_id": "I1342547582",
         "institution_name": "Environment and Climate Change Canada",
-        "works": 190,
+        "works": 192,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -594,7 +619,7 @@
       "evidence": {
         "institution_id": "I139660479",
         "institution_name": "Central South University",
-        "works": 189,
+        "works": 191,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -619,7 +644,7 @@
       "evidence": {
         "institution_id": "I5023651",
         "institution_name": "McGill University",
-        "works": 185,
+        "works": 186,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -644,7 +669,7 @@
       "evidence": {
         "institution_id": "I129774422",
         "institution_name": "University of Vienna",
-        "works": 176,
+        "works": 177,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -693,7 +718,7 @@
       "evidence": {
         "institution_id": "I45129253",
         "institution_name": "University College London",
-        "works": 172,
+        "works": 173,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -743,7 +768,7 @@
       "evidence": {
         "institution_id": "I881427289",
         "institution_name": "University of Gothenburg",
-        "works": 166,
+        "works": 167,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -841,7 +866,7 @@
       "evidence": {
         "institution_id": "I891191580",
         "institution_name": "Aalborg University",
-        "works": 145,
+        "works": 146,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -866,7 +891,7 @@
       "evidence": {
         "institution_id": "I21491767",
         "institution_name": "Aix-Marseille Université",
-        "works": 143,
+        "works": 144,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -935,6 +960,29 @@
       ]
     },
     {
+      "case_id": "amb-a9dce0b338dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 121,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Nicholas Institute for Energy, Environment & Sustainability, Duke University, Durham, NC, United States; Norwegian Institute for Water Research (NIVA), Økernvei"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-c6cb89c4ea30",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -950,29 +998,6 @@
           "Centre for Biogeochemistry in the Anthropocene, University of Oslo, 0315, Oslo, Norway",
           "Department of Chemistry, Faculty of Mathematics and Natural Sciences, University of Oslo (UiO), 0315, Oslo, Norway",
           "Department of Earth Sciences, College of Sciences, Shiraz University, 71454, Shiraz, Iran"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-a9dce0b338dc",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I170897317",
-        "institution_name": "Duke University",
-        "works": 120,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Nicholas Institute for Energy, Environment & Sustainability, Duke University, Durham, NC, United States; Norwegian Institute for Water Research (NIVA), Økernvei"
         ]
       },
       "current_value": "not in region",
@@ -1014,7 +1039,7 @@
       "evidence": {
         "institution_id": "I124055696",
         "institution_name": "University of Copenhagen",
-        "works": 113,
+        "works": 114,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1063,7 +1088,7 @@
       "evidence": {
         "institution_id": "I22299242",
         "institution_name": "Kyoto University",
-        "works": 110,
+        "works": 111,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1113,7 +1138,7 @@
       "evidence": {
         "institution_id": "I177477856",
         "institution_name": "Politecnico di Torino",
-        "works": 107,
+        "works": 108,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1136,7 +1161,7 @@
       "evidence": {
         "institution_id": "I4210114340",
         "institution_name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
-        "works": 103,
+        "works": 104,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1186,7 +1211,7 @@
       "evidence": {
         "institution_id": "I887064364",
         "institution_name": "University of Amsterdam",
-        "works": 100,
+        "works": 102,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1195,6 +1220,31 @@
           "Department of Psychology, University of Amsterdam, Amsterdam, The Netherlands",
           "Department of Psychology, University of Inland Norway, Elverum, Norway",
           "Faculty of Science, Van't Hoff Institute for Molecular Sciences, University of Amsterdam, Science Park, 904 GD Amsterdam, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5fc29b369d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I96908189",
+        "institution_name": "Xinjiang University",
+        "works": 99,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Centre for Pharmacy, University of Bergen, Bergen, 5007, Norway",
+          "Xinjiang Key Laboratory of Oil and Gas Fine Chemicals, School of Chemical Engineering and Technology, Xinjiang University, Urumqi, 830046, China",
+          "Xinjiang Key Laboratory of Oil and Gas Fine Chemicals, School of Chemical Engineering and Technology, Xinjiang University, Urumqi, 830046, China; Department of"
         ]
       },
       "current_value": "not in region",
@@ -1303,38 +1353,13 @@
       ]
     },
     {
-      "case_id": "amb-e5fc29b369d3",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I96908189",
-        "institution_name": "Xinjiang University",
-        "works": 96,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Department of Chemistry and Centre for Pharmacy, University of Bergen, Bergen, 5007, Norway",
-          "Xinjiang Key Laboratory of Oil and Gas Fine Chemicals, School of Chemical Engineering and Technology, Xinjiang University, Urumqi, 830046, China",
-          "Xinjiang Key Laboratory of Oil and Gas Fine Chemicals, School of Chemical Engineering and Technology, Xinjiang University, Urumqi, 830046, China; Department of"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
       "case_id": "amb-0b5aafa2ee36",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
         "institution_id": "I21449261",
         "institution_name": "Masaryk University",
-        "works": 93,
+        "works": 95,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1359,7 +1384,7 @@
       "evidence": {
         "institution_id": "I149213910",
         "institution_name": "University of Antwerp",
-        "works": 88,
+        "works": 89,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1383,7 +1408,7 @@
       "evidence": {
         "institution_id": "I159176309",
         "institution_name": "Universität Hamburg",
-        "works": 85,
+        "works": 86,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1406,7 +1431,7 @@
       "evidence": {
         "institution_id": "I4387152517",
         "institution_name": "Instituto Superior Técnico",
-        "works": 84,
+        "works": 85,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1430,7 +1455,7 @@
       "evidence": {
         "institution_id": "I107707843",
         "institution_name": "Roskilde University",
-        "works": 83,
+        "works": 84,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1479,7 +1504,7 @@
       "evidence": {
         "institution_id": "I71920554",
         "institution_name": "King Abdullah University of Science and Technology",
-        "works": 80,
+        "works": 81,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1503,7 +1528,7 @@
       "evidence": {
         "institution_id": "I1332124652",
         "institution_name": "Centre for Environment, Fisheries and Aquaculture Science",
-        "works": 78,
+        "works": 80,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1578,7 +1603,7 @@
       "evidence": {
         "institution_id": "I4210151560",
         "institution_name": "Institut de Ciències del Mar",
-        "works": 76,
+        "works": 77,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1678,7 +1703,7 @@
       "evidence": {
         "institution_id": "I115752224",
         "institution_name": "University of Insubria",
-        "works": 71,
+        "works": 72,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1703,7 +1728,7 @@
       "evidence": {
         "institution_id": "I4405292316",
         "institution_name": "Queensland Alliance for Environmental Health Sciences",
-        "works": 71,
+        "works": 72,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1777,7 +1802,7 @@
       "evidence": {
         "institution_id": "I172828483",
         "institution_name": "University of Sri Jayewardenepura",
-        "works": 69,
+        "works": 70,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
@@ -1786,6 +1811,31 @@
           "Department of Materials & Mechanical Technology, Faculty of Technology, University of Sri Jayewardenepura, Homagama, 10200, Sri Lanka",
           "Department of Process, Energy and Environmental Technology, Faculty of Technology, Natural Sciences and Maritime Sciences, University of South-Eastern Norway, P",
           "Faculty of Graduate Studies, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16429de9ad97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I4210162872",
+        "institution_name": "Laboratoire des Sciences de l'Environnement Marin",
+        "works": 70,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Institut Mauritanien de Recherches Océanographiques et des Pêches (IMROP), Nouadhibou, Mauritania",
+          "Institute of Marine Research (IMR), Bergen, Norway",
+          "Univ Brest, Institut de Recherche pour le Développement (IRD), Centre National de la Recherche Scientifique (CNRS), Institut Français de Recherche pour l'Exploi"
         ]
       },
       "current_value": "not in region",
@@ -1893,6 +1943,54 @@
       ]
     },
     {
+      "case_id": "amb-6469cadba575",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I169333911",
+        "institution_name": "Gdańsk University of Technology",
+        "works": 59,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          ") Department of Inorganic Chemistry , Chemical Faculty , Gdansk University of Technology , Narutowicza 11/12 , 80-233 , Gdańsk , Poland;",
+          "Aquateam COWI AS , Oslo , Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36350497e115",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 59,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "CIRAIG, and Department of Mathematics and Industrial Engineering, Polytechnique Montréal (QC), Canada",
+          "Industrial Ecology Program, Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-bf49f1711cdb",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -1918,44 +2016,20 @@
       ]
     },
     {
-      "case_id": "amb-6469cadba575",
+      "case_id": "amb-f3a80174a18a",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
-        "institution_id": "I169333911",
-        "institution_name": "Gdańsk University of Technology",
-        "works": 58,
+        "institution_id": "I182712176",
+        "institution_name": "Montanuniversität Leoben",
+        "works": 56,
         "signals": [
           "affiliation mentions \"Norway\"",
           "author country NO"
         ],
         "affiliation_examples": [
-          ") Department of Inorganic Chemistry , Chemical Faculty , Gdansk University of Technology , Narutowicza 11/12 , 80-233 , Gdańsk , Poland;",
-          "Aquateam COWI AS , Oslo , Norway"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-36350497e115",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I45683168",
-        "institution_name": "Polytechnique Montréal",
-        "works": 58,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "CIRAIG, and Department of Mathematics and Industrial Engineering, Polytechnique Montréal (QC), Canada",
-          "Industrial Ecology Program, Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
+          "Department of Energy and Process Engineering, Norwegian University of Science and Technology (NTNU), 7034 Trondheim, Norway",
+          "Department of Process Technology and Environmental Protection, Montanuniversitaet Leoben, 8700 Leoben, Austria"
         ]
       },
       "current_value": "not in region",
@@ -2031,30 +2105,6 @@
           "Centre for Biosafety, Postboks 6418, 9294 Tromsø, Norway",
           "Institute for Nanomaterials, Advanced Technologies and Innovation, Technical University of Liberec, Bendlova 1409/7, 461 17 Liberec, Czech Republic",
           "Institute for Nanomaterials, Advanced Technologies and Innovation, Technical University of Liberec, Bendlova 1409/7, 461 17 Liberec, Czech Republic; Centre for"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-f3a80174a18a",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I182712176",
-        "institution_name": "Montanuniversität Leoben",
-        "works": 55,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Department of Energy and Process Engineering, Norwegian University of Science and Technology (NTNU), 7034 Trondheim, Norway",
-          "Department of Process Technology and Environmental Protection, Montanuniversitaet Leoben, 8700 Leoben, Austria"
         ]
       },
       "current_value": "not in region",
@@ -2262,6 +2312,31 @@
       ]
     },
     {
+      "case_id": "amb-829c96cb03c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I2799486974",
+        "institution_name": "China Geological Survey",
+        "works": 40,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
+          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-42b9fb57b851",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -2301,31 +2376,6 @@
         "affiliation_examples": [
           "Department of Physics University of Oslo, Blindern Oslo N‐0316 Norway",
           "Tandem Laboratory Uppsala University PO Box 529 Uppsala SE‐751 21 Sweden"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-829c96cb03c2",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I2799486974",
-        "institution_name": "China Geological Survey",
-        "works": 38,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
-          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
-          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
         ]
       },
       "current_value": "not in region",
@@ -2434,6 +2484,30 @@
       ]
     },
     {
+      "case_id": "amb-b79971a5b0de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I150729083",
+        "institution_name": "Universidade de Brasília",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Computational Materials Laboratory LCCMat Institute of Physics University of Brasília Brasília Brazil",
+          "Department of Physics Norwegian University of Science and Technology (NTNU) Trondheim Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-b88455eec0c8",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -2449,6 +2523,55 @@
           "Il’ichov Pacific Oceanological Institute, Far-East Branch of the Russian Academy of Sciences, Vladivostok 690041, Russia",
           "Norwegian Institute for Water Research, 0579 Oslo, Norway",
           "Norwegian Institute for Water Research, Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d7c96cdc1e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I1443707",
+        "institution_name": "Jimma University",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Structural Engineering, University of Stavanger, Stavanger, 4036, Norway",
+          "Faculty of Mechanical Engineering, Jimma Institute of Technology, Jimma University, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98c934763f0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I4210090744",
+        "institution_name": "Guangzhou Marine Geological Survey",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
+          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
         ]
       },
       "current_value": "not in region",
@@ -2506,45 +2629,19 @@
       ]
     },
     {
-      "case_id": "amb-0d7c96cdc1e1",
+      "case_id": "amb-947c7c373738",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
-        "institution_id": "I1443707",
-        "institution_name": "Jimma University",
+        "institution_id": "I195740183",
+        "institution_name": "University of Moratuwa",
         "works": 24,
         "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
+          "affiliation mentions \"Norway\""
         ],
         "affiliation_examples": [
-          "Department of Mechanical and Structural Engineering, University of Stavanger, Stavanger, 4036, Norway",
-          "Faculty of Mechanical Engineering, Jimma Institute of Technology, Jimma University, Jimma, Ethiopia"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-98c934763f0c",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I4210090744",
-        "institution_name": "Guangzhou Marine Geological Survey",
-        "works": 24,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Key Laboratory of Marine Mineral Resources, Ministry of Natural Resources, Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou, 511458, China",
-          "Norwegian Institute for Water Research (NIVA), Økernveien 94, 0579 Oslo, Norway",
-          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
+          "University of Moratuwa , Department of Chemical and Process Engineering , Sri Lanka",
+          "Vow ASA , Norway"
         ]
       },
       "current_value": "not in region",
@@ -2580,19 +2677,20 @@
       ]
     },
     {
-      "case_id": "amb-947c7c373738",
+      "case_id": "amb-b89132eaffc2",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
       "evidence": {
-        "institution_id": "I195740183",
-        "institution_name": "University of Moratuwa",
+        "institution_id": "I4405260432",
+        "institution_name": "CIRAIG",
         "works": 23,
         "signals": [
-          "affiliation mentions \"Norway\""
+          "affiliation mentions \"Norway\"",
+          "author country NO"
         ],
         "affiliation_examples": [
-          "University of Moratuwa , Department of Chemical and Process Engineering , Sri Lanka",
-          "Vow ASA , Norway"
+          "CIRAIG, and Department of Mathematics and Industrial Engineering, Polytechnique Montréal (QC), Canada",
+          "Industrial Ecology Program, Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
         ]
       },
       "current_value": "not in region",
@@ -2617,30 +2715,6 @@
         "affiliation_examples": [
           "Department of Limnology and Water Technology, Faculty of Fisheries and Marine Sciences & Technology, University of Ruhuna, Matara, Sri Lanka",
           "UiT The Arctic University of Norway, Postbox 6050 Stakkevollan, Tromsø, 9037, Norway"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-b89132eaffc2",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I4405260432",
-        "institution_name": "CIRAIG",
-        "works": 22,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "CIRAIG, and Department of Mathematics and Industrial Engineering, Polytechnique Montréal (QC), Canada",
-          "Industrial Ecology Program, Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
         ]
       },
       "current_value": "not in region",
@@ -2917,6 +2991,30 @@
       ]
     },
     {
+      "case_id": "amb-0e9c5ff17fe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I3970730",
+        "institution_name": "University of Calabar",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Norwegian University of Science and Technology (NTNU), Høgskoleringen 5, N-7491, Trondheim, Norway",
+          "Department of Zoology and Environmental Biology, University of Calabar, Calabar, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-8781ecc34761",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -2932,30 +3030,6 @@
           "Department of Behavioural Science and Health, University College London, London, United Kingdom,",
           "Department of Comprehensive Dentistry, Tokushima University Graduate School of Biomedical Sciences, Tokushima, Japan",
           "Department of Oral and Maxillofacial Surgery, Faculty of Medicine, Kindai University, Osaka, Japan,"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-0e9c5ff17fe2",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I3970730",
-        "institution_name": "University of Calabar",
-        "works": 11,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Department of Biology, Norwegian University of Science and Technology (NTNU), Høgskoleringen 5, N-7491, Trondheim, Norway",
-          "Department of Zoology and Environmental Biology, University of Calabar, Calabar, Nigeria"
         ]
       },
       "current_value": "not in region",
@@ -3113,6 +3187,31 @@
       ]
     },
     {
+      "case_id": "amb-5aaac5b68054",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I17877952",
+        "institution_name": "Sechenov University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
+          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
+          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-9948dc4ac4c3",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -3176,31 +3275,6 @@
         "affiliation_examples": [
           "Department of Physics and Technology, University of Bergen, Bergen, Norway",
           "Remote Sensing Division, US Naval Research Laboratory, Washington, DC, USA"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-5aaac5b68054",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Norway?",
-      "evidence": {
-        "institution_id": "I17877952",
-        "institution_name": "Sechenov University",
-        "works": 7,
-        "signals": [
-          "affiliation mentions \"Norway\"",
-          "author country NO"
-        ],
-        "affiliation_examples": [
-          "Department of General Hygiene, I.M. Sechenov First Moscow State Medical University, Moscow, Russia",
-          "Department of Public Health and Nursing, Faculty of Medicine and Health Science, NTNU, Trondheim, Norway",
-          "School of Health Systems and Public Health, Faculty of Health Sciences, University of Pretoria, Pretoria, South Africa"
         ]
       },
       "current_value": "not in region",
@@ -3429,6 +3503,31 @@
       ]
     },
     {
+      "case_id": "amb-a1692395c07a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Norway?",
+      "evidence": {
+        "institution_id": "I4210152214",
+        "institution_name": "Institut Mauritanien de Recherches Océanographiques et des Pêches",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Norway\"",
+          "author country NO"
+        ],
+        "affiliation_examples": [
+          "Institut Mauritanien de Recherches Océanographiques et des Pêches (IMROP), Nouadhibou, Mauritania",
+          "Institute of Marine Research (IMR), Bergen, Norway",
+          "Univ Brest, Institut de Recherche pour le Développement (IRD), Centre National de la Recherche Scientifique (CNRS), Institut Français de Recherche pour l'Exploi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-0a31fe87baa4",
       "kind": "institution_in_region",
       "question": "Is this institution in Norway?",
@@ -3642,7 +3741,7 @@
       "evidence": {
         "institution_id": "I11983389",
         "institution_name": "Manchester Metropolitan University",
-        "works": 37,
+        "works": 38,
         "signals": [
           "author country NO"
         ],
@@ -3868,7 +3967,7 @@
       "evidence": {
         "institution_id": "I4210121781",
         "institution_name": "Nofima",
-        "works": 17
+        "works": 18
       },
       "current_value": "company",
       "options": [
@@ -3912,7 +4011,7 @@
       "evidence": {
         "institution_id": "I2800020546",
         "institution_name": "Norwegian Environment Agency",
-        "works": 4
+        "works": 5
       },
       "current_value": "other",
       "options": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "europe",
   "name": "Europe",
   "iso": "AA",
@@ -11,10 +11,12 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 35282,
+    "works_total": 35532,
+    "authors_total": 93145,
+    "institutions_total": 10771,
     "first_year": 1956,
     "last_complete_year": 2025,
-    "works_with_pmid": 13072
+    "works_with_pmid": 13140
   },
   "works_by_year": [
     {
@@ -235,15 +237,15 @@
     },
     {
       "year": 2024,
-      "count": 4495
+      "count": 4494
     },
     {
       "year": 2025,
-      "count": 5766
+      "count": 5765
     },
     {
       "year": 2026,
-      "count": 5909,
+      "count": 6161,
       "partial": true
     }
   ],
@@ -251,42 +253,42 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 18406
+      "count": 18527
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 1995
+      "count": 2006
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 1074
+      "count": 1085
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 993
+      "count": 1002
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 541
+      "count": 542
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 531
+      "count": 534
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 376
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
       "count": 371
-    },
-    {
-      "id": "T10088",
-      "name": "Thermochemical Biomass Conversion Processes",
-      "count": 370
     },
     {
       "id": "T10539",
@@ -296,7 +298,7 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 278
+      "count": 279
     }
   ],
   "top_institutions": [
@@ -305,63 +307,63 @@
       "name": "Centre National de la Recherche Scientifique",
       "ror": "https://ror.org/02feahw73",
       "type": "government",
-      "works": 1610
-    },
-    {
-      "id": "I4210155236",
-      "name": "National Research Council",
-      "ror": "https://ror.org/04zaypm56",
-      "type": "nonprofit",
-      "works": 839
+      "works": 1618
     },
     {
       "id": "I913481162",
       "name": "Wageningen University & Research",
       "ror": "https://ror.org/04qw24q55",
       "type": "education",
-      "works": 838
+      "works": 843
+    },
+    {
+      "id": "I4210155236",
+      "name": "National Research Council",
+      "ror": "https://ror.org/04zaypm56",
+      "type": "nonprofit",
+      "works": 842
     },
     {
       "id": "I134820265",
       "name": "Consejo Superior de Investigaciones Científicas",
       "ror": "https://ror.org/02gfc7t72",
       "type": "government",
-      "works": 675
+      "works": 680
     },
     {
       "id": "I32597200",
       "name": "Ghent University",
       "ror": "https://ror.org/00cv9y106",
       "type": "education",
-      "works": 445
+      "works": 449
     },
     {
       "id": "I4210166444",
       "name": "Institut de Recherche pour le Développement",
       "ror": "https://ror.org/05q3vnk25",
       "type": "government",
-      "works": 427
+      "works": 428
     },
     {
       "id": "I96673099",
       "name": "Technical University of Denmark",
       "ror": "https://ror.org/04qtj9h94",
       "type": "education",
-      "works": 417
+      "works": 420
     },
     {
       "id": "I54009628",
       "name": "University of Bayreuth",
       "ror": "https://ror.org/0234wmv40",
       "type": "education",
-      "works": 413
+      "works": 415
     },
     {
       "id": "I4210088668",
       "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
       "ror": "https://ror.org/003vg9w96",
       "type": "government",
-      "works": 398
+      "works": 401
     },
     {
       "id": "I897542642",
@@ -375,42 +377,42 @@
       "name": "University of Aveiro",
       "ror": "https://ror.org/00nt41z93",
       "type": "education",
-      "works": 390
+      "works": 393
     },
     {
       "id": "I23923803",
       "name": "University of Exeter",
       "ror": "https://ror.org/03yghzc09",
       "type": "education",
-      "works": 382
+      "works": 384
     },
     {
       "id": "I154202486",
       "name": "Ifremer",
       "ror": "https://ror.org/044jxhp58",
       "type": "facility",
-      "works": 379
+      "works": 382
     },
     {
       "id": "I193662353",
       "name": "Utrecht University",
       "ror": "https://ror.org/04pp8hn57",
       "type": "education",
-      "works": 359
+      "works": 362
     },
     {
       "id": "I71267560",
       "name": "University of Naples Federico II",
       "ror": "https://ror.org/05290cv24",
       "type": "education",
-      "works": 354
+      "works": 357
     }
   ],
   "top_researchers": [
     {
       "id": "A5023220319",
       "name": "Tim H. M. van Emmerik",
-      "works": 187
+      "works": 188
     },
     {
       "id": "A5034506802",
@@ -470,69 +472,69 @@
     {
       "id": "A5040710018",
       "name": "Amy Lusher",
-      "works": 99
+      "works": 100
     },
     {
       "id": "A5014918407",
       "name": "Jes Vollertsen",
-      "works": 86
+      "works": 87
     },
     {
       "id": "A5010958197",
       "name": "Martin G. J. Löder",
-      "works": 85
+      "works": 86
     }
   ],
   "partner_countries": [
     {
       "iso": "CN",
       "name": "China",
-      "works": 2301
+      "works": 2321
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 2077
+      "works": 2089
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 829
+      "works": 832
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 775
+      "works": 778
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 665
+      "works": 667
     },
     {
       "iso": "BR",
       "name": "Brazil",
-      "works": 645
+      "works": 651
     },
     {
       "iso": "IR",
       "name": "Iran",
-      "works": 344
+      "works": 345
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 331
+      "works": 334
     },
     {
       "iso": "ZA",
       "name": "South Africa",
-      "works": 310
+      "works": 312
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 302
+      "works": 303
     }
   ],
   "sections": [
@@ -635,333 +637,343 @@
     "SI",
     "SJ",
     "SK",
+    "SM",
     "UA",
     "XK"
   ],
   "recent_works": [
     {
-      "id": "W7165734561",
-      "doi": "https://doi.org/10.1016/j.porgcoat.2026.110781",
-      "title": "Microplastic release assessment: Quantification of degradation products from architectural coatings after UV aging",
-      "date": "2026-11-23",
+      "id": "W7246966433",
+      "doi": "https://doi.org/10.6084/m9.figshare.35233987",
+      "title": "Data and code for \"Freshwater food webs amplify microplastic transfer to fish\"",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Patrizia Marie Pfohl",
-      "n_authors": 7,
+      "first_author": "Piotr Maszczyk",
+      "n_authors": 1,
+      "countries": [
+        "PL"
+      ]
+    },
+    {
+      "id": "W7243371473",
+      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120671",
+      "title": "Visualising microplastics within tissues of marine mammals: a new method",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Ursula Siebert",
+      "n_authors": 6,
       "countries": [
         "DE"
       ]
     },
     {
-      "id": "W7238752139",
-      "doi": "https://doi.org/10.3390/su182311902",
-      "title": "From Aging to Removal: Soil-Induced Transformations of Microplastics and Their Implications for Environmental Fate and Remediation",
-      "date": "2026-11-23",
+      "id": "W7243747722",
+      "doi": "https://doi.org/10.1007/s10565-026-10362-1",
+      "title": "The effects of polystyrene nanoplastics on mouse oocyte maturation and redox balance: The role of surrounding cumulus cells",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Sabina Ziembowicz",
+      "first_author": "Giovanna Di Emidio",
+      "n_authors": 5,
+      "countries": [
+        "IT"
+      ]
+    },
+    {
+      "id": "W7244218803",
+      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120600",
+      "title": "Missing plastics in the Mediterranean (Adriatic) sea and their influence on deep‑carbon export",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Clara Manno",
+      "n_authors": 8,
+      "countries": [
+        "GB",
+        "IT"
+      ]
+    },
+    {
+      "id": "W7244571359",
+      "doi": "https://doi.org/10.1007/s10653-026-03629-3",
+      "title": "Micro- and nanoplastics in multi-stressor marine environments: ecosystem and human health implications",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Gratien Twagirayezu",
+      "n_authors": 10,
+      "countries": [
+        "CN",
+        "PL",
+        "RW"
+      ]
+    },
+    {
+      "id": "W7244831101",
+      "doi": "https://doi.org/10.1016/j.enconman.2026.122382",
+      "title": "Multisector mitigation solutions for the sustainable development of energy, water and environment systems",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Goran Krajačić",
+      "n_authors": 3,
+      "countries": [
+        "HR",
+        "TR"
+      ]
+    },
+    {
+      "id": "W7242564316",
+      "doi": "https://doi.org/10.59496/20261puh3",
+      "title": "NATURAL AND ANTHROPOGENIC DRIVERS OF WATER QUALITY DETERIORATION IN SURFACE WATERS AND GROUNDWATER: A ONE HEALTH PERSPECTIVE",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "G. Kostadinova",
+      "n_authors": 3,
+      "countries": [
+        "BG"
+      ]
+    },
+    {
+      "id": "W7242565303",
+      "doi": "https://doi.org/10.5281/zenodo.24817984",
+      "title": "Protocolo Generación de Microplásticos",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Laura Cherta",
+      "n_authors": 5,
+      "countries": [
+        "ES"
+      ]
+    },
+    {
+      "id": "W7242569140",
+      "doi": "https://doi.org/10.1016/b978-0-443-44587-3.00001-0",
+      "title": "Nanocellulose-based photocatalysts for organic contaminant degradation",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Maria Râpă",
+      "n_authors": 1,
+      "countries": [
+        "RO"
+      ]
+    },
+    {
+      "id": "W7242572186",
+      "doi": "https://doi.org/10.3390/w18233046",
+      "title": "Mass-Based Sampling of Microplastics in Wastewater Treatment Plants: A Flow-Proportional and Large-Volume Approach",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Helmut Rechberger",
+      "n_authors": 4,
+      "countries": [
+        "AT"
+      ]
+    },
+    {
+      "id": "W7242574239",
+      "doi": "https://doi.org/10.1021/acs.est.6c10749",
+      "title": "Mapping Contaminants of Emerging Arctic Concern in the High Arctic Snow: Evaluating Local Emission Impacts in Longyearbyen, Ny-Ålesund, and the Austfonna Ice Cap",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Tommaso Tesi",
+      "n_authors": 14,
+      "countries": [
+        "CN",
+        "IT",
+        "NO",
+        "PL",
+        "SE"
+      ]
+    },
+    {
+      "id": "W7242577746",
+      "doi": "https://doi.org/10.1021/acs.macromol.6c02401",
+      "title": "Regularly Distributed Ester Groups Enable Dielectric Probing of Semicrystalline Morphology in Chemically Recyclable Poly(ethylene)-like Multiblock Copolymers",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Alejandro Jesus Müller",
+      "n_authors": 8,
+      "countries": [
+        "ES",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242584054",
+      "doi": "https://doi.org/10.1038/s44454-026-00080-y",
+      "title": "Monitoring plastics in the high seas for an effective global treaty",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Ryan P. Bos",
+      "n_authors": 22,
+      "countries": [
+        "AT",
+        "AU",
+        "CN",
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "JP",
+        "KR",
+        "MY",
+        "NG",
+        "NO",
+        "PL",
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7242618396",
+      "doi": "https://doi.org/10.1017/plc.2026.10076",
+      "title": "Impacts of Plastics on Freshwater Environments",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Tim H. M. van Emmerik",
+      "n_authors": 6,
+      "countries": [
+        "BE",
+        "ES",
+        "NL"
+      ]
+    },
+    {
+      "id": "W7242639834",
+      "doi": "https://doi.org/10.5281/zenodo.24824235",
+      "title": "Plastic release model for 30 European countries based on probabilistic material flow analysis",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Bernd Nowack",
+      "n_authors": 2,
+      "countries": [
+        "CH"
+      ]
+    },
+    {
+      "id": "W7242643885",
+      "doi": "https://doi.org/10.1007/s10311-026-01931-1",
+      "title": "Preferential accumulation and morphological heterogeneity of microplastics in human breast cancer tissues",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Yu Tang Ren",
+      "n_authors": 8,
+      "countries": [
+        "CN",
+        "GB"
+      ]
+    },
+    {
+      "id": "W7242648822",
+      "doi": "https://doi.org/10.1177/25148486261513001",
+      "title": "Sorting subjects: A social semiotic analysis of children's toys as waste pedagogy and pastoral power",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Crispin Thurlow",
+      "n_authors": 1,
+      "countries": [
+        "CH",
+        "ZA"
+      ]
+    },
+    {
+      "id": "W7165028822",
+      "doi": "https://doi.org/10.3390/environremediat1030011",
+      "title": "Bioelectrochemistry and Environmental Pollutants: A Bibliometric Analysis and Research Perspective from Pollutant Degradation to Electricity Generation",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Pavlos Tziourrou",
+      "n_authors": 3,
+      "countries": [
+        "GR"
+      ]
+    },
+    {
+      "id": "W7222984697",
+      "doi": "https://doi.org/10.1039/d6ew00639f",
+      "title": "The role of ponds in the retention of micro(nano)plastics, tyre wear particles and their leachates: current state of the science, research gaps and opportunities",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "S Cairns",
+      "n_authors": 3,
+      "countries": [
+        "GB"
+      ]
+    },
+    {
+      "id": "W7242383002",
+      "doi": "https://doi.org/10.1016/j.mtcomm.2026.116834",
+      "title": "Beyond the barrier of micro- and nanoplastics: Impact of dermal and subcutaneous exposure to external and surgical polymer sources-A systematic review of human and experimental evidence",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Theodora Papamitsou",
+      "n_authors": 5,
+      "countries": [
+        "CY",
+        "GR"
+      ]
+    },
+    {
+      "id": "W7242388535",
+      "doi": "https://doi.org/10.3390/su182312379",
+      "title": "Hydrochemical Controls on Carboxylated Nanoplastic Transport in a Farmland-Derived Sandy Soil: Roles of Low-Molecular-Weight Organic Acids and Soil Surface Reactivity",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Shuangcheng Tang",
+      "n_authors": 5,
+      "countries": [
+        "CN",
+        "DE"
+      ]
+    },
+    {
+      "id": "W7242391207",
+      "doi": "https://doi.org/10.3390/ijms272310941",
+      "title": "Designing Packaging for Sustainable Protection of Lipid-Rich Foods",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Joanna Igielska‐Kalwat",
       "n_authors": 2,
       "countries": [
         "PL"
       ]
     },
     {
-      "id": "W7238765605",
-      "doi": "https://doi.org/10.1021/acs.est.6c09109",
-      "title": "Plastic Flows and Footprints in Norway’s Sea-Based Aquaculture Sector: A Material Flow Perspective",
-      "date": "2026-11-23",
+      "id": "W7242399708",
+      "doi": "https://doi.org/10.13111/2066-8201.2026.18.4.16",
+      "title": "Recycling of Twill Carbon Fiber/Epoxy Composites: Mechanical Performance and SEM Characterization",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Paritosh C. Deshpande",
-      "n_authors": 3,
+      "first_author": "Larisa-Anda STROE",
+      "n_authors": 7,
       "countries": [
-        "NO"
+        "RO"
       ]
     },
     {
-      "id": "W7238780497",
-      "doi": "https://doi.org/10.1007/s11160-026-10115-7",
-      "title": "Catch performance of biodegradable PLA gillnets in a mixed-species fishery in the Yellow Sea, China",
-      "date": "2026-11-23",
+      "id": "W7242418102",
+      "doi": "https://doi.org/10.1117/12.3121308",
+      "title": "DFT simulation of aged polymer Raman spectra during environmental oxidation and UV degradation",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Bent Herrmann",
+      "first_author": "Ilia Samusev",
       "n_authors": 4,
       "countries": [
-        "CN",
-        "DK",
-        "NO"
-      ]
-    },
-    {
-      "id": "W7238802029",
-      "doi": "https://doi.org/10.3390/jmse14232226",
-      "title": "Single and Combined Effects of Benzo(a)pyrene and Polyethylene Exposure on Fatty Acid and Carbohydrate Compositions of the Oyster Magallana gigas",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Daniela C.C. Silva",
-      "n_authors": 3,
-      "countries": [
-        "PT"
-      ]
-    },
-    {
-      "id": "W7238805435",
-      "doi": "https://doi.org/10.5281/zenodo.24460150",
-      "title": "Oceanographic characterization of marine litter transport in the Canary Islands: CIRCULAROCEAN project",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Laura Cardona Díaz",
-      "n_authors": 3,
-      "countries": [
-        "ES"
-      ]
-    },
-    {
-      "id": "W7238817447",
-      "doi": "https://doi.org/10.1002/advs.78717",
-      "title": "Micro/Nanoplastics: Structural Transformations, Reactivity Migration, and Emerging Separation Strategies",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Manish Sharma Timilsina",
-      "n_authors": 8,
-      "countries": [
-        "AZ",
-        "CN",
-        "GB",
-        "IN",
-        "NO"
-      ]
-    },
-    {
-      "id": "W7238831560",
-      "doi": "https://doi.org/10.26434/chemrxiv.15012604/v1",
-      "title": "Functional Upcycling of Waste PET towards Carbon-Based Hybrid Composites for Electromagnetic Interference Shielding",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Mohamed Sebbache",
-      "n_authors": 9,
-      "countries": [
-        "CN",
-        "FR",
         "RU"
       ]
     },
     {
-      "id": "W7238856158",
-      "doi": "https://doi.org/10.1002/fee.70091",
-      "title": "Hermit crabs need a conservation shell",
-      "date": "2026-11-23",
+      "id": "W7242421900",
+      "doi": "https://doi.org/10.1007/s12011-026-05386-x",
+      "title": "Carcinogenicity and Economic Cost of Exposure to Metals, Other Than Lead From Consumption of Spices and Other Staple Food Products in Nigeria: A Systematic and Meta-analysis Review",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Łukasz Dylewski",
-      "n_authors": 5,
-      "countries": [
-        "CH",
-        "JP",
-        "PL"
-      ]
-    },
-    {
-      "id": "W7238858571",
-      "doi": "https://doi.org/10.5281/zenodo.24461480",
-      "title": "Drifting buoy PLOCAN data set: NOAA Global Drifter Program surface drifters deployed by ICCM/PLOCAN in the Canary Islands region (1998-2019)",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Laura Cardona Díaz",
-      "n_authors": 1,
-      "countries": [
-        "ES"
-      ]
-    },
-    {
-      "id": "W7238861758",
-      "doi": "https://doi.org/10.21203/rs.3.rs-11746911/v1",
-      "title": "Enzymatic degradation of polyhydroxybutyrate, electrochemical monomer recovery and upcycling by Pseudomonas alloputida",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Lina Zoghbi",
-      "n_authors": 4,
-      "countries": [
-        "GR"
-      ]
-    },
-    {
-      "id": "W7238870096",
-      "doi": "https://doi.org/10.4028/p-vbue0t",
-      "title": "Experimental Evaluation of Concrete with Enhanced Watertightness for Wastewater Infrastructure",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Oleksii Kabus",
-      "n_authors": 6,
-      "countries": [
-        "UA"
-      ]
-    },
-    {
-      "id": "W7238876463",
-      "doi": "https://doi.org/10.1021/acsomega.6c06742",
-      "title": "Vertical and Spatial Patterns of Microplastics in Norwegian Sea Shelf Sediments May Influence and Be Influenced by Infaunal Benthic Species Richness and Polychaeta Subcommunity Structure",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Børge Holte",
-      "n_authors": 6,
-      "countries": [
-        "NO"
-      ]
-    },
-    {
-      "id": "W7238886177",
-      "doi": "https://doi.org/10.3390/polym18232937",
-      "title": "Cobalt-Immobilized Polyethylene Microplastics as a Peroxymonosulfate Activator for the Degradation of Methyl Orange and Salicylic Acid in Single- and Binary-Solute Systems",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Barbara Lednicka",
-      "n_authors": 4,
-      "countries": [
-        "CZ",
-        "IR",
-        "PL"
-      ]
-    },
-    {
-      "id": "W7161643444",
-      "doi": "https://doi.org/10.1186/s12302-026-01578-3",
-      "title": "Microplastics in edible aquatic species relevant to Europe: a systematic review and meta-analysis distinguishing chemically confirmed and apparent particles",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Rosario Moyano",
-      "n_authors": 5,
-      "countries": [
-        "ES"
-      ]
-    },
-    {
-      "id": "W7165414150",
-      "doi": "https://doi.org/10.1016/j.eja.2026.128427",
-      "title": "Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Yuan Li",
-      "n_authors": 9,
-      "countries": [
-        "AU",
-        "CA",
-        "CN",
-        "FI",
-        "US"
-      ]
-    },
-    {
-      "id": "W7203772053",
-      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120614",
-      "title": "Fishers reward program promoting their role as cleaners of the ocean",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Cristina Pita",
+      "first_author": "Judith Njideka Esievo",
       "n_authors": 11,
       "countries": [
-        "ES",
+        "BZ",
+        "GB",
         "IT",
-        "PT"
-      ]
-    },
-    {
-      "id": "W7237143471",
-      "doi": "https://doi.org/10.1016/j.jhazmat.2026.144294",
-      "title": "Nile Red-positive submicron event burden in induced sputum is associated with eosinophilic inflammation and remodeling-related biomarkers in severe asthma",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Agnes Hernandez Biette",
-      "n_authors": 8,
-      "countries": [
-        "ES"
-      ]
-    },
-    {
-      "id": "W7237337874",
-      "doi": "https://doi.org/10.1007/s11255-026-05494-6",
-      "title": "Trends, challenges and best practices for reducing the environmental impact of healthcare: insights from a qualitative expert study with focus on kidney care",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Brett G Duane",
-      "n_authors": 5,
-      "countries": [
-        "IE",
-        "IT"
-      ]
-    },
-    {
-      "id": "W7237338577",
-      "doi": "https://doi.org/10.1007/s41742-026-01301-3",
-      "title": "Sector-field inductively coupled plasma mass spectrometry offers enhanced insights for the accumulation of toxic metals in microplastics extracted from fish and sediments",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Olga Kuznetsova",
-      "n_authors": 1,
-      "countries": [
-        "RU"
-      ]
-    },
-    {
-      "id": "W7238795806",
-      "doi": "https://doi.org/10.1093/etojnl/vgag300",
-      "title": "Ecotoxicological screening of novel bio-based sequins",
-      "date": "2026-11-21",
-      "source": null,
-      "first_author": "Lukas Smik",
-      "n_authors": 5,
-      "countries": [
-        "GB"
-      ]
-    },
-    {
-      "id": "W7236699491",
-      "doi": "https://doi.org/10.5281/zenodo.24382368",
-      "title": "The Value of Crowd-sourced data in River Plastic Detection",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Tim H. M. van Emmerik",
-      "n_authors": 7,
-      "countries": [
-        "CH",
-        "IT",
-        "NL",
-        "PH"
-      ]
-    },
-    {
-      "id": "W7236846900",
-      "doi": "https://doi.org/10.1021/acsami.6c18933",
-      "title": "Simultaneous Microplastic Remediation and Hydrogen Generation in a Scalable Photocatalytic System Based on Graphdiyne-Tuned CdS/CuS S-Scheme Heterostructures",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Paolo Fornasiero",
-      "n_authors": 6,
-      "countries": [
-        "CN",
-        "IT"
-      ]
-    },
-    {
-      "id": "W7236850350",
-      "doi": "https://doi.org/10.21203/rs.3.rs-10988715/v1",
-      "title": "Plastic-associated freshwater bacteria promote microplastic aggregation, alter trophic transfer, and serve as chassis for engineered plastic modification",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Ana Otero",
-      "n_authors": 7,
-      "countries": [
-        "ES"
-      ]
-    },
-    {
-      "id": "W7236994076",
-      "doi": "https://doi.org/10.1080/10942912.2026.2765060",
-      "title": "Preliminary assessment of suspected microplastic-like particles in herbal teas",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Azam Mohammadi",
-      "n_authors": 6,
-      "countries": [
-        "DE",
-        "IR",
-        "PE"
+        "JM",
+        "NG",
+        "TR"
       ]
     }
   ],
@@ -969,17 +981,17 @@
     {
       "a": "ES",
       "b": "IT",
-      "works": 500
+      "works": 507
     },
     {
       "a": "DE",
       "b": "GB",
-      "works": 417
+      "works": 421
     },
     {
       "a": "DE",
       "b": "NL",
-      "works": 342
+      "works": 343
     },
     {
       "a": "GB",
@@ -989,42 +1001,42 @@
     {
       "a": "FR",
       "b": "GB",
-      "works": 328
+      "works": 329
     },
     {
       "a": "FR",
       "b": "IT",
-      "works": 302
+      "works": 305
     },
     {
       "a": "ES",
       "b": "GB",
-      "works": 300
+      "works": 302
     },
     {
       "a": "ES",
       "b": "FR",
-      "works": 299
+      "works": 301
     },
     {
       "a": "ES",
       "b": "PT",
-      "works": 298
+      "works": 299
     },
     {
       "a": "DE",
       "b": "IT",
-      "works": 278
+      "works": 281
     },
     {
       "a": "GB",
       "b": "IT",
-      "works": 267
+      "works": 271
     },
     {
       "a": "DE",
       "b": "ES",
-      "works": 260
+      "works": 261
     },
     {
       "a": "DE",
@@ -1034,12 +1046,12 @@
     {
       "a": "ES",
       "b": "NL",
-      "works": 210
+      "works": 212
     },
     {
       "a": "DE",
       "b": "NO",
-      "works": 203
+      "works": 204
     },
     {
       "a": "IT",
@@ -1049,7 +1061,7 @@
     {
       "a": "BE",
       "b": "NL",
-      "works": 193
+      "works": 194
     },
     {
       "a": "BE",
@@ -1059,12 +1071,12 @@
     {
       "a": "GB",
       "b": "NO",
-      "works": 182
+      "works": 183
     },
     {
       "a": "DE",
       "b": "DK",
-      "works": 179
+      "works": 180
     },
     {
       "a": "CH",
@@ -1074,7 +1086,7 @@
     {
       "a": "FR",
       "b": "NL",
-      "works": 168
+      "works": 170
     },
     {
       "a": "DE",
@@ -1082,14 +1094,19 @@
       "works": 167
     },
     {
+      "a": "AT",
+      "b": "DE",
+      "works": 166
+    },
+    {
       "a": "BE",
       "b": "FR",
       "works": 165
     },
     {
-      "a": "AT",
-      "b": "DE",
-      "works": 162
+      "a": "IT",
+      "b": "NO",
+      "works": 149
     },
     {
       "a": "GR",
@@ -1097,18 +1114,18 @@
       "works": 146
     },
     {
-      "a": "IT",
-      "b": "NO",
-      "works": 146
-    },
-    {
       "a": "BE",
       "b": "DE",
-      "works": 141
+      "works": 142
     },
     {
       "a": "DK",
       "b": "NO",
+      "works": 138
+    },
+    {
+      "a": "IT",
+      "b": "PT",
       "works": 138
     },
     {
@@ -1117,22 +1134,22 @@
       "works": 137
     },
     {
-      "a": "IT",
-      "b": "PT",
-      "works": 137
-    },
-    {
       "a": "GB",
       "b": "PT",
       "works": 135
     },
     {
-      "a": "GB",
+      "a": "NO",
       "b": "SE",
+      "works": 134
+    },
+    {
+      "a": "BE",
+      "b": "ES",
       "works": 133
     },
     {
-      "a": "NO",
+      "a": "GB",
       "b": "SE",
       "works": 133
     },
@@ -1140,11 +1157,6 @@
       "a": "NL",
       "b": "NO",
       "works": 132
-    },
-    {
-      "a": "BE",
-      "b": "ES",
-      "works": 131
     },
     {
       "a": "GB",
@@ -1159,7 +1171,7 @@
     {
       "a": "DK",
       "b": "GB",
-      "works": 123
+      "works": 124
     },
     {
       "a": "FR",
@@ -1182,24 +1194,29 @@
       "works": 112
     },
     {
+      "a": "AT",
+      "b": "IT",
+      "works": 106
+    },
+    {
       "a": "ES",
       "b": "SE",
       "works": 105
     },
     {
-      "a": "AT",
-      "b": "IT",
-      "works": 104
-    },
-    {
       "a": "FR",
       "b": "NO",
-      "works": 102
+      "works": 103
     },
     {
       "a": "IT",
       "b": "SE",
-      "works": 102
+      "works": 103
+    },
+    {
+      "a": "ES",
+      "b": "NO",
+      "works": 101
     },
     {
       "a": "DE",
@@ -1207,14 +1224,9 @@
       "works": 100
     },
     {
-      "a": "ES",
-      "b": "NO",
-      "works": 100
-    },
-    {
       "a": "DK",
       "b": "IT",
-      "works": 96
+      "works": 97
     },
     {
       "a": "NL",
@@ -1224,11 +1236,16 @@
     {
       "a": "CH",
       "b": "FR",
-      "works": 91
+      "works": 92
     },
     {
       "a": "DK",
       "b": "FR",
+      "works": 91
+    },
+    {
+      "a": "CH",
+      "b": "ES",
       "works": 90
     },
     {
@@ -1238,18 +1255,13 @@
     },
     {
       "a": "CH",
-      "b": "ES",
-      "works": 88
+      "b": "IT",
+      "works": 84
     },
     {
       "a": "DK",
       "b": "NL",
       "works": 84
-    },
-    {
-      "a": "CH",
-      "b": "IT",
-      "works": 83
     },
     {
       "a": "FR",
@@ -1264,7 +1276,7 @@
     {
       "a": "AT",
       "b": "GB",
-      "works": 77
+      "works": 78
     }
   ],
   "added_by_day": {}

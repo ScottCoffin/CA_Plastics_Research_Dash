@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:53:03Z",
+  "generated_at": "2026-12-13T00:34:07Z",
   "region": "argentina",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I151201029",
       "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
       "type": "government",
-      "works": 416,
+      "works": 421,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03cqe8w59",
@@ -56,7 +56,7 @@
       "id": "I189075073",
       "name": "National University of Mar del Plata",
       "type": "education",
-      "works": 67,
+      "works": 69,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/055eqsb67",
@@ -68,7 +68,7 @@
       "id": "I166401450",
       "name": "Universidad Nacional de Córdoba",
       "type": "education",
-      "works": 64,
+      "works": 65,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/056tb7j80",
@@ -82,7 +82,7 @@
       "id": "I4210135039",
       "name": "Institute of Marine and Coastal Research",
       "type": "facility",
-      "works": 50,
+      "works": 51,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03h0e2s88",
@@ -100,6 +100,20 @@
       "ror": "https://ror.org/0081fs513",
       "acronyms": [
         "UBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I874386039",
+      "name": "Universidad Nacional de La Plata",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tjs6929",
+      "acronyms": [
+        "UNLP"
       ],
       "aliases": [],
       "source": "openalex"
@@ -128,20 +142,6 @@
       "ror": "https://ror.org/00pt8r998",
       "acronyms": [
         "UNL"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I874386039",
-      "name": "Universidad Nacional de La Plata",
-      "type": "education",
-      "works": 36,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01tjs6929",
-      "acronyms": [
-        "UNLP"
       ],
       "aliases": [],
       "source": "openalex"
@@ -339,6 +339,18 @@
       "source": "openalex"
     },
     {
+      "id": "I127019355",
+      "name": "National University of Tucumán",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04chzd762",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210138160",
       "name": "Centro Científico Tecnológico - La Plata",
       "type": "facility",
@@ -351,13 +363,13 @@
       "source": "openalex"
     },
     {
-      "id": "I127019355",
-      "name": "National University of Tucumán",
-      "type": "education",
+      "id": "I4210163267",
+      "name": "Centro Científico Tecnológico Mar del Plata",
+      "type": "facility",
       "works": 8,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04chzd762",
+      "ror": "https://ror.org/05yqfsf29",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -408,18 +420,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/003vet424",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210163267",
-      "name": "Centro Científico Tecnológico Mar del Plata",
-      "type": "facility",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05yqfsf29",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -491,6 +491,18 @@
       "source": "openalex"
     },
     {
+      "id": "I71650599",
+      "name": "Experimental Medicine and Biology Institute",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hnwy706",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210163949",
       "name": "National Food Safety and Quality Service",
       "type": "government",
@@ -558,18 +570,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00veegj02",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I71650599",
-      "name": "Experimental Medicine and Biology Institute",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03hnwy706",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -713,6 +713,18 @@
       "source": "openalex"
     },
     {
+      "id": "I138504249",
+      "name": "National University of Quilmes",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01r53hz59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2800852108",
       "name": "Universidad Abierta Interamericana",
       "type": "education",
@@ -768,18 +780,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/046denk61",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I138504249",
-      "name": "National University of Quilmes",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01r53hz59",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

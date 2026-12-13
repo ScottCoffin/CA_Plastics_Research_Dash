@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:20:06Z",
+  "generated_at": "2026-12-13T00:54:55Z",
   "region": "italy",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I4210155236",
       "name": "National Research Council",
       "type": "nonprofit",
-      "works": 839,
+      "works": 842,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04zaypm56",
@@ -30,7 +30,7 @@
       "id": "I71267560",
       "name": "University of Naples Federico II",
       "type": "education",
-      "works": 354,
+      "works": 357,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05290cv24",
@@ -42,7 +42,7 @@
       "id": "I861853513",
       "name": "Sapienza University of Rome",
       "type": "education",
-      "works": 339,
+      "works": 340,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02be6w209",
@@ -54,7 +54,7 @@
       "id": "I9360294",
       "name": "University of Bologna",
       "type": "education",
-      "works": 278,
+      "works": 281,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01111rn36",
@@ -68,7 +68,7 @@
       "id": "I900890020",
       "name": "University of Palermo",
       "type": "education",
-      "works": 245,
+      "works": 246,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/044k9ta02",
@@ -82,7 +82,7 @@
       "id": "I2802779139",
       "name": "Stazione Zoologica Anton Dohrn",
       "type": "facility",
-      "works": 242,
+      "works": 244,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03v5jj203",
@@ -96,10 +96,22 @@
       "id": "I112862951",
       "name": "University of Messina",
       "type": "education",
-      "works": 232,
+      "works": 235,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ctdxz19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I102064193",
+      "name": "University of Siena",
+      "type": "education",
+      "works": 218,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tevnk56",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -117,22 +129,10 @@
       "source": "openalex"
     },
     {
-      "id": "I102064193",
-      "name": "University of Siena",
-      "type": "education",
-      "works": 216,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01tevnk56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I45084792",
       "name": "University of Florence",
       "type": "education",
-      "works": 209,
+      "works": 210,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04jr1s763",
@@ -158,7 +158,7 @@
       "id": "I189158943",
       "name": "University of Milan",
       "type": "education",
-      "works": 197,
+      "works": 199,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00wjc7c48",
@@ -170,7 +170,7 @@
       "id": "I138689650",
       "name": "University of Padua",
       "type": "education",
-      "works": 183,
+      "works": 186,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00240q980",
@@ -182,7 +182,7 @@
       "id": "I4210155898",
       "name": "National Interuniversity Consortium of Materials Science and Technology",
       "type": "education",
-      "works": 178,
+      "works": 182,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04k80k910",
@@ -196,7 +196,7 @@
       "id": "I93860229",
       "name": "Politecnico di Milano",
       "type": "education",
-      "works": 161,
+      "works": 163,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01nffqt88",
@@ -207,24 +207,10 @@
       "source": "openalex"
     },
     {
-      "id": "I122534668",
-      "name": "Marche Polytechnic University",
-      "type": "education",
-      "works": 159,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00x69rs40",
-      "acronyms": [
-        "UNIVPM"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I177477856",
       "name": "Politecnico di Torino",
       "type": "education",
-      "works": 159,
+      "works": 161,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00bgk9508",
@@ -235,14 +221,42 @@
       "source": "openalex"
     },
     {
+      "id": "I122534668",
+      "name": "Marche Polytechnic University",
+      "type": "education",
+      "works": 160,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x69rs40",
+      "acronyms": [
+        "UNIVPM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I55143463",
       "name": "University of Turin",
       "type": "education",
-      "works": 155,
+      "works": 156,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/048tbm396",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83816512",
+      "name": "University of Genoa",
+      "type": "education",
+      "works": 155,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0107c5v14",
+      "acronyms": [
+        "UNIGE"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -259,24 +273,10 @@
       "source": "openalex"
     },
     {
-      "id": "I83816512",
-      "name": "University of Genoa",
-      "type": "education",
-      "works": 153,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0107c5v14",
-      "acronyms": [
-        "UNIGE"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I131729948",
       "name": "University of Salerno",
       "type": "education",
-      "works": 145,
+      "works": 146,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0192m2k53",
@@ -285,10 +285,22 @@
       "source": "openalex"
     },
     {
+      "id": "I39063666",
+      "name": "University of Catania",
+      "type": "education",
+      "works": 144,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03a64bh57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210114340",
       "name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
       "type": "facility",
-      "works": 141,
+      "works": 142,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hdf6119",
@@ -309,18 +321,6 @@
       "source": "openalex"
     },
     {
-      "id": "I39063666",
-      "name": "University of Catania",
-      "type": "education",
-      "works": 141,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03a64bh57",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210161588",
       "name": "Institute of Polymers, Composites and Biomaterials",
       "type": "facility",
@@ -336,7 +336,7 @@
       "id": "I4210118689",
       "name": "Joint Research Centre",
       "type": "government",
-      "works": 137,
+      "works": 138,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02qezmz13",
@@ -371,6 +371,20 @@
       "source": "openalex"
     },
     {
+      "id": "I122346577",
+      "name": "University of Modena and Reggio Emilia",
+      "type": "education",
+      "works": 108,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02d4c4y02",
+      "acronyms": [
+        "UNIMORE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I183638586",
       "name": "Parthenope University of Naples",
       "type": "education",
@@ -379,20 +393,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/05pcv4v03",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I122346577",
-      "name": "University of Modena and Reggio Emilia",
-      "type": "education",
-      "works": 106,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02d4c4y02",
-      "acronyms": [
-        "UNIMORE"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -414,7 +414,7 @@
       "id": "I110120368",
       "name": "National Agency for New Technologies, Energy and Sustainable Economic Development",
       "type": "government",
-      "works": 100,
+      "works": 102,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02an8es95",
@@ -435,25 +435,25 @@
       "source": "openalex"
     },
     {
-      "id": "I116067653",
-      "name": "University of Rome Tor Vergata",
+      "id": "I149461666",
+      "name": "Ca' Foscari University of Venice",
       "type": "education",
-      "works": 94,
+      "works": 95,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02p77k626",
+      "ror": "https://ror.org/04yzxz566",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I149461666",
-      "name": "Ca' Foscari University of Venice",
+      "id": "I116067653",
+      "name": "University of Rome Tor Vergata",
       "type": "education",
-      "works": 93,
+      "works": 95,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04yzxz566",
+      "ror": "https://ror.org/02p77k626",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -474,7 +474,7 @@
       "id": "I138938424",
       "name": "Università degli Studi della Tuscia",
       "type": "education",
-      "works": 87,
+      "works": 88,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03svwq685",
@@ -498,7 +498,7 @@
       "id": "I115752224",
       "name": "University of Insubria",
       "type": "education",
-      "works": 82,
+      "works": 83,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00s409261",
@@ -510,7 +510,7 @@
       "id": "I124601658",
       "name": "University of Parma",
       "type": "education",
-      "works": 77,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02k7wn190",
@@ -571,6 +571,18 @@
       "source": "openalex"
     },
     {
+      "id": "I25217355",
+      "name": "University of Pavia",
+      "type": "education",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00s6t1f81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I30771326",
       "name": "Italian Institute of Technology",
       "type": "facility",
@@ -578,18 +590,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/042t93s57",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I25217355",
-      "name": "University of Pavia",
-      "type": "education",
-      "works": 65,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00s6t1f81",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -609,6 +609,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4405257554",
+      "name": "Istituto di Scienze Polari",
+      "type": "nonprofit",
+      "works": 61,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05d49bv37",
+      "acronyms": [
+        "ISP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I129627893",
       "name": "University of Molise",
       "type": "education",
@@ -617,20 +631,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/04z08z627",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405257554",
-      "name": "Istituto di Scienze Polari",
-      "type": "nonprofit",
-      "works": 58,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05d49bv37",
-      "acronyms": [
-        "ISP"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -662,7 +662,7 @@
       "id": "I79940851",
       "name": "University of Brescia",
       "type": "education",
-      "works": 50,
+      "works": 51,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02q2d2610",
@@ -674,10 +674,34 @@
       "id": "I45204951",
       "name": "University of Calabria",
       "type": "education",
-      "works": 47,
+      "works": 48,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02rc97e94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I112859197",
+      "name": "Università di Camerino",
+      "type": "education",
+      "works": 44,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0005w8d69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154131",
+      "name": "ENEA Casaccia Research Centre",
+      "type": "government",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02khqd465",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -695,34 +719,10 @@
       "source": "openalex"
     },
     {
-      "id": "I112859197",
-      "name": "Università di Camerino",
-      "type": "education",
-      "works": 43,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0005w8d69",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387154131",
-      "name": "ENEA Casaccia Research Centre",
-      "type": "government",
-      "works": 42,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02khqd465",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I27897274",
       "name": "Istituto Superiore di Sanità",
       "type": "government",
-      "works": 41,
+      "works": 42,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hssy432",
@@ -740,6 +740,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03c44v465",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I26415053",
+      "name": "University of L'Aquila",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01j9p1r26",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -781,18 +793,6 @@
       "source": "openalex"
     },
     {
-      "id": "I26415053",
-      "name": "University of L'Aquila",
-      "type": "education",
-      "works": 36,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01j9p1r26",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210111827",
       "name": "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
       "type": "nonprofit",
@@ -808,7 +808,7 @@
       "id": "I106296451",
       "name": "University of Foggia",
       "type": "education",
-      "works": 34,
+      "works": 35,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01xtv3204",
@@ -820,7 +820,7 @@
       "id": "I4210125105",
       "name": "Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria",
       "type": "government",
-      "works": 33,
+      "works": 34,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0327f2m07",
@@ -834,7 +834,7 @@
       "id": "I29078338",
       "name": "Istituto Nazionale di Geofisica e Vulcanologia",
       "type": "facility",
-      "works": 33,
+      "works": 34,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00qps9a02",
@@ -848,7 +848,7 @@
       "id": "I4210099501",
       "name": "International Atomic Energy Agency",
       "type": "government",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00gtfax65",
@@ -958,7 +958,7 @@
       "id": "I155125353",
       "name": "Università Campus Bio-Medico",
       "type": "education",
-      "works": 24,
+      "works": 25,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gqx4x78",
@@ -1041,6 +1041,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210095444",
+      "name": "Saint Camillus International University of Health and Medical Sciences",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00qvkm315",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I16337185",
       "name": "University of Sannio",
       "type": "education",
@@ -1060,18 +1072,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04es49j42",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210095444",
-      "name": "Saint Camillus International University of Health and Medical Sciences",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00qvkm315",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1517,6 +1517,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2801626668",
+      "name": "AREA Science Park",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dt7qh15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210125463",
       "name": "Consorzio per il Centro Interuniversitario di Biologia Marina ed Ecologia Applicata G. Bacci",
       "type": "nonprofit",
@@ -1639,18 +1651,6 @@
       "source": "openalex"
     },
     {
-      "id": "I2801626668",
-      "name": "AREA Science Park",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01dt7qh15",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210150908",
       "name": "Center for Sustainable Future Technologies",
       "type": "facility",
@@ -1744,6 +1744,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00qrf6g60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256913",
+      "name": "Laboratorio di Monitoraggio e Modellistica Ambientale per lo sviluppo sostenibile",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04npskv21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1854,18 +1866,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00w6r1881",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405256913",
-      "name": "Laboratorio di Monitoraggio e Modellistica Ambientale per lo sviluppo sostenibile",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04npskv21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2147,6 +2147,18 @@
       "source": "openalex"
     },
     {
+      "id": "I1339471597",
+      "name": "Humanitas University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020dggs04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I3005160176",
       "name": "Institute for High Performance Computing and Networking",
       "type": "facility",
@@ -2287,6 +2299,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4387153402",
+      "name": "Regione Toscana",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02r6c6d62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I157210198",
       "name": "Scuola Normale Superiore",
       "type": "education",
@@ -2318,6 +2342,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0001fmy77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210136227",
+      "name": "Università LUM Giuseppe Degennaro",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03gskda23",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

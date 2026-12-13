@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "south-africa",
   "name": "South Africa",
   "iso": "ZA",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1119,
+    "works_total": 1129,
     "first_year": 1983,
     "last_complete_year": 2025,
-    "works_with_pmid": 354
+    "works_with_pmid": 356
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 223,
+      "count": 233,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 558
+      "count": 561
     },
     {
       "id": "T10661",
@@ -327,7 +327,7 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 20
+      "count": 21
     },
     {
       "id": "T10435",
@@ -340,13 +340,13 @@
       "count": 16
     },
     {
-      "id": "T10419",
-      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 14
-    },
-    {
       "id": "T11119",
       "name": "Urban Stormwater Management Solutions",
+      "count": 15
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
       "count": 14
     },
     {
@@ -368,7 +368,14 @@
       "name": "University of Johannesburg",
       "ror": "https://ror.org/04z6c2n17",
       "type": "education",
-      "works": 159
+      "works": 161
+    },
+    {
+      "id": "I177181097",
+      "name": "Durban University of Technology",
+      "ror": "https://ror.org/0303y7a51",
+      "type": "education",
+      "works": 96
     },
     {
       "id": "I95023434",
@@ -376,13 +383,6 @@
       "ror": "https://ror.org/04qzfn040",
       "type": "education",
       "works": 96
-    },
-    {
-      "id": "I177181097",
-      "name": "Durban University of Technology",
-      "ror": "https://ror.org/0303y7a51",
-      "type": "education",
-      "works": 95
     },
     {
       "id": "I165390105",
@@ -396,21 +396,21 @@
       "name": "Stellenbosch University",
       "ror": "https://ror.org/05bk57929",
       "type": "education",
-      "works": 86
+      "works": 87
     },
     {
       "id": "I203238179",
       "name": "Rhodes University",
       "ror": "https://ror.org/016sewp10",
       "type": "education",
-      "works": 83
+      "works": 85
     },
     {
       "id": "I192619145",
       "name": "University of the Witwatersrand",
       "ror": "https://ror.org/03rp50x72",
       "type": "education",
-      "works": 68
+      "works": 71
     },
     {
       "id": "I56947373",
@@ -438,7 +438,7 @@
       "name": "North-West University",
       "ror": "https://ror.org/010f1sq29",
       "type": "education",
-      "works": 57
+      "works": 58
     },
     {
       "id": "I69552723",
@@ -506,7 +506,12 @@
     {
       "id": "A5076882731",
       "name": "Trishan Naidoo",
-      "works": 17
+      "works": 18
+    },
+    {
+      "id": "A5050481392",
+      "name": "Faizal Bux",
+      "works": 15
     },
     {
       "id": "A5050511891",
@@ -514,18 +519,13 @@
       "works": 15
     },
     {
-      "id": "A5005055176",
-      "name": "Oghenekaro Nelson Odume",
-      "works": 14
-    },
-    {
-      "id": "A5050481392",
-      "name": "Faizal Bux",
-      "works": 14
-    },
-    {
       "id": "A5064163343",
       "name": "Thendo Mutshekwa",
+      "works": 15
+    },
+    {
+      "id": "A5005055176",
+      "name": "Oghenekaro Nelson Odume",
       "works": 14
     },
     {
@@ -543,12 +543,12 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 111
+      "works": 112
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 100
+      "works": 102
     },
     {
       "iso": "IN",
@@ -558,7 +558,12 @@
     {
       "iso": "NG",
       "name": "Nigeria",
-      "works": 87
+      "works": 89
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 66
     },
     {
       "iso": "FR",
@@ -566,29 +571,24 @@
       "works": 65
     },
     {
-      "iso": "CN",
-      "name": "China",
-      "works": 64
-    },
-    {
       "iso": "IT",
       "name": "Italy",
-      "works": 57
+      "works": 58
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 49
+      "works": 50
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 45
+      "works": 46
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 42
+      "works": 43
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 10
+  }
 }

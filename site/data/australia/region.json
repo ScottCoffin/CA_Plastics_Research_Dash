@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "australia",
   "name": "Australia",
   "iso": "AU",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3377,
+    "works_total": 3405,
     "first_year": 1969,
     "last_complete_year": 2025,
-    "works_with_pmid": 1430
+    "works_with_pmid": 1435
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 589,
+      "count": 617,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1789
+      "count": 1797
     },
     {
       "id": "T10661",
@@ -317,12 +317,12 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 62
+      "count": 63
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 57
+      "count": 62
     },
     {
       "id": "T10264",
@@ -352,7 +352,7 @@
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 34
+      "count": 37
     }
   ],
   "top_institutions": [
@@ -361,14 +361,21 @@
       "name": "The University of Queensland",
       "ror": "https://ror.org/00rqy9422",
       "type": "education",
-      "works": 351
+      "works": 355
     },
     {
       "id": "I82951845",
       "name": "RMIT University",
       "ror": "https://ror.org/04ttjf776",
       "type": "education",
-      "works": 307
+      "works": 310
+    },
+    {
+      "id": "I31746571",
+      "name": "UNSW Sydney",
+      "ror": "https://ror.org/03r8z3t63",
+      "type": "education",
+      "works": 231
     },
     {
       "id": "I129801699",
@@ -376,13 +383,6 @@
       "ror": "https://ror.org/01nfmeh72",
       "type": "education",
       "works": 228
-    },
-    {
-      "id": "I31746571",
-      "name": "UNSW Sydney",
-      "ror": "https://ror.org/03r8z3t63",
-      "type": "education",
-      "works": 222
     },
     {
       "id": "I177877127",
@@ -396,7 +396,7 @@
       "name": "University of Newcastle Australia",
       "ror": "https://ror.org/00eae9z71",
       "type": "education",
-      "works": 194
+      "works": 195
     },
     {
       "id": "I114017466",
@@ -424,28 +424,28 @@
       "name": "Deakin University",
       "ror": "https://ror.org/02czsnj07",
       "type": "education",
-      "works": 166
+      "works": 167
     },
     {
       "id": "I56590836",
       "name": "Monash University",
       "ror": "https://ror.org/02bfwt286",
       "type": "education",
-      "works": 153
+      "works": 154
     },
     {
       "id": "I165779595",
       "name": "The University of Melbourne",
       "ror": "https://ror.org/01ej9dk98",
       "type": "education",
-      "works": 152
+      "works": 153
     },
     {
       "id": "I5681781",
       "name": "The University of Adelaide",
       "ror": "https://ror.org/00892tw58",
       "type": "education",
-      "works": 141
+      "works": 143
     },
     {
       "id": "I129604602",
@@ -459,7 +459,7 @@
       "name": "Curtin University",
       "ror": "https://ror.org/02n415q13",
       "type": "education",
-      "works": 129
+      "works": 130
     }
   ],
   "top_researchers": [
@@ -469,24 +469,24 @@
       "works": 95
     },
     {
+      "id": "A5056640675",
+      "name": "Bing‐Jie Ni",
+      "works": 71
+    },
+    {
+      "id": "A5041198532",
+      "name": "Jennifer L. Lavers",
+      "works": 67
+    },
+    {
       "id": "A5024655565",
       "name": "Chris Wilcox",
       "works": 66
     },
     {
-      "id": "A5041198532",
-      "name": "Jennifer L. Lavers",
-      "works": 66
-    },
-    {
-      "id": "A5056640675",
-      "name": "Bing‐Jie Ni",
-      "works": 65
-    },
-    {
       "id": "A5020019418",
       "name": "Kevin Victor Thomas",
-      "works": 64
+      "works": 65
     },
     {
       "id": "A5033174291",
@@ -496,7 +496,7 @@
     {
       "id": "A5076180727",
       "name": "Elvis D. Okoffo",
-      "works": 54
+      "works": 55
     },
     {
       "id": "A5002248149",
@@ -543,42 +543,42 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 638
+      "works": 647
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 374
+      "works": 380
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 352
+      "works": 354
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 199
+      "works": 201
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 156
+      "works": 158
     },
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 133
+      "works": 135
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 122
+      "works": 123
     },
     {
       "iso": "BD",
       "name": "Bangladesh",
-      "works": 113
+      "works": 115
     },
     {
       "iso": "NZ",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 26
+  }
 }

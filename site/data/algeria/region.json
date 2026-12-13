@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "algeria",
   "name": "Algeria",
   "iso": "DZ",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 222,
+    "works_total": 224,
     "first_year": 2005,
     "last_complete_year": 2025,
     "works_with_pmid": 33
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 39,
+      "count": 41,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 46
+      "count": 47
     },
     {
       "id": "T12017",
@@ -524,6 +524,11 @@
       "works": 4
     },
     {
+      "id": "A5012746037",
+      "name": "Sadek Deboucha",
+      "works": 4
+    },
+    {
       "id": "A5019096608",
       "name": "Mohammed El-Mouloud Zelmat",
       "works": 4
@@ -531,11 +536,6 @@
     {
       "id": "A5033985926",
       "name": "Aicha Hadj Ali",
-      "works": 4
-    },
-    {
-      "id": "A5038117317",
-      "name": "Rabah Ouiddir",
       "works": 4
     }
   ],
@@ -548,7 +548,7 @@
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 15
+      "works": 16
     },
     {
       "iso": "IT",
@@ -571,14 +571,14 @@
       "works": 9
     },
     {
-      "iso": "TR",
-      "name": "Türkiye",
+      "iso": "ES",
+      "name": "Spain",
       "works": 8
     },
     {
-      "iso": "ES",
-      "name": "Spain",
-      "works": 7
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 8
     },
     {
       "iso": "CN",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

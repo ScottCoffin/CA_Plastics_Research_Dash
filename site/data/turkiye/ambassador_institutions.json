@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:37:11Z",
+  "generated_at": "2026-12-13T01:16:31Z",
   "region": "turkiye",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I48912391",
       "name": "Istanbul Technical University",
       "type": "education",
-      "works": 139,
+      "works": 141,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059636586",
@@ -28,7 +28,7 @@
       "id": "I161597582",
       "name": "Recep Tayyip Erdoğan University",
       "type": "education",
-      "works": 134,
+      "works": 135,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0468j1635",
@@ -40,7 +40,7 @@
       "id": "I67581229",
       "name": "Istanbul University",
       "type": "education",
-      "works": 116,
+      "works": 118,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03a5qrr21",
@@ -49,28 +49,28 @@
       "source": "openalex"
     },
     {
-      "id": "I55931168",
-      "name": "Cukurova University",
-      "type": "education",
-      "works": 110,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05wxkj555",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I201799495",
       "name": "Middle East Technical University",
       "type": "education",
-      "works": 110,
+      "works": 112,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/014weej12",
       "acronyms": [
         "METU"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55931168",
+      "name": "Cukurova University",
+      "type": "education",
+      "works": 111,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05wxkj555",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -90,7 +90,7 @@
       "id": "I4210112471",
       "name": "Istanbul University-Cerrahpaşa",
       "type": "education",
-      "works": 71,
+      "works": 73,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01dzn5f42",
@@ -102,7 +102,7 @@
       "id": "I64134780",
       "name": "Atatürk University",
       "type": "education",
-      "works": 62,
+      "works": 64,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03je5c526",
@@ -114,7 +114,7 @@
       "id": "I162720556",
       "name": "Karadeniz Technical University",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03z8fyr40",
@@ -126,7 +126,7 @@
       "id": "I4101805",
       "name": "Yıldız Technical University",
       "type": "education",
-      "works": 45,
+      "works": 46,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0547yzj13",
@@ -183,6 +183,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210091955",
+      "name": "Eskisehir Technical University",
+      "type": "education",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00gcgqv39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I134235054",
       "name": "Sabancı Üniversitesi",
       "type": "education",
@@ -195,22 +207,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4210091955",
-      "name": "Eskisehir Technical University",
-      "type": "education",
-      "works": 41,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00gcgqv39",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I109297418",
       "name": "Gebze Technical University",
       "type": "education",
-      "works": 40,
+      "works": 41,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01sdnnq10",
@@ -243,6 +243,18 @@
       "source": "openalex"
     },
     {
+      "id": "I179948855",
+      "name": "Istanbul Aydın University",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00qsyw664",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I193615760",
       "name": "Dokuz Eylül University",
       "type": "education",
@@ -258,22 +270,10 @@
       "id": "I95634034",
       "name": "Gazi University",
       "type": "education",
-      "works": 34,
+      "works": 35,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/054xkpr46",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I179948855",
-      "name": "Istanbul Aydın University",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00qsyw664",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -354,7 +354,7 @@
       "id": "I137996928",
       "name": "Selçuk University",
       "type": "education",
-      "works": 28,
+      "works": 29,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/045hgzm75",
@@ -450,7 +450,7 @@
       "id": "I79946792",
       "name": "Muğla University",
       "type": "education",
-      "works": 21,
+      "works": 22,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05n2cz176",
@@ -519,6 +519,18 @@
       "source": "openalex"
     },
     {
+      "id": "I76806599",
+      "name": "Adnan Menderes University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03n7yzv56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I192257213",
       "name": "Bursa Technical University",
       "type": "education",
@@ -555,13 +567,13 @@
       "source": "openalex"
     },
     {
-      "id": "I76806599",
-      "name": "Adnan Menderes University",
+      "id": "I143396566",
+      "name": "Fırat University",
       "type": "education",
       "works": 17,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03n7yzv56",
+      "ror": "https://ror.org/05teb7b63",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -586,18 +598,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03stptj97",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I143396566",
-      "name": "Fırat University",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05teb7b63",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -639,6 +639,18 @@
       "source": "openalex"
     },
     {
+      "id": "I115600380",
+      "name": "Balıkesir University",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02tv7db43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I168864056",
       "name": "Bilkent University",
       "type": "education",
@@ -646,6 +658,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02vh8a032",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I59738393",
+      "name": "Gaziantep University",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020vvc407",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -675,18 +699,6 @@
       "source": "openalex"
     },
     {
-      "id": "I115600380",
-      "name": "Balıkesir University",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02tv7db43",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I123466251",
       "name": "Dicle University",
       "type": "education",
@@ -694,18 +706,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0257dtg16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I59738393",
-      "name": "Gaziantep University",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/020vvc407",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -747,6 +747,18 @@
       "source": "openalex"
     },
     {
+      "id": "I52407163",
+      "name": "Afyon Kocatepe University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03a1crh56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I147699246",
       "name": "Bingöl University",
       "type": "education",
@@ -783,18 +795,6 @@
       "source": "openalex"
     },
     {
-      "id": "I52407163",
-      "name": "Afyon Kocatepe University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03a1crh56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I173761726",
       "name": "Karabük University",
       "type": "education",
@@ -819,6 +819,18 @@
       "source": "openalex"
     },
     {
+      "id": "I50379099",
+      "name": "Adana Science and Technology University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013z3yn41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I204483917",
       "name": "Ahi Evran University",
       "type": "education",
@@ -826,6 +838,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05rrfpt58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I133743585",
+      "name": "Anadolu University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05nz37n09",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -862,6 +886,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03natay60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210121333",
+      "name": "Istinye University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03081nz23",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -939,18 +975,6 @@
       "source": "openalex"
     },
     {
-      "id": "I50379099",
-      "name": "Adana Science and Technology University",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013z3yn41",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I198587356",
       "name": "Adıyaman University",
       "type": "education",
@@ -958,18 +982,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02s4gkg68",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I133743585",
-      "name": "Anadolu University",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05nz37n09",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -994,18 +1006,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01x8m3269",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210121333",
-      "name": "Istinye University",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03081nz23",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1107,6 +1107,18 @@
       "source": "openalex"
     },
     {
+      "id": "I51209816",
+      "name": "Eskişehir Osmangazi University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dzjez04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I46017",
       "name": "Kahramanmaraş Sütçü İmam University",
       "type": "education",
@@ -1155,6 +1167,18 @@
       "source": "openalex"
     },
     {
+      "id": "I198068145",
+      "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04w9kkr77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I204585392",
       "name": "Usak University",
       "type": "education",
@@ -1162,6 +1186,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05es91y67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I40790370",
+      "name": "Yalova University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01x18ax09",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1263,13 +1299,13 @@
       "source": "openalex"
     },
     {
-      "id": "I51209816",
-      "name": "Eskişehir Osmangazi University",
+      "id": "I116528569",
+      "name": "European University of Lefke",
       "type": "education",
       "works": 5,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01dzjez04",
+      "ror": "https://ror.org/00t7bpe49",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1323,30 +1359,6 @@
       "source": "openalex"
     },
     {
-      "id": "I198068145",
-      "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
-      "type": "government",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04w9kkr77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I40790370",
-      "name": "Yalova University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01x18ax09",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3017902709",
       "name": "Zonguldak Bülent Ecevit University",
       "type": "education",
@@ -1395,13 +1407,25 @@
       "source": "openalex"
     },
     {
-      "id": "I116528569",
-      "name": "European University of Lefke",
+      "id": "I265519392",
+      "name": "Erzurum Technical University",
       "type": "education",
       "works": 4,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00t7bpe49",
+      "ror": "https://ror.org/038pb1155",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I25010766",
+      "name": "Haliç University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022xhck05",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1551,6 +1575,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4387154021",
+      "name": "Alanya Alaaddin Keykubat Üniversitesi",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zxaph45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I42317466",
       "name": "Altınbaş University",
       "type": "education",
@@ -1587,18 +1623,6 @@
       "source": "openalex"
     },
     {
-      "id": "I265519392",
-      "name": "Erzurum Technical University",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/038pb1155",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405272554",
       "name": "General Directorate of Nature Conservation and National Parks",
       "type": "government",
@@ -1618,18 +1642,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00nddb461",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I25010766",
-      "name": "Haliç University",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/022xhck05",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

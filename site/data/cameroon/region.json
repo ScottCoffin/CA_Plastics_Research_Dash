@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "cameroon",
   "name": "Cameroon",
   "iso": "CM",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 53,
+    "works_total": 54,
     "first_year": 2019,
     "last_complete_year": 2025,
     "works_with_pmid": 8
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 10,
+      "count": 11,
       "partial": true
     }
   ],
@@ -389,7 +389,7 @@
       "name": "University of Bamenda",
       "ror": "https://ror.org/031ahrf94",
       "type": "education",
-      "works": 8
+      "works": 9
     },
     {
       "id": "I59196294",
@@ -553,6 +553,16 @@
     {
       "iso": "US",
       "name": "United States",
+      "works": 4
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 3
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
       "works": 3
     },
     {
@@ -571,23 +581,13 @@
       "works": 2
     },
     {
-      "iso": "JP",
-      "name": "Japan",
-      "works": 2
-    },
-    {
       "iso": "KW",
       "name": "Kuwait",
       "works": 2
     },
     {
-      "iso": "NG",
-      "name": "Nigeria",
-      "works": 2
-    },
-    {
-      "iso": "CD",
-      "name": "DR Congo",
+      "iso": "CA",
+      "name": "Canada",
       "works": 1
     }
   ],

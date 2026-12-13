@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "asia",
   "name": "Asia",
   "iso": "AA",
@@ -11,10 +11,12 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 59842,
+    "works_total": 60384,
+    "authors_total": 184534,
+    "institutions_total": 12568,
     "first_year": 1959,
     "last_complete_year": 2025,
-    "works_with_pmid": 21273
+    "works_with_pmid": 21442
   },
   "works_by_year": [
     {
@@ -187,7 +189,7 @@
     },
     {
       "year": 2012,
-      "count": 228
+      "count": 227
     },
     {
       "year": 2013,
@@ -235,7 +237,7 @@
     },
     {
       "year": 2024,
-      "count": 9571
+      "count": 9570
     },
     {
       "year": 2025,
@@ -243,7 +245,7 @@
     },
     {
       "year": 2026,
-      "count": 13226,
+      "count": 13770,
       "partial": true
     }
   ],
@@ -251,52 +253,52 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 29245
+      "count": 29480
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 3633
+      "count": 3647
     },
     {
       "id": "T14179",
       "name": "Waste Management and Recycling",
-      "count": 2157
+      "count": 2181
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 2025
+      "count": 2040
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 1095
+      "count": 1107
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 890
+      "count": 908
     },
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 717
+      "count": 721
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 603
+      "count": 610
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 597
+      "count": 600
     },
     {
       "id": "T10419",
       "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 578
+      "count": 588
     }
   ],
   "top_institutions": [
@@ -305,105 +307,105 @@
       "name": "Chinese Academy of Sciences",
       "ror": "https://ror.org/034t30j35",
       "type": "government",
-      "works": 2970
+      "works": 2999
     },
     {
       "id": "I4210165038",
       "name": "University of Chinese Academy of Sciences",
       "ror": "https://ror.org/05qbk4x57",
       "type": "education",
-      "works": 1240
+      "works": 1255
     },
     {
       "id": "I76130692",
       "name": "Zhejiang University",
       "ror": "https://ror.org/00a2xv884",
       "type": "education",
-      "works": 773
+      "works": 782
     },
     {
       "id": "I4210151987",
       "name": "Ministry of Agriculture and Rural Affairs",
       "ror": "https://ror.org/05ckt8b96",
       "type": "government",
-      "works": 608
+      "works": 612
     },
     {
       "id": "I99065089",
       "name": "Tsinghua University",
       "ror": "https://ror.org/03cve4549",
       "type": "education",
-      "works": 580
+      "works": 583
     },
     {
       "id": "I66867065",
       "name": "East China Normal University",
       "ror": "https://ror.org/02n96ep67",
       "type": "education",
-      "works": 567
+      "works": 570
     },
     {
       "id": "I89652312",
       "name": "Northwest A&F University",
       "ror": "https://ror.org/0051rme32",
       "type": "education",
-      "works": 564
+      "works": 569
     },
     {
       "id": "I205237279",
       "name": "Nankai University",
       "ror": "https://ror.org/01y1kjr75",
       "type": "education",
-      "works": 554
+      "works": 559
     },
     {
       "id": "I881766915",
       "name": "Nanjing University",
       "ror": "https://ror.org/01rxvg760",
       "type": "education",
-      "works": 538
+      "works": 542
     },
     {
       "id": "I116953780",
       "name": "Tongji University",
       "ror": "https://ror.org/03rc6as71",
       "type": "education",
-      "works": 495
+      "works": 497
     },
     {
       "id": "I59028903",
       "name": "Ocean University of China",
       "ror": "https://ror.org/04rdtx186",
       "type": "education",
-      "works": 457
-    },
-    {
-      "id": "I162868743",
-      "name": "Tianjin University",
-      "ror": "https://ror.org/012tb2g32",
-      "type": "education",
-      "works": 446
+      "works": 459
     },
     {
       "id": "I24185976",
       "name": "Sichuan University",
       "ror": "https://ror.org/011ashp19",
       "type": "education",
-      "works": 445
+      "works": 451
+    },
+    {
+      "id": "I162868743",
+      "name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "type": "education",
+      "works": 448
     },
     {
       "id": "I101479585",
       "name": "South China Agricultural University",
       "ror": "https://ror.org/05v9jqt67",
       "type": "education",
-      "works": 431
+      "works": 433
     },
     {
-      "id": "I165932596",
-      "name": "National University of Singapore",
-      "ror": "https://ror.org/01tgyzw49",
+      "id": "I183067930",
+      "name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
       "type": "education",
-      "works": 421
+      "works": 427
     }
   ],
   "top_researchers": [
@@ -487,52 +489,52 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 2922
+      "works": 2945
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 1536
+      "works": 1548
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 1384
+      "works": 1400
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 931
+      "works": 936
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 771
+      "works": 774
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 546
+      "works": 547
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 542
+      "works": 547
     },
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 465
+      "works": 469
     },
     {
       "iso": "EG",
       "name": "Egypt",
-      "works": 457
+      "works": 459
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 440
+      "works": 441
     }
   ],
   "sections": [
@@ -646,319 +648,311 @@
   ],
   "recent_works": [
     {
-      "id": "W7163038666",
-      "doi": "https://doi.org/10.1038/s44454-026-00068-8",
-      "title": "Microplastics in pediatric tonsil tissue: distribution and immunomodulatory effects in human lymphoid aggregate organoids",
-      "date": "2026-11-23",
+      "id": "W7242604542",
+      "doi": "https://doi.org/10.1021/acssuschemeng.6c09648",
+      "title": "Recyclable and High-Performance Dynamic Cross-Linked Polybenzoxazine Networks Based on Bio-Benzoxazines Containing Both Ester and Silyl Ether Bonds",
+      "date": "2026-12-07",
       "source": null,
-      "first_author": "Kara D. Meister",
-      "n_authors": 15,
-      "countries": [
-        "TW",
-        "US"
-      ]
-    },
-    {
-      "id": "W7226024507",
-      "doi": "https://doi.org/10.1039/d6cc06152d",
-      "title": "Fast microwave catalytic synthesis of bis-hydroxyethyl terephthalate from plastic waste utilizing ultrathin 2D nanosheets",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "章苏宁",
-      "n_authors": 9,
-      "countries": [
-        "CN"
-      ]
-    },
-    {
-      "id": "W7238261997",
-      "doi": "https://doi.org/10.1038/s41598-026-65376-w",
-      "title": "Effects of spectroscopically and thermochemically characterized dietary microplastics on growth, feeding behavior, and tissue histology of tilapia (Oreochromis niloticus)",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Imrana Amir",
-      "n_authors": 7,
-      "countries": [
-        "CD",
-        "PK"
-      ]
-    },
-    {
-      "id": "W7238731903",
-      "doi": "https://doi.org/10.1021/acs.macromol.6c02269",
-      "title": "Alternating Copolymers from Biomass-Derived Methacrylates and Dienes: A Platform for Property Tuning and Chemical Upcycling",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Shaofei Song",
-      "n_authors": 5,
-      "countries": [
-        "CN"
-      ]
-    },
-    {
-      "id": "W7238750877",
-      "doi": "https://doi.org/10.25258/ijddt.16.80s.222",
-      "title": "Nanoparticle and Microplastic Exposure in Textile Manufacturing: Neurotoxicological Mechanisms, Occupational Mental Health, and a Public Health Research Agenda for South Asia",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Hajra Zafar",
-      "n_authors": 7,
-      "countries": [
-        "PK"
-      ]
-    },
-    {
-      "id": "W7238780497",
-      "doi": "https://doi.org/10.1007/s11160-026-10115-7",
-      "title": "Catch performance of biodegradable PLA gillnets in a mixed-species fishery in the Yellow Sea, China",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Bent Herrmann",
+      "first_author": "Lin Xie",
       "n_authors": 4,
       "countries": [
-        "CN",
-        "DK",
-        "NO"
+        "CN"
       ]
     },
     {
-      "id": "W7238786480",
-      "doi": "https://doi.org/10.1007/s11947-026-04656-9",
-      "title": "Recent Progress and Challenges of Metal–organic Framework-based Active and Intelligent Food Packaging Materials",
-      "date": "2026-11-23",
+      "id": "W7246205549",
+      "doi": "https://doi.org/10.1080/08920753.2027.2772243",
+      "title": "The Evolution of Coastal Zone Conservation Research: A Bibliometric Analysis of Knowledge Structures and Management Implications",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Duyen Thi Cam Nguyen",
+      "first_author": "Hanxiao Xu",
       "n_authors": 2,
-      "countries": [
-        "VN"
-      ]
-    },
-    {
-      "id": "W7238786530",
-      "doi": "https://doi.org/10.1007/s43545-026-01990-9",
-      "title": "Terrestrial plastic pollution in Malawi: an exploratory study of local perceptions across five occupational groups",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Haodong Xu",
-      "n_authors": 2,
-      "countries": [
-        "JP"
-      ]
-    },
-    {
-      "id": "W7238801891",
-      "doi": "https://doi.org/10.5281/zenodo.24440979",
-      "title": "Group annotations and evaluation splits for two public FTIR microplastic libraries",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Raisa Rahman Roza",
-      "n_authors": 3,
-      "countries": [
-        "BD"
-      ]
-    },
-    {
-      "id": "W7238817447",
-      "doi": "https://doi.org/10.1002/advs.78717",
-      "title": "Micro/Nanoplastics: Structural Transformations, Reactivity Migration, and Emerging Separation Strategies",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Manish Sharma Timilsina",
-      "n_authors": 8,
-      "countries": [
-        "AZ",
-        "CN",
-        "GB",
-        "IN",
-        "NO"
-      ]
-    },
-    {
-      "id": "W7238828972",
-      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120618",
-      "title": "Microplastic pollution on the sandy beaches of İskenderun Bay (northeastern Mediterranean Sea, Türkiye): abundance, polymer composition, and cross-shore patterns",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Cem Çevik",
-      "n_authors": 5,
-      "countries": [
-        "TR"
-      ]
-    },
-    {
-      "id": "W7238831560",
-      "doi": "https://doi.org/10.26434/chemrxiv.15012604/v1",
-      "title": "Functional Upcycling of Waste PET towards Carbon-Based Hybrid Composites for Electromagnetic Interference Shielding",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Mohamed Sebbache",
-      "n_authors": 9,
-      "countries": [
-        "CN",
-        "FR",
-        "RU"
-      ]
-    },
-    {
-      "id": "W7238852997",
-      "doi": "https://doi.org/10.1021/acsapm.6c04354",
-      "title": "Photooxidative Upcycling of Polystyrenes to Aromatic Acids via an Acidic Ionic Liquid Catalyst",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Meihua Chen",
-      "n_authors": 7,
       "countries": [
         "CN"
       ]
     },
     {
-      "id": "W7238856158",
-      "doi": "https://doi.org/10.1002/fee.70091",
-      "title": "Hermit crabs need a conservation shell",
-      "date": "2026-11-23",
+      "id": "W7246425078",
+      "doi": "https://doi.org/10.5281/zenodo.24887484",
+      "title": "Ecological risk of microplastics in wastewater treatment plant effluents depends on the assumed particle size distribution: a size-aligned screening assessment with a data-calibrated exponent",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Łukasz Dylewski",
-      "n_authors": 5,
-      "countries": [
-        "CH",
-        "JP",
-        "PL"
-      ]
-    },
-    {
-      "id": "W7238858117",
-      "doi": "https://doi.org/10.1016/j.fuel.2026.142343",
-      "title": "Electro-upcycling of polyethylene terephthalate plastic using NiFe-oxalate derived electrocatalysts",
-      "date": "2026-11-23",
-      "source": null,
-      "first_author": "Sanjay A. Bhakhar",
-      "n_authors": 9,
+      "first_author": "Manu Devassy",
+      "n_authors": 1,
       "countries": [
         "IN"
       ]
     },
     {
-      "id": "W7238886177",
-      "doi": "https://doi.org/10.3390/polym18232937",
-      "title": "Cobalt-Immobilized Polyethylene Microplastics as a Peroxymonosulfate Activator for the Degradation of Methyl Orange and Salicylic Acid in Single- and Binary-Solute Systems",
-      "date": "2026-11-23",
+      "id": "W7246430304",
+      "doi": "https://doi.org/10.5281/zenodo.24878331",
+      "title": "Small Matters: A Visual Guide to the Science of Microplastics",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Barbara Lednicka",
-      "n_authors": 4,
+      "first_author": "Jose Hernandez Santos",
+      "n_authors": 1,
       "countries": [
-        "CZ",
-        "IR",
-        "PL"
+        "BN"
       ]
     },
     {
-      "id": "W7238888893",
-      "doi": "https://doi.org/10.1007/s10565-026-10347-0",
-      "title": "HSP90α facilitates polystyrene nanoplastics uptake and promotes lipid droplet-mitochondria contact coupled with fatty acid β-oxidation to drive mitochondria-associated protein aggregation and mitochondrial metabolic stress",
-      "date": "2026-11-23",
+      "id": "W7246969630",
+      "doi": "https://doi.org/10.5281/zenodo.24885848",
+      "title": "Size-Dependent Measurement Bias in Microplastic Removal by Full-Scale Wastewater Treatment Plants: A Harmonized Meta-Analysis and Explainable Machine Learning Framework",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Lixia Liu",
-      "n_authors": 16,
+      "first_author": "Manu Devassy",
+      "n_authors": 1,
       "countries": [
-        "CN"
+        "IN"
       ]
     },
     {
-      "id": "W7124891812",
-      "doi": "https://doi.org/10.3390/plants15233661",
-      "title": "Contrasting Growth Responses of Invasive and Native Alternanthera to Micro- and Macroplastics Across Aquatic and Terrestrial Conditions",
-      "date": "2026-11-22",
+      "id": "W7247018152",
+      "doi": "https://doi.org/10.1002/cjoc.70884",
+      "title": "High‐Performance Dynamic Crosslinked Polythiourethanes Combining Tailorable Mechanical Properties and “Physical‐Chemical” Dual Recyclability †",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Jialiang Zhang",
-      "n_authors": 4,
+      "first_author": "Yong Shen",
+      "n_authors": 7,
       "countries": [
         "CN"
       ]
     },
     {
-      "id": "W7237367650",
-      "doi": "https://doi.org/10.1016/j.nxmate.2026.104084",
-      "title": "MXene-based sensors for PFAS and micro/nanoplastics detection: Fabrication strategies, sensing mechanisms, and analytical performance",
-      "date": "2026-11-22",
+      "id": "W7247201873",
+      "doi": "https://doi.org/10.1038/s41467-026-80351-9",
+      "title": "Cooperative organocatalysis in polymer science",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Farhan Javed",
-      "n_authors": 4,
-      "countries": [
-        "AE",
-        "PK"
-      ]
-    },
-    {
-      "id": "W7237870801",
-      "doi": "https://doi.org/10.63108/ijlmh.13316",
-      "title": "Bangladesh's Extended Producer Responsibility Guidelines 2026 and the Legal Challenge of Microplastic Pollution",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Tania Sultana",
+      "first_author": "Xinghong Zhang",
       "n_authors": 2,
       "countries": [
-        "BD"
-      ]
-    },
-    {
-      "id": "W7238144333",
-      "doi": "https://doi.org/10.22219/jpbi.v12i3.46136",
-      "title": "Microplastic issue-based e-handout: Changes in students’ conceptual understanding and environmental care attitudes",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Tasya Novian Indah Sari",
-      "n_authors": 3,
-      "countries": [
-        "ID"
-      ]
-    },
-    {
-      "id": "W7238162444",
-      "doi": "https://doi.org/10.1016/j.jhazmat.2026.144295",
-      "title": "Oxygen vacancy-rich iron cathode for efficient degradation of polylactic acid microplastics via electro-Fenton",
-      "date": "2026-11-22",
-      "source": null,
-      "first_author": "Weihuang Zhu",
-      "n_authors": 9,
-      "countries": [
         "CN"
       ]
     },
     {
-      "id": "W7238204239",
-      "doi": "https://doi.org/10.1093/ntr/ntag251",
-      "title": "Presence of tobacco product litter in nine cities in India",
-      "date": "2026-11-22",
+      "id": "W7242590032",
+      "doi": "https://doi.org/10.1007/978-981-92-7945-6_12",
+      "title": "Electrochemical-Driven Methods for Micro- and Nanoplastics Remediation in Aqueous Environments",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Kevin Welding",
-      "n_authors": 7,
+      "first_author": "Shrishti Kumari",
+      "n_authors": 4,
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "id": "W7242635111",
+      "doi": "https://doi.org/10.1007/698_2026_1314",
+      "title": "Co-contamination by Organic Micropollutants in Alluvial Aquifers: Sources, Transport, Fate, and Management",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Jyoti Kushawaha",
+      "n_authors": 3,
       "countries": [
         "IN",
         "US"
       ]
     },
     {
-      "id": "W7238724721",
-      "doi": "https://doi.org/10.1002/pen.71045",
-      "title": "Design, Preparation, and Properties of Toughened, Flame Retardant, and Weather Resistant Polylactic Acid/ PBAT Composites Based on Bio‐Derived Functional Auxiliaries",
-      "date": "2026-11-22",
+      "id": "W7243357315",
+      "doi": "https://doi.org/10.1007/s10661-026-16275-0",
+      "title": "Characteristics and ecological risks of microplastics in water and the stomach of tawes fish (Barbonymus gonionotus) from two freshwater reservoirs in East Java",
+      "date": "2026-12-05",
       "source": null,
-      "first_author": "Zhao‐Yang Wang",
+      "first_author": "Gilang Rusrita Aida",
+      "n_authors": 8,
+      "countries": [
+        "ID"
+      ]
+    },
+    {
+      "id": "W7243453654",
+      "doi": "https://doi.org/10.1007/s10661-026-16274-1",
+      "title": "Occurrence and characterization of microplastics in salt from a traditional salt pan of the Zuari estuary, Goa, India",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Niyati Gopinath Kalangutkar",
+      "n_authors": 2,
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "id": "W7244136311",
+      "doi": "https://doi.org/10.1021/acs.est.6c11387",
+      "title": "Engineering a Photosynthetic Marine Microalga into a Living Biocatalyst for Continuous Polyethylene Terephthalate (PET) Degradation",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Hong Il Choi",
+      "n_authors": 10,
+      "countries": [
+        "KR"
+      ]
+    },
+    {
+      "id": "W7244227428",
+      "doi": "https://doi.org/10.1080/09276440.2026.2773154",
+      "title": "Interfacial engineering and sustainability frameworks in waste-derived polymeric and ceramic nanocomposites for energy and environmental applications",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Kamakshi Priya K",
+      "n_authors": 9,
+      "countries": [
+        "IN",
+        "JO"
+      ]
+    },
+    {
+      "id": "W7244571359",
+      "doi": "https://doi.org/10.1007/s10653-026-03629-3",
+      "title": "Micro- and nanoplastics in multi-stressor marine environments: ecosystem and human health implications",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Gratien Twagirayezu",
+      "n_authors": 10,
+      "countries": [
+        "CN",
+        "PL",
+        "RW"
+      ]
+    },
+    {
+      "id": "W7244831101",
+      "doi": "https://doi.org/10.1016/j.enconman.2026.122382",
+      "title": "Multisector mitigation solutions for the sustainable development of energy, water and environment systems",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Goran Krajačić",
+      "n_authors": 3,
+      "countries": [
+        "HR",
+        "TR"
+      ]
+    },
+    {
+      "id": "W7246609857",
+      "doi": "https://doi.org/10.31603/mesi.17852",
+      "title": "Enhanced properties of polylactic acid (PLA) based bionanocomposites reinforced with banana pseudostem nanocellulose",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Muhammad Yusuf",
+      "n_authors": 12,
+      "countries": [
+        "ID",
+        "MY",
+        "TH"
+      ]
+    },
+    {
+      "id": "W7246698155",
+      "doi": "https://doi.org/10.1080/15440478.2026.2763916",
+      "title": "Preparation, Characterization and Application of a Mixed Fatty-Acid Modified Fiber-Based Mulch Film",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Yongsong Mu",
+      "n_authors": 9,
+      "countries": [
+        "CN"
+      ]
+    },
+    {
+      "id": "W7247102550",
+      "doi": "https://doi.org/10.1016/j.envres.2026.126355",
+      "title": "Recovery and Utilization of Dissolved Organic Carbon: A Novel Carbon Recycling Strategy for Wastewater Treatment.",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Die Zhang",
       "n_authors": 7,
       "countries": [
         "CN"
       ]
     },
     {
-      "id": "W7238730632",
-      "doi": "https://doi.org/10.3390/toxics14121032",
-      "title": "Antimony Leaching from Recycled Polypropylene in Seawater: Brain Accumulation and Acetylcholinesterase Responses in Black Seabream",
-      "date": "2026-11-22",
+      "id": "W7134969946",
+      "doi": "https://doi.org/10.1016/j.marpolbul.2026.120610",
+      "title": "Power-law size-abundance scaling of microplastics in the East China Sea west of Kyushu, Japan",
+      "date": "2026-12-04",
       "source": null,
-      "first_author": "Weiwen Zeng",
+      "first_author": "Hiroshi Asakura",
+      "n_authors": 7,
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "W7171375668",
+      "doi": "https://doi.org/10.1007/s42114-026-02182-y",
+      "title": "Engineered ambient-dried dialdehyde cellulose foams with oxidation-dependent programmable architectures for thermal and protective packaging",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Prodyut Dhar",
+      "n_authors": 4,
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "id": "W7203869730",
+      "doi": "https://doi.org/10.5194/acp-26-17407-2026",
+      "title": "Molecular fingerprints reveal traffic PM 2.5 complexity beyond a controlled gasoline tailpipe molecular profile",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Hongmei Xu",
+      "n_authors": 9,
+      "countries": [
+        "CN"
+      ]
+    },
+    {
+      "id": "W7221059111",
+      "doi": "https://doi.org/10.1007/s44422-026-00037-7",
+      "title": "Value-oriented design of electrocatalytic PET upcycling: integrating product selection, cathodic pairing, and system design",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Yeeun Kim",
+      "n_authors": 5,
+      "countries": [
+        "KR",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242451117",
+      "doi": "https://doi.org/10.1016/j.ccr.2026.218847",
+      "title": "From natural enzymes to enzyme-mimicking catalysts in waste PET plastic depolymerization: Reaction mechanisms and molecular structure design",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Yawen Shi",
       "n_authors": 5,
       "countries": [
         "CN"
+      ]
+    },
+    {
+      "id": "W7242560673",
+      "doi": "https://doi.org/10.1016/b978-0-443-41646-0.00002-7",
+      "title": "Conclusions and future directions",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Abhishek S. Dhoble",
+      "n_authors": 2,
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "id": "W7242563360",
+      "doi": "https://doi.org/10.51583/ijltemas.2026.151100129",
+      "title": "Engineered Cementitious Composites in Rigid Pavement Systems: A Critical Review of Mechanical Performance, Sustainability, and Implementation Challenges",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Aliyu Abdullahi",
+      "n_authors": 3,
+      "countries": [
+        "IN"
       ]
     }
   ],
@@ -966,67 +960,67 @@
     {
       "a": "CN",
       "b": "HK",
-      "works": 688
+      "works": 697
     },
     {
       "a": "CN",
       "b": "PK",
-      "works": 366
+      "works": 370
     },
     {
       "a": "CN",
       "b": "KR",
-      "works": 341
+      "works": 343
     },
     {
       "a": "ID",
       "b": "MY",
-      "works": 325
+      "works": 329
     },
     {
       "a": "IN",
       "b": "KR",
-      "works": 304
+      "works": 307
     },
     {
       "a": "CN",
       "b": "JP",
-      "works": 290
+      "works": 292
     },
     {
       "a": "IN",
       "b": "SA",
-      "works": 274
+      "works": 276
     },
     {
       "a": "CN",
       "b": "MY",
-      "works": 271
+      "works": 273
     },
     {
       "a": "CN",
       "b": "IN",
-      "works": 250
+      "works": 251
     },
     {
       "a": "CN",
       "b": "SG",
-      "works": 248
+      "works": 250
+    },
+    {
+      "a": "PK",
+      "b": "SA",
+      "works": 207
+    },
+    {
+      "a": "CN",
+      "b": "SA",
+      "works": 206
     },
     {
       "a": "IN",
       "b": "MY",
       "works": 205
-    },
-    {
-      "a": "CN",
-      "b": "SA",
-      "works": 204
-    },
-    {
-      "a": "PK",
-      "b": "SA",
-      "works": 204
     },
     {
       "a": "ID",
@@ -1036,16 +1030,16 @@
     {
       "a": "MY",
       "b": "SA",
-      "works": 122
-    },
-    {
-      "a": "IN",
-      "b": "TW",
-      "works": 114
+      "works": 124
     },
     {
       "a": "JP",
       "b": "MY",
+      "works": 115
+    },
+    {
+      "a": "IN",
+      "b": "TW",
       "works": 114
     },
     {
@@ -1066,7 +1060,7 @@
     {
       "a": "KR",
       "b": "TW",
-      "works": 98
+      "works": 99
     },
     {
       "a": "IN",
@@ -1091,7 +1085,7 @@
     {
       "a": "BD",
       "b": "IN",
-      "works": 88
+      "works": 89
     },
     {
       "a": "ID",
@@ -1101,7 +1095,7 @@
     {
       "a": "MY",
       "b": "TH",
-      "works": 82
+      "works": 84
     },
     {
       "a": "BD",
@@ -1111,17 +1105,22 @@
     {
       "a": "BD",
       "b": "SA",
-      "works": 79
+      "works": 80
     },
     {
       "a": "AE",
       "b": "IN",
-      "works": 78
+      "works": 79
     },
     {
       "a": "BD",
       "b": "CN",
-      "works": 78
+      "works": 79
+    },
+    {
+      "a": "IN",
+      "b": "TH",
+      "works": 76
     },
     {
       "a": "MY",
@@ -1130,13 +1129,13 @@
     },
     {
       "a": "IN",
-      "b": "TH",
-      "works": 75
+      "b": "VN",
+      "works": 69
     },
     {
       "a": "IN",
-      "b": "VN",
-      "works": 69
+      "b": "IQ",
+      "works": 68
     },
     {
       "a": "MY",
@@ -1145,13 +1144,13 @@
     },
     {
       "a": "IN",
-      "b": "IQ",
+      "b": "IR",
       "works": 67
     },
     {
-      "a": "IN",
-      "b": "IR",
-      "works": 67
+      "a": "JP",
+      "b": "KR",
+      "works": 66
     },
     {
       "a": "ID",
@@ -1159,19 +1158,14 @@
       "works": 65
     },
     {
-      "a": "JP",
-      "b": "KR",
-      "works": 64
+      "a": "KR",
+      "b": "MY",
+      "works": 62
     },
     {
       "a": "TW",
       "b": "VN",
       "works": 61
-    },
-    {
-      "a": "KR",
-      "b": "MY",
-      "works": 60
     },
     {
       "a": "KR",
@@ -1189,19 +1183,24 @@
       "works": 57
     },
     {
+      "a": "ID",
+      "b": "TH",
+      "works": 57
+    },
+    {
       "a": "CN",
       "b": "ID",
       "works": 56
     },
     {
-      "a": "ID",
-      "b": "TH",
-      "works": 56
-    },
-    {
       "a": "CN",
       "b": "TR",
-      "works": 53
+      "works": 54
+    },
+    {
+      "a": "IN",
+      "b": "TR",
+      "works": 52
     },
     {
       "a": "IN",
@@ -1210,13 +1209,8 @@
     },
     {
       "a": "IN",
-      "b": "TR",
-      "works": 51
-    },
-    {
-      "a": "IN",
       "b": "PK",
-      "works": 48
+      "works": 49
     },
     {
       "a": "MY",
@@ -1224,14 +1218,14 @@
       "works": 44
     },
     {
+      "a": "IQ",
+      "b": "SA",
+      "works": 41
+    },
+    {
       "a": "BD",
       "b": "JP",
       "works": 40
-    },
-    {
-      "a": "IQ",
-      "b": "SA",
-      "works": 39
     },
     {
       "a": "IN",
@@ -1246,7 +1240,7 @@
     {
       "a": "AE",
       "b": "CN",
-      "works": 36
+      "works": 37
     },
     {
       "a": "AE",
@@ -1254,13 +1248,13 @@
       "works": 36
     },
     {
-      "a": "BD",
-      "b": "KR",
-      "works": 35
+      "a": "JP",
+      "b": "PH",
+      "works": 36
     },
     {
-      "a": "CN",
-      "b": "VN",
+      "a": "BD",
+      "b": "KR",
       "works": 35
     }
   ],

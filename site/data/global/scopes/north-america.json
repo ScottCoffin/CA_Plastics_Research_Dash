@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "north-america",
   "name": "North America",
   "iso": "AA",
@@ -11,10 +11,12 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 16806,
+    "works_total": 16937,
+    "authors_total": 52637,
+    "institutions_total": 7643,
     "first_year": 1951,
     "last_complete_year": 2025,
-    "works_with_pmid": 6189
+    "works_with_pmid": 6239
   },
   "works_by_year": [
     {
@@ -243,7 +245,7 @@
     },
     {
       "year": 2026,
-      "count": 2975,
+      "count": 3106,
       "partial": true
     }
   ],
@@ -251,37 +253,37 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 7896
+      "count": 7955
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 900
+      "count": 902
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 572
+      "count": 578
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 289
+      "count": 292
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 259
+      "count": 262
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 198
+      "count": 200
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 195
+      "count": 197
     },
     {
       "id": "T14179",
@@ -291,12 +293,12 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 142
+      "count": 143
     },
     {
       "id": "T10686",
       "name": "Effects and risks of endocrine disrupting chemicals",
-      "count": 119
+      "count": 122
     }
   ],
   "top_institutions": [
@@ -305,21 +307,21 @@
       "name": "University of Toronto",
       "ror": "https://ror.org/03dbr7087",
       "type": "education",
-      "works": 439
+      "works": 441
     },
     {
       "id": "I141945490",
       "name": "University of British Columbia",
       "ror": "https://ror.org/03rmrcq20",
       "type": "education",
-      "works": 272
+      "works": 273
     },
     {
       "id": "I8961855",
       "name": "Universidad Nacional Autónoma de México",
       "ror": "https://ror.org/01tmp8f25",
       "type": "education",
-      "works": 267
+      "works": 271
     },
     {
       "id": "I24603500",
@@ -333,35 +335,35 @@
       "name": "Environment and Climate Change Canada",
       "ror": "https://ror.org/026ny0e17",
       "type": "government",
-      "works": 232
+      "works": 234
     },
     {
       "id": "I87216513",
       "name": "Michigan State University",
       "ror": "https://ror.org/05hs6h993",
       "type": "education",
-      "works": 224
+      "works": 225
     },
     {
       "id": "I129902397",
       "name": "Dalhousie University",
       "ror": "https://ror.org/01e6qks80",
       "type": "education",
-      "works": 218
+      "works": 220
     },
     {
       "id": "I137902535",
       "name": "North Carolina State University",
       "ror": "https://ror.org/04tj63d06",
       "type": "education",
-      "works": 218
+      "works": 219
     },
     {
       "id": "I5023651",
       "name": "McGill University",
       "ror": "https://ror.org/01pxwe438",
       "type": "education",
-      "works": 215
+      "works": 216
     },
     {
       "id": "I151746483",
@@ -375,14 +377,14 @@
       "name": "Texas A&M University",
       "ror": "https://ror.org/01f5ytq51",
       "type": "education",
-      "works": 201
+      "works": 202
     },
     {
       "id": "I72951846",
       "name": "Washington State University",
       "ror": "https://ror.org/05dk0ce17",
       "type": "education",
-      "works": 199
+      "works": 200
     },
     {
       "id": "I97018004",
@@ -392,16 +394,16 @@
       "works": 194
     },
     {
-      "id": "I173911158",
-      "name": "Iowa State University",
-      "ror": "https://ror.org/04rswrd78",
-      "type": "education",
-      "works": 192
-    },
-    {
       "id": "I79817857",
       "name": "University of Guelph",
       "ror": "https://ror.org/01r7awg59",
+      "type": "education",
+      "works": 193
+    },
+    {
+      "id": "I173911158",
+      "name": "Iowa State University",
+      "ror": "https://ror.org/04rswrd78",
       "type": "education",
       "works": 192
     }
@@ -410,7 +412,7 @@
     {
       "id": "A5031423229",
       "name": "Chelsea M. Rochman",
-      "works": 178
+      "works": 179
     },
     {
       "id": "A5035633946",
@@ -420,22 +422,22 @@
     {
       "id": "A5008622082",
       "name": "Tony Robert Walker",
-      "works": 112
+      "works": 114
     },
     {
       "id": "A5001112960",
       "name": "Jennifer  Francoise Provencher",
-      "works": 111
+      "works": 112
     },
     {
       "id": "A5083589781",
       "name": "Amar Kumar Mohanty",
-      "works": 79
+      "works": 80
     },
     {
       "id": "A5049150802",
       "name": "Manjusri Misra",
-      "works": 74
+      "works": 75
     },
     {
       "id": "A5019205006",
@@ -445,17 +447,17 @@
     {
       "id": "A5114219774",
       "name": "V.C. Shruti",
-      "works": 57
+      "works": 58
+    },
+    {
+      "id": "A5030240930",
+      "name": "Gurusamy Kutralam-Muniasamy",
+      "works": 56
     },
     {
       "id": "A5085963115",
       "name": "Wei‐Min Wu",
       "works": 56
-    },
-    {
-      "id": "A5030240930",
-      "name": "Gurusamy Kutralam-Muniasamy",
-      "works": 55
     },
     {
       "id": "A5014764104",
@@ -468,14 +470,14 @@
       "works": 53
     },
     {
-      "id": "A5081770881",
-      "name": "Nathalie Tufenkji",
+      "id": "A5040092735",
+      "name": "Julien Gigault",
       "works": 50
     },
     {
-      "id": "A5040092735",
-      "name": "Julien Gigault",
-      "works": 49
+      "id": "A5081770881",
+      "name": "Nathalie Tufenkji",
+      "works": 50
     },
     {
       "id": "A5060724374",
@@ -487,52 +489,52 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 1807
+      "works": 1818
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 741
+      "works": 747
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 520
+      "works": 521
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 509
+      "works": 513
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 450
+      "works": 457
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 447
+      "works": 448
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 419
+      "works": 424
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 415
+      "works": 420
     },
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 351
+      "works": 353
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 329
+      "works": 332
     }
   ],
   "sections": [
@@ -625,313 +627,334 @@
   ],
   "recent_works": [
     {
-      "id": "W7163038666",
-      "doi": "https://doi.org/10.1038/s44454-026-00068-8",
-      "title": "Microplastics in pediatric tonsil tissue: distribution and immunomodulatory effects in human lymphoid aggregate organoids",
-      "date": "2026-11-23",
+      "id": "W7214005906",
+      "doi": "https://doi.org/10.1186/s43591-026-00261-x",
+      "title": "Skittles: a multicolor flow cytometric workflow for high-throughput characterization of micro- and nano-plastics",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Kara D. Meister",
-      "n_authors": 15,
+      "first_author": "Kristina D. A. Mojica",
+      "n_authors": 3,
       "countries": [
-        "TW",
         "US"
       ]
     },
     {
-      "id": "W7238793899",
-      "doi": "https://doi.org/10.32351/rca.v11.475",
-      "title": "Efectos tóxicos de la exposición a microplásticos en deportistas: Una revisión narrativa",
-      "date": "2026-11-23",
+      "id": "W7246064712",
+      "doi": "https://doi.org/10.1021/acsestwater.6c01242",
+      "title": "Field Performance of a Bioretention System in Removing 6PPD-Quinone and Other Tire-Derived Chemicals in Stormwater Runoff",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Israel Osuna-Flores",
-      "n_authors": 1,
+      "first_author": "James W. Roy",
+      "n_authors": 6,
       "countries": [
-        "MX"
+        "AU",
+        "CA"
       ]
     },
     {
-      "id": "W7238204239",
-      "doi": "https://doi.org/10.1093/ntr/ntag251",
-      "title": "Presence of tobacco product litter in nine cities in India",
-      "date": "2026-11-22",
+      "id": "W7246384573",
+      "doi": "https://doi.org/10.1158/1557-3265.liverca26-a050",
+      "title": "Abstract A050: Environmental hepatotoxicity and carcinogenesis: Mechanisms, modifiers, and global health implications",
+      "date": "2026-12-06",
       "source": null,
-      "first_author": "Kevin Welding",
-      "n_authors": 7,
+      "first_author": "Amon Asgharpour",
+      "n_authors": 3,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7242635111",
+      "doi": "https://doi.org/10.1007/698_2026_1314",
+      "title": "Co-contamination by Organic Micropollutants in Alluvial Aquifers: Sources, Transport, Fate, and Management",
+      "date": "2026-12-05",
+      "source": null,
+      "first_author": "Jyoti Kushawaha",
+      "n_authors": 3,
       "countries": [
         "IN",
         "US"
       ]
     },
     {
-      "id": "W7238870800",
-      "doi": "https://doi.org/10.26434/chemrxiv.15012590/v1",
-      "title": "Are fungi and their enzymes effective for biodegradable microplastics in wastewater? Linking particle retention to polymer-carbon conversion",
-      "date": "2026-11-22",
+      "id": "W7221059111",
+      "doi": "https://doi.org/10.1007/s44422-026-00037-7",
+      "title": "Value-oriented design of electrocatalytic PET upcycling: integrating product selection, cathodic pairing, and system design",
+      "date": "2026-12-04",
       "source": null,
-      "first_author": "Seyed Hesam‐Aldin Samaei",
-      "n_authors": 4,
+      "first_author": "Yeeun Kim",
+      "n_authors": 5,
       "countries": [
-        "CA"
+        "KR",
+        "US"
       ]
     },
     {
-      "id": "W7165414150",
-      "doi": "https://doi.org/10.1016/j.eja.2026.128427",
-      "title": "Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production",
-      "date": "2026-11-21",
+      "id": "W7242565141",
+      "doi": "https://doi.org/10.1016/b978-0-443-54148-3.00001-2",
+      "title": "Biofilm-mediated transformation of contaminants at material interfaces",
+      "date": "2026-12-04",
       "source": null,
-      "first_author": "Yuan Li",
-      "n_authors": 9,
+      "first_author": "Shrikaant Kulkarni",
+      "n_authors": 2,
       "countries": [
         "AU",
-        "CA",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242570369",
+      "doi": "https://doi.org/10.1177/00031348261514652",
+      "title": "Beyond Environmental Detection: Mapping the Evidence for Occupational Microplastic Exposure in Surgery",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Ami N. Shah",
+      "n_authors": 9,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7242577746",
+      "doi": "https://doi.org/10.1021/acs.macromol.6c02401",
+      "title": "Regularly Distributed Ester Groups Enable Dielectric Probing of Semicrystalline Morphology in Chemically Recyclable Poly(ethylene)-like Multiblock Copolymers",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Alejandro Jesus Müller",
+      "n_authors": 8,
+      "countries": [
+        "ES",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242584054",
+      "doi": "https://doi.org/10.1038/s44454-026-00080-y",
+      "title": "Monitoring plastics in the high seas for an effective global treaty",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "Ryan P. Bos",
+      "n_authors": 22,
+      "countries": [
+        "AT",
+        "AU",
         "CN",
-        "FI",
-        "US"
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "JP",
+        "KR",
+        "MY",
+        "NG",
+        "NO",
+        "PL",
+        "US",
+        "ZA"
       ]
     },
     {
-      "id": "W7237357142",
-      "doi": "https://doi.org/10.1021/acsestengg.6c00830",
-      "title": "Removing Microplastics from Drinking Water through Spin-Down Filtration",
-      "date": "2026-11-21",
+      "id": "W7242602105",
+      "doi": "https://doi.org/10.32942/x2td6g",
+      "title": "Effects of Short-Term Microplastic Exposure on Damselfly Nymphs (Enallagma spp.)",
+      "date": "2026-12-04",
       "source": null,
-      "first_author": "Anne Jennifer McNeil",
-      "n_authors": 4,
+      "first_author": "Kelly Loveday",
+      "n_authors": 2,
       "countries": [
         "US"
       ]
     },
     {
-      "id": "W7237360680",
-      "doi": "https://doi.org/10.1016/j.resconrec.2026.109248",
-      "title": "Policy is essential to curb plastic pollution: the example of California’s senate Bill 54",
-      "date": "2026-11-21",
+      "id": "W7242639566",
+      "doi": "https://doi.org/10.1021/acssuschemeng.6c08975",
+      "title": "Environmental Impact Assessment of Automotive Components Produced Using Banknote Waste and Recycled Plastic: Open-Loop Recycling Case Study",
+      "date": "2026-12-04",
       "source": null,
-      "first_author": "Darcy Bradley",
-      "n_authors": 4,
+      "first_author": "Ro Seong Park",
+      "n_authors": 12,
+      "countries": [
+        "KR",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242644153",
+      "doi": "https://doi.org/10.1021/jacs.6c15787",
+      "title": "Chemical Recycling of Polyurethanes Using Acyl Triazabicyclodecene",
+      "date": "2026-12-04",
+      "source": null,
+      "first_author": "William R. Dichtel",
+      "n_authors": 3,
       "countries": [
         "US"
       ]
     },
     {
-      "id": "W7204088154",
-      "doi": "https://doi.org/10.21203/rs.3.rs-11086938/v1",
-      "title": "Modeling Ingestion and Clearance Kinetics of Polydispersed Micro- and Nanoplastics in Daphnia magna Utilizing spICP-MS",
-      "date": "2026-11-20",
+      "id": "W7242229102",
+      "doi": "https://doi.org/10.1016/j.envres.2026.126344",
+      "title": "Untreated municipal wastewater dominates wastewater-derived riverine microplastic fluxes globally",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Jordan Crago",
-      "n_authors": 4,
+      "first_author": "Qingqing Sun",
+      "n_authors": 9,
       "countries": [
+        "CN",
         "US"
       ]
     },
     {
-      "id": "W7237078238",
-      "doi": "https://doi.org/10.1021/acs.est.6c12473",
-      "title": "Tire-Derived Chemicals in Human Populations: A Global Review of Exposure Pathways, Biomonitoring Evidence, Health Outcomes, and Risk Assessment Implications",
-      "date": "2026-11-20",
+      "id": "W7242421900",
+      "doi": "https://doi.org/10.1007/s12011-026-05386-x",
+      "title": "Carcinogenicity and Economic Cost of Exposure to Metals, Other Than Lead From Consumption of Spices and Other Staple Food Products in Nigeria: A Systematic and Meta-analysis Review",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Yichao Huang",
+      "first_author": "Judith Njideka Esievo",
+      "n_authors": 11,
+      "countries": [
+        "BZ",
+        "GB",
+        "IT",
+        "JM",
+        "NG",
+        "TR"
+      ]
+    },
+    {
+      "id": "W7242431504",
+      "doi": "https://doi.org/10.1099/acmi.0.001362.v1",
+      "title": "Genome-resolved metagenomics highlights differences in water- and sediment-associated microbial communities in a Neotropical urban river",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Luz Chacón",
       "n_authors": 7,
       "countries": [
-        "CN",
+        "CR"
+      ]
+    },
+    {
+      "id": "W7242480358",
+      "doi": "https://doi.org/10.3389/fenvs.2026.2076279",
+      "title": "Editorial: Soil processes insights 2025: advancing soil health and environmental sustainability",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Wakene C. Negassa",
+      "n_authors": 2,
+      "countries": [
+        "GB",
         "US"
       ]
     },
     {
-      "id": "W7237214293",
-      "doi": "https://doi.org/10.1021/acsagscitech.6c00670",
-      "title": "Agricultural Digesters as Biorefining Hubs: Food Waste Co-digestion Focused on Farmers",
-      "date": "2026-11-20",
+      "id": "W7242498573",
+      "doi": "https://doi.org/10.1021/acs.est.6c13180",
+      "title": "Aerosol-Phase Aging Drives Nanoplastic Bioadhesion and Triggers a Toxicological Cascade Compromising Plant Fitness and Nutritional Composition",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Tiffany L. Chin",
+      "first_author": "Yue Zhao",
       "n_authors": 6,
+      "countries": [
+        "CN",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242615046",
+      "doi": "https://doi.org/10.26434/chemrxiv.15013291/v1",
+      "title": "DISSOLVE: An LLM Agent for Automated Workflows in Dissolution-based Plastics Recycling",
+      "date": "2026-12-03",
+      "source": null,
+      "first_author": "Parth R. Brahmbhatt",
+      "n_authors": 8,
       "countries": [
         "US"
       ]
     },
     {
-      "id": "W7237239340",
-      "doi": "https://doi.org/10.3390/microplastics5040237",
-      "title": "Microplastic Contamination in the Genus Litopenaeus: A Systematic Review of Current Evidence and Future Perspectives",
-      "date": "2026-11-20",
+      "id": "W7242618531",
+      "doi": "https://doi.org/10.1093/etojnl/vgag308",
+      "title": "Environmentally Relevant Concentrations of Paint Microplastics can lead to Adverse Effects on Tubifex tubifex",
+      "date": "2026-12-03",
       "source": null,
-      "first_author": "Fabiola Lango‐Reynoso",
+      "first_author": "Chelsea M. Rochman",
+      "n_authors": 3,
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242287416",
+      "doi": "https://doi.org/10.1038/s41545-026-00652-w",
+      "title": "Mapping global groundwater microplastics: spatial drivers and implications for water security",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Tian‐Chyi Jim Yeh",
+      "n_authors": 11,
+      "countries": [
+        "CN",
+        "US"
+      ]
+    },
+    {
+      "id": "W7242301850",
+      "doi": "https://doi.org/10.3390/microplastics5040244",
+      "title": "Biomarker Responses in Aquatic Organisms as Complementary Effect Indicators of Microplastic Pollution: Current Knowledge, Emerging Sensing Platforms, and Future Perspectives",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Erika Iveth Cedillo-González",
       "n_authors": 7,
       "countries": [
         "MX"
       ]
     },
     {
-      "id": "W7237260972",
-      "doi": "https://doi.org/10.1088/2515-7620/aec54a",
-      "title": "Microplastics Under a One Environmental Health Lens: Interconnectedness Between Sea Turtles, Marine Mammals and Humans",
-      "date": "2026-11-20",
+      "id": "W7242328116",
+      "doi": "https://doi.org/10.1126/sciadv.aeg4021",
+      "title": "A reversible surface engineering strategy for converting biomass into strong and tough structural materials",
+      "date": "2026-12-02",
       "source": null,
-      "first_author": "John Pierce Wise",
+      "first_author": "Changtong Mei",
+      "n_authors": 11,
+      "countries": [
+        "CA",
+        "CN"
+      ]
+    },
+    {
+      "id": "W7242388100",
+      "doi": "https://doi.org/10.65849/agrc.issue.02.2026.11013",
+      "title": "The Modern Exposome and the Rise of Cancer in Younger Adults",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Lorne J. Hofseth",
+      "n_authors": 1,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "W7242534126",
+      "doi": "https://doi.org/10.15446/abc.v31n3.124591",
+      "title": "Microplásticos en el estuario periurbano Arroyo Moreno, Boca del Río, Veracruz",
+      "date": "2026-12-02",
+      "source": null,
+      "first_author": "Rafael Chávez-López",
+      "n_authors": 7,
+      "countries": [
+        "MX"
+      ]
+    },
+    {
+      "id": "W7160513320",
+      "doi": "https://doi.org/10.1093/ismeco/ycag351",
+      "title": "A Cross-Trophic Amoebozoan Predator, Mayorella, Consumes Trophozoites and Cysts of Naegleria and Acanthamoeba",
+      "date": "2026-12-01",
+      "source": null,
+      "first_author": "Yonas I. Tekle",
       "n_authors": 4,
       "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7237344962",
-      "doi": "https://doi.org/10.1002/anie.8063015",
-      "title": "One‐Step Conversion of Thermoplastic Elastomers into Ionic Ordered Mesoporous Polymers via Interface‐Directed Chain Scission: A Plastic Upcycling Strategy for Atmospheric Water Harvesting",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Zhe Qiang",
-      "n_authors": 6,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7237351487",
-      "doi": "https://doi.org/10.1002/ange.8063015",
-      "title": "One‐Step Conversion of Thermoplastic Elastomers into Ionic Ordered Mesoporous Polymers via Interface‐Directed Chain Scission: A Plastic Upcycling Strategy for Atmospheric Water Harvesting",
-      "date": "2026-11-20",
-      "source": null,
-      "first_author": "Zhe Qiang",
-      "n_authors": 6,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7221715338",
-      "doi": "https://doi.org/10.1039/d6ay01616b",
-      "title": "Characterization of single and mixed microplastics in environmental matrices using Rock–Eval® pyrolysis",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Amna Afzal",
-      "n_authors": 4,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236564603",
-      "doi": "https://doi.org/10.3390/pathophysiology33040090",
-      "title": "Micro/Nanoplastics and Plastic-Associated Chemicals as Candidate Developmental Neuroimmune Disruptors in Autism",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "George S Ayoub",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236642224",
-      "doi": "https://doi.org/10.3389/fpubh.2026.2007938",
-      "title": "Integrating microplastic analysis, artificial intelligence, and governance in wastewater systems: a narrative review for LMICs",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Mike Onyewelehi Ojemaye",
-      "n_authors": 6,
-      "countries": [
-        "US",
-        "ZA"
-      ]
-    },
-    {
-      "id": "W7236649671",
-      "doi": "https://doi.org/10.58088/vyxy-6y28",
-      "title": "EFFECTS OF A SINGLE-DOSE MICRO AND NANO PLASTIC EXPOSURE ON INTESTINAL ABSORPTION, TISSUE DISTRIBUTION, AND GUT HEALTH IN BROILER CHICKENS AND ENTEROID MODEL",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Isabella Nicole Ferraro",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236696102",
-      "doi": "https://doi.org/10.58088/6wdn-n152",
-      "title": "Process Systems Engineering Frameworks for Sustainable Technology Transitions under Policy and Uncertainty",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Dat Huynh",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236727251",
-      "doi": "https://doi.org/10.58088/v0v6-z777",
-      "title": "CATALYST INNOVATION FOR PROCESSING MOLECULAR CHEMICALS AND POLYOLEFIN PLASTICS",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Ali Kamali",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236755482",
-      "doi": "https://doi.org/10.58088/8gj3-ej13",
-      "title": "Engineering Catalyst Active Sites For Plastics Waste Reutilization",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Jessie Aaron Sun",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236795094",
-      "doi": "https://doi.org/10.58088/vbnt-5y03",
-      "title": "CATALYST AND PROCESS DESIGN FOR THE HYDROCONVERSION OF MULTILAYER AND CROSSLINKED PLASTICS",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Christine Oberhausen",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236797005",
-      "doi": "https://doi.org/10.5281/zenodo.24373328",
-      "title": "Nanoplastics Trigger A-cleavage in APP Pathway in Alzheimer's disease model",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Wangsichen Zhan",
-      "n_authors": 1,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236817270",
-      "doi": "https://doi.org/10.1016/j.jhazmat.2026.144267",
-      "title": "Biofilm-mediated accumulation and release of microplastics and nanoplastics in potable water pipes: experiments and kinetic modeling",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Maryam Salehi",
-      "n_authors": 5,
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "id": "W7236817845",
-      "doi": "https://doi.org/10.1007/s44274-026-01204-2",
-      "title": "A critical review of transformation pathways and carbon fate during electrochemical advanced oxidation of PET PS and PE microplastics in water",
-      "date": "2026-11-19",
-      "source": null,
-      "first_author": "Yizeng Zheng",
-      "n_authors": 4,
-      "countries": [
-        "CN",
-        "GB",
-        "HK",
         "US"
       ]
     }
@@ -940,7 +963,7 @@
     {
       "a": "CA",
       "b": "US",
-      "works": 511
+      "works": 517
     },
     {
       "a": "MX",
@@ -950,7 +973,7 @@
     {
       "a": "CA",
       "b": "MX",
-      "works": 29
+      "works": 30
     },
     {
       "a": "PR",
@@ -1035,6 +1058,11 @@
     {
       "a": "BS",
       "b": "US",
+      "works": 2
+    },
+    {
+      "a": "BZ",
+      "b": "JM",
       "works": 2
     },
     {
@@ -1155,11 +1183,6 @@
     {
       "a": "BS",
       "b": "TT",
-      "works": 1
-    },
-    {
-      "a": "BZ",
-      "b": "JM",
       "works": 1
     },
     {

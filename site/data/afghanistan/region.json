@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "afghanistan",
   "name": "Afghanistan",
   "iso": "AF",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 27,
+    "works_total": 28,
     "first_year": 2020,
     "last_complete_year": 2025,
-    "works_with_pmid": 2
+    "works_with_pmid": 3
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 9,
+      "count": 10,
       "partial": true
     }
   ],
@@ -315,6 +315,11 @@
       "count": 3
     },
     {
+      "id": "T10076",
+      "name": "Plant-Microbe Interactions and Immunity",
+      "count": 2
+    },
+    {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
       "count": 2
@@ -322,11 +327,6 @@
     {
       "id": "T10016",
       "name": "Adsorption and biosorption for pollutant removal",
-      "count": 1
-    },
-    {
-      "id": "T10076",
-      "name": "Plant-Microbe Interactions and Immunity",
       "count": 1
     },
     {
@@ -371,6 +371,13 @@
       "works": 4
     },
     {
+      "id": "I3131932481",
+      "name": "Nangarhar University",
+      "ror": "https://ror.org/05n47cs30",
+      "type": "education",
+      "works": 3
+    },
+    {
       "id": "I3129196749",
       "name": "Paktia University",
       "ror": "https://ror.org/02re2pw48",
@@ -388,13 +395,6 @@
       "id": "I3130921879",
       "name": "Kabul University of Medical Sciences Abu Ali Ibn Sina",
       "ror": "https://ror.org/02ndvz068",
-      "type": "education",
-      "works": 2
-    },
-    {
-      "id": "I3131932481",
-      "name": "Nangarhar University",
-      "ror": "https://ror.org/05n47cs30",
       "type": "education",
       "works": 2
     },
@@ -479,6 +479,11 @@
       "works": 2
     },
     {
+      "id": "A5121967453",
+      "name": "Sajid Ullah",
+      "works": 2
+    },
+    {
       "id": "A5003934086",
       "name": "Mohammad Dawod Shirzad",
       "works": 1
@@ -532,23 +537,28 @@
       "id": "A5058106868",
       "name": "Azizullah Yosufi",
       "works": 1
-    },
-    {
-      "id": "A5060434964",
-      "name": "Hazratuddin Sadiqi",
-      "works": 1
     }
   ],
   "partner_countries": [
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 5
+    },
     {
       "iso": "IN",
       "name": "India",
       "works": 4
     },
     {
-      "iso": "PK",
-      "name": "Pakistan",
-      "works": 4
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 3
+    },
+    {
+      "iso": "AZ",
+      "name": "Azerbaijan",
+      "works": 2
     },
     {
       "iso": "CN",
@@ -561,19 +571,9 @@
       "works": 2
     },
     {
-      "iso": "SA",
-      "name": "Saudi Arabia",
-      "works": 2
-    },
-    {
       "iso": "TR",
       "name": "Türkiye",
       "works": 2
-    },
-    {
-      "iso": "AZ",
-      "name": "Azerbaijan",
-      "works": 1
     },
     {
       "iso": "EG",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

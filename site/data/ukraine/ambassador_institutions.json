@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:05:31Z",
+  "generated_at": "2026-12-13T01:16:15Z",
   "region": "ukraine",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -49,6 +49,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210132551",
+      "name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qf4s180",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I12754707",
       "name": "National University of Food Technologies",
       "type": "education",
@@ -68,18 +80,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0441cbj57",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210132551",
-      "name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
-      "type": "facility",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03qf4s180",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -205,6 +205,18 @@
       "source": "openalex"
     },
     {
+      "id": "I3410338",
+      "name": "Bukovinian State Medical University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0562ytb14",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210097954",
       "name": "Chuiko Institute of Surface Chemistry",
       "type": "facility",
@@ -217,6 +229,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210109804",
+      "name": "Institute of Macromolecular Chemistry",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01x87jt81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I164756455",
       "name": "Khmelnytskyi National University",
       "type": "education",
@@ -224,6 +248,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04r8a1r80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I25822123",
+      "name": "Sumy State University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01w60n236",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -260,18 +296,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/054bsq212",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210109804",
-      "name": "Institute of Macromolecular Chemistry",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01x87jt81",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -325,18 +349,6 @@
       "source": "openalex"
     },
     {
-      "id": "I25822123",
-      "name": "Sumy State University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01w60n236",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210100610",
       "name": "Vinnytsia National Technical University",
       "type": "education",
@@ -344,18 +356,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00nagev26",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3410338",
-      "name": "Bukovinian State Medical University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0562ytb14",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

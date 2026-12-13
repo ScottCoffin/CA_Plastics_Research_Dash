@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "turkiye",
   "name": "Türkiye",
   "iso": "TR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1828,
+    "works_total": 1851,
     "first_year": 1968,
     "last_complete_year": 2025,
-    "works_with_pmid": 601
+    "works_with_pmid": 608
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 452,
+      "count": 475,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1050
+      "count": 1063
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 74
+      "count": 75
     },
     {
       "id": "T10661",
@@ -345,13 +345,13 @@
       "count": 16
     },
     {
-      "id": "T10687",
-      "name": "Innovative concrete reinforcement materials",
-      "count": 14
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 15
     },
     {
-      "id": "T11108",
-      "name": "Municipal Solid Waste Management",
+      "id": "T10687",
+      "name": "Innovative concrete reinforcement materials",
       "count": 14
     }
   ],
@@ -361,35 +361,35 @@
       "name": "Istanbul Technical University",
       "ror": "https://ror.org/059636586",
       "type": "education",
-      "works": 139
+      "works": 141
     },
     {
       "id": "I161597582",
       "name": "Recep Tayyip Erdoğan University",
       "ror": "https://ror.org/0468j1635",
       "type": "education",
-      "works": 134
+      "works": 135
     },
     {
       "id": "I67581229",
       "name": "Istanbul University",
       "ror": "https://ror.org/03a5qrr21",
       "type": "education",
-      "works": 116
+      "works": 118
     },
     {
       "id": "I201799495",
       "name": "Middle East Technical University",
       "ror": "https://ror.org/014weej12",
       "type": "education",
-      "works": 110
+      "works": 112
     },
     {
       "id": "I55931168",
       "name": "Cukurova University",
       "ror": "https://ror.org/05wxkj555",
       "type": "education",
-      "works": 110
+      "works": 111
     },
     {
       "id": "I41641357",
@@ -403,33 +403,33 @@
       "name": "Istanbul University-Cerrahpaşa",
       "ror": "https://ror.org/01dzn5f42",
       "type": "education",
-      "works": 71
+      "works": 73
     },
     {
       "id": "I64134780",
       "name": "Atatürk University",
       "ror": "https://ror.org/03je5c526",
       "type": "education",
-      "works": 62
+      "works": 64
     },
     {
       "id": "I162720556",
       "name": "Karadeniz Technical University",
       "ror": "https://ror.org/03z8fyr40",
       "type": "education",
-      "works": 51
-    },
-    {
-      "id": "I115953327",
-      "name": "Çanakkale Onsekiz Mart Üniversitesi",
-      "ror": "https://ror.org/05rsv8p09",
-      "type": "education",
-      "works": 45
+      "works": 52
     },
     {
       "id": "I4101805",
       "name": "Yıldız Technical University",
       "ror": "https://ror.org/0547yzj13",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I115953327",
+      "name": "Çanakkale Onsekiz Mart Üniversitesi",
+      "ror": "https://ror.org/05rsv8p09",
       "type": "education",
       "works": 45
     },
@@ -476,7 +476,7 @@
     {
       "id": "A5003616625",
       "name": "Aslı Baysal",
-      "works": 31
+      "works": 33
     },
     {
       "id": "A5027176432",
@@ -484,13 +484,13 @@
       "works": 29
     },
     {
-      "id": "A5028657068",
-      "name": "Yahya Terzi",
-      "works": 26
-    },
-    {
       "id": "A5044653169",
       "name": "Hasan Saygın",
+      "works": 28
+    },
+    {
+      "id": "A5028657068",
+      "name": "Yahya Terzi",
       "works": 26
     },
     {
@@ -543,32 +543,32 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 86
-    },
-    {
-      "iso": "GB",
-      "name": "United Kingdom",
-      "works": 61
+      "works": 87
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 61
+      "works": 63
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 62
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 53
+      "works": 54
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 52
+      "works": 53
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 51
+      "works": 52
     },
     {
       "iso": "ES",
@@ -576,19 +576,19 @@
       "works": 41
     },
     {
+      "iso": "IR",
+      "name": "Iran",
+      "works": 34
+    },
+    {
       "iso": "FR",
       "name": "France",
       "works": 33
     },
     {
-      "iso": "IR",
-      "name": "Iran",
-      "works": 32
-    },
-    {
       "iso": "CA",
       "name": "Canada",
-      "works": 31
+      "works": 32
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 21
+  }
 }

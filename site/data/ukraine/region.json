@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "ukraine",
   "name": "Ukraine",
   "iso": "UA",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 361,
+    "works_total": 366,
     "first_year": 1965,
     "last_complete_year": 2025,
     "works_with_pmid": 40
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 60,
+      "count": 65,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 109
+      "count": 111
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 23
+      "count": 24
     },
     {
       "id": "T11108",
@@ -320,13 +320,13 @@
       "count": 13
     },
     {
-      "id": "T10447",
-      "name": "Environmental Toxicology and Ecotoxicology",
-      "count": 9
-    },
-    {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
+      "count": 10
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
       "count": 9
     },
     {
@@ -396,7 +396,7 @@
       "name": "A.O. Kovalevsky Institute of Biology of the Southern Seas",
       "ror": "https://ror.org/03qf4s180",
       "type": "facility",
-      "works": 14
+      "works": 15
     },
     {
       "id": "I98435010",
@@ -543,7 +543,7 @@
     {
       "iso": "RU",
       "name": "Russia",
-      "works": 28
+      "works": 29
     },
     {
       "iso": "PL",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

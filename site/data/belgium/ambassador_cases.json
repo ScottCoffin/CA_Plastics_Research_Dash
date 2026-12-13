@@ -1,6 +1,6 @@
 {
   "schema": "amb-cases-v1",
-  "generated_at": "2026-12-03T01:57:36Z",
+  "generated_at": "2026-12-13T00:36:27Z",
   "region": "belgium",
   "caps": {
     "institution_in_region": 200,
@@ -8,7 +8,7 @@
     "local_language_relevance": 200
   },
   "available": {
-    "institution_in_region": 274,
+    "institution_in_region": 276,
     "institution_type": 4,
     "local_language_relevance": 4,
     "local_terms": 7
@@ -77,7 +77,7 @@
       "evidence": {
         "institution_id": "I913481162",
         "institution_name": "Wageningen University & Research",
-        "works": 56,
+        "works": 57,
         "signals": [
           "affiliation mentions \"Belgium\"",
           "affiliation mentions \"Flanders\"",
@@ -3173,6 +3173,30 @@
       ]
     },
     {
+      "case_id": "amb-e110a88490e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belgium?",
+      "evidence": {
+        "institution_id": "I185571130",
+        "institution_name": "Al-Farabi Kazakh National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Belgium\"",
+          "author country BE"
+        ],
+        "affiliation_examples": [
+          "Al-Farabi Kazakh National University, Republic of Kazakhstan",
+          "Ghent University, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-5a4c748d6804",
       "kind": "institution_in_region",
       "question": "Is this institution in Belgium?",
@@ -4287,6 +4311,27 @@
       ]
     },
     {
+      "case_id": "amb-ea0acd8c410e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belgium?",
+      "evidence": {
+        "institution_id": "I141930137",
+        "institution_name": "Mbarara University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belgium\"",
+          "author country BE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
       "case_id": "amb-e1103872fcc7",
       "kind": "institution_in_region",
       "question": "Is this institution in Belgium?",
@@ -4829,51 +4874,6 @@
           "Department of Chemical Engineering-Nanomaterials, Catalysis & Electrochemistry, University of Liège, Liège, Belgium",
           "INRS Water, Earth and Environment, Québec, Canada"
         ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-969735194694",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Belgium?",
-      "evidence": {
-        "institution_id": "I40790370",
-        "institution_name": "Yalova University",
-        "works": 1,
-        "signals": [
-          "affiliation mentions \"Belgium\"",
-          "author country BE"
-        ],
-        "affiliation_examples": [
-          "Advanced Functional Polymers (AFP) Laboratory, Institute for Materials Research (IUMAT), Hasselt University, Martelarenlaan 42, 3500 Hasselt, Belgium",
-          "Property Protection and Security Department, Yalova Vocational School, Yalova, Türkiye",
-          "Yalova University, Yalova, Türkiye"
-        ]
-      },
-      "current_value": "not in region",
-      "options": [
-        "agree",
-        "disagree",
-        "unsure"
-      ]
-    },
-    {
-      "case_id": "amb-feee6584d4c3",
-      "kind": "institution_in_region",
-      "question": "Is this institution in Belgium?",
-      "evidence": {
-        "institution_id": "I4210085911",
-        "institution_name": "Portuguese Environment Agency",
-        "works": 1,
-        "signals": [
-          "affiliation mentions \"Belgium\""
-        ],
-        "affiliation_examples": []
       },
       "current_value": "not in region",
       "options": [

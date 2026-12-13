@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "denmark",
   "name": "Denmark",
   "iso": "DK",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1254,
+    "works_total": 1259,
     "first_year": 1989,
     "last_complete_year": 2025,
-    "works_with_pmid": 527
+    "works_with_pmid": 529
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 160,
+      "count": 165,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 679
+      "count": 683
     },
     {
       "id": "T10435",
@@ -361,28 +361,28 @@
       "name": "Technical University of Denmark",
       "ror": "https://ror.org/04qtj9h94",
       "type": "education",
-      "works": 417
+      "works": 420
     },
     {
       "id": "I204337017",
       "name": "Aarhus University",
       "ror": "https://ror.org/01aj84f44",
       "type": "education",
-      "works": 280
+      "works": 281
     },
     {
       "id": "I891191580",
       "name": "Aalborg University",
       "ror": "https://ror.org/04m5j1k67",
       "type": "education",
-      "works": 209
+      "works": 210
     },
     {
       "id": "I124055696",
       "name": "University of Copenhagen",
       "ror": "https://ror.org/035b05819",
       "type": "education",
-      "works": 162
+      "works": 164
     },
     {
       "id": "I177969490",
@@ -396,7 +396,7 @@
       "name": "Roskilde University",
       "ror": "https://ror.org/014axpa37",
       "type": "education",
-      "works": 104
+      "works": 105
     },
     {
       "id": "I4210142438",
@@ -438,7 +438,7 @@
       "name": "Danish Technological Institute",
       "ror": "https://ror.org/00n87rr37",
       "type": "nonprofit",
-      "works": 11
+      "works": 12
     },
     {
       "id": "I180519160",
@@ -466,12 +466,12 @@
     {
       "id": "A5014918407",
       "name": "Jes Vollertsen",
-      "works": 86
+      "works": 87
     },
     {
       "id": "A5055518708",
       "name": "Kristian Syberg",
-      "works": 66
+      "works": 67
     },
     {
       "id": "A5049789262",
@@ -481,7 +481,7 @@
     {
       "id": "A5031926838",
       "name": "Nanna B. Hartmann",
-      "works": 48
+      "works": 49
     },
     {
       "id": "A5003176364",
@@ -548,7 +548,7 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 179
+      "works": 180
     },
     {
       "iso": "NO",
@@ -558,7 +558,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 123
+      "works": 124
     },
     {
       "iso": "ES",
@@ -578,12 +578,12 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 96
+      "works": 97
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 90
+      "works": 91
     },
     {
       "iso": "NL",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

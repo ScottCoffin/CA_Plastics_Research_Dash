@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "belgium",
   "name": "Belgium",
   "iso": "BE",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1260,
+    "works_total": 1269,
     "first_year": 1987,
     "last_complete_year": 2025,
-    "works_with_pmid": 527
+    "works_with_pmid": 529
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 219,
+      "count": 228,
       "partial": true
     }
   ],
@@ -307,17 +307,17 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 556
+      "count": 560
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 86
+      "count": 87
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 81
+      "count": 82
     },
     {
       "id": "T10435",
@@ -330,14 +330,14 @@
       "count": 41
     },
     {
-      "id": "T12017",
-      "name": "Recycling and Waste Management Techniques",
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
       "count": 32
     },
     {
-      "id": "T10088",
-      "name": "Thermochemical Biomass Conversion Processes",
-      "count": 31
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 32
     },
     {
       "id": "T10488",
@@ -361,14 +361,14 @@
       "name": "Ghent University",
       "ror": "https://ror.org/00cv9y106",
       "type": "education",
-      "works": 445
+      "works": 449
     },
     {
       "id": "I99464096",
       "name": "KU Leuven",
       "ror": "https://ror.org/05f950310",
       "type": "education",
-      "works": 186
+      "works": 188
     },
     {
       "id": "I2800387288",
@@ -382,7 +382,7 @@
       "name": "University of Antwerp",
       "ror": "https://ror.org/008x57b05",
       "type": "education",
-      "works": 104
+      "works": 105
     },
     {
       "id": "I157674565",
@@ -396,7 +396,7 @@
       "name": "Flanders Marine Institute",
       "ror": "https://ror.org/0496vr396",
       "type": "nonprofit",
-      "works": 82
+      "works": 83
     },
     {
       "id": "I68522396",
@@ -410,7 +410,7 @@
       "name": "University of Mons",
       "ror": "https://ror.org/02qnnz951",
       "type": "education",
-      "works": 68
+      "works": 69
     },
     {
       "id": "I13469542",
@@ -466,7 +466,7 @@
     {
       "id": "A5046153013",
       "name": "Steven De Meester",
-      "works": 79
+      "works": 80
     },
     {
       "id": "A5004577558",
@@ -543,7 +543,7 @@
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 193
+      "works": 194
     },
     {
       "iso": "IT",
@@ -558,12 +558,12 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 141
+      "works": 142
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 131
+      "works": 133
     },
     {
       "iso": "GB",
@@ -899,5 +899,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 9
+  }
 }

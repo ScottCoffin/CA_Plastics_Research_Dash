@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "norway",
   "name": "Norway",
   "iso": "NO",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1402,
+    "works_total": 1409,
     "first_year": 2002,
     "last_complete_year": 2025,
-    "works_with_pmid": 583
+    "works_with_pmid": 586
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 225,
+      "count": 232,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 999
+      "count": 1001
     },
     {
       "id": "T10435",
@@ -337,7 +337,7 @@
     {
       "id": "T10122",
       "name": "Toxic Organic Pollutants Impact",
-      "count": 11
+      "count": 12
     },
     {
       "id": "T10686",
@@ -361,14 +361,14 @@
       "name": "Norwegian University of Science and Technology",
       "ror": "https://ror.org/05xg72x27",
       "type": "education",
-      "works": 337
+      "works": 339
     },
     {
       "id": "I2802939387",
       "name": "Norwegian Institute for Water Research",
       "ror": "https://ror.org/03hrf8236",
       "type": "nonprofit",
-      "works": 300
+      "works": 301
     },
     {
       "id": "I3019502701",
@@ -389,7 +389,7 @@
       "name": "NILU",
       "ror": "https://ror.org/00q7d9z06",
       "type": "nonprofit",
-      "works": 99
+      "works": 100
     },
     {
       "id": "I4210107808",
@@ -410,7 +410,7 @@
       "name": "Norwegian Institute of Marine Research",
       "ror": "https://ror.org/05vg74d16",
       "type": "facility",
-      "works": 93
+      "works": 94
     },
     {
       "id": "I54108979",
@@ -424,7 +424,7 @@
       "name": "University of Oslo",
       "ror": "https://ror.org/01xtthb56",
       "type": "education",
-      "works": 63
+      "works": 64
     },
     {
       "id": "I2802510431",
@@ -438,19 +438,19 @@
       "name": "The FRAM Centre",
       "ror": "https://ror.org/05x7v6y85",
       "type": "facility",
-      "works": 53
-    },
-    {
-      "id": "I173888879",
-      "name": "SINTEF",
-      "ror": "https://ror.org/01f677e56",
-      "type": "facility",
-      "works": 45
+      "works": 54
     },
     {
       "id": "I87302398",
       "name": "Norwegian Polar Institute",
       "ror": "https://ror.org/03avf6522",
+      "type": "facility",
+      "works": 46
+    },
+    {
+      "id": "I173888879",
+      "name": "SINTEF",
+      "ror": "https://ror.org/01f677e56",
       "type": "facility",
       "works": 45
     },
@@ -471,7 +471,7 @@
     {
       "id": "A5040710018",
       "name": "Amy Lusher",
-      "works": 82
+      "works": 83
     },
     {
       "id": "A5091297059",
@@ -496,7 +496,7 @@
     {
       "id": "A5043911400",
       "name": "Dorte Herzke",
-      "works": 46
+      "works": 47
     },
     {
       "id": "A5061666440",
@@ -543,27 +543,27 @@
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 203
+      "works": 204
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 182
+      "works": 183
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 154
+      "works": 156
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 146
+      "works": 149
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 143
+      "works": 145
     },
     {
       "iso": "DK",
@@ -573,7 +573,7 @@
     {
       "iso": "SE",
       "name": "Sweden",
-      "works": 133
+      "works": 134
     },
     {
       "iso": "NL",
@@ -583,12 +583,12 @@
     {
       "iso": "FR",
       "name": "France",
-      "works": 102
+      "works": 103
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 100
+      "works": 101
     }
   ],
   "sections": [
@@ -851,5 +851,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

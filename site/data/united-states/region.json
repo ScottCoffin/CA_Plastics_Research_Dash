@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "united-states",
   "name": "United States",
   "iso": "US",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 12764,
+    "works_total": 12865,
     "first_year": 1951,
     "last_complete_year": 2025,
-    "works_with_pmid": 4732
+    "works_with_pmid": 4773
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 2236,
+      "count": 2337,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 5675
+      "count": 5718
     },
     {
       "id": "T10661",
@@ -317,32 +317,32 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 503
+      "count": 508
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 205
-    },
-    {
-      "id": "T11108",
-      "name": "Municipal Solid Waste Management",
-      "count": 163
+      "count": 208
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 162
+      "count": 165
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 164
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 159
+      "count": 160
     },
     {
       "id": "T10686",
       "name": "Effects and risks of endocrine disrupting chemicals",
-      "count": 107
+      "count": 110
     },
     {
       "id": "T14179",
@@ -368,28 +368,28 @@
       "name": "Michigan State University",
       "ror": "https://ror.org/05hs6h993",
       "type": "education",
-      "works": 224
+      "works": 225
     },
     {
       "id": "I137902535",
       "name": "North Carolina State University",
       "ror": "https://ror.org/04tj63d06",
       "type": "education",
-      "works": 218
+      "works": 219
     },
     {
       "id": "I91045830",
       "name": "Texas A&M University",
       "ror": "https://ror.org/01f5ytq51",
       "type": "education",
-      "works": 201
+      "works": 202
     },
     {
       "id": "I72951846",
       "name": "Washington State University",
       "ror": "https://ror.org/05dk0ce17",
       "type": "education",
-      "works": 199
+      "works": 200
     },
     {
       "id": "I97018004",
@@ -424,28 +424,28 @@
       "name": "Rutgers, The State University of New Jersey",
       "ror": "https://ror.org/05vt9qd57",
       "type": "education",
-      "works": 178
+      "works": 181
     },
     {
       "id": "I33213144",
       "name": "University of Florida",
       "ror": "https://ror.org/02y3ad647",
       "type": "education",
-      "works": 177
+      "works": 180
     },
     {
       "id": "I157725225",
       "name": "University of Illinois Urbana-Champaign",
       "ror": "https://ror.org/047426m28",
       "type": "education",
-      "works": 176
+      "works": 177
     },
     {
       "id": "I135310074",
       "name": "University of Wisconsin–Madison",
       "ror": "https://ror.org/01y2jtd41",
       "type": "education",
-      "works": 175
+      "works": 176
     },
     {
       "id": "I117965899",
@@ -459,7 +459,7 @@
       "name": "University of Minnesota",
       "ror": "https://ror.org/017zqws13",
       "type": "education",
-      "works": 172
+      "works": 173
     }
   ],
   "top_researchers": [
@@ -491,7 +491,7 @@
     {
       "id": "A5006583783",
       "name": "Kuok Ho Daniel Tang",
-      "works": 44
+      "works": 45
     },
     {
       "id": "A5018268999",
@@ -509,9 +509,14 @@
       "works": 38
     },
     {
+      "id": "A5079737413",
+      "name": "Jason Christopher White",
+      "works": 38
+    },
+    {
       "id": "A5084129541",
       "name": "Jenna Jambeck",
-      "works": 37
+      "works": 38
     },
     {
       "id": "A5004365422",
@@ -521,11 +526,6 @@
     {
       "id": "A5042231568",
       "name": "Matthew J. Campen",
-      "works": 36
-    },
-    {
-      "id": "A5079737413",
-      "name": "Jason Christopher White",
       "works": 36
     },
     {
@@ -543,37 +543,37 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 1435
+      "works": 1445
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 580
+      "works": 585
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 511
+      "works": 517
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 409
+      "works": 410
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 381
+      "works": 385
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 374
+      "works": 380
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 313
+      "works": 317
     },
     {
       "iso": "FR",
@@ -583,12 +583,12 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 269
+      "works": 272
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 267
+      "works": 270
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 94
+  }
 }

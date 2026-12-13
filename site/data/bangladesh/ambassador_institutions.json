@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:47:25Z",
+  "generated_at": "2026-12-13T00:35:50Z",
   "region": "bangladesh",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I205746353",
       "name": "University of Dhaka",
       "type": "education",
-      "works": 136,
+      "works": 137,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05wv2vq37",
@@ -28,7 +28,7 @@
       "id": "I315729180",
       "name": "Noakhali Science and Technology University",
       "type": "education",
-      "works": 125,
+      "works": 126,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05q9we431",
@@ -64,7 +64,7 @@
       "id": "I17404232",
       "name": "Bangladesh Council of Scientific and Industrial Research",
       "type": "government",
-      "works": 90,
+      "works": 91,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03njdre41",
@@ -90,7 +90,7 @@
       "id": "I1307585291",
       "name": "Khulna University of Engineering and Technology",
       "type": "education",
-      "works": 55,
+      "works": 57,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04y58d606",
@@ -104,7 +104,7 @@
       "id": "I923003605",
       "name": "Jashore University of Science and Technology",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04eqvyq94",
@@ -115,28 +115,28 @@
       "source": "openalex"
     },
     {
-      "id": "I135366938",
-      "name": "Sylhet Agricultural University",
-      "type": "education",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/000n1k313",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I183697816",
       "name": "Bangladesh University of Engineering and Technology",
       "type": "education",
-      "works": 47,
+      "works": 50,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05a1qpv97",
       "acronyms": [
         "BUET"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I135366938",
+      "name": "Sylhet Agricultural University",
+      "type": "education",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000n1k313",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -331,6 +331,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4405253019",
+      "name": "Military Institute of Science and Technology",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007jk3x13",
+      "acronyms": [
+        "MIST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I157386601",
       "name": "North South University",
       "type": "education",
@@ -339,20 +353,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/05wdbfp45",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405253019",
-      "name": "Military Institute of Science and Technology",
-      "type": "education",
-      "works": 21,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/007jk3x13",
-      "acronyms": [
-        "MIST"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -483,6 +483,20 @@
       "source": "openalex"
     },
     {
+      "id": "I59805279",
+      "name": "Islamic University of Technology",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/057gnqw22",
+      "acronyms": [
+        "IUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I41173762",
       "name": "Mawlana Bhashani Science and Technology University",
       "type": "education",
@@ -507,20 +521,6 @@
       "source": "openalex"
     },
     {
-      "id": "I59805279",
-      "name": "Islamic University of Technology",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/057gnqw22",
-      "acronyms": [
-        "IUT"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4402554008",
       "name": "Khulna Agricultural University",
       "type": "education",
@@ -540,6 +540,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03r0k4b69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I31669788",
+      "name": "Independent University, Bangladesh",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05qbbf772",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -591,18 +603,6 @@
       "acronyms": [
         "BUBT"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I31669788",
-      "name": "Independent University, Bangladesh",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05qbbf772",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -664,6 +664,20 @@
       "ror": "https://ror.org/00z160c41",
       "acronyms": [
         "NITER"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63169043",
+      "name": "United International University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tqv1p28",
+      "acronyms": [
+        "UIU"
       ],
       "aliases": [],
       "source": "openalex"
@@ -765,16 +779,14 @@
       "source": "openalex"
     },
     {
-      "id": "I63169043",
-      "name": "United International University",
+      "id": "I4210090971",
+      "name": "Southeast University",
       "type": "education",
       "works": 5,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01tqv1p28",
-      "acronyms": [
-        "UIU"
-      ],
+      "ror": "https://ror.org/00cf0ab87",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -865,13 +877,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210090971",
-      "name": "Southeast University",
+      "id": "I138617543",
+      "name": "State University of Bangladesh",
       "type": "education",
       "works": 4,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00cf0ab87",
+      "ror": "https://ror.org/01g14tq52",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -973,6 +985,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405259522",
+      "name": "Sonargaon University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c3psf61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I32883739",
       "name": "Stamford University Bangladesh",
       "type": "education",
@@ -980,18 +1004,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0441jdk54",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I138617543",
-      "name": "State University of Bangladesh",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01g14tq52",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "greece",
   "name": "Greece",
   "iso": "GR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 919,
+    "works_total": 926,
     "first_year": 1994,
     "last_complete_year": 2025,
-    "works_with_pmid": 297
+    "works_with_pmid": 302
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 171,
+      "count": 178,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 460
+      "count": 464
     },
     {
       "id": "T10661",
@@ -337,7 +337,7 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 10
+      "count": 11
     },
     {
       "id": "T14179",
@@ -361,14 +361,14 @@
       "name": "Aristotle University of Thessaloniki",
       "ror": "https://ror.org/02j61yw88",
       "type": "education",
-      "works": 186
+      "works": 189
     },
     {
       "id": "I174458059",
       "name": "National Technical University of Athens",
       "ror": "https://ror.org/03cx6bg69",
       "type": "education",
-      "works": 126
+      "works": 127
     },
     {
       "id": "I174878644",
@@ -389,7 +389,7 @@
       "name": "National and Kapodistrian University of Athens",
       "ror": "https://ror.org/04gnjpq42",
       "type": "education",
-      "works": 83
+      "works": 84
     },
     {
       "id": "I98805295",
@@ -471,7 +471,7 @@
     {
       "id": "A5060867110",
       "name": "Dimitris S. Achilias",
-      "works": 38
+      "works": 39
     },
     {
       "id": "A5029225023",
@@ -529,14 +529,14 @@
       "works": 18
     },
     {
-      "id": "A5074976897",
-      "name": "Thomais Vlachogianni",
+      "id": "A5038188335",
+      "name": "Evangelia E. Golia",
       "works": 17
     },
     {
-      "id": "A5020105326",
-      "name": "Ioannis P. Anastopoulos",
-      "works": 16
+      "id": "A5074976897",
+      "name": "Thomais Vlachogianni",
+      "works": 17
     }
   ],
   "partner_countries": [
@@ -571,6 +571,11 @@
       "works": 56
     },
     {
+      "iso": "CY",
+      "name": "Cyprus",
+      "works": 48
+    },
+    {
       "iso": "NL",
       "name": "Netherlands",
       "works": 48
@@ -579,11 +584,6 @@
       "iso": "BE",
       "name": "Belgium",
       "works": 47
-    },
-    {
-      "iso": "CY",
-      "name": "Cyprus",
-      "works": 45
     },
     {
       "iso": "CN",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 6
+  }
 }

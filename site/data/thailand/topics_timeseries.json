@@ -1,6 +1,6 @@
 {
   "accuracy_rule": "Validated requires human-labelled gold data; no regional gold labels are available. Small counts are marked insufficient data; other tags are experimental.",
-  "as_of": "2026-11-26T01:15:33Z",
+  "as_of": "2026-12-13T00:32:07Z",
   "cooccurrence": {
     "min_pair_n": 5,
     "pairs": [
@@ -642,7 +642,7 @@
       "to": 2025
     }
   },
-  "generated_at": "2026-12-03T02:35:49+00:00",
+  "generated_at": "2026-12-13T01:14:22+00:00",
   "last_complete_year": 2025,
   "lens": {
     "caption": "Lens counts are not available for this regional export.",
@@ -770,7 +770,7 @@
       "year": 2025
     },
     {
-      "count": 320,
+      "count": 335,
       "partial": true,
       "year": 2026
     }
@@ -924,7 +924,7 @@
         {
           "count": 9,
           "partial": true,
-          "share": 0.028125,
+          "share": 0.026865671641791045,
           "year": 2026
         }
       ],
@@ -1081,9 +1081,9 @@
           "year": 2025
         },
         {
-          "count": 48,
+          "count": 51,
           "partial": true,
-          "share": 0.15,
+          "share": 0.15223880597014924,
           "year": 2026
         }
       ],
@@ -1242,7 +1242,7 @@
         {
           "count": 18,
           "partial": true,
-          "share": 0.05625,
+          "share": 0.05373134328358209,
           "year": 2026
         }
       ],
@@ -1399,9 +1399,9 @@
           "year": 2025
         },
         {
-          "count": 66,
+          "count": 67,
           "partial": true,
-          "share": 0.20625,
+          "share": 0.2,
           "year": 2026
         }
       ],
@@ -1558,9 +1558,9 @@
           "year": 2025
         },
         {
-          "count": 13,
+          "count": 15,
           "partial": true,
-          "share": 0.040625,
+          "share": 0.04477611940298507,
           "year": 2026
         }
       ],
@@ -1717,9 +1717,9 @@
           "year": 2025
         },
         {
-          "count": 76,
+          "count": 81,
           "partial": true,
-          "share": 0.2375,
+          "share": 0.2417910447761194,
           "year": 2026
         }
       ],
@@ -1878,7 +1878,7 @@
         {
           "count": 1,
           "partial": true,
-          "share": 0.003125,
+          "share": 0.0029850746268656717,
           "year": 2026
         }
       ],
@@ -2035,9 +2035,9 @@
           "year": 2025
         },
         {
-          "count": 22,
+          "count": 23,
           "partial": true,
-          "share": 0.06875,
+          "share": 0.06865671641791045,
           "year": 2026
         }
       ],
@@ -2194,9 +2194,9 @@
           "year": 2025
         },
         {
-          "count": 48,
+          "count": 51,
           "partial": true,
-          "share": 0.15,
+          "share": 0.15223880597014924,
           "year": 2026
         }
       ],
@@ -2353,9 +2353,9 @@
           "year": 2025
         },
         {
-          "count": 52,
+          "count": 53,
           "partial": true,
-          "share": 0.1625,
+          "share": 0.1582089552238806,
           "year": 2026
         }
       ],

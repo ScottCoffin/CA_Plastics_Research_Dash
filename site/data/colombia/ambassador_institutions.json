@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:01:17Z",
+  "generated_at": "2026-12-13T00:40:40Z",
   "region": "colombia",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I274899335",
       "name": "Universidad del Atlántico",
       "type": "education",
-      "works": 137,
+      "works": 138,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05mm1w714",
@@ -49,6 +49,18 @@
       "source": "openalex"
     },
     {
+      "id": "I115684694",
+      "name": "Universidad Industrial de Santander",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xc1d948",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210112678",
       "name": "Universidad de la Costa",
       "type": "education",
@@ -56,18 +68,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01v5nhr20",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I115684694",
-      "name": "Universidad Industrial de Santander",
-      "type": "education",
-      "works": 33,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00xc1d948",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -473,6 +473,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210132036",
+      "name": "Universidad Simón Bolívar",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02njbw696",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210156191",
       "name": "Corporación Universitaria Autónoma del Cauca",
       "type": "education",
@@ -504,18 +516,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05pzmdf74",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210132036",
-      "name": "Universidad Simón Bolívar",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02njbw696",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

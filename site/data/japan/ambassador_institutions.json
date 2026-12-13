@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:28:23Z",
+  "generated_at": "2026-12-13T00:54:53Z",
   "region": "japan",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I74801974",
       "name": "The University of Tokyo",
       "type": "education",
-      "works": 336,
+      "works": 337,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/057zh3y96",
@@ -54,7 +54,7 @@
       "id": "I22299242",
       "name": "Kyoto University",
       "type": "education",
-      "works": 159,
+      "works": 161,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02kpeqv85",
@@ -66,7 +66,7 @@
       "id": "I201537933",
       "name": "Tohoku University",
       "type": "education",
-      "works": 146,
+      "works": 147,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01dq60k83",
@@ -102,7 +102,7 @@
       "id": "I48840829",
       "name": "Tokyo University of Marine Science and Technology",
       "type": "education",
-      "works": 115,
+      "works": 117,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/048nxq511",
@@ -116,7 +116,7 @@
       "id": "I1315852903",
       "name": "Japan Agency for Marine-Earth Science and Technology",
       "type": "facility",
-      "works": 106,
+      "works": 108,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059qg2m13",
@@ -130,7 +130,7 @@
       "id": "I200202764",
       "name": "National Institute for Environmental Studies",
       "type": "education",
-      "works": 98,
+      "works": 99,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hw5fp67",
@@ -179,6 +179,18 @@
       "source": "openalex"
     },
     {
+      "id": "I43545212",
+      "name": "Ehime University",
+      "type": "education",
+      "works": 78,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017hkng22",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I60134161",
       "name": "Nagoya University",
       "type": "education",
@@ -186,18 +198,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04chrp450",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I43545212",
-      "name": "Ehime University",
-      "type": "education",
-      "works": 77,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/017hkng22",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -218,7 +218,7 @@
       "id": "I43777268",
       "name": "Nagasaki University",
       "type": "education",
-      "works": 71,
+      "works": 74,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/058h74p94",
@@ -302,7 +302,7 @@
       "id": "I113306721",
       "name": "Hiroshima University",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03t78wx29",
@@ -326,10 +326,22 @@
       "id": "I4405287608",
       "name": "Atmosphere and Ocean Research Institute, The University of Tokyo",
       "type": "facility",
-      "works": 46,
+      "works": 47,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05npta519",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400009020",
+      "name": "Institute of Science Tokyo",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dqf9946",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -342,18 +354,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02hwp6a56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4400009020",
-      "name": "Institute of Science Tokyo",
-      "type": "education",
-      "works": 45,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05dqf9946",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -481,6 +481,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405286249",
+      "name": "Center for Marine Environmental Studies, Ehime University",
+      "type": "facility",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01kt66879",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I207014233",
       "name": "Kyushu Institute of Technology",
       "type": "education",
@@ -488,18 +500,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02278tr80",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405286249",
-      "name": "Center for Marine Environmental Studies, Ehime University",
-      "type": "facility",
-      "works": 33,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01kt66879",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -645,6 +645,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210117686",
+      "name": "Japan Fisheries Research and Education Agency",
+      "type": "government",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02gmwvg31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I158123994",
       "name": "Toyo University",
       "type": "education",
@@ -652,18 +664,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059d6yn51",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210117686",
-      "name": "Japan Fisheries Research and Education Agency",
-      "type": "government",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02gmwvg31",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -722,7 +722,7 @@
       "id": "I17056963",
       "name": "The University of Kitakyushu",
       "type": "education",
-      "works": 23,
+      "works": 24,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03mfefw72",
@@ -953,6 +953,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405287018",
+      "name": "Organization for Marine Science and Technology, Nagasaki University",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03w48m686",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I201954162",
       "name": "University of Kochi",
       "type": "education",
@@ -1081,18 +1093,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405287018",
-      "name": "Organization for Marine Science and Technology, Nagasaki University",
-      "type": "facility",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03w48m686",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405286160",
       "name": "Research Center for Negative Emissions Technologies, Kyushu University",
       "type": "facility",
@@ -1167,6 +1167,18 @@
       "source": "openalex"
     },
     {
+      "id": "I111966504",
+      "name": "University of Fukui",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00msqp585",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I31784960",
       "name": "Fukuoka University",
       "type": "education",
@@ -1224,18 +1236,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04dt6bw53",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I111966504",
-      "name": "University of Fukui",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00msqp585",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1753,6 +1753,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4399598384",
+      "name": "Kyoto University Institute for Chemical Research",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0349bbg69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I16656306",
       "name": "Meiji University",
       "type": "education",
@@ -1865,6 +1877,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405286149",
+      "name": "Fisheries Technology Institute",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/018ngjp06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I100722782",
       "name": "Fukuoka Institute of Technology",
       "type": "education",
@@ -1924,18 +1948,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02qf2tx24",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4399598384",
-      "name": "Kyoto University Institute for Chemical Research",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0349bbg69",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2055,6 +2067,18 @@
       "source": "openalex"
     },
     {
+      "id": "I130416959",
+      "name": "Central Research Institute of Electric Power Industry",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041jswc25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4387156061",
       "name": "Earth-Life Science Institute",
       "type": "facility",
@@ -2088,18 +2112,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01qf1g354",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405286149",
-      "name": "Fisheries Technology Institute",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/018ngjp06",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2320,18 +2332,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01vfhpz28",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I130416959",
-      "name": "Central Research Institute of Electric Power Industry",
-      "type": "nonprofit",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/041jswc25",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

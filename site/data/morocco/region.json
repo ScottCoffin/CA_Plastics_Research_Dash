@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "morocco",
   "name": "Morocco",
   "iso": "MA",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 306,
+    "works_total": 312,
     "first_year": 2011,
     "last_complete_year": 2025,
     "works_with_pmid": 110
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 79,
+      "count": 85,
       "partial": true
     }
   ],
@@ -330,9 +330,19 @@
       "count": 6
     },
     {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 5
+    },
+    {
       "id": "T12414",
       "name": "Coastal and Marine Management",
       "count": 5
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 4
     },
     {
       "id": "T10264",
@@ -340,19 +350,9 @@
       "count": 4
     },
     {
-      "id": "T10513",
-      "name": "Natural Fiber Reinforced Composites",
-      "count": 4
-    },
-    {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
       "count": 4
-    },
-    {
-      "id": "T10036",
-      "name": "Advanced Neural Network Applications",
-      "count": 3
     }
   ],
   "top_institutions": [
@@ -361,7 +361,7 @@
       "name": "Abdelmalek Essaâdi University",
       "ror": "https://ror.org/03c4shz64",
       "type": "education",
-      "works": 75
+      "works": 77
     },
     {
       "id": "I4210088687",
@@ -375,7 +375,7 @@
       "name": "Université Mohammed VI Polytechnique",
       "ror": "https://ror.org/03xc55g68",
       "type": "education",
-      "works": 48
+      "works": 49
     },
     {
       "id": "I99297268",
@@ -385,18 +385,18 @@
       "works": 40
     },
     {
+      "id": "I126477371",
+      "name": "Mohammed V University",
+      "ror": "https://ror.org/00r8w8f84",
+      "type": "education",
+      "works": 33
+    },
+    {
       "id": "I4210089144",
       "name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
       "ror": "https://ror.org/00675rp98",
       "type": "government",
       "works": 32
-    },
-    {
-      "id": "I126477371",
-      "name": "Mohammed V University",
-      "ror": "https://ror.org/00r8w8f84",
-      "type": "education",
-      "works": 30
     },
     {
       "id": "I119856527",
@@ -417,7 +417,7 @@
       "name": "Mohamed I University",
       "ror": "https://ror.org/01ejxf797",
       "type": "education",
-      "works": 20
+      "works": 22
     },
     {
       "id": "I81605866",
@@ -534,9 +534,9 @@
       "works": 7
     },
     {
-      "id": "A5004344515",
-      "name": "Abderrahim Maazouz",
-      "works": 6
+      "id": "A5073685244",
+      "name": "Yahya El Hammoudani",
+      "works": 7
     }
   ],
   "partner_countries": [
@@ -548,12 +548,12 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 42
+      "works": 43
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 25
+      "works": 26
     },
     {
       "iso": "CO",
@@ -576,14 +576,14 @@
       "works": 17
     },
     {
-      "iso": "IN",
-      "name": "India",
+      "iso": "GB",
+      "name": "United Kingdom",
       "works": 17
     },
     {
-      "iso": "GB",
-      "name": "United Kingdom",
-      "works": 16
+      "iso": "IN",
+      "name": "India",
+      "works": 17
     },
     {
       "iso": "DE",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 6
+  }
 }

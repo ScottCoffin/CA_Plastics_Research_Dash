@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "singapore",
   "name": "Singapore",
   "iso": "SG",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 747,
+    "works_total": 748,
     "first_year": 1997,
     "last_complete_year": 2025,
-    "works_with_pmid": 314
+    "works_with_pmid": 315
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 122,
+      "count": 123,
       "partial": true
     }
   ],
@@ -332,7 +332,7 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 18
+      "count": 17
     },
     {
       "id": "T11108",
@@ -340,14 +340,14 @@
       "count": 15
     },
     {
-      "id": "T10197",
-      "name": "Membrane Separation Technologies",
+      "id": "T10030",
+      "name": "Electrocatalysts for Energy Conversion",
       "count": 12
     },
     {
-      "id": "T10030",
-      "name": "Electrocatalysts for Energy Conversion",
-      "count": 10
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 12
     },
     {
       "id": "T10488",
@@ -368,21 +368,21 @@
       "name": "Nanyang Technological University",
       "ror": "https://ror.org/02e7b5302",
       "type": "education",
-      "works": 263
+      "works": 265
     },
     {
       "id": "I115228651",
       "name": "Agency for Science, Technology and Research",
       "ror": "https://ror.org/036wvzt09",
       "type": "government",
-      "works": 101
+      "works": 103
     },
     {
       "id": "I4210123095",
       "name": "Institute of Materials Research and Engineering",
       "ror": "https://ror.org/02sepg748",
       "type": "facility",
-      "works": 59
+      "works": 61
     },
     {
       "id": "I4405268600",
@@ -431,7 +431,7 @@
       "name": "Singapore Institute of Technology",
       "ror": "https://ror.org/01v2c2791",
       "type": "education",
-      "works": 11
+      "works": 10
     },
     {
       "id": "I4210108017",
@@ -543,7 +543,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 248
+      "works": 250
     },
     {
       "iso": "US",
@@ -571,14 +571,14 @@
       "works": 44
     },
     {
-      "iso": "TH",
-      "name": "Thailand",
+      "iso": "HK",
+      "name": "Hong Kong",
       "works": 30
     },
     {
-      "iso": "HK",
-      "name": "Hong Kong",
-      "works": 28
+      "iso": "TH",
+      "name": "Thailand",
+      "works": 30
     },
     {
       "iso": "KR",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

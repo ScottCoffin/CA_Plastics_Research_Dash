@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:49:15Z",
+  "generated_at": "2026-12-13T00:59:56Z",
   "region": "mexico",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I8961855",
       "name": "Universidad Nacional Autónoma de México",
       "type": "education",
-      "works": 267,
+      "works": 271,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01tmp8f25",
@@ -31,7 +31,7 @@
       "id": "I59361560",
       "name": "Instituto Politécnico Nacional",
       "type": "education",
-      "works": 183,
+      "works": 185,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/059sp8j34",
@@ -57,7 +57,7 @@
       "id": "I68368234",
       "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
       "type": "facility",
-      "works": 98,
+      "works": 100,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/009eqmr18",
@@ -71,7 +71,7 @@
       "id": "I4210090124",
       "name": "Tecnológico Nacional de México",
       "type": "government",
-      "works": 97,
+      "works": 98,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00davry38",
@@ -83,7 +83,7 @@
       "id": "I4405269384",
       "name": "Instituto de Ciencias del Mar y Limnología",
       "type": "facility",
-      "works": 76,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/040wdye98",
@@ -95,7 +95,7 @@
       "id": "I200362191",
       "name": "Universidad Autónoma Metropolitana",
       "type": "education",
-      "works": 61,
+      "works": 62,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02kta5139",
@@ -109,7 +109,7 @@
       "id": "I4210165284",
       "name": "El Colegio de la Frontera Sur",
       "type": "facility",
-      "works": 55,
+      "works": 56,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05bpb0y22",
@@ -147,7 +147,7 @@
       "id": "I173664879",
       "name": "Universidad Autónoma de Baja California",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05xwcq167",
@@ -158,10 +158,22 @@
       "source": "openalex"
     },
     {
+      "id": "I129858807",
+      "name": "Universidad de Guanajuato",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/058cjye32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I169046204",
       "name": "Universidad Autónoma de Nuevo León",
       "type": "education",
-      "works": 40,
+      "works": 41,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01fh86n78",
@@ -172,22 +184,10 @@
       "source": "openalex"
     },
     {
-      "id": "I129858807",
-      "name": "Universidad de Guanajuato",
-      "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/058cjye32",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I196375840",
       "name": "Universidad Autónoma de Sinaloa",
       "type": "education",
-      "works": 38,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05g1mh260",
@@ -263,7 +263,7 @@
       "id": "I4210100172",
       "name": "Centro de Investigación en Alimentación y Desarrollo",
       "type": "government",
-      "works": 22,
+      "works": 23,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/015v43a21",
@@ -336,22 +336,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4210146858",
-      "name": "Instituto Tecnológico de Veracruz",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05gwc3q21",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4061448",
       "name": "Universidad de Sonora",
       "type": "education",
-      "works": 18,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00c32gy34",
@@ -363,10 +351,22 @@
       "id": "I4405284955",
       "name": "Universidad Nacional Autónoma de México, Facultad de Estudios Superiores Iztacala",
       "type": "education",
-      "works": 18,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04h0jke78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210146858",
+      "name": "Instituto Tecnológico de Veracruz",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05gwc3q21",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -384,6 +384,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4387153756",
+      "name": "Instituto Tecnológico de Boca del Río",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0302jbz39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I721619",
       "name": "Benemérita Universidad Autónoma de Puebla",
       "type": "education",
@@ -391,18 +403,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03p2z7827",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387153756",
-      "name": "Instituto Tecnológico de Boca del Río",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0302jbz39",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -520,6 +520,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2799391333",
+      "name": "Centro de Investigaciones en Optica",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00q8h8k29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4388891832",
       "name": "Centro de Innovación Aplicada en Tecnologías Competitivas",
       "type": "facility",
@@ -530,18 +542,6 @@
       "acronyms": [
         "CIATEC"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799391333",
-      "name": "Centro de Investigaciones en Optica",
-      "type": "facility",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00q8h8k29",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -718,6 +718,18 @@
       "source": "openalex"
     },
     {
+      "id": "I64663401",
+      "name": "Centro de Investigación Científica y de Educación Superior de Ensenada",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04znhwb73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4387153549",
       "name": "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco",
       "type": "government",
@@ -761,18 +773,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00mwm0e05",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I64663401",
-      "name": "Centro de Investigación Científica y de Educación Superior de Ensenada",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04znhwb73",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -874,6 +874,18 @@
       "source": "openalex"
     },
     {
+      "id": "I39824353",
+      "name": "National Institute of Astrophysics, Optics and Electronics",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bpmmc63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4388482702",
       "name": "Secretaría de la Defensa Nacional",
       "type": "government",
@@ -953,6 +965,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01y92wg94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3132751762",
+      "name": "Villahermosa Institute of Technology",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054w40x57",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1078,18 +1102,6 @@
       "source": "openalex"
     },
     {
-      "id": "I39824353",
-      "name": "National Institute of Astrophysics, Optics and Electronics",
-      "type": "facility",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00bpmmc63",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I122296185",
       "name": "Universidad Autónoma de Tlaxcala",
       "type": "education",
@@ -1123,18 +1135,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01n1q0h77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I3132751762",
-      "name": "Villahermosa Institute of Technology",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/054w40x57",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

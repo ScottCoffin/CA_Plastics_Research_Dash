@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "hong-kong",
   "name": "Hong Kong",
   "iso": "HK",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1073,
+    "works_total": 1082,
     "first_year": 1993,
     "last_complete_year": 2025,
-    "works_with_pmid": 571
+    "works_with_pmid": 575
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 208,
+      "count": 217,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 617
+      "count": 621
     },
     {
       "id": "T10661",
@@ -320,14 +320,14 @@
       "count": 27
     },
     {
-      "id": "T10078",
-      "name": "Advanced Photocatalysis Techniques",
-      "count": 23
-    },
-    {
       "id": "T10030",
       "name": "Electrocatalysts for Energy Conversion",
-      "count": 22
+      "count": 24
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 24
     },
     {
       "id": "T11897",
@@ -337,7 +337,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 13
+      "count": 14
     },
     {
       "id": "T10435",
@@ -361,21 +361,21 @@
       "name": "City University of Hong Kong",
       "ror": "https://ror.org/03q8dnn23",
       "type": "education",
-      "works": 323
+      "works": 326
     },
     {
       "id": "I14243506",
       "name": "Hong Kong Polytechnic University",
       "ror": "https://ror.org/0030zas98",
       "type": "education",
-      "works": 294
+      "works": 295
     },
     {
       "id": "I889458895",
       "name": "University of Hong Kong",
       "ror": "https://ror.org/02zhqgq86",
       "type": "education",
-      "works": 168
+      "works": 169
     },
     {
       "id": "I4391768037",
@@ -389,7 +389,7 @@
       "name": "Hong Kong University of Science and Technology",
       "ror": "https://ror.org/00q4vv597",
       "type": "education",
-      "works": 121
+      "works": 122
     },
     {
       "id": "I4210086892",
@@ -403,7 +403,7 @@
       "name": "Hong Kong Baptist University",
       "ror": "https://ror.org/0145fw131",
       "type": "education",
-      "works": 105
+      "works": 106
     },
     {
       "id": "I177725633",
@@ -424,7 +424,14 @@
       "name": "Hong Kong Metropolitan University",
       "ror": "https://ror.org/0349bsm71",
       "type": "education",
-      "works": 44
+      "works": 45
+    },
+    {
+      "id": "I2800550174",
+      "name": "Government of Hong Kong",
+      "ror": "https://ror.org/034179816",
+      "type": "government",
+      "works": 5
     },
     {
       "id": "I4400573269",
@@ -432,13 +439,6 @@
       "ror": "https://ror.org/0209mnq24",
       "type": "education",
       "works": 5
-    },
-    {
-      "id": "I2800550174",
-      "name": "Government of Hong Kong",
-      "ror": "https://ror.org/034179816",
-      "type": "government",
-      "works": 4
     },
     {
       "id": "I4210153806",
@@ -543,7 +543,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 688
+      "works": 697
     },
     {
       "iso": "US",
@@ -576,14 +576,14 @@
       "works": 35
     },
     {
+      "iso": "SG",
+      "name": "Singapore",
+      "works": 30
+    },
+    {
       "iso": "IT",
       "name": "Italy",
       "works": 29
-    },
-    {
-      "iso": "SG",
-      "name": "Singapore",
-      "works": 28
     },
     {
       "iso": "TW",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 8
+  }
 }

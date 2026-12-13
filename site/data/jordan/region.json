@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "jordan",
   "name": "Jordan",
   "iso": "JO",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 106,
+    "works_total": 108,
     "first_year": 1994,
     "last_complete_year": 2025,
     "works_with_pmid": 22
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 25,
+      "count": 27,
       "partial": true
     }
   ],
@@ -330,6 +330,11 @@
       "count": 3
     },
     {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 3
+    },
+    {
       "id": "T10197",
       "name": "Membrane Separation Technologies",
       "count": 2
@@ -347,11 +352,6 @@
     {
       "id": "T10898",
       "name": "Pro-Environmental Behavior and Attitudes",
-      "count": 2
-    },
-    {
-      "id": "T11375",
-      "name": "Geotechnical Engineering and Soil Stabilization",
       "count": 2
     }
   ],
@@ -375,7 +375,7 @@
       "name": "Al-Ahliyya Amman University",
       "ror": "https://ror.org/00xddhq60",
       "type": "education",
-      "works": 16
+      "works": 17
     },
     {
       "id": "I157392197",
@@ -396,7 +396,7 @@
       "name": "Yarmouk University",
       "ror": "https://ror.org/004mbaj56",
       "type": "education",
-      "works": 8
+      "works": 9
     },
     {
       "id": "I164218144",
@@ -543,27 +543,27 @@
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 18
+      "works": 19
     },
     {
       "iso": "IN",
       "name": "India",
-      "works": 15
+      "works": 16
     },
     {
       "iso": "AE",
       "name": "United Arab Emirates",
-      "works": 7
+      "works": 8
     },
     {
       "iso": "EG",
       "name": "Egypt",
-      "works": 7
+      "works": 8
     },
     {
       "iso": "IQ",
       "name": "Iraq",
-      "works": 7
+      "works": 8
     },
     {
       "iso": "MY",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 2
+  }
 }

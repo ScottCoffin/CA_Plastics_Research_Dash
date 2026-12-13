@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:24:09Z",
+  "generated_at": "2026-12-13T01:12:57Z",
   "region": "spain",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I134820265",
       "name": "Consejo Superior de Investigaciones Científicas",
       "type": "government",
-      "works": 675,
+      "works": 680,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02gfc7t72",
@@ -30,7 +30,7 @@
       "id": "I39147953",
       "name": "Universidad de Cádiz",
       "type": "education",
-      "works": 262,
+      "works": 264,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04mxxkb11",
@@ -42,7 +42,7 @@
       "id": "I4210091775",
       "name": "Instituto Español de Oceanografía",
       "type": "government",
-      "works": 259,
+      "works": 260,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00f3x4340",
@@ -56,7 +56,7 @@
       "id": "I123044942",
       "name": "Universitat Autònoma de Barcelona",
       "type": "education",
-      "works": 234,
+      "works": 235,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/052g8jq94",
@@ -70,7 +70,7 @@
       "id": "I169108374",
       "name": "University of the Basque Country",
       "type": "education",
-      "works": 222,
+      "works": 225,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/000xsnr85",
@@ -84,7 +84,7 @@
       "id": "I71999127",
       "name": "Universitat de Barcelona",
       "type": "education",
-      "works": 210,
+      "works": 213,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/021018s57",
@@ -112,7 +112,7 @@
       "id": "I9617848",
       "name": "Universitat Politècnica de Catalunya",
       "type": "education",
-      "works": 180,
+      "works": 181,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03mb6wj31",
@@ -154,7 +154,7 @@
       "id": "I79238269",
       "name": "Universidad de Sevilla",
       "type": "education",
-      "works": 151,
+      "works": 153,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03yxnpp24",
@@ -166,7 +166,7 @@
       "id": "I189268942",
       "name": "Universidad de Alcalá",
       "type": "education",
-      "works": 150,
+      "works": 151,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04pmn0e78",
@@ -206,13 +206,25 @@
       "id": "I63634437",
       "name": "Universidad Autónoma de Madrid",
       "type": "education",
-      "works": 126,
+      "works": 127,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01cby8j38",
       "acronyms": [
         "UAM"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16097986",
+      "name": "Universitat de València",
+      "type": "education",
+      "works": 119,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043nxc105",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -224,18 +236,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05t8bcz72",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I16097986",
-      "name": "Universitat de València",
-      "type": "education",
-      "works": 118,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/043nxc105",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -256,7 +256,7 @@
       "id": "I173304897",
       "name": "Universidad de Granada",
       "type": "education",
-      "works": 105,
+      "works": 106,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04njjy449",
@@ -268,7 +268,7 @@
       "id": "I255234318",
       "name": "Universidad de Zaragoza",
       "type": "education",
-      "works": 103,
+      "works": 105,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/012a91z28",
@@ -334,7 +334,7 @@
       "id": "I88060688",
       "name": "Universidad Politécnica de Madrid",
       "type": "education",
-      "works": 97,
+      "works": 98,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03n6nwv02",
@@ -348,7 +348,7 @@
       "id": "I4210151560",
       "name": "Institut de Ciències del Mar",
       "type": "facility",
-      "works": 93,
+      "works": 94,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ect0289",
@@ -454,6 +454,20 @@
       "source": "openalex"
     },
     {
+      "id": "I55952717",
+      "name": "Universitat Rovira i Virgili",
+      "type": "education",
+      "works": 62,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00g5sqv46",
+      "acronyms": [
+        "URV"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210094421",
       "name": "AZTI",
       "type": "nonprofit",
@@ -474,20 +488,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/00yz2sm97",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I55952717",
-      "name": "Universitat Rovira i Virgili",
-      "type": "education",
-      "works": 60,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00g5sqv46",
-      "acronyms": [
-        "URV"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -520,6 +520,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210139941",
+      "name": "IMDEA Water",
+      "type": "facility",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04rhps755",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I13134134",
       "name": "Universidad de Cantabria",
       "type": "education",
@@ -539,18 +551,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01fvbaw18",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210139941",
-      "name": "IMDEA Water",
-      "type": "facility",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04rhps755",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -757,6 +757,20 @@
       "source": "openalex"
     },
     {
+      "id": "I11932220",
+      "name": "Institució Catalana de Recerca i Estudis Avançats",
+      "type": "nonprofit",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0371hy230",
+      "acronyms": [
+        "ICREA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210116941",
       "name": "Mediterranean Institute for Advanced Studies",
       "type": "facility",
@@ -781,20 +795,6 @@
       "source": "openalex"
     },
     {
-      "id": "I11932220",
-      "name": "Institució Catalana de Recerca i Estudis Avançats",
-      "type": "nonprofit",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0371hy230",
-      "acronyms": [
-        "ICREA"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210101295",
       "name": "Centre d'Estudis Avançats de Blanes",
       "type": "facility",
@@ -805,6 +805,18 @@
       "acronyms": [
         "CEAB"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101760",
+      "name": "Instituto de Investigacións Mariñas",
+      "type": "facility",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01603fg59",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -833,18 +845,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210101760",
-      "name": "Instituto de Investigacións Mariñas",
-      "type": "facility",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01603fg59",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I78880903",
       "name": "Universidad de Huelva",
       "type": "education",
@@ -852,6 +852,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03a1kt624",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8833935",
+      "name": "Universidad de León",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02tzt0b78",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -890,18 +902,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0174shg90",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I8833935",
-      "name": "Universidad de León",
-      "type": "education",
-      "works": 25,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02tzt0b78",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -971,6 +971,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210103887",
+      "name": "Estacion Experimental de Zonas Aridas",
+      "type": "facility",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hq59z49",
+      "acronyms": [
+        "EEZA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2801587439",
       "name": "Basque Center for Materials, Applications and Nanostructures",
       "type": "facility",
@@ -979,20 +993,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/005hdgp31",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210103887",
-      "name": "Estacion Experimental de Zonas Aridas",
-      "type": "facility",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01hq59z49",
-      "acronyms": [
-        "EEZA"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1047,6 +1047,46 @@
       "source": "openalex"
     },
     {
+      "id": "I105140100",
+      "name": "Madrid Institute for Advanced Studies",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027pk6j83",
+      "acronyms": [
+        "IMDEA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210085895",
+      "name": "IMDEA Energy Institute",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002tzev63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094839",
+      "name": "Instituto de Ciencia de Materiales de Sevilla",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rafd796",
+      "acronyms": [
+        "ICMS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210106474",
       "name": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
       "type": "government",
@@ -1056,20 +1096,6 @@
       "ror": "https://ror.org/011q66e29",
       "acronyms": [
         "INIA"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I105140100",
-      "name": "Madrid Institute for Advanced Studies",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/027pk6j83",
-      "acronyms": [
-        "IMDEA"
       ],
       "aliases": [],
       "source": "openalex"
@@ -1087,18 +1113,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210085895",
-      "name": "IMDEA Energy Institute",
-      "type": "facility",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/002tzev63",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210101772",
       "name": "Institut de Recerca Biomèdica Catalunya Sud",
       "type": "facility",
@@ -1107,20 +1121,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/01av3a615",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210094839",
-      "name": "Instituto de Ciencia de Materiales de Sevilla",
-      "type": "facility",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00rafd796",
-      "acronyms": [
-        "ICMS"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1165,6 +1165,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4388891830",
+      "name": "Centro Oceanográfico de Illes Balears",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043cvne07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4401200259",
       "name": "Global Ecology Unit CREAF-CSIC-UAB",
       "type": "facility",
@@ -1201,13 +1213,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4388891830",
-      "name": "Centro Oceanográfico de Illes Balears",
+      "id": "I4210160430",
+      "name": "CIRCE - Centro Tecnológico",
       "type": "facility",
       "works": 14,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/043cvne07",
+      "ror": "https://ror.org/05xzdtn10",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1267,6 +1279,18 @@
       "source": "openalex"
     },
     {
+      "id": "I184999862",
+      "name": "Universidad de Salamanca",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f40zc51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I283262890",
       "name": "Valencia Catholic University Saint Vincent Martyr",
       "type": "education",
@@ -1303,6 +1327,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210122787",
+      "name": "Centro de Investigación y Tecnología Agroalimentaria de Aragón",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033gfj842",
+      "acronyms": [
+        "CITA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210104776",
       "name": "Centro Nacional de Biotecnología",
       "type": "facility",
@@ -1313,30 +1351,6 @@
       "acronyms": [
         "CSIC"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210160430",
-      "name": "CIRCE - Centro Tecnológico",
-      "type": "facility",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05xzdtn10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I184999862",
-      "name": "Universidad de Salamanca",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02f40zc51",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1367,20 +1381,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210122787",
-      "name": "Centro de Investigación y Tecnología Agroalimentaria de Aragón",
-      "type": "facility",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/033gfj842",
-      "acronyms": [
-        "CITA"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4388891866",
       "name": "Centro Oceanográfico de Cádiz",
       "type": "facility",
@@ -1403,6 +1403,18 @@
       "acronyms": [
         "ICMM"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210137448",
+      "name": "Instituto de Hortofruticultura Subtropical y Mediterránea \"La Mayora\"",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04nrv3s86",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1440,18 +1452,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/006zjws59",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210137448",
-      "name": "Instituto de Hortofruticultura Subtropical y Mediterránea \"La Mayora\"",
-      "type": "facility",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04nrv3s86",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1511,6 +1511,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210132884",
+      "name": "Barcelona Institute of Science and Technology",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03kpps236",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2799803557",
       "name": "Barcelona Supercomputing Center",
       "type": "facility",
@@ -1547,18 +1559,6 @@
       "acronyms": [
         "URL"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210132884",
-      "name": "Barcelona Institute of Science and Technology",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03kpps236",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1737,6 +1737,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210088955",
+      "name": "Institut Català d'Investigació Química",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013j2zh96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405254159",
       "name": "Institute for Advanced Materials and Mathematics",
       "type": "facility",
@@ -1808,18 +1820,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/004g03602",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210088955",
-      "name": "Institut Català d'Investigació Química",
-      "type": "facility",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013j2zh96",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

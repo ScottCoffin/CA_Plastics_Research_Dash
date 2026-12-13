@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "japan",
   "name": "Japan",
   "iso": "JP",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3653,
+    "works_total": 3668,
     "first_year": 1962,
     "last_complete_year": 2025,
-    "works_with_pmid": 1103
+    "works_with_pmid": 1107
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 536,
+      "count": 551,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1481
+      "count": 1492
     },
     {
       "id": "T10661",
@@ -317,7 +317,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 123
+      "count": 124
     },
     {
       "id": "T11108",
@@ -361,7 +361,7 @@
       "name": "The University of Tokyo",
       "ror": "https://ror.org/057zh3y96",
       "type": "education",
-      "works": 336
+      "works": 337
     },
     {
       "id": "I135598925",
@@ -382,14 +382,14 @@
       "name": "Kyoto University",
       "ror": "https://ror.org/02kpeqv85",
       "type": "education",
-      "works": 159
+      "works": 161
     },
     {
       "id": "I201537933",
       "name": "Tohoku University",
       "ror": "https://ror.org/01dq60k83",
       "type": "education",
-      "works": 146
+      "works": 147
     },
     {
       "id": "I205349734",
@@ -410,21 +410,21 @@
       "name": "Tokyo University of Marine Science and Technology",
       "ror": "https://ror.org/048nxq511",
       "type": "education",
-      "works": 115
+      "works": 117
     },
     {
       "id": "I1315852903",
       "name": "Japan Agency for Marine-Earth Science and Technology",
       "ror": "https://ror.org/059qg2m13",
       "type": "facility",
-      "works": 106
+      "works": 108
     },
     {
       "id": "I200202764",
       "name": "National Institute for Environmental Studies",
       "ror": "https://ror.org/02hw5fp67",
       "type": "education",
-      "works": 98
+      "works": 99
     },
     {
       "id": "I92614990",
@@ -448,18 +448,18 @@
       "works": 84
     },
     {
+      "id": "I43545212",
+      "name": "Ehime University",
+      "ror": "https://ror.org/017hkng22",
+      "type": "education",
+      "works": 78
+    },
+    {
       "id": "I60134161",
       "name": "Nagoya University",
       "ror": "https://ror.org/04chrp450",
       "type": "education",
       "works": 78
-    },
-    {
-      "id": "I43545212",
-      "name": "Ehime University",
-      "ror": "https://ror.org/017hkng22",
-      "type": "education",
-      "works": 77
     }
   ],
   "top_researchers": [
@@ -543,12 +543,12 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 290
+      "works": 292
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 214
+      "works": 217
     },
     {
       "iso": "ID",
@@ -558,7 +558,7 @@
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 114
+      "works": 115
     },
     {
       "iso": "TH",
@@ -578,17 +578,17 @@
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 74
+      "works": 75
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 72
+      "works": 73
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 64
+      "works": 66
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 14
+  }
 }

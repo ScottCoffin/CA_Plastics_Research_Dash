@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "brazil",
   "name": "Brazil",
   "iso": "BR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3370,
+    "works_total": 3392,
     "first_year": 1967,
     "last_complete_year": 2025,
-    "works_with_pmid": 1162
+    "works_with_pmid": 1173
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 578,
+      "count": 600,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1754
+      "count": 1764
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 180
+      "count": 181
     },
     {
       "id": "T10488",
@@ -327,7 +327,7 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 62
+      "count": 63
     },
     {
       "id": "T10435",
@@ -361,7 +361,7 @@
       "name": "Universidade de São Paulo",
       "ror": "https://ror.org/036rp1748",
       "type": "education",
-      "works": 492
+      "works": 495
     },
     {
       "id": "I879563668",
@@ -375,56 +375,63 @@
       "name": "Universidade Federal do Rio de Janeiro",
       "ror": "https://ror.org/03490as77",
       "type": "education",
-      "works": 217
+      "works": 220
     },
     {
       "id": "I177909021",
       "name": "Universidade Federal de São Carlos",
       "ror": "https://ror.org/00qdc6m37",
       "type": "education",
-      "works": 176
+      "works": 177
     },
     {
       "id": "I25112270",
       "name": "Universidade Federal de Pernambuco",
       "ror": "https://ror.org/047908t24",
       "type": "education",
-      "works": 167
+      "works": 168
     },
     {
       "id": "I181391015",
       "name": "Universidade Estadual de Campinas (UNICAMP)",
       "ror": "https://ror.org/04wffgt70",
       "type": "education",
-      "works": 153
+      "works": 155
     },
     {
       "id": "I161127581",
       "name": "Universidade Federal Fluminense",
       "ror": "https://ror.org/02rjhbb08",
       "type": "education",
-      "works": 149
-    },
-    {
-      "id": "I126460647",
-      "name": "Universidade Federal do Rio Grande",
-      "ror": "https://ror.org/05hpfkn88",
-      "type": "education",
-      "works": 123
+      "works": 151
     },
     {
       "id": "I59606676",
       "name": "Universidade Federal do Pará",
       "ror": "https://ror.org/03q9sr818",
       "type": "education",
-      "works": 123
+      "works": 125
+    },
+    {
+      "id": "I126460647",
+      "name": "Universidade Federal do Rio Grande",
+      "ror": "https://ror.org/05hpfkn88",
+      "type": "education",
+      "works": 124
     },
     {
       "id": "I130442723",
       "name": "Universidade Federal do Rio Grande do Sul",
       "ror": "https://ror.org/041yk2d64",
       "type": "education",
-      "works": 122
+      "works": 123
+    },
+    {
+      "id": "I243754102",
+      "name": "Universidade Federal do Ceará",
+      "ror": "https://ror.org/03srtnf24",
+      "type": "education",
+      "works": 121
     },
     {
       "id": "I40034438",
@@ -434,11 +441,11 @@
       "works": 120
     },
     {
-      "id": "I243754102",
-      "name": "Universidade Federal do Ceará",
-      "ror": "https://ror.org/03srtnf24",
+      "id": "I88273585",
+      "name": "Universidade Federal de São Paulo",
+      "ror": "https://ror.org/02k5swt12",
       "type": "education",
-      "works": 119
+      "works": 117
     },
     {
       "id": "I68106152",
@@ -448,18 +455,11 @@
       "works": 116
     },
     {
-      "id": "I88273585",
-      "name": "Universidade Federal de São Paulo",
-      "ror": "https://ror.org/02k5swt12",
-      "type": "education",
-      "works": 115
-    },
-    {
       "id": "I52418104",
       "name": "Universidade Federal do Paraná",
       "ror": "https://ror.org/05syd6y78",
       "type": "education",
-      "works": 109
+      "works": 111
     }
   ],
   "top_researchers": [
@@ -476,7 +476,7 @@
     {
       "id": "A5004995990",
       "name": "Tommaso Giarrizzo",
-      "works": 53
+      "works": 54
     },
     {
       "id": "A5014854455",
@@ -494,19 +494,19 @@
       "works": 40
     },
     {
+      "id": "A5002651709",
+      "name": "Victor Vasques Ribeiro",
+      "works": 33
+    },
+    {
       "id": "A5003090183",
       "name": "Rômulo A. Ando",
       "works": 33
     },
     {
-      "id": "A5002651709",
-      "name": "Victor Vasques Ribeiro",
-      "works": 31
-    },
-    {
       "id": "A5069983910",
       "name": "Marcelo de Oliveira Soares",
-      "works": 31
+      "works": 32
     },
     {
       "id": "A5087485119",
@@ -524,6 +524,11 @@
       "works": 28
     },
     {
+      "id": "A5003049445",
+      "name": "Guilherme V.B. Ferreira",
+      "works": 24
+    },
+    {
       "id": "A5007430542",
       "name": "Leonardo Lopes Costa",
       "works": 24
@@ -532,43 +537,38 @@
       "id": "A5053495377",
       "name": "Bárbara Rani-Borges",
       "works": 24
-    },
-    {
-      "id": "A5083805468",
-      "name": "Fábio Vieira de Araújo",
-      "works": 24
     }
   ],
   "partner_countries": [
     {
       "iso": "US",
       "name": "United States",
-      "works": 224
+      "works": 226
     },
     {
       "iso": "PT",
       "name": "Portugal",
-      "works": 142
+      "works": 143
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 135
+      "works": 137
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 127
+      "works": 129
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 115
+      "works": 117
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 111
+      "works": 112
     },
     {
       "iso": "FR",
@@ -583,7 +583,7 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 65
+      "works": 66
     },
     {
       "iso": "CA",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 21
+  }
 }

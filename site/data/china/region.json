@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "china",
   "name": "China",
   "iso": "CN",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 24268,
+    "works_total": 24525,
     "first_year": 1991,
     "last_complete_year": 2025,
-    "works_with_pmid": 13378
+    "works_with_pmid": 13489
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 5807,
+      "count": 6064,
       "partial": true
     }
   ],
@@ -307,52 +307,52 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 14341
+      "count": 14461
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 901
+      "count": 907
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 471
+      "count": 480
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 431
+      "count": 437
     },
     {
       "id": "T10419",
       "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 429
+      "count": 436
     },
     {
       "id": "T10078",
       "name": "Advanced Photocatalysis Techniques",
-      "count": 354
+      "count": 360
     },
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 304
+      "count": 315
     },
     {
       "id": "T10030",
       "name": "Electrocatalysts for Energy Conversion",
-      "count": 287
+      "count": 293
     },
     {
       "id": "T10210",
       "name": "Advanced oxidation water treatment",
-      "count": 196
+      "count": 198
     },
     {
       "id": "T10610",
       "name": "Advanced Cellulose Research Studies",
-      "count": 186
+      "count": 188
     }
   ],
   "top_institutions": [
@@ -361,105 +361,105 @@
       "name": "Chinese Academy of Sciences",
       "ror": "https://ror.org/034t30j35",
       "type": "government",
-      "works": 2970
+      "works": 2999
     },
     {
       "id": "I4210165038",
       "name": "University of Chinese Academy of Sciences",
       "ror": "https://ror.org/05qbk4x57",
       "type": "education",
-      "works": 1240
+      "works": 1255
     },
     {
       "id": "I76130692",
       "name": "Zhejiang University",
       "ror": "https://ror.org/00a2xv884",
       "type": "education",
-      "works": 773
+      "works": 782
     },
     {
       "id": "I4210151987",
       "name": "Ministry of Agriculture and Rural Affairs",
       "ror": "https://ror.org/05ckt8b96",
       "type": "government",
-      "works": 608
+      "works": 612
     },
     {
       "id": "I99065089",
       "name": "Tsinghua University",
       "ror": "https://ror.org/03cve4549",
       "type": "education",
-      "works": 580
+      "works": 583
     },
     {
       "id": "I66867065",
       "name": "East China Normal University",
       "ror": "https://ror.org/02n96ep67",
       "type": "education",
-      "works": 567
+      "works": 570
     },
     {
       "id": "I89652312",
       "name": "Northwest A&F University",
       "ror": "https://ror.org/0051rme32",
       "type": "education",
-      "works": 564
+      "works": 569
     },
     {
       "id": "I205237279",
       "name": "Nankai University",
       "ror": "https://ror.org/01y1kjr75",
       "type": "education",
-      "works": 554
+      "works": 559
     },
     {
       "id": "I881766915",
       "name": "Nanjing University",
       "ror": "https://ror.org/01rxvg760",
       "type": "education",
-      "works": 538
+      "works": 542
     },
     {
       "id": "I116953780",
       "name": "Tongji University",
       "ror": "https://ror.org/03rc6as71",
       "type": "education",
-      "works": 495
+      "works": 497
     },
     {
       "id": "I59028903",
       "name": "Ocean University of China",
       "ror": "https://ror.org/04rdtx186",
       "type": "education",
-      "works": 457
-    },
-    {
-      "id": "I162868743",
-      "name": "Tianjin University",
-      "ror": "https://ror.org/012tb2g32",
-      "type": "education",
-      "works": 446
+      "works": 459
     },
     {
       "id": "I24185976",
       "name": "Sichuan University",
       "ror": "https://ror.org/011ashp19",
       "type": "education",
-      "works": 445
+      "works": 451
+    },
+    {
+      "id": "I162868743",
+      "name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "type": "education",
+      "works": 448
     },
     {
       "id": "I101479585",
       "name": "South China Agricultural University",
       "ror": "https://ror.org/05v9jqt67",
       "type": "education",
-      "works": 431
+      "works": 433
     },
     {
-      "id": "I4210090489",
-      "name": "State Key Laboratory of Pollution Control and Resource Reuse",
-      "ror": "https://ror.org/00073tb80",
-      "type": "facility",
-      "works": 421
+      "id": "I183067930",
+      "name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "type": "education",
+      "works": 427
     }
   ],
   "top_researchers": [
@@ -514,14 +514,14 @@
       "works": 62
     },
     {
-      "id": "A5090705501",
-      "name": "Qiqing Chen",
+      "id": "A5024255824",
+      "name": "Weiliang Dong",
       "works": 60
     },
     {
-      "id": "A5024255824",
-      "name": "Weiliang Dong",
-      "works": 59
+      "id": "A5090705501",
+      "name": "Qiqing Chen",
+      "works": 60
     },
     {
       "id": "A5090807374",
@@ -543,52 +543,52 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 1435
+      "works": 1445
     },
     {
       "iso": "HK",
       "name": "Hong Kong",
-      "works": 688
+      "works": 697
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 654
+      "works": 661
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 638
+      "works": 647
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 450
+      "works": 452
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 405
+      "works": 406
     },
     {
       "iso": "PK",
       "name": "Pakistan",
-      "works": 366
+      "works": 370
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 341
+      "works": 343
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 290
+      "works": 292
     },
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 271
+      "works": 273
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 247
+  }
 }

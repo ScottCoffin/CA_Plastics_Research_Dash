@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:23:48Z",
+  "generated_at": "2026-12-13T00:36:29Z",
   "region": "benin",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,13 +16,37 @@
       "id": "I4210119417",
       "name": "Université d'Abomey-Calavi",
       "type": "education",
-      "works": 29,
+      "works": 30,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03gzr6j88",
       "acronyms": [
         "UAC"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134560",
+      "name": "National University of Sciences, Technologies, Engineering and Mathematics",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0421qr997",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261460",
+      "name": "Université Nationale d'Agriculture",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b2p8944",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -41,18 +65,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210134560",
-      "name": "National University of Sciences, Technologies, Engineering and Mathematics",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0421qr997",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210113655",
       "name": "Université de Parakou",
       "type": "education",
@@ -60,18 +72,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/025wndx93",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405261460",
-      "name": "Université Nationale d'Agriculture",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05b2p8944",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "taiwan",
   "name": "Taiwan",
   "iso": "TW",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1024,
+    "works_total": 1028,
     "first_year": 1982,
     "last_complete_year": 2025,
-    "works_with_pmid": 426
+    "works_with_pmid": 427
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 195,
+      "count": 199,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 491
+      "count": 495
     },
     {
       "id": "T10661",
@@ -368,7 +368,7 @@
       "name": "National Kaohsiung University of Science and Technology",
       "ror": "https://ror.org/00hfj7g70",
       "type": "education",
-      "works": 124
+      "works": 125
     },
     {
       "id": "I91807558",
@@ -389,7 +389,7 @@
       "name": "National Taiwan Ocean University",
       "ror": "https://ror.org/03bvvnt49",
       "type": "education",
-      "works": 79
+      "works": 81
     },
     {
       "id": "I142974352",
@@ -431,7 +431,7 @@
       "name": "Chang Gung University",
       "ror": "https://ror.org/00d80zx46",
       "type": "education",
-      "works": 38
+      "works": 39
     },
     {
       "id": "I169090423",
@@ -486,7 +486,7 @@
     {
       "id": "A5083460185",
       "name": "Ruei-Feng Shiu",
-      "works": 21
+      "works": 22
     },
     {
       "id": "A5088420891",
@@ -548,12 +548,12 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 107
+      "works": 108
     },
     {
       "iso": "KR",
       "name": "South Korea",
-      "works": 98
+      "works": 99
     },
     {
       "iso": "CN",
@@ -588,7 +588,7 @@
     {
       "iso": "PH",
       "name": "Philippines",
-      "works": 31
+      "works": 32
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

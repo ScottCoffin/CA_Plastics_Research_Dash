@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "philippines",
   "name": "Philippines",
   "iso": "PH",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 647,
+    "works_total": 655,
     "first_year": 1997,
     "last_complete_year": 2025,
     "works_with_pmid": 100
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 162,
+      "count": 170,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 355
+      "count": 360
     },
     {
       "id": "T10661",
@@ -327,12 +327,12 @@
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 16
+      "count": 17
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
-      "count": 12
+      "count": 13
     },
     {
       "id": "T10880",
@@ -361,14 +361,14 @@
       "name": "Mindanao State University – Iligan Institute of Technology",
       "ror": "https://ror.org/00qemyc07",
       "type": "education",
-      "works": 83
+      "works": 85
     },
     {
       "id": "I5996616",
       "name": "De La Salle University",
       "ror": "https://ror.org/04xftk194",
       "type": "education",
-      "works": 57
+      "works": 58
     },
     {
       "id": "I87074743",
@@ -389,14 +389,14 @@
       "name": "Mindanao State University",
       "ror": "https://ror.org/026441d17",
       "type": "education",
-      "works": 34
+      "works": 35
     },
     {
       "id": "I222344740",
       "name": "Mindanao State University Naawan",
       "ror": "https://ror.org/01f51gm92",
       "type": "education",
-      "works": 31
+      "works": 32
     },
     {
       "id": "I617233",
@@ -466,7 +466,7 @@
     {
       "id": "A5015800526",
       "name": "Hernando P. Bacosa",
-      "works": 39
+      "works": 40
     },
     {
       "id": "A5001482746",
@@ -474,19 +474,24 @@
       "works": 16
     },
     {
+      "id": "A5023807255",
+      "name": "Hernando Pactao Bacosa",
+      "works": 15
+    },
+    {
       "id": "A5032614650",
       "name": "Deo Florence L. Onda",
       "works": 15
     },
     {
-      "id": "A5023807255",
-      "name": "Hernando Pactao Bacosa",
-      "works": 14
-    },
-    {
       "id": "A5063936186",
       "name": "Maria Kristina O. Paler",
       "works": 14
+    },
+    {
+      "id": "A5033388408",
+      "name": "Rodolfo A. Romarate",
+      "works": 13
     },
     {
       "id": "A5149397255",
@@ -496,11 +501,6 @@
     {
       "id": "A5026721721",
       "name": "Marybeth Hope T. Banda",
-      "works": 11
-    },
-    {
-      "id": "A5033388408",
-      "name": "Rodolfo A. Romarate",
       "works": 11
     },
     {
@@ -543,22 +543,22 @@
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 35
+      "works": 36
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 34
+      "works": 35
     },
     {
       "iso": "TW",
       "name": "Taiwan",
-      "works": 31
+      "works": 32
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 26
+      "works": 27
     },
     {
       "iso": "TH",
@@ -568,7 +568,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 17
+      "works": 18
     },
     {
       "iso": "ID",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 8
+  }
 }

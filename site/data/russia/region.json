@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "russia",
   "name": "Russia",
   "iso": "RU",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1211,
+    "works_total": 1233,
     "first_year": 1963,
     "last_complete_year": 2025,
-    "works_with_pmid": 213
+    "works_with_pmid": 215
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 205,
+      "count": 227,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 620
+      "count": 640
     },
     {
       "id": "T10661",
@@ -361,7 +361,7 @@
       "name": "Russian Academy of Sciences",
       "ror": "https://ror.org/05qrfxd25",
       "type": "government",
-      "works": 331
+      "works": 337
     },
     {
       "id": "I205220096",
@@ -375,14 +375,14 @@
       "name": "Lomonosov Moscow State University",
       "ror": "https://ror.org/010pmpe69",
       "type": "education",
-      "works": 101
+      "works": 103
     },
     {
       "id": "I196355604",
       "name": "National Research Tomsk State University",
       "ror": "https://ror.org/02he2nc27",
       "type": "education",
-      "works": 58
+      "works": 60
     },
     {
       "id": "I126527374",
@@ -396,7 +396,7 @@
       "name": "St Petersburg University",
       "ror": "https://ror.org/023znxa73",
       "type": "education",
-      "works": 53
+      "works": 54
     },
     {
       "id": "I4210127387",
@@ -413,18 +413,18 @@
       "works": 37
     },
     {
+      "id": "I149643846",
+      "name": "Immanuel Kant Baltic Federal University",
+      "ror": "https://ror.org/0421w8947",
+      "type": "education",
+      "works": 32
+    },
+    {
       "id": "I4210147092",
       "name": "V.I. Il'ichev Pacific Oceanological Institute",
       "ror": "https://ror.org/05qc18f66",
       "type": "facility",
       "works": 32
-    },
-    {
-      "id": "I149643846",
-      "name": "Immanuel Kant Baltic Federal University",
-      "ror": "https://ror.org/0421w8947",
-      "type": "education",
-      "works": 31
     },
     {
       "id": "I137534880",
@@ -441,6 +441,13 @@
       "works": 29
     },
     {
+      "id": "I4210090160",
+      "name": "All-Russian Research Institute Fisheries and Oceanography",
+      "ror": "https://ror.org/00apb0c64",
+      "type": "facility",
+      "works": 26
+    },
+    {
       "id": "I4210148470",
       "name": "Far Eastern Branch of the Russian Academy of Sciences",
       "ror": "https://ror.org/05t43vz03",
@@ -452,14 +459,7 @@
       "name": "Severtsov Institute of Ecology and Evolution",
       "ror": "https://ror.org/0577sef82",
       "type": "facility",
-      "works": 21
-    },
-    {
-      "id": "I4210152247",
-      "name": "Karelian Research Centre",
-      "ror": "https://ror.org/05wgt8358",
-      "type": "facility",
-      "works": 21
+      "works": 23
     }
   ],
   "top_researchers": [
@@ -476,12 +476,12 @@
     {
       "id": "A5090462653",
       "name": "Yulia A. Frank",
-      "works": 33
+      "works": 35
     },
     {
       "id": "A5030969728",
       "name": "Danil S. Vorobiev",
-      "works": 22
+      "works": 24
     },
     {
       "id": "A5075167492",
@@ -524,6 +524,11 @@
       "works": 15
     },
     {
+      "id": "A5041686110",
+      "name": "Egor D. Vorobiev",
+      "works": 15
+    },
+    {
       "id": "A5008258479",
       "name": "Victor Pavlovich Chelomin",
       "works": 14
@@ -532,18 +537,13 @@
       "id": "A5012807261",
       "name": "Andrey Alexandrovich Mazur",
       "works": 14
-    },
-    {
-      "id": "A5039414215",
-      "name": "Liliya Khatmullina",
-      "works": 14
     }
   ],
   "partner_countries": [
     {
       "iso": "CN",
       "name": "China",
-      "works": 76
+      "works": 77
     },
     {
       "iso": "DE",
@@ -563,7 +563,7 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 39
+      "works": 40
     },
     {
       "iso": "NO",
@@ -573,7 +573,7 @@
     {
       "iso": "UA",
       "name": "Ukraine",
-      "works": 28
+      "works": 29
     },
     {
       "iso": "GB",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 21
+  }
 }

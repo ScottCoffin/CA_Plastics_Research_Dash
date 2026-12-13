@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "mali",
   "name": "Mali",
   "iso": "ML",
@@ -428,6 +428,11 @@
       "works": 1
     },
     {
+      "id": "A5056834007",
+      "name": "Boubacar Kola Touré",
+      "works": 1
+    },
+    {
       "id": "A5072735252",
       "name": "Abdoul Wahab Nouhou Moussa",
       "works": 1
@@ -455,11 +460,6 @@
     {
       "id": "A5103136730",
       "name": "Almahamoudou Mahamar",
-      "works": 1
-    },
-    {
-      "id": "A5107179868",
-      "name": "Patrick Wilikpan Okedy",
       "works": 1
     }
   ],

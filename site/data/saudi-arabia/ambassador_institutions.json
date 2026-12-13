@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:41:09Z",
+  "generated_at": "2026-12-13T01:09:11Z",
   "region": "saudi-arabia",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I28022161",
       "name": "King Saud University",
       "type": "education",
-      "works": 299,
+      "works": 300,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02f81g417",
@@ -28,7 +28,7 @@
       "id": "I82952536",
       "name": "King Khalid University",
       "type": "education",
-      "works": 149,
+      "works": 150,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/052kwzs30",
@@ -56,7 +56,7 @@
       "id": "I185163786",
       "name": "King Abdulaziz University",
       "type": "education",
-      "works": 104,
+      "works": 105,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ma4wv74",
@@ -70,7 +70,7 @@
       "id": "I71920554",
       "name": "King Abdullah University of Science and Technology",
       "type": "education",
-      "works": 104,
+      "works": 105,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01q3tbs38",
@@ -85,7 +85,7 @@
       "id": "I106778892",
       "name": "Princess Nourah bint Abdulrahman University",
       "type": "education",
-      "works": 67,
+      "works": 69,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05b0cyh02",
@@ -97,7 +97,7 @@
       "id": "I4626487",
       "name": "King Faisal University",
       "type": "education",
-      "works": 64,
+      "works": 65,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00dn43547",
@@ -124,7 +124,7 @@
       "id": "I142608572",
       "name": "Prince Sattam Bin Abdulaziz University",
       "type": "education",
-      "works": 57,
+      "works": 58,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04jt46d36",
@@ -136,7 +136,7 @@
       "id": "I179331831",
       "name": "Taif University",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/014g1a453",
@@ -148,13 +148,25 @@
       "id": "I72264486",
       "name": "University of Tabuk",
       "type": "education",
-      "works": 50,
+      "works": 51,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04yej8x59",
       "acronyms": [
         "PFSCBR"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I156216236",
+      "name": "Qassim University",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01wsfe280",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -183,18 +195,6 @@
       "source": "openalex"
     },
     {
-      "id": "I156216236",
-      "name": "Qassim University",
-      "type": "education",
-      "works": 39,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01wsfe280",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210099699",
       "name": "University of Jeddah",
       "type": "education",
@@ -210,7 +210,7 @@
       "id": "I138564716",
       "name": "Prince Mohammad bin Fahd University",
       "type": "education",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03d64na34",
@@ -259,6 +259,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210151290",
+      "name": "Islamic University of Madinah",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rcp1y74",
+      "acronyms": [
+        "IUM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1284598098",
       "name": "King Abdulaziz City for Science and Technology",
       "type": "facility",
@@ -276,7 +290,7 @@
       "id": "I118590987",
       "name": "Northern Border University",
       "type": "education",
-      "works": 21,
+      "works": 22,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03j9tzj20",
@@ -285,24 +299,10 @@
       "source": "openalex"
     },
     {
-      "id": "I4210151290",
-      "name": "Islamic University of Madinah",
-      "type": "education",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03rcp1y74",
-      "acronyms": [
-        "IUM"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I199702508",
       "name": "Jouf University",
       "type": "education",
-      "works": 18,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02zsyt821",
@@ -314,7 +314,7 @@
       "id": "I23075662",
       "name": "Taibah University",
       "type": "education",
-      "works": 18,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01xv1nn60",
@@ -343,6 +343,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/053mqrf26",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125946",
+      "name": "Saudi Water Authority",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02m5hv882",
+      "acronyms": [
+        "SWA"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -381,20 +395,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/0403jak37",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210125946",
-      "name": "Saudi Water Authority",
-      "type": "government",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02m5hv882",
-      "acronyms": [
-        "SWA"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -490,6 +490,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03qdtqk38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I113133037",
+      "name": "Yanbu University College",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/011adk382",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

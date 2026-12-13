@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "rwanda",
   "name": "Rwanda",
   "iso": "RW",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 24,
+    "works_total": 25,
     "first_year": 2018,
     "last_complete_year": 2025,
-    "works_with_pmid": 7
+    "works_with_pmid": 8
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 10,
+      "count": 11,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 6
+      "count": 7
     },
     {
       "id": "T11108",
@@ -364,6 +364,13 @@
       "works": 11
     },
     {
+      "id": "I4405266314",
+      "name": "College of Science and Technology - University of Rwanda",
+      "ror": "https://ror.org/023czzp12",
+      "type": "education",
+      "works": 4
+    },
+    {
       "id": "I4210094054",
       "name": "University of Lay Adventists of Kigali",
       "ror": "https://ror.org/00p954r86",
@@ -371,9 +378,9 @@
       "works": 3
     },
     {
-      "id": "I4405266314",
-      "name": "College of Science and Technology - University of Rwanda",
-      "ror": "https://ror.org/023czzp12",
+      "id": "I4210125477",
+      "name": "INES-Ruhengeri",
+      "ror": "https://ror.org/030tm6614",
       "type": "education",
       "works": 3
     },
@@ -385,10 +392,10 @@
       "works": 2
     },
     {
-      "id": "I4210125477",
-      "name": "INES-Ruhengeri",
-      "ror": "https://ror.org/030tm6614",
-      "type": "education",
+      "id": "I4210161520",
+      "name": "Ministry of Infrastructure",
+      "ror": "https://ror.org/04vttb719",
+      "type": "government",
       "works": 2
     },
     {
@@ -427,13 +434,6 @@
       "works": 1
     },
     {
-      "id": "I4210161520",
-      "name": "Ministry of Infrastructure",
-      "ror": "https://ror.org/04vttb719",
-      "type": "government",
-      "works": 1
-    },
-    {
       "id": "I4392021185",
       "name": "Foresight Institute of Research and Translation (Rwanda)",
       "ror": "https://ror.org/00myww245",
@@ -449,6 +449,16 @@
     }
   ],
   "top_researchers": [
+    {
+      "id": "A5017788047",
+      "name": "Abias Uwimana",
+      "works": 2
+    },
+    {
+      "id": "A5049342340",
+      "name": "Ildephonse Nizeyimana",
+      "works": 2
+    },
     {
       "id": "A5002564924",
       "name": "Mayowa Jeremiah Adeniyi",
@@ -495,11 +505,6 @@
       "works": 1
     },
     {
-      "id": "A5017788047",
-      "name": "Abias Uwimana",
-      "works": 1
-    },
-    {
       "id": "A5019814654",
       "name": "Christian Nsengimana",
       "works": 1
@@ -518,11 +523,6 @@
       "id": "A5027387569",
       "name": "Dominique Ingabire",
       "works": 1
-    },
-    {
-      "id": "A5031789979",
-      "name": "Michael R. Giordano",
-      "works": 1
     }
   ],
   "partner_countries": [
@@ -540,6 +540,11 @@
       "iso": "UG",
       "name": "Uganda",
       "works": 6
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 4
     },
     {
       "iso": "GB",
@@ -570,11 +575,6 @@
       "iso": "ZW",
       "name": "Zimbabwe",
       "works": 4
-    },
-    {
-      "iso": "AU",
-      "name": "Australia",
-      "works": 3
     }
   ],
   "sections": [
@@ -631,5 +631,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

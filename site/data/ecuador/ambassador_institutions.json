@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:55:51Z",
+  "generated_at": "2026-12-13T00:44:15Z",
   "region": "ecuador",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -66,7 +66,7 @@
       "id": "I4210141827",
       "name": "Universidad Ecotec",
       "type": "education",
-      "works": 22,
+      "works": 23,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04pe1sa24",
@@ -189,6 +189,18 @@
       "source": "openalex"
     },
     {
+      "id": "I189914110",
+      "name": "University of Cuenca",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04r23zn56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210092970",
       "name": "Universidad Del Pacífico Ecuador",
       "type": "education",
@@ -236,18 +248,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04jjswc10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I189914110",
-      "name": "University of Cuenca",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04r23zn56",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

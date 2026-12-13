@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:33:37Z",
+  "generated_at": "2026-12-13T00:48:42Z",
   "region": "france",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I1294671590",
       "name": "Centre National de la Recherche Scientifique",
       "type": "government",
-      "works": 1610,
+      "works": 1618,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02feahw73",
@@ -30,7 +30,7 @@
       "id": "I4210166444",
       "name": "Institut de Recherche pour le Développement",
       "type": "government",
-      "works": 427,
+      "works": 428,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05q3vnk25",
@@ -44,7 +44,7 @@
       "id": "I4210088668",
       "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
       "type": "government",
-      "works": 398,
+      "works": 401,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/003vg9w96",
@@ -56,7 +56,7 @@
       "id": "I154202486",
       "name": "Ifremer",
       "type": "facility",
-      "works": 379,
+      "works": 382,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/044jxhp58",
@@ -80,7 +80,7 @@
       "id": "I39804081",
       "name": "Sorbonne Université",
       "type": "education",
-      "works": 178,
+      "works": 181,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02en5vm52",
@@ -94,7 +94,7 @@
       "id": "I21491767",
       "name": "Aix-Marseille Université",
       "type": "education",
-      "works": 177,
+      "works": 178,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035xkbk20",
@@ -106,7 +106,7 @@
       "id": "I2279609970",
       "name": "Université de Lille",
       "type": "education",
-      "works": 176,
+      "works": 177,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02kzqn938",
@@ -118,7 +118,7 @@
       "id": "I15057530",
       "name": "Université de Bordeaux",
       "type": "education",
-      "works": 162,
+      "works": 163,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/057qpr032",
@@ -130,7 +130,7 @@
       "id": "I19894307",
       "name": "Université de Montpellier",
       "type": "education",
-      "works": 162,
+      "works": 163,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/051escj72",
@@ -142,7 +142,7 @@
       "id": "I100532134",
       "name": "Lyon 1 Université",
       "type": "education",
-      "works": 151,
+      "works": 152,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/029brtt94",
@@ -166,7 +166,7 @@
       "id": "I144889574",
       "name": "Université de Pau et des Pays de l'Adour",
       "type": "education",
-      "works": 118,
+      "works": 119,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01frn9647",
@@ -178,7 +178,7 @@
       "id": "I4210099840",
       "name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
       "type": "facility",
-      "works": 116,
+      "works": 117,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01tsa0x55",
@@ -241,6 +241,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210092492",
+      "name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux",
+      "type": "facility",
+      "works": 98,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00222yk13",
+      "acronyms": [
+        "IPREM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4387154282",
       "name": "Laboratoire d'Ecologie des Hydrosystèmes Naturels et Anthropisés",
       "type": "facility",
@@ -250,20 +264,6 @@
       "ror": "https://ror.org/05pny1q12",
       "acronyms": [
         "LEHNA"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210092492",
-      "name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux",
-      "type": "facility",
-      "works": 97,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00222yk13",
-      "acronyms": [
-        "IPREM"
       ],
       "aliases": [],
       "source": "openalex"
@@ -284,7 +284,7 @@
       "id": "I4210162872",
       "name": "Laboratoire des Sciences de l'Environnement Marin",
       "type": "facility",
-      "works": 88,
+      "works": 89,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05h929866",
@@ -298,7 +298,7 @@
       "id": "I56067802",
       "name": "Université de Rennes",
       "type": "education",
-      "works": 87,
+      "works": 89,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/015m7wh34",
@@ -388,10 +388,22 @@
       "id": "I4210160189",
       "name": "Institut Polytechnique de Bordeaux",
       "type": "education",
-      "works": 73,
+      "works": 74,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/054qv7y42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210096833",
+      "name": "Géosciences Rennes",
+      "type": "facility",
+      "works": 72,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00vn0zc62",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -404,18 +416,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0171mae58",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210096833",
-      "name": "Géosciences Rennes",
-      "type": "facility",
-      "works": 70,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00vn0zc62",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -623,6 +623,18 @@
       "source": "openalex"
     },
     {
+      "id": "I204730241",
+      "name": "Université Paris Cité",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05f82e368",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I198244214",
       "name": "Université Clermont Auvergne",
       "type": "education",
@@ -637,13 +649,13 @@
       "source": "openalex"
     },
     {
-      "id": "I204730241",
-      "name": "Université Paris Cité",
+      "id": "I2746051580",
+      "name": "Université Paris Sciences et Lettres",
       "type": "education",
       "works": 52,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05f82e368",
+      "ror": "https://ror.org/013cjyk83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -656,18 +668,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02160my55",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2746051580",
-      "name": "Université Paris Sciences et Lettres",
-      "type": "education",
-      "works": 51,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013cjyk83",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -690,7 +690,7 @@
       "id": "I4210138120",
       "name": "Agence Nationale de Sécurité Sanitaire de l’Alimentation, de l’Environnement et du Travail",
       "type": "government",
-      "works": 47,
+      "works": 48,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0471kz689",
@@ -825,6 +825,20 @@
       "source": "openalex"
     },
     {
+      "id": "I265217849",
+      "name": "IFP Énergies nouvelles",
+      "type": "facility",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03gcbhc33",
+      "acronyms": [
+        "IFPEN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I24906876",
       "name": "Institut Agro Montpellier",
       "type": "education",
@@ -833,20 +847,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/03rnk6m14",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I265217849",
-      "name": "IFP Énergies nouvelles",
-      "type": "facility",
-      "works": 33,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03gcbhc33",
-      "acronyms": [
-        "IFPEN"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -911,6 +911,18 @@
       "acronyms": [
         "CEFREM"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134846",
+      "name": "Institut d'écologie et des sciences de l'environnement de Paris",
+      "type": "facility",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s56xp85",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1037,18 +1049,6 @@
       "acronyms": [
         "ESA"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210134846",
-      "name": "Institut d'écologie et des sciences de l'environnement de Paris",
-      "type": "facility",
-      "works": 27,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02s56xp85",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1435,6 +1435,20 @@
       "source": "openalex"
     },
     {
+      "id": "I148261361",
+      "name": "Institut de physique du globe de Paris",
+      "type": "facility",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/004gzqz66",
+      "acronyms": [
+        "IPGP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210121220",
       "name": "Institut des Géosciences de l'Environnement",
       "type": "facility",
@@ -1457,6 +1471,18 @@
       "acronyms": [
         "ISCR"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143235",
+      "name": "Unité Matériaux et Transformations",
+      "type": "facility",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q99v794",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1523,18 +1549,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210143235",
-      "name": "Unité Matériaux et Transformations",
-      "type": "facility",
-      "works": 19,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03q99v794",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I2800745255",
       "name": "Université de Haute-Alsace",
       "type": "education",
@@ -1543,20 +1557,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/04k8k6n84",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I148261361",
-      "name": "Institut de physique du globe de Paris",
-      "type": "facility",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/004gzqz66",
-      "acronyms": [
-        "IPGP"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1761,6 +1761,20 @@
       "source": "openalex"
     },
     {
+      "id": "I2801997478",
+      "name": "European Synchrotron Radiation Facility",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02550n020",
+      "acronyms": [
+        "ESRF"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I205703379",
       "name": "Institut Mines-Télécom",
       "type": "facility",
@@ -1780,6 +1794,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00357kh21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801148539",
+      "name": "Synchrotron SOLEIL",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ydb3330",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1818,20 +1844,6 @@
       "ror": "https://ror.org/03v2c3v44",
       "acronyms": [
         "CRBE"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2801997478",
-      "name": "European Synchrotron Radiation Facility",
-      "type": "facility",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02550n020",
-      "acronyms": [
-        "ESRF"
       ],
       "aliases": [],
       "source": "openalex"
@@ -1991,13 +2003,13 @@
       "source": "openalex"
     },
     {
-      "id": "I2801148539",
-      "name": "Synchrotron SOLEIL",
-      "type": "facility",
+      "id": "I4210156868",
+      "name": "UniLaSalle",
+      "type": "education",
       "works": 13,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01ydb3330",
+      "ror": "https://ror.org/05wy89733",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2148,18 +2160,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03jqp8097",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210156868",
-      "name": "UniLaSalle",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05wy89733",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2543,6 +2543,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405276428",
+      "name": "Dynamique et durabilité des écosystèmes : de la source à l'océan",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dgcx977",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405259889",
       "name": "GéoHydrosystèmes COntinentaux",
       "type": "facility",
@@ -2727,18 +2739,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405276428",
-      "name": "Dynamique et durabilité des écosystèmes : de la source à l'océan",
-      "type": "facility",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05dgcx977",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4387154752",
       "name": "ESIEE Paris",
       "type": "education",
@@ -2794,6 +2794,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0409c3995",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4399657933",
+      "name": "L'Institut Agro",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dkyve95",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2971,6 +2983,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210097248",
+      "name": "Centre Technique de la Conservation des Produits Agricoles",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00edve068",
+      "acronyms": [
+        "CTCPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210159382",
       "name": "CItés, Territoires, Environnement et Sociétés",
       "type": "facility",
@@ -3115,18 +3141,6 @@
       "acronyms": [
         "ISPA"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4399657933",
-      "name": "L'Institut Agro",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01dkyve95",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -3289,6 +3303,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405260823",
+      "name": "Biologie et Ecologie des Ecosystèmes Marins Profonds",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04av83c71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210110641",
       "name": "CEA Cadarache",
       "type": "government",
@@ -3301,16 +3327,26 @@
       "source": "openalex"
     },
     {
-      "id": "I4210097248",
-      "name": "Centre Technique de la Conservation des Produits Agricoles",
-      "type": "facility",
+      "id": "I98910050",
+      "name": "ESPCI Paris",
+      "type": "education",
       "works": 6,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00edve068",
-      "acronyms": [
-        "CTCPA"
-      ],
+      "ror": "https://ror.org/03zx86w41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127572",
+      "name": "IMT Atlantique",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030hj3061",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -3358,6 +3394,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04xaa4j22",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210147398",
+      "name": "Institut Supérieur d'Agriculture Rhône-Alpes",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xsqa235",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3543,18 +3591,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405260823",
-      "name": "Biologie et Ecologie des Ecosystèmes Marins Profonds",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04av83c71",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210131549",
       "name": "Biologie Intégrative des Organismes Marins",
       "type": "facility",
@@ -3598,18 +3634,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0256r1e04",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I98910050",
-      "name": "ESPCI Paris",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03zx86w41",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3682,18 +3706,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/004fmxv66",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210127572",
-      "name": "IMT Atlantique",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/030hj3061",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3773,18 +3785,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210147398",
-      "name": "Institut Supérieur d'Agriculture Rhône-Alpes",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03xsqa235",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210101743",
       "name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier",
       "type": "facility",
@@ -3793,6 +3793,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/013yean28",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112285",
+      "name": "Laboratoire de Biotechnologie de l'Environnement",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022m8c549",
+      "acronyms": [
+        "LBE"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -3969,6 +3983,18 @@
       "source": "openalex"
     },
     {
+      "id": "I140494188",
+      "name": "Université de Technologie de Troyes",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qhqcj41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I874609350",
       "name": "Université Jean Moulin Lyon III",
       "type": "education",
@@ -4074,6 +4100,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04twen471",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405276376",
+      "name": "Centre de Recherche en CardioVasculaire et Nutrition",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/059jcps08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4433,16 +4471,14 @@
       "source": "openalex"
     },
     {
-      "id": "I4210112285",
-      "name": "Laboratoire de Biotechnologie de l'Environnement",
+      "id": "I4210143168",
+      "name": "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique",
       "type": "facility",
       "works": 4,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/022m8c549",
-      "acronyms": [
-        "LBE"
-      ],
+      "ror": "https://ror.org/03kfjwy31",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -4691,18 +4727,6 @@
       "source": "openalex"
     },
     {
-      "id": "I140494188",
-      "name": "Université de Technologie de Troyes",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01qhqcj41",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I59807433",
       "name": "Université Lille Nord de France",
       "type": "education",
@@ -4825,18 +4849,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405276376",
-      "name": "Centre de Recherche en CardioVasculaire et Nutrition",
-      "type": "facility",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/059jcps08",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4387154210",
       "name": "Chimie Biologique pour le Vivant",
       "type": "facility",
@@ -4856,6 +4868,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/028ta1f94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210089655",
+      "name": "Chimie Moléculaire, Macromoléculaire, Matériaux",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007sc9r91",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5224,18 +5248,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04hztmn48",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210143168",
-      "name": "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique",
-      "type": "facility",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03kfjwy31",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

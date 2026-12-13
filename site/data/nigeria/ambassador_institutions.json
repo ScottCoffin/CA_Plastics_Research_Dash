@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:29:38Z",
+  "generated_at": "2026-12-13T01:02:53Z",
   "region": "nigeria",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I181631907",
       "name": "University of Ibadan",
       "type": "education",
-      "works": 85,
+      "works": 87,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03wx2rr30",
@@ -28,7 +28,7 @@
       "id": "I197610006",
       "name": "University of Lagos",
       "type": "education",
-      "works": 76,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05rk03822",
@@ -40,7 +40,7 @@
       "id": "I180664298",
       "name": "Federal University of Technology",
       "type": "education",
-      "works": 70,
+      "works": 73,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01pvx8v81",
@@ -49,22 +49,10 @@
       "source": "openalex"
     },
     {
-      "id": "I186771145",
-      "name": "Covenant University",
-      "type": "education",
-      "works": 62,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00frr1n84",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I11892038",
       "name": "University of Nigeria",
       "type": "education",
-      "works": 62,
+      "works": 64,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01sn1yx84",
@@ -73,14 +61,52 @@
       "source": "openalex"
     },
     {
+      "id": "I186771145",
+      "name": "Covenant University",
+      "type": "education",
+      "works": 63,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00frr1n84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16443873",
+      "name": "Federal University of Technology Owerri",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05xzf9508",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I100116408",
       "name": "University of Port Harcourt",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/005bw2d06",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I207227095",
+      "name": "Nnamdi Azikiwe University",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02r6pfc06",
+      "acronyms": [
+        "UNIZIK"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -97,36 +123,10 @@
       "source": "openalex"
     },
     {
-      "id": "I16443873",
-      "name": "Federal University of Technology Owerri",
-      "type": "education",
-      "works": 52,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05xzf9508",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I207227095",
-      "name": "Nnamdi Azikiwe University",
-      "type": "education",
-      "works": 51,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02r6pfc06",
-      "acronyms": [
-        "UNIZIK"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I134542131",
       "name": "University of Ilorin",
       "type": "education",
-      "works": 49,
+      "works": 50,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/032kdwk38",
@@ -138,7 +138,7 @@
       "id": "I45711476",
       "name": "Obafemi Awolowo University",
       "type": "education",
-      "works": 46,
+      "works": 47,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04snhqa82",
@@ -150,7 +150,7 @@
       "id": "I6406202",
       "name": "University of Benin",
       "type": "education",
-      "works": 41,
+      "works": 42,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04mznrw11",
@@ -162,7 +162,7 @@
       "id": "I166934088",
       "name": "Imo State University",
       "type": "education",
-      "works": 38,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0257ekp23",
@@ -176,7 +176,7 @@
       "id": "I96576516",
       "name": "Rivers State University",
       "type": "education",
-      "works": 35,
+      "works": 36,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01kr7aq59",
@@ -188,7 +188,7 @@
       "id": "I3970730",
       "name": "University of Calabar",
       "type": "education",
-      "works": 35,
+      "works": 36,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05qderh61",
@@ -228,7 +228,7 @@
       "id": "I4400600929",
       "name": "Federal University Wukari",
       "type": "education",
-      "works": 32,
+      "works": 33,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04t8bw757",
@@ -240,7 +240,7 @@
       "id": "I121708413",
       "name": "Chukwuemeka Odumegwu Ojukwu University",
       "type": "education",
-      "works": 31,
+      "works": 32,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/018ze3r73",
@@ -299,6 +299,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2799775433",
+      "name": "Federal University Otuoke",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02jsvfh24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I126541806",
       "name": "Lagos State University",
       "type": "education",
@@ -314,22 +326,10 @@
       "id": "I193555791",
       "name": "Delta State University",
       "type": "education",
-      "works": 23,
+      "works": 24,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04ty8dh37",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799775433",
-      "name": "Federal University Otuoke",
-      "type": "education",
-      "works": 23,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02jsvfh24",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -343,6 +343,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/05saqv884",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I169864488",
+      "name": "Abubakar Tafawa Balewa University",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/019vfke14",
+      "acronyms": [
+        "ATBU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -371,15 +385,15 @@
       "source": "openalex"
     },
     {
-      "id": "I169864488",
-      "name": "Abubakar Tafawa Balewa University",
+      "id": "I37797678",
+      "name": "University of Uyo",
       "type": "education",
-      "works": 21,
+      "works": 22,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/019vfke14",
+      "ror": "https://ror.org/0127mpp72",
       "acronyms": [
-        "ATBU"
+        "UNIUYO"
       ],
       "aliases": [],
       "source": "openalex"
@@ -397,16 +411,14 @@
       "source": "openalex"
     },
     {
-      "id": "I37797678",
-      "name": "University of Uyo",
+      "id": "I100352790",
+      "name": "Abia State University",
       "type": "education",
-      "works": 21,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/0127mpp72",
-      "acronyms": [
-        "UNIUYO"
-      ],
+      "ror": "https://ror.org/03a39z514",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -437,18 +449,6 @@
       "source": "openalex"
     },
     {
-      "id": "I100352790",
-      "name": "Abia State University",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03a39z514",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I28653996",
       "name": "Adekunle Ajasin University",
       "type": "education",
@@ -456,6 +456,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04e27p903",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I891860020",
+      "name": "Federal University of Petroleum Resource Effurun",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ndqkb04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254558",
+      "name": "Southern Delta University, Ozoro",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01yteb360",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -480,18 +504,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00q898q52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I891860020",
-      "name": "Federal University of Petroleum Resource Effurun",
-      "type": "education",
-      "works": 17,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04ndqkb04",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -533,13 +545,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4405254558",
-      "name": "Southern Delta University, Ozoro",
+      "id": "I187350138",
+      "name": "Yaba College of Technology",
       "type": "education",
-      "works": 17,
+      "works": 16,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01yteb360",
+      "ror": "https://ror.org/030chxw89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -593,18 +605,6 @@
       "source": "openalex"
     },
     {
-      "id": "I187350138",
-      "name": "Yaba College of Technology",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/030chxw89",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I43427933",
       "name": "Federal University Oye Ekiti",
       "type": "education",
@@ -651,6 +651,18 @@
       "acronyms": [
         "KASU"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155461",
+      "name": "Alex Ekwueme Federal University, Ndufu-Alike",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04thacr56",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -715,6 +727,18 @@
       "source": "openalex"
     },
     {
+      "id": "I37490319",
+      "name": "Ajayi Crowther University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03k6gj822",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I127206278",
       "name": "Akwa Ibom State University",
       "type": "education",
@@ -722,18 +746,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05g3wdh84",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387155461",
-      "name": "Alex Ekwueme Federal University, Ndufu-Alike",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04thacr56",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -758,6 +770,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02c4zkr79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I31959934",
+      "name": "Nasarawa State University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ybvje46",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -789,6 +813,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2801684251",
+      "name": "Federal University Birnin Kebbi",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04weaqm75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210118095",
       "name": "Madonna University",
       "type": "education",
@@ -801,25 +837,13 @@
       "source": "openalex"
     },
     {
-      "id": "I31959934",
-      "name": "Nasarawa State University",
+      "id": "I3131845690",
+      "name": "University of Cross River State",
       "type": "education",
       "works": 11,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04ybvje46",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I37490319",
-      "name": "Ajayi Crowther University",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03k6gj822",
+      "ror": "https://ror.org/012w5e784",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -837,13 +861,13 @@
       "source": "openalex"
     },
     {
-      "id": "I2801684251",
-      "name": "Federal University Birnin Kebbi",
+      "id": "I3133101575",
+      "name": "Taraba State University",
       "type": "education",
       "works": 10,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/04weaqm75",
+      "ror": "https://ror.org/000548d77",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -873,18 +897,6 @@
       "source": "openalex"
     },
     {
-      "id": "I3131845690",
-      "name": "University of Cross River State",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/012w5e784",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210154431",
       "name": "Auchi Polytechnic",
       "type": "education",
@@ -892,6 +904,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/058qd2v11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257310",
+      "name": "Bayelsa Medical University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054by0y65",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -933,18 +957,6 @@
       "source": "openalex"
     },
     {
-      "id": "I3133101575",
-      "name": "Taraba State University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/000548d77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I161374704",
       "name": "University of Jos",
       "type": "education",
@@ -952,18 +964,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/009kx9832",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405257310",
-      "name": "Bayelsa Medical University",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/054by0y65",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1055,6 +1055,30 @@
       "source": "openalex"
     },
     {
+      "id": "I4405252852",
+      "name": "Air Force Institute of Technology Kaduna",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/001szvq52",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I200433483",
+      "name": "Bowen University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02avtbn34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405259477",
       "name": "Chukwuemeka Odumegwu Ojukwu University, Igbariam Campus",
       "type": "education",
@@ -1139,18 +1163,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405252852",
-      "name": "Air Force Institute of Technology Kaduna",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/001szvq52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4403386464",
       "name": "Akwa Ibom State Polytechnic",
       "type": "education",
@@ -1163,6 +1175,18 @@
       "source": "openalex"
     },
     {
+      "id": "I65734018",
+      "name": "American University of Nigeria",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02kv8bx48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I187152970",
       "name": "Benue State University",
       "type": "education",
@@ -1170,18 +1194,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04hfv3620",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I200433483",
-      "name": "Bowen University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02avtbn34",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1230,18 +1242,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03rdf8k41",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I65734018",
-      "name": "American University of Nigeria",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02kv8bx48",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1391,6 +1391,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405256297",
+      "name": "Bamidele Olumilua University of Education, Science and Technology",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0408cjw96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405255170",
       "name": "David Umahi Federal University of Health Sciences Uburu",
       "type": "education",
@@ -1511,18 +1523,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405256297",
-      "name": "Bamidele Olumilua University of Education, Science and Technology",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0408cjw96",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I171217772",
       "name": "Benson Idahosa University",
       "type": "education",
@@ -1554,6 +1554,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03z44m407",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405259310",
+      "name": "Confluence University of Science and Technology, Osara",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/021y7pv34",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1607,6 +1619,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210160143",
+      "name": "Gregory University Uturu",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056c31v05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4391768163",
       "name": "Ignatius Ajuru University of Education",
       "type": "education",
@@ -1614,6 +1638,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02jv0j195",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405258866",
+      "name": "Imo State Polytechnic Omuma",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01avwtb40",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1662,6 +1698,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00wgv6649",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257613",
+      "name": "Kingsley Ozumba Mbadiwe University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05f9vtt89",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

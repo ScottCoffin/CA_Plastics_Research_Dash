@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "poland",
   "name": "Poland",
   "iso": "PL",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1625,
+    "works_total": 1651,
     "first_year": 1983,
     "last_complete_year": 2025,
-    "works_with_pmid": 618
+    "works_with_pmid": 629
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 354,
+      "count": 380,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 792
+      "count": 806
     },
     {
       "id": "T10661",
@@ -317,17 +317,17 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 52
+      "count": 53
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 45
+      "count": 46
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 42
+      "count": 44
     },
     {
       "id": "T10686",
@@ -352,7 +352,7 @@
     {
       "id": "T10419",
       "name": "Pharmaceutical and Antibiotic Environmental Impacts",
-      "count": 16
+      "count": 17
     }
   ],
   "top_institutions": [
@@ -361,21 +361,21 @@
       "name": "Polish Academy of Sciences",
       "ror": "https://ror.org/01dr6c206",
       "type": "government",
-      "works": 195
+      "works": 200
     },
     {
       "id": "I119004910",
       "name": "Silesian University of Technology",
       "ror": "https://ror.org/02dyjk442",
       "type": "education",
-      "works": 112
+      "works": 114
     },
     {
       "id": "I169333911",
       "name": "Gdańsk University of Technology",
       "ror": "https://ror.org/006x4sc24",
       "type": "education",
-      "works": 84
+      "works": 85
     },
     {
       "id": "I126596746",
@@ -389,21 +389,28 @@
       "name": "Poznań University of Technology",
       "ror": "https://ror.org/00p7p3302",
       "type": "education",
-      "works": 73
+      "works": 74
     },
     {
       "id": "I686019",
       "name": "AGH University of Krakow",
       "ror": "https://ror.org/00bas1c41",
       "type": "education",
-      "works": 67
+      "works": 68
     },
     {
       "id": "I47996466",
       "name": "University of Warmia and Mazury in Olsztyn",
       "ror": "https://ror.org/05s4feg49",
       "type": "education",
-      "works": 63
+      "works": 64
+    },
+    {
+      "id": "I4654613",
+      "name": "University of Warsaw",
+      "ror": "https://ror.org/039bjqg32",
+      "type": "education",
+      "works": 62
     },
     {
       "id": "I174183983",
@@ -413,16 +420,23 @@
       "works": 60
     },
     {
-      "id": "I4654613",
-      "name": "University of Warsaw",
-      "ror": "https://ror.org/039bjqg32",
-      "type": "education",
-      "works": 60
-    },
-    {
       "id": "I188884621",
       "name": "Lodz University of Technology",
       "ror": "https://ror.org/00s8fpf52",
+      "type": "education",
+      "works": 57
+    },
+    {
+      "id": "I130294970",
+      "name": "Częstochowa University of Technology",
+      "ror": "https://ror.org/046awyn59",
+      "type": "education",
+      "works": 56
+    },
+    {
+      "id": "I40413290",
+      "name": "University of Gdańsk",
+      "ror": "https://ror.org/011dv8m48",
       "type": "education",
       "works": 56
     },
@@ -430,20 +444,6 @@
       "id": "I108403487",
       "name": "Warsaw University of Technology",
       "ror": "https://ror.org/00y0xnp53",
-      "type": "education",
-      "works": 55
-    },
-    {
-      "id": "I130294970",
-      "name": "Częstochowa University of Technology",
-      "ror": "https://ror.org/046awyn59",
-      "type": "education",
-      "works": 55
-    },
-    {
-      "id": "I40413290",
-      "name": "University of Gdańsk",
-      "ror": "https://ror.org/011dv8m48",
       "type": "education",
       "works": 55
     },
@@ -459,7 +459,7 @@
       "name": "University of Łódź",
       "ror": "https://ror.org/05cq64r17",
       "type": "education",
-      "works": 48
+      "works": 50
     }
   ],
   "top_researchers": [
@@ -501,7 +501,7 @@
     {
       "id": "A5059309468",
       "name": "Piotr Maszczyk",
-      "works": 18
+      "works": 19
     },
     {
       "id": "A5011221226",
@@ -543,22 +543,22 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 78
+      "works": 83
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 76
-    },
-    {
-      "iso": "DE",
-      "name": "Germany",
-      "works": 73
+      "works": 77
     },
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 73
+      "works": 75
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 74
     },
     {
       "iso": "IN",
@@ -568,7 +568,7 @@
     {
       "iso": "US",
       "name": "United States",
-      "works": 61
+      "works": 62
     },
     {
       "iso": "CZ",
@@ -583,7 +583,7 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 50
+      "works": 52
     },
     {
       "iso": "IR",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 26
+  }
 }

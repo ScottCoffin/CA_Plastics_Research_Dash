@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:14:34Z",
+  "generated_at": "2026-12-13T00:53:06Z",
   "region": "india",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I85461943",
       "name": "Saveetha University",
       "type": "education",
-      "works": 333,
+      "works": 337,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0034me914",
@@ -28,7 +28,7 @@
       "id": "I876193797",
       "name": "Vellore Institute of Technology University",
       "type": "education",
-      "works": 310,
+      "works": 311,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00qzypv28",
@@ -40,7 +40,7 @@
       "id": "I99364266",
       "name": "Academy of Scientific and Innovative Research",
       "type": "education",
-      "works": 249,
+      "works": 250,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/053rcsq61",
@@ -54,7 +54,7 @@
       "id": "I110360157",
       "name": "Lovely Professional University",
       "type": "education",
-      "works": 233,
+      "works": 234,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00et6q107",
@@ -68,7 +68,7 @@
       "id": "I145286018",
       "name": "SRM Institute of Science and Technology",
       "type": "education",
-      "works": 232,
+      "works": 233,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/050113w36",
@@ -82,7 +82,7 @@
       "id": "I191972202",
       "name": "Amity University",
       "type": "education",
-      "works": 200,
+      "works": 201,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02n9z0v62",
@@ -96,7 +96,7 @@
       "id": "I66760702",
       "name": "Council of Scientific and Industrial Research",
       "type": "government",
-      "works": 184,
+      "works": 185,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/021wm7p51",
@@ -122,11 +122,25 @@
       "id": "I110166357",
       "name": "University of Delhi",
       "type": "education",
-      "works": 155,
+      "works": 157,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gzb2213",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I5847235",
+      "name": "University of Petroleum and Energy Studies",
+      "type": "education",
+      "works": 151,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04q2jes40",
+      "acronyms": [
+        "UPES"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -140,20 +154,6 @@
       "ror": "https://ror.org/02xzytt36",
       "acronyms": [
         "MAHE"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I5847235",
-      "name": "University of Petroleum and Energy Studies",
-      "type": "education",
-      "works": 148,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04q2jes40",
-      "acronyms": [
-        "UPES"
       ],
       "aliases": [],
       "source": "openalex"
@@ -174,7 +174,7 @@
       "id": "I145894827",
       "name": "Indian Institute of Technology Kharagpur",
       "type": "education",
-      "works": 123,
+      "works": 124,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03w5sq511",
@@ -186,7 +186,7 @@
       "id": "I154851008",
       "name": "Indian Institute of Technology Roorkee",
       "type": "education",
-      "works": 122,
+      "works": 124,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00582g326",
@@ -214,7 +214,7 @@
       "id": "I60054993",
       "name": "Graphic Era University",
       "type": "education",
-      "works": 106,
+      "works": 108,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03wqgqd89",
@@ -240,7 +240,7 @@
       "id": "I74319210",
       "name": "Chitkara University",
       "type": "education",
-      "works": 101,
+      "works": 102,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/057d6z539",
@@ -275,6 +275,20 @@
       "source": "openalex"
     },
     {
+      "id": "I179420787",
+      "name": "Indian Council of Agricultural Research",
+      "type": "government",
+      "works": 96,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04fw54a43",
+      "acronyms": [
+        "ICAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I106542073",
       "name": "University of Calcutta",
       "type": "education",
@@ -283,20 +297,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/01e7v7w47",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I179420787",
-      "name": "Indian Council of Agricultural Research",
-      "type": "government",
-      "works": 95,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04fw54a43",
-      "acronyms": [
-        "ICAR"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -316,7 +316,7 @@
       "id": "I43814544",
       "name": "Sathyabama Institute of Science and Technology",
       "type": "education",
-      "works": 90,
+      "works": 91,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01defpn95",
@@ -328,7 +328,7 @@
       "id": "I162827531",
       "name": "Indian Institute of Technology Bombay",
       "type": "education",
-      "works": 89,
+      "works": 90,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02qyf5152",
@@ -342,10 +342,22 @@
       "id": "I24676775",
       "name": "Indian Institute of Technology Madras",
       "type": "education",
-      "works": 86,
+      "works": 87,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03v0r5n49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I74885063",
+      "name": "Sharda University",
+      "type": "education",
+      "works": 87,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03b6ffh07",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -370,18 +382,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/013cf5k59",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I74885063",
-      "name": "Sharda University",
-      "type": "education",
-      "works": 84,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03b6ffh07",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -414,7 +414,7 @@
       "id": "I59270414",
       "name": "Indian Institute of Science Bangalore",
       "type": "education",
-      "works": 80,
+      "works": 81,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04dese585",
@@ -440,11 +440,25 @@
       "id": "I81556334",
       "name": "Amrita Vishwa Vidyapeetham",
       "type": "education",
-      "works": 78,
+      "works": 79,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03am10p12",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I167751958",
+      "name": "Institute of Chemical Technology",
+      "type": "education",
+      "works": 78,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ykac431",
+      "acronyms": [
+        "ICT"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -461,16 +475,14 @@
       "source": "openalex"
     },
     {
-      "id": "I167751958",
-      "name": "Institute of Chemical Technology",
+      "id": "I51452335",
+      "name": "Panjab University",
       "type": "education",
-      "works": 77,
+      "works": 73,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00ykac431",
-      "acronyms": [
-        "ICT"
-      ],
+      "ror": "https://ror.org/04p2sbk06",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -487,22 +499,10 @@
       "source": "openalex"
     },
     {
-      "id": "I51452335",
-      "name": "Panjab University",
-      "type": "education",
-      "works": 72,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04p2sbk06",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I878213199",
       "name": "Savitribai Phule Pune University",
       "type": "education",
-      "works": 71,
+      "works": 72,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/044g6d731",
@@ -563,6 +563,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210100463",
+      "name": "SRM University, Andhra Pradesh",
+      "type": "education",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013vs5h31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I3132702812",
       "name": "Uttaranchal University",
       "type": "education",
@@ -570,18 +582,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00ba6pg24",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210100463",
-      "name": "SRM University, Andhra Pradesh",
-      "type": "education",
-      "works": 65,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013vs5h31",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -611,6 +611,18 @@
       "source": "openalex"
     },
     {
+      "id": "I193073490",
+      "name": "Siksha O Anusandhan University",
+      "type": "education",
+      "works": 61,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056ep7w45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I177436651",
       "name": "Mahatma Gandhi University",
       "type": "education",
@@ -621,18 +633,6 @@
       "acronyms": [
         "MGU"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I193073490",
-      "name": "Siksha O Anusandhan University",
-      "type": "education",
-      "works": 60,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/056ep7w45",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -699,6 +699,18 @@
       "source": "openalex"
     },
     {
+      "id": "I106826634",
+      "name": "Jain University",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cnqpt53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210133311",
       "name": "Shoolini University",
       "type": "education",
@@ -711,13 +723,13 @@
       "source": "openalex"
     },
     {
-      "id": "I106826634",
-      "name": "Jain University",
+      "id": "I126601174",
+      "name": "Tezpur University",
       "type": "education",
-      "works": 54,
+      "works": 55,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01cnqpt53",
+      "ror": "https://ror.org/005x56091",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -726,7 +738,7 @@
       "id": "I134900695",
       "name": "Tamil Nadu Agricultural University",
       "type": "education",
-      "works": 53,
+      "works": 54,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04fs90r60",
@@ -737,13 +749,13 @@
       "source": "openalex"
     },
     {
-      "id": "I126601174",
-      "name": "Tezpur University",
+      "id": "I9694494",
+      "name": "Parul University",
       "type": "education",
       "works": 53,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/005x56091",
+      "ror": "https://ror.org/024v3fg07",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -803,13 +815,25 @@
       "source": "openalex"
     },
     {
-      "id": "I9694494",
-      "name": "Parul University",
+      "id": "I170979836",
+      "name": "Jadavpur University",
       "type": "education",
       "works": 51,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/024v3fg07",
+      "ror": "https://ror.org/02af4h012",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I119668213",
+      "name": "Karunya University",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03k23nv15",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -822,30 +846,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00jgwn197",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I170979836",
-      "name": "Jadavpur University",
-      "type": "education",
-      "works": 50,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02af4h012",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I119668213",
-      "name": "Karunya University",
-      "type": "education",
-      "works": 50,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03k23nv15",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -875,6 +875,18 @@
       "source": "openalex"
     },
     {
+      "id": "I74796645",
+      "name": "Birla Institute of Technology and Science, Pilani",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/001p3jz28",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1304743227",
       "name": "Central Institute of Fisheries Technology",
       "type": "facility",
@@ -882,6 +894,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04cbweh98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82571370",
+      "name": "GLA University",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05fnxgv12",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -899,30 +923,6 @@
       "source": "openalex"
     },
     {
-      "id": "I74796645",
-      "name": "Birla Institute of Technology and Science, Pilani",
-      "type": "education",
-      "works": 47,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/001p3jz28",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I82571370",
-      "name": "GLA University",
-      "type": "education",
-      "works": 46,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05fnxgv12",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I73779912",
       "name": "Manipal University Jaipur",
       "type": "education",
@@ -930,6 +930,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/040h76494",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165682329",
+      "name": "Guru Nanak Dev University",
+      "type": "education",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ghzpa93",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -954,18 +966,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/032hdk172",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I165682329",
-      "name": "Guru Nanak Dev University",
-      "type": "education",
-      "works": 44,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05ghzpa93",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1057,6 +1057,30 @@
       "source": "openalex"
     },
     {
+      "id": "I56404289",
+      "name": "Indian Institute of Technology BHU",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01kh5gc44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I67357951",
+      "name": "KIIT University",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00k8zt527",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I252758333",
       "name": "Govind Ballabh Pant University of Agriculture and Technology",
       "type": "education",
@@ -1071,18 +1095,6 @@
       "source": "openalex"
     },
     {
-      "id": "I56404289",
-      "name": "Indian Institute of Technology BHU",
-      "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01kh5gc44",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I59475050",
       "name": "Jamia Millia Islamia",
       "type": "education",
@@ -1090,18 +1102,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00pnhhv55",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I67357951",
-      "name": "KIIT University",
-      "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00k8zt527",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1131,6 +1131,20 @@
       "source": "openalex"
     },
     {
+      "id": "I98499257",
+      "name": "Kalasalingam Academy of Research and Education",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04fm2fn75",
+      "acronyms": [
+        "KARE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I155837530",
       "name": "National Institute of Technology Durgapur",
       "type": "education",
@@ -1151,20 +1165,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/03kw9gc02",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I98499257",
-      "name": "Kalasalingam Academy of Research and Education",
-      "type": "education",
-      "works": 38,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04fm2fn75",
-      "acronyms": [
-        "KARE"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1305,6 +1305,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4387154592",
+      "name": "St. Joseph’s College of Engineering",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01g3pby21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I244572783",
       "name": "Symbiosis International (Deemed University)",
       "type": "education",
@@ -1312,6 +1324,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/005r2ww51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I102117144",
+      "name": "Banasthali University",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ycegt40",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1367,6 +1391,18 @@
       "source": "openalex"
     },
     {
+      "id": "I182997119",
+      "name": "Manonmaniam Sundaranar University",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02qgw5c67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1333540553",
       "name": "Nitte University",
       "type": "education",
@@ -1374,30 +1410,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/029nydt37",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4387154592",
-      "name": "St. Joseph’s College of Engineering",
-      "type": "education",
-      "works": 35,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01g3pby21",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I102117144",
-      "name": "Banasthali University",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05ycegt40",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1431,13 +1443,13 @@
       "source": "openalex"
     },
     {
-      "id": "I182997119",
-      "name": "Manonmaniam Sundaranar University",
+      "id": "I162030827",
+      "name": "Thapar Institute of Engineering & Technology",
       "type": "education",
       "works": 34,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02qgw5c67",
+      "ror": "https://ror.org/00wdq3744",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1467,6 +1479,18 @@
       "source": "openalex"
     },
     {
+      "id": "I904467727",
+      "name": "Himachal Pradesh University",
+      "type": "education",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s5yma07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I342702707",
       "name": "National Institute of Food Technology Entrepreneurship and Management",
       "type": "education",
@@ -1488,6 +1512,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03swyrn62",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I140887281",
+      "name": "Goa University",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030reqw53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189109744",
+      "name": "Indian Institute of Technology Dhanbad",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013v3cc28",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1531,13 +1579,13 @@
       "source": "openalex"
     },
     {
-      "id": "I162030827",
-      "name": "Thapar Institute of Engineering & Technology",
-      "type": "education",
-      "works": 32,
+      "id": "I128420443",
+      "name": "Central Salt and Marine Chemicals Research Institute",
+      "type": "facility",
+      "works": 31,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00wdq3744",
+      "ror": "https://ror.org/05esh5w42",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1555,18 +1603,6 @@
       "source": "openalex"
     },
     {
-      "id": "I140887281",
-      "name": "Goa University",
-      "type": "education",
-      "works": 31,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/030reqw53",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I114796046",
       "name": "Gurukula Kangri (Deemed to be University)",
       "type": "education",
@@ -1579,37 +1615,25 @@
       "source": "openalex"
     },
     {
-      "id": "I904467727",
-      "name": "Himachal Pradesh University",
+      "id": "I335036346",
+      "name": "Hemchandracharya North Gujarat University",
       "type": "education",
       "works": 31,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02s5yma07",
+      "ror": "https://ror.org/049sxg896",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I128420443",
-      "name": "Central Salt and Marine Chemicals Research Institute",
-      "type": "facility",
-      "works": 30,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05esh5w42",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I335036346",
-      "name": "Hemchandracharya North Gujarat University",
+      "id": "I185052938",
+      "name": "Hemwati Nandan Bahuguna Garhwal University",
       "type": "education",
       "works": 30,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/049sxg896",
+      "ror": "https://ror.org/00mvp1q86",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1643,13 +1667,13 @@
       "source": "openalex"
     },
     {
-      "id": "I189109744",
-      "name": "Indian Institute of Technology Dhanbad",
+      "id": "I916357946",
+      "name": "Sri Sivasubramaniya Nadar College of Engineering",
       "type": "education",
       "works": 30,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/013v3cc28",
+      "ror": "https://ror.org/054psm803",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1676,18 +1700,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02zpxgh81",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I185052938",
-      "name": "Hemwati Nandan Bahuguna Garhwal University",
-      "type": "education",
-      "works": 29,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00mvp1q86",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1741,13 +1753,13 @@
       "source": "openalex"
     },
     {
-      "id": "I916357946",
-      "name": "Sri Sivasubramaniya Nadar College of Engineering",
+      "id": "I135388327",
+      "name": "University of Kashmir",
       "type": "education",
       "works": 29,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/054psm803",
+      "ror": "https://ror.org/032xfst36",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1775,18 +1787,6 @@
       "acronyms": [
         "NCSCM"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I135388327",
-      "name": "University of Kashmir",
-      "type": "education",
-      "works": 28,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/032xfst36",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1877,6 +1877,18 @@
       "source": "openalex"
     },
     {
+      "id": "I2800157045",
+      "name": "NIMS University",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tw0x522",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I13567498",
       "name": "Odisha University of Agriculture and Technology",
       "type": "education",
@@ -1887,6 +1899,18 @@
       "acronyms": [
         "OUAT"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I175548057",
+      "name": "Vinayaka Missions University",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03wt62c10",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1931,6 +1955,18 @@
       "source": "openalex"
     },
     {
+      "id": "I61198380",
+      "name": "Nagaland University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n97pt16",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I3125981224",
       "name": "National Chemical Laboratory",
       "type": "facility",
@@ -1938,18 +1974,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/057mn3690",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2800157045",
-      "name": "NIMS University",
-      "type": "education",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05tw0x522",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1991,18 +2015,6 @@
       "source": "openalex"
     },
     {
-      "id": "I175548057",
-      "name": "Vinayaka Missions University",
-      "type": "education",
-      "works": 26,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03wt62c10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I47639616",
       "name": "Centurion University of Technology and Management",
       "type": "education",
@@ -2010,6 +2022,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03js1g511",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I114173286",
+      "name": "Gujarat University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017f2w007",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2063,14 +2087,16 @@
       "source": "openalex"
     },
     {
-      "id": "I61198380",
-      "name": "Nagaland University",
+      "id": "I1331084196",
+      "name": "National Forensic Sciences University",
       "type": "education",
       "works": 25,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05n97pt16",
-      "acronyms": [],
+      "ror": "https://ror.org/03fbv3w59",
+      "acronyms": [
+        "NFSU"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2159,13 +2185,13 @@
       "source": "openalex"
     },
     {
-      "id": "I114173286",
-      "name": "Gujarat University",
+      "id": "I43663321",
+      "name": "Hindustan Institute of Technology and Science",
       "type": "education",
       "works": 24,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/017f2w007",
+      "ror": "https://ror.org/037tgdn13",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2223,13 +2249,13 @@
       "source": "openalex"
     },
     {
-      "id": "I1331084196",
-      "name": "National Forensic Sciences University",
+      "id": "I76253773",
+      "name": "Central Agricultural University",
       "type": "education",
-      "works": 24,
+      "works": 23,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03fbv3w59",
+      "ror": "https://ror.org/03rs2w544",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2242,18 +2268,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04v5nzb91",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I43663321",
-      "name": "Hindustan Institute of Technology and Science",
-      "type": "education",
-      "works": 23,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/037tgdn13",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2285,6 +2299,18 @@
       "source": "openalex"
     },
     {
+      "id": "I56090587",
+      "name": "North Bengal University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039w8qr24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I35839044",
       "name": "Assam Agricultural University",
       "type": "education",
@@ -2292,18 +2318,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05836pk12",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I76253773",
-      "name": "Central Agricultural University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03rs2w544",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2345,18 +2359,6 @@
       "source": "openalex"
     },
     {
-      "id": "I56090587",
-      "name": "North Bengal University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/039w8qr24",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I186246823",
       "name": "University of Lucknow",
       "type": "education",
@@ -2364,6 +2366,30 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03bdeag60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I34628043",
+      "name": "AMET University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dpv4c71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101034",
+      "name": "Birla Institute of Technology and Science - Hyderabad Campus",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014ctt859",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2450,18 +2476,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04yazpn06",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210101034",
-      "name": "Birla Institute of Technology and Science - Hyderabad Campus",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/014ctt859",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2577,14 +2591,16 @@
       "source": "openalex"
     },
     {
-      "id": "I34628043",
-      "name": "AMET University",
+      "id": "I63739035",
+      "name": "All India Institute of Medical Sciences",
       "type": "education",
       "works": 19,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05dpv4c71",
-      "acronyms": [],
+      "ror": "https://ror.org/02dwcqs71",
+      "acronyms": [
+        "AIIMS"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2601,6 +2617,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210133503",
+      "name": "Central University of Haryana",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03mtwkv54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210147492",
       "name": "Centre for Water Resources Development and Management",
       "type": "facility",
@@ -2611,6 +2639,18 @@
       "acronyms": [
         "CWRDM"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I303593345",
+      "name": "Chaudhary Charan Singh University",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hzdv945",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -2646,6 +2686,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04c8e9019",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405268244",
+      "name": "Mepco Schlenk Engineering College",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00afsg865",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2715,39 +2767,13 @@
       "source": "openalex"
     },
     {
-      "id": "I63739035",
-      "name": "All India Institute of Medical Sciences",
+      "id": "I4210125057",
+      "name": "Vivekananda Global University",
       "type": "education",
-      "works": 18,
+      "works": 19,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02dwcqs71",
-      "acronyms": [
-        "AIIMS"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210133503",
-      "name": "Central University of Haryana",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03mtwkv54",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I303593345",
-      "name": "Chaudhary Charan Singh University",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01hzdv945",
+      "ror": "https://ror.org/038mz4r36",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2760,18 +2786,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gavx394",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405268244",
-      "name": "Mepco Schlenk Engineering College",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00afsg865",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2825,18 +2839,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210125057",
-      "name": "Vivekananda Global University",
-      "type": "education",
-      "works": 18,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/038mz4r36",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I115635661",
       "name": "Advanced Materials and Processes Research Institute",
       "type": "facility",
@@ -2856,6 +2858,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01fqhas03",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091899",
+      "name": "Career Point University",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00e2khh43",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2947,6 +2961,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405254891",
+      "name": "Swami Vivekananda University",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c345z96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I204743663",
       "name": "University of Mysore",
       "type": "education",
@@ -2959,6 +2985,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405262389",
+      "name": "Aditya University",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03127q162",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I90752740",
       "name": "Berhampur University",
       "type": "education",
@@ -2966,18 +3004,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03m3xkg41",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210091899",
-      "name": "Career Point University",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00e2khh43",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3179,18 +3205,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405254891",
-      "name": "Swami Vivekananda University",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02c345z96",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3130244785",
       "name": "Adamas University",
       "type": "education",
@@ -3198,18 +3212,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02tne2741",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405262389",
-      "name": "Aditya University",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03127q162",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3260,6 +3262,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01v5k4d73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8977528",
+      "name": "Dr. Hari Singh Gour University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xapxe37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3373,6 +3387,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405263076",
+      "name": "Amity University Jaipur",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027sha433",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I236004819",
       "name": "Babasaheb Bhimrao Ambedkar Bihar University",
       "type": "education",
@@ -3442,18 +3468,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05k37v296",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I8977528",
-      "name": "Dr. Hari Singh Gour University",
-      "type": "education",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01xapxe37",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3717,18 +3731,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405263076",
-      "name": "Amity University Jaipur",
-      "type": "education",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/027sha433",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I89095802",
       "name": "Central University of Gujarat",
       "type": "education",
@@ -3887,6 +3889,18 @@
       "source": "openalex"
     },
     {
+      "id": "I290407205",
+      "name": "Meenakshi Academy of Higher Education and Research",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04jdy5g59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I152869788",
       "name": "Motilal Nehru National Institute of Technology",
       "type": "education",
@@ -3920,6 +3934,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/043tv4788",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79161377",
+      "name": "Punjabi University",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xdn8y92",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3999,6 +4025,42 @@
       "source": "openalex"
     },
     {
+      "id": "I4405263740",
+      "name": "Vivekananda Institute of Professional Studies",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n69nc56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405262953",
+      "name": "Amity University Mumbai",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00k65bx67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134754",
+      "name": "Baba Mastnath University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03prw2k14",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I887998513",
       "name": "Bharati Vidyapeeth (Deemed to be University)",
       "type": "education",
@@ -4018,6 +4080,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0003ewr82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1341847395",
+      "name": "DAV University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04aenjr55",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4097,18 +4171,6 @@
       "source": "openalex"
     },
     {
-      "id": "I290407205",
-      "name": "Meenakshi Academy of Higher Education and Research",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04jdy5g59",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I116132077",
       "name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
       "type": "government",
@@ -4145,13 +4207,13 @@
       "source": "openalex"
     },
     {
-      "id": "I79161377",
-      "name": "Punjabi University",
+      "id": "I4391767897",
+      "name": "Presidency University",
       "type": "education",
       "works": 12,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00xdn8y92",
+      "ror": "https://ror.org/03218pf76",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4229,18 +4291,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405263740",
-      "name": "Vivekananda Institute of Professional Studies",
-      "type": "education",
-      "works": 12,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05n69nc56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405284321",
       "name": "Yeshwantrao Chavan College of Engineering",
       "type": "education",
@@ -4253,13 +4303,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210134754",
-      "name": "Baba Mastnath University",
+      "id": "I17353258",
+      "name": "B.M.S. College of Engineering",
       "type": "education",
       "works": 11,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03prw2k14",
+      "ror": "https://ror.org/02g4pvf45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4284,18 +4334,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05bb03e97",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1341847395",
-      "name": "DAV University",
-      "type": "education",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04aenjr55",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4349,6 +4387,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405276907",
+      "name": "Government Engineering College Thrissur",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rtgqb20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2802014819",
       "name": "Government of Gujarat",
       "type": "government",
@@ -4356,6 +4406,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/035dsh769",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405262983",
+      "name": "IIMT University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00zncbw15",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4447,6 +4509,18 @@
       "source": "openalex"
     },
     {
+      "id": "I253568910",
+      "name": "Maharana Pratap University of Agriculture and Technology",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05jhq2w18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405260745",
       "name": "Mahatma Gandhi University",
       "type": "education",
@@ -4513,18 +4587,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4391767897",
-      "name": "Presidency University",
-      "type": "education",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03218pf76",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405270341",
       "name": "Ramakrishna Mission Vivekananda Centenary College",
       "type": "education",
@@ -4563,6 +4625,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405256338",
+      "name": "The Assam Royal Global University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041dm9873",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210130476",
       "name": "Adani Institute of Higher Education and Research",
       "type": "education",
@@ -4570,30 +4644,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02w7k5y22",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405262953",
-      "name": "Amity University Mumbai",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00k65bx67",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I17353258",
-      "name": "B.M.S. College of Engineering",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02g4pvf45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4677,18 +4727,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405262983",
-      "name": "IIMT University",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00zncbw15",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I296362101",
       "name": "Indira Gandhi National Tribal University",
       "type": "education",
@@ -4699,6 +4737,18 @@
       "acronyms": [
         "IGNTU"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3131927718",
+      "name": "JECRC University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04hjsag95",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -4715,18 +4765,6 @@
       "source": "openalex"
     },
     {
-      "id": "I253568910",
-      "name": "Maharana Pratap University of Agriculture and Technology",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05jhq2w18",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210150591",
       "name": "Ministry of Defence",
       "type": "government",
@@ -4735,6 +4773,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/03wejsv15",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210103783",
+      "name": "National Institute of Pharmaceutical Education and Research",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/025qtp564",
+      "acronyms": [
+        "NIPER"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -4782,18 +4834,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/011nk9770",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405256338",
-      "name": "The Assam Royal Global University",
-      "type": "education",
-      "works": 10,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/041dm9873",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4873,6 +4913,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405273661",
+      "name": "COEP Technological University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008128n17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210102512",
       "name": "Cotton University",
       "type": "education",
@@ -4928,18 +4980,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05nn7qm04",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405276907",
-      "name": "Government Engineering College Thrissur",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00rtgqb20",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5007,18 +5047,6 @@
       "source": "openalex"
     },
     {
-      "id": "I3131927718",
-      "name": "JECRC University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04hjsag95",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I157117621",
       "name": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
       "type": "education",
@@ -5065,20 +5093,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/00my7df95",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210103783",
-      "name": "National Institute of Pharmaceutical Education and Research",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/025qtp564",
-      "acronyms": [
-        "NIPER"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -5289,18 +5303,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405273661",
-      "name": "COEP Technological University",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/008128n17",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I138272832",
       "name": "Devi Ahilya Vishwavidyalaya",
       "type": "education",
@@ -5459,6 +5461,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/009h1nj77",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152674",
+      "name": "National Institute of Pharmaceutical Education and Research",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0418yqg16",
+      "acronyms": [
+        "NIPER"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -5652,6 +5668,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/002k8gm39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1338006420",
+      "name": "Zoological Survey of India",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00h6p6a20",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5861,6 +5889,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210109292",
+      "name": "Indian Institute of Technology Tirupati",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xtkxh20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I6498739",
       "name": "Indian Statistical Institute",
       "type": "education",
@@ -5906,6 +5946,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/012zpbg81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I244504473",
+      "name": "Karnataka Veterinary Animal and Fisheries Sciences University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/036p1cm16",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5959,6 +6011,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4389425506",
+      "name": "Mahatma Gandhi Central University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013f9hb65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405260859",
       "name": "Mahaveer University",
       "type": "education",
@@ -6005,20 +6069,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/03ap5bg83",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210152674",
-      "name": "National Institute of Pharmaceutical Education and Research",
-      "type": "government",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0418yqg16",
-      "acronyms": [
-        "NIPER"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -6214,18 +6264,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04qs5en05",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1338006420",
-      "name": "Zoological Survey of India",
-      "type": "government",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00h6p6a20",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6543,13 +6581,13 @@
       "source": "openalex"
     },
     {
-      "id": "I4210109292",
-      "name": "Indian Institute of Technology Tirupati",
-      "type": "education",
+      "id": "I4210113248",
+      "name": "Indian Institute of Technology Palakkad",
+      "type": "facility",
       "works": 6,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01xtkxh20",
+      "ror": "https://ror.org/0264cg909",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6622,30 +6660,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04mgf6n79",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I244504473",
-      "name": "Karnataka Veterinary Animal and Fisheries Sciences University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/036p1cm16",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4389425506",
-      "name": "Mahatma Gandhi Central University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/013f9hb65",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6773,6 +6787,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210092736",
+      "name": "Professor Jayashankar Telangana Agricultural University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00e0bf989",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210109528",
       "name": "PSG INSTITUTE OF TECHNOLOGY AND APPLIED RESEARCH",
       "type": "education",
@@ -6823,6 +6849,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4405262028",
+      "name": "Siddhartha Academy of Higher Education",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00zkg1t31",
+      "acronyms": [
+        "SAHE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210137392",
       "name": "Sri Devaraj Urs Academy of Higher Education and Research",
       "type": "education",
@@ -6830,6 +6870,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0444zqa87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4403928339",
+      "name": "St Joseph's University, Bengaluru, India",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05cx2q110",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7149,6 +7201,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4405258170",
+      "name": "Gati Shakti Vishwavidyalaya",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007rrgz19",
+      "acronyms": [
+        "GSV"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405268643",
       "name": "Gujarat Biotechnology Research Centre",
       "type": "government",
@@ -7218,18 +7284,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0509djg30",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210113248",
-      "name": "Indian Institute of Technology Palakkad",
-      "type": "facility",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0264cg909",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7367,6 +7421,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210162439",
+      "name": "MIT Art, Design and Technology University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b69xa56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I72563045",
       "name": "Mody University of Science and Technology",
       "type": "education",
@@ -7439,18 +7505,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210092736",
-      "name": "Professor Jayashankar Telangana Agricultural University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00e0bf989",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I275778967",
       "name": "Raiganj University",
       "type": "education",
@@ -7494,18 +7548,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04zs36046",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405262028",
-      "name": "Siddhartha Academy of Higher Education",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00zkg1t31",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7571,18 +7613,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4403928339",
-      "name": "St Joseph's University, Bengaluru, India",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05cx2q110",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4401726862",
       "name": "St. Xavier's College (Autonomous)",
       "type": "education",
@@ -7638,6 +7668,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/024yvgp47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I10926426",
+      "name": "Veer Narmad South Gujarat University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04frnz493",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8033,20 +8075,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4405258170",
-      "name": "Gati Shakti Vishwavidyalaya",
-      "type": "government",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/007rrgz19",
-      "acronyms": [
-        "GSV"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I3130698519",
       "name": "Glocal University",
       "type": "education",
@@ -8347,18 +8375,6 @@
       "source": "openalex"
     },
     {
-      "id": "I4210162439",
-      "name": "MIT Art, Design and Technology University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05b69xa56",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4404532932",
       "name": "Mohamed Sathak College of Arts and Science",
       "type": "nonprofit",
@@ -8379,6 +8395,20 @@
       "needs_domain": true,
       "ror": "https://ror.org/04fhee747",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210146715",
+      "name": "National Institute of Pharmaceutical Education and Research",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040dgqr26",
+      "acronyms": [
+        "NIPER"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -8737,6 +8767,18 @@
       "source": "openalex"
     },
     {
+      "id": "I261330113",
+      "name": "Sidho-Kanho-Birsha University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017x7n237",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4405259629",
       "name": "Sister Nivedita University",
       "type": "education",
@@ -8888,18 +8930,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05gypvt76",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I10926426",
-      "name": "Veer Narmad South Gujarat University",
-      "type": "education",
-      "works": 4,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04frnz493",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9068,6 +9098,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03a3yp789",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405289258",
+      "name": "Annamacharya University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jvc9467",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -9641,6 +9683,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210114989",
+      "name": "Institute of Nuclear Medicine & Allied Sciences",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029g42942",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210153472",
       "name": "Institute of Wood Science and Technology",
       "type": "facility",
@@ -9941,6 +9995,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405266390",
+      "name": "Ministry of Railways",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02mq8tf65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210134808",
       "name": "Ministry of Science and Technology",
       "type": "government",
@@ -10001,6 +10067,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405269433",
+      "name": "National Engineering College",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044w31n44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210166936",
       "name": "National Institute of Abiotic Stress Management",
       "type": "facility",
@@ -10047,20 +10125,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/01praqa56",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210146715",
-      "name": "National Institute of Pharmaceutical Education and Research",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/040dgqr26",
-      "acronyms": [
-        "NIPER"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -10379,6 +10443,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405255682",
+      "name": "Shiv Nadar University, Chennai",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039rg7508",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I123665430",
       "name": "Shri BM Patil Medical College",
       "type": "education",
@@ -10398,18 +10474,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/036x6w630",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I261330113",
-      "name": "Sidho-Kanho-Birsha University",
-      "type": "education",
-      "works": 3,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/017x7n237",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"

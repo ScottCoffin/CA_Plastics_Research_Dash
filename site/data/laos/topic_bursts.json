@@ -1,12 +1,12 @@
 {
   "alpha": 0.05,
-  "as_of": "2026-11-26T01:15:33Z",
+  "as_of": "2026-12-13T00:32:07Z",
   "bursts": {
     "reason": "Kleinberg-style bursts are not implemented; the rising-share test is reported separately.",
     "status": "not_computed"
   },
   "flagged": [],
-  "generated_at": "2026-12-03T04:00:48+00:00",
+  "generated_at": "2026-12-13T00:55:18+00:00",
   "last_complete_year": 2025,
   "min_window_works": 10,
   "schema": "bq4-v1",

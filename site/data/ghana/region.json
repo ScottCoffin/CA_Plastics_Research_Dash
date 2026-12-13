@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "ghana",
   "name": "Ghana",
   "iso": "GH",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 236,
+    "works_total": 237,
     "first_year": 2008,
     "last_complete_year": 2025,
     "works_with_pmid": 54
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 47,
+      "count": 48,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 96
+      "count": 97
     },
     {
       "id": "T14179",
@@ -368,7 +368,7 @@
       "name": "Kwame Nkrumah University of Science and Technology",
       "ror": "https://ror.org/00cb23x68",
       "type": "education",
-      "works": 60
+      "works": 61
     },
     {
       "id": "I133771110",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 1
+  }
 }

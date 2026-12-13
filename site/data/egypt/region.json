@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "egypt",
   "name": "Egypt",
   "iso": "EG",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1000,
+    "works_total": 1009,
     "first_year": 1991,
     "last_complete_year": 2025,
-    "works_with_pmid": 363
+    "works_with_pmid": 366
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 192,
+      "count": 201,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 414
+      "count": 417
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 105
+      "count": 106
     },
     {
       "id": "T10488",
@@ -327,22 +327,22 @@
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 17
+      "count": 18
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
+      "count": 15
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
       "count": 14
     },
     {
       "id": "T11108",
       "name": "Municipal Solid Waste Management",
       "count": 14
-    },
-    {
-      "id": "T10016",
-      "name": "Adsorption and biosorption for pollutant removal",
-      "count": 13
     },
     {
       "id": "T10447",
@@ -361,7 +361,7 @@
       "name": "Al-Azhar University",
       "ror": "https://ror.org/05fnp1145",
       "type": "education",
-      "works": 118
+      "works": 119
     },
     {
       "id": "I21376657",
@@ -375,28 +375,28 @@
       "name": "Assiut University",
       "ror": "https://ror.org/01jaj8n65",
       "type": "education",
-      "works": 91
+      "works": 92
     },
     {
       "id": "I4210131959",
       "name": "National Research Centre",
       "ror": "https://ror.org/02n85j827",
       "type": "facility",
-      "works": 90
+      "works": 91
     },
     {
       "id": "I145487455",
       "name": "Cairo University",
       "ror": "https://ror.org/03q21mh05",
       "type": "education",
-      "works": 87
+      "works": 88
     },
     {
       "id": "I84524832",
       "name": "Alexandria University",
       "ror": "https://ror.org/00mzz1w90",
       "type": "education",
-      "works": 86
+      "works": 87
     },
     {
       "id": "I107720978",
@@ -410,7 +410,7 @@
       "name": "Sohag University",
       "ror": "https://ror.org/02wgx3e98",
       "type": "education",
-      "works": 60
+      "works": 61
     },
     {
       "id": "I159247623",
@@ -424,7 +424,7 @@
       "name": "National Institute of Oceanography and Fisheries",
       "ror": "https://ror.org/052cjbe24",
       "type": "facility",
-      "works": 50
+      "works": 51
     },
     {
       "id": "I192398990",
@@ -445,7 +445,7 @@
       "name": "Kafrelsheikh University",
       "ror": "https://ror.org/04a97mm30",
       "type": "education",
-      "works": 32
+      "works": 33
     },
     {
       "id": "I114794399",
@@ -489,14 +489,14 @@
       "works": 19
     },
     {
-      "id": "A5059778367",
-      "name": "Soha Hamdy Shabaka",
+      "id": "A5053341046",
+      "name": "Ali Ashry",
       "works": 17
     },
     {
-      "id": "A5053341046",
-      "name": "Ali Ashry",
-      "works": 16
+      "id": "A5059778367",
+      "name": "Soha Hamdy Shabaka",
+      "works": 17
     },
     {
       "id": "A5069507975",
@@ -519,14 +519,14 @@
       "works": 10
     },
     {
-      "id": "A5059867136",
-      "name": "Azza M. Khedre",
+      "id": "A5018842819",
+      "name": "Alaa El Din Mahmoud",
       "works": 9
     },
     {
-      "id": "A5018842819",
-      "name": "Alaa El Din Mahmoud",
-      "works": 8
+      "id": "A5059867136",
+      "name": "Azza M. Khedre",
+      "works": 9
     },
     {
       "id": "A5037611880",
@@ -534,8 +534,8 @@
       "works": 8
     },
     {
-      "id": "A5039672554",
-      "name": "Mostafa Mohamed El-Sheekh",
+      "id": "A5038778927",
+      "name": "Alaa G. M. Osman",
       "works": 8
     }
   ],
@@ -548,12 +548,12 @@
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 178
+      "works": 180
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 62
+      "works": 64
     },
     {
       "iso": "IN",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 8
+  }
 }

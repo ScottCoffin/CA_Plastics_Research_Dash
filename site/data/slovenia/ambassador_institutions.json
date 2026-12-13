@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T03:00:26Z",
+  "generated_at": "2026-12-13T01:10:47Z",
   "region": "slovenia",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -16,7 +16,7 @@
       "id": "I153976015",
       "name": "University of Ljubljana",
       "type": "education",
-      "works": 240,
+      "works": 242,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05njb9z20",
@@ -37,10 +37,22 @@
       "source": "openalex"
     },
     {
+      "id": "I37696226",
+      "name": "University of Maribor",
+      "type": "education",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01d5jce07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210152560",
       "name": "National Institute of Chemistry",
       "type": "facility",
-      "works": 56,
+      "works": 57,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/050mac570",
@@ -51,22 +63,10 @@
       "source": "openalex"
     },
     {
-      "id": "I37696226",
-      "name": "University of Maribor",
-      "type": "education",
-      "works": 56,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01d5jce07",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210113529",
       "name": "Jožef Stefan International Postgraduate School",
       "type": "education",
-      "works": 37,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01hdkb925",
@@ -78,7 +78,7 @@
       "id": "I3006985408",
       "name": "Jožef Stefan Institute",
       "type": "facility",
-      "works": 36,
+      "works": 38,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05060sz93",

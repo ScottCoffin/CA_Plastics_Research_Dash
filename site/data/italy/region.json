@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "italy",
   "name": "Italy",
   "iso": "IT",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 5605,
+    "works_total": 5645,
     "first_year": 1982,
     "last_complete_year": 2025,
-    "works_with_pmid": 2415
+    "works_with_pmid": 2427
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 1015,
+      "count": 1055,
       "partial": true
     }
   ],
@@ -307,22 +307,22 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 3088
+      "count": 3103
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 347
+      "count": 348
     },
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 212
+      "count": 214
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 138
+      "count": 139
     },
     {
       "id": "T10488",
@@ -340,14 +340,14 @@
       "count": 51
     },
     {
-      "id": "T10539",
-      "name": "Sustainable Supply Chain Management",
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
       "count": 39
     },
     {
-      "id": "T10088",
-      "name": "Thermochemical Biomass Conversion Processes",
-      "count": 38
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 39
     },
     {
       "id": "T10264",
@@ -361,56 +361,56 @@
       "name": "National Research Council",
       "ror": "https://ror.org/04zaypm56",
       "type": "nonprofit",
-      "works": 839
+      "works": 842
     },
     {
       "id": "I71267560",
       "name": "University of Naples Federico II",
       "ror": "https://ror.org/05290cv24",
       "type": "education",
-      "works": 354
+      "works": 357
     },
     {
       "id": "I861853513",
       "name": "Sapienza University of Rome",
       "ror": "https://ror.org/02be6w209",
       "type": "education",
-      "works": 339
+      "works": 340
     },
     {
       "id": "I9360294",
       "name": "University of Bologna",
       "ror": "https://ror.org/01111rn36",
       "type": "education",
-      "works": 278
+      "works": 281
     },
     {
       "id": "I900890020",
       "name": "University of Palermo",
       "ror": "https://ror.org/044k9ta02",
       "type": "education",
-      "works": 245
+      "works": 246
     },
     {
       "id": "I2802779139",
       "name": "Stazione Zoologica Anton Dohrn",
       "ror": "https://ror.org/03v5jj203",
       "type": "facility",
-      "works": 242
+      "works": 244
     },
     {
       "id": "I112862951",
       "name": "University of Messina",
       "ror": "https://ror.org/05ctdxz19",
       "type": "education",
-      "works": 232
+      "works": 235
     },
     {
       "id": "I102064193",
       "name": "University of Siena",
       "ror": "https://ror.org/01tevnk56",
       "type": "education",
-      "works": 216
+      "works": 218
     },
     {
       "id": "I108290504",
@@ -424,7 +424,7 @@
       "name": "University of Florence",
       "ror": "https://ror.org/04jr1s763",
       "type": "education",
-      "works": 209
+      "works": 210
     },
     {
       "id": "I4210116113",
@@ -438,28 +438,28 @@
       "name": "University of Milan",
       "ror": "https://ror.org/00wjc7c48",
       "type": "education",
-      "works": 197
+      "works": 199
     },
     {
       "id": "I138689650",
       "name": "University of Padua",
       "ror": "https://ror.org/00240q980",
       "type": "education",
-      "works": 183
+      "works": 186
     },
     {
       "id": "I4210155898",
       "name": "National Interuniversity Consortium of Materials Science and Technology",
       "ror": "https://ror.org/04k80k910",
       "type": "education",
-      "works": 178
+      "works": 182
     },
     {
       "id": "I93860229",
       "name": "Politecnico di Milano",
       "ror": "https://ror.org/01nffqt88",
       "type": "education",
-      "works": 161
+      "works": 163
     }
   ],
   "top_researchers": [
@@ -491,7 +491,7 @@
     {
       "id": "A5009629742",
       "name": "Alessandra Cincinelli",
-      "works": 58
+      "works": 59
     },
     {
       "id": "A5027013164",
@@ -521,12 +521,12 @@
     {
       "id": "A5072871279",
       "name": "Giuseppe Suaria",
-      "works": 49
+      "works": 50
     },
     {
       "id": "A5089527039",
       "name": "Marco Parolini",
-      "works": 48
+      "works": 50
     },
     {
       "id": "A5013765771",
@@ -534,8 +534,8 @@
       "works": 46
     },
     {
-      "id": "A5081704066",
-      "name": "Luca Gallitelli",
+      "id": "A5020514584",
+      "name": "Elisa Bergami",
       "works": 45
     }
   ],
@@ -543,27 +543,27 @@
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 500
+      "works": 507
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 313
+      "works": 317
     },
     {
       "iso": "FR",
       "name": "France",
-      "works": 302
+      "works": 305
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 278
+      "works": 281
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 267
+      "works": 271
     },
     {
       "iso": "NL",
@@ -578,16 +578,16 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 155
-    },
-    {
-      "iso": "GR",
-      "name": "Greece",
-      "works": 146
+      "works": 157
     },
     {
       "iso": "NO",
       "name": "Norway",
+      "works": 149
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
       "works": 146
     }
   ],
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 36
+  }
 }

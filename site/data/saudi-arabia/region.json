@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "saudi-arabia",
   "name": "Saudi Arabia",
   "iso": "SA",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1282,
+    "works_total": 1295,
     "first_year": 1989,
     "last_complete_year": 2025,
-    "works_with_pmid": 478
+    "works_with_pmid": 480
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 291,
+      "count": 304,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 563
+      "count": 567
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 84
+      "count": 85
     },
     {
       "id": "T10488",
@@ -327,7 +327,7 @@
     {
       "id": "T11847",
       "name": "Recycled Aggregate Concrete Performance",
-      "count": 30
+      "count": 31
     },
     {
       "id": "T10264",
@@ -361,14 +361,14 @@
       "name": "King Saud University",
       "ror": "https://ror.org/02f81g417",
       "type": "education",
-      "works": 299
+      "works": 300
     },
     {
       "id": "I82952536",
       "name": "King Khalid University",
       "ror": "https://ror.org/052kwzs30",
       "type": "education",
-      "works": 149
+      "works": 150
     },
     {
       "id": "I134085113",
@@ -382,28 +382,28 @@
       "name": "King Abdulaziz University",
       "ror": "https://ror.org/02ma4wv74",
       "type": "education",
-      "works": 104
+      "works": 105
     },
     {
       "id": "I71920554",
       "name": "King Abdullah University of Science and Technology",
       "ror": "https://ror.org/01q3tbs38",
       "type": "education",
-      "works": 104
+      "works": 105
     },
     {
       "id": "I106778892",
       "name": "Princess Nourah bint Abdulrahman University",
       "ror": "https://ror.org/05b0cyh02",
       "type": "education",
-      "works": 67
+      "works": 69
     },
     {
       "id": "I4626487",
       "name": "King Faisal University",
       "ror": "https://ror.org/00dn43547",
       "type": "education",
-      "works": 64
+      "works": 65
     },
     {
       "id": "I240666556",
@@ -417,21 +417,28 @@
       "name": "Prince Sattam Bin Abdulaziz University",
       "ror": "https://ror.org/04jt46d36",
       "type": "education",
-      "works": 57
+      "works": 58
     },
     {
       "id": "I179331831",
       "name": "Taif University",
       "ror": "https://ror.org/014g1a453",
       "type": "education",
-      "works": 51
+      "works": 52
     },
     {
       "id": "I72264486",
       "name": "University of Tabuk",
       "ror": "https://ror.org/04yej8x59",
       "type": "education",
-      "works": 50
+      "works": 51
+    },
+    {
+      "id": "I156216236",
+      "name": "Qassim University",
+      "ror": "https://ror.org/01wsfe280",
+      "type": "education",
+      "works": 40
     },
     {
       "id": "I4210088963",
@@ -439,13 +446,6 @@
       "ror": "https://ror.org/013w98a82",
       "type": "education",
       "works": 40
-    },
-    {
-      "id": "I156216236",
-      "name": "Qassim University",
-      "ror": "https://ror.org/01wsfe280",
-      "type": "education",
-      "works": 39
     },
     {
       "id": "I91450128",
@@ -543,32 +543,32 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 274
-    },
-    {
-      "iso": "CN",
-      "name": "China",
-      "works": 204
+      "works": 276
     },
     {
       "iso": "PK",
       "name": "Pakistan",
-      "works": 204
+      "works": 207
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 206
     },
     {
       "iso": "EG",
       "name": "Egypt",
-      "works": 178
+      "works": 180
     },
     {
       "iso": "MY",
       "name": "Malaysia",
-      "works": 122
+      "works": 124
     },
     {
       "iso": "US",
       "name": "United States",
-      "works": 112
+      "works": 113
     },
     {
       "iso": "KR",
@@ -578,7 +578,7 @@
     {
       "iso": "BD",
       "name": "Bangladesh",
-      "works": 79
+      "works": 80
     },
     {
       "iso": "GB",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 13
+  }
 }

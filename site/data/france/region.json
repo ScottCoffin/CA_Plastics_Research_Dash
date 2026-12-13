@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "france",
   "name": "France",
   "iso": "FR",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 3357,
+    "works_total": 3373,
     "first_year": 1973,
     "last_complete_year": 2025,
-    "works_with_pmid": 1229
+    "works_with_pmid": 1232
   },
   "works_by_year": [
     {
@@ -294,12 +294,12 @@
     },
     {
       "year": 2025,
-      "count": 566,
+      "count": 565,
       "partial": false
     },
     {
       "year": 2026,
-      "count": 531,
+      "count": 548,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 1907
+      "count": 1916
     },
     {
       "id": "T10661",
@@ -347,12 +347,12 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 26
+      "count": 28
     },
     {
-      "id": "T10447",
-      "name": "Environmental Toxicology and Ecotoxicology",
-      "count": 19
+      "id": "T11664",
+      "name": "Fiber-reinforced polymer composites",
+      "count": 20
     }
   ],
   "top_institutions": [
@@ -361,28 +361,28 @@
       "name": "Centre National de la Recherche Scientifique",
       "ror": "https://ror.org/02feahw73",
       "type": "government",
-      "works": 1610
+      "works": 1618
     },
     {
       "id": "I4210166444",
       "name": "Institut de Recherche pour le Développement",
       "ror": "https://ror.org/05q3vnk25",
       "type": "government",
-      "works": 427
+      "works": 428
     },
     {
       "id": "I4210088668",
       "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
       "ror": "https://ror.org/003vg9w96",
       "type": "government",
-      "works": 398
+      "works": 401
     },
     {
       "id": "I154202486",
       "name": "Ifremer",
       "ror": "https://ror.org/044jxhp58",
       "type": "facility",
-      "works": 379
+      "works": 382
     },
     {
       "id": "I4405258862",
@@ -396,42 +396,42 @@
       "name": "Sorbonne Université",
       "ror": "https://ror.org/02en5vm52",
       "type": "education",
-      "works": 178
+      "works": 181
     },
     {
       "id": "I21491767",
       "name": "Aix-Marseille Université",
       "ror": "https://ror.org/035xkbk20",
       "type": "education",
-      "works": 177
+      "works": 178
     },
     {
       "id": "I2279609970",
       "name": "Université de Lille",
       "ror": "https://ror.org/02kzqn938",
       "type": "education",
-      "works": 176
+      "works": 177
     },
     {
       "id": "I15057530",
       "name": "Université de Bordeaux",
       "ror": "https://ror.org/057qpr032",
       "type": "education",
-      "works": 162
+      "works": 163
     },
     {
       "id": "I19894307",
       "name": "Université de Montpellier",
       "ror": "https://ror.org/051escj72",
       "type": "education",
-      "works": 162
+      "works": 163
     },
     {
       "id": "I100532134",
       "name": "Lyon 1 Université",
       "ror": "https://ror.org/029brtt94",
       "type": "education",
-      "works": 151
+      "works": 152
     },
     {
       "id": "I4210126119",
@@ -445,14 +445,14 @@
       "name": "Université de Pau et des Pays de l'Adour",
       "ror": "https://ror.org/01frn9647",
       "type": "education",
-      "works": 118
+      "works": 119
     },
     {
       "id": "I4210099840",
       "name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
       "ror": "https://ror.org/01tsa0x55",
       "type": "facility",
-      "works": 116
+      "works": 117
     },
     {
       "id": "I134560555",
@@ -491,7 +491,7 @@
     {
       "id": "A5040092735",
       "name": "Julien Gigault",
-      "works": 58
+      "works": 59
     },
     {
       "id": "A5069937075",
@@ -543,7 +543,7 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 328
+      "works": 329
     },
     {
       "iso": "US",
@@ -553,12 +553,12 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 302
+      "works": 305
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 299
+      "works": 301
     },
     {
       "iso": "DE",
@@ -568,7 +568,7 @@
     {
       "iso": "NL",
       "name": "Netherlands",
-      "works": 168
+      "works": 170
     },
     {
       "iso": "BE",
@@ -583,7 +583,7 @@
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 147
+      "works": 148
     },
     {
       "iso": "PT",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 12
+  }
 }

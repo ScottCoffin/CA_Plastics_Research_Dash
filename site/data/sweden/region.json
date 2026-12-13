@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "sweden",
   "name": "Sweden",
   "iso": "SE",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1379,
+    "works_total": 1382,
     "first_year": 1961,
     "last_complete_year": 2025,
-    "works_with_pmid": 483
+    "works_with_pmid": 484
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 200,
+      "count": 203,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 654
+      "count": 656
     },
     {
       "id": "T10661",
@@ -361,7 +361,7 @@
       "name": "University of Gothenburg",
       "ror": "https://ror.org/01tm6cn81",
       "type": "education",
-      "works": 221
+      "works": 222
     },
     {
       "id": "I86987016",
@@ -375,7 +375,7 @@
       "name": "Lund University",
       "ror": "https://ror.org/012a77v79",
       "type": "education",
-      "works": 183
+      "works": 184
     },
     {
       "id": "I161593684",
@@ -389,7 +389,7 @@
       "name": "Chalmers University of Technology",
       "ror": "https://ror.org/040wg7k59",
       "type": "education",
-      "works": 134
+      "works": 135
     },
     {
       "id": "I298625061",
@@ -551,13 +551,13 @@
       "works": 139
     },
     {
-      "iso": "GB",
-      "name": "United Kingdom",
-      "works": 133
-    },
-    {
       "iso": "NO",
       "name": "Norway",
+      "works": 134
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
       "works": 133
     },
     {
@@ -568,7 +568,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 105
+      "works": 107
     },
     {
       "iso": "ES",
@@ -578,7 +578,7 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 102
+      "works": 103
     },
     {
       "iso": "NL",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "ireland",
   "name": "Ireland",
   "iso": "IE",
@@ -11,7 +11,7 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 667,
+    "works_total": 672,
     "first_year": 1995,
     "last_complete_year": 2025,
     "works_with_pmid": 270
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 107,
+      "count": 112,
       "partial": true
     }
   ],
@@ -307,12 +307,12 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 317
+      "count": 319
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 60
+      "count": 61
     },
     {
       "id": "T10488",
@@ -322,12 +322,12 @@
     {
       "id": "T10435",
       "name": "Environmental Impact and Sustainability",
-      "count": 25
+      "count": 26
     },
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 12
+      "count": 13
     },
     {
       "id": "T12920",
@@ -368,7 +368,7 @@
       "name": "Trinity College Dublin",
       "ror": "https://ror.org/02tyrky19",
       "type": "education",
-      "works": 109
+      "works": 111
     },
     {
       "id": "I27577105",
@@ -396,7 +396,14 @@
       "name": "Dublin City University",
       "ror": "https://ror.org/04a1a1e81",
       "type": "education",
-      "works": 38
+      "works": 39
+    },
+    {
+      "id": "I4387152698",
+      "name": "Atlantic Technological University",
+      "ror": "https://ror.org/0458dap48",
+      "type": "education",
+      "works": 37
     },
     {
       "id": "I4210112033",
@@ -406,18 +413,11 @@
       "works": 36
     },
     {
-      "id": "I4387152698",
-      "name": "Atlantic Technological University",
-      "ror": "https://ror.org/0458dap48",
-      "type": "education",
-      "works": 36
-    },
-    {
       "id": "I4387152804",
       "name": "Technological University of the Shannon: Midlands Midwest",
       "ror": "https://ror.org/04efm0253",
       "type": "education",
-      "works": 32
+      "works": 33
     },
     {
       "id": "I4210144925",
@@ -501,7 +501,7 @@
     {
       "id": "A5007563469",
       "name": "Brett G Duane",
-      "works": 17
+      "works": 18
     },
     {
       "id": "A5040177882",
@@ -548,12 +548,12 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 72
+      "works": 74
     },
     {
       "iso": "ES",
       "name": "Spain",
-      "works": 63
+      "works": 64
     },
     {
       "iso": "DE",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 5
+  }
 }

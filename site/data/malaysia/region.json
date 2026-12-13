@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "malaysia",
   "name": "Malaysia",
   "iso": "MY",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 2550,
+    "works_total": 2572,
     "first_year": 1965,
     "last_complete_year": 2025,
-    "works_with_pmid": 567
+    "works_with_pmid": 570
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 446,
+      "count": 468,
       "partial": true
     }
   ],
@@ -307,22 +307,22 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 919
+      "count": 931
     },
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 272
+      "count": 273
     },
     {
       "id": "T10488",
       "name": "Nanocomposite Films for Food Packaging",
-      "count": 186
+      "count": 187
     },
     {
       "id": "T10513",
       "name": "Natural Fiber Reinforced Composites",
-      "count": 116
+      "count": 117
     },
     {
       "id": "T14179",
@@ -332,7 +332,7 @@
     {
       "id": "T10088",
       "name": "Thermochemical Biomass Conversion Processes",
-      "count": 65
+      "count": 66
     },
     {
       "id": "T10389",
@@ -340,14 +340,14 @@
       "count": 55
     },
     {
-      "id": "T11672",
-      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
       "count": 40
     },
     {
-      "id": "T10610",
-      "name": "Advanced Cellulose Research Studies",
-      "count": 39
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 40
     },
     {
       "id": "T11108",
@@ -361,28 +361,28 @@
       "name": "Universiti Sains Malaysia",
       "ror": "https://ror.org/02rgb2k63",
       "type": "education",
-      "works": 366
+      "works": 367
     },
     {
       "id": "I130343225",
       "name": "Universiti Putra Malaysia",
       "ror": "https://ror.org/02e91jd64",
       "type": "education",
-      "works": 284
+      "works": 290
     },
     {
       "id": "I82724352",
       "name": "Universiti Teknologi MARA",
       "ror": "https://ror.org/05n8tts92",
       "type": "education",
-      "works": 268
+      "works": 269
     },
     {
       "id": "I4576418",
       "name": "University of Technology Malaysia",
       "ror": "https://ror.org/026w31v75",
       "type": "education",
-      "works": 261
+      "works": 263
     },
     {
       "id": "I157696592",
@@ -396,35 +396,35 @@
       "name": "National University of Malaysia",
       "ror": "https://ror.org/00bw8d226",
       "type": "education",
-      "works": 214
+      "works": 216
     },
     {
       "id": "I4210138650",
       "name": "Universiti Teknologi MARA System",
       "ror": "https://ror.org/030847t23",
       "type": "education",
-      "works": 201
+      "works": 202
     },
     {
       "id": "I33849332",
       "name": "University of Malaya",
       "ror": "https://ror.org/00rzspn62",
       "type": "education",
-      "works": 190
+      "works": 192
     },
     {
       "id": "I102913810",
       "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
       "ror": "https://ror.org/01704wp68",
       "type": "education",
-      "works": 130
+      "works": 131
     },
     {
       "id": "I161371597",
       "name": "Universiti of Malaysia Sabah",
       "ror": "https://ror.org/040v70252",
       "type": "education",
-      "works": 112
+      "works": 113
     },
     {
       "id": "I65079550",
@@ -445,7 +445,7 @@
       "name": "International Islamic University Malaysia",
       "ror": "https://ror.org/03s9hs139",
       "type": "education",
-      "works": 74
+      "works": 75
     },
     {
       "id": "I203899302",
@@ -486,17 +486,17 @@
     {
       "id": "A5071946858",
       "name": "R.A. Ilyas",
-      "works": 27
+      "works": 28
     },
     {
       "id": "A5050380414",
       "name": "S.M. Sapuan",
-      "works": 26
+      "works": 27
     },
     {
       "id": "A5084355966",
       "name": "Sarva Mangala Praveena",
-      "works": 24
+      "works": 25
     },
     {
       "id": "A5004632471",
@@ -509,14 +509,19 @@
       "works": 18
     },
     {
+      "id": "A5057827514",
+      "name": "Ahmad Zaharin Aris",
+      "works": 17
+    },
+    {
       "id": "A5061046804",
       "name": "Wan Mohd Afiq Wan Mohd Khalik",
       "works": 17
     },
     {
-      "id": "A5057827514",
-      "name": "Ahmad Zaharin Aris",
-      "works": 16
+      "id": "A5010000500",
+      "name": "Lai Ti Gew",
+      "works": 15
     },
     {
       "id": "A5019211270",
@@ -532,23 +537,18 @@
       "id": "A5045376334",
       "name": "Noraini Marsi",
       "works": 15
-    },
-    {
-      "id": "A5047902084",
-      "name": "Pau Loke Show",
-      "works": 15
     }
   ],
   "partner_countries": [
     {
       "iso": "ID",
       "name": "Indonesia",
-      "works": 325
+      "works": 329
     },
     {
       "iso": "CN",
       "name": "China",
-      "works": 271
+      "works": 273
     },
     {
       "iso": "IN",
@@ -558,37 +558,37 @@
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 148
+      "works": 150
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 133
+      "works": 135
     },
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 122
+      "works": 124
     },
     {
       "iso": "JP",
       "name": "Japan",
-      "works": 114
+      "works": 115
     },
     {
-      "iso": "US",
-      "name": "United States",
-      "works": 83
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 84
     },
     {
       "iso": "TH",
       "name": "Thailand",
-      "works": 82
+      "works": 84
     },
     {
-      "iso": "BD",
-      "name": "Bangladesh",
-      "works": 80
+      "iso": "US",
+      "name": "United States",
+      "works": 84
     }
   ],
   "sections": [
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 20
+  }
 }

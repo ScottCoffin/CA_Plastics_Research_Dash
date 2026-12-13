@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "united-arab-emirates",
   "name": "United Arab Emirates",
   "iso": "AE",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 438,
+    "works_total": 441,
     "first_year": 1994,
     "last_complete_year": 2025,
-    "works_with_pmid": 91
+    "works_with_pmid": 92
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 113,
+      "count": 116,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 177
+      "count": 178
     },
     {
       "id": "T10197",
@@ -322,7 +322,7 @@
     {
       "id": "T10661",
       "name": "biodegradable polymer synthesis and properties",
-      "count": 14
+      "count": 15
     },
     {
       "id": "T10264",
@@ -361,21 +361,21 @@
       "name": "United Arab Emirates University",
       "ror": "https://ror.org/01km6p862",
       "type": "education",
-      "works": 121
+      "works": 122
     },
     {
       "id": "I176601375",
       "name": "Khalifa University of Science and Technology",
       "ror": "https://ror.org/05hffr360",
       "type": "education",
-      "works": 88
+      "works": 89
     },
     {
       "id": "I29891158",
       "name": "University of Sharjah",
       "ror": "https://ror.org/00engpz63",
       "type": "education",
-      "works": 47
+      "works": 48
     },
     {
       "id": "I199440890",
@@ -543,7 +543,7 @@
     {
       "iso": "IN",
       "name": "India",
-      "works": 78
+      "works": 79
     },
     {
       "iso": "US",
@@ -553,7 +553,7 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 36
+      "works": 37
     },
     {
       "iso": "MY",
@@ -573,17 +573,17 @@
     {
       "iso": "SA",
       "name": "Saudi Arabia",
-      "works": 26
+      "works": 27
     },
     {
       "iso": "PK",
       "name": "Pakistan",
-      "works": 24
+      "works": 25
     },
     {
       "iso": "EG",
       "name": "Egypt",
-      "works": 19
+      "works": 20
     },
     {
       "iso": "IT",
@@ -645,5 +645,7 @@
     "status": "recruiting",
     "url": "/ambassadors"
   },
-  "added_by_day": {}
+  "added_by_day": {
+    "2026-12-08": 3
+  }
 }

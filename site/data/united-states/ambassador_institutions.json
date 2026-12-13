@@ -1,6 +1,6 @@
 {
   "schema": "amb-v1",
-  "generated_at": "2026-12-03T02:17:09Z",
+  "generated_at": "2026-12-13T01:18:59Z",
   "region": "united-states",
   "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
   "min_works": 3,
@@ -28,7 +28,7 @@
       "id": "I87216513",
       "name": "Michigan State University",
       "type": "education",
-      "works": 224,
+      "works": 225,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05hs6h993",
@@ -40,7 +40,7 @@
       "id": "I137902535",
       "name": "North Carolina State University",
       "type": "education",
-      "works": 218,
+      "works": 219,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04tj63d06",
@@ -54,7 +54,7 @@
       "id": "I91045830",
       "name": "Texas A&M University",
       "type": "education",
-      "works": 201,
+      "works": 202,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01f5ytq51",
@@ -68,7 +68,7 @@
       "id": "I72951846",
       "name": "Washington State University",
       "type": "education",
-      "works": 199,
+      "works": 200,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05dk0ce17",
@@ -122,7 +122,7 @@
       "id": "I205783295",
       "name": "Cornell University",
       "type": "education",
-      "works": 182,
+      "works": 183,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05bnh6r87",
@@ -134,7 +134,7 @@
       "id": "I102322142",
       "name": "Rutgers, The State University of New Jersey",
       "type": "education",
-      "works": 178,
+      "works": 181,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05vt9qd57",
@@ -146,7 +146,7 @@
       "id": "I33213144",
       "name": "University of Florida",
       "type": "education",
-      "works": 177,
+      "works": 180,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02y3ad647",
@@ -158,7 +158,7 @@
       "id": "I157725225",
       "name": "University of Illinois Urbana-Champaign",
       "type": "education",
-      "works": 176,
+      "works": 177,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/047426m28",
@@ -172,7 +172,7 @@
       "id": "I135310074",
       "name": "University of Wisconsin–Madison",
       "type": "education",
-      "works": 175,
+      "works": 176,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01y2jtd41",
@@ -196,7 +196,7 @@
       "id": "I130238516",
       "name": "University of Minnesota",
       "type": "education",
-      "works": 172,
+      "works": 173,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/017zqws13",
@@ -208,7 +208,7 @@
       "id": "I75027704",
       "name": "University of Tennessee at Knoxville",
       "type": "education",
-      "works": 172,
+      "works": 173,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/020f3ap87",
@@ -232,7 +232,7 @@
       "id": "I201448701",
       "name": "University of Washington",
       "type": "education",
-      "works": 166,
+      "works": 167,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00cvxb145",
@@ -255,10 +255,22 @@
       "source": "openalex"
     },
     {
+      "id": "I136199984",
+      "name": "Harvard University",
+      "type": "education",
+      "works": 156,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03vek6s52",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I27837315",
       "name": "University of Michigan",
       "type": "education",
-      "works": 155,
+      "works": 156,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00jmfr291",
@@ -281,22 +293,10 @@
       "source": "openalex"
     },
     {
-      "id": "I136199984",
-      "name": "Harvard University",
-      "type": "education",
-      "works": 153,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03vek6s52",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I165733156",
       "name": "University of Georgia",
       "type": "education",
-      "works": 146,
+      "works": 149,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00te3t702",
@@ -338,7 +338,7 @@
       "id": "I86501945",
       "name": "University of Delaware",
       "type": "education",
-      "works": 137,
+      "works": 138,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01sbq1a82",
@@ -362,7 +362,7 @@
       "id": "I130701444",
       "name": "Georgia Institute of Technology",
       "type": "education",
-      "works": 134,
+      "works": 135,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01zkghx44",
@@ -374,7 +374,7 @@
       "id": "I55732556",
       "name": "Arizona State University",
       "type": "education",
-      "works": 132,
+      "works": 134,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03efmqc40",
@@ -388,7 +388,7 @@
       "id": "I170897317",
       "name": "Duke University",
       "type": "education",
-      "works": 131,
+      "works": 132,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00py81415",
@@ -400,7 +400,7 @@
       "id": "I859038795",
       "name": "Virginia Tech",
       "type": "education",
-      "works": 131,
+      "works": 132,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02smfhw86",
@@ -412,7 +412,7 @@
       "id": "I8078737",
       "name": "Clemson University",
       "type": "education",
-      "works": 130,
+      "works": 131,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/037s24f05",
@@ -424,7 +424,7 @@
       "id": "I103635307",
       "name": "University of California, Riverside",
       "type": "education",
-      "works": 130,
+      "works": 131,
       "domains": [
         "ucr.edu"
       ],
@@ -438,7 +438,7 @@
       "id": "I138006243",
       "name": "University of Arizona",
       "type": "education",
-      "works": 126,
+      "works": 128,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03m2x1q45",
@@ -478,7 +478,7 @@
       "id": "I121820613",
       "name": "Louisiana State University",
       "type": "education",
-      "works": 115,
+      "works": 116,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ect4e57",
@@ -490,11 +490,27 @@
       "id": "I82497590",
       "name": "Auburn University",
       "type": "education",
-      "works": 112,
+      "works": 113,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02v80fc35",
       "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I36258959",
+      "name": "University of California San Diego",
+      "type": "education",
+      "works": 112,
+      "domains": [
+        "ucsd.edu"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/0168r3w48",
+      "acronyms": [
+        "UCSD"
+      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -511,29 +527,27 @@
       "source": "openalex"
     },
     {
-      "id": "I36258959",
-      "name": "University of California San Diego",
+      "id": "I219193219",
+      "name": "Purdue University West Lafayette",
       "type": "education",
-      "works": 109,
-      "domains": [
-        "ucsd.edu"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/0168r3w48",
-      "acronyms": [
-        "UCSD"
-      ],
+      "works": 107,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02dqehb95",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I219193219",
-      "name": "Purdue University West Lafayette",
+      "id": "I154570441",
+      "name": "University of California, Santa Barbara",
       "type": "education",
-      "works": 106,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02dqehb95",
+      "works": 107,
+      "domains": [
+        "ucsb.edu"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/02t274463",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -553,24 +567,10 @@
       "source": "openalex"
     },
     {
-      "id": "I154570441",
-      "name": "University of California, Santa Barbara",
-      "type": "education",
-      "works": 104,
-      "domains": [
-        "ucsb.edu"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/02t274463",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I161318765",
       "name": "University of California, Los Angeles",
       "type": "education",
-      "works": 100,
+      "works": 102,
       "domains": [
         "ucla.edu"
       ],
@@ -584,7 +584,7 @@
       "id": "I78577930",
       "name": "Columbia University",
       "type": "education",
-      "works": 99,
+      "works": 100,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/00hj8s172",
@@ -672,10 +672,34 @@
       "id": "I76835614",
       "name": "University of Missouri",
       "type": "education",
-      "works": 88,
+      "works": 90,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02ymw8z06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145311948",
+      "name": "Johns Hopkins University",
+      "type": "education",
+      "works": 89,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00za53h95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I114027177",
+      "name": "University of North Carolina at Chapel Hill",
+      "type": "education",
+      "works": 88,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0130frc33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -695,37 +719,13 @@
       "source": "openalex"
     },
     {
-      "id": "I145311948",
-      "name": "Johns Hopkins University",
+      "id": "I1925986",
+      "name": "Loyola University Chicago",
       "type": "education",
       "works": 87,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/00za53h95",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I1925986",
-      "name": "Loyola University Chicago",
-      "type": "education",
-      "works": 86,
-      "domains": [],
-      "needs_domain": true,
       "ror": "https://ror.org/04b6x2g63",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I114027177",
-      "name": "University of North Carolina at Chapel Hill",
-      "type": "education",
-      "works": 86,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0130frc33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -748,7 +748,7 @@
       "id": "I118118575",
       "name": "New Jersey Institute of Technology",
       "type": "education",
-      "works": 80,
+      "works": 81,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05e74xb87",
@@ -762,7 +762,7 @@
       "id": "I66946132",
       "name": "University of Maryland, College Park",
       "type": "education",
-      "works": 77,
+      "works": 78,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/047s2c258",
@@ -774,10 +774,22 @@
       "id": "I12315562",
       "name": "Texas Tech University",
       "type": "education",
-      "works": 76,
+      "works": 77,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0405mnx93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12912129",
+      "name": "Northeastern University",
+      "type": "education",
+      "works": 76,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t5xt781",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -812,25 +824,13 @@
       "id": "I148283060",
       "name": "Lawrence Berkeley National Laboratory",
       "type": "facility",
-      "works": 74,
+      "works": 75,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02jbv0t02",
       "acronyms": [
         "LBNL"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I12912129",
-      "name": "Northeastern University",
-      "type": "education",
-      "works": 74,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04t5xt781",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -885,6 +885,18 @@
       "source": "openalex"
     },
     {
+      "id": "I111979921",
+      "name": "Northwestern University",
+      "type": "education",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000e0be47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I142606810",
       "name": "Pacific Northwest National Laboratory",
       "type": "facility",
@@ -914,13 +926,13 @@
       "source": "openalex"
     },
     {
-      "id": "I111979921",
-      "name": "Northwestern University",
+      "id": "I92446798",
+      "name": "Colorado State University",
       "type": "education",
       "works": 69,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/000e0be47",
+      "ror": "https://ror.org/03k1gpj17",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -938,22 +950,10 @@
       "source": "openalex"
     },
     {
-      "id": "I92446798",
-      "name": "Colorado State University",
-      "type": "education",
-      "works": 67,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03k1gpj17",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I19700959",
       "name": "Florida International University",
       "type": "education",
-      "works": 67,
+      "works": 68,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02gz6gg07",
@@ -967,7 +967,7 @@
       "id": "I57206974",
       "name": "New York University",
       "type": "education",
-      "works": 66,
+      "works": 67,
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0190ak572",
@@ -988,6 +988,20 @@
       "source": "openalex"
     },
     {
+      "id": "I150209017",
+      "name": "Scripps Institution of Oceanography",
+      "type": "facility",
+      "works": 65,
+      "domains": [
+        "ucsd.edu"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/04v7hvq31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I133738476",
       "name": "University of Massachusetts Lowell",
       "type": "education",
@@ -995,6 +1009,20 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03hamhx47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1174212",
+      "name": "University of Southern California",
+      "type": "education",
+      "works": 65,
+      "domains": [
+        "usc.edu"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/03taz7m60",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1024,20 +1052,6 @@
       "source": "openalex"
     },
     {
-      "id": "I150209017",
-      "name": "Scripps Institution of Oceanography",
-      "type": "facility",
-      "works": 63,
-      "domains": [
-        "ucsd.edu"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/04v7hvq31",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I103163165",
       "name": "Florida State University",
       "type": "education",
@@ -1050,27 +1064,37 @@
       "source": "openalex"
     },
     {
-      "id": "I1174212",
-      "name": "University of Southern California",
+      "id": "I17301866",
+      "name": "University of Alabama",
       "type": "education",
       "works": 61,
-      "domains": [
-        "usc.edu"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/03taz7m60",
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xrrjk67",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I17301866",
-      "name": "University of Alabama",
+      "id": "I170201317",
+      "name": "University of Pittsburgh",
+      "type": "education",
+      "works": 61,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01an3r305",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I155781252",
+      "name": "University of South Carolina",
       "type": "education",
       "works": 60,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/03xrrjk67",
+      "ror": "https://ror.org/02b6qw903",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1086,18 +1110,6 @@
       "acronyms": [
         "ANL"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I170201317",
-      "name": "University of Pittsburgh",
-      "type": "education",
-      "works": 59,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01an3r305",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1142,6 +1154,20 @@
       "source": "openalex"
     },
     {
+      "id": "I59553526",
+      "name": "Stony Brook University",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05qghxh33",
+      "acronyms": [
+        "SBU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2613432",
       "name": "University of South Florida",
       "type": "education",
@@ -1161,32 +1187,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01g9vbr38",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I59553526",
-      "name": "Stony Brook University",
-      "type": "education",
-      "works": 56,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05qghxh33",
-      "acronyms": [
-        "SBU"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I155781252",
-      "name": "University of South Carolina",
-      "type": "education",
-      "works": 56,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02b6qw903",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1257,7 +1257,7 @@
       "id": "I204250578",
       "name": "University of California, Irvine",
       "type": "education",
-      "works": 51,
+      "works": 52,
       "domains": [
         "uci.edu"
       ],
@@ -1268,13 +1268,51 @@
       "source": "openalex"
     },
     {
+      "id": "I2799945547",
+      "name": "Connecticut Agricultural Experiment Station",
+      "type": "government",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02t7c5797",
+      "acronyms": [
+        "CAES"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I78715868",
       "name": "University of Arkansas at Fayetteville",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05jbt9m15",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I143302722",
+      "name": "University of Kentucky",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k3smh20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I74973139",
+      "name": "Carnegie Mellon University",
       "type": "education",
       "works": 50,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05jbt9m15",
+      "ror": "https://ror.org/05x2bcf33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1292,28 +1330,14 @@
       "source": "openalex"
     },
     {
-      "id": "I143302722",
-      "name": "University of Kentucky",
+      "id": "I121980950",
+      "name": "Utah State University",
       "type": "education",
       "works": 50,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/02k3smh20",
+      "ror": "https://ror.org/00h6set76",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I2799945547",
-      "name": "Connecticut Agricultural Experiment Station",
-      "type": "government",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02t7c5797",
-      "acronyms": [
-        "CAES"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -1328,18 +1352,6 @@
       "acronyms": [
         "HPU"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I121980950",
-      "name": "Utah State University",
-      "type": "education",
-      "works": 49,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00h6set76",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1375,18 +1387,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/022kthw22",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I74973139",
-      "name": "Carnegie Mellon University",
-      "type": "education",
-      "works": 47,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05x2bcf33",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1442,6 +1442,18 @@
       "source": "openalex"
     },
     {
+      "id": "I84392919",
+      "name": "Temple University",
+      "type": "education",
+      "works": 44,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00kx1jb78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I185103710",
       "name": "University of California, Santa Cruz",
       "type": "education",
@@ -1451,6 +1463,18 @@
       ],
       "needs_domain": false,
       "ror": "https://ror.org/03s65by71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63772739",
+      "name": "Florida Atlantic University",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p8w6387",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1468,18 +1492,6 @@
       "source": "openalex"
     },
     {
-      "id": "I84392919",
-      "name": "Temple University",
-      "type": "education",
-      "works": 43,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00kx1jb78",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I63135867",
       "name": "University of Cincinnati",
       "type": "education",
@@ -1487,18 +1499,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01e3m7079",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I63772739",
-      "name": "Florida Atlantic University",
-      "type": "education",
-      "works": 42,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05p8w6387",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1520,6 +1520,18 @@
       "source": "openalex"
     },
     {
+      "id": "I111088046",
+      "name": "Boston University",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05qwgg493",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I16944753",
       "name": "Clarkson University",
       "type": "education",
@@ -1527,6 +1539,32 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03rwgpn18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57328836",
+      "name": "North Dakota State University",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05h1bnb22",
+      "acronyms": [
+        "NDSU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I81365321",
+      "name": "Old Dominion University",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zjtrb98",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1556,6 +1594,18 @@
       "source": "openalex"
     },
     {
+      "id": "I51556381",
+      "name": "University of Virginia",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0153tk833",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I16285277",
       "name": "William & Mary",
       "type": "education",
@@ -1568,51 +1618,29 @@
       "source": "openalex"
     },
     {
-      "id": "I57328836",
-      "name": "North Dakota State University",
+      "id": "I1327163397",
+      "name": "State University of New York",
       "type": "education",
-      "works": 40,
+      "works": 39,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05h1bnb22",
+      "ror": "https://ror.org/01q1z8k08",
       "acronyms": [
-        "NDSU"
+        "SUNY"
       ],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I81365321",
-      "name": "Old Dominion University",
+      "id": "I149919469",
+      "name": "California Polytechnic State University",
       "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04zjtrb98",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I51556381",
-      "name": "University of Virginia",
-      "type": "education",
-      "works": 40,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0153tk833",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I111088046",
-      "name": "Boston University",
-      "type": "education",
-      "works": 39,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05qwgg493",
+      "works": 38,
+      "domains": [
+        "calpoly.edu"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/001gpfp45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1630,20 +1658,6 @@
       "source": "openalex"
     },
     {
-      "id": "I1327163397",
-      "name": "State University of New York",
-      "type": "education",
-      "works": 38,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01q1z8k08",
-      "acronyms": [
-        "SUNY"
-      ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210115145",
       "name": "University of Minnesota, Duluth",
       "type": "education",
@@ -1651,20 +1665,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01hy4qx27",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I149919469",
-      "name": "California Polytechnic State University",
-      "type": "education",
-      "works": 37,
-      "domains": [
-        "calpoly.edu"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/001gpfp45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1754,6 +1754,18 @@
       "source": "openalex"
     },
     {
+      "id": "I185443292",
+      "name": "Wayne State University",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01070mq45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I157394403",
       "name": "Baylor University",
       "type": "education",
@@ -1778,25 +1790,25 @@
       "source": "openalex"
     },
     {
-      "id": "I185443292",
-      "name": "Wayne State University",
+      "id": "I121934306",
+      "name": "Tufts University",
       "type": "education",
       "works": 35,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/01070mq45",
+      "ror": "https://ror.org/05wvpxv85",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
     {
-      "id": "I121934306",
-      "name": "Tufts University",
+      "id": "I44854399",
+      "name": "University of Southern Mississippi",
       "type": "education",
-      "works": 34,
+      "works": 35,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/05wvpxv85",
+      "ror": "https://ror.org/0270vfa57",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1828,18 +1840,6 @@
       "source": "openalex"
     },
     {
-      "id": "I44854399",
-      "name": "University of Southern Mississippi",
-      "type": "education",
-      "works": 34,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/0270vfa57",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I111236770",
       "name": "University of Vermont",
       "type": "education",
@@ -1847,6 +1847,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0155zta11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161057412",
+      "name": "University of New Hampshire",
+      "type": "education",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01rmh9n78",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -1864,6 +1876,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210109165",
+      "name": "Environmental and Occupational Health Sciences Institute",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vta4r13",
+      "acronyms": [
+        "EOHSI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2800102766",
       "name": "Idaho National Laboratory",
       "type": "facility",
@@ -1874,18 +1900,6 @@
       "acronyms": [
         "INL"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I161057412",
-      "name": "University of New Hampshire",
-      "type": "education",
-      "works": 32,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01rmh9n78",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -1958,20 +1972,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/02vg22c33",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4210109165",
-      "name": "Environmental and Occupational Health Sciences Institute",
-      "type": "education",
-      "works": 30,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01vta4r13",
-      "acronyms": [
-        "EOHSI"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2110,6 +2110,18 @@
       "source": "openalex"
     },
     {
+      "id": "I150468666",
+      "name": "Emory University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03czfpz43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I23732399",
       "name": "Montana State University",
       "type": "education",
@@ -2232,18 +2244,6 @@
       "source": "openalex"
     },
     {
-      "id": "I150468666",
-      "name": "Emory University",
-      "type": "education",
-      "works": 24,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03czfpz43",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4405266016",
       "name": "Hopkins Marine Station",
       "type": "facility",
@@ -2282,6 +2282,18 @@
       "source": "openalex"
     },
     {
+      "id": "I153901656",
+      "name": "University of North Carolina Wilmington",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02t0qr014",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I83809506",
       "name": "University of South Alabama",
       "type": "education",
@@ -2289,6 +2301,44 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01s7b5y08",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I430192",
+      "name": "Appalachian State University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051m4vc48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405265380",
+      "name": "Institute of Food and Agricultural Sciences",
+      "type": "facility",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04mm87038",
+      "acronyms": [
+        "IFAS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83328450",
+      "name": "Miami University",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05nbqxr67",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2346,6 +2396,18 @@
       "source": "openalex"
     },
     {
+      "id": "I32389192",
+      "name": "University of Alabama at Birmingham",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008s83205",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I149521062",
       "name": "University of Maryland Center for Environmental Science",
       "type": "education",
@@ -2365,18 +2427,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01cq23130",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I153901656",
-      "name": "University of North Carolina Wilmington",
-      "type": "education",
-      "works": 23,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02t0qr014",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2410,6 +2460,18 @@
       "source": "openalex"
     },
     {
+      "id": "I174216632",
+      "name": "City University of New York",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00453a208",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I107672454",
       "name": "Dartmouth College",
       "type": "education",
@@ -2418,20 +2480,6 @@
       "needs_domain": true,
       "ror": "https://ror.org/049s0rh22",
       "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405265380",
-      "name": "Institute of Food and Agricultural Sciences",
-      "type": "facility",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04mm87038",
-      "acronyms": [
-        "IFAS"
-      ],
       "aliases": [],
       "source": "openalex"
     },
@@ -2457,18 +2505,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04gr4te78",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I83328450",
-      "name": "Miami University",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05nbqxr67",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2524,25 +2560,13 @@
       "source": "openalex"
     },
     {
-      "id": "I32389192",
-      "name": "University of Alabama at Birmingham",
-      "type": "education",
-      "works": 22,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/008s83205",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I430192",
-      "name": "Appalachian State University",
+      "id": "I129975664",
+      "name": "Albert Einstein College of Medicine",
       "type": "education",
       "works": 21,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/051m4vc48",
+      "ror": "https://ror.org/05cf8a891",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2576,18 +2600,6 @@
       "source": "openalex"
     },
     {
-      "id": "I174216632",
-      "name": "City University of New York",
-      "type": "education",
-      "works": 21,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/00453a208",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I734295",
       "name": "Harbor Branch Oceanographic Institute",
       "type": "nonprofit",
@@ -2595,6 +2607,20 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05gzqyx59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I53012624",
+      "name": "Joint BioEnergy Institute",
+      "type": "facility",
+      "works": 21,
+      "domains": [
+        "jbei.org"
+      ],
+      "needs_domain": false,
+      "ror": "https://ror.org/03ww55028",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -2648,6 +2674,18 @@
       "source": "openalex"
     },
     {
+      "id": "I142740786",
+      "name": "University of Louisville",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ckdn478",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I133999245",
       "name": "University of Nevada, Las Vegas",
       "type": "education",
@@ -2684,18 +2722,6 @@
       "source": "openalex"
     },
     {
-      "id": "I129975664",
-      "name": "Albert Einstein College of Medicine",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05cf8a891",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I186335123",
       "name": "East Carolina University",
       "type": "education",
@@ -2708,20 +2734,6 @@
       "source": "openalex"
     },
     {
-      "id": "I53012624",
-      "name": "Joint BioEnergy Institute",
-      "type": "facility",
-      "works": 20,
-      "domains": [
-        "jbei.org"
-      ],
-      "needs_domain": false,
-      "ror": "https://ror.org/03ww55028",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I149292303",
       "name": "Troy University",
       "type": "education",
@@ -2729,18 +2741,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/029jj9438",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I142740786",
-      "name": "University of Louisville",
-      "type": "education",
-      "works": 20,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/01ckdn478",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3052,6 +3052,18 @@
       "source": "openalex"
     },
     {
+      "id": "I181547552",
+      "name": "Baylor College of Medicine",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02pttbw34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I100005738",
       "name": "Brigham Young University",
       "type": "education",
@@ -3083,6 +3095,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03y5msf78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I184565670",
+      "name": "Georgetown University",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vzafd60",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3148,18 +3172,6 @@
       "source": "openalex"
     },
     {
-      "id": "I181547552",
-      "name": "Baylor College of Medicine",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02pttbw34",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I98947143",
       "name": "California State Polytechnic University",
       "type": "education",
@@ -3193,18 +3205,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04atsbb87",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I184565670",
-      "name": "Georgetown University",
-      "type": "education",
-      "works": 16,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/05vzafd60",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3253,6 +3253,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05h9q1g27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I392282",
+      "name": "University at Albany, State University of New York",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012zs8222",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3382,6 +3394,18 @@
       "source": "openalex"
     },
     {
+      "id": "I192454743",
+      "name": "Sandia National Laboratories California",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/058m7ey48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I1280640908",
       "name": "The Nature Conservancy",
       "type": "nonprofit",
@@ -3403,18 +3427,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/04k7dar27",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I392282",
-      "name": "University at Albany, State University of New York",
-      "type": "education",
-      "works": 15,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/012zs8222",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3504,6 +3516,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4405272861",
+      "name": "Renewable Bioproducts Institute",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vepk242",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I44265643",
       "name": "Rowan University",
       "type": "education",
@@ -3511,18 +3535,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/049v69k10",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I192454743",
-      "name": "Sandia National Laboratories California",
-      "type": "facility",
-      "works": 14,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/058m7ey48",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3677,18 +3689,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/01jr3y717",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I4405272861",
-      "name": "Renewable Bioproducts Institute",
-      "type": "facility",
-      "works": 13,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04vepk242",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -3960,6 +3960,18 @@
       "source": "openalex"
     },
     {
+      "id": "I184840846",
+      "name": "Virginia Commonwealth University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02nkdxk79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I120156002",
       "name": "Boise State University",
       "type": "education",
@@ -4060,6 +4072,18 @@
       "source": "openalex"
     },
     {
+      "id": "I128956969",
+      "name": "Texas Christian University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/054b0b564",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I45438204",
       "name": "The University of Texas at San Antonio",
       "type": "education",
@@ -4127,18 +4151,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/02n2ava60",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I184840846",
-      "name": "Virginia Commonwealth University",
-      "type": "education",
-      "works": 11,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02nkdxk79",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4628,18 +4640,6 @@
       "source": "openalex"
     },
     {
-      "id": "I128956969",
-      "name": "Texas Christian University",
-      "type": "education",
-      "works": 9,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/054b0b564",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I121847817",
       "name": "The Graduate Center, CUNY",
       "type": "education",
@@ -4707,6 +4707,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/042drmv40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I103406327",
+      "name": "Western Carolina University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010h78f45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -4944,6 +4956,30 @@
       "source": "openalex"
     },
     {
+      "id": "I2802384920",
+      "name": "Stennis Space Center",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j9e2j92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165951966",
+      "name": "The University of Texas at San Antonio Health Science Center",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f6dcw23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I6026837",
       "name": "Tuskegee University",
       "type": "education",
@@ -5025,18 +5061,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05h7xva58",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I103406327",
-      "name": "Western Carolina University",
-      "type": "education",
-      "works": 8,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/010h78f45",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5190,6 +5214,18 @@
       "source": "openalex"
     },
     {
+      "id": "I967637",
+      "name": "Gannon University",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02y041669",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I2801044051",
       "name": "Great Lakes Bioenergy Research Center",
       "type": "facility",
@@ -5288,6 +5324,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0502a2655",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1298060332",
+      "name": "New York State Department of Health",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04hf5kq57",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5449,18 +5497,6 @@
       "source": "openalex"
     },
     {
-      "id": "I2802384920",
-      "name": "Stennis Space Center",
-      "type": "facility",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/03j9e2j92",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I63920570",
       "name": "Tennessee Technological University",
       "type": "education",
@@ -5480,18 +5516,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/05ch0aw77",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I165951966",
-      "name": "The University of Texas at San Antonio Health Science Center",
-      "type": "education",
-      "works": 7,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02f6dcw23",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5540,6 +5564,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/022x6qg61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1339417872",
+      "name": "Wadsworth Center",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/050kf9c55",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5733,6 +5769,18 @@
       "source": "openalex"
     },
     {
+      "id": "I163113649",
+      "name": "Eastern New Mexico University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xag2b27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210151571",
       "name": "Engineering Laboratory",
       "type": "government",
@@ -5740,18 +5788,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/03v61g875",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I967637",
-      "name": "Gannon University",
-      "type": "education",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02y041669",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -5893,18 +5929,6 @@
       "source": "openalex"
     },
     {
-      "id": "I1298060332",
-      "name": "New York State Department of Health",
-      "type": "government",
-      "works": 6,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04hf5kq57",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4210144145",
       "name": "New York State University College of Human Ecology",
       "type": "education",
@@ -5948,6 +5972,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/019jdc178",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I165690674",
+      "name": "Oregon Health & Science University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/009avj582",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6101,13 +6137,13 @@
       "source": "openalex"
     },
     {
-      "id": "I1339417872",
-      "name": "Wadsworth Center",
-      "type": "facility",
+      "id": "I170632171",
+      "name": "Washington State University Spokane",
+      "type": "education",
       "works": 6,
       "domains": [],
       "needs_domain": true,
-      "ror": "https://ror.org/050kf9c55",
+      "ror": "https://ror.org/04vfs5h36",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -6321,18 +6357,6 @@
       "acronyms": [
         "EBMUD"
       ],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I163113649",
-      "name": "Eastern New Mexico University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/02xag2b27",
-      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -6567,18 +6591,6 @@
       "source": "openalex"
     },
     {
-      "id": "I165690674",
-      "name": "Oregon Health & Science University",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/009avj582",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
       "id": "I4392021110",
       "name": "Pacific Coastal and Marine Science Center",
       "type": "government",
@@ -6802,18 +6814,6 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/017c6at71",
-      "acronyms": [],
-      "aliases": [],
-      "source": "openalex"
-    },
-    {
-      "id": "I170632171",
-      "name": "Washington State University Spokane",
-      "type": "education",
-      "works": 5,
-      "domains": [],
-      "needs_domain": true,
-      "ror": "https://ror.org/04vfs5h36",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -7889,6 +7889,18 @@
       "source": "openalex"
     },
     {
+      "id": "I98540497",
+      "name": "Barnard College",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04rt94r53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210154041",
       "name": "Blue Marble Space Institute of Science",
       "type": "facility",
@@ -8063,6 +8075,20 @@
       "source": "openalex"
     },
     {
+      "id": "I4210089330",
+      "name": "Cooper Medical School of Rowan University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007evha27",
+      "acronyms": [
+        "CMSRU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I4210107475",
       "name": "CUNY Advanced Science Research Center",
       "type": "education",
@@ -8144,6 +8170,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/0473rr271",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189350637",
+      "name": "Francis Marion University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pg98t08",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
@@ -8435,6 +8473,18 @@
       "acronyms": [
         "MKOPSC"
       ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I53457621",
+      "name": "Mayville State University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032knn732",
+      "acronyms": [],
       "aliases": [],
       "source": "openalex"
     },
@@ -8891,6 +8941,18 @@
       "source": "openalex"
     },
     {
+      "id": "I109067506",
+      "name": "Texas Commission on Environmental Quality",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00zwq0r67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I102179633",
       "name": "The New School",
       "type": "education",
@@ -8999,6 +9061,18 @@
       "source": "openalex"
     },
     {
+      "id": "I4210130704",
+      "name": "University of Michigan–Dearborn",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035wtm547",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
       "id": "I36486460",
       "name": "University of Nebraska at Kearney",
       "type": "education",
@@ -9018,6 +9092,18 @@
       "domains": [],
       "needs_domain": true,
       "ror": "https://ror.org/029m7xn54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I160606119",
+      "name": "University of Tennessee Health Science Center",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0011qv509",
       "acronyms": [],
       "aliases": [],
       "source": "openalex"
