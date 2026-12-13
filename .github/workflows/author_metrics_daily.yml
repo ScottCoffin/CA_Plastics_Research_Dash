@@ -15,6 +15,11 @@ on:
         required: false
         default: false
         type: boolean
+      sweep:
+        description: "Sweep older publication dates"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -63,6 +68,30 @@ jobs:
             echo '::notice::Paper fetch skipped: no safe OpenAlex allowance.'
           else
             python scripts/global_delta_fetch.py --max-credits "$cap"
+          fi
+      - name: Sweep older paper dates
+        id: sweep
+        continue-on-error: true
+        env:
+          SWEEP: ${{ inputs.sweep }}
+          GLOBAL_R2_ACCOUNT_ID: ${{ secrets.GLOBAL_R2_ACCOUNT_ID }}
+          GLOBAL_R2_ACCESS_KEY_ID: ${{ secrets.GLOBAL_R2_ACCESS_KEY_ID }}
+          GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
+          GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          set -euo pipefail
+          day="$(date -u +%u)"
+          if [[ "$SWEEP" != true && ( "$day" == 2 || "$day" == 3 ) ]]; then
+            echo 'Tuesday or Wednesday; no paper sweep.'
+            exit 0
+          fi
+          python scripts/author_metrics_upkeep.py cap --requested 2500 --output "$RUNNER_TEMP/sweep_cap.txt"
+          cap="$(cat "$RUNNER_TEMP/sweep_cap.txt")"
+          if [[ "$cap" == 0 ]]; then
+            echo '::notice::Paper sweep skipped: no safe OpenAlex allowance.'
+          else
+            python scripts/global_delta_fetch.py --sweep --max-credits "$cap"
           fi
       - name: Restore private inputs and caches
         env:
@@ -126,7 +155,7 @@ jobs:
           GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
         run: python scripts/global_store_r2.py prune-caches --apply
       - name: Alert on failure
-        if: failure()
+        if: failure() || steps.sweep.outcome == 'failure'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -138,7 +167,7 @@ jobs:
           number=$(gh issue list --state open --json number,title --jq '[.[] | select(.title == "Author metrics upkeep failing")][0].number // empty')
           if [[ -n "$number" ]]; then gh issue comment "$number" --body-file "$body"; else gh issue create --title "Author metrics upkeep failing" --body-file "$body"; fi
       - name: Close recovered alert
-        if: success()
+        if: success() && steps.sweep.outcome != 'failure'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -148,3 +177,6 @@ jobs:
             gh issue comment "$number" --body "Recovered on $(date -u +%F)."
             gh issue close "$number"
           done
+      - name: Fail job after sweep alert
+        if: steps.sweep.outcome == 'failure'
+        run: exit 1

@@ -78,6 +78,38 @@ class FakeOpenAlex:
         raise AssertionError(f"unexpected OpenAlex URL: {url}")
 
 
+class SweepOpenAlex:
+    def __init__(self, works=None, *, two_pages=False):
+        self.works = works or []
+        self.two_pages = two_pages
+        self.calls = []
+
+    def rate_limit(self, _key):
+        return {"credits_used": 0, "credits_remaining": 10_000, "daily_remaining_usd": 1}
+
+    def get_json(self, url, _key):
+        self.calls.append(url)
+        cursor = parse_qs(urlsplit(url).query).get("cursor", ["*"])[0]
+        if self.two_pages:
+            if cursor == "*":
+                return {"results": self.works[:1], "meta": {"count": 2, "next_cursor": "next"}}
+            return {"results": self.works[1:], "meta": {"count": 2}}
+        return {"results": self.works, "meta": {"count": len(self.works)}}
+
+
+def _set_sweep_date(r2, qhash, next_date):
+    key = f"shadow/{qhash}/revisions/r20261213T0000Z-seed0001/index.json"
+    revision = json.loads(r2.get(key))
+    revision["state"]["sweep"] = {
+        "cycle_started_at": "2026-12-13T00:00:00+00:00",
+        "next_date": next_date,
+        "completed_at": None,
+    }
+    revision["state"]["recheck_cursor"] = "W2"
+    revision["state"]["persist_rule"] = "changed"
+    r2.objects[key] = (json.dumps(revision) + "\n").encode()
+
+
 def _work(work_id: str, title: str, *, updated_date: str = "2026-12-13") -> dict:
     return {
         "id": f"https://openalex.org/{work_id}",
@@ -774,3 +806,272 @@ def test_repeated_window_row_with_new_payload_is_persisted_once(tmp_path, monkey
     ]
     assert len(rows) == 1
     assert rows[0]["title"] == "new W4"
+
+
+def test_sweep_resumes_completes_and_waits_90_days(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1901-01-10")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    first = delta.run_sweep(
+        max_credits=10,
+        openalex=SweepOpenAlex([_work("W4", "new W4")]),
+        r2=r2,
+        now=delta.datetime(2026, 12, 13, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    first_revision = store.revision_index(r2, qhash)
+    assert first["status"] == "sweep_progress"
+    assert first["changes"]["added"] == ["W4"]
+    assert first_revision["completed_cutoff"] == "2026-12-12"
+    assert first_revision["state"]["sweep"]["next_date"] == "1900-01-10"
+    assert first_revision["state"]["recheck_cursor"] == "W2"
+    assert first_revision["state"]["persist_rule"] == "changed"
+    assert _batch_works(r2, first_revision)[0][1] == [_work("W4", "new W4")]
+    second_client = SweepOpenAlex([_work("W2", "old W2")])
+    second = delta.run_sweep(
+        max_credits=10,
+        openalex=second_client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    second_revision = store.revision_index(r2, qhash)
+    assert second["status"] == "sweep_complete"
+    assert second["changes"]["removed"] == []
+    assert second_revision["batches"] == []
+    assert second_revision["state"]["sweep"]["completed_at"]
+    assert second_revision["state"]["id_hashes"]["W1"]
+    assert second_revision["state"]["id_hashes"]["W3"]
+    assert "1900-01-01" in second_client.calls[0]
+    restored = tmp_path / "sweep-restored"
+    store._restore_revision(restored, qhash, "CURRENT", r2, _inventory())
+    partition = build_partition(
+        restored / "data/raw/openalex_global", restored / "data/processed/global"
+    )
+    restored_ids = {row["work_id"] for row in pq.read_table(partition.works_path).to_pylist()}
+    assert restored_ids == {"W1", "W2", "W3", "W4"}
+    restored_changes = json.loads(
+        (restored / "data/interim/global_refresh/changes.json").read_text()
+    )
+    assert restored_changes["added"] == ["W4"]
+    assert restored_changes["removed"] == []
+    no_request = SweepOpenAlex()
+    paused = delta.run_sweep(
+        max_credits=10,
+        openalex=no_request,
+        r2=r2,
+        now=delta.datetime(2027, 3, 13, tzinfo=delta.UTC),
+    )
+    assert paused["status"] == "sweep_complete"
+    assert no_request.calls == []
+    new_cycle = delta.run_sweep(
+        max_credits=10,
+        openalex=SweepOpenAlex(),
+        r2=r2,
+        now=delta.datetime(2027, 3, 14, tzinfo=delta.UTC),
+    )
+    assert new_cycle["status"] == "sweep_progress"
+    assert store.revision_index(r2, qhash)["state"]["sweep"]["next_date"] == "2026-10-13"
+
+
+def test_sweep_discards_partial_range_and_preserves_weekly_allowance(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1900-01-03")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    old_parent = store.revision_index(r2, qhash)["revision_id"]
+    first = SweepOpenAlex([_work("W4", "new W4"), _work("W5", "new W5")], two_pages=True)
+    capped = delta.run_sweep(
+        max_credits=10,
+        openalex=first,
+        r2=r2,
+        now=delta.datetime(2026, 12, 13, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    assert capped["status"] == "sweep_capped"
+    assert capped["credits"] == 10
+    assert len(first.calls) == 1
+    assert store.revision_index(r2, qhash)["revision_id"] == old_parent
+    second = delta.run_sweep(
+        max_credits=20,
+        openalex=SweepOpenAlex(first.works, two_pages=True),
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    assert second["credits"] == 20
+    assert second["status"] == "sweep_complete"
+    assert second["changes"]["added"] == ["W4", "W5"]
+    week = delta.datetime(2026, 12, 14, tzinfo=delta.UTC).date().isocalendar()
+    ledger_key = f"shadow/{qhash}/credits/{week.year}-W{week.week:02d}.json"
+    rows = json.loads(r2.get(ledger_key))["reservations"]
+    assert rows[-1]["label"] == "sweep"
+    assert delta._reconcile_ledger({"reservations": rows}, "next", tmp_path / "none")[1] == 0
+
+
+def test_normal_after_sweep_keeps_progress_and_real_cutoff(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1901-01-10")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    delta.run_sweep(
+        max_credits=10,
+        openalex=SweepOpenAlex(),
+        r2=r2,
+        now=delta.datetime(2026, 12, 13, tzinfo=delta.UTC),
+    )
+    sweep_state = store.revision_index(r2, qhash)["state"]["sweep"]
+    normal_client = FakeOpenAlex(
+        {"W2": _work("W2", "old W2"), "W4": _work("W4", "new W4")}, first=False
+    )
+    delta.run_delta(
+        max_credits=100,
+        openalex=normal_client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 15, tzinfo=delta.UTC),
+        usage_log=tmp_path / "normal-usage.jsonl",
+    )
+    revision = store.revision_index(r2, qhash)
+    assert revision["state"]["sweep"] == sweep_state
+    assert revision["completed_cutoff"] == "2026-12-14"
+    assert any("2026-11-12" in url for url in normal_client.calls)
+    cursor_after_normal = revision["state"]["recheck_cursor"]
+    delta.run_sweep(
+        max_credits=10,
+        openalex=SweepOpenAlex(),
+        r2=r2,
+        now=delta.datetime(2026, 12, 16, tzinfo=delta.UTC),
+    )
+    assert store.revision_index(r2, qhash)["state"]["recheck_cursor"] == cursor_after_normal
+
+
+def test_sweep_not_ready_makes_no_paid_request(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    r2.objects["shadow/ACTIVE_QUERY"] = b"different\n"
+    client = SweepOpenAlex()
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    result = delta.run_sweep(max_credits=10, openalex=client, r2=r2)
+    assert result == {"status": "sweep_not_ready", "reason": "query_hash_changed"}
+    assert client.calls == []
+    r2.objects["shadow/ACTIVE_QUERY"] = (qhash + "\n").encode()
+    r2.objects.pop(f"shadow/{qhash}/CURRENT")
+    missing = delta.run_sweep(max_credits=10, openalex=client, r2=r2)
+    assert missing == {"status": "sweep_not_ready", "reason": "missing_prior_revision"}
+    assert client.calls == []
+
+
+def test_sweep_interruption_keeps_reservation(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1900-01-03")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+
+    class Interrupted(SweepOpenAlex):
+        def get_json(self, url, key):
+            if self.calls:
+                raise RuntimeError("interrupted")
+            return super().get_json(url, key)
+
+    client = Interrupted([_work("W4", "new W4"), _work("W5", "new W5")], two_pages=True)
+    import pytest
+
+    with pytest.raises(RuntimeError, match="interrupted"):
+        delta.run_sweep(
+            max_credits=20,
+            openalex=client,
+            r2=r2,
+            now=delta.datetime(2026, 12, 14, tzinfo=delta.UTC),
+            usage_log=tmp_path / "missing-usage.jsonl",
+        )
+    week = delta.datetime(2026, 12, 14, tzinfo=delta.UTC).date().isocalendar()
+    ledger_key = f"shadow/{qhash}/credits/{week.year}-W{week.week:02d}.json"
+    row = json.loads(r2.get(ledger_key))["reservations"][-1]
+    assert row["status"] == "open"
+    assert row["reserved"] == 20
+    assert row["label"] == "sweep"
+
+
+def test_sweep_initial_partial_range_saves_cycle_start(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+    client = SweepOpenAlex([_work("W4", "new W4"), _work("W5", "new W5")], two_pages=True)
+    result = delta.run_sweep(
+        max_credits=10,
+        openalex=client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 13, tzinfo=delta.UTC),
+    )
+    revision = store.revision_index(r2, qhash)
+    assert result["status"] == "sweep_capped"
+    assert revision["batches"] == []
+    assert revision["state"]["sweep"] == {
+        "cycle_started_at": "2026-12-13T00:00:00+00:00",
+        "next_date": "2026-11-12",
+        "completed_at": None,
+    }
+    assert "W4" not in revision["state"]["id_hashes"]
+    no_capacity = SweepOpenAlex()
+    assert delta.run_sweep(max_credits=9, openalex=no_capacity, r2=r2)["status"] == (
+        "sweep_no_capacity"
+    )
+    assert no_capacity.calls == []
+
+
+def test_sweep_saves_finished_ranges_before_a_failed_request(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1902-01-10")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+
+    class FailsSecond(SweepOpenAlex):
+        def get_json(self, url, key):
+            if self.calls:
+                raise RuntimeError("HTTP 503")
+            return super().get_json(url, key)
+
+    result = delta.run_sweep(
+        max_credits=100,
+        openalex=FailsSecond([_work("W4", "new W4")]),
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    assert (result["status"], result["stopped"]) == ("sweep_progress", "HTTP 503")
+    assert result["changes"]["added"] == ["W4"]
+    revision = store.revision_index(r2, qhash)
+    assert revision["state"]["sweep"]["next_date"] == "1901-01-10"
+
+
+def test_sweep_does_not_buy_the_empty_page_after_the_last_work(tmp_path, monkeypatch):
+    config = load_query_config(delta.DEFAULT_CONFIG)
+    qhash = query_hash(config)
+    r2 = _seed_store(tmp_path, config, qhash)
+    _set_sweep_date(r2, qhash, "1900-01-03")
+    monkeypatch.setenv("OPENALEX_API_KEY", "fake-primary")
+
+    class AlwaysCursor(SweepOpenAlex):
+        def get_json(self, url, key):
+            body = super().get_json(url, key)
+            body["meta"]["next_cursor"] = "more"
+            return body
+
+    client = AlwaysCursor([_work("W4", "new W4")])
+    result = delta.run_sweep(
+        max_credits=100,
+        openalex=client,
+        r2=r2,
+        now=delta.datetime(2026, 12, 14, tzinfo=delta.UTC),
+        usage_log=tmp_path / "sweep-usage.jsonl",
+    )
+    assert result["status"] == "sweep_complete"
+    assert len(client.calls) == 1

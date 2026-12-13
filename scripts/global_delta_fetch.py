@@ -269,13 +269,19 @@ def _reconcile_ledger(
             "status": reservation["status"],
             "started_at": str(reservation["started_at"]),
         }
+        if "label" in reservation:
+            row["label"] = reservation["label"]
         if row["status"] == "open" and row["run_id"] != current_run_id:
             actual = _cost_log_spent(row["run_id"], usage_log)
             row["spent"] = float(actual if actual is not None else Decimal(str(row["reserved"])))
             row["status"] = "closed"
         normalized.append(row)
     spent = sum(
-        (Decimal(str(row["spent"])) for row in normalized if row["status"] == "closed"),
+        (
+            Decimal(str(row["spent"]))
+            for row in normalized
+            if row["status"] == "closed" and row.get("label", "weekly") == "weekly"
+        ),
         Decimal(0),
     )
     return normalized, spent
@@ -562,6 +568,225 @@ def _batch_id(pages: list[dict[str, Any]], at: datetime) -> str:
             digest.update(json.dumps(work, sort_keys=True, separators=(",", ":")).encode("utf-8"))
             digest.update(b"\n")
     return f"b{at.strftime('%Y%m%dT%H%MZ')}-{digest.hexdigest()[:8]}"
+
+
+def run_sweep(
+    *,
+    max_credits: int,
+    openalex: Any,
+    r2: Any,
+    config_path: Path = DEFAULT_CONFIG,
+    usage_log: Path = DEFAULT_USAGE_LOG,
+    now: datetime | None = None,
+) -> dict[str, Any]:
+    """Walk older publication dates without changing the weekly cutoff or removing IDs."""
+    if max_credits <= 0:
+        raise DeltaError("--max-credits must be positive")
+    clock = now or datetime.now(UTC)
+    config = load_query_config(config_path)
+    qhash = query_hash(config)
+    active_query = _get_text(r2, "shadow/ACTIVE_QUERY")
+    if active_query is None:
+        return {"status": "sweep_not_ready", "reason": "missing_prior_revision"}
+    if active_query != qhash:
+        return {"status": "sweep_not_ready", "reason": "query_hash_changed"}
+    prior, parent = _current_state(r2, qhash)
+    if prior is None or not prior.get("completed_cutoff"):
+        return {"status": "sweep_not_ready", "reason": "missing_prior_revision"}
+    old_state = prior.get("state", {})
+    sweep = dict(old_state.get("sweep") or {})
+    completed_at = sweep.get("completed_at")
+    if completed_at and clock < datetime.fromisoformat(completed_at) + timedelta(days=90):
+        return {"status": "sweep_complete", "revision_id": parent}
+    starting_cycle = bool(completed_at or not sweep.get("next_date"))
+    if starting_cycle:
+        sweep = {
+            "cycle_started_at": clock.isoformat(),
+            "next_date": (
+                date.fromisoformat(prior["completed_cutoff"]) - timedelta(days=30)
+            ).isoformat(),
+            "completed_at": None,
+        }
+    primary = os.environ.get("OPENALEX_API_KEY") or os.environ.get("OPEN_ALEX_API_KEY")
+    if not primary:
+        raise DeltaError("OPENALEX_API_KEY is not configured")
+    alt = os.environ.get("OPENALEX_API_KEY_ALT")
+    prefix = _private_prefix(qhash)
+    week = clock.date().isocalendar()
+    ledger_key = f"{prefix}/credits/{week.year}-W{week.week:02d}.json"
+    ledger = json.loads(r2.get(ledger_key) or b'{"schema":"global-credit-ledger.v1"}')
+    run_id = getattr(openalex, "run_id", None) or (
+        "global-sweep-" + clock.strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:8]
+    )
+    reservations, _ = _reconcile_ledger(ledger, run_id, usage_log)
+    rate, active_key = _rate_calls(openalex, primary, alt)
+    daily_budget = _daily_budget("config/budget.yml")
+    available = _credit_allowance(rate, DAILY_HARD_CAP, daily_budget.cost_per_credit_usd)
+    grant = min(Decimal(max_credits), available)
+    if grant < UNKNOWN_RESERVE:
+        return {"status": "sweep_no_capacity", "credits": 0}
+    if isinstance(openalex, OpenAlexClient):
+        openalex.weekly_remaining = DAILY_HARD_CAP
+        openalex.grant = grant
+    reservations.append(
+        {
+            "run_id": run_id,
+            "reserved": float(grant),
+            "spent": 0,
+            "status": "open",
+            "started_at": clock.isoformat(),
+            "label": "sweep",
+        }
+    )
+    ledger = {
+        "schema": "global-credit-ledger.v1",
+        "week": f"{week.year}-W{week.week:02d}",
+        "reservations": reservations,
+    }
+    put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
+
+    old_hashes = old_state.get("id_hashes", {})
+    hashes = dict(old_hashes)
+    dates = dict(old_state.get("updated_dates", {}))
+    changed: dict[str, dict[str, Any]] = {}
+    changed_urls: dict[str, str] = {}
+    spent = Decimal(0)
+    progress = False
+    stopped: str | None = None
+    floor = date(1900, 1, 1)
+    next_date = date.fromisoformat(sweep["next_date"])
+    while next_date >= floor and spent + UNKNOWN_RESERVE <= grant:
+        range_days = 30 if next_date.year >= 1996 else 365
+        lo = max(floor, next_date - timedelta(days=range_days - 1))
+        hi = next_date
+        range_pages: list[dict[str, Any]] = []
+        range_spent = Decimal(0)
+        range_error: Exception | None = None
+        cursor: str | None = "*"
+        while cursor and spent + range_spent + UNKNOWN_RESERVE <= grant:
+            url = build_global_url(
+                config, start_date=lo.isoformat(), end_date=hi.isoformat(), cursor=cursor
+            )
+            try:
+                body = openalex.get_json(url, active_key)
+                range_spent += UNKNOWN_RESERVE
+                rows = body.get("results") if isinstance(body, dict) else None
+                if not isinstance(rows, list):
+                    raise DeltaError("OpenAlex returned a partial sweep page without results")
+                meta = body.get("meta") if isinstance(body.get("meta"), dict) else {}
+                works = [row for row in rows if isinstance(row, dict) and _work_id(row)]
+                range_pages.append({"requested_url": url, "works": works})
+                collected = sum(len(page["works"]) for page in range_pages)
+                count = meta.get("count")
+                known = isinstance(count, int) and not isinstance(count, bool)
+                # The last full page still carries a cursor; the empty page behind it costs credits.
+                cursor = None if known and collected == count else meta.get("next_cursor")
+                if not cursor and known and collected != count:
+                    raise DeltaError("OpenAlex sweep range was incomplete")
+            except (DeltaError, RuntimeError, OSError) as error:
+                range_error = error
+                break
+        spent += range_spent
+        if range_error is not None and not progress:
+            raise range_error
+        if cursor or range_error is not None:
+            # The range is replayed next run; its paid partial pages are never committed.
+            stopped = str(range_error) if range_error is not None else None
+            break
+        for page in range_pages:
+            for work in page["works"]:
+                work_id = _work_id(work)
+                new_hash = content_hash(work)
+                if hashes.get(work_id) != new_hash:
+                    changed[work_id] = work
+                    changed_urls[work_id] = page["requested_url"]
+                hashes[work_id] = new_hash
+                dates[work_id] = work.get("updated_date")
+        progress = True
+        next_date = lo - timedelta(days=1)
+        sweep["next_date"] = next_date.isoformat()
+    if next_date < floor:
+        sweep["completed_at"] = clock.isoformat()
+
+    actual = _cost_log_spent(run_id, usage_log)
+    if isinstance(openalex, OpenAlexClient) and openalex.spent_credits > 0:
+        actual = openalex.spent_credits
+    reported_spent = actual if actual is not None else spent
+    own_row = reservations[-1]
+    own_row["spent"] = float(reported_spent)
+    own_row["status"] = "closed"
+    put_mutable(r2, ledger_key, (json.dumps(ledger, sort_keys=True) + "\n").encode())
+    if not progress and not starting_cycle:
+        return {"status": "sweep_capped", "revision_id": parent, "credits": int(reported_spent)}
+
+    batches = []
+    if changed:
+        # Restore overlays rows by ID, so a compact page per source URL is sufficient.
+        by_url: dict[str, list[dict[str, Any]]] = {}
+        for work_id in sorted(changed):
+            by_url.setdefault(changed_urls[work_id], []).append(changed[work_id])
+        pages = [
+            {"requested_url": url, "works": rows[offset : offset + 100], "meta": {}}
+            for url, rows in sorted(by_url.items())
+            for offset in range(0, len(rows), 100)
+        ]
+        batch_id = _batch_id(pages, clock)
+        batch_key = f"{prefix}/batches/{batch_id}.tar.gz"
+        batch_clock = clock.replace(second=0, microsecond=0)
+        batch = upload_batch(
+            r2,
+            batch_key,
+            _page_tar(batch_id, pages, str(config["version"]), qhash, batch_clock.isoformat()),
+        )
+        batch.update({"pages": len(pages), "works": len(changed)})
+        batches.append(batch)
+    added = sorted(set(changed) - set(old_hashes))
+    updated = sorted(set(changed) & set(old_hashes))
+    state = {**old_state, "sweep": sweep, "id_hashes": hashes, "updated_dates": dates}
+    state["updated_date_changes"] = sorted(
+        work_id
+        for work_id in dates.keys() & old_state.get("updated_dates", {}).keys()
+        if dates[work_id] != old_state["updated_dates"][work_id]
+    )
+    index = {
+        "schema": "global-revision.v1",
+        "revision_id": "",
+        "parent_revision": parent,
+        "seed_prefix": prior["seed_prefix"],
+        "query_hash": qhash,
+        "sealed_through": prior["sealed_through"],
+        "completed_cutoff": prior["completed_cutoff"],
+        "batches": batches,
+        "credits": {"spent": int(reported_spent), "reserved": int(grant)},
+        "state": state,
+    }
+    revision = _revision_id("r", index, clock)
+    index["revision_id"] = revision
+    changes = {
+        "schema": "global-changes.v1",
+        "revision_id": revision,
+        "parent_revision": parent,
+        "full_rebuild_required": False,
+        "reason": None,
+        "added": added,
+        "updated": updated,
+        "removed": [],
+        "counts": {"added": len(added), "updated": len(updated), "removed": 0},
+    }
+    set_revision_pointers(r2, qhash, index, changes, prior_revision=parent)
+    return {
+        "status": (
+            "sweep_complete"
+            if sweep["completed_at"]
+            else "sweep_progress"
+            if progress
+            else "sweep_capped"
+        ),
+        "stopped": stopped,
+        "revision_id": revision,
+        "changes": changes,
+        "credits": int(reported_spent),
+    }
 
 
 def run_delta(
@@ -979,7 +1204,7 @@ def run_delta(
         batches.append(batch)
     state = {
         "cursors": {},
-        "sweep": {},
+        "sweep": old_state.get("sweep", {}),
         "id_hashes": current_hashes,
         "updated_dates": current_dates,
         "updated_date_changes": updated_date_changes,
@@ -1021,6 +1246,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--max-credits", type=int, required=True)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--sweep", action="store_true")
     return parser
 
 
@@ -1038,12 +1264,19 @@ def main(argv: list[str] | None = None) -> int:
         )
         openalex = OpenAlexClient(run_id)
         try:
-            result = run_delta(
-                max_credits=args.max_credits,
-                dry_run=args.dry_run,
-                openalex=openalex,
-                r2=_client(ROOT / ".env"),
-            )
+            if args.sweep:
+                result = run_sweep(
+                    max_credits=args.max_credits,
+                    openalex=openalex,
+                    r2=_client(ROOT / ".env"),
+                )
+            else:
+                result = run_delta(
+                    max_credits=args.max_credits,
+                    dry_run=args.dry_run,
+                    openalex=openalex,
+                    r2=_client(ROOT / ".env"),
+                )
         finally:
             openalex.close()
         print(json.dumps(result, indent=2, sort_keys=True))

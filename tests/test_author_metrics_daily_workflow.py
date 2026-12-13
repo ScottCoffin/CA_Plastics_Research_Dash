@@ -17,7 +17,10 @@ def test_daily_author_upkeep_workflow():
     assert "--basic-first --smallest-region-first" in steps["Fetch author metrics"]["run"]
     assert "GLOBAL_R2_SECRET_ACCESS_KEY" not in steps["Fetch author metrics"].get("env", {})
     assert "OPENALEX_API_KEY" not in steps["Upload caches"].get("env", {})
-    assert steps["Alert on failure"]["if"] == "failure()"
+    assert steps["Alert on failure"]["if"] == "failure() || steps.sweep.outcome == 'failure'"
+    assert steps["Close recovered alert"]["if"] == ("success() && steps.sweep.outcome != 'failure'")
+    assert steps["Fail job after sweep alert"]["if"] == "steps.sweep.outcome == 'failure'"
+    assert steps["Fail job after sweep alert"]["run"] == "exit 1"
     # New papers come before the restore, so that the same run completes the authors they bring.
     names = list(steps)
     papers = steps["Fetch weekly paper changes"]
@@ -25,3 +28,12 @@ def test_daily_author_upkeep_workflow():
         "Restore private inputs and caches"
     )
     assert '"$(date -u +%u)" != 2' in papers["run"] and "--requested 2000" in papers["run"]
+    sweep = steps["Sweep older paper dates"]
+    assert names.index("Fetch weekly paper changes") < names.index("Sweep older paper dates")
+    assert names.index("Sweep older paper dates") < names.index("Restore private inputs and caches")
+    assert sweep["continue-on-error"] is True
+    assert sweep["env"]["SWEEP"] == "${{ inputs.sweep }}"
+    assert "--requested 2500" in sweep["run"]
+    assert "--sweep --max-credits" in sweep["run"]
+    assert '"$day" == 2 || "$day" == 3' in sweep["run"]
+    assert workflow[True]["workflow_dispatch"]["inputs"]["sweep"]["default"] is False
