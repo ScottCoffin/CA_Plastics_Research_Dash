@@ -578,5 +578,5 @@ def test_workflow_is_manual_only_and_sends_only_with_the_secret():
     assert send["if"] == "steps.secret.outputs.ready == 'true'"
     assert "--send" in send["run"]
     assert data["permissions"] == {"contents": "read"}
-    setup = next(step for step in steps if step.get("name") == "Set up Python")
+    setup = next(step for step in steps if step.get("name") == "Set up Atlas")
     assert setup["with"]["python-version"] == "3.11"

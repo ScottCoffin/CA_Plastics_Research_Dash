@@ -37,8 +37,8 @@ CONTRACTS = (
         ("countries", 1),
     ),
     Contract(
-        "California open calls",
-        "california/open_calls.json",
+        "region open calls",
+        "*/open_calls.json",
         "schema_version",
         "open-calls-v1",
         {"generated_at": str, "source_url": str, "licence": str, "calls": list},

@@ -16,12 +16,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_workflows_are_valid_and_actions_are_first_party_or_sha_pinned():
     workflows = list((ROOT / ".github/workflows").glob("*.yml"))
-    for path in workflows:
-        workflow = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
-        for job in workflow.get("jobs", {}).values():
+    local_actions = list((ROOT / ".github/actions").glob("*/action.yml"))
+    for path in [*workflows, *local_actions]:
+        data = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        for job in [*data.get("jobs", {}).values(), data.get("runs", {})]:
             for step in job.get("steps", []):
                 uses = step.get("uses", "")
-                if uses:
+                if uses.startswith("./"):  # this repository's own action, checked in this loop
+                    assert ROOT / uses / "action.yml" in local_actions, uses
+                elif uses:
                     source, _, ref = uses.partition("@")
                     if not source.startswith("actions/"):
                         assert re.fullmatch(r"[0-9a-fA-F]{40}", ref), (
