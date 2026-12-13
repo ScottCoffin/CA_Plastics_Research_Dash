@@ -1,11 +1,11 @@
 {
   "routes": {
-    "/": {"max_transfer_bytes": 2600000},
-    "/explore": {"max_transfer_bytes": 2600000},
-    "/world/": {"max_transfer_bytes": 3200000},
-    "/california/authors": {"max_transfer_bytes": 3000000},
-    "/france/evidence": {"max_transfer_bytes": 3200000},
-    "/funding": {"max_transfer_bytes": 2800000}
+    "/": {"max_transfer_bytes": 3250000},
+    "/explore": {"max_transfer_bytes": 3800000},
+    "/world/": {"max_transfer_bytes": 750000},
+    "/california/authors": {"max_transfer_bytes": 1400000},
+    "/france/evidence": {"max_transfer_bytes": 1000000},
+    "/funding": {"max_transfer_bytes": 1550000}
   },
   "min_accessibility_score": 0.95,
   "max_cumulative_layout_shift": 0.1

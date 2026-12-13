@@ -136,3 +136,6 @@
   #funding-root .grants-more-grid { grid-template-columns: minmax(0, 1fr); }
   #funding-root .atlas-result-line > .atlas-btn { margin-left: 0; }
 }
+
+/* A country page is empty until its script runs; hold the first screen so the footer does not jump. */
+#funding-page:empty { min-height: 100vh; }

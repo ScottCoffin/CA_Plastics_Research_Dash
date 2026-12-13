@@ -140,3 +140,6 @@ body:has(.upd) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); 
   .upd .upd-chip-item button { min-width: 44px; }
   .upd .upd-mail-head, .upd .upd-mail-body, .upd .upd-mail-foot { padding-inline: 14px; }
 }
+
+/* Until the form is ready it fills the screen, so the page below does not jump. */
+#updates-app:has(> .upd-loading) { min-height: 100vh; }

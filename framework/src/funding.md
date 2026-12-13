@@ -56,12 +56,12 @@ head: |
 </section>
 <section class="upd-wrap" aria-labelledby="federal-calls-heading">
   <h2 id="federal-calls-heading">Open federal funding calls</h2>
-  <div id="federal-calls" aria-live="polite"><p class="upd-status" role="status">Loading federal funding calls.</p></div>
+  <div id="federal-calls" aria-live="polite"><p class="upd-status upd-loading" role="status">Loading federal funding calls.</p></div>
 </section>
 <section class="upd-wrap" aria-labelledby="federal-awards-heading">
   <h2 id="federal-awards-heading">Federal awards on plastics</h2>
   <p class="upd-lede">Federal awards and contracts identified as plastics-related. The feed was generated <span id="federal-awards-date">when the data loads</span>.</p>
-  <div id="federal-awards"><p class="upd-status" role="status">Loading federal awards.</p></div>
+  <div id="federal-awards"><p class="upd-status upd-loading" role="status">Loading federal awards.</p></div>
 </section>
 </main>
 <footer class="foot" id="updates">

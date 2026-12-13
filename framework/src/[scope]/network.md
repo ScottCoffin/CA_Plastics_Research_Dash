@@ -15,7 +15,7 @@ title: ATLAS-SCOPE-NAME-TOKEN collaboration network
 <div class="net-view-switch" role="group" aria-label="Choose network view"><span>Show:</span> <button type="button" class="seg" data-network-view="authors" aria-pressed="true">Authors</button> <button type="button" class="seg" data-network-view="countries" aria-pressed="false">Countries</button></div>
 <div id="authors-network-view">
 <p class="net-view-lede">Each dot represents an author with at least one work in ATLAS-SCOPE-NAME-TOKEN in the Plastiverse index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
-<div class="rg-note-slot" data-region-note="network"></div>
+<div class="rg-note-slot" data-region-note="network"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 <p class="atlas-callout atlas-callout--info"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> <span><strong>Volume note.</strong> The network shows up to 400 ATLAS-SCOPE-NAME-TOKEN authors with the most works. Counts show volume, not quality: a well-connected author is not necessarily a better researcher. Works are unscreened index hits, not yet checked for plastic relevance.</span></p>
 
 <link rel="stylesheet" href="../components/network.css">

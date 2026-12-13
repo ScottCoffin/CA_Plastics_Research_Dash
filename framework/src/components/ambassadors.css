@@ -259,7 +259,7 @@ body:has(.am) #observablehq-footer { display: none; }
 /* Ambassador workspace (AMB-1 front end slice 2b; ambassador_workspace.js). Tokens only; targets 44px. */
 /* Page mode (owner 2026-11-26): data-mode on .am. Checking and dashboard hide the recruiting sections. */
 .am .only-checking { display: none; }
-.am[data-mode="checking"] .only-checking { display: block; max-width: none; padding-top: 40px; }
+.am[data-mode="checking"] .only-checking { display: block; max-width: none; padding-top: 40px; min-height: 100vh; }
 .am[data-mode="checking"] .recruit, .am[data-mode="dashboard"] .recruit { display: none; }
 .am .ws-skel { display: grid; gap: 12px; max-width: none; }
 .am .ws-skel span { display: block; height: 56px; background: var(--pv-wash); }

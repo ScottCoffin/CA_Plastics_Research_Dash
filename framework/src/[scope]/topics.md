@@ -9,7 +9,7 @@ title: Topics
 <h1>Topic evolution in ATLAS-SCOPE-NAME-TOKEN</h1>
 <p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened ATLAS-SCOPE-NAME-TOKEN works. These are OpenAlex query hits, not a screened or ranked set of research from ATLAS-SCOPE-NAME-TOKEN.</p>
 </header>
-<div class="rg-note-slot" data-region-note="topics"></div>
+<div class="rg-note-slot" data-region-note="topics"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 
 <link rel="stylesheet" href="../components/topics_page.css">
 

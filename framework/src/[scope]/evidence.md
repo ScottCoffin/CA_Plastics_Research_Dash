@@ -16,7 +16,7 @@ title: Evidence map
   <h1 id="evidence-map">Evidence map</h1>
   <p class="atlas-page-head__lead">Explore ATLAS-SCOPE-NAME-TOKEN-linked works with filters and a heatmap. Selections show matching publications below. Works found by the Plastiverse Live search; not yet reviewed for relevance.</p>
 </header>
-<div class="rg-note-slot" data-region-note="evidence"></div>
+<div class="rg-note-slot" data-region-note="evidence"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 
 <details class="atlas-disclosure ev-how-to">
   <summary>How to use this page</summary>

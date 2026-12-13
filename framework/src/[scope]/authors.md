@@ -17,7 +17,7 @@ title: Authors
 <a class="atlas-pill" href="../glossary#plastic-related">Author terms in the glossary</a>
 </div>
 </header>
-<div class="rg-note-slot" data-region-note="authors"></div>
+<div class="rg-note-slot" data-region-note="authors"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 
 <section id="panel-experts" aria-label="Authors">
 <section class="atlas-filters" aria-labelledby="expert-filters-heading">

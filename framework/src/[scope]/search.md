@@ -11,7 +11,7 @@ head: '<meta name="robots" content="noindex, nofollow">'
   <h1>Search regional research</h1>
   <p class="atlas-page-head__lead">Search ATLAS-SCOPE-NAME-TOKEN authors, institutions, and topic tags in the regional research export.</p>
 </header>
-<div class="rg-note-slot" data-region-note="search"></div>
+<div class="rg-note-slot" data-region-note="search"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 
 <form class="site-search-page__form" action="./search" method="get" role="search" aria-label="Search ATLAS-SCOPE-NAME-TOKEN research" data-atlas-search-page>
   <label for="site-search-page-input">Search for a name, place, topic or term</label>

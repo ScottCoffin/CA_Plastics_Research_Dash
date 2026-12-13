@@ -58,7 +58,7 @@ head: |
   <h1 id="upd-title">Stay informed with custom research alerts</h1>
   <p class="upd-lede">Choose the topics, places, people and journals you care about. Get a weekly email, a feed for your reader, or phone alerts when new research matches.</p>
 </section>
-<div id="updates-app" class="upd-app" aria-live="off"><p class="upd-status" role="status">Loading the form.</p></div>
+<div id="updates-app" class="upd-app" aria-live="off"><p class="upd-status upd-loading" role="status">Loading the form.</p></div>
 <section id="updates-channels"></section>
 <section class="upd-sample"><div class="upd-sample-inner">
   <details>

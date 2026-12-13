@@ -13,7 +13,7 @@ pager: false
 
 <div data-scope-shell="index"></div>
 <div class="rg" id="rg-main">
-<div class="rg-note-slot" data-region-note="index"></div>
+<div class="rg-note-slot" data-region-note="index"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 <div data-updates-entry="region" hidden></div>
 <div class="rg-root" id="rg-root"></div>
 </div>

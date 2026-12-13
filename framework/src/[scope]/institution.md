@@ -9,7 +9,7 @@ head: '<meta name="robots" content="noindex">'
 <link rel="stylesheet" href="../components/ev_table.css">
 <link rel="stylesheet" href="../components/institution.css">
 
-<div class="rg-note-slot" data-region-note="institutions"></div>
+<div class="rg-note-slot" data-region-note="institutions"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 <div data-updates-entry="institution" hidden></div>
 <div id="institution-root" class="institution-page">
 <p class="result-count" role="status" aria-live="polite">Loading institution…</p>

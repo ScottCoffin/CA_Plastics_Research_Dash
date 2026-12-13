@@ -529,7 +529,7 @@ function signupMarkup() {
 
 export async function mountSignup(root) {
   if (!root) return null;
-  root.innerHTML = '<p class="upd-status" role="status">Loading the place list.</p>';
+  root.innerHTML = '<p class="upd-status upd-loading" role="status">Loading the place list.</p>';
   let catalog;
   try {
     catalog = await loadPlaceCatalog();

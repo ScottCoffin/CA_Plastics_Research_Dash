@@ -14,7 +14,7 @@ title: ATLAS-SCOPE-NAME-TOKEN institutions
 <p class="atlas-page-head__lead">ATLAS-SCOPE-NAME-TOKEN institutions on works found by the Plastiverse Live search: work counts, topic mix and recent activity.</p>
 <div class="atlas-page-head__meta"><span class="atlas-pill atlas-pill--brand">Works found by the Plastiverse Live search</span><a class="atlas-pill" href="../glossary#fractional-works">Fractional works in the glossary</a><a class="atlas-pill" href="../glossary#plastic-related">Plastic-related works</a></div>
 </header>
-<div class="rg-note-slot" data-region-note="institutions"></div>
+<div class="rg-note-slot" data-region-note="institutions"><p class="rg-note-wait" aria-hidden="true"><small>Data files for this region are served from data.plastiverse.live.</small></p></div>
 <div class="atlas-callout atlas-callout--caution">
 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
 <p class="panel-intro">Work counts describe the works found by the Plastiverse Live search for ATLAS-SCOPE-NAME-TOKEN. They are not a quality ranking and have not yet been reviewed for relevance to plastics.</p>
