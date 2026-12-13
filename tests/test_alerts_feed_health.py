@@ -114,3 +114,20 @@ def test_monday_recovery_retries_a_failed_scheduled_run_and_respects_ready_feed(
     assert result["ready_run"] == ready
     assert result["dispatch"] is False
     assert result["issue"] is False
+
+
+def test_already_published_receipt_is_healthy_for_only_its_week(tmp_path) -> None:
+    receipt_run = {**run(0, uploaded=None), "createdAt": "2026-12-07T13:17:00Z"}
+    receipt = tmp_path / str(receipt_run["databaseId"])
+    receipt.mkdir()
+    (receipt / "alerts-feed-status.json").write_text(
+        '{"schema":"alerts-feed-status.v1","uploaded":true,'
+        '"week_start":"2026-11-30","works":421,"reason":"already_published"}',
+        encoding="utf-8",
+    )
+    monday = datetime(2026, 12, 7, 14, tzinfo=UTC)
+    assert decide([receipt_run], now=monday, artifact_root=tmp_path)["reason"] == "healthy"
+    next_monday = datetime(2026, 12, 14, 14, tzinfo=UTC)
+    next_week = decide([receipt_run], now=next_monday, artifact_root=tmp_path)
+    assert next_week["ready_run"] is None
+    assert next_week["dispatch"] is True

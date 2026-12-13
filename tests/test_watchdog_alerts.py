@@ -53,3 +53,35 @@ def test_weekly_feed_always_uploads_status_artifact() -> None:
     assert artifact["uses"].startswith("actions/upload-artifact@v")
     assert artifact["with"]["retention-days"] == 35
     assert "no_openalex_secret" in workflow_text
+    assert workflow["permissions"]["actions"] == "read"
+    assert workflow[True]["schedule"] == [
+        {"cron": "17 17 * * 0"},
+        {"cron": "17 21 * * 0"},
+        {"cron": "17 1 * * 1"},
+        {"cron": "17 5 * * 1"},
+        {"cron": "17 9 * * 1"},
+        {"cron": "17 13 * * 1"},
+    ]
+    prior = next(
+        step for step in steps if step.get("name") == "Check for an earlier published week"
+    )
+    assert "scripts/alerts_feed_skip.py" in prior["run"]
+    assert "run download" in prior["run"]
+    assert (
+        "steps.prior.outputs.skip != 'true'"
+        in next(step for step in steps if step.get("name") == "Build the alert week")["if"]
+    )
+
+
+def test_watchdog_recovers_author_metrics_and_keeps_release_window() -> None:
+    workflow = yaml.safe_load(WATCHDOG_PATH.read_text(encoding="utf-8"))
+    jobs = workflow["jobs"]
+    author = jobs["author-metrics"]
+    run = "\n".join(step.get("run", "") for step in author["steps"])
+    assert 'workflow="author_metrics_daily.yml"' in run
+    assert "age_hours" in run and "30" in run
+    assert '"in_progress" || "$status" == "queued"' in run
+    assert 'workflow run "$workflow" --ref "$DEFAULT_BRANCH"' in run
+    release = "\n".join(step.get("run", "") for step in jobs["weekly-country-release"]["steps"])
+    assert "8 * 86400" in release
+    assert "global_release_weekly.yml" not in run

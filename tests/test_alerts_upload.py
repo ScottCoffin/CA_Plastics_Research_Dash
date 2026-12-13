@@ -197,7 +197,7 @@ def test_a_week_that_is_already_published_is_not_a_failure(tmp_path, monkeypatch
     frozen = '{"ok":false,"error":"week_frozen"}'
     monkeypatch.setattr(script, "http_post", lambda *_: (409, frozen))
     assert script.main(args) == 0
-    assert _read_status(status)["reason"] == "already_ready"
+    assert _read_status(status)["reason"] == "already_published"
     assert _read_status(status)["uploaded"] is True
     monkeypatch.setattr(script, "http_post", lambda *_: (409, '{"error":"chunk_conflict"}'))
     assert script.main(args) == 1
@@ -361,6 +361,26 @@ def test_status_out_records_successful_upload(tmp_path, monkeypatch):
         "week_start": "2026-11-23",
         "works": 4,
         "reason": "uploaded",
+    }
+
+
+def test_frozen_week_is_successful_and_records_already_published(tmp_path, monkeypatch):
+    week = tmp_path / "week.json"
+    status = tmp_path / "status.json"
+    week.write_text(json.dumps(_payload(works=4)), encoding="utf-8")
+    monkeypatch.setenv("ALERTS_UPLOAD_SECRET", SECRET)
+
+    def frozen(*_args, **_kwargs):
+        raise upload.WeekReadyError("publish: HTTP 409, already published")
+
+    monkeypatch.setattr(script.upload, "upload", frozen)
+    assert script.main(["--file", str(week), "--status-out", str(status)]) == 0
+    assert _read_status(status) == {
+        "schema": "alerts-feed-status.v1",
+        "uploaded": True,
+        "week_start": "2026-11-23",
+        "works": 4,
+        "reason": "already_published",
     }
 
 

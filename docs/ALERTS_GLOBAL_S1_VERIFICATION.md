@@ -6,7 +6,8 @@ ADR-ALERTS-GLOBAL-DESIGN-2026-11-30).
 ## Slice 1: weekly feed
 
 - Code: `src/atlas/alerts/feed.py`, `scripts/fetch_alert_week.py`, workflow `.github/workflows/alerts_weekly.yml`
-  (Monday 13:17 UTC; skipped when `OPENALEX_API_KEY` is absent; uploads `alerts_week.json` as an Actions artifact
+  (Sunday 17:17 and 21:17 UTC, then Monday 01:17, 05:17, 09:17 and 13:17 UTC; each run targets the previous
+  Monday..Sunday week at its actual UTC start; skipped when `OPENALEX_API_KEY` is absent; uploads `alerts_week.json` as an Actions artifact
   until slice 3 adds the D1 upload).
 - Output `alerts-week-v1`: week bounds, query and taxonomy versions, status (`complete`, `empty`, `exhausted`,
   `partial`), count, checksum, slim works (no raw affiliation strings) and a frozen journal snapshot

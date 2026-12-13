@@ -12,6 +12,8 @@ def test_daily_author_upkeep_workflow():
     job = workflow["jobs"]["upkeep"]
     assert job["timeout-minutes"] == 150
     steps = {step["name"]: step for step in job["steps"]}
+    assert "date -u -d '4 hours 40 minutes ago' +%u" in steps["Determine schedule day"]["run"]
+    assert steps["Determine schedule day"]["env"]["EVENT_NAME"] == "${{ github.event_name }}"
     assert "--or-seed" in steps["Restore private inputs and caches"]["run"]
     assert "--authors-from partition" in steps["Fetch author metrics"]["run"]
     assert "--basic-first --smallest-region-first" in steps["Fetch author metrics"]["run"]
@@ -27,7 +29,7 @@ def test_daily_author_upkeep_workflow():
     assert names.index("Fetch weekly paper changes") < names.index(
         "Restore private inputs and caches"
     )
-    assert '"$(date -u +%u)" != 2' in papers["run"] and "--requested 2000" in papers["run"]
+    assert '"$SCHEDULE_DAY" != 2' in papers["run"] and "--requested 2000" in papers["run"]
     sweep = steps["Sweep older paper dates"]
     assert names.index("Fetch weekly paper changes") < names.index("Sweep older paper dates")
     assert names.index("Sweep older paper dates") < names.index("Restore private inputs and caches")
@@ -36,4 +38,5 @@ def test_daily_author_upkeep_workflow():
     assert "--requested 2500" in sweep["run"]
     assert "--sweep --max-credits" in sweep["run"]
     assert '"$day" == 2 || "$day" == 3' in sweep["run"]
+    assert 'day="$SCHEDULE_DAY"' in sweep["run"]
     assert workflow[True]["workflow_dispatch"]["inputs"]["sweep"]["default"] is False

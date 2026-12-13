@@ -46,6 +46,16 @@ jobs:
             requirements/lock.txt
       - name: Install dependencies
         run: python -m pip install -c requirements/lock.txt -e .
+      - name: Determine schedule day
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT_NAME" == schedule ]]; then
+            day="$(date -u -d '4 hours 40 minutes ago' +%u)"
+          else
+            day="$(date -u +%u)"
+          fi
+          echo "SCHEDULE_DAY=$day" >> "$GITHUB_ENV"
       # Tuesday: the papers of the week, so that the authors they bring are complete for the
       # Wednesday release.
       - name: Fetch weekly paper changes
@@ -58,7 +68,7 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           set -euo pipefail
-          if [[ "$FETCH_PAPERS" != true && "$(date -u +%u)" != 2 ]]; then
+          if [[ "$FETCH_PAPERS" != true && "$SCHEDULE_DAY" != 2 ]]; then
             echo 'Not Tuesday; no paper fetch.'
             exit 0
           fi
@@ -81,7 +91,7 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           set -euo pipefail
-          day="$(date -u +%u)"
+          day="$SCHEDULE_DAY"
           if [[ "$SWEEP" != true && ( "$day" == 2 || "$day" == 3 ) ]]; then
             echo 'Tuesday or Wednesday; no paper sweep.'
             exit 0

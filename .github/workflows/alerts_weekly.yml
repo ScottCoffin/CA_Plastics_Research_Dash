@@ -3,10 +3,18 @@ name: Weekly alert feed
 on:
   # Without the OPENALEX_API_KEY secret the scheduled run is a no-op that succeeds.
   schedule:
-    - cron: "17 13 * * 1"   # Monday 13:17 UTC (outside the regular ingest window)
+    # GitHub starts these runs 8 to 16 hours late, and the phone messages go out only on Monday, so ask
+    # early and often. A run whose week is already published stops before any OpenAlex call.
+    - cron: "17 17 * * 0"
+    - cron: "17 21 * * 0"
+    - cron: "17 1 * * 1"
+    - cron: "17 5 * * 1"
+    - cron: "17 9 * * 1"
+    - cron: "17 13 * * 1"
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
 
 concurrency:
@@ -40,25 +48,42 @@ jobs:
         run: |
           printf '%s\n' '{"schema":"alerts-feed-status.v1","uploaded":false,"week_start":null,"works":null,"reason":"no_openalex_secret"}' > alerts-feed-status.json
 
-      - name: Set up Python
+      - name: Check for an earlier published week
+        id: prior
         if: steps.secret.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          runs="$(gh -R "$GH_REPO" run list --workflow alerts_weekly.yml --branch "${GITHUB_REF_NAME}" --limit 20 --json databaseId,createdAt,conclusion,status || echo '[]')"
+          artifact_root="$(mktemp -d)"
+          while IFS= read -r run_id; do
+            [[ -n "$run_id" ]] || continue
+            mkdir -p "$artifact_root/$run_id"
+            gh -R "$GH_REPO" run download "$run_id" -n alerts-feed-status -D "$artifact_root/$run_id" >/dev/null 2>&1 || true
+          done < <(jq -r '.[] | select(.conclusion == "success") | .databaseId' <<<"$runs")
+          python3 scripts/alerts_feed_skip.py --artifact-root "$artifact_root" --status-out alerts-feed-status.json <<<"$runs" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        if: steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
       - name: Install the package
-        if: steps.secret.outputs.ready == 'true'
+        if: steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         run: python -m pip install -c requirements/lock.txt -e .
 
       # Writes the previous Monday..Sunday week (publication date, UTC) with at most 10 page attempts.
       - name: Build the alert week
-        if: steps.secret.outputs.ready == 'true'
+        if: steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/fetch_alert_week.py --max-pages 10 --out alerts_week.json
 
       - name: Upload the alert week
-        if: steps.secret.outputs.ready == 'true'
+        if: steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: alerts-week
@@ -68,14 +93,14 @@ jobs:
 
       # Posts the week to the Worker. Without ALERTS_UPLOAD_SECRET the script prints a notice and succeeds.
       - name: Upload the alert week to the Worker
-        if: steps.secret.outputs.ready == 'true'
+        if: steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         env:
           ALERTS_UPLOAD_SECRET: ${{ secrets.ALERTS_UPLOAD_SECRET }}
           ALERTS_API_BASE: https://api.plastiverse.live
         run: python scripts/upload_alert_week.py --file alerts_week.json --status-out alerts-feed-status.json
 
       - name: Record feed status if fetch or upload did not reach the uploader
-        if: always() && steps.secret.outputs.ready == 'true'
+        if: always() && steps.secret.outputs.ready == 'true' && steps.prior.outputs.skip != 'true'
         run: |
           if [[ ! -f alerts-feed-status.json ]]; then
             printf '%s\n' '{"schema":"alerts-feed-status.v1","uploaded":false,"week_start":null,"works":null,"reason":"fetch_or_upload_not_run"}' > alerts-feed-status.json

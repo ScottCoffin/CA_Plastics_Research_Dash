@@ -103,8 +103,11 @@ doesn't undo an exclusion.
 
 ## 4. Weekly data and delivery
 
-1. **Monday 13:17 UTC.** A standard GitHub-hosted runner queries the previous
-   Monday through Sunday by publication date. Use the [active query](../config/queries.yml),
+1. **Sunday 17:17 and 21:17 UTC, then Monday 01:17, 05:17, 09:17 and
+   13:17 UTC.** A standard GitHub-hosted runner queries the previous Monday
+   through Sunday at its actual UTC start time. Repeated runs are idempotent,
+   and skip the OpenAlex build when an earlier successful run already
+   published that exact week. Use the [active query](../config/queries.yml),
    its type exclusions and the [global request builder](../src/atlas/ingest/global_raw.py),
    with cursor pages of 100. Apply the Atlas's provisional topic rules to title
    and abstract and reuse its affiliation rules. Carry public California

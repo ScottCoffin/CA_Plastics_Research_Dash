@@ -129,7 +129,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             uploaded=True,
             week_start=week_start,
             works=works,
-            reason="already_ready",
+            reason="already_published",
         )
         return 0
     except upload.UploadError as error:
