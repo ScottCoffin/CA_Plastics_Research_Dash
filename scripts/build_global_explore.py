@@ -340,6 +340,7 @@ def build(
             "registry countries with works > 0 are missing from explore.json: " + ", ".join(missing)
         )
     return {
+        "schema_version": "global-explore-v1",
         "grid": {"cols": ncols, "rows": len(rows), "u": u, "v": v, "y0": y0, "w": world_doc["w"]},
         "countries": countries,
         "california": {

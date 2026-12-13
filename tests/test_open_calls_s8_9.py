@@ -59,7 +59,8 @@ def test_excluded_rows_are_absent(rows, query_config):
 
 def test_payload_shape_and_fields(rows, query_config):
     payload, _ = _payload(rows, query_config)
-    assert set(payload) == {"generated_at", "source_url", "licence", "calls"}
+    assert set(payload) == {"schema_version", "generated_at", "source_url", "licence", "calls"}
+    assert payload["schema_version"] == "open-calls-v1"
     assert payload["licence"] == "Other (Public Domain)"
     assert payload["source_url"] == oc.SOURCE_URL
     first = payload["calls"][0]

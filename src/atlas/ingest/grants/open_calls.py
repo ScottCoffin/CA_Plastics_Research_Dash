@@ -190,6 +190,7 @@ def build_payload(
         )
     )
     payload = {
+        "schema_version": "open-calls-v1",
         "generated_at": generated_at,
         "source_url": source_url,
         "licence": LICENCE,

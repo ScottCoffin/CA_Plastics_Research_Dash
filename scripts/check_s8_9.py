@@ -53,7 +53,9 @@ PANEL_MARKERS = {
 def _check_payload() -> dict:
     assert PAYLOAD.exists(), f"missing {PAYLOAD}; run scripts/build_open_calls.py"
     payload = json.loads(PAYLOAD.read_text(encoding="utf-8"))
-    assert set(payload) == {"generated_at", "source_url", "licence", "calls"}, "payload keys"
+    assert {"generated_at", "source_url", "licence", "calls"} <= set(payload), "payload keys"
+    if "schema_version" in payload:
+        assert payload["schema_version"] == "open-calls-v1", "payload schema_version"
     assert payload["source_url"] == oc.SOURCE_URL, "source_url must match the module constant"
     assert payload["licence"] == oc.LICENCE, "licence must be the portal's public-domain statement"
     assert isinstance(payload["calls"], list), "calls must be a list"

@@ -367,6 +367,7 @@ def test_the_build_is_byte_identical_for_the_same_inputs(tmp_path: Path) -> None
     assert first.endswith(b"\n") and b"\r" not in first
     payload = json.loads(first)
     assert list(payload) == [
+        "schema_version",
         "grid",
         "countries",
         "california",
@@ -376,6 +377,7 @@ def test_the_build_is_byte_identical_for_the_same_inputs(tmp_path: Path) -> None
         "trend_world",
         "sample",
     ]
+    assert payload["schema_version"] == "global-explore-v1"
     assert payload["sample"] == json.loads(paths["sample"].read_text(encoding="utf-8"))
 
 
