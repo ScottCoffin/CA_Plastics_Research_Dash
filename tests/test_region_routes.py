@@ -729,3 +729,13 @@ def test_region_header_groups_ready_aggregates_separately() -> None:
     assert all(f'href="./{slug}/"' in header for slug, *_ in BRR.AGGREGATES)
     assert 'href="./world/funding"' not in header
     assert "funding" in BRR.SCOPE_VIEWS
+
+
+def test_california_total_comes_from_its_own_collection(tmp_path):
+    root = make_tree(tmp_path)
+    folder = root / "site/data/california"
+    (folder / "region.json").write_text('{"stats": {"works_total": 1989}}', encoding="utf-8")
+    (folder / "index.json").write_text('{"counts": {"works": 1970}}', encoding="utf-8")
+    assert BRR.main(["--root", str(root)]) == 0
+    rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
+    assert next(row for row in rows if row["slug"] == "california")["works"] == 1970

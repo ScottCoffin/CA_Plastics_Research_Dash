@@ -163,7 +163,11 @@ def render_regions_json(
         institutions = _json_file(data / "institutions.json")
         authors = index.get("authors") if index else None
         insts = institutions.get("institutions") if institutions else None
+        works = stats.get("works_total")
         if region.slug == "california":
+            # California pages list its own daily collection, not its share of the world corpus.
+            own = ((index or {}).get("counts") or {}).get("works")
+            works = own if isinstance(own, int) else works
             modules = [
                 [label, key]
                 for key, label in CALIFORNIA_MODULE_PAGES
@@ -214,7 +218,7 @@ def render_regions_json(
                 "views": SCOPE_VIEWS,
                 "iso": meta.get("iso"),
                 "continent": continent_for(meta.get("iso")),
-                "works": stats.get("works_total"),
+                "works": works,
                 "authors": len(authors) if isinstance(authors, list) else before.get("authors"),
                 "institutions": len(insts)
                 if isinstance(insts, list)
