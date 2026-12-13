@@ -491,3 +491,12 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-12 | Raw paper store in private R2 | Codex Sol (atlas158) | `raw_store.py`, ingest steps, tests | Accepted; lead removed the seed step and lets restore replace a saved older copy |
 | 2026-12-12 | Global description in README and citation files | Codex Luna (atlas159) | Titles, abstracts, checks | Accepted; lead kept the methods card of the California release unchanged |
 | 2026-12-13 | Sweep of older publication dates | Codex Sol (atlas160) | `--sweep`, daily workflow step, tests | Accepted; lead made a failed request keep the finished ranges and skipped the empty last page |
+| 2026-12-13 | Late schedules | Codex Luna (atlas164) | Crons, skip rule, watchdog | Accepted; lead fixed the weekday rule |
+| 2026-12-13 | Launch gaps | Codex Luna (atlas162, 163) | 404 page, landing cards, phone layout | Accepted after browser fixes |
+| 2026-12-13 | RV-3.7 link previews | Codex Luna (atlas166) | Tags and social card | Accepted; lead added descriptions |
+| 2026-12-13 | RV links, drawer, licence, deploy check | Codex Sol and Luna (atlas167, 168, 169) | See commit dc1f5ce7a | Accepted; lead fixed feed type and run order |
+| 2026-12-13 | RV-3.3 first try | Codex Luna (atlas170) | Topics height | Rejected: blank space for small countries |
+| 2026-12-13 | RV-4.4 browser journeys | Codex Luna (atlas171) | Script, test, workflow step | Accepted; lead fixed the search journey and a focus fault it found |
+| 2026-12-13 | RV-4.1 payload contracts | Codex Luna (atlas172) | Registry, checker, inventory | Accepted; inventory is partial |
+| 2026-12-13 | RV-LOW | Codex Sol (atlas173) | Install action, lint scope | Accepted without the status reason, which no job could fill |
+| 2026-12-13 | RV-3.3 World evidence | Codex Sol (atlas174) | Heatmap summary | Accepted; lead restored the 500 KB limit, made the summary optional and fixed three older faults |

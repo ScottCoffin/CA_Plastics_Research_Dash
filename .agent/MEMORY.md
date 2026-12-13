@@ -234,6 +234,13 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
 - Zenodo concept DOI 10.5281/zenodo.24124016 (first archived release v2026.11.11; new GitHub releases archive automatically).
 - Live Pages URL: `https://plastiverse.live/` (repo custom domain since 2026-11-10; old `scottcoff.in/CA_Plastics_Research_Dash/` paths 301 there). Feed `FEED_ID` and `tag:scottcoff.in` entry ids stay frozen. DNS is in Cloudflare: apex A → GitHub (grey cloud); keep the MX, `camply` (owner's tunnel SaaS) and `data` (R2) records. Owner submitted `https://plastiverse.live/sitemap.xml` to Google Search Console on 2026-11-13.
 
+- GitHub starts this repository's schedules 8 to 16 hours late (measured 2026-12-13). Weekly jobs use several crons plus a skip rule; never read the weekday of a late start.
+- Deploy (2026-12-13): the Framework build always blocks; `build.json` names commit and run; job `live_check` runs `scripts/check_deploy_live.py`. `a11y.yml` blocks on axe, `scripts/check_browser_journeys.py` and `config/lighthouse_limits.json`.
+- Links from source data go through `components/safe_url.js` or `atlas.util.safe_url`; modal panels use `components/modal_drawer.js`. A container filled late reserves its height (`[data-scope-shell]`, `.upd-loading`).
+- The data host refuses localhost origins. To test R2 regions locally start Chromium with `--disable-web-security`, otherwise the page is measured without data.
+- Aggregate evidence: the manifest names `evidence_heatmap.json` (optional; must match `generation`); pages fall back to the partitions. Core partitions hold numbers, names are in `evidence_core.json` `lists`.
+- Repository workflows may use `./.github/actions/setup-atlas`. Release backups are kept 14 days; `max_puts` default 110,000 (H95).
+
 ## Visual design checkpoint
 - CG-10 (2026-11-26) adds the lazy tree to `/groups` using `groups_tree.json` and the existing group card. Tree state uses `tree`, `tree_all`, `tree_open`, `tree_closed`, and `tree_find` alongside roster filters in the hash. `hierarchies_all_activities` adds the activity variants under the existing `cg-tree-v1` contract.
 - Brand (owner, 2026-11-17): the site is "Plastiverse Live". Main logo: `src/Plastiverse Live_ From Pollution to Progress.png` (1127x988, black ground). Its palette sets the site's primary colours: coral #FA6B68, butter yellow #FFF49A, seafoam mint #C5EADF, slate blue #436487, midnight navy #17263D, warm cream #FFF8DF. To generate logo variants, use the prompt in `src/plastiverse_logo_gen_prompt.md`, not an ad hoc prompt.

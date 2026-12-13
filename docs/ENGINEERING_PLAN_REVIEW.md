@@ -32,7 +32,7 @@ verdicts; `.agent/TODO.md` (section "RV") holds the tasks that survived. The pla
 | RV-1.2 smoke test after deploy | Adopted | Nothing checks the site after a deploy |
 | RV-1.3 pin runtimes | Narrowed | Node and Python in the deploy; no version matrix, because the gate already runs 3.11 and 3.14 |
 | RV-1.4 supply chain | Narrowed | Dependabot covers pip and Actions; add npm. Pinning by commit is rejected: only GitHub's own actions are used |
-| RV-1.5 failure reason on the status page | Narrowed, low | Issues already carry the failed gate; add the reason code and the link to the status row |
+| RV-1.5 failure reason on the status page | Rejected after a trial | No job knows its failure category, so nothing would be shown. The issues already carry the failed gate |
 | RV-1.6 licence source | Narrowed | Correct the wrong statement and test that first-party statements agree. No owner gate: the licence is decided |
 | RV-2.1 to 2.4 data out of Git | Owner decision | The concern is real. First a design with sizes, then the owner decides |
 | RV-2.5 rewrite history | Not now | Destructive, and useless until daily growth stops |

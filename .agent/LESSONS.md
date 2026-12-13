@@ -587,3 +587,9 @@ The clean-checkout gate passed after the region exports left Git, because `build
 
 ## 2026-12-13: After a release, look at the numbers on the page, not only at status codes
 The first full release passed every gate, every page answered 200 and no console error appeared, but the menus still showed the old World and continent totals: the release rebuilt the data and never refreshed the registry that the menus read. Compare one visible number per kind of page with the build log. Also price a run before starting it: two attempts stopped after 70 to 100 minutes on a write cap and on a storage sum that counted replaced files twice.
+
+## 2026-12-13: A page can be wrong without any error
+The heatmap of World and every continent showed zeros in all cells, and no test, gate or live check noticed: the reader used an empty name list, the builder wrote empty matrix tags, and a hidden `catch` swallowed a stack overflow that only occurs with more than about 100,000 works. Tests for aggregates must compare a total on the page with the same total from another file, include an input of real size, and a `catch` must log the error.
+
+## 2026-12-13: A push must depend on the test result
+A commit was pushed with a failing test because the test command was piped through `grep`, which succeeds when it finds the word "passed". Use `set -e -o pipefail` before any command chain that ends in `git push`.

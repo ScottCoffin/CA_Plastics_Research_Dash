@@ -1,24 +1,23 @@
-# Handoff — 2026-12-13 — The first country release from the cloud is live
+# Handoff — 2026-12-13 — External engineering plan worked through
 
 ## Done this session
 
-- Two-country live drill passed (run 49015494661); all 218 live pointers were equal to those before it.
-- First full country release passed (run 49044374218): 149 R2 regions, 8 Pages regions, 7 aggregates, 48,561 objects plus backups, 0 regression
-  findings. 17 live pages at 1440 and 390 px: 200, no console errors, no overflow. Private pointer `RELEASED` is set.
-- After it: World and continent totals in the menus, the California `region.json` and a CI run after each release commit were missing; fixed.
-- The daily ingest committed only the raw store pointer (REPO-GROWTH closed).
-- README, `CITATION.cff` and `.zenodo.json` describe the global site.
-- Sweep of older publication dates (CORPUS-SWEEP) runs inside `author_metrics_daily.yml` on every day except Tuesday and Wednesday.
+- H95 carried out: trial copy deleted (136,059 objects, live pointers unchanged), backups 14 days, `max_puts` 110,000.
+- The external plan was checked against code, history and live site (`docs/ENGINEERING_PLAN_REVIEW.md`). All adopted RV tasks are done except RV-2.1 (H96).
+- Full gate on 592bdf29c: 3 failures, each fixed afterwards; CI on 2ecd12936 passed in full. Deploy and its live check passed. The accessibility workflow with
+  Lighthouse limits and five browser journeys passed on the Dependabot branches opened from this code; the journeys also pass on the live site.
+- Repaired live: the heatmap of World and every continent showed zeros, and its time view crashed on World.
 
 ## Next task
 
-1. First sweep passed (run 49079158986, started by hand): 2,500 credits, 841 new and 22,022 changed works, back to 2026-01-11; its batch is 83 MB, so a
-   full cycle adds about 0.5 GB to private storage. Five or six more runs finish the cycle. The 04:40 UTC schedule did not fire on 2026-12-13; check it on 2026-12-14.
-2. Wednesday 2026-12-16, 15:30 UTC: first scheduled release. Without H95 item 1 it will probably stop on `storage_limit` (8.2 GB used, about 1.5 GB
-   needed, limit 9.5 GB); deleting the trial needs the owner's word. `max_puts` is 60,000 until H95 is answered. If it stops on `max_puts`, dispatch by hand with
-   `apply=true`, `max_puts=110000`; the monthly ledger must stay under 800,000.
-3. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE.
-4. When the first sweep cycle is complete, compare yearly counts with OpenAlex, then raise H92 (public launch) again and prepare the Zenodo release.
+1. 2026-12-14: check the 04:40 UTC author and sweep run, the daily ingest, the Monday alert feed and phone messages, then close SCHEDULE-DRIFT and issue #16.
+2. Wednesday 2026-12-16, 15:30 UTC (may start on Thursday): first scheduled release. Afterwards check on `/world/evidence`: the "Topic x matrix" view is back with
+   numbers above zero, and the page opens with about 1 MB. December has used about 624,000 of 800,000 storage writes, so the releases of 12-23 and 12-30 may stop on `ledger_limit`.
+3. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE. Merge the action updates of Dependabot (#10, #11, #29) after the first one.
+4. When the sweep cycle is complete (five or six more runs), compare yearly counts with OpenAlex, close CORPUS-SWEEP, raise H92 again and prepare the Zenodo release.
+5. After H96: step 1 and 2 of `docs/DATA_STORAGE.md`.
+
+Open detail: `/california/monitoring` (0.17) and `/california/policy` (0.16) still shift on a wide, slow screen.
 
 ## Rules that are easy to break
 
@@ -45,4 +44,5 @@
 
 ## Needs owner input
 
-HUMAN_TASKS "Do now": H95 (new), H89, H87, H39, H28, H42; H58 optional. H92 waits for item 4. Sixteen empty ambassador pull requests can be closed on the owner's word.
+HUMAN_TASKS "Do now": H96 (new), H89, H87, H39, H28, H42; H58 optional. Sixteen empty ambassador pull requests can be closed on the owner's word.
+`docs/Engineering_Improvement_Plan.md` is an empty file; the Word version in Downloads was used.
