@@ -90,6 +90,21 @@ def test_aggregate_validation_requires_partitions_and_rejects_strays(tmp_path: P
         region_r2.build_aggregate_manifest(scope, "world")
 
 
+def test_aggregate_manifest_accepts_matching_heatmap_and_rejects_stale_one(tmp_path: Path) -> None:
+    scope = aggregate_tree(tmp_path)
+    manifest_path = scope / "views/evidence_manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest.update({"generation": "g1", "count": 0})
+    _json(manifest_path, manifest)
+    heatmap_path = scope / "views/evidence_heatmap.json"
+    _json(heatmap_path, {"schema": "evidence-heatmap-v1", "generation": "g1", "count": 0})
+    published = region_r2.build_aggregate_manifest(scope, "world")
+    assert "views/evidence_heatmap.json" in published.objects
+    _json(heatmap_path, {"schema": "evidence-heatmap-v1", "generation": "old", "count": 0})
+    with pytest.raises(PublishError, match="invalid evidence heatmap summary"):
+        region_r2.build_aggregate_manifest(scope, "world")
+
+
 def test_aggregate_validation_rejects_map_with_missing_shared_shard(tmp_path: Path) -> None:
     scope = aggregate_tree(tmp_path)
     _json(

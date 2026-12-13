@@ -148,6 +148,45 @@ def _membership_bytes(scope: str, work_ids: list[str]) -> bytes:
     )
 
 
+def _heatmap_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Count distinct works in the two unfiltered heatmap grids."""
+    matrix: dict[tuple[str, str], set[str]] = defaultdict(set)
+    years: dict[tuple[str, str], set[str]] = defaultdict(set)
+    known_years = [row["year"] for row in rows if row.get("year") is not None]
+    for row in rows:
+        topics = {tag for tag in row.get("domain_tags", []) if not tag.startswith("matrix:")}
+        matrices = {tag for tag in row.get("facet_tags", []) if tag.startswith("matrix:")}
+        columns = matrices or {"__no_matrix__"}
+        year = row.get("year")
+        for topic in topics:
+            for column in columns:
+                matrix[(topic, column)].add(row["work_id"])
+            if year is not None:
+                years[(topic, str(year // 5 * 5))].add(row["work_id"])
+
+    def pack(counts: dict[tuple[str, str], set[str]]) -> list[list[Any]]:
+        return [[*key, len(ids)] for key, ids in sorted(counts.items())]
+
+    return {
+        "schema": "evidence-heatmap-v1",
+        "count": len(rows),
+        "yearRange": [min(known_years), max(known_years)] if known_years else [],
+        "topics": sorted(
+            {
+                tag
+                for row in rows
+                for tag in row.get("domain_tags", [])
+                if not tag.startswith("matrix:")
+            }
+        ),
+        "matrices": sorted(
+            {tag for row in rows for tag in row.get("facet_tags", []) if tag.startswith("matrix:")}
+        ),
+        "matrix": pack(matrix),
+        "year": pack(years),
+    }
+
+
 def _build_evidence(
     works: list[dict], author_rows_by_work: dict[str, list[dict]], partition_size: int
 ) -> tuple[dict[Path, bytes], dict[str, dict]]:
@@ -156,7 +195,14 @@ def _build_evidence(
     journals = sorted({str(row["journal"]) for row in works if row.get("journal")}, key=_name_key)
     types = sorted({str(row["type"]) for row in works if row.get("type")})
     tags = sorted(
-        {str(tag) for row in works for tag in row.get("domain_tags") or [] if tag}, key=_name_key
+        {
+            str(tag)
+            for row in works
+            for field in ("domain_tags", "facet_tags")
+            for tag in row.get(field) or []
+            if tag
+        },
+        key=_name_key,
     )
     lists = {
         "journal": journals,
@@ -198,7 +244,10 @@ def _build_evidence(
         "type": [type_ord.get(row.get("type"), -1) for row in works],
         "first_seen": [-1] * len(works),
         "flags": [0] * len(works),
-        "facet_tags": [[] for _ in works],
+        "facet_tags": [
+            sorted({tag_ord[str(tag)] for tag in row.get("facet_tags") or [] if tag})
+            for row in works
+        ],
         "domain_tags": [
             sorted(
                 {
@@ -311,6 +360,7 @@ def _build_evidence(
         "partitions": manifest_partitions,
         "generation": generation,
         "bundleVersion": bundle_version,
+        "heatmap": "evidence_heatmap.json",
     }
     files[Path("evidence_manifest.json")] = _json(manifest)
     files[Path("evidence_core.json")] = _json(
@@ -397,6 +447,32 @@ def _build_evidence(
             ],
         }
     )
+    source_rows = [
+        {
+            "work_id": ids[i],
+            "year": fields["year"][i],
+            "domain_tags": [tags[index] for index in fields["domain_tags"][i]],
+            "facet_tags": [tags[index] for index in fields["facet_tags"][i]],
+        }
+        for i in range(count)
+    ]
+    partition_rows = []
+    for part in manifest_partitions:
+        payload = json.loads(files[Path(part["file"])])
+        for i, work_id in enumerate(payload["work_id"]):
+            partition_rows.append(
+                {
+                    "work_id": work_id,
+                    "year": payload["year"][i],
+                    "domain_tags": [tags[index] for index in payload["domain_tags"][i]],
+                    "facet_tags": [tags[index] for index in payload["facet_tags"][i]],
+                }
+            )
+    summary = _heatmap_summary(source_rows)
+    if summary != _heatmap_summary(partition_rows):
+        raise ValueError("evidence heatmap counts differ from partitions")
+    summary["generation"] = generation
+    files[Path("evidence_heatmap.json")] = _json(summary)
     details = []
     shared: dict[str, dict] = {}
     by_id = {str(row["work_id"]): row for row in works}
@@ -787,19 +863,19 @@ def _init_tag_worker(config_dir: Path) -> None:
 
 def _tag_chunk(
     items: list[tuple[tuple[str, bool], str, str | None, Any]],
-) -> list[tuple[tuple[str, bool], list[str]]]:
+) -> list[tuple[tuple[str, bool], tuple[list[str], list[str]]]]:
     assert _TAG_CONFIG is not None
     query_config, taxonomy = _TAG_CONFIG
     return [
-        (key, region_export._work_tags(title, abstract, raw, query_config, taxonomy)[0])
+        (key, region_export._work_tags(title, abstract, raw, query_config, taxonomy))
         for key, title, abstract, raw in items
     ]
 
 
 def _tag_works(
     jobs: list[tuple[tuple[str, bool], str, str | None, Any]], config_dir: Path
-) -> dict[tuple[str, bool], list[str]]:
-    """Domain tags exactly as country exports compute them (``region_export._work_tags``)."""
+) -> dict[tuple[str, bool], tuple[list[str], list[str]]]:
+    """Domain and facet tags, computed as country exports do (``region_export._work_tags``)."""
     if not jobs:
         return {}
     workers = min(4, os.cpu_count() or 1)
@@ -808,7 +884,7 @@ def _tag_works(
         return dict(_tag_chunk(jobs))
     size = max(500, -(-len(jobs) // (workers * 8)))
     chunks = [jobs[start : start + size] for start in range(0, len(jobs), size)]
-    result: dict[tuple[str, bool], list[str]] = {}
+    result: dict[tuple[str, bool], tuple[list[str], list[str]]] = {}
     with ProcessPoolExecutor(
         max_workers=workers, initializer=_init_tag_worker, initargs=(config_dir,)
     ) as pool:
@@ -824,11 +900,11 @@ def build_scope_views(
     partition_size: int = PARTITION_SIZE,
     region_meta: dict[str, Any] | None = None,
     countries_path: Path | None = None,
-    tag_cache: dict[tuple[str, bool], list[str]] | None = None,
+    tag_cache: dict[tuple[str, bool], tuple[list[str], list[str]]] | None = None,
 ) -> dict[Path, bytes]:
     """Return aggregate payloads relative to ``<out>/<scope>`` plus shared details.
 
-    ``tag_cache`` (shared across scopes by the CLI) keeps each work's domain tags so World and
+    ``tag_cache`` (shared across scopes by the CLI) keeps each work's tags so World and
     the continents tag a work once; tagging is the slow step (~9 ms per work).
 
     Membership and author/institution counts are based on distinct IDs on affiliation rows.
@@ -864,7 +940,9 @@ def build_scope_views(
         }
         for work_id, work in works_by_id.items()
     )
-    cache: dict[tuple[str, bool], list[str]] = {} if tag_cache is None else tag_cache
+    cache: dict[tuple[str, bool], tuple[list[str], list[str]]] = (
+        {} if tag_cache is None else tag_cache
+    )
     jobs: list[tuple[tuple[str, bool], str, str | None, region_export.RawWorkFields]] = []
     for work_id, work in works_by_id.items():
         raw = raw_by_id.get(work_id, region_export.RawWorkFields())
@@ -876,7 +954,7 @@ def build_scope_views(
             jobs.append((key, str(work.get("title") or ""), None if masked else raw.abstract, raw))
     cache.update(_tag_works(jobs, repo_root / "config"))
     for work_id, work in works_by_id.items():
-        work["domain_tags"] = cache[(work_id, work_id in abstract_shared)]
+        work["domain_tags"], work["facet_tags"] = cache[(work_id, work_id in abstract_shared)]
     files: dict[Path, bytes] = {Path("membership.json"): _membership_bytes(scope, work_ids)}
 
     if region_meta is None:

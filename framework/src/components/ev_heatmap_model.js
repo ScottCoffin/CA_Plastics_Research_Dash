@@ -58,8 +58,13 @@ function yearOf(row) {
 // the latest. The last bin is labelled up to the latest year present (e.g. "2025–2026").
 export function yearBins(years) {
   if (!years.length) return [];
-  const minYear = Math.min(...years);
-  const maxYear = Math.max(...years);
+  // A loop, not Math.min(...years): World has more works than a call accepts arguments.
+  let minYear = years[0];
+  let maxYear = years[0];
+  for (const year of years) {
+    if (year < minYear) minYear = year;
+    if (year > maxYear) maxYear = year;
+  }
   const bins = [];
   for (let start = Math.floor(minYear / BIN_WIDTH) * BIN_WIDTH; start <= maxYear; start += BIN_WIDTH) {
     const end = Math.min(start + BIN_WIDTH - 1, maxYear);

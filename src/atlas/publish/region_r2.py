@@ -174,6 +174,16 @@ def build_aggregate_manifest(folder: Path, slug: str) -> RegionManifest:
             "views/institutions_index.json",
             "views/shared_works.json",
         }
+        heatmap_path = folder / "views/evidence_heatmap.json"
+        if heatmap_path.is_file():
+            heatmap = json.loads(heatmap_path.read_bytes())
+            if (
+                heatmap.get("schema") != "evidence-heatmap-v1"
+                or heatmap.get("generation") != evidence.get("generation")
+                or heatmap.get("count") != evidence.get("count")
+            ):
+                raise ValueError("invalid evidence heatmap summary")
+            expected.add("views/evidence_heatmap.json")
 
         shared_map = json.loads((folder / "views/shared_works.json").read_bytes())
         if shared_map.get("schema") != "shared-works-map-v1" or not isinstance(

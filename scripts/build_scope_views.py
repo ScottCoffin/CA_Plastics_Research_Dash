@@ -31,7 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     scopes = list(SCOPES) if args.all else list(dict.fromkeys(args.scope or []))
     payloads = []
     countries_path = args.countries if args.countries.is_file() else None
-    tag_cache: dict[tuple[str, bool], list[str]] = {}
+    tag_cache: dict[tuple[str, bool], tuple[list[str], list[str]]] = {}
     for scope in scopes:
         payload = build_scope_views(
             args.global_data, scope, countries_path=countries_path, tag_cache=tag_cache

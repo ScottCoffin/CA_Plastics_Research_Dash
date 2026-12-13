@@ -55,12 +55,15 @@ def first_data_paths(region_folder: Path, view: str, views_dir: Path | None = No
         manifest_path = views / "evidence_manifest.json"
         if manifest_path.is_file():
             json.loads(manifest_path.read_bytes())
-            return [
+            paths = [
                 manifest_path,
                 views / "evidence_core.json",
                 views / "evidence_facet_counts.json",
                 views / "evidence_detail/1.json",
             ]
+            if (views / "evidence_heatmap.json").is_file():
+                paths.append(views / "evidence_heatmap.json")
+            return paths
         # Country compatibility format: the core names its immutable bundle folder.
         try:
             version = json.loads((views / "evidence_core.json").read_bytes())["bundleVersion"]

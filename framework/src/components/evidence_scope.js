@@ -65,7 +65,7 @@ export function decodePostingLeb128(encoded, start = 0, end = Infinity) {
 // Sparse aggregate equivalent of the public BitmaskIndex interface. Facet memberships stay as
 // sorted global ordinal lists; only returned selection/search masks are dense bitsets.
 export class SparseFacetIndex {
-  constructor({manifest, facetManifest, facetCounts, partitions, titles = null}) {
+  constructor({manifest, facetManifest, facetCounts, partitions, titles = null, lists = {}}) {
     this.N = manifest.count;
     this.W = Math.ceil(this.N / 32);
     this.workIds = Array(this.N);
@@ -90,9 +90,8 @@ export class SparseFacetIndex {
       const facetPart = part.facets;
       for (let local = 0; local < core.work_id.length; local++) this.workIds[core.start + local] = core.work_id[local];
       for (let local = 0; local < core.work_id.length; local++) {
-        const lists = core.lists || {};
         const journalIndex = core.journal?.[local];
-        const tagIndexes = core.facet_tags?.[local] || [];
+        const tagLabels = (indexes) => (indexes || []).map((index) => lists.tag?.[index]).filter(Boolean);
         const date = core.pub_date?.[local];
         const publicationDate = Number.isInteger(date) && date >= 10000101 && date <= 99991231
           ? `${String(date).slice(0, 4)}-${String(date).slice(4, 6)}-${String(date).slice(6, 8)}` : "";
@@ -101,7 +100,7 @@ export class SparseFacetIndex {
           year: Number.isInteger(core.year?.[local]) && core.year[local] > 0 ? core.year[local] : null,
           pub_date: publicationDate, publication_date: publicationDate,
           journal: Number.isInteger(journalIndex) && journalIndex >= 0 ? lists.journal?.[journalIndex] || "" : "",
-          facet_tags: tagIndexes.map((index) => lists.tag?.[index]).filter(Boolean)
+          domain_tags: tagLabels(core.domain_tags?.[local]), facet_tags: tagLabels(core.facet_tags?.[local])
         });
       }
       for (const [facet, byId] of Object.entries(facetPart.postings || {})) {
@@ -233,7 +232,7 @@ function unionSorted(lists) {
   return Int32Array.from(merged);
 }
 
-// Four-file aggregate opening. No core, facet, title or shared-detail partition is fetched here.
+// The heatmap is optional while older published data remains live.
 export async function loadAggregateEvidence(base, fetcher = fetch) {
   const get = async (path) => {
     const response = await fetcher(`${base}${path}`);
@@ -245,11 +244,20 @@ export async function loadAggregateEvidence(base, fetcher = fetch) {
     get("views/evidence_facet_counts.json"), get("views/evidence_detail/1.json")
   ]);
   validateAggregateEvidence(manifest, core, facetCounts, detail);
-  return {manifest, core, facetCounts, firstDetail: detail};
+  // A missing, stale or broken summary is not an error: the page then counts from the partitions.
+  let heatmap = null;
+  if (manifest.heatmap === "evidence_heatmap.json") {
+    const summary = await get(`views/${manifest.heatmap}`).catch(() => null);
+    if (summary?.schema === "evidence-heatmap-v1" && summary.generation === manifest.generation
+        && summary.count === manifest.count && Array.isArray(summary.matrix) && Array.isArray(summary.year)
+        && Array.isArray(summary.topics) && Array.isArray(summary.matrices) && Array.isArray(summary.yearRange)) heatmap = summary;
+  }
+  return {manifest, core, facetCounts, firstDetail: detail, heatmap};
 }
 
 // The aggregate index expands only the core/facet partitions requested by filters or page navigation.
-export function createAggregateIndex({base, manifest, facetCounts, fetcher = fetch}) {
+// `lists` (from the core pointer) turns the numbers in the partitions into journal names and tags.
+export function createAggregateIndex({base, manifest, facetCounts, lists = {}, fetcher = fetch}) {
   let facets = null;
   let facetsPromise = null;
   const titleLoads = new Map();
@@ -303,7 +311,7 @@ export function createAggregateIndex({base, manifest, facetCounts, fetcher = fet
     async ensureAll() { await Promise.all(manifest.partitions.map((_, i) => loadPart(i))); },
     async materialize() {
       const [facetManifest, parts] = await Promise.all([getFacets(), Promise.all(manifest.partitions.map((_, i) => loadPart(i)))]);
-      return new SparseFacetIndex({manifest, facetManifest, facetCounts, partitions: parts});
+      return new SparseFacetIndex({manifest, facetManifest, facetCounts, partitions: parts, lists});
     },
     async ensureOrdinal(ordinal) { const i = partForOrdinal(ordinal); if (i >= 0) return loadPart(i); },
     async loadTitles(ordinal) {

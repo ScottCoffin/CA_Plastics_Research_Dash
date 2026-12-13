@@ -7,17 +7,70 @@ from pathlib import Path
 
 import pyarrow as pa
 import pyarrow.parquet as pq
+import pytest
 
 from atlas.build import region_export
+from atlas.build import scope_aggregate_views as aggregate_views
 from atlas.build.scope_aggregate_views import (
     SCOPES,
     _bounded_counts,
+    _build_evidence,
     build_scope_views,
     merge_shared_details,
 )
 from atlas.ingest import global_partition
 from scripts import build_scope_views as scope_builder
 from scripts.build_scope_views import main
+
+
+def test_heatmap_summary_matches_partitions_with_overlaps_and_unknowns() -> None:
+    works = [
+        {
+            "work_id": "a",
+            "title": "A",
+            "publication_year": 2024,
+            "domain_tags": ["ocean", "unexpected"],
+        },
+        {"work_id": "b", "title": "B", "publication_year": None, "domain_tags": ["ocean", "ocean"]},
+        {"work_id": "c", "title": "C", "publication_year": 2020, "domain_tags": []},
+    ]
+    files, _ = _build_evidence(works, {}, 1)
+    summary = json.loads(files[Path("evidence_heatmap.json")])
+    manifest = json.loads(files[Path("evidence_manifest.json")])
+    core = json.loads(files[Path("evidence_core.json")])
+    tags = core["lists"]["tag"]
+    actual_matrix = Counter()
+    actual_year = Counter()
+    for part in manifest["partitions"]:
+        rows = json.loads(files[Path(part["file"])])
+        for i, year in enumerate(rows["year"]):
+            for tag_id in set(rows["domain_tags"][i]):
+                topic = tags[tag_id]
+                actual_matrix[(topic, "__no_matrix__")] += 1
+                if year is not None:
+                    actual_year[(topic, str(year // 5 * 5))] += 1
+    assert {(row, col): n for row, col, n in summary["matrix"]} == actual_matrix
+    assert {(row, col): n for row, col, n in summary["year"]} == actual_year
+    assert actual_matrix[("ocean", "__no_matrix__")] == 2
+    assert actual_matrix[("unexpected", "__no_matrix__")] == 1
+    assert actual_year[("ocean", "2020")] == 1
+
+
+def test_heatmap_builder_rejects_count_disagreement(monkeypatch: pytest.MonkeyPatch) -> None:
+    original = aggregate_views._heatmap_summary
+    calls = 0
+
+    def disagree(rows: list[dict]) -> dict:
+        nonlocal calls
+        calls += 1
+        result = original(rows)
+        if calls == 2:
+            result["count"] += 1
+        return result
+
+    monkeypatch.setattr(aggregate_views, "_heatmap_summary", disagree)
+    with pytest.raises(ValueError, match="differ from partitions"):
+        _build_evidence([{"work_id": "a", "title": "A", "domain_tags": ["ocean"]}], {}, 1)
 
 
 def _parquet(path: Path, rows: list[dict]) -> None:
@@ -220,6 +273,30 @@ def test_every_aggregate_scope_has_topics_with_per_year_work_totals(tmp_path: Pa
         assert {row["year"]: row["count"] for row in series["plastic_related_by_year"]} == dict(
             expected
         )
+
+
+def test_matrix_tags_reach_the_aggregate_core_and_the_heatmap() -> None:
+    works = [
+        {"work_id": "a", "title": "A", "domain_tags": ["air"], "facet_tags": ["matrix:marine"]},
+        {"work_id": "b", "title": "B", "domain_tags": ["air"], "facet_tags": []},
+    ]
+    files, _ = _build_evidence(works, {}, 10)
+    tags = json.loads(files[Path("evidence_core.json")])["lists"]["tag"]
+    manifest = json.loads(files[Path("evidence_manifest.json")])
+    core = json.loads(files[Path(manifest["partitions"][0]["file"])])
+    assert [[tags[i] for i in row] for row in core["facet_tags"]] == [["matrix:marine"], []]
+    summary = json.loads(files[Path("evidence_heatmap.json")])
+    assert summary["matrix"] == [["air", "__no_matrix__", 1], ["air", "matrix:marine", 1]]
+
+
+def test_aggregate_works_carry_the_labeller_facet_tags() -> None:
+    key = ("W1", False)
+    raw = region_export.RawWorkFields()
+    config = Path(__file__).resolve().parents[1] / "config"
+    title = "Microplastics in river water and freshwater lakes"
+    domain, facet = aggregate_views._tag_works([(key, title, None, raw)], config)[key]
+    assert "matrix:freshwater" in facet
+    assert domain == sorted(domain)
 
 
 def test_raw_journals_and_domain_tags_fill_evidence_and_topics(tmp_path: Path) -> None:

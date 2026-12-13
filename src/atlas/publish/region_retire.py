@@ -62,7 +62,7 @@ def _stamp(value: datetime) -> str:
 
 
 def _is_region_pointer(key: str) -> bool:
-    return key == "views/evidence_core.json" or (
+    return key in {"views/evidence_core.json", "views/evidence_heatmap.json"} or (
         key.startswith("views/")
         and "/" not in key[len("views/") :]
         and key.endswith("_summary.json")

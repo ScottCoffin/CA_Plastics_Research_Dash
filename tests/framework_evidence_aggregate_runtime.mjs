@@ -5,6 +5,7 @@ import {
   createAggregateIndex, createSharedDetailStore, decodePostingLeb128, loadAggregateEvidence, SparseFacetIndex,
   validateAggregateEvidence
 } from "../framework/src/components/evidence_scope.js";
+import {heatmapCells, yearBins} from "../framework/src/components/ev_heatmap_model.js";
 
 const require = createRequire(import.meta.url);
 const {BitmaskIndex} = require("../site/assets/facets.js");
@@ -30,13 +31,15 @@ assert.throws(() => validateAggregateEvidence(fixture.manifest, {...fixture.core
 const opened = await loadAggregateEvidence(base, fetcher);
 assert.deepEqual(requests.slice().sort(), [
   "world/views/evidence_manifest.json", "world/views/evidence_core.json",
-  "world/views/evidence_facet_counts.json", "world/views/evidence_detail/1.json"
+  "world/views/evidence_facet_counts.json", "world/views/evidence_detail/1.json",
+  "world/views/evidence_heatmap.json"
 ].sort());
 assert.equal(opened.manifest.count, fixture.manifest.count);
-assert.equal(requests.length, 4, "the opening read is exactly four payloads");
+assert.equal(requests.length, 5, "the opening read includes the compact heatmap");
+assert.equal(opened.heatmap.count, fixture.manifest.count);
 const firstPaintRequestCount = requests.length;
 const openingPainted = true;
-assert.equal(openingPainted, true, "the opening paint follows exactly four opening requests");
+assert.equal(openingPainted, true, "the opening paint follows the opening requests");
 
 // Use the actual builder's posting bytes. Verify they round-trip and globalize by partition start.
 const facetPart = Object.values(fixture.files).map((raw) => JSON.parse(raw))
@@ -49,7 +52,7 @@ assert.ok(decoded.every((ordinal) => ordinal >= facetPart.start && ordinal < fac
 assert.throws(() => decodePostingLeb128("gA==", 0, 5), /truncated/);
 
 const facetManifest = JSON.parse(fixture.files[`views/evidence_bundle/${fixture.manifest.bundleVersion}/facets.json`]);
-const index = createAggregateIndex({base, manifest: fixture.manifest, facetCounts: fixture.facetCounts, fetcher});
+const index = createAggregateIndex({base, manifest: fixture.manifest, facetCounts: fixture.facetCounts, lists: fixture.core.lists, fetcher});
 assert.equal(index.loadedParts, 0);
 assert.equal(facetManifest.encoding, "posting-leb128-v1");
 assert.ok(!requests.some((path) => path.includes("/titles/")), "title partitions stay unopened until search needs them");
@@ -62,8 +65,17 @@ assert.deepEqual(backgroundRequests.filter((path) => path.includes("/facets/") &
   fixture.manifest.partitions.map((part) => `world/views/${part.file.replace("/core/", "/facets/")}`).sort());
 assert.deepEqual(backgroundRequests.filter((path) => path.endsWith("/facets.json")),
   [`world/views/evidence_bundle/${fixture.manifest.bundleVersion}/facets.json`]);
+assert.equal(yearBins(Array.from({length: 300000}, (_, i) => 1990 + (i % 30))).length, 6, "World-size input does not overflow");
+// The heatmap and the table read names, not numbers: the tags and journals of every row must resolve.
+const topicCounts = {};
+for (const row of sparse.coreRows.values()) for (const tag of row.domain_tags) topicCounts[tag] = (topicCounts[tag] || 0) + 1;
+assert.ok(Object.keys(topicCounts).length > 0, "rows carry topic tags");
+assert.deepEqual(topicCounts, Object.fromEntries(fixture.facetCounts.facets.topic.values.map(({label, count}) => [label, count])));
+const fullGrid = heatmapCells([...sparse.coreRows.values()], "topic-matrix").cells.filter((cell) => cell.count);
+assert.deepEqual(fullGrid.map((cell) => [cell.row, cell.col, cell.count]).sort(), [...opened.heatmap.matrix].sort(),
+  "the summary shows the same counts as the full load");
 assert.equal(index.loadedParts, fixture.manifest.partitions.length);
-assert.equal(firstPaintRequestCount, 4);
+assert.equal(firstPaintRequestCount, 5);
 assert.ok(!requests.some((path) => path.includes("/titles/")), "title partitions stay unopened until search needs them");
 
 // Build a country-format bitmask bundle from the same aggregate fixture memberships.
@@ -176,4 +188,9 @@ assert.equal(store.authorIds.get(fixture.sharedRecords[workId].authors[0]), fixt
 await store.need(["W101"]);
 assert.ok(requests.includes("world/views/evidence_detail/2.json"), "ordinal 100 resolves through 100-row detail page 2");
 
+const freshSummary = files.get("views/evidence_heatmap.json");
+files.set("views/evidence_heatmap.json", JSON.stringify({...JSON.parse(freshSummary), generation: "stale"}));
+assert.equal((await loadAggregateEvidence(base, fetcher)).heatmap, null, "a stale summary is ignored, the page still opens");
+files.delete("views/evidence_heatmap.json");
+assert.equal((await loadAggregateEvidence(base, fetcher)).heatmap, null, "old data still opens");
 console.log("framework_evidence_aggregate_runtime: all checks passed");

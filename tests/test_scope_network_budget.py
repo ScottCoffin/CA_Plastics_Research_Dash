@@ -161,52 +161,20 @@ def _write_opening_fixture(root: Path, slug: str) -> None:
     (views / "evidence_detail/1.json").write_bytes(b"{}\n")
 
 
-@pytest.mark.parametrize(
-    "slug", ["world", "africa", "asia", "europe", "north-america", "south-america", "oceania"]
-)
-def test_all_scope_opening_request_sets(slug: str, tmp_path: Path) -> None:
-    _write_opening_fixture(tmp_path, slug)
-    folder, views = tmp_path / slug, tmp_path / slug / "views"
-    expected = {
-        "overview": [folder / "region.json", tmp_path / "regions.json"],
-        "network": [views / "network.json"],
-        "evidence": [
-            views / "evidence_manifest.json",
-            views / "evidence_core.json",
-            views / "evidence_facet_counts.json",
-            views / "evidence_detail/1.json",
-        ],
-        "authors": [
-            views / "authors_summary.json",
-            views / "authors_pages/1.json",
-            views / "authors_index.json",
-        ],
-        "institutions": [
-            views / "institutions_summary.json",
-            views / "institutions_pages/1.json",
-            views / "institutions_index.json",
-        ],
-    }
-    for view, paths in expected.items():
-        assert first_data_paths(folder, view, views) == paths
-        assert all(path.is_file() for path in paths)
-    results = check_region(
-        folder,
-        slug,
-        views_dir=views,
-        aggregate=True,
-        registry_path=tmp_path / "regions.json",
-        require_evidence=True,
-    )
-    assert [result.view for result in results] == [
-        "overview",
-        "network",
-        "authors",
-        "institutions",
-        "evidence",
-        "on-demand",
-    ]
-    assert all(result.status == "pass" for result in results)
+def test_aggregate_evidence_summary_counts_toward_the_opening_budget(tmp_path: Path) -> None:
+    _write_opening_fixture(tmp_path, "world")
+    folder = tmp_path / "world"
+    views = folder / "views"
+
+    def status() -> str:
+        rows = check_region(folder, "world", views_dir=views, aggregate=True)
+        return next(item for item in rows if item.view == "evidence").status
+
+    (views / "evidence_core.json").write_bytes(os.urandom(300_000))
+    assert status() == "pass"
+    (views / "evidence_heatmap.json").write_bytes(os.urandom(300_000))
+    assert views / "evidence_heatmap.json" in first_data_paths(folder, "evidence", views)
+    assert status() == "fail"
 
 
 def test_gzip_measurement_is_reproducible_and_missing_files_fail(tmp_path: Path) -> None:

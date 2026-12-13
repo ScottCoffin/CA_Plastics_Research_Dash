@@ -474,6 +474,26 @@ function showStatus(text) {
   $("evidence-status").textContent = text;
 }
 
+function showPartitionStatus(message, failed = false) {
+  const target = $("ev-table");
+  let line = document.getElementById("ev-partition-status");
+  if (!line) {
+    line = document.createElement("p");
+    line.id = "ev-partition-status";
+    line.setAttribute("role", "status");
+    target.before(line);
+  }
+  line.replaceChildren(message);
+  line.hidden = !message;
+  if (failed) {
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "Try again";
+    retry.addEventListener("click", () => app.startAggregateLoad());
+    line.append(retry);
+  }
+}
+
 function showFailed() {
   const retry = document.createElement("button");
   retry.type = "button";
@@ -492,8 +512,9 @@ async function loadBundle() {
   try {
     if (isAggregateScope()) {
       const opened = await loadAggregateEvidence(evidenceUrl(""));
-      const reader = createAggregateIndex({base: evidenceUrl(""), manifest: opened.manifest, facetCounts: opened.facetCounts});
+      const reader = createAggregateIndex({base: evidenceUrl(""), manifest: opened.manifest, facetCounts: opened.facetCounts, lists: opened.core.lists});
       app.aggregateReader = reader;
+      app.noMatrixTags = !(opened.core.lists?.tag || []).some(isMatrixTag);
       app.coreMode = true;
       const rankMap = new Map();
       app.aggregateRankMap = rankMap;
@@ -509,48 +530,84 @@ async function loadBundle() {
       setAggregateFiltersLoading(true);
       paintAggregateOpening(opened);
       await app.table.ready;
-      // Materialize every core and facet partition after the first paint. Failure leaves the opening table intact.
-      app.materializationPromise = reader.materialize();
-      app.detailStore.setMaterializedRows(app.materializationPromise);
-      void app.materializationPromise.then(async (sparseIndex) => {
-        app.index = sparseIndex;
-        for (const [id, rank] of sparseIndex.rankOf) rankMap.set(id, rank);
-        app.known = Object.fromEntries(Object.keys(sparseIndex.facets).map((key) => [key, new Set(sparseIndex.facets[key].map((item) => item.label))]));
-        app.yearLabels = (sparseIndex.facets.year || []).map((item) => item.label);
-        const journalValues = sparseIndex.facets.journal || [];
-        const journals = journalValues.map(({label, count}) => ({label, count})).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
-        app.journalOf = new Map();
-        for (const option of journals) for (const ordinal of sparseIndex.postings.journal.get(option.label) || []) app.journalOf.set(sparseIndex.workIds[ordinal], option.label);
-        app.known[JOURNAL_FACET] = new Set(journals.map((item) => item.label));
-        app.matrixOf = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, row.facet_tags.filter(isMatrixTag)]));
-        for (const row of app.aggregateOpeningRows || []) {
-          const coreRow = sparseIndex.coreRows.get(row.work_id);
-          if (coreRow?.year != null) row.year = coreRow.year;
-          if (coreRow?.pub_date) Object.assign(row, {pub_date: coreRow.pub_date, publication_date: coreRow.publication_date || coreRow.pub_date});
-        }
-        app.detail = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, {...row, ...app.detailStore.get(id)}]));
-        if (app.table) {
-          const rows = [...sparseIndex.coreRows.values()].map((row) => ({...row, ...app.detailStore.get(row.work_id)}));
-          $("ev-table").replaceChildren();
-          app.table = mountAggregateTable(normaliseRows(rows));
-          await app.table.ready;
-          if (app.lastIds.length) app.table.update(app.lastIds);
-        }
-        const matrixLabels = [...sparseIndex.coreRows.values()].flatMap((row) => row.facet_tags.filter(isMatrixTag));
-        app.known[MATRIX_FACET] = new Set([...(sparseIndex.facets.matrix || []).map((item) => item.label), ...matrixLabels]);
-        if (!bound) {
-          buildFilterGroups($("evidence-groups"), sparseIndex);
-          if (journals.length) buildJournalGroup($("evidence-groups"), journals);
-          bindFilters();
-          bound = true;
-        }
-        setAggregateFiltersLoading(false);
-        app.state = sanitizeState(parseHash(location.hash), app.known);
-        setState(app.state, {sync: true});
-        await mountViews(sparseIndex);
-      }).catch(() => {
-        setAggregateFiltersFailure();
-      });
+      // Older snapshots keep their original loading path.
+      app.startAggregateLoad = () => {
+        if (app.materializationPromise) return app.materializationPromise;
+        setAggregateFiltersLoading(true);
+        showPartitionStatus("Loading publications…");
+        app.materializationPromise = reader.materialize();
+        app.detailStore.setMaterializedRows(app.materializationPromise);
+        void app.materializationPromise.then(async (sparseIndex) => {
+          app.index = sparseIndex;
+          for (const [id, rank] of sparseIndex.rankOf) rankMap.set(id, rank);
+          app.known = Object.fromEntries(Object.keys(sparseIndex.facets).map((key) => [key, new Set(sparseIndex.facets[key].map((item) => item.label))]));
+          app.yearLabels = (sparseIndex.facets.year || []).map((item) => item.label);
+          const journalValues = sparseIndex.facets.journal || [];
+          const journals = journalValues.map(({label, count}) => ({label, count})).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+          app.journalOf = new Map();
+          for (const option of journals) for (const ordinal of sparseIndex.postings.journal.get(option.label) || []) app.journalOf.set(sparseIndex.workIds[ordinal], option.label);
+          app.known[JOURNAL_FACET] = new Set(journals.map((item) => item.label));
+          app.matrixOf = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, row.facet_tags.filter(isMatrixTag)]));
+          for (const row of app.aggregateOpeningRows || []) {
+            const coreRow = sparseIndex.coreRows.get(row.work_id);
+            if (coreRow?.year != null) row.year = coreRow.year;
+            if (coreRow?.pub_date) Object.assign(row, {pub_date: coreRow.pub_date, publication_date: coreRow.publication_date || coreRow.pub_date});
+          }
+          app.detail = new Map([...sparseIndex.coreRows].map(([id, row]) => [id, {...row, ...app.detailStore.get(id)}]));
+          if (app.table) {
+            const rows = [...sparseIndex.coreRows.values()].map((row) => ({...row, ...app.detailStore.get(row.work_id)}));
+            $("ev-table").replaceChildren();
+            app.table = mountAggregateTable(normaliseRows(rows));
+            await app.table.ready;
+            if (app.lastIds.length) app.table.update(app.lastIds);
+          }
+          const matrixLabels = [...sparseIndex.coreRows.values()].flatMap((row) => row.facet_tags.filter(isMatrixTag));
+          app.known[MATRIX_FACET] = new Set([...(sparseIndex.facets.matrix || []).map((item) => item.label), ...matrixLabels]);
+          if (!bound) {
+            buildFilterGroups($("evidence-groups"), sparseIndex);
+            if (journals.length) buildJournalGroup($("evidence-groups"), journals);
+            bindFilters();
+            bound = true;
+          }
+          setAggregateFiltersLoading(false);
+          app.state = sanitizeState(parseHash(location.hash), app.known);
+          const typedSearch = $("evidence-search").value.trim();
+          if (typedSearch) app.state.q = typedSearch;
+          for (const [key, id] of [["yearFrom", "evidence-year-from"], ["yearTo", "evidence-year-to"]]) {
+            if ($(id).value) app.state[key] = Number($(id).value);
+          }
+          setState(app.state, {sync: true});
+          await mountViews(sparseIndex);
+          showPartitionStatus("");
+        }).catch((error) => {
+          console.error("evidence partitions:", error);
+          app.materializationPromise = null;
+          viewsMounted = false; // so that Try again mounts them
+          showPartitionStatus("Could not load publications. ", true);
+          setAggregateFiltersFailure();
+        });
+        return app.materializationPromise;
+      };
+      if (opened.heatmap) {
+        app.heatmap = mountHeatmap($("ev-heatmap"), {onSelect: (selected) => {
+          if (selected) app.startAggregateLoad();
+        }});
+        app.heatmap.updateSummary(opened.heatmap);
+        if (app.noMatrixTags) app.heatmap.timeOnly();
+        $("ev-heatmap").closest("section").hidden = false;
+        const tableSection = $("ev-table").closest("section");
+        const observer = new IntersectionObserver((entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            observer.disconnect();
+            app.startAggregateLoad();
+          }
+        }, {rootMargin: "0px"});
+        observer.observe(tableSection);
+        $("evidence-filters").addEventListener("input", () => app.startAggregateLoad(), {once: true});
+        $("evidence-filters").addEventListener("change", () => app.startAggregateLoad(), {once: true});
+        offerAggregateFilters();
+        if (location.hash) app.startAggregateLoad();
+      } else app.startAggregateLoad();
       return;
     } else if (isRegion()) {
       try {
@@ -624,6 +681,19 @@ function setAggregateFiltersLoading(loading) {
   groups.querySelectorAll("input, button").forEach((control) => { control.disabled = loading; });
 }
 
+// The counts come first; the full filter lists are a larger download, so the reader asks for them.
+function offerAggregateFilters() {
+  const note = $("evidence-groups").querySelector("[data-role='aggregate-filter-status']");
+  if (!note) return;
+  const show = document.createElement("button");
+  show.type = "button";
+  show.className = "atlas-btn atlas-btn--secondary";
+  show.textContent = "Show all filters";
+  show.addEventListener("click", () => app.startAggregateLoad());
+  note.replaceChildren(show);
+  note.hidden = false;
+}
+
 function setAggregateFiltersFailure() {
   setAggregateFiltersLoading(false);
   const groups = $("evidence-groups");
@@ -694,14 +764,15 @@ async function mountViews(index) {
   // The trend's California share is not meaningful for a region, so a region page keeps the panel hidden.
   const trendPromise = isRegion() ? Promise.resolve(null) : mountV4Trend($("ev-v4"), index, plasticWorks);
   if (!isRegion()) settleSection($("ev-v4"), trendPromise);
-  app.heatmap = mountHeatmap($("ev-heatmap"), {
-    onSelect: (ids) => {
-      app.heatIds = ids ? new Set(ids) : null;
-      app.heatLabels = app.heatIds && app.heatmap ? app.heatmap.describe() : [];
-      applyTable();
-    }
-  });
+  const onHeatSelect = (ids) => {
+    app.heatIds = ids ? new Set(ids) : null;
+    app.heatLabels = app.heatIds && app.heatmap ? app.heatmap.describe() : [];
+    applyTable();
+  };
+  if (!app.heatmap) app.heatmap = mountHeatmap($("ev-heatmap"), {onSelect: onHeatSelect});
+  else app.heatmap.setOnSelect(onHeatSelect);
   mountSelectionBanner(app.heatmap);
+  if (app.noMatrixTags) app.heatmap.timeOnly();
   $("ev-heatmap").closest("section").hidden = false;
   if (!app.table) app.table = mountWorksTable($("ev-table"), {
     initialRows: attachJournalMetrics(plasticWorks, journals),

@@ -44,7 +44,7 @@
 }
 .ev-heatmap-clear:disabled { opacity: 0.5; cursor: default; }
 .ev-heatmap-show { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.8rem; border-radius: 0; cursor: pointer; border: 1px solid var(--pv-coral-ink); background: var(--pv-paper); color: var(--pv-coral-ink); }
-.ev-heatmap-show[hidden] { display: none; }
+.ev-heatmap-show[hidden], .ev-heatmap-toggle[hidden] { display: none; }
 .ev-heatmap-show:hover { background: var(--pv-wash); }
 /* Row (topic) and column (matrix or period) headers: plain text targets, no outlined boxes. */
 :is(#ev-heatmap, .ev-heatmap):is(#ev-heatmap, .ev-heatmap) .ev-heatmap-table button.ev-heatmap-rowbtn:not(.ev-sort):not(.ev-tag),

@@ -138,6 +138,20 @@ function countsHtml(model, mode) {
   );
 }
 
+function summaryModel(summary, mode) {
+  const [first, last] = summary.yearRange;
+  const seed = [
+    {domain_tags: summary.topics, facet_tags: summary.matrices, year: first},
+    {year: last}
+  ];
+  const model = heatmapCells(seed, mode);
+  const counts = new Map((mode === "topic-matrix" ? summary.matrix : summary.year)
+    .map(([row, col, count]) => [cellKey(row, col), count]));
+  model.cells = model.cells.map((cell) => ({...cell, count: counts.get(cellKey(cell.row, cell.col)) || 0, ids: []}));
+  model.max = Math.max(0, ...model.cells.map((cell) => cell.count));
+  return model;
+}
+
 // onSelect(ids) runs on every selection change and on every update(rows): ids are the works in the
 // selected cells, and onSelect(null) means nothing is selected (the table then shows every work).
 // The returned object also has clear() and describe(): describe() gives one label per selected cell.
@@ -146,8 +160,10 @@ export function mountHeatmap(container, {onSelect = () => {}} = {}) {
   container.classList.add("ev-heatmap");
   let mode = "topic-matrix";
   let rows = [];
+  let summary = null;
   let model = null;
   let selected = new Set();
+  let selectionHandler = onSelect;
 
   container.innerHTML =
     '<div class="ev-heatmap-toggle" role="group" aria-label="Heatmap view">' +
@@ -174,7 +190,9 @@ export function mountHeatmap(container, {onSelect = () => {}} = {}) {
   function refreshSelection() {
     const count = selected.size;
     status.textContent = count
-      ? `Table limited to ${plural(count, "selected cell", "selected cells")} (${plural(selectedIds(model, selected).length, "work", "works")}).`
+      ? summary
+        ? `Loading works from ${plural(count, "selected cell", "selected cells")}…`
+        : `Table limited to ${plural(count, "selected cell", "selected cells")} (${plural(selectedIds(model, selected).length, "work", "works")}).`
       : "";
     clearButton.disabled = count === 0;
     showButton.hidden = count === 0;
@@ -191,7 +209,7 @@ export function mountHeatmap(container, {onSelect = () => {}} = {}) {
   }
 
   function publish() {
-    onSelect(selected.size ? selectedIds(model, selected) : null);
+    selectionHandler(selected.size ? selectedIds(model, selected) : null);
   }
 
   function setSelected(next) {
@@ -201,11 +219,11 @@ export function mountHeatmap(container, {onSelect = () => {}} = {}) {
   }
 
   function render() {
-    if (!rows.length) {
+    if (!rows.length && !summary) {
       model = null;
       body.innerHTML = `<p class="ev-heatmap-empty" role="status">${escapeHtml(EMPTY_TEXT)}</p>`;
     } else {
-      model = heatmapCells(rows, mode);
+      model = summary ? summaryModel(summary, mode) : heatmapCells(rows, mode);
       // Two panes: the grid (with its legend) and the counts table. The card's Chart/Table control shows one.
       body.innerHTML =
         `<div data-pane="chart">${tableHtml(model, mode, selected)}${legendHtml(model.max)}</div>` +
@@ -262,7 +280,20 @@ export function mountHeatmap(container, {onSelect = () => {}} = {}) {
 
   render();
   return {
+    setOnSelect(handler) { selectionHandler = handler; },
+    // For data without matrix tags: zeros under "Marine" or "Soil" would be false, so only time is offered.
+    timeOnly() {
+      if (mode === "topic-year") return;
+      mode = "topic-year";
+      container.querySelector(".ev-heatmap-toggle").hidden = true;
+      render();
+    },
+    updateSummary(nextSummary) {
+      summary = nextSummary;
+      render();
+    },
     update(nextRows) {
+      summary = null;
       rows = Array.isArray(nextRows) ? nextRows : [];
       render();
     },
