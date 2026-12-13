@@ -5,7 +5,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2090; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- Works in the v3.1 corpus: 2094; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
 - California institutions with at least one non-excluded v3.1 work: 210.
 - Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 210, one row each in `config/institution_types.csv`.
 - type_source: owner_override 60, owner_reviewed 58, rule 92.
@@ -28,13 +28,13 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 | Rank | inst_id | Name | v3.1 works | Type | Type source | Status |
 |---|---|---|---|---|---|---|
-| 1 | I84218800 | University of California, Davis | 202 | UC | owner_reviewed | old top 100 |
-| 2 | I97018004 | Stanford University | 183 | private | owner_reviewed | old top 100 |
+| 1 | I84218800 | University of California, Davis | 203 | UC | owner_reviewed | old top 100 |
+| 2 | I97018004 | Stanford University | 182 | private | owner_reviewed | old top 100 |
 | 3 | I95457486 | University of California, Berkeley | 164 | UC | owner_reviewed | old top 100 |
 | 4 | I103635307 | University of California, Riverside | 130 | UC | owner_reviewed | old top 100 |
 | 5 | I36258959 | University of California San Diego | 113 | UC | owner_reviewed | old top 100 |
 | 6 | I154570441 | University of California, Santa Barbara | 111 | UC | owner_reviewed | old top 100 |
-| 7 | I161318765 | University of California, Los Angeles | 102 | UC | owner_reviewed | old top 100 |
+| 7 | I161318765 | University of California, Los Angeles | 103 | UC | owner_reviewed | old top 100 |
 | 8 | I1174212 | University of Southern California | 70 | private | owner_reviewed | old top 100 |
 | 9 | I150209017 | Scripps Institution of Oceanography | 66 | UC | owner_reviewed | old top 100 |
 | 10 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
@@ -56,23 +56,23 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 13 | I11006740 | Southern California Coastal Water Research Project | 44 | JPA |
 | 17 | I4210111001 | San Francisco Estuary Institute | 26 | JPA |
 | 21 | CAAG-SWRCB | State Water Resources Control Board | 21 | state-agency |
-| 27 | I194388944 | California State University, Channel Islands | 14 | CSU |
+| 28 | I194388944 | California State University, Channel Islands | 14 | CSU |
 | 32 | I1336788258 | California Department of Public Health | 12 | state-agency |
 | 34 | I1301553790 | J. Craig Venter Institute | 11 | nonprofit/NGO |
 | 35 | I4210109599 | NOAA National Marine Fisheries Service Southwest Fisheries Science Center | 11 | federal |
 | 38 | CAAG-OEHHA | Office of Environmental Health Hazard Assessment | 9 | state-agency |
 | 41 | I4210112098 | National University | 9 | private |
-| 44 | I118839592 | California State University, Bakersfield | 7 | CSU |
-| 45 | I124104796 | Marine Mammal Center | 7 | nonprofit/NGO |
-| 47 | I38257878 | Energy Biosciences Institute | 7 | nonprofit/NGO |
+| 44 | I38257878 | Energy Biosciences Institute | 8 | nonprofit/NGO |
+| 45 | I118839592 | California State University, Bakersfield | 7 | CSU |
+| 46 | I124104796 | Marine Mammal Center | 7 | nonprofit/NGO |
 | 48 | I4210090234 | Marine Megafauna Foundation | 7 | nonprofit/NGO |
 | 49 | I4210103292 | California Marine Sanctuary Foundation | 7 | nonprofit/NGO |
-| 53 | I138285227 | Agilent Technologies (United States) | 6 | company |
-| 54 | I226560621 | California State University, San Marcos | 6 | CSU |
-| 55 | I4210097936 | Terasaki Foundation | 6 | nonprofit/NGO |
-| 56 | I4210140879 | Brown and Caldwell (United States) | 6 | company |
-| 58 | I4405284138 | Kaiser Permanente Northern California | 6 | nonprofit/NGO |
-| 59 | I65137940 | California Environmental Protection Agency | 6 | state-agency |
+| 54 | I138285227 | Agilent Technologies (United States) | 6 | company |
+| 55 | I226560621 | California State University, San Marcos | 6 | CSU |
+| 56 | I4210097936 | Terasaki Foundation | 6 | nonprofit/NGO |
+| 57 | I4210140879 | Brown and Caldwell (United States) | 6 | company |
+| 59 | I4405284138 | Kaiser Permanente Northern California | 6 | nonprofit/NGO |
+| 60 | I65137940 | California Environmental Protection Agency | 6 | state-agency |
 | 63 | I196333967 | Inter-American Tropical Tuna Commission | 5 | intergovernmental-organization |
 | 64 | I4210091954 | Global Alliance for Incinerator Alternatives | 5 | nonprofit/NGO |
 | 65 | I4210097074 | Theiss Research | 5 | nonprofit/NGO |

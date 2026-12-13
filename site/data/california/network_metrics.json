@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-12T03:28:43+00:00",
+  "generated_at": "2026-12-13T02:08:09+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-12-12T03:27:45+00:00",
+    "index_build_timestamp": "2026-12-13T02:06:59+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {
@@ -36,9 +36,9 @@
     "rounding": "Shares, density, clustering, modularity and quantiles are rounded to 4 decimal places. Counts are whole numbers."
   },
   "corpus": {
-    "atlas_authors": 2719,
-    "plastic_related_works": 1624,
-    "works_in_year_windows": 1559,
+    "atlas_authors": 2723,
+    "plastic_related_works": 1628,
+    "works_in_year_windows": 1563,
     "works_before_2011": 65,
     "works_without_year": 0,
     "works_with_no_california_author": 0
@@ -52,17 +52,17 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1624,
-          "nodes": 2179,
-          "edges": 6728,
-          "components": 480,
-          "components_with_edges": 197,
+          "works": 1628,
+          "nodes": 2183,
+          "edges": 6729,
+          "components": 483,
+          "components_with_edges": 198,
           "giant_component_nodes": 1044,
-          "giant_component_share": 0.4791,
+          "giant_component_share": 0.4782,
           "density": 0.0028,
-          "average_clustering": 0.684,
-          "isolates": 283,
-          "isolate_share": 0.1299,
+          "average_clustering": 0.6828,
+          "isolates": 285,
+          "isolate_share": 0.1306,
           "degree": {
             "min": 0.0,
             "p25": 2.0,
@@ -71,19 +71,19 @@
             "p90": 14.0,
             "max": 128.0
           },
-          "communities": 218,
-          "modularity": 0.8817,
+          "communities": 217,
+          "modularity": 0.882,
           "cross_institution": {
             "fraction": 0.2518,
-            "edges_considered": 6286
+            "edges_considered": 6287
           },
           "cross_sector": {
             "fraction": 0.1444,
-            "edges_considered": 5617
+            "edges_considered": 5618
           },
           "out_of_region": {
             "fraction": 0.3627,
-            "edges_considered": 6506
+            "edges_considered": 6507
           }
         },
         {
@@ -216,17 +216,17 @@
             2026
           ],
           "partial": true,
-          "works": 305,
-          "nodes": 634,
-          "edges": 1525,
-          "components": 184,
-          "components_with_edges": 96,
+          "works": 309,
+          "nodes": 638,
+          "edges": 1526,
+          "components": 187,
+          "components_with_edges": 97,
           "giant_component_nodes": 54,
-          "giant_component_share": 0.0852,
-          "density": 0.0076,
-          "average_clustering": 0.6979,
-          "isolates": 88,
-          "isolate_share": 0.1388,
+          "giant_component_share": 0.0846,
+          "density": 0.0075,
+          "average_clustering": 0.6935,
+          "isolates": 90,
+          "isolate_share": 0.1411,
           "degree": {
             "min": 0.0,
             "p25": 1.0,
@@ -235,19 +235,19 @@
             "p90": 12.0,
             "max": 31.0
           },
-          "communities": 97,
-          "modularity": 0.9524,
+          "communities": 98,
+          "modularity": 0.9525,
           "cross_institution": {
-            "fraction": 0.1779,
-            "edges_considered": 1456
+            "fraction": 0.1778,
+            "edges_considered": 1457
           },
           "cross_sector": {
-            "fraction": 0.1129,
-            "edges_considered": 1391
+            "fraction": 0.1128,
+            "edges_considered": 1392
           },
           "out_of_region": {
-            "fraction": 0.1298,
-            "edges_considered": 1487
+            "fraction": 0.1297,
+            "edges_considered": 1488
           }
         }
       ]
@@ -260,38 +260,38 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1624,
-          "nodes": 1924,
-          "edges": 28075,
-          "components": 30,
+          "works": 1628,
+          "nodes": 1927,
+          "edges": 28211,
+          "components": 31,
           "components_with_edges": 15,
-          "giant_component_nodes": 1860,
-          "giant_component_share": 0.9667,
+          "giant_component_nodes": 1862,
+          "giant_component_share": 0.9663,
           "density": 0.0152,
-          "average_clustering": 0.7805,
-          "isolates": 15,
-          "isolate_share": 0.0078,
+          "average_clustering": 0.779,
+          "isolates": 16,
+          "isolate_share": 0.0083,
           "degree": {
             "min": 0.0,
             "p25": 5.0,
             "median": 10.0,
-            "p75": 40.0,
+            "p75": 41.0,
             "p90": 79.0,
             "max": 389.0
           },
           "communities": 29,
-          "modularity": 0.5166,
+          "modularity": 0.5123,
           "cross_institution": {
             "fraction": 1.0,
-            "edges_considered": 28075
+            "edges_considered": 28211
           },
           "cross_sector": {
-            "fraction": 0.7161,
-            "edges_considered": 317
+            "fraction": 0.717,
+            "edges_considered": 318
           },
           "out_of_region": {
             "fraction": 0.9887,
-            "edges_considered": 28075
+            "edges_considered": 28211
           }
         },
         {
@@ -424,38 +424,38 @@
             2026
           ],
           "partial": true,
-          "works": 305,
-          "nodes": 615,
-          "edges": 3971,
-          "components": 18,
+          "works": 309,
+          "nodes": 623,
+          "edges": 4128,
+          "components": 19,
           "components_with_edges": 11,
-          "giant_component_nodes": 574,
-          "giant_component_share": 0.9333,
-          "density": 0.021,
-          "average_clustering": 0.8259,
-          "isolates": 7,
-          "isolate_share": 0.0114,
+          "giant_component_nodes": 582,
+          "giant_component_share": 0.9342,
+          "density": 0.0213,
+          "average_clustering": 0.8235,
+          "isolates": 8,
+          "isolate_share": 0.0128,
           "degree": {
             "min": 0.0,
             "p25": 4.0,
             "median": 7.0,
             "p75": 16.0,
-            "p90": 36.0,
-            "max": 127.0
+            "p90": 37.8,
+            "max": 125.0
           },
-          "communities": 25,
-          "modularity": 0.651,
+          "communities": 24,
+          "modularity": 0.6459,
           "cross_institution": {
             "fraction": 1.0,
-            "edges_considered": 3971
+            "edges_considered": 4128
           },
           "cross_sector": {
-            "fraction": 0.6667,
-            "edges_considered": 93
+            "fraction": 0.6702,
+            "edges_considered": 94
           },
           "out_of_region": {
-            "fraction": 0.9766,
-            "edges_considered": 3971
+            "fraction": 0.9772,
+            "edges_considered": 4128
           }
         }
       ]

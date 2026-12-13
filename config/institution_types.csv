@@ -8,12 +8,12 @@ I103635307,"University of California, Riverside",UC,owner_reviewed,,130,4,false
 I108652713,Public Library of Science,nonprofit/NGO,rule,,1,124,false
 I11006740,Southern California Coastal Water Research Project,JPA,owner_override,,44,13,false
 I1174212,University of Southern California,private,owner_reviewed,,70,8,false
-I118839592,"California State University, Bakersfield",CSU,owner_override,,7,44,false
+I118839592,"California State University, Bakersfield",CSU,owner_override,,7,45,false
 I119303690,Fullerton College,private,rule,,1,125,false
 I119942576,University of the Pacific,private,owner_reviewed,,11,33,false
-I122411786,California Institute of Technology,private,owner_reviewed,,13,30,false
+I122411786,California Institute of Technology,private,owner_reviewed,,14,26,false
 I123431417,Scripps Research Institute,nonprofit/NGO,owner_reviewed,,2,95,false
-I124104796,Marine Mammal Center,nonprofit/NGO,owner_override,,7,45,false
+I124104796,Marine Mammal Center,nonprofit/NGO,owner_override,,7,46,false
 I126031752,Santa Barbara City College,community-college,owner_override,,3,79,false
 I126533617,Alliant University,federal,rule,,1,126,false
 I127339247,California State University System,CSU,owner_reviewed,,4,67,false
@@ -37,22 +37,22 @@ I1319261023,Monterey Bay Aquarium Research Institute,nonprofit/NGO,owner_reviewe
 I1324840837,Hewlett-Packard (United States),company,owner_reviewed,,3,82,false
 I1327551190,Zoological Society of San Diego,nonprofit/NGO,owner_override,,2,99,false
 I1328614147,California Department of Transportation,state-agency,owner_override,I4389425283,2,100,false
-I1333577951,California Department of Fish and Wildlife,state-agency,owner_reviewed,I4389425283,6,51,false
-I1334627681,Jet Propulsion Laboratory,federal,owner_override,I4210124779,7,46,false
+I1333577951,California Department of Fish and Wildlife,state-agency,owner_reviewed,I4389425283,6,52,false
+I1334627681,Jet Propulsion Laboratory,federal,owner_override,I4210124779,7,47,false
 I1336788258,California Department of Public Health,state-agency,owner_override,I4389425283,12,32,false
-I1343052199,Kaiser Permanente,nonprofit/NGO,owner_reviewed,,6,52,false
+I1343052199,Kaiser Permanente,nonprofit/NGO,owner_reviewed,,6,53,false
 I1343180700,Intel (United States),company,owner_reviewed,,3,83,false
 I135369504,"California State University, Monterey Bay",CSU,owner_override,,4,70,false
-I138285227,Agilent Technologies (United States),company,owner_override,,6,53,false
+I138285227,Agilent Technologies (United States),company,owner_override,,6,54,false
 I142934699,"California State University, Fullerton",CSU,owner_reviewed,,8,42,false
 I149919469,California Polytechnic State University,CSU,owner_reviewed,,30,15,false
 I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,66,9,false
 I154570441,"University of California, Santa Barbara",UC,owner_reviewed,,111,6,false
-I156087764,"University of California, Merced",UC,owner_reviewed,,14,26,false
+I156087764,"University of California, Merced",UC,owner_reviewed,,14,27,false
 I157638225,"California State University, Northridge",CSU,owner_reviewed,,22,20,false
 I158011677,Sonoma State University,CSU,owner_override,,2,101,false
 I160856358,University of San Diego,private,owner_reviewed,,9,39,false
-I161318765,"University of California, Los Angeles",UC,owner_reviewed,,102,7,false
+I161318765,"University of California, Los Angeles",UC,owner_reviewed,,103,7,false
 I16269868,Santa Clara University,private,owner_reviewed,,2,102,false
 I169366031,Woodbury University,private,rule,,1,134,false
 I169540460,The Aerospace Corporation,nonprofit/NGO,owner_reviewed,,1,135,false
@@ -66,11 +66,11 @@ I188017875,Thomas Jefferson School of Law,private,rule,,1,137,false
 I188891513,Sanford Burnham Prebys Medical Discovery Institute,nonprofit/NGO,owner_reviewed,,1,138,false
 I192389796,Cal Poly Humboldt,CSU,owner_reviewed,,5,62,false
 I193054373,University of Redlands,private,rule,,1,139,false
-I194388944,"California State University, Channel Islands",CSU,owner_override,,14,27,false
+I194388944,"California State University, Channel Islands",CSU,owner_override,,14,28,false
 I196333967,Inter-American Tropical Tuna Commission,intergovernmental-organization,owner_override,,5,63,false
 I197875241,"California State University, Stanislaus",CSU,owner_override,,3,87,false
 I204250578,"University of California, Irvine",UC,owner_reviewed,,47,12,false
-I226560621,"California State University, San Marcos",CSU,owner_override,,6,54,false
+I226560621,"California State University, San Marcos",CSU,owner_override,,6,55,false
 I230604491,California Maritime Academy,CSU,rule,,1,140,false
 I26347476,Loma Linda University,private,owner_reviewed,,8,43,false
 I26538001,San Diego State University,CSU,owner_reviewed,,66,10,false
@@ -84,9 +84,9 @@ I2802549562,Rancho Los Amigos National Rehabilitation Center,nonprofit/NGO,rule,
 I2802731940,Butte College,private,rule,,1,144,false
 I2803209242,University of California System,UC,owner_reviewed,,30,16,false
 I290598920,"California State University, Dominguez Hills",CSU,rule,,2,104,false
-I36053171,"California State University, Chico",CSU,owner_reviewed,,14,28,false
+I36053171,"California State University, Chico",CSU,owner_reviewed,,14,29,false
 I36258959,University of California San Diego,UC,owner_reviewed,,113,5,false
-I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,7,47,false
+I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,8,44,false
 I4210085935,IBM Research - Almaden,company,owner_override,I4210114115,15,25,false
 I4210086937,Oak Crest Institute of Science,nonprofit/NGO,rule,,2,105,false
 I4210087078,Phoenix Bioinformatics,nonprofit/NGO,rule,,1,145,false
@@ -102,7 +102,7 @@ I4210095401,Loma Linda University Health Care,nonprofit/NGO,owner_override,,4,72
 I4210095419,Carnegie Department of Plant Biology,nonprofit/NGO,owner_reviewed,I196817621,3,89,false
 I4210095563,Sonoma Technology (United States),company,owner_override,,3,90,false
 I4210097074,Theiss Research,nonprofit/NGO,owner_override,,5,65,false
-I4210097936,Terasaki Foundation,nonprofit/NGO,owner_override,,6,55,false
+I4210097936,Terasaki Foundation,nonprofit/NGO,owner_override,,6,56,false
 I4210099595,VA San Diego Healthcare System,federal,owner_override,I4210138663,1,151,false
 I4210103292,California Marine Sanctuary Foundation,nonprofit/NGO,owner_override,,7,49,false
 I4210105015,Stanford Health Care,nonprofit/NGO,owner_reviewed,I97018004,1,152,false
@@ -140,7 +140,7 @@ I4210140349,Harvard Eye Associates,nonprofit/NGO,rule,,1,175,false
 I4210140478,SpaceX (United States),company,rule,,1,176,false
 I4210140527,California Institute for Biomedical Research,nonprofit/NGO,rule,,1,177,false
 I4210140558,Western Regional Research Center,federal,owner_override,I4210094889,11,36,false
-I4210140879,Brown and Caldwell (United States),company,owner_override,,6,56,false
+I4210140879,Brown and Caldwell (United States),company,owner_override,,6,57,false
 I4210141674,Cedars-Sinai Smidt Heart Institute,nonprofit/NGO,rule,I1282927834,1,178,false
 I4210142140,Walt Disney (United States),company,rule,,1,179,false
 I4210147451,Barnett Technical Services (United States),company,rule,,2,108,false
@@ -152,7 +152,7 @@ I4210160856,UC Davis Health,UC,owner_reviewed,,1,182,false
 I4210161447,Intuitive Surgical (United States),company,rule,,1,183,false
 I4210164553,Biospherical Instruments (United States),company,owner_override,,3,92,false
 I4210164579,Action Network,nonprofit/NGO,rule,,1,184,false
-I4210165985,Harbor–UCLA Medical Center,local-agency,owner_override,I1328359107,6,57,false
+I4210165985,Harbor–UCLA Medical Center,local-agency,owner_override,I1328359107,6,58,false
 I43369023,"California State University, San Bernardino",CSU,owner_reviewed,,4,75,false
 I43522216,"California State University, Sacramento",CSU,owner_reviewed,,4,76,false
 I4387154128,California Ocean Protection Council,state-agency,rule,,2,110,false
@@ -184,28 +184,28 @@ I4405273165,South Coast Air Quality Management District,local-agency,rule,,2,115
 I4405279407,Center for Geospatial Sciences,UC,rule,I103635307,1,202,false
 I4405281303,Center for Environmental Research and Technology,UC,rule,I103635307,2,116,false
 I4405281367,Aquarium of the Bay,nonprofit/NGO,rule,,1,203,false
-I4405284138,Kaiser Permanente Northern California,nonprofit/NGO,owner_override,I1343052199,6,58,false
+I4405284138,Kaiser Permanente Northern California,nonprofit/NGO,owner_override,I1343052199,6,59,false
 I4405287357,Eric and Wendy Schmidt Center for Data Science & Environment,UC,rule,I95457486,1,204,false
 I44829897,Golden Gate University,private,rule,,2,117,false
 I51504820,San Jose State University,CSU,owner_reviewed,,7,50,false
 I52710748,Charles R. Drew University of Medicine and Science,private,rule,,1,205,false
 I53012624,Joint BioEnergy Institute,federal,owner_override,I1330989302,24,19,false
 I59897056,"California State University, Long Beach",CSU,owner_reviewed,,20,22,false
-I65137940,California Environmental Protection Agency,state-agency,owner_override,,6,59,false
+I65137940,California Environmental Protection Agency,state-agency,owner_override,,6,60,false
 I67328108,"California State University, Fresno",CSU,owner_reviewed,,5,66,false
 I70076703,Whittier College,private,rule,,2,118,false
 I708430,University of La Verne,private,rule,,2,119,false
-I71838634,San Francisco State University,CSU,owner_reviewed,,14,29,false
+I71838634,San Francisco State University,CSU,owner_reviewed,,14,30,false
 I76766440,University of San Francisco,private,owner_reviewed,,1,206,false
 I83180283,Ventura College,private,rule,I4210130831,1,207,false
-I84218800,"University of California, Davis",UC,owner_reviewed,,202,1,false
+I84218800,"University of California, Davis",UC,owner_reviewed,,203,1,false
 I872248612,Claremont Colleges,private,rule,,1,208,false
 I872623138,Search for Extraterrestrial Intelligence,nonprofit/NGO,rule,,1,209,false
 I87828566,Edison International (United States),company,rule,,1,210,false
 I926333354,Tetra Tech (United States),company,rule,,2,120,false
 I93393672,Western University of Health Sciences,private,owner_reviewed,,2,121,false
 I95457486,"University of California, Berkeley",UC,owner_reviewed,,164,3,false
-I95850191,Moss Landing Marine Laboratories,CSU,owner_override,,6,60,false
-I97018004,Stanford University,private,owner_reviewed,,183,2,false
+I95850191,Moss Landing Marine Laboratories,CSU,owner_override,,7,51,false
+I97018004,Stanford University,private,owner_reviewed,,182,2,false
 I98947143,California State Polytechnic University,CSU,owner_reviewed,,16,24,false
 I99418890,San Francisco Bay University,private,owner_override,,4,78,false
