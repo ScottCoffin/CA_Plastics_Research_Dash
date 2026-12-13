@@ -29,7 +29,6 @@ CONTRACTS = (
         {
             "grid": dict,
             "countries": list,
-            "california": dict,
             "totals": dict,
             "trend_world": dict,
             "sample": dict,
