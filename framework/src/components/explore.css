@@ -352,7 +352,7 @@ html:has(.gx-quality) { scroll-padding-top: 72px; }
 .gx-quality .pv-region-footer-brand span, .gx-quality .pv-region-footer > p { color: var(--pv-credit); }
 .gx-quality .pv-region-footer > p { grid-column: 1 / -1; margin: 0; }
 .gx-quality .pv-region-footer > nav ul { display: grid; gap: 6px; }
-@media (max-width: 1050px) {
+@media (max-width: 1240px) {
   .gx-quality .pv-region-header { gap: 12px; }
   .gx-quality .pv-region-context, .gx-quality .pv-region-main-links { display: none; }
 }

@@ -267,8 +267,8 @@ html:has(.plv) { scroll-behavior: smooth; }
 }
 /* Phones: the whole evidence table fits without sideways scrolling (short labels). */
 @media (max-width: 600px) {
-  .plv-feat li { grid-template-columns: 56px minmax(0, 1fr) auto; }
-  .plv-feat li a { max-width: 7.5rem; white-space: normal; text-align: right; }
+  .plv-feat li { grid-template-columns: 56px minmax(0, 1fr); }
+  .plv-feat li a { grid-column: 2; justify-self: start; }
   .plv-evt { min-width: 0; table-layout: auto; font-size: 11px; }
   .plv-evt thead td { width: auto; }
   .plv-evt th { padding: 6px 3px; font-size: 10px; }

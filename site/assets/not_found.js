@@ -56,7 +56,7 @@
       const link = document.createElement("a");
       link.href = result.href;
       link.textContent = result.label;
-      target.replaceChildren(link);
+      target.replaceChildren("You may be looking for: ", link);
       target.hidden = false;
     })
     .catch(() => {});

@@ -18,16 +18,6 @@ Last updated: 2026-12-13.
 
 ## Do now
 
-### H95. Three settings for the weekly country refresh (1 minute; please answer before Wednesday 2026-12-16, 15:30 UTC)
-The first full refresh went live on 2026-12-13. Storage is free up to 10 GB; the refresh stops itself at 9.5 GB. It now uses about
-8.2 GB, and each refresh keeps about 1.4 GB of safety copies for 30 days, so Wednesday's refresh will probably stop (nothing breaks; the
-country pages just stay as they are).
-Reply "H95: all yes", or answer by number:
-1. May the agent delete the trial copy of the site (about 2 GB, made on 2026-12-12 to test publishing)? No page reads it. (recommended: yes)
-2. May safety copies be kept for 14 days instead of 30? Two weekly versions would still be there to go back to. (recommended: yes)
-3. May the weekly run write up to 110,000 files instead of 60,000? The first refresh needed 97,128. The monthly stop at 800,000, below
-   the free limit of 1,000,000, stays. Without this, a large weekly refresh stops and the agent has to start it by hand. (recommended: yes)
-
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
@@ -182,7 +172,7 @@ Google Search Console is done (H20). Two optional extras:
    same Cloudflare DNS TXT method you used for Google.
 2. Under **Sitemaps**, submit `https://plastiverse.live/sitemap.xml`.
 3. Rich Results: open https://search.google.com/test/rich-results, enter
-   `https://plastiverse.live/experts/A5000014168/`, and check that **Person** is
+   `https://plastiverse.live/california/experts/A5000014168/`, and check that **Person** is
    detected with no errors.
 4. In Google Search Console > Sitemaps, check that `sitemap.xml` reads **Success** (it lists the
    new root pages since the switch; resubmit it if it still shows the old `/app/` pages).
@@ -190,7 +180,7 @@ Google Search Console is done (H20). Two optional extras:
   agent "H20b done", or say which part you skipped.
 
 ### H21. Review the collaboration network (S9.4, 10 minutes, after the next deploy)
-Open https://plastiverse.live/network. It is now fully interactive: scroll to zoom, drag the
+Open https://plastiverse.live/california/network. It is now fully interactive: scroll to zoom, drag the
 background to pan, drag a dot to move it, type a name in **Find an expert**, click a dot for its
 panel, and try **Colour by** and **Re-run layout**. Check three slices: (a) no filters, (b) one
 topic (e.g. Occurrence & monitoring), (c) years 2020-2026 with "Now in California only".
@@ -201,18 +191,18 @@ Do the clusters and links match the collaborations you know?
 The agent's accessibility pass (`docs/UX_19_ACCESSIBILITY_PASS.md`) covers what tools can check.
 A person still needs to listen to the site once.
 1. On Windows, press Ctrl+Win+Enter to start Narrator (or use NVDA if installed).
-2. Open https://plastiverse.live/experts. Press Tab through the filters and change one; Narrator
+2. Open https://plastiverse.live/california/authors. Press Tab through the filters and change one; Narrator
    should read each filter's name and then the new result count.
-3. Open https://plastiverse.live/evidence, tick one heatmap cell, and check it reads the cell
+3. Open https://plastiverse.live/california/evidence, tick one heatmap cell, and check it reads the cell
    (topic, setting, count) and the "Table limited to ..." message.
 4. Press Ctrl+Win+Enter again to stop Narrator.
 - **Done when:** you reply "screen reader OK" or list what it read wrongly.
 
 ### H23. Look at the new institution pages and expert badges (S9.3, 15 minutes, after the next deploy)
-1. Open https://plastiverse.live/institutions and click two institution names you know. Check
+1. Open https://plastiverse.live/california/institutions and click two institution names you know. Check
    the summary numbers, the lead authors, and that clicking a topic narrows the publication list.
 2. Open the full profiles of ten experts (S9.3 acceptance), including some with funding, e.g.
-   https://plastiverse.live/expert.html#author=A5027952240 . Check the "Active funding" and
+   https://plastiverse.live/author#author=A5027952240 . Check the "Active funding" and
    "Data steward" badges, the Funding, Datasets and Co-author institutions sections, and the
    one-sentence topic summary under the name.
 3. Answer S9.3-NAMES in `.agent/QUESTIONS.md` (keep matching grants by PI name: yes/no).
@@ -242,7 +232,7 @@ six tasks, and a note-taking sheet. No recording and no personal data, so no con
 - **Done when:** five note sheets exist. Tell the agent "UX sessions done".
 
 ### H15. Look at the new expert pages (after the next deploy)
-Open https://plastiverse.live/experts. The list is now sorted by plastics citations.
+Open https://plastiverse.live/california/authors. The list is now sorted by plastics citations.
 1. Click **Full profile** on a few experts you know. Check the primary affiliation, the
    citations-per-year chart (orange = plastics-related), the m-quotient, and that clicking a
    topic tag filters the publication list.
@@ -299,6 +289,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- **H95** (2026-12-13): all yes. The trial copy (136,058 files, 2.2 GB) is deleted, safety copies stay 14 days (the newest two always stay), and the weekly run may write up to 110,000 files.
 
 - H94 (2026-12-12): owner signed wrangler in on the Ubuntu laptop; the lead deployed Worker e4064463 (rollback: 2ef20ad1). Ambassadors can pick Cook Islands, Solomon Islands, Tonga and Tuvalu.
 - H93 (2026-12-12): owner approved the automatic country refresh (ADR-GCR-CUTOVER-2026-12-12); weekly commits only within GitHub's repository limits.
