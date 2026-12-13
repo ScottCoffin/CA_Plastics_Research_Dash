@@ -243,11 +243,11 @@ def test_workflow_order_and_watchdog():
         weekly.index(s)
         for s in (
             "global_dryrun.py",
+            "region_release.py expire --older-than 14d --apply",
             "global_release.py plan",
             "global_release.py pages-commit",
             "global_release.py wait-deploy",
             "global_release.py promote",
-            "region_release.py expire",
         )
     ]
     assert steps == sorted(steps)
@@ -256,6 +256,7 @@ def test_workflow_order_and_watchdog():
     assert 'global_delta_fetch.py --max-credits "$cap"' in weekly
     assert 'plan --mode "$RELEASE_MODE"' in weekly
     assert "JOB_STARTED=$(date +%s)" in weekly
+    assert "60000" not in weekly and "110000" in weekly
     assert "displayTitle" in weekly and "--event schedule" not in weekly
     assert "github.run_name" not in weekly and '-z "$ONLY_REGIONS" ]]' in weekly
     watchdog = (SCRIPT.parents[1] / ".github/workflows/watchdog.yml").read_text()

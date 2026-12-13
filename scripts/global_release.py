@@ -921,7 +921,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="action", required=True)
     p = sub.add_parser("plan")
     p.add_argument("--only", nargs="*", default=[])
-    p.add_argument("--max-puts", type=int, default=60_000)
+    p.add_argument("--max-puts", type=int, default=110_000)
     p.add_argument("--mode", choices=("delta", "replay", "full"), default="delta")
     seed = sub.add_parser("seed")
     seed.add_argument("--month", required=True)

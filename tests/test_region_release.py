@@ -288,7 +288,7 @@ def test_interrupted_backup_and_restore_resume(tmp_path, monkeypatch):
     assert client.get(f"regions/{slug}/a.json") == b"old"
 
 
-def test_expire_keeps_newest_two_and_refuses_under_thirty_days():
+def test_expire_keeps_newest_two_and_refuses_under_fourteen_days():
     client = MemoryR2()
     now = datetime(2026, 12, 12, tzinfo=UTC)
     for index, age in enumerate((50, 40, 20)):
@@ -303,9 +303,9 @@ def test_expire_keeps_newest_two_and_refuses_under_thirty_days():
         ).encode()
         client.values[f"region-backups/{rid}/index.json"] = body
         client.values[f"region-backups/{rid}/regions/france/x"] = b"x"
-    with pytest.raises(PublishError, match="30d"):
-        release.expire(client=client, older_than="29d", clock=lambda: now)
-    planned = release.expire(client=client, older_than="30d", clock=lambda: now)
+    with pytest.raises(PublishError, match="14d"):
+        release.expire(client=client, older_than="13d", clock=lambda: now)
+    planned = release.expire(client=client, older_than="14d", clock=lambda: now)
     assert "region-backups/r0/index.json" in planned["deletes"]
     assert "region-backups/r1/index.json" not in planned["deletes"]
 
@@ -470,7 +470,7 @@ def test_expire_keep_and_unreadable_index(tmp_path, capsys):
             }
         ).encode()
     client.values["region-backups/broken/index.json"] = b"bad"
-    result = release.expire(client=client, older_than="30d", keep=["old"], clock=lambda: now)
+    result = release.expire(client=client, older_than="14d", keep=["old"], clock=lambda: now)
     assert result["deletes"] == []
     assert result["unreadable"] == ["broken"]
     assert "broken" in capsys.readouterr().out

@@ -31,7 +31,7 @@ def main(argv=None, *, client=None):
     r.add_argument("--region", action="append")
     r.add_argument("--apply", action="store_true")
     e = sub.add_parser("expire")
-    e.add_argument("--older-than", default="30d")
+    e.add_argument("--older-than", default="14d")
     e.add_argument("--max-deletes", type=int)
     e.add_argument("--keep", action="append", default=[])
     e.add_argument("--apply", action="store_true")

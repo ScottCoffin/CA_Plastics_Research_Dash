@@ -22,7 +22,7 @@ on:
         default: delta
       max_puts:
         type: string
-        default: "60000"
+        default: "110000"
 
 permissions:
   contents: write
@@ -76,7 +76,7 @@ jobs:
           from pathlib import Path
           mode = os.environ['MODE'] or 'delta'
           only = os.environ['ONLY'].split()
-          cap = os.environ['MAX_PUTS'] or '60000'
+          cap = os.environ['MAX_PUTS'] or '110000'
           assert mode in {'delta', 'full'}
           assert all(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', s) for s in only)
           assert cap.isascii() and cap.isdecimal() and 0 <= int(cap) <= 800000
@@ -114,6 +114,15 @@ jobs:
           GLOBAL_R2_SECRET_ACCESS_KEY: ${{ secrets.GLOBAL_R2_SECRET_ACCESS_KEY }}
           GLOBAL_R2_BUCKET: ${{ secrets.GLOBAL_R2_BUCKET }}
         run: python scripts/global_dryrun.py --mode "$RELEASE_MODE" --skip publish_plan --report dryrun_report.json
+      - name: Expire old backups
+        # Before the plan, so that the storage projection sees the space it frees. The newest two always stay.
+        if: env.DO_APPLY == 'true' && env.ONLY_REGIONS == ''
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: python scripts/region_release.py expire --older-than 14d --apply
       - name: Plan release
         id: plan
         env:
@@ -159,14 +168,6 @@ jobs:
           else
             python scripts/global_release.py promote
           fi
-      - name: Expire old backups
-        if: env.DO_APPLY == 'true' && env.ONLY_REGIONS == ''
-        env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: python scripts/region_release.py expire --older-than 30d --apply
       - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v4

@@ -148,3 +148,7 @@ Reading the code and the private store before the first live release found three
    Measured: 6.61 GB in both buckets, 1.52 GB of changed files, so about 8.1 GB after the release. The projection is now current use, plus backups,
    plus the net growth of each region. The 9.5 GB limit is unchanged. Backups stay 30 days, so the second or third weekly
    release may reach the limit; the shadow trial copy in the public bucket (about 2 GB) is the first candidate to remove, with the owner's consent.
+10. **Owner decisions of 2026-12-13 (H95).** The scheduled cap is 110,000 PUTs (replaces 60,000 in amendment 8); the monthly 800,000 limit is
+    unchanged. Backups stay 14 days instead of 30, and the newest two always stay whatever their age. Expiry runs before the plan, not after
+    the promotion, so that the storage projection counts the freed space; at a weekly rhythm this leaves two or three backups of about 1.4 GB
+    instead of four or five. The shadow trial copy `trial-48915285006-legacy-7b2cecd54679` (136,058 objects, 2.2 GB) was deleted.

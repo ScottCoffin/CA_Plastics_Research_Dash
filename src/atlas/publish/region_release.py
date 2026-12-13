@@ -478,7 +478,7 @@ def _check_live(client, item, stop=None):
 def expire(
     *,
     client,
-    older_than="30d",
+    older_than="14d",
     keep=(),
     apply=False,
     max_deletes=None,
@@ -488,8 +488,8 @@ def expire(
     clock=utc_now,
 ):
     match = re.fullmatch(r"([0-9]+)d", older_than)
-    if not match or int(match.group(1)) < 30:
-        raise PublishError("Backup retention cannot be shorter than 30d.")
+    if not match or int(match.group(1)) < 14:
+        raise PublishError("Backup retention cannot be shorter than 14d.")
     if apply and counter is None:
         raise PublishError("A write-counter path is required with --apply.")
     keep = {validate_id(rid) for rid in keep}
