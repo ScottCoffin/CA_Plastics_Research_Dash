@@ -584,3 +584,6 @@ Uploading a fresh seed did not help delta builds: each stored revision names the
 
 ## 2026-12-12: Before untracking a file, run every check on a clean checkout with the private inputs present
 The clean-checkout gate passed after the region exports left Git, because `build_region_pages.py --check` skips its freshness test without the private data. The cloud build has that data, so 200 unchanged regions looked stale after 77 minutes. Copy the private inputs into a clean worktree and run the release checks there.
+
+## 2026-12-13: After a release, look at the numbers on the page, not only at status codes
+The first full release passed every gate, every page answered 200 and no console error appeared, but the menus still showed the old World and continent totals: the release rebuilt the data and never refreshed the registry that the menus read. Compare one visible number per kind of page with the build log. Also price a run before starting it: two attempts stopped after 70 to 100 minutes on a write cap and on a storage sum that counted replaced files twice.

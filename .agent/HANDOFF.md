@@ -1,29 +1,28 @@
-# Handoff — 2026-12-12 — Cloud inputs are fixed; the weekly live release is being built
-
-## In progress
-
-- Codex Sol `atlas155` (worktree `~/codexws/atlas155`, brief `scratch/brief_atlas155b.md`): `scripts/global_release.py`,
-  `global_release_weekly.yml` and the watchdog job. Review the 13 points of the brief before integration.
-- Codex Sol `atlas156` (brief `scratch/brief_atlas156.md`): stop tracking the exports of R2-tier regions in Git.
-- Hosted delta dry run 48997441041 on the current revision with the fresh author caches; the new `region_regression` phase must pass.
+# Handoff — 2026-12-13 — The first country release from the cloud is live
 
 ## Done this session
 
-- The private store requires all three author caches above a size floor, and every cloud build compares its regions with the live site.
-- Author caches have their own snapshots (`caches/LATEST`), full builds restore CURRENT, and a delta build compares with RELEASED.
-- `scripts/region_release.py` backs up and restores live regions, aggregates and `_shared`.
-- `author_metrics_daily.yml` (04:40 UTC) fetches missing author rows and career years in the cloud.
-- Worker deployed (`e4064463`), private seed `seed/2026-12-12`, shadow live drill passed.
+- Two-country live drill passed (run 49015494661); all 218 live pointers were equal to those before it.
+- First full country release passed (run 49044374218): 149 R2 regions, 8 Pages regions, 7 aggregates, 48,561 objects plus backups, 0 regression
+  findings. 17 live pages at 1440 and 390 px: 200, no console errors, no overflow. Private pointer `RELEASED` is set.
+- After it: World and continent totals in the menus, the California `region.json` and a CI run after each release commit were missing; fixed.
+- The daily ingest committed only the raw store pointer (REPO-GROWTH closed).
+- README, `CITATION.cff` and `.zenodo.json` describe the global site.
+- Sweep of older publication dates (CORPUS-SWEEP) runs inside `author_metrics_daily.yml` on every day except Tuesday and Wednesday.
 
 ## Next task
 
-1. Integrate atlas155 and atlas156, gate, push. `git rm --cached` the paths in `scratch/r2_untrack.txt` of atlas156.
-2. Seed the shared monthly PUT ledger: `global_release.py seed --month 2026-12 --writes <count in data/interim/r2_writes.json>`.
-3. Two-country live drill from Actions (`global_release_weekly.yml`, `only: uruguay jordan`, `apply: true`). It backs up, publishes, restores
-   and publishes again. The agent may undo this drill without asking; a larger rollback needs the owner.
-4. First full country release, then set the repository variable `ENABLE_GLOBAL_RELEASE=true`. Retire laptop publication after two healthy weeks.
-5. Check the first real run of `author_metrics_daily.yml` on 2026-12-13. Do NOT run REGION-CAREER batches on the laptop any more.
-6. After that: H92 again, `CITATION.cff`, README and the Zenodo release.
+1. Read the first sweep in the next run of `author_metrics_daily.yml` (04:40 UTC): status `sweep_progress`, credits at most 2,500, and the author job after it.
+2. Wednesday 2026-12-16, 15:30 UTC: first scheduled release. `max_puts` is 60,000 until H95 is answered. If it stops on `max_puts`, dispatch by hand with
+   `apply=true`, `max_puts=110000`; the monthly ledger must stay under 800,000.
+3. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE.
+4. When the first sweep cycle is complete, compare yearly counts with OpenAlex, then raise H92 (public launch) again and prepare the Zenodo release.
+
+## Rules that are easy to break
+
+- Do not publish regions from the laptop, and do not run REGION-CAREER batches there. Local exports are older than the live site. Before any laptop region
+  build: `global_store_r2.py restore --dest . --revision CURRENT`. After a pull: `raw_store.py restore`.
+- Never promote the shadow trial; it was built from stale author caches.
 
 ## Gotchas
 
@@ -44,4 +43,4 @@
 
 ## Needs owner input
 
-HUMAN_TASKS "Do now": H89, H87, H39, H28, H42; H58 optional. H92, H93 and H94 were answered on 2026-12-12.
+HUMAN_TASKS "Do now": H95 (new), H89, H87, H39, H28, H42; H58 optional. H92 waits for item 4. Sixteen empty ambassador pull requests can be closed on the owner's word.

@@ -489,3 +489,5 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-12 | Untrack exports of R2-tier regions | Codex Sol (atlas156) | 2,744 files, 120 MB less tracked | Accepted, simplified by the lead; missed that `build_region_pages.py` reads `works_detail.json` (found by the live drill) |
 | 2026-12-12 | Raw paper store contract | Codex Sol (atlas157) | Measured growth, option table | Accepted with a simpler lead decision |
 | 2026-12-12 | Raw paper store in private R2 | Codex Sol (atlas158) | `raw_store.py`, ingest steps, tests | Accepted; lead removed the seed step and lets restore replace a saved older copy |
+| 2026-12-12 | Global description in README and citation files | Codex Luna (atlas159) | Titles, abstracts, checks | Accepted; lead kept the methods card of the California release unchanged |
+| 2026-12-13 | Sweep of older publication dates | Codex Sol (atlas160) | `--sweep`, daily workflow step, tests | Accepted; lead made a failed request keep the finished ranges and skipped the empty last page |

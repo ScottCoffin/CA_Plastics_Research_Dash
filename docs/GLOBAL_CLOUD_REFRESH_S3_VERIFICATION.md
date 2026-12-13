@@ -189,3 +189,22 @@ Checks after the second run:
 S3 cases 5 (hosted handoff) and 6 (failed deploy) were planned for the shadow pull request, which the weekly release no longer uses: it
 commits Pages data directly and waits for the deployment before it promotes R2 data. A failed deployment is covered by offline tests only;
 it has not been provoked live.
+
+## First full country release (2026-12-13)
+
+| Run | Result |
+| --- | --- |
+| 49026551819 | Stopped at the plan: 97,128 PUTs against a cap of 60,000. No live write |
+| 49037348174 | Stopped at the plan: the storage sum counted replaced files twice. No live write |
+| 49044374218 | Complete in 3 h 24 min: build 103 min, Pages commit and deployment 7 min, backup and publication 87 min |
+
+The release covers 149 R2 regions, 8 Pages regions and 7 aggregates. It wrote 48,561 objects (1.52 GB) and copied the same number as backups. World went from
+136,074 to 137,150 works, China from 24,268 to 24,525, Norway from 1,402 to 1,409. The regression check compared all 157 regions: 0 findings.
+
+Live checks afterwards: 157 pointers changed and none was lost; 17 pages at 1440 and 390 px answered 200 without console errors or horizontal overflow.
+
+Found by reading the pages and by the full test run, then fixed:
+
+- The menus kept the old World and continent totals, because the release did not refresh the region registry after the aggregates.
+- The California `region.json` was built but not committed, so it disagreed with `countries.json`.
+- Commits made by a workflow do not start CI. The release now starts it.

@@ -394,3 +394,4 @@
 | 2026-12-11 | Handoff for machine transfer | shadow plan 134,525 PUTs recorded; HANDOFF/RESUME_PROMPT rewritten for a new laptop; nothing running |
 | 2026-12-12 | LINUX-PORT, INGEST-COMMIT, CI-RED | Ubuntu laptop set up (gate 4,898 passed; CI parity 4,851 passed); daily ingest commit step and CI jsdom failure fixed; push waits for H91 |
 | 2026-12-12 | Ingest, regions, global refresh | Daily ingest works again; parallel shadow publisher and baseline verified; every scope page has its own title; yearly citations for all regions; REGION-CAREER batch 8; four small countries added; GX-6 and AUTHOR-PROFILE-ONE closed; launch kit and slice 4 contract drafted; regression guard |
+| 2026-12-13 | GLOBAL-CLOUD-REFRESH live, REPO-GROWTH, CORPUS-SWEEP | Two-country drill and first full country release from Actions passed; menu totals fixed; raw paper store out of Git; daily sweep of older papers; README and citation files describe the global site |

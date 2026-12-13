@@ -12,11 +12,20 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in a terminal:
 `cd ~/Documents/atlas/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-12.
+Last updated: 2026-12-13.
 
 ---
 
 ## Do now
+
+### H95. Three settings for the weekly country refresh (1 minute)
+The first full refresh went live on 2026-12-13. Storage is free up to 10 GB; the refresh stops itself at 9.5 GB. It now uses about
+8.1 GB, and each refresh keeps about 1.4 GB of safety copies for 30 days, so the second or third refresh from now would stop.
+Reply "H95: all yes", or answer by number:
+1. May the agent delete the trial copy of the site (about 2 GB, made on 2026-12-12 to test publishing)? No page reads it. (recommended: yes)
+2. May safety copies be kept for 14 days instead of 30? Two weekly versions would still be there to go back to. (recommended: yes)
+3. May the weekly run write up to 110,000 files instead of 60,000? The first refresh needed 97,128. The monthly stop at 800,000, below
+   the free limit of 1,000,000, stays. Without this, a large weekly refresh stops and the agent has to start it by hand. (recommended: yes)
 
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
