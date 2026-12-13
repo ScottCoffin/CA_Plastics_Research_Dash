@@ -9,6 +9,8 @@ on:
       - "site/assets/**"
       - "config/a11y_baseline.json"
       - "scripts/check_a11y.py"
+      - "scripts/check_browser_journeys.py"
+      - "tests/test_browser_journeys.py"
       - "config/lighthouse_limits.json"
       - "scripts/check_lighthouse_limits.py"
   pull_request:
@@ -72,6 +74,9 @@ jobs:
           cat /tmp/a11y-http.log
           exit 1
 
+      - name: Run blocking browser journeys
+        run: python scripts/check_browser_journeys.py --base http://127.0.0.1:8765 --out scratch/journeys.json --shots scratch/journey-shots
+
       - name: Run blocking Lighthouse limits
         run: |
           mkdir -p scratch/lighthouse
@@ -94,4 +99,6 @@ jobs:
           path: |
             scratch/a11y.json
             scratch/lighthouse/*.json
+            scratch/journeys.json
+            scratch/journey-shots/*.png
           if-no-files-found: warn
