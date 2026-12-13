@@ -96,11 +96,11 @@ def test_dependabot_wrong_version_is_reported(repo_copy: Path) -> None:
     assert checker.check_dependabot(repo_copy)
 
 
-def test_dependabot_extra_npm_ecosystem_is_reported(repo_copy: Path) -> None:
+def test_dependabot_extra_ecosystem_is_reported(repo_copy: Path) -> None:
     path = repo_copy / ".github" / "dependabot.yml"
     path.write_text(
         path.read_text(encoding="utf-8")
-        + '  - package-ecosystem: "npm"\n    directory: "/"\n'
+        + '  - package-ecosystem: "docker"\n    directory: "/"\n'
         + '    schedule:\n      interval: "weekly"\n',
         encoding="utf-8",
     )

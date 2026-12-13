@@ -102,8 +102,7 @@ def _ensure_social_head(page: Path, base_url: str) -> None:
         return
     description = re.search(r'<meta name="description" content="([^"]*)"', text)
     fallback = (
-        "California plastics research: publications, researchers and institutions "
-        "in a living evidence map."
+        "Publications, researchers and institutions in plastics research, in a living evidence map."
     )
     # Values come from the page itself, so they are already escaped.
     values = {

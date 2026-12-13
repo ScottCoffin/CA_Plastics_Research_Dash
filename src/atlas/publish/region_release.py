@@ -361,7 +361,7 @@ def _backup_one(client, release_id, item, charge, stop=None):
         raw = client.get(_live(slug, key))
         if raw is None or len(raw) != info["bytes"] or _hash(raw) != info["sha256"]:
             raise PublishError(f"Live object does not match its manifest: {slug}/{key}.")
-    assert raw is not None
+    assert raw is not None  # noqa: S101 - manifest or verified live object supplies data
     prior = client.get(destination)
     if prior is not None:
         if len(prior) != info["bytes"] or _hash(prior) != info["sha256"]:

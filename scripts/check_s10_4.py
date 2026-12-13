@@ -26,7 +26,7 @@ REQUIRED_HEADINGS = (
     "## Secret rotation",
     "## Incident response",
 )
-DEPENDABOT_ECOSYSTEMS = {"pip", "github-actions"}
+DEPENDABOT_ECOSYSTEMS = {"pip", "github-actions", "npm"}
 
 _PROJECT_INSTALL = re.compile(r"pip install\b.*(\s-e\b|\s\.\[|\s\.(\s|$))")
 
@@ -87,7 +87,7 @@ def check_workflows(root: Path) -> list[str]:
 
 
 def check_dependabot(root: Path) -> list[str]:
-    """dependabot.yml must be version 2 and cover exactly the pip and github-actions ecosystems."""
+    """dependabot.yml must be version 2 and cover exactly pip, github-actions and npm."""
     path = root / DEPENDABOT
     if not path.is_file():
         return [f"missing {DEPENDABOT}"]

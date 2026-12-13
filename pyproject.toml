@@ -52,3 +52,7 @@ extend-exclude = [".impeccable", "src/create_plastiverse_animation.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
+extend-select = ["S", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"!{src/atlas/publish/*.py,src/atlas/util/safe_url.py,scripts/publish_r2.py,scripts/publish_region_r2.py,scripts/global_release.py,scripts/global_shadow_publish.py,scripts/drill_shadow_publisher.py,scripts/region_release.py}" = ["S", "B"]

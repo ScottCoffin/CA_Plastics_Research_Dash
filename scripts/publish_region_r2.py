@@ -67,7 +67,7 @@ SLUG_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
 def _http_get(url: str, *, timeout: int = 20):
-    request = Request(
+    request = Request(  # noqa: S310 - public manifests use the fixed HTTPS host
         url,
         headers={
             "User-Agent": "Plastiverse-Atlas-R2/1.0",
@@ -75,7 +75,7 @@ def _http_get(url: str, *, timeout: int = 20):
             "Pragma": "no-cache",
         },
     )
-    return urlopen(request, timeout=timeout)
+    return urlopen(request, timeout=timeout)  # noqa: S310 - public manifests use the fixed HTTPS host
 
 
 def capture_previous_manifests(
@@ -485,7 +485,7 @@ def main(argv: list[str] | None = None) -> int:
             if region.hosting_tier != "r2" and not args.trial:
                 raise PublishError(f"{slug} is hosted on Pages.")
             data_dir = registry.get(slug).site_data_dir
-            assert data_dir is not None
+            assert data_dir is not None  # noqa: S101 - R2 registry entries have a data directory
             folder = root / data_dir
             _check_scope_views(folder, slug)
             manifest = build_manifest(folder, slug)
@@ -628,7 +628,7 @@ def main(argv: list[str] | None = None) -> int:
             if args.retire_older_than is None:
                 return
             for target in targets:
-                assert target.client is not None
+                assert target.client is not None  # noqa: S101 - remote targets have clients
                 plan = prepare_retirement(
                     target.client,
                     slug=names[target.folder],
@@ -646,7 +646,7 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 budget.preflight(delete_count + ledger_puts)
                 for target, plan in retirement:
-                    assert target.client is not None
+                    assert target.client is not None  # noqa: S101 - remote targets have clients
                     apply_retirement(target.client, plan, budget)
             for target, plan in retirement:
                 slug = names[target.folder]

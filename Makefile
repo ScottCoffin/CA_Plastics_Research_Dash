@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: setup test lint build qc all reproduce
+.PHONY: setup test lint build build-python qc all reproduce
 
 setup:
 	$(PYTHON) -m pip install -e ".[dev]"
@@ -12,7 +12,10 @@ lint:
 	$(PYTHON) -m ruff check .
 	$(PYTHON) -m ruff format --check .
 
-build:
+# Compile Python sources; the website has its own build command.
+build: build-python
+
+build-python:
 	$(PYTHON) -m compileall -q src
 
 qc:

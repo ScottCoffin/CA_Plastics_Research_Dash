@@ -147,7 +147,7 @@ export async function mountExplore(root) {
   const menuObserver = new MutationObserver(() => {
     if (!attached()) { menuModal.close(); menuObserver.disconnect(); }
   });
-  menuObserver.observe(document.body, {childList: true, subtree: true});
+  menuObserver.observe(document.documentElement, {childList: true, subtree: true});
   window.addEventListener("pagehide", () => menuModal.close(), {once: true});
 
   // ---- model ----------------------------------------------------------------------------

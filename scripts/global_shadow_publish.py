@@ -49,7 +49,7 @@ def input_digest(paths_root: Path, aggregate_root: Path) -> str:
 
 def _tracked_global(repo: Path) -> set[str]:
     result = subprocess.run(
-        ["git", "ls-files", "site/data/global"],
+        ["git", "ls-files", "site/data/global"],  # noqa: S607 - git is supplied by the runner
         cwd=repo,
         check=True,
         text=True,

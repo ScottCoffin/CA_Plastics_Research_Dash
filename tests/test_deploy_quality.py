@@ -65,7 +65,9 @@ def test_lighthouse_limits_reject_sample_regressions():
     bad = json.loads(json.dumps(good))
     bad["categories"]["accessibility"]["score"] = 0.94
     bad["audits"]["cumulative-layout-shift"]["numericValue"] = 0.11
-    bad["audits"]["total-byte-weight"]["numericValue"] = 2_600_001
+    bad["audits"]["total-byte-weight"]["numericValue"] = (
+        limits["routes"]["/"]["max_transfer_bytes"] + 1
+    )
     assert len(validate(bad, "/", limits)) == 3
 
 

@@ -21,7 +21,8 @@ from typing import Protocol
 from urllib.error import HTTPError
 from urllib.parse import parse_qsl, quote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from xml.etree import ElementTree
+
+from defusedxml import ElementTree
 
 if os.name == "nt":
     import msvcrt
@@ -148,7 +149,9 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
-SHORT_TTL_NAMES = frozenset({MANIFEST_KEY, "index.json", "evidence_core.json"})
+SHORT_TTL_NAMES = frozenset(
+    {MANIFEST_KEY, "index.json", "evidence_core.json", "evidence_heatmap.json"}
+)
 
 
 def _is_pointer(key: str, *, aggregate: bool = False) -> bool:
@@ -237,7 +240,7 @@ class R2Client:
                 self._clock(),
                 headers=headers,
             )
-            request = Request(url, body if method == "PUT" else None, signed, method=method)
+            request = Request(url, body if method == "PUT" else None, signed, method=method)  # noqa: S310 - R2 endpoint is fixed HTTPS
             request.add_header("User-Agent", "Plastiverse-Atlas-R2/1.0")
             charge = before_request or before_put
             if charge is not None:
@@ -649,7 +652,7 @@ class PublishTarget:
             key for key in plan.shards if uploaded.get(key) == self.manifest.objects[key].sha256
         )
         if apply and candidates:
-            assert self.client is not None
+            assert self.client is not None  # noqa: S101 - apply requires a client
 
             def is_present(key: str) -> tuple[str, bool]:
                 info = self.manifest.objects[key]
@@ -727,7 +730,7 @@ def publish_many(
                 targets, ready, strict=True
             ):
                 client = target.client
-                assert client is not None and pending is not None
+                assert client is not None and pending is not None  # noqa: S101 - apply prepares both
                 if journal is not None and stale_journal:
                     journal.unlink(missing_ok=True)
                 if plan.write_count:
@@ -735,7 +738,7 @@ def publish_many(
                     _atomic_write(pending, marker.encode("ascii"))
                     lock = threading.Lock()
 
-                    def charge() -> None:
+                    def charge(lock: threading.Lock = lock) -> None:
                         with lock:
                             budget.reserve_attempt()
 

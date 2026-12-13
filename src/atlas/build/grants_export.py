@@ -394,7 +394,8 @@ def _national_row(
     source = str(row["source"])
     scope_basis, geography_basis, country = _national_geography(row, usaspending_units)
     url = row.get("url")
-    url = safe_http_url(url)
+    # National awards come from federal sites, which all use https.
+    url = safe_http_url(url) if str(url).startswith("https://") else None
     org = row.get("org")
     type_ror = local_org_ror or row.get("org_ror")
     recipient_type = institution_type(org, type_ror, by_ror, by_name)

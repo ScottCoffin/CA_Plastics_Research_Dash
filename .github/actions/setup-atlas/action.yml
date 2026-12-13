@@ -1,0 +1,38 @@
+name: Set up Atlas
+description: Set up Python and install locked dependencies
+inputs:
+  python-version:
+    description: Python version
+    required: true
+  extras:
+    description: Locked install set
+    required: true
+  node:
+    description: Set up Node.js
+    required: false
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v7
+      with:
+        python-version: ${{ inputs.python-version }}
+        cache: pip
+        cache-dependency-path: |
+          pyproject.toml
+          requirements/lock.txt
+    - uses: actions/setup-node@v4
+      if: inputs.node == 'true'
+      with:
+        node-version: '24'
+    - shell: bash
+      env:
+        INSTALL_SET: ${{ inputs.extras }}
+      run: |
+        case "$INSTALL_SET" in
+          package) python -m pip install -c requirements/lock.txt -e . ;;
+          dev) python -m pip install -c requirements/lock.txt -e '.[dev]' ;;
+          fixture) python -m pip install -c requirements/lock.txt pytest pyyaml ;;
+          roster) python -m pip install -c requirements/lock.txt PyYAML playwright==1.65.2 ;;
+          *) echo 'Unknown install set' >&2; exit 2 ;;
+        esac

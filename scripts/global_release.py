@@ -18,7 +18,8 @@ import urllib.error
 import urllib.request
 from datetime import UTC, datetime
 from pathlib import Path
-from xml.etree import ElementTree
+
+from defusedxml import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -85,7 +86,7 @@ class Stop(Exception):
 
 
 def run(*args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(args, cwd=ROOT, text=True, capture_output=True, check=check)
+    return subprocess.run(args, cwd=ROOT, text=True, capture_output=True, check=check)  # noqa: S603 - caller selects commands
 
 
 def command(*args: str) -> None:
@@ -537,8 +538,12 @@ def pages_commit(plan: dict) -> dict:
         try:
 
             def workgit(*args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
-                return subprocess.run(
-                    ["git", *args], cwd=worktree, text=True, capture_output=True, check=check
+                return subprocess.run(  # noqa: S603 - git subcommands are selected here
+                    ["git", *args],  # noqa: S607 - git is supplied by the runner
+                    cwd=worktree,
+                    text=True,
+                    capture_output=True,
+                    check=check,  # noqa: S607 - git is supplied by the runner
                 )
 
             for name in staged:
@@ -565,7 +570,7 @@ def pages_commit(plan: dict) -> dict:
                 if (worktree / name).is_file()
             ]
             packed = subprocess.run(
-                ["git", "pack-objects", "--stdout"],
+                ["git", "pack-objects", "--stdout"],  # noqa: S607 - git is supplied by the runner
                 cwd=worktree,
                 input=("\n".join(hashes) + "\n").encode(),
                 capture_output=True,
@@ -604,10 +609,10 @@ def pages_commit(plan: dict) -> dict:
 
 
 def get(url: str) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": "atlas-release-check/1.0"})
+    request = urllib.request.Request(url, headers={"User-Agent": "atlas-release-check/1.0"})  # noqa: S310 - release checks use fixed HTTPS hosts
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
+            with urllib.request.urlopen(request, timeout=30) as response:  # noqa: S310 - callers use the fixed HTTPS hosts
                 return response.read()
         except urllib.error.HTTPError as exc:
             if exc.code != 429 and exc.code < 500:

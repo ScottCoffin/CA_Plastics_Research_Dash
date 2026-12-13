@@ -298,7 +298,8 @@ def test_workflow_runs_linkout_check_after_ceden_and_allowlists_output():
     guard = workflow.index("Explain disabled commit guard")
     assert ceden < step < guard
     assert "PYTHONPATH: src" in workflow[step - 200 : step]
-    assert "pip install -c requirements/lock.txt pytest pyyaml" in workflow
+    assert "uses: ./.github/actions/setup-atlas" in workflow
+    assert "extras: fixture" in workflow
     allow = next(line for line in workflow.splitlines() if "git add --" in line)
     assert "docs/api_notes/linkouts_check.json" in allow
     assert "config/" not in allow
