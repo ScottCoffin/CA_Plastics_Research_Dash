@@ -453,6 +453,65 @@ def test_full_mode_without_affected_and_month_rollover(tmp_path, monkeypatch):
     assert json.loads(client.data["ledger/r2_writes/2026-12.json"])["opening"] == 0
 
 
+def test_storage_projection_counts_a_replaced_object_once(tmp_path, monkeypatch):
+    monkeypatch.setattr(release, "ROOT", tmp_path)
+    folder = tmp_path / release.REFRESH
+    folder.mkdir(parents=True)
+    for name, value in {
+        "affected.json": {"slugs": ["france"]},
+        "revision.json": {"revision_id": "r1"},
+        "changes.json": {},
+        "caches.json": {"prefix": "caches/test"},
+    }.items():
+        (folder / name).write_text(json.dumps(value))
+    old = {
+        "schema": "r2-manifest.v1",
+        "objects": {"kept.json": {"bytes": 1_000}, "changed.json": {"bytes": 400}},
+    }
+    raw = json.dumps(old).encode()
+
+    class Info:
+        def __init__(self, size):
+            self.bytes = size
+
+    class Manifest:
+        objects = {key: Info(value["bytes"]) for key, value in old["objects"].items()}
+
+    monkeypatch.setattr(release, "parse_manifest", lambda *_: Manifest)
+    monkeypatch.setattr(release, "lost_files", lambda *_: [])
+    monkeypatch.setattr(release, "selection", lambda *_: (["france"], [], []))
+    row = {
+        "changed_objects": ["changed.json", "new.json"],
+        "manifest_put": True,
+        "bytes": len(raw) + 900,
+    }
+    monkeypatch.setattr(
+        release,
+        "publisher_plan",
+        lambda *_: {"regions": {"france": row}, "totals": {"puts": 3, "bytes": row["bytes"]}},
+    )
+    client = MemoryR2()
+    month = release.datetime.now(release.UTC).strftime("%Y-%m")
+    client.data[f"ledger/r2_writes/{month}.json"] = json.dumps(
+        {"schema": "r2-writes.v1", "month": month, "total": 1, "reservations": {}}
+    ).encode()
+    client.data["regions/france/manifest.json"] = raw
+    monkeypatch.setattr(release, "clients", lambda: (client, client))
+    monkeypatch.setattr(release, "storage_bytes", lambda *_: 5_000)
+
+    # Two buckets of 5,000 bytes. The old copies and the new files both exist afterwards.
+    expected = 10_000 + row["bytes"]
+    monkeypatch.setattr(release, "LIMIT", expected)
+    plan = release.make_plan([], 100)
+    assert plan["projected_storage_bytes"] == expected
+    assert plan["backup_bytes"] == len(raw) + 400
+
+    monkeypatch.setattr(release, "LIMIT", expected - 1)
+    with pytest.raises(release.Stop) as error:
+        release.make_plan([], 100)
+    assert error.value.gate == "storage_limit" and error.value.code == 3
+
+
 def test_http_retries_user_agent_and_watch(monkeypatch, tmp_path):
     calls = []
 

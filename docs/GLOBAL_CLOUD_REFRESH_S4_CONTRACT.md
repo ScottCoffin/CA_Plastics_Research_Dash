@@ -143,3 +143,8 @@ Reading the code and the private store before the first live release found three
    backup copies, because the live pages are 17 days behind. The 60,000 cap stays the default for scheduled runs (amendment 3); the first release is
    started by hand with `max_puts=110000`. The shared ledger held about 527,000 PUTs for December, so it stays under the 800,000 limit.
    Backups and their verification now use 32 workers, as publication does, so that the larger run fits the 270 minute publication budget.
+9. **Storage projection corrected.** Run 49037348174 stopped at the plan, again before any write: "projected storage exceeds 9.5 GB". The sum added
+   the new files and the backup copies to the current use, but a release overwrites fixed keys, so the replaced bytes were counted twice.
+   Measured: 6.61 GB in both buckets, 1.52 GB of changed files, so about 8.1 GB after the release. The projection is now current use, plus backups,
+   plus the net growth of each region. The 9.5 GB limit is unchanged. Backups stay 30 days, so the second or third weekly
+   release may reach the limit; the shadow trial copy in the public bucket (about 2 GB) is the first candidate to remove, with the owner's consent.

@@ -405,26 +405,33 @@ def make_plan(only: list[str], max_puts: int, mode: str = "delta") -> dict:
     if ledger["total"] + planned > 800_000:
         raise Stop("ledger_limit", "monthly PUT budget exceeded", 3)
     backup_bytes = 0
+    growth = 0
     lost: list[str] = []
     for slug, row in published["regions"].items():
         old = public.get(f"regions/{slug}/manifest.json")
+        replaced = 0
         if old:
             manifest = parse_manifest(old, slug)
             if slug in regions:
                 lost += lost_files(manifest.objects, slug)
-            backup_bytes += len(old)
-            backup_bytes += sum(
+            replaced = len(old) + sum(
                 manifest.objects[key].bytes
                 for key in row.get("changed_objects", [])
                 if key in manifest.objects
             )
+            backup_bytes += replaced
+        growth += max(0, row["bytes"] - replaced)
     if lost:
         raise Stop("lost_files", "files would vanish from the live site: " + ", ".join(lost[:10]))
     current = storage_bytes(private) + storage_bytes(public)
-    if current + published["totals"].get("bytes", 0) + backup_bytes > LIMIT:
-        raise Stop("storage_limit", "projected storage exceeds 9.5 GB", 3)
+    # The release overwrites fixed keys, so a replaced object leaves only its backup copy behind.
+    projected = current + backup_bytes + growth
+    print(f"Storage: {current} bytes now, {backup_bytes} backup, {growth} growth, {projected} peak")
+    if projected > LIMIT:
+        raise Stop("storage_limit", f"projected storage {projected} bytes exceeds 9.5 GB", 3)
     plan["storage_bytes"] = current
     plan["backup_bytes"] = backup_bytes
+    plan["projected_storage_bytes"] = projected
     save_plan(plan)
     return plan
 
