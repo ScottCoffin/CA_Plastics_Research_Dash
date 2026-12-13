@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 // Region pages (REG-1, docs/REGION_PAGES.md): one shared component renders every region from
 // data/<slug>/region.json (schema region-v1). The front end never branches on the region. The page
 // markup is static in framework/src/<slug>/index.md (header and root div); this module fills the
@@ -24,10 +25,7 @@ export function publicText(value) {
 }
 
 // Only http(s) links are rendered (region.yml is hand-written; no javascript: or relative targets).
-export function safeUrl(url) {
-  const value = typeof url === "string" ? url.trim() : "";
-  return /^https?:\/\/[^\s"<>]+$/i.test(value) ? value : null;
-}
+export const safeUrl = safeHttpUrl;
 
 // OpenAlex author ids ("A123...") link to the public author page; anything else gets no link.
 export function openalexAuthorUrl(id) {
@@ -274,7 +272,7 @@ export function smallScopeHtml(model, works = [], authors = [], funders = []) {
     const tags = [...list(w.domain_tags), ...list(w.facet_tags)];
     const chips = topics && tags.length ? `<div class="topic-chips">${topics.sortTags(tags).map((t) => topics.chip(t)).join("")}</div>` : "";
     const names = list(w.authors).map((n) => (byName.has(n) ? `<a href="${escapeHtml(authorProfileUrl(byName.get(n)))}">${escapeHtml(n)}</a>` : escapeHtml(n))).join(", ");
-    const title = w.doi ? `<a href="${escapeHtml(w.doi)}" rel="noreferrer">${escapeHtml(w.title || "Untitled work")}</a>` : escapeHtml(w.title || "Untitled work");
+    const title = safeHttpUrl(w.doi) ? `<a href="${escapeHtml(safeHttpUrl(w.doi))}" rel="noreferrer">${escapeHtml(w.title || "Untitled work")}</a>` : escapeHtml(w.title || "Untitled work");
     return `<li class="rg-work"><h3>${title}</h3>${names ? `<p>${names}</p>` : ""}<p class="rg-note">${escapeHtml(w.journal || "Journal not listed")} · ${escapeHtml(w.year || "Year unavailable")} · cited by ${escapeHtml(formatCount(w.cited_by_count || 0))}${w.is_oa ? " · open access" : ""}</p>${chips}</li>`;
   }).join("");
   const authorRows = list(authors).slice(0, 50).map((a) => `<li><span class="rg-list-name">${a.author_id ? `<a href="${escapeHtml(authorProfileUrl(a.author_id))}">${escapeHtml(a.name || "Unnamed author")}</a>` : escapeHtml(a.name || "Unnamed author")}</span><span class="rg-list-count">${escapeHtml(formatCount(a.work_count ?? a.ca_works_count ?? 0))} works</span></li>`).join("");

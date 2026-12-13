@@ -1,10 +1,11 @@
+import {safeHttpUrl} from "./safe_url.js";
 // Institution detail page (INST-PAGE), reached as institution#inst=<id>[&section=experts|publications|topics].
 // DOM only: every calculation lives in institution_model.js. The publications list is the shared
 // works table (ev_table.js), limited to this institution's works and to the chosen topic.
 import "./shared/topics.js";
 import {authorProfileHref, loadJson, escapeHtml, classicUrl, regionName, REGION_NAMES, regionSlug} from "./atlas.js";
 import {mountWorksTable} from "./ev_table.js";
-import {normaliseRows, safeHttpUrl} from "./ev_table_model.js";
+import {normaliseRows} from "./ev_table_model.js";
 import {institutionTypeLabel} from "./shared/labels.js";
 import {icon} from "./shared/icons.js";
 import {
@@ -307,8 +308,9 @@ function disclosureHtml(network) {
 }
 
 function networkNameHtml(network) {
-  return network.url
-    ? `<a href="${escapeHtml(network.url)}">${escapeHtml(network.name)}</a>`
+  const url = safeHttpUrl(network.url);
+  return url
+    ? `<a href="${escapeHtml(url)}">${escapeHtml(network.name)}</a>`
     : escapeHtml(network.name);
 }
 
@@ -332,12 +334,12 @@ function hostedNetworkHtml(network) {
     ? `<img class="inst-network-logo" src="${escapeHtml(classicUrl(network.logo.path))}" alt="" width="64" height="64" loading="lazy">`
     : "";
   const steward = network.steward
-    ? `<p class="inst-network-steward">Hosted by ${network.steward_source
-      ? `<a href="${escapeHtml(network.steward_source)}">${escapeHtml(network.steward)}</a>`
+    ? `<p class="inst-network-steward">Hosted by ${safeHttpUrl(network.steward_source)
+      ? `<a href="${escapeHtml(safeHttpUrl(network.steward_source))}">${escapeHtml(network.steward)}</a>`
       : escapeHtml(network.steward)}</p>`
     : "";
   const description = network.description
-    ? `<p class="inst-network-description">“${escapeHtml(network.description)}”${network.description_source ? ` (<a href="${escapeHtml(network.description_source)}">source</a>)` : ""}</p>`
+    ? `<p class="inst-network-description">“${escapeHtml(network.description)}”${safeHttpUrl(network.description_source) ? ` (<a href="${escapeHtml(safeHttpUrl(network.description_source))}">source</a>)` : ""}</p>`
     : "";
   const focus = network.focus_areas.length
     ? `<p class="inst-network-label">Focus areas</p><ul class="inst-network-focus">${network.focus_areas.map((area) => `<li class="inst-chip">${escapeHtml(area)}</li>`).join("")}</ul>`
@@ -349,7 +351,7 @@ function hostedNetworkHtml(network) {
   const summary = contributorSummary(network);
   const related = network.related_links.length
     ? linkListHtml("Related links", network.related_links.map((link) =>
-      `<li><a href="${escapeHtml(link.url)}">${escapeHtml(link.label)}</a></li>`))
+      `<li>${safeHttpUrl(link.url) ? `<a href="${escapeHtml(safeHttpUrl(link.url))}">${escapeHtml(link.label)}</a>` : escapeHtml(link.label)}</li>`))
     : "";
   return `<article class="inst-network"><div class="inst-network-head">${logo}`
     + `<div class="inst-network-title"><h3>${networkNameHtml(network)}</h3>${steward}</div></div>`

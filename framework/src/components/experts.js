@@ -7,6 +7,7 @@ import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
 import {loadAuthorPhotos, withOpenPhoto} from "./author_photos.js";
+import {createModalDrawer} from "./modal_drawer.js";
 import {loadJson, regionFileUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
@@ -68,6 +69,7 @@ const state = {
 };
 let controller = null;
 let updatePager = null;
+let modal = null;
 
 function summaries() {
   if (!state.summaries) {
@@ -380,10 +382,11 @@ async function openDrawer(authorId) {
   if ($("researcher-drawer").hidden) state.drawerPrevious = document.activeElement;
   $("researcher-drawer").hidden = false;
   $("drawer-backdrop").hidden = false;
-  $("drawer-issue-link").href = profileCorrectionUrl(authorId, authorId);
-  $("drawer-content").innerHTML = '<p class="detail-meta">Loading researcher details…</p>';
-  $("drawer-close").focus();
+  modal.open();
   try {
+    $("drawer-issue-link").href = profileCorrectionUrl(authorId, authorId);
+    $("drawer-content").innerHTML = '<p class="detail-meta">Loading researcher details…</p>';
+    $("drawer-close").focus();
     const scoped = Boolean(state.scope);
     const aggregate = Boolean(state.scope?.aggregate);
     const detailRequest = aggregate ? Promise.resolve(null) : fetch(regionFileUrl(state.currentScope, `authors/${encodeURIComponent(authorId)}.json`), {cache: "no-cache"}).catch((error) => {
@@ -450,7 +453,10 @@ async function openDrawer(authorId) {
     }
     $("drawer-content").querySelectorAll(".coauthor-link").forEach((button) => button.addEventListener("click", () => openDrawer(button.dataset.authorId)));
   } catch (error) {
-    if (request === state.drawerRequest) $("drawer-content").innerHTML = `<p class="empty">${escapeHtml(error.message)}</p>`;
+    if (request === state.drawerRequest) {
+      closeDrawer();
+      $("expert-state").textContent = error.message;
+    }
   }
 }
 
@@ -510,6 +516,7 @@ function closeDrawer() {
   state.drawerRequest += 1;
   $("researcher-drawer").hidden = true;
   $("drawer-backdrop").hidden = true;
+  modal?.close();
   if (state.drawerPrevious && typeof state.drawerPrevious.focus === "function") state.drawerPrevious.focus();
 }
 
@@ -698,9 +705,14 @@ function bindEvents(signal) {
   $("drawer-close").addEventListener("click", closeDrawer, {signal});
   $("drawer-backdrop").addEventListener("click", closeDrawer, {signal});
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !$("researcher-drawer").hidden) closeDrawer();
+    if (!$("researcher-drawer").hidden) {
+      if (event.key === "Escape") closeDrawer();
+      else modal.keydown(event);
+    }
   }, {signal});
+  window.addEventListener("pagehide", () => modal?.close(), {signal});
   window.addEventListener("hashchange", () => {
+    if (!$("researcher-drawer").hidden) closeDrawer();
     // The page comes from the hash, so Back and Forward restore it.
     readHash();
     if (state.data) {
@@ -723,8 +735,16 @@ function bindEvents(signal) {
 
 // Called once from experts.md. Re-running (Framework re-renders the page) aborts the previous listeners.
 export function mountExperts(scope = regionSlug()) {
+  modal?.close();
   if (controller) controller.abort();
   controller = new AbortController();
+  modal = createModalDrawer($("researcher-drawer"), document, [$("drawer-backdrop")]);
+  const drawer = $("researcher-drawer");
+  const observer = new MutationObserver(() => {
+    if (!drawer.isConnected) { modal?.close(); observer.disconnect(); }
+  });
+  observer.observe(document.body, {childList: true, subtree: true});
+  controller.signal.addEventListener("abort", () => { modal?.close(); observer.disconnect(); }, {once: true});
   state.data = null;
   state.scope = null;
   state.currentScope = scope;

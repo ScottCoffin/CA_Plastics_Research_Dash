@@ -18,9 +18,10 @@ const distinctWorks = (works) => {
   });
 };
 const safeHttps = (value) => {
+  if (typeof value !== "string" || !/^https:\/\/[^\s<>"'\\]+$/i.test(value) || /^https:\/\/[^/?#]*@/i.test(value)) return "";
   try {
-    const url = new URL(text(value));
-    return url.protocol === "https:" ? url.href : "";
+    const url = new URL(value);
+    return url.protocol === "https:" && url.hostname && !url.username && !url.password ? url.href : "";
   } catch {
     return "";
   }

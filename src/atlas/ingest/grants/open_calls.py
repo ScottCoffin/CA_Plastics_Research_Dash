@@ -30,6 +30,7 @@ from pathlib import Path
 from typing import Any
 
 from atlas.nlp.labels import classify_plastic_text
+from atlas.util.safe_url import safe_http_url
 
 SOURCE_URL = (
     "https://publish.data.ca.gov/dataset/e1b1c799-cdd4-4219-af6d-93b79747fffb/"
@@ -172,7 +173,7 @@ def build_payload(
                 "agency": _clean(row.get("AgencyDept")),
                 "deadline": normalise_deadline(row.get("ApplicationDeadline")),
                 "status": _clean(row.get("Status")).casefold(),
-                "url": _clean(row.get("GrantURL")) or None,
+                "url": safe_http_url(_clean(row.get("GrantURL"))),
                 "categories": [
                     c.strip() for c in _clean(row.get("Categories")).split(";") if c.strip()
                 ],

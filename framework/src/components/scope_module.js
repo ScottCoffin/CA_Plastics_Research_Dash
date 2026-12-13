@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 import {REGION_SLUGS, regionName, regionSlug, rootDataUrl} from "./atlas.js";
 import {amountValue, formatAmount} from "./federal_awards.js";
 
@@ -31,13 +32,8 @@ function element(documentImpl, tag, className, text) {
 }
 
 function httpsHref(value) {
-  if (typeof value !== "string") return null;
-  try {
-    const url = new URL(value);
-    return url.protocol === "https:" && url.hostname ? url.href : null;
-  } catch {
-    return null;
-  }
+  const url = safeHttpUrl(value);
+  return url?.startsWith("https://") ? url : null;
 }
 
 export function renderScopeModule(container, payload, slug, module, documentImpl = globalThis.document) {

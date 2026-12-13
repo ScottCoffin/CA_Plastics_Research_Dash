@@ -2,6 +2,20 @@
 # See docs/SECURITY.md (Dependency policy) for how lock updates are reviewed.
 version: 2
 updates:
+  - package-ecosystem: "npm"
+    directory: "/framework"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Etc/UTC"
+    open-pull-requests-limit: 3
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
   - package-ecosystem: "pip"
     directory: "/"
     schedule:

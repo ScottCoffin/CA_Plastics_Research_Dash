@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 import {globalDataUrl, regionDataUrl, regionFileUrl, escapeHtml} from "./atlas.js";
 import {ATLAS_REGIONS} from "./region_registry.js";
 import {loadFederalCalls, renderFederalCalls} from "./federal_calls.js";
@@ -111,7 +112,8 @@ const CA_CALLS = {
   render: (payload) => {
     const calls = Array.isArray(payload.calls) ? payload.calls : [];
     return calls.length ? `<ul class="open-calls-list" aria-label="Open plastic-related funding calls">${calls.map((call) => {
-      const title = call.url ? `<a href="${escapeHtml(call.url)}" target="_blank" rel="noreferrer">${escapeHtml(call.title)}</a>` : escapeHtml(call.title);
+      const url = safeHttpUrl(call.url);
+      const title = url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noreferrer">${escapeHtml(call.title)}</a>` : escapeHtml(call.title);
       return `<li>${title}<br><small>${escapeHtml(call.agency)} · Deadline: ${escapeHtml(call.deadline)} · Status: ${escapeHtml(call.status)}</small></li>`;
     }).join("")}</ul>` : '<p class="empty">No open plastic-related calls right now</p>';
   },

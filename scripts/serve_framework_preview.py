@@ -44,12 +44,16 @@ def resolve(url_path: str, site: Path, dist: Path) -> Path | None:
     return target if target.is_file() else None
 
 
-def resolve_assembled(url_path: str, root: Path) -> Path | None:
+def resolve_assembled(url_path: str, root: Path, root_mode: bool = False) -> Path | None:
     """Map a request path inside an assembled site (scripts/assemble_site.py), app at the root."""
     path = unquote(urlsplit(url_path).path)
-    if not path.startswith(PREFIX + "/"):
+    if root_mode:
+        relative = path.lstrip("/")
+    elif path.startswith(PREFIX + "/"):
+        relative = path[len(PREFIX) + 1 :]
+    else:
         return None
-    target = (root / path[len(PREFIX) + 1 :]).resolve()
+    target = (root / relative).resolve()
     if root.resolve() not in (target, *target.parents):
         return None
     if target.suffix == "" and target.with_suffix(".html").is_file():
@@ -63,10 +67,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     site: Path = ROOT / "site"
     dist: Path = ROOT / "framework" / "dist"
     assembled: Path | None = None
+    root_mode = False
 
     def translate_path(self, path: str) -> str:  # noqa: D102 - stdlib override
         if self.assembled is not None:
-            target = resolve_assembled(path, self.assembled)
+            target = resolve_assembled(path, self.assembled, self.root_mode)
         else:
             target = resolve(path, self.site, self.dist)
         return str(target) if target else str(ROOT / "__missing__")
@@ -76,9 +81,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 
 def make_server(
-    port: int, dist: str = "dist", assembled: str | None = None
+    port: int, dist: str = "dist", assembled: str | None = None, root_mode: bool = False
 ) -> http.server.ThreadingHTTPServer:
-    attrs: dict[str, Path | None] = {"dist": ROOT / "framework" / dist}
+    attrs: dict[str, Path | bool | None] = {
+        "dist": ROOT / "framework" / dist,
+        "root_mode": root_mode,
+    }
     if assembled:
         attrs["assembled"] = (ROOT / assembled).resolve()
     handler = type("PreviewHandler", (Handler,), attrs)
@@ -106,8 +114,9 @@ def main() -> None:
         default=None,
         help="serve a folder built by scripts/assemble_site.py (app at the root) instead",
     )
+    parser.add_argument("--root", action="store_true", help="serve assembled routes at /")
     args = parser.parse_args()
-    server = make_server(args.port, args.dist, args.assembled)
+    server = make_server(args.port, args.dist, args.assembled, args.root)
     if args.assembled:
         print(f"Serving http://127.0.0.1:{args.port}{PREFIX}/  (assembled site {args.assembled})")
     else:

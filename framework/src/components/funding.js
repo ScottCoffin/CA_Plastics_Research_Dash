@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 // Funding view for the Framework shell (AT-5b). A lift-and-shift of the classic site's Funding tab
 // (site/index.html: loadOpenCalls..showFunding and the funding event bindings). Markup, labels,
 // filters, sorting, paging, charts and the CSV export follow the classic code. The differences:
@@ -334,8 +335,9 @@ export function grantFlagBadge(value) {
 }
 
 export function grantRowHtml(row, sectorLabels = {}, geography = {key: "ca", value: (item) => item.ca_led === true ? "Yes" : item.ca_led === false ? "No" : "Unknown"}, config = {}) {
-  const title = row.url
-    ? `<a href="${escapeHtml(row.url)}" target="_blank" rel="noreferrer">${escapeHtml(row.title)}</a>`
+  const url = safeHttpUrl(row.url);
+  const title = url
+    ? `<a href="${escapeHtml(url)}" target="_blank" rel="noreferrer">${escapeHtml(row.title)}</a>`
     : escapeHtml(row.title);
   const people = row.pi_names.length ? `<br><small>${escapeHtml(row.pi_names.join("; "))}</small>` : "";
   const tags = row.domain_tags.length ? `<div class="topic-chips">${AtlasTopics.sortTags([...row.domain_tags]).map((tag) => AtlasTopics.chip(tag)).join("")}</div>` : "";

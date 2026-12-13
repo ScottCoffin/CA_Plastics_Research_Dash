@@ -25,7 +25,7 @@
           "name": "CA Plastics Research Atlas",
           "description": "Researchers, institutions and works in plastic-related research connected to California, built from public bibliographic data.",
           "url": "https://plastiverse.live/",
-          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "license": "https://creativecommons.org/licenses/by-nc/4.0/",
           "identifier": "https://doi.org/10.5281/zenodo.24124016",
           "spatialCoverage": "California",
           "temporalCoverage": "1950/..",
@@ -1651,9 +1651,10 @@
         }
         // Returns only http(s) URLs (escaped by the caller), or "" for anything else.
         function safeHttpUrl(value) {
+          if (typeof value !== "string" || !/^https?:\/\/[^\s<>"'\\]+$/i.test(value) || /^https?:\/\/[^/?#]*@/i.test(value)) return "";
           try {
-            const url = new URL(String(value ?? "").trim());
-            return ["http:", "https:"].includes(url.protocol) ? url.href : "";
+            const url = new URL(value);
+            return ["http:", "https:"].includes(url.protocol) && url.hostname && !url.username && !url.password ? url.href : "";
           } catch {
             return "";
           }

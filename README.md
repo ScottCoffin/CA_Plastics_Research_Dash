@@ -20,7 +20,7 @@ The precision audit of the search query, with its review app, is described in
 
 ## Development
 
-Requires Python 3.11 or newer.
+Requires Python 3.11 or newer. CI uses 3.11, and the full test run before a push also covers 3.14.
 
 ```bash
 make setup

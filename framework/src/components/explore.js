@@ -6,6 +6,7 @@ import {globalDataUrl, siteRoot} from "./atlas.js";
 import {attachMapGestures, boundaryPaths, foldName, frameXY, mountPlaceSearch, placeExtent, placeRows} from "./world_map.js";
 import {denominatorShare, readDenominators} from "./v4_trend_model.js";
 import {mountExploreSignpost} from "./explore_signpost.js";
+import {createModalDrawer} from "./modal_drawer.js";
 
 // A page-local place index loader. Failed requests leave the country fallback available and can be retried.
 export function createLazyPlaceLoader(fetchPlaces, fallbackRows, toRows = placeRows) {
@@ -142,6 +143,12 @@ export async function mountExplore(root) {
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   // Global listeners outlive the page when Framework's router swaps pages; they stop once root is gone.
   const attached = () => root.isConnected;
+  const menuModal = createModalDrawer($("#drawer"), document);
+  const menuObserver = new MutationObserver(() => {
+    if (!attached()) { menuModal.close(); menuObserver.disconnect(); }
+  });
+  menuObserver.observe(document.body, {childList: true, subtree: true});
+  window.addEventListener("pagehide", () => menuModal.close(), {once: true});
 
   // ---- model ----------------------------------------------------------------------------
   const C = Object.fromEntries(D.countries.map((c) => [c.iso, c]));
@@ -285,6 +292,7 @@ export async function mountExplore(root) {
   document.addEventListener("keydown", (e) => {
     if (!attached()) return;
     if (e.key === "Escape") { if (openPop) closePop(); else if ($("#drawer").classList.contains("open")) closeDrawer(); }
+    if ($("#drawer").classList.contains("open")) menuModal.keydown(e);
     if (openPop && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
       const items = [...openPop.el.querySelectorAll(".opt")];
       const i = items.indexOf(document.activeElement);
@@ -395,8 +403,8 @@ export async function mountExplore(root) {
     panel.focus({preventScroll: true});
     panel.scrollIntoView({block: "start"});
   }
-  function openDrawer() { renderDrawer(); $("#drawer").classList.add("open"); $("#scope-btn").setAttribute("aria-expanded", "true"); $("#drawer-x").focus(); }
-  function closeDrawer(focus = true) { $("#drawer").classList.remove("open"); $("#scope-btn").setAttribute("aria-expanded", "false"); if (focus) $("#scope-btn").focus(); }
+  function openDrawer() { renderDrawer(); $("#drawer").classList.add("open"); menuModal.open(); $("#scope-btn").setAttribute("aria-expanded", "true"); $("#drawer-x").focus(); }
+  function closeDrawer(focus = true) { $("#drawer").classList.remove("open"); menuModal.close(); $("#scope-btn").setAttribute("aria-expanded", "false"); if (focus) $("#scope-btn").focus(); }
   $("#scope-btn").addEventListener("click", openDrawer);
   $("#drawer-x").addEventListener("click", () => closeDrawer());
   $("#drawer .scrim").addEventListener("click", () => closeDrawer());

@@ -32,6 +32,7 @@ from atlas.build.grant_sectors import SectorRules, load_sector_rules
 from atlas.ingest.grants.dedupe import cluster_rows
 from atlas.ingest.grants.normalize import grant_plastic_decision
 from atlas.nlp.labels import _taxonomy_tags
+from atlas.util.safe_url import safe_http_url
 
 SCHEMA_VERSION = "s8.10"
 PI_LIMIT = 3
@@ -267,7 +268,7 @@ def export_row(
         "funder_type": funder_type(source),
         "program": row.get("program") or None,
         "funder_chain": _strings(row.get("funder_chain")),
-        "url": row.get("url") or None,
+        "url": safe_http_url(row.get("url")),
         "plastic_related": row.get("plastic_related"),
         "domain_tags": _strings(row.get("domain_tags")),
         "ca_led": row.get("ca_led"),
@@ -393,8 +394,7 @@ def _national_row(
     source = str(row["source"])
     scope_basis, geography_basis, country = _national_geography(row, usaspending_units)
     url = row.get("url")
-    if not isinstance(url, str) or not url.startswith("https://"):
-        url = None
+    url = safe_http_url(url)
     org = row.get("org")
     type_ror = local_org_ror or row.get("org_ror")
     recipient_type = institution_type(org, type_ror, by_ror, by_name)

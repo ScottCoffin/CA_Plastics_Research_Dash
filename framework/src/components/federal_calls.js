@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 import {globalDataUrl} from "./atlas.js";
 
 const SOURCE_INFO = Object.freeze({
@@ -13,12 +14,8 @@ export function escapeHtml(value) {
 }
 
 function httpsUrl(value) {
-  try {
-    const url = new URL(String(value));
-    return url.protocol === "https:" ? url.href : null;
-  } catch {
-    return null;
-  }
+  const url = safeHttpUrl(value);
+  return url?.startsWith("https://") ? url : null;
 }
 
 function displayDate(value, fallback) {

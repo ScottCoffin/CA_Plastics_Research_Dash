@@ -9,6 +9,8 @@ on:
       - "site/assets/**"
       - "config/a11y_baseline.json"
       - "scripts/check_a11y.py"
+      - "config/lighthouse_limits.json"
+      - "scripts/check_lighthouse_limits.py"
   pull_request:
   workflow_dispatch:
 
@@ -41,7 +43,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
           cache-dependency-path: framework/package-lock.json
 
@@ -62,31 +64,27 @@ jobs:
 
       - name: Start local server for Lighthouse
         run: |
-          python scripts/serve_framework_preview.py --assembled scratch/a11y_site --port 8765 > /tmp/a11y-http.log 2>&1 &
+          python scripts/serve_framework_preview.py --assembled scratch/a11y_site --root --port 8765 > /tmp/a11y-http.log 2>&1 &
           for attempt in $(seq 1 20); do
-            if curl --fail --silent http://127.0.0.1:8765/CA_Plastics_Research_Dash/ > /dev/null; then exit 0; fi
+            if curl --fail --silent http://127.0.0.1:8765/ > /dev/null; then exit 0; fi
             sleep 1
           done
           cat /tmp/a11y-http.log
           exit 1
 
-      - name: Run Lighthouse reports
-        continue-on-error: true
+      - name: Run blocking Lighthouse limits
         run: |
           mkdir -p scratch/lighthouse
-          for page in landing explore groups california funding; do
-            case "$page" in
-              landing) path="" ;;
-              explore) path="explore" ;;
-              groups) path="groups" ;;
-              california) path="california/" ;;
-              funding) path="funding" ;;
-            esac
-            npx --yes lighthouse@12.8.2 "http://127.0.0.1:8765/CA_Plastics_Research_Dash/$path" \
+          failed=0
+          for route in / /explore /world/ /california/authors /france/evidence /funding; do
+            page=$(printf '%s' "$route" | tr '/ ' '__')
+            npx --yes lighthouse@12.8.2 "http://127.0.0.1:8765$route" \
               --output=json --output-path="scratch/lighthouse/$page.json" \
               --chrome-flags="--headless=new --no-sandbox" \
               --only-categories=accessibility,performance
+            python scripts/check_lighthouse_limits.py "scratch/lighthouse/$page.json" --route "$route" || failed=1
           done
+          exit "$failed"
 
       - name: Upload audit reports
         if: always()

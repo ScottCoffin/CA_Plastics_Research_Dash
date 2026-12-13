@@ -13,6 +13,7 @@ import yaml
 from atlas.dataset_discovery import canonical_doi
 from atlas.ingest.monitoring.registry import load_registry
 from atlas.regions.scope import region_data_dir
+from atlas.util.safe_url import safe_http_url
 
 SCHEMA_VERSION = "s7.5"
 PUBLICATION_PATH = Path("config/monitoring_publication.yml")
@@ -56,13 +57,13 @@ def _public_dataset(entry: dict[str, Any]) -> dict[str, Any]:
         "sample_matrix": entry["sample_matrix"],
         "plastic_classes": entry["plastic_classes"],
         "access_tier": entry["access_tier"],
-        "url": entry["url"],
+        "url": safe_http_url(entry["url"]),
         "access_method": entry["access_method"],
         "format": entry["format"],
         "cadence": entry["cadence"],
         "license": entry["license"],
         "provenance_type": entry["provenance_type"],
-        "provenance_url": entry["provenance_url"],
+        "provenance_url": safe_http_url(entry["provenance_url"]),
         "provenance_note": entry["provenance_note"],
         "evidence_excerpt": entry.get("evidence_excerpt"),
         "last_checked": _date_text(entry["last_checked"]),
@@ -167,7 +168,7 @@ def build_monitoring_payload(
             dataset["measurement_status"] = "published_rights_cleared"
             dataset["publication_license"] = {
                 "id": clearance["license"],
-                "url": clearance.get("license_url"),
+                "url": safe_http_url(clearance.get("license_url")),
                 "basis": clearance["basis"],
             }
             dataset["citation"] = clearance["attribution"]

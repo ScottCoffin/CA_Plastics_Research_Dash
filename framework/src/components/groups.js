@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 // Community groups page (CG-13, Add-on A4; docs/BFFP.md §9.2-§9.3). The page is /groups (framework/src/groups.md).
 // It renders the coverage panel, the roster table with its filters, and the group card from
 // site/data/global/groups/groups.json and coverage.json. Pure helpers are exported for the Node runtime test
@@ -70,10 +71,7 @@ export function countryLabel(group) {
 }
 
 // Only http(s) links are rendered (no javascript: targets).
-export function safeUrl(url) {
-  const value = typeof url === "string" ? url.trim() : "";
-  return /^https?:\/\/[^\s"<>]+$/i.test(value) ? value : null;
-}
+export const safeUrl = safeHttpUrl;
 
 export function provenanceLine(group) {
   return group?.bffp_listed && group.bffp_listed_asof ? `Listed as a BFFP member as of ${group.bffp_listed_asof}` : "";

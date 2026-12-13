@@ -10,9 +10,10 @@
   }
   // Only http(s) URLs are returned (callers escape them again for attributes); anything else is "".
   function safeHttpUrl(value) {
+    if (typeof value !== "string" || !/^https?:\/\/[^\s<>"'\\]+$/i.test(value) || /^https?:\/\/[^/?#]*@/i.test(value)) return "";
     try {
-      const url = new URL(String(value ?? "").trim());
-      return ["http:", "https:"].includes(url.protocol) ? url.href : "";
+      const url = new URL(value);
+      return ["http:", "https:"].includes(url.protocol) && url.hostname && !url.username && !url.password ? url.href : "";
     } catch {
       return "";
     }

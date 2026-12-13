@@ -1,3 +1,4 @@
+import {safeHttpUrl} from "./safe_url.js";
 // Policy page: the curated DTSC microplastics regulatory timeline (Add-on A2 §7 Part B, EM-18)
 // and the OPC Solutions track (Part A, EM-17). Reference information with outbound links only; it
 // makes no statement about implementation, enforcement or effectiveness. The date text is
@@ -19,12 +20,7 @@ const KIND_LABELS = {
 
 // Only https links are shown (the YAML validator enforces this too).
 export function isHttps(url) {
-  if (typeof url !== "string") return false;
-  try {
-    return new URL(url).protocol === "https:";
-  } catch {
-    return false;
-  }
+  return Boolean(safeHttpUrl(url)?.startsWith("https://"));
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

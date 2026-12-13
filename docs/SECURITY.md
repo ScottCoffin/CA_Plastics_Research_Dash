@@ -16,7 +16,7 @@ supply-chain rules, runtime requirements and incident steps. Checked offline by
 
 - Workflows install with the lock as a constraint:
   `python -m pip install -c requirements/lock.txt -e ".[dev]"`.
-- Dependabot opens weekly (Monday 09:00 UTC) pip and GitHub Actions update PRs in
+- Dependabot opens weekly (Monday 09:00 UTC) pip, npm (`/framework`) and GitHub Actions update PRs in
   `.github/dependabot.yml`. Minor and patch updates are grouped into one PR per ecosystem.
 - When a Dependabot PR changes `pyproject.toml` or `requirements/lock.txt`, regenerate the
   lock on that branch with the command above, then run the verification below before merging.
