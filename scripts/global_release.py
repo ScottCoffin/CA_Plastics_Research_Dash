@@ -67,6 +67,8 @@ GENERATED = frozenset(
         "src/atlas/regions/hosting_sizes.json",
         "site/assets/pv-profile.css",
         "site/assets/pv-tokens.css",
+        # Built from countries.json, which the release replaces. The ingest owns the other files.
+        "site/data/california/region.json",
     }
 )
 ISSUE = "Weekly country refresh needs attention"

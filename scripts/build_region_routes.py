@@ -224,7 +224,7 @@ def render_regions_json(
         )
     if aggregate_routes:
         for slug, name, kind, parent in AGGREGATES:
-            # A delta release builds only the changed scopes; the others keep their published counts.
+            # A delta release builds only the changed scopes; the others keep their counts.
             if aggregate_root is None or not (aggregate_root / slug / "region.json").is_file():
                 previous_aggregate = previous.get(slug) or {}
                 works = previous_aggregate.get("works")

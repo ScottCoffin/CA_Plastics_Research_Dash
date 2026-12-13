@@ -1,6 +1,6 @@
 {
   "schema_version": "region-v1",
-  "generated_at": "2026-11-26T01:15:33Z",
+  "generated_at": "2026-12-13T00:32:07Z",
   "slug": "california",
   "name": "California",
   "iso": "US-CA",
@@ -11,10 +11,10 @@
     "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
   },
   "stats": {
-    "works_total": 1972,
+    "works_total": 1989,
     "first_year": 1957,
     "last_complete_year": 2025,
-    "works_with_pmid": 861
+    "works_with_pmid": 868
   },
   "works_by_year": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "year": 2026,
-      "count": 321,
+      "count": 338,
       "partial": true
     }
   ],
@@ -307,7 +307,7 @@
     {
       "id": "T10753",
       "name": "Microplastics and Plastic Pollution",
-      "count": 990
+      "count": 997
     },
     {
       "id": "T10661",
@@ -317,7 +317,7 @@
     {
       "id": "T10389",
       "name": "Polymer crystallization and properties",
-      "count": 48
+      "count": 49
     },
     {
       "id": "T10060",
@@ -327,7 +327,7 @@
     {
       "id": "T10075",
       "name": "Atmospheric chemistry and aerosols",
-      "count": 22
+      "count": 23
     },
     {
       "id": "T10190",
@@ -340,13 +340,13 @@
       "count": 18
     },
     {
-      "id": "T10659",
-      "name": "Marine animal studies overview",
-      "count": 16
-    },
-    {
       "id": "T11119",
       "name": "Urban Stormwater Management Solutions",
+      "count": 17
+    },
+    {
+      "id": "T10659",
+      "name": "Marine animal studies overview",
       "count": 16
     },
     {
@@ -382,28 +382,28 @@
       "name": "University of California, Riverside",
       "ror": "https://ror.org/03nawhv43",
       "type": "education",
-      "works": 130
+      "works": 131
     },
     {
       "id": "I36258959",
       "name": "University of California San Diego",
       "ror": "https://ror.org/0168r3w48",
       "type": "education",
-      "works": 109
+      "works": 112
     },
     {
       "id": "I154570441",
       "name": "University of California, Santa Barbara",
       "ror": "https://ror.org/02t274463",
       "type": "education",
-      "works": 104
+      "works": 107
     },
     {
       "id": "I161318765",
       "name": "University of California, Los Angeles",
       "ror": "https://ror.org/046rm7j60",
       "type": "education",
-      "works": 100
+      "works": 102
     },
     {
       "id": "I26538001",
@@ -413,25 +413,25 @@
       "works": 82
     },
     {
-      "id": "I150209017",
-      "name": "Scripps Institution of Oceanography",
-      "ror": "https://ror.org/04v7hvq31",
-      "type": "facility",
-      "works": 63
-    },
-    {
       "id": "I1174212",
       "name": "University of Southern California",
       "ror": "https://ror.org/03taz7m60",
       "type": "education",
-      "works": 61
+      "works": 65
+    },
+    {
+      "id": "I150209017",
+      "name": "Scripps Institution of Oceanography",
+      "ror": "https://ror.org/04v7hvq31",
+      "type": "facility",
+      "works": 65
     },
     {
       "id": "I204250578",
       "name": "University of California, Irvine",
       "ror": "https://ror.org/04gyf1771",
       "type": "education",
-      "works": 51
+      "works": 52
     },
     {
       "id": "I185103710",
@@ -452,7 +452,7 @@
       "name": "California Polytechnic State University",
       "ror": "https://ror.org/001gpfp45",
       "type": "education",
-      "works": 37
+      "works": 38
     },
     {
       "id": "I180670191",
@@ -529,13 +529,13 @@
       "works": 16
     },
     {
-      "id": "A5004267363",
-      "name": "Jamie Leonard",
-      "works": 15
+      "id": "A5029871622",
+      "name": "Susannah L. Scott",
+      "works": 16
     },
     {
-      "id": "A5023645209",
-      "name": "Eunha Hoh",
+      "id": "A5004267363",
+      "name": "Jamie Leonard",
       "works": 15
     }
   ],
@@ -543,27 +543,27 @@
     {
       "iso": "CN",
       "name": "China",
-      "works": 255
+      "works": 258
     },
     {
       "iso": "CA",
       "name": "Canada",
-      "works": 159
+      "works": 160
     },
     {
       "iso": "GB",
       "name": "United Kingdom",
-      "works": 150
+      "works": 152
     },
     {
       "iso": "AU",
       "name": "Australia",
-      "works": 116
+      "works": 118
     },
     {
       "iso": "DE",
       "name": "Germany",
-      "works": 101
+      "works": 102
     },
     {
       "iso": "NL",
@@ -573,7 +573,7 @@
     {
       "iso": "IT",
       "name": "Italy",
-      "works": 66
+      "works": 67
     },
     {
       "iso": "FR",
@@ -583,7 +583,7 @@
     {
       "iso": "NO",
       "name": "Norway",
-      "works": 52
+      "works": 54
     },
     {
       "iso": "CH",

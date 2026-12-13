@@ -133,7 +133,10 @@ jobs:
         if: env.DO_APPLY == 'true' && env.ONLY_REGIONS == ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/global_release.py pages-commit
+        # A push with the workflow token does not start CI, so ask for it: tests read this data.
+        run: |
+          python scripts/global_release.py pages-commit
+          gh workflow run ci.yml --ref main || echo '::warning::CI was not started for the release commit.'
       - name: Wait for Pages deployment
         if: env.DO_APPLY == 'true' && env.ONLY_REGIONS == ''
         env:
