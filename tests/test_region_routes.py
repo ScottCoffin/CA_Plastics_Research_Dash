@@ -587,6 +587,15 @@ def test_aggregate_registry_rows_are_flagged_and_read_counts_from_aggregate_root
     rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
     assert next(row for row in rows if row["slug"] == "world")["works"] == 136074
 
+    # A delta build that leaves World out keeps its published counts.
+    other = root / "delta-output"
+    (other / "africa").mkdir(parents=True)
+    (other / "africa/region.json").write_text('{"stats": {"works_total": 9}}', encoding="utf-8")
+    assert BRR.main(["--root", str(root), "--aggregate-root", str(other)]) == 0
+    rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]
+    works = {row["slug"]: row["works"] for row in rows}
+    assert (works["world"], works["africa"]) == (136074, 9)
+
     monkeypatch.setenv("ATLAS_AGGREGATE_ROUTES", "0")
     assert BRR.main(["--root", str(root)]) == 0
     rows = json.loads((root / BRR.REGIONS_JSON).read_text(encoding="utf-8"))["regions"]

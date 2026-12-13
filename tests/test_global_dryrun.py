@@ -268,6 +268,11 @@ def test_aggregate_phase_in_every_mode_and_affected_continents() -> None:
             assert aggregate_scripts.index(
                 "scripts/build_global_author_records.py"
             ) < aggregate_scripts.index("scripts/build_network.py")
+            # The menu counts follow the new aggregates, before the registry is copied for upload.
+            registry = aggregate_scripts.index("scripts/build_region_routes.py")
+            assert aggregate_scripts.index("scripts/build_scope_overviews.py") < registry
+            assert aggregate_scripts[registry + 1] == "scripts/build_region_profiles.py"
+            assert aggregate_scripts[registry + 2] == "-c"
             assert (
                 Path("data/processed/global/author_records.parquet")
                 in plan["aggregate_views"].outputs

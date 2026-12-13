@@ -215,6 +215,13 @@ def _aggregate_views_phase(py: str, mode: str) -> Phase:
             "dst.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(src, dst)"
         ),
     )
+    # The menus show the World and continent totals from the registry, so it must follow this build.
+    refresh_registry = (
+        py,
+        "scripts/build_region_routes.py",
+        "--aggregate-root",
+        str(output),
+    )
     check = (
         py,
         "scripts/check_scope_payload_budget.py",
@@ -230,6 +237,8 @@ def _aggregate_views_phase(py: str, mode: str) -> Phase:
             (py, "scripts/build_global_author_records.py"),
             build_network,
             build_overviews,
+            refresh_registry,
+            (py, "scripts/build_region_profiles.py"),
             copy_registry,
             check,
         ),
