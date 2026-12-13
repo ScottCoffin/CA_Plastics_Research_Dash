@@ -18,6 +18,17 @@ Last updated: 2026-12-13.
 
 ## Do now
 
+### H96. Two yes/no answers: how the project keeps GitHub small enough (2 minutes)
+The project folder on GitHub grows about 80 MB a week (360 MB now). GitHub advises staying below 1 GB, which is about
+8 weeks away. Full numbers: `docs/DATA_STORAGE.md`. Nothing is deleted from history in either case.
+1. Citation counts of California authors: refresh them once a week instead of every day? New papers still appear daily;
+   a citation number can be up to six days old. Saves about 27 MB a week. Recommended: **yes**.
+2. After a small trial: keep the files that the computer makes for California and the small countries in the private
+   Cloudflare storage (free) instead of on GitHub? The website stays the same. If that storage is down, the last
+   published site stays online. With both, growth falls to about 20 MB a week. Recommended: **yes**.
+
+Answer for example "H96: yes, yes".
+
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).

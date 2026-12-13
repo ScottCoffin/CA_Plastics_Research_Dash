@@ -14,7 +14,7 @@ verdicts; `.agent/TODO.md` (section "RV") holds the tasks that survived. The pla
 | P6 | A failed Framework build still deploys | **False in practice** | The repository variable `ATLAS_AGGREGATE_ROUTES` is `1` since 2026-12-08, so the step blocks. Only the fallback default is unsafe |
 | P7, P9 | Deploy does not pin Node; README uses another Python | True | `build_deploy.yml` sets up neither Node nor Python |
 | P8 | Actions pinned by tag | True, low risk | All actions in use are GitHub's own (`actions/*`) |
-| P10 | First load is 4.8 MB of JSON | **Outdated** | The classic page is not served. Measured on a throttled phone: largest paint 0.7 to 1.7 s on 13 live pages. Two real outliers: `/world/evidence` transfers 4.1 MB, and `/world/topics` has a layout shift of 0.16 |
+| P10 | First load is 4.8 MB of JSON | **Outdated** | The classic page is not served. Measured on a throttled phone: largest paint 0.7 to 1.7 s on 13 live pages. Two real outliers: `/world/evidence` transfers 4.1 MB, and `/world/topics` has a layout shift of 0.16. Follow-up the same day on a slow connection: the jump was on every region page (late scope bar), and on `/funding`, `/updates` and `/ambassadors` (up to 0.95). Those are fixed and now measure below 0.08. `/california/monitoring` (0.17) and `/california/policy` (0.16) still shift on a wide, slow screen |
 | P11 | Fetches bypass the cache | **False** | `cache: "no-cache"` revalidates with the ETag; unchanged files return 304 |
 | P12 | Lighthouse has no limits and uses the old path | True | `a11y.yml`. The axe audit is separate and does block |
 | P13 | Licence statements conflict | Partly | Only one is wrong, but it is live: the JSON-LD of `/california/` says CC BY 4.0 instead of CC BY-NC 4.0. `pyproject.toml` is correct |

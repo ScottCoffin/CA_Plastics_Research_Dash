@@ -1,6 +1,4 @@
 /* FUND-GLOBAL: federal funding call cards on /funding. Existing tokens only. */
-/* A list that is still loading fills the screen, so the sections below do not jump into view and out again. */
-#federal-calls:has(> .upd-loading), #federal-awards:has(> .upd-loading) { min-height: 100vh; }
 .upd .federal-calls-list .upd-work { padding-block: 20px; }
 .upd .federal-calls-list .upd-work h2 { margin: 0 0 10px; font-size: 20px; font-weight: 700; line-height: 1.3; }
 .upd .federal-calls-list .upd-work h2 a { color: var(--pv-ink); text-decoration: underline; text-underline-offset: 3px; }
