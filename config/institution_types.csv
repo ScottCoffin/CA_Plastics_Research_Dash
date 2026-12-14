@@ -46,7 +46,7 @@ I135369504,"California State University, Monterey Bay",CSU,owner_override,,4,70,
 I138285227,Agilent Technologies (United States),company,owner_override,,6,54,false
 I142934699,"California State University, Fullerton",CSU,owner_reviewed,,8,42,false
 I149919469,California Polytechnic State University,CSU,owner_reviewed,,30,15,false
-I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,66,9,false
+I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,67,9,false
 I154570441,"University of California, Santa Barbara",UC,owner_reviewed,,111,6,false
 I156087764,"University of California, Merced",UC,owner_reviewed,,14,27,false
 I157638225,"California State University, Northridge",CSU,owner_reviewed,,22,20,false
@@ -59,7 +59,7 @@ I169540460,The Aerospace Corporation,nonprofit/NGO,owner_reviewed,,1,135,false
 I172039944,Dominican University of California,private,owner_override,,3,84,false
 I176611909,California Lutheran University,private,owner_override,,3,85,false
 I177449303,California Baptist University,private,rule,,1,136,false
-I180670191,"University of California, San Francisco",UC,owner_reviewed,,52,11,false
+I180670191,"University of California, San Francisco",UC,owner_reviewed,,53,11,false
 I184813773,"California State University, East Bay",CSU,owner_override,,3,86,false
 I185103710,"University of California, Santa Cruz",UC,owner_reviewed,,44,14,false
 I188017875,Thomas Jefferson School of Law,private,rule,,1,137,false
@@ -85,7 +85,7 @@ I2802731940,Butte College,private,rule,,1,144,false
 I2803209242,University of California System,UC,owner_reviewed,,30,16,false
 I290598920,"California State University, Dominguez Hills",CSU,rule,,2,104,false
 I36053171,"California State University, Chico",CSU,owner_reviewed,,14,29,false
-I36258959,University of California San Diego,UC,owner_reviewed,,113,5,false
+I36258959,University of California San Diego,UC,owner_reviewed,,114,5,false
 I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,8,44,false
 I4210085935,IBM Research - Almaden,company,owner_override,I4210114115,15,25,false
 I4210086937,Oak Crest Institute of Science,nonprofit/NGO,rule,,2,105,false
