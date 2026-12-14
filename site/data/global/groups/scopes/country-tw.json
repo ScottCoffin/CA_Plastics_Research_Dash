@@ -16,7 +16,7 @@
   ],
   "coverage": {
     "schema": "cg-coverage-v1",
-    "generated_from": "2026-12-06",
+    "generated_from": "2026-12-14",
     "denominator_note": "Based on 0 of 8 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "roster_total": 8,
     "tagged_total": 0,
@@ -67,7 +67,7 @@
   },
   "tree": {
     "schema": "cg-tree-v1",
-    "generated_from": "2026-12-06",
+    "generated_from": "2026-12-14",
     "denominator_note": "Based on 0 of 8 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "default_hierarchy": "geography",
     "hierarchies": {
@@ -216,7 +216,7 @@
   },
   "flows": {
     "schema": "cg-flows-v1",
-    "generated_from": "2026-12-06",
+    "generated_from": "2026-12-14",
     "denominator_note": "Based on 0 of 8 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "sankey": {
       "stages": [
@@ -252,7 +252,7 @@
   },
   "graph": {
     "schema": "cg-graph-v1",
-    "generated_from": "2026-12-06",
+    "generated_from": "2026-12-14",
     "denominator_note": "Based on 0 of 8 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "edge_types": [
       "assignment",

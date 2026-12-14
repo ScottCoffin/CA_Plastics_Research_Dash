@@ -1,25 +1,25 @@
 {
  "default_hierarchy": "geography",
- "denominator_note": "Based on 0 of 2675 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
- "generated_from": "2026-12-06",
+ "denominator_note": "Based on 0 of 2679 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "generated_from": "2026-12-14",
  "hierarchies": {
   "centrality": {
    "children": [
     {
-     "count": 2675,
+     "count": 2679,
      "counts": {
       "distinct": 0,
-      "roster": 2675,
+      "roster": 2679,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2675)",
+     "label": "Not yet tagged (2679)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2675,
+    "roster": 2679,
     "tagged": 0
    },
    "id": "centrality",
@@ -29,20 +29,20 @@
   "function": {
    "children": [
     {
-     "count": 2675,
+     "count": 2679,
      "counts": {
       "distinct": 0,
-      "roster": 2675,
+      "roster": 2679,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2675)",
+     "label": "Not yet tagged (2679)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2675,
+    "roster": 2679,
     "tagged": 0
    },
    "id": "function",
@@ -495,20 +495,20 @@
       {
        "children": [
         {
-         "count": 3,
+         "count": 4,
          "counts": {
           "distinct": 0,
-          "roster": 3,
+          "roster": 4,
           "tagged": 0
          },
          "id": "geography/Eastern Africa/ET/not_yet_tagged",
-         "label": "Not yet tagged (3)",
+         "label": "Not yet tagged (4)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 3,
+        "roster": 4,
         "tagged": 0
        },
        "id": "geography/Eastern Africa/ET",
@@ -748,20 +748,20 @@
       {
        "children": [
         {
-         "count": 6,
+         "count": 7,
          "counts": {
           "distinct": 0,
-          "roster": 6,
+          "roster": 7,
           "tagged": 0
          },
          "id": "geography/Eastern Africa/ZM/not_yet_tagged",
-         "label": "Not yet tagged (6)",
+         "label": "Not yet tagged (7)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 6,
+        "roster": 7,
         "tagged": 0
        },
        "id": "geography/Eastern Africa/ZM",
@@ -794,7 +794,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 155,
+      "roster": 157,
       "tagged": 0
      },
      "id": "geography/Eastern Africa",
@@ -1834,20 +1834,20 @@
       {
        "children": [
         {
-         "count": 43,
+         "count": 44,
          "counts": {
           "distinct": 0,
-          "roster": 43,
+          "roster": 44,
           "tagged": 0
          },
          "id": "geography/South America/BR/not_yet_tagged",
-         "label": "Not yet tagged (43)",
+         "label": "Not yet tagged (44)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 43,
+        "roster": 44,
         "tagged": 0
        },
        "id": "geography/South America/BR",
@@ -2041,7 +2041,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 123,
+      "roster": 124,
       "tagged": 0
      },
      "id": "geography/South America",
@@ -2376,20 +2376,20 @@
       {
        "children": [
         {
-         "count": 194,
+         "count": 195,
          "counts": {
           "distinct": 0,
-          "roster": 194,
+          "roster": 195,
           "tagged": 0
          },
          "id": "geography/Southern Asia/AF/not_yet_tagged",
-         "label": "Not yet tagged (194)",
+         "label": "Not yet tagged (195)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 194,
+        "roster": 195,
         "tagged": 0
        },
        "id": "geography/Southern Asia/AF",
@@ -2560,7 +2560,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 408,
+      "roster": 409,
       "tagged": 0
      },
      "id": "geography/Southern Asia",
@@ -3642,7 +3642,7 @@
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2675,
+    "roster": 2679,
     "tagged": 0
    },
    "id": "geography",
@@ -3654,20 +3654,20 @@
   "centrality": {
    "children": [
     {
-     "count": 2675,
+     "count": 2679,
      "counts": {
       "distinct": 0,
-      "roster": 2675,
+      "roster": 2679,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2675)",
+     "label": "Not yet tagged (2679)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2675,
+    "roster": 2679,
     "tagged": 0
    },
    "id": "centrality",
@@ -3677,20 +3677,20 @@
   "function": {
    "children": [
     {
-     "count": 2675,
+     "count": 2679,
      "counts": {
       "distinct": 0,
-      "roster": 2675,
+      "roster": 2679,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2675)",
+     "label": "Not yet tagged (2679)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2675,
+    "roster": 2679,
     "tagged": 0
    },
    "id": "function",

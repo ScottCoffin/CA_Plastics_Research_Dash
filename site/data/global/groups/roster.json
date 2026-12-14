@@ -1,6 +1,6 @@
 {
   "schema": "cg-roster-v1",
-  "retrieved_at": "2026-12-06",
+  "retrieved_at": "2026-12-14",
   "source": "Break Free From Plastic member map, organisations only (members_org), as cited (Break Free From Plastic 2026)",
   "source_url": "https://coremember.breakfreefromplastic.org/api/members_org",
   "records": [
@@ -34833,6 +34833,58 @@
       "bffp_listed_asof": "2026-12-06",
       "org_status": "source_declared_org",
       "roster_retrieved_at": "2026-12-06"
+    },
+    {
+      "group_id": "cg_3e836f9befbec07e",
+      "name": "Boomerang Alliance",
+      "name_alt": [],
+      "country": "AF",
+      "region": "Southern Asia",
+      "ambassador_region": "afghanistan",
+      "url": "http://www.boomerangalliance.org.au",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-14",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-14"
+    },
+    {
+      "group_id": "cg_e6b27e9c1f60450a",
+      "name": "Brigada Popular Florestal Caxinguelê",
+      "name_alt": [],
+      "country": "BR",
+      "region": "South America",
+      "ambassador_region": "brazil",
+      "url": "https://www.brigadapopularcaxinguele.com.br",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-14",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-14"
+    },
+    {
+      "group_id": "cg_579ddff515c6da24",
+      "name": "Gudumale Sustainability Initiative (GSI)",
+      "name_alt": [],
+      "country": "ET",
+      "region": "Eastern Africa",
+      "ambassador_region": "ethiopia",
+      "url": "https://gudumalesustainabilityinitiative.org",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-14",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-14"
+    },
+    {
+      "group_id": "cg_65f17394ed9ee8ab",
+      "name": "Centre for Innovating Development",
+      "name_alt": [],
+      "country": "ZM",
+      "region": "Eastern Africa",
+      "ambassador_region": "zambia",
+      "url": "https://www.innovatingdev.org",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-14",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-14"
     }
   ]
 }
