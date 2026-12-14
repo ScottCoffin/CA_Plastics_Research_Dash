@@ -4,7 +4,8 @@ Writes ``data/processed/author_metrics.parquet`` with, per author with a CA-affi
 work:
 
 * career metrics (``cited_by_count``, ``h_index``, ``i10_index``, ``works_count``) from
-  ``/authors`` list calls (100 authors per call, 1 credit each), refreshed every run;
+  ``/authors`` list calls (100 authors per call, 1 credit each), refreshed every run, or
+  once per --metrics-max-age-days for everyone (see ``due_for_metrics``);
 * plastics metrics across the author's WHOLE OpenAlex record, not only the CA corpus
   (``plastic_works_global``, ``plastic_citations_global``): works matching the active
   query (``config/queries.yml``) for a batch of authors, cursor-paged (10 credits per
@@ -23,7 +24,8 @@ import argparse
 import json
 import sys
 import urllib.parse
-from datetime import UTC, datetime, timedelta
+from collections.abc import Mapping
+from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 
@@ -67,6 +69,9 @@ SCHEMA = pa.schema(
         ("works_by_year_json", pa.string()),
         ("first_pub_year", pa.int64()),
         ("career_fetched_at_utc", pa.string()),
+        # The author's CA works in our corpus at the last /authors refresh; a change means a new
+        # paper, so the author is refreshed before the weekly date.
+        ("corpus_works_count", pa.int64()),
     ]
 )
 BATCH = 100
@@ -77,11 +82,44 @@ class Stop(Exception):
     """Budget or rate stop: save progress and exit cleanly."""
 
 
-def author_ids(authors_path: Path) -> list[str]:
+def corpus_works(authors_path: Path) -> dict[str, int]:
+    """``{author_id: CA works in the corpus}`` for authors with at least one, sorted by id."""
     rows = pq.read_table(authors_path, columns=["author_id", "ca_works_count"]).to_pylist()
-    return sorted(
-        {r["author_id"] for r in rows if r["author_id"] and (r["ca_works_count"] or 0) > 0}
-    )
+    counts = {
+        r["author_id"]: int(r["ca_works_count"])
+        for r in rows
+        if r["author_id"] and (r["ca_works_count"] or 0) > 0
+    }
+    return dict(sorted(counts.items()))
+
+
+def due_for_metrics(
+    corpus: Mapping[str, int], rows: Mapping[str, Mapping], today: date, max_age_days: int
+) -> list[str]:
+    """Authors whose career metrics are fetched in this run.
+
+    Citation counts move every day for most authors, so a daily refresh rewrites most author
+    files (RV-2.1, owner H96: weekly is enough). An author is due when never fetched, when the
+    last fetch is at least ``max_age_days`` calendar days old, or when the number of their works in
+    the corpus changed. When at least half of all authors are due, everyone is refreshed, so that
+    single refreshes during the week do not spread the weekly date over all days.
+    """
+    due = []
+    for author, works in corpus.items():
+        row = rows.get(author) or {}
+        fetched = row.get("fetched_at_utc") or ""
+        known = row.get("corpus_works_count")
+        if (
+            not fetched
+            or (today - date.fromisoformat(fetched[:10])).days >= max_age_days
+            or (known is not None and known != works)
+        ):
+            due.append(author)
+    if 2 * len(due) < len(corpus):
+        return due
+    # The due ones first, so that a budget stop cannot leave the same authors behind every day.
+    waiting = set(due)
+    return due + [author for author in corpus if author not in waiting]
 
 
 def authors_url(ids: list[str]) -> str:
@@ -232,6 +270,7 @@ def _empty_plastic() -> dict:
         "works_by_year_json": "",
         "first_pub_year": None,
         "career_fetched_at_utc": "",
+        "corpus_works_count": None,
     }
 
 
@@ -255,6 +294,13 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--config", type=Path, default=Path("config/queries.yml"))
     parser.add_argument("--usage-log", type=Path, default=Path("data/logs/api_usage.jsonl"))
+    parser.add_argument(
+        "--metrics-max-age-days",
+        type=int,
+        default=0,
+        help="refresh career citations and h-index only when this old (0 = every run); "
+        "new authors and authors with new papers are always refreshed",
+    )
     parser.add_argument("--skip-plastics", action="store_true")
     parser.add_argument("--skip-career", action="store_true", help="skip works-per-year pass")
     parser.add_argument(
@@ -271,7 +317,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     load_openalex_key()
-    ids = author_ids(args.authors)
+    corpus = corpus_works(args.authors)
+    ids = list(corpus)
     config = load_query_config(args.config)
     budget = resolve_openalex_budget()
     prior_cost, prior_credits = daily_logged_usage(
@@ -281,7 +328,12 @@ def main(argv: list[str] | None = None) -> int:
     if args.output.exists():
         existing = {r["author_id"]: r for r in pq.read_table(args.output).to_pylist()}
     rows: dict[str, dict] = {k: v for k, v in existing.items() if k in set(ids)}
-    fetched_at = datetime.now(UTC).isoformat(timespec="seconds")
+    now = datetime.now(UTC)
+    fetched_at = now.isoformat(timespec="seconds")
+    due = due_for_metrics(corpus, rows, now.date(), args.metrics_max_age_days)
+    for author, row in rows.items():
+        if row.get("corpus_works_count") is None and author not in due:
+            row["corpus_works_count"] = corpus[author]  # rows from before this column
     spent = {"cost": Decimal(0), "credits": Decimal(0)}
 
     def call(url: str, logger: ApiCostLogger) -> dict:
@@ -308,10 +360,11 @@ def main(argv: list[str] | None = None) -> int:
     status = "complete"
     with ApiCostLogger(f"author-metrics-{fetched_at}", args.usage_log) as logger:
         try:
-            for start in range(0, len(ids), BATCH):
-                body = call(authors_url(ids[start : start + BATCH]), logger)
+            for start in range(0, len(due), BATCH):
+                body = call(authors_url(due[start : start + BATCH]), logger)
                 for author in body.get("results") or []:
                     row = row_from_author(author, fetched_at)
+                    row["corpus_works_count"] = corpus.get(row["author_id"])
                     rows[row["author_id"]] = {**rows.get(row["author_id"], {}), **row}
             _save(args.output, rows)
             if not args.skip_career:
@@ -388,7 +441,8 @@ def main(argv: list[str] | None = None) -> int:
             _save(args.output, rows)
     covered = sum(1 for r in rows.values() if r.get("plastic_fetched_at_utc"))
     print(
-        f"author metrics {status}: {len(rows)} authors; plastics coverage {covered}/{len(ids)}; "
+        f"author metrics {status}: {len(rows)} authors, {len(due)} due; "
+        f"plastics coverage {covered}/{len(ids)}; "
         f"{spent['credits']} credits"
     )
     return 0

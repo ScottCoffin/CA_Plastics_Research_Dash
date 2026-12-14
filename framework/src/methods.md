@@ -81,7 +81,7 @@ pager: false
 
 <section aria-labelledby="updates-and-hosting">
 <h2 id="updates-and-hosting">Updates and hosting</h2>
-<p>Scheduled jobs check for new records and refresh the headline counts daily. Regional exports and author-profile files have their own build and publishing steps, so snapshots may have different dates.</p>
+<p>Scheduled jobs check for new records and refresh the headline counts daily. For California researchers, citation counts and h-index come from OpenAlex once a week, and sooner when a researcher has a new paper in the collection. Regional exports and author-profile files have their own build and publishing steps, so snapshots may have different dates.</p>
 <p>GitHub Pages serves the website and smaller data exports. Cloudflare R2 serves larger regional files and global author-profile data. The pages read these published files.</p>
 </section>
 
