@@ -50,8 +50,10 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
+          # The cron time is 04:40. One signed number of minutes: in "4 hours 40 minutes ago"
+          # GNU date applies "ago" to the minutes only and adds the 4 hours.
           if [[ "$EVENT_NAME" == schedule ]]; then
-            day="$(date -u -d '4 hours 40 minutes ago' +%u)"
+            day="$(date -u -d '-280 minutes' +%u)"
           else
             day="$(date -u +%u)"
           fi

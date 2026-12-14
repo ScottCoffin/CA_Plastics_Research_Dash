@@ -12,7 +12,9 @@ def test_daily_author_upkeep_workflow():
     job = workflow["jobs"]["upkeep"]
     assert job["timeout-minutes"] == 150
     steps = {step["name"]: step for step in job["steps"]}
-    assert "date -u -d '4 hours 40 minutes ago' +%u" in steps["Determine schedule day"]["run"]
+    # 280 minutes = the 04:40 cron time; "4 hours 40 minutes ago" moved Monday evening to Tuesday.
+    assert "date -u -d '-280 minutes' +%u" in steps["Determine schedule day"]["run"]
+    assert "day=\"$(date -u -d '4 hours" not in steps["Determine schedule day"]["run"]
     assert steps["Determine schedule day"]["env"]["EVENT_NAME"] == "${{ github.event_name }}"
     assert "--or-seed" in steps["Restore private inputs and caches"]["run"]
     assert "--authors-from partition" in steps["Fetch author metrics"]["run"]
