@@ -1,5 +1,39 @@
 # Generated data and Git: decision for RV-2.1
 
+## Result, 2026-12-14: measured again, and the plan changed
+
+Owner answers (H96): weekly citation counts **yes**; private archives after a small trial **yes**. Work on both showed that the
+growth figures in the brief below are too high. They came from commits that Git had not packed well yet (the same daily commit measured
+13.9 MB as fetched and 6.8 MB after a full repack). `scripts/git_growth_report.py` now measures new blobs per path group and week; run it on a
+repacked copy (`git clone --bare --no-local . X.git && git -C X.git repack -adf --window=15 --depth=50`, then `--repo X.git`).
+
+| Packed growth, MB | Week 48 | Week 49 | Week 50 |
+| --- | ---: | ---: | ---: |
+| Country folders | 14.7 | 29.1 | 13.8 |
+| `data/interim` (raw store; left Git on 12-13) | 11.5 | 8.2 | 9.0 |
+| `data/processed` | 8.3 | 6.8 | 4.3 |
+| Global files | 8.9 | 0.2 | 7.1 |
+| California, all folders | 2.5 | 3.2 | 7.3 |
+| Code and docs | 6.5 | 0.6 | 3.3 |
+| **All** | **52.4** | **48.2** | **44.6** |
+
+- The whole history is 261 MB when packed well; GitHub reports 369 MB. Growth was about 48 MB a week, not 80. The raw store and the laptop
+  region releases, which made up much of it, have ended. An ordinary daily commit adds about 2 to 3 MB and the first cloud release added 13 MB, so the
+  **estimate** from here on is 25 to 35 MB a week, and GitHub's 1 GB advice is about 18 to 25 weeks away (April to June 2027).
+- **Step 2 is built, in a simpler form than the candidate rule below.** The daily job fetches the citation record of everyone once a week and, on other days,
+  only of new authors and authors with a new paper (`fetch_author_metrics.py --metrics-max-age-days 7`). All pages read that one record, so the author
+  page, the lists and the institution pages always show the same number; a filter on written files would have let them disagree. Affiliations come
+  from the same record and follow the same rhythm. 1,298 of the 1,532 author files in the commit of 12-14 changed only in career citations and would
+  not have been written. The saving is about 2 to 3 MB a week, not 27; fewer changed files also make the daily commit readable.
+- **Step 3, the trial, passed.** `scripts/derived_archive.py` packed the 2,723 author files into one 5.3 MB archive with the same bytes on Python 3.11 and 3.14,
+  uploaded it in 7 s and restored it byte for byte in 1.3 s. A wrong size or a missing object stops with an error and leaves the old folder alone.
+  The trial object was deleted afterwards.
+- **Step 4, the move, waits.** The California folders are only 3 to 7 MB a week of the growth, and the move would make every build, test run and
+  Dependabot pull request depend on private storage. Measure four ordinary weeks first (next reading 2027-01-11). Move files only if growth stays above
+  40 MB a week, and start with the largest group at that time, probably the country folders, not California.
+
+The brief below is kept as written on 2026-12-13.
+
 **Decision brief, 2026-12-13.** This is a design, not an approved migration. Sizes below are decimal MB/GB unless marked otherwise. Git is 360 MB today; deleting tracked files in a future commit will **not** erase their old versions. The raw OpenAlex paper store has already moved to private R2: `scripts/raw_store.py` keeps a small, checked pointer in Git and verifies the downloaded object's hash and size. No history rewrite is proposed here.
 
 ## What changed in a normal daily ingest
