@@ -60,5 +60,7 @@ MAIL_MODE = "resend"
 OWNER_ORCID = "0000-0002-7035-1282"
 
 # Nightly cleanup (slice 2b): expired ORCID states, sign-up sessions and links; stale pending sign-ups.
+# Weekly phone messages: hourly on Monday and Tuesday; a topic gets each week once. Cloudflare counts
+# weekdays from 1 = Sunday, so write day names, never numbers.
 [triggers]
-crons = ["17 3 * * *", "*/15 * * * *", "41 * * * 1"]
+crons = ["17 3 * * *", "*/15 * * * *", "41 * * * MON,TUE"]

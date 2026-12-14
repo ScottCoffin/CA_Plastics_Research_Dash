@@ -26,7 +26,7 @@ Owner requests (2026-12-08):
 - **Worker** (`worker/src/alerts_channels.ts`, D1 migration `0006`; not deployed):
   - `GET /alerts/atom`: public, canonical parameters, 301 to the canonical form, at most 5 D1 statements, a 500-candidate cap that fails closed, 1 h edge cache, no abstracts, stable work entry IDs.
   - `POST /alerts/ntfy/register`: Turnstile action `alerts_ntfy`, HMAC rule hash (secret `ALERTS_NTFY_KEY`), random topic, 500 active topics enforced atomically, 365-day expiry with renewal.
-  - Weekly publisher (cron `41 * * * 1`): at most 40 topics and 45 subrequests per run, an atomic daily cap of 100, failed and rate-limited sends stay retryable, and expired rows are purged nightly.
+  - Weekly publisher (cron `41 * * * MON,TUE`; until 2026-12-14 it was `41 * * * 1`, which Cloudflare reads as Sunday): at most 40 topics and 45 subrequests per run, an atomic daily cap of 100, failed and rate-limited sends stay retryable, and expired rows are purged nightly.
   - Gated by `[vars] ALERTS_CHANNELS_OPEN` (committed `"false"`).
 
 ## Checks

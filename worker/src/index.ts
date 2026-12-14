@@ -212,7 +212,7 @@ export default {
    * Logs counts only.
    */
   async scheduled(controller: ScheduledController, env: Env): Promise<void> {
-    if (controller.cron === "41 * * * 1") {
+    if (controller.cron === "41 * * * MON,TUE") {
       console.log("ntfy publish", JSON.stringify(await runNtfyPublish(env, Date.now())));
       return;
     }
