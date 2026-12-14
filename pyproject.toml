@@ -12,7 +12,7 @@ license = { text = "PolyForm-Noncommercial-1.0.0" }
 authors = [{ name = "Scott Coffin" }]
 dependencies = [
   "defusedxml>=0.7.1",
-  "duckdb==2.0.0",
+  "duckdb==2.0.1",
   "pdfminer.six>=20231228",
   "geopandas>=1.0",
   "pyarrow>=17",
