@@ -500,3 +500,7 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-12-13 | RV-4.1 payload contracts | Codex Luna (atlas172) | Registry, checker, inventory | Accepted; inventory is partial |
 | 2026-12-13 | RV-LOW | Codex Sol (atlas173) | Install action, lint scope | Accepted without the status reason, which no job could fill |
 | 2026-12-13 | RV-3.3 World evidence | Codex Sol (atlas174) | Heatmap summary | Accepted; lead restored the 500 KB limit, made the summary optional and fixed three older faults |
+| 2026-12-14 | RV-2.1 growth report | Gemini 4 Hydrogen medium (gemini1) | Script, tests | Accepted after ruff fixes; correct on the first try |
+| 2026-12-14 | RV-2.1 archive trial | Gemini 4 Hydrogen high (gemini2) | Tool, tests | Accepted; lead fixed folder mode, needless re-upload and one wrong test number |
+| 2026-12-14 | RV-2.1 weekly refresh review | Gemini 4 Hydrogen high | Review of lead diff | One useful finding (order after a budget stop), fixed; two about merged ids left, as before the change |
+| 2026-12-14 | SCHEDULE-DRIFT audit | Gemini 4 Hydrogen high | Read-only audit of workflows and date code | Six findings: three fixed, three left (they cost one harmless extra run) |

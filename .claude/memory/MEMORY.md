@@ -4,7 +4,7 @@
 - [OpenAlex daily budget](openalex-daily-budget.md): owner allows up to the free $1/day OpenAlex limit every day
 - [Review apps for >10 cases](review-apps-over-10-cases.md) — any human review over 10 cases ships with a Streamlit app, not a CSV to edit
 - [Owner standing reminders](owner-standing-reminders.md) — remind every session of the "Do now" items in .agent/HUMAN_TASKS.md; keep that file current
-- [Route workers by runtime](route-workers-by-runtime.md) — delegate to Codex first (Luna default, Sol for security/review, Haiku for network steps); Codex runs from the C:/codexws/atlas worktree
+- [Route workers by runtime](route-workers-by-runtime.md) — since 2026-12-14 Gemini, not Codex, until the owner says otherwise; then Codex first (Luna default, Sol for security/review)
 - [Delegate to Haiku first](delegate-to-haiku-first.md) — cost efficiency: every spawned agent gets model haiku (Impeccable agents too); lead only integrates/gates/commits
 - [Plastiverse Live logo and palette](plastiverse-logo-brand.md) — main logo file, palette, and the prompt file for variants
 - [OpenAlex: verified facts over spec](openalex-verified-facts-over-spec.md) — for OpenAlex limits/costs follow repo-verified facts, not spec claims (A3-C1)
@@ -15,5 +15,5 @@
 - [Install what is needed](install-what-is-needed.md) — owner pre-authorized installing packages/tools for quality; pin versions, record them
 - [No local machine for recurring jobs](no-local-machine-for-recurring-jobs.md) — scheduled processes run in GitHub Actions / Worker cron with a cloud watchdog, never on the owner PC
 - [Owner shell wrangler env](owner-shell-wrangler-env.md) — owner terminals export CLOUDFLARE_API_TOKEN; owner wrangler commands need `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID` and must run from `~` or `worker/`, never the repo root (its `.env` is loaded)
-- [agy path in Git Bash](agy-path-git-bash.md) — agy.exe is under %LOCALAPPDATA%\agy\bin, not on PATH; call by full path
+- [Calling Gemini (agy)](agy-path-git-bash.md) — Ubuntu path ~/.gemini/bin/agy; workers edit files in a worktree, briefs must forbid shell commands
 - [Ubuntu machine](ubuntu-machine.md) — since 2026-12-11 the project runs on Ubuntu; Linux paths, `py` shim and Codex worktree recipe replace the Windows ones

@@ -1,23 +1,27 @@
-# Handoff — 2026-12-13 — External engineering plan worked through
+# Handoff — 2026-12-14 — Weekly citation counts, storage trial, late schedules
 
 ## Done this session
 
-- H95 carried out: trial copy deleted (136,059 objects, live pointers unchanged), backups 14 days, `max_puts` 110,000.
-- The external plan was checked against code, history and live site (`docs/ENGINEERING_PLAN_REVIEW.md`). All adopted RV tasks are done except RV-2.1 (H96).
-- Full gate on 592bdf29c: 3 failures, each fixed afterwards; CI on 2ecd12936 passed in full. Deploy and its live check passed. The accessibility workflow with
-  Lighthouse limits and five browser journeys passed on the Dependabot branches opened from this code; the journeys also pass on the live site.
-- Repaired live: the heatmap of World and every continent showed zeros, and its time view crashed on World.
+- H96 (yes, yes): the daily ingest refreshes California citation counts once a week, and daily only for new authors and authors with a new paper.
+- Storage trial passed (`scripts/derived_archive.py`), but `scripts/git_growth_report.py` on a repacked copy shows about 48 MB growth a week, not 80, and
+  only 3 to 7 MB from California. No files were moved (ADR-GIT-GROWTH-2026-12-14).
+- Four schedule faults fixed: the author job read a late Monday as Tuesday and skipped the sweep; the Sunday deep sweep of the ingest depended on the real start
+  time; the watchdog restarted a missed Tuesday run without its paper fetch; the Worker sent the weekly phone messages on Sunday (deploy waits for H97).
+- Full gate on 6d9f6caca passed (5,069 on Python 3.14, 5,116 on 3.11). The later schedule commit ran only its related tests locally; CI covers the rest.
+- Tried and not shipped: a width-matched fallback font against layout shift (no net gain, MEMORY).
 
 ## Next task
 
-1. 2026-12-14: check the 04:40 UTC author and sweep run, the daily ingest, the Monday alert feed and phone messages, then close SCHEDULE-DRIFT and issue #16.
-2. Wednesday 2026-12-16, 15:30 UTC (may start on Thursday): first scheduled release. Afterwards check on `/world/evidence`: the "Topic x matrix" view is back with
+1. After the next daily ingest: the log line `author metrics ... N due` must show few authors, and the commit should change far fewer than 1,500 author files.
+   Everyone is due again on about 2026-12-20 or 21.
+2. Tuesday 2026-12-15: the author job must print a paper fetch and no sweep. On other days except Wednesday it must sweep. Then close SCHEDULE-DRIFT after H97.
+3. Wednesday 2026-12-16, 15:30 UTC (may start on Thursday): first scheduled release. Afterwards check on `/world/evidence`: the "Topic x matrix" view is back with
    numbers above zero, and the page opens with about 1 MB. December has used about 624,000 of 800,000 storage writes, so the releases of 12-23 and 12-30 may stop on `ledger_limit`.
-3. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE. Merge the action updates of Dependabot (#10, #11, #29) after the first one.
-4. When the sweep cycle is complete (five or six more runs), compare yearly counts with OpenAlex, close CORPUS-SWEEP, raise H92 again and prepare the Zenodo release.
-5. After H96: step 1 and 2 of `docs/DATA_STORAGE.md`.
+4. After two healthy scheduled releases retire laptop publication and close GLOBAL-CLOUD-REFRESH and EXPLORE-DEEPDIVE. Merge the action updates of Dependabot (#10, #11, #29) after the first one.
+5. When the sweep cycle is complete (five or six more runs), compare yearly counts with OpenAlex, close CORPUS-SWEEP, raise H92 again and prepare the Zenodo release.
+6. 2027-01-11: read the Git growth again (`docs/DATA_STORAGE.md`).
 
-Open detail: `/california/monitoring` (0.17) and `/california/policy` (0.16) still shift on a wide, slow screen.
+Workers: the owner asked on 2026-12-14 for Gemini instead of Codex. Recipe in `.claude/memory/agy-path-git-bash.md`; `scratch/gemini.sh` runs one brief in one worktree.
 
 ## Rules that are easy to break
 
@@ -44,5 +48,4 @@ Open detail: `/california/monitoring` (0.17) and `/california/policy` (0.16) sti
 
 ## Needs owner input
 
-HUMAN_TASKS "Do now": H96 (new), H89, H87, H39, H28, H42; H58 optional. Sixteen empty ambassador pull requests can be closed on the owner's word.
-`docs/Engineering_Improvement_Plan.md` is an empty file; the Word version in Downloads was used.
+HUMAN_TASKS "Do now": H97 (new, deploy the Worker), H89, H87, H39, H28, H42; H58 optional. Sixteen empty ambassador pull requests can be closed on the owner's word.

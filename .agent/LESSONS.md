@@ -593,3 +593,9 @@ The heatmap of World and every continent showed zeros in all cells, and no test,
 
 ## 2026-12-13: A push must depend on the test result
 A commit was pushed with a failing test because the test command was piped through `grep`, which succeeds when it finds the word "passed". Use `set -e -o pipefail` before any command chain that ends in `git push`.
+
+## 2026-12-14: Weekday and relative-date syntax differs between tools; test it with a fixed date
+Two schedules were wrong for days without any error. GNU `date -d '4 hours 40 minutes ago'` applies "ago" to the minutes only and adds the 4 hours; write one signed unit (`-280 minutes`). Cloudflare cron counts weekdays from 1 = Sunday, GitHub and Unix cron from 1 = Monday; write day names in `wrangler.toml` (`tests/test_worker_crons.py` enforces it). A test that only repeats the text of the command cannot find such a fault.
+
+## 2026-12-14: Measure Git growth on a repacked copy
+`git cat-file --batch-check='%(objectsize:disk)'` on a working clone counts badly packed fetches: the same daily commit measured 13.9 MB as fetched and 6.8 MB after `git repack -adf`. The growth plan and an owner question rested on the higher numbers. Use `scripts/git_growth_report.py` on a repacked bare copy before deciding about storage.

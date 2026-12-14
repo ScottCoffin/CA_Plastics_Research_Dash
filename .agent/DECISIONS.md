@@ -1088,3 +1088,10 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - **Consequence:** REPO-GROWTH (TODO) moves that file out of Git history growth; the 12 Pages countries may move to R2 to halve
   the weekly commit.
 - **H92:** the public launch waits for the automatic refresh. The 80-reader cap on email updates stays (not answered, default).
+
+## ADR-GIT-GROWTH-2026-12-14 — Weekly citation counts now, no file move yet
+- **Owner (H96):** citation counts weekly instead of daily; generated files to private storage after a small trial.
+- **Decision:** the weekly rule sits in the fetch, not in the file writer, so that all pages show the same number. The trial passed, but the
+  gain is 3 to 7 MB a week for California instead of the 50 MB expected, and the move would make builds, tests and Dependabot pull requests depend on private
+  storage. The lead holds the move until four weeks are measured (2027-01-11). Threshold: 40 MB a week.
+- **Evidence:** `docs/DATA_STORAGE.md`, section "Result, 2026-12-14".

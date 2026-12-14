@@ -8,6 +8,8 @@ metadata:
   modified: 2026-11-29T00:48:10.611Z
 ---
 
+**Since 2026-12-14 (owner: "don't orchestrate to Codex models, but DO orchestrate to Gemini"):** send worker tasks and reviews to Gemini through `agy` ([[agy-path-git-bash]]), not to Codex, until the owner says Codex is available again. The Codex routing below applies after that.
+
 **When Codex is out of credits** (hit 2026-11-29, resets Dec 1 2026 17:00 local; owner: "delegate to claude agents - Haiku for most things, Sonnet for tasks that you'd send to Sol"): use Haiku workers whenever possible (owner 2026-11-29: "use Haiku workers whenever possible - reserving Sonnet only for more demanding tasks"): `haiku-developer` (or general-purpose with model haiku) for bounded implementation, wording, tests, fixes, data runs; Sonnet only for genuinely demanding work (novel design/UX, graph layout/visualization algorithms, security, large cross-cutting builds, reviews of big diffs). Claude Code allows 3 concurrent subagents; Sonnet shares a 5-hour usage limit. Claude agents run in the main repo, can read ignored data and the profile, and share the main pytest temp root, so give each a distinct --basetemp. Go back to Codex after the reset.
 
 Route bounded worker tasks to Codex first (owner 2026-11-28: "ensure Codex can run anything needed for our work and delegate to Codex models as much as possible"):

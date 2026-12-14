@@ -12,22 +12,24 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in a terminal:
 `cd ~/Documents/atlas/CA_Plastics_Research_Dash`
 
-Last updated: 2026-12-13.
+Last updated: 2026-12-14.
 
 ---
 
 ## Do now
 
-### H96. Two yes/no answers: how the project keeps GitHub small enough (2 minutes)
-The project folder on GitHub grows about 80 MB a week (360 MB now). GitHub advises staying below 1 GB, which is about
-8 weeks away. Full numbers: `docs/DATA_STORAGE.md`. Nothing is deleted from history in either case.
-1. Citation counts of California authors: refresh them once a week instead of every day? New papers still appear daily;
-   a citation number can be up to six days old. Saves about 27 MB a week. Recommended: **yes**.
-2. After a small trial: keep the files that the computer makes for California and the small countries in the private
-   Cloudflare storage (free) instead of on GitHub? The website stays the same. If that storage is down, the last
-   published site stays online. With both, growth falls to about 20 MB a week. Recommended: **yes**.
+### H97. Put the repaired phone-message timer online (2 minutes)
+The weekly phone messages (ntfy) went out on Sunday with week-old papers instead of on Monday, because Cloudflare counts
+Sunday as day 1. The code is fixed and tested; the Worker must be deployed once. This week's message goes out within the
+hour if you do it on a Monday or Tuesday, otherwise next Monday. Run in a terminal:
 
-Answer for example "H96: yes, yes".
+```
+cd ~/Documents/atlas/CA_Plastics_Research_Dash/worker
+env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy
+```
+
+The end of the output must list `schedule: 41 * * * MON,TUE`. Then tell the agent "H97 done". Or answer "H97: you may
+deploy it", and the agent runs the same command.
 
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
@@ -57,6 +59,8 @@ one sets what goes public. GitHub issue #24 tracks the queue. The agent already 
 ### H86 is done (2026-12-10): public-bucket R2 secrets added to Actions; the first shadow trial (plan only, run 48586622997) is running.
 
 ### H78 is done (2026-12-08): research updates are open to everyone (Worker f338e42f, site entry points on); test send, data notice, webhook and Buttondown switchover all finished.
+
+### H96 is done (2026-12-14): yes, yes. Weekly citation counts are built; the storage trial passed, but new measurements show a small gain, so the move waits for four weeks of readings (`docs/DATA_STORAGE.md`).
 
 ### H85 is done (2026-12-08): no Buttondown readers; `weekly_digest.yml` is manual-only. Optional: delete the Buttondown list and the `BUTTONDOWN_API_KEY` secret.
 
