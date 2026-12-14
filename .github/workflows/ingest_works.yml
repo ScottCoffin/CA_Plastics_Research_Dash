@@ -86,8 +86,11 @@ jobs:
           if [[ -n "${END_YEAR:-}" ]]; then args+=(--end-year "$END_YEAR"); fi
           if [[ -n "${OPENALEX_MAX_CREDITS:-}" ]]; then args+=(--max-credits "$OPENALEX_MAX_CREDITS"); fi
           if [[ -n "${OPENALEX_MAX_COST_USD:-}" ]]; then args+=(--max-cost-usd "$OPENALEX_MAX_COST_USD"); fi
-          # Weekly deep sweep: on Sundays (UTC) the incremental lookback is 180 days, not 30.
-          if [[ "$(date -u +%u)" == "7" ]]; then args+=(--deep-sweep); fi
+          # Weekly deep sweep: on Sundays (UTC) the incremental lookback is 180 days, not 30. GitHub may
+          # start the 10:17 run after midnight, so a scheduled run counts 617 minutes back.
+          day="$(date -u +%u)"
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then day="$(date -u -d '-617 minutes' +%u)"; fi
+          if [[ "$day" == "7" ]]; then args+=(--deep-sweep); fi
           python scripts/run_daily_works.py "${args[@]}"
 
       - name: Normalize works

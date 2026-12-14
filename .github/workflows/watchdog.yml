@@ -210,8 +210,12 @@ jobs:
           else
             echo "$workflow has no recorded run."
           fi
-          gh -R "$REPOSITORY" workflow run "$workflow" --ref "$DEFAULT_BRANCH"
-          echo "Dispatched $workflow on $DEFAULT_BRANCH."
+          # The Tuesday run also fetches the papers of the week for the Wednesday release, and a
+          # dispatched run does so only when asked.
+          fetch_papers=false
+          if [[ "$(date -u +%u)" == [23] ]]; then fetch_papers=true; fi
+          gh -R "$REPOSITORY" workflow run "$workflow" --ref "$DEFAULT_BRANCH" -f fetch_papers="$fetch_papers"
+          echo "Dispatched $workflow on $DEFAULT_BRANCH (fetch_papers=$fetch_papers)."
 
   alerts-feed:
     # Checks that the weekly research updates feed ran and alerts the owner when it needs attention.
