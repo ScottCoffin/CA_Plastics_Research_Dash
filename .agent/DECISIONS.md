@@ -1095,3 +1095,13 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   gain is 3 to 7 MB a week for California instead of the 50 MB expected, and the move would make builds, tests and Dependabot pull requests depend on private
   storage. The lead holds the move until four weeks are measured (2027-01-11). Threshold: 40 MB a week.
 - **Evidence:** `docs/DATA_STORAGE.md`, section "Result, 2026-12-14".
+
+## ADR-H39-AI-DRAFT-2026-12-15: AI-drafted global gold labels with a blind owner check
+- **Owner (2026-12-15):** the agent labels the global gold round and the owner checks; "blind first", then "I label, you check unsure".
+- **Decision:** pilot of 32 drawn works (2 per stratum) in `curation/annotations/annotations_global_CL.csv`, each with a
+  confidence and a reason. The owner gives the key answer (relevance and tier) blind in `scripts/review_claude_labels_app.py`
+  before seeing the draft; the first answer is never overwritten (`curation/annotations/claude_label_check_SC.csv`).
+  Gate: at least 29 of 32 key answers match. Then the agent drafts the other 128 without seeing the stratum names, and the
+  owner checks low and medium confidence plus a random 10% of high. Precision numbers built from these labels say on the
+  Methods page that the labels were drafted by AI and checked by the owner, and report the pilot agreement.
+- **Caveat:** the pilot labels were drafted with the stratum names visible (they encode the score band); later drafts hide them.

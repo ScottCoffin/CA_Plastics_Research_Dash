@@ -1,0 +1,148 @@
+"""Blind owner check of AI-drafted global gold labels (H39 pilot).
+
+The agent drafts labels for drawn works in ``annotations_global_CL.csv``. The owner first gives
+the key answer (plastic relevance and tier) without seeing the draft, then sees the draft and
+confirms the remaining fields or writes what to change. The first blind answer is never
+overwritten, so the agreement rate stays honest.
+"""
+
+from __future__ import annotations
+
+import csv
+import io
+import os
+import tempfile
+from collections.abc import Mapping, Sequence
+from datetime import UTC, datetime
+from pathlib import Path
+
+KEY_OPTIONS = (
+    "not_related",
+    "core",
+    "chemicals-in-plastics",
+    "lifecycle_and_society",
+    "adjudicate",
+)
+KEY_LABELS = {
+    "not_related": "Not plastic-related",
+    "core": "core",
+    "chemicals-in-plastics": "chemicals-in-plastics",
+    "lifecycle_and_society": "lifecycle_and_society",
+    "adjudicate": "Needs adjudication",
+}
+CHECK_FIELDS = (
+    "work_id",
+    "owner_key",
+    "claude_key",
+    "rest_ok",
+    "fix_note",
+    "checked_at",
+)
+REVIEW_CONFIDENCE = ("low", "medium")
+
+
+def claude_key(row: Mapping[str, str]) -> str:
+    """The draft's key answer: relevance and tier folded into one value."""
+    if row.get("decision_status") == "adjudication_required":
+        return "adjudicate"
+    if row.get("plastic_related") != "true":
+        return "not_related"
+    return str(row.get("plastic_tier") or "")
+
+
+def read_rows(path: Path) -> list[dict[str, str]]:
+    if not Path(path).exists():
+        return []
+    with Path(path).open(encoding="utf-8", newline="") as handle:
+        return [dict(row) for row in csv.DictReader(handle)]
+
+
+def load_checks(path: Path) -> dict[str, dict[str, str]]:
+    return {row["work_id"]: row for row in read_rows(path)}
+
+
+def _write_atomic(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    handle, temp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(handle, "wb") as out:
+            out.write(text.encode("utf-8"))
+        os.replace(temp, path)
+    except BaseException:
+        Path(temp).unlink(missing_ok=True)
+        raise
+
+
+def save_check(
+    path: Path,
+    work_id: str,
+    *,
+    owner_key: str | None = None,
+    claude: str | None = None,
+    rest_ok: str | None = None,
+    fix_note: str | None = None,
+    now: datetime | None = None,
+) -> dict[str, str]:
+    """Write one work's check row atomically. A blind answer, once saved, is kept."""
+    checks = load_checks(path)
+    row = checks.get(work_id) or {field: "" for field in CHECK_FIELDS}
+    row["work_id"] = work_id
+    if owner_key is not None:
+        if owner_key not in KEY_OPTIONS:
+            raise ValueError(f"invalid answer: {owner_key!r}")
+        if not row.get("owner_key"):
+            row["owner_key"] = owner_key
+    if claude is not None and not row.get("claude_key"):
+        row["claude_key"] = claude
+    if rest_ok is not None:
+        if rest_ok not in ("yes", "no"):
+            raise ValueError(f"invalid rest_ok: {rest_ok!r}")
+        row["rest_ok"] = rest_ok
+    if fix_note is not None:
+        row["fix_note"] = fix_note.strip()
+    row["checked_at"] = (now or datetime.now(UTC)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    checks[work_id] = row
+    buffer = io.StringIO()
+    writer = csv.DictWriter(buffer, CHECK_FIELDS, lineterminator="\n")
+    writer.writeheader()
+    for key in sorted(checks):
+        writer.writerow({field: checks[key].get(field, "") for field in CHECK_FIELDS})
+    _write_atomic(Path(path), buffer.getvalue())
+    return row
+
+
+def is_done(check: Mapping[str, str] | None) -> bool:
+    return bool(check and check.get("owner_key") and check.get("rest_ok"))
+
+
+def queue(
+    labels: Sequence[Mapping[str, str]],
+    checks: Mapping[str, Mapping[str, str]],
+    view: str,
+) -> list[Mapping[str, str]]:
+    """Works for a view: 'To check', 'Disagreements' or 'All'."""
+    if view == "All":
+        return list(labels)
+    if view == "Disagreements":
+        return [
+            row
+            for row in labels
+            if checks.get(row["work_id"], {}).get("owner_key")
+            and checks[row["work_id"]]["owner_key"] != claude_key(row)
+        ]
+    return [row for row in labels if not is_done(checks.get(row["work_id"]))]
+
+
+def agreement(
+    labels: Sequence[Mapping[str, str]], checks: Mapping[str, Mapping[str, str]]
+) -> dict[str, int]:
+    """Counts over works with a blind answer: key matches, and 'rest is right' clicks."""
+    answered = [row for row in labels if checks.get(row["work_id"], {}).get("owner_key")]
+    key_match = sum(checks[row["work_id"]]["owner_key"] == claude_key(row) for row in answered)
+    rest_ok = sum(checks[row["work_id"]].get("rest_ok") == "yes" for row in answered)
+    return {
+        "total": len(labels),
+        "answered": len(answered),
+        "key_match": key_match,
+        "rest_ok": rest_ok,
+    }

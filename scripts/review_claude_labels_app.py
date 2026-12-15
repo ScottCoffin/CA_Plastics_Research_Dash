@@ -1,0 +1,203 @@
+"""Streamlit app: blind owner check of the agent's draft global gold labels (H39).
+
+Run: ``py -3.14 -m streamlit run scripts/review_claude_labels_app.py``
+
+For each work the owner first clicks the key answer (plastic relevance and tier) without seeing
+the draft. The draft is then shown, and the owner clicks "Rest is right" or writes what to
+change. Every click saves to ``curation/annotations/claude_label_check_SC.csv`` at once. The
+first blind answer is never overwritten. Titles and abstracts come from the local works parquet
+and OpenAlex pages and are never saved.
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+from typing import Any
+
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from atlas import gold_label_review as gl  # noqa: E402
+from atlas import label_check as lc  # noqa: E402
+from atlas import review_highlight as hl  # noqa: E402
+from atlas.query import load_query_config  # noqa: E402
+
+
+def _options() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(add_help=False)
+    base = ROOT / "curation" / "annotations"
+    parser.add_argument("--labels", type=Path, default=base / "annotations_global_CL.csv")
+    parser.add_argument("--checks", type=Path, default=base / "claude_label_check_SC.csv")
+    parser.add_argument(
+        "--works", type=Path, default=ROOT / "data" / "processed" / "global" / "works.parquet"
+    )
+    parser.add_argument(
+        "--pages", type=Path, default=ROOT / "data" / "raw" / "openalex_global" / "pages"
+    )
+    args, _ = parser.parse_known_args()
+    return args
+
+
+OPTIONS = _options()
+LABELS = OPTIONS.labels
+CHECKS = OPTIONS.checks
+WORKS = OPTIONS.works
+PAGES = OPTIONS.pages
+VIEWS = ("To check", "Disagreements", "All")
+SHOWN_FIELDS = (
+    "plastic_related",
+    "plastic_tier",
+    "plastics_centrality",
+    "ca_sampled",
+    "study_type",
+    "domain_tags",
+    "analytic_lens",
+    "lens_evidence",
+    "evidence_snippet",
+)
+
+
+@st.cache_resource(show_spinner=False)
+def _labels() -> list[dict[str, str]]:
+    return lc.read_rows(LABELS)
+
+
+@st.cache_resource(show_spinner=False)
+def _works() -> dict[str, dict[str, Any]]:
+    ids = [row["work_id"] for row in _labels()]
+    works = gl.load_works(WORKS, ids, fallbacks=(), authorships=None)
+    abstracts = gl.load_global_abstracts(PAGES, set(ids))
+    for work_id in ids:
+        works.setdefault(work_id, {"work_id": work_id})["abstract"] = abstracts.get(work_id, "")
+    return works
+
+
+@st.cache_resource(show_spinner=False)
+def _rules() -> list[hl.Rule]:
+    return hl.build_rules([load_query_config(ROOT / "config" / "queries.yml")])
+
+
+def _answer(work_id: str, key: str, claude: str) -> None:
+    lc.save_check(CHECKS, work_id, owner_key=key, claude=claude)
+
+
+def _rest(work_id: str, ok: bool) -> None:
+    note = st.session_state.get(f"note_{work_id}", "")
+    if not ok and not note.strip():
+        st.session_state["need_note"] = work_id
+        return
+    lc.save_check(CHECKS, work_id, rest_ok="yes" if ok else "no", fix_note=note)
+    st.session_state.pop("need_note", None)
+    if st.session_state.view != "To check":
+        st.session_state.pos += 1
+
+
+def _go(step: int) -> None:
+    st.session_state.pos = max(0, st.session_state.pos + step)
+
+
+def main() -> None:
+    st.set_page_config(page_title="Check Claude's labels", layout="wide")
+    labels = _labels()
+    if not labels:
+        st.error(f"No draft labels at {LABELS}.")
+        return
+    checks = lc.load_checks(CHECKS)
+    works = _works()
+
+    with st.sidebar:
+        st.markdown("### Check Claude's labels")
+        stats = lc.agreement(labels, checks)
+        done = sum(lc.is_done(checks.get(row["work_id"])) for row in labels)
+        st.progress(done / len(labels), text=f"Checked {done} of {len(labels)}")
+        if stats["answered"]:
+            st.caption(
+                f"Key answer matches: {stats['key_match']} of {stats['answered']}. "
+                f"'Rest is right': {stats['rest_ok']}."
+            )
+        view = st.selectbox("Show", VIEWS, key="view")
+        with st.expander("Highlight legend"):
+            st.html(hl.legend_html())
+
+    if st.session_state.get("view_seen") != view:
+        st.session_state.pos = 0
+        st.session_state.view_seen = view
+    st.session_state.setdefault("pos", 0)
+    items = lc.queue(labels, checks, view)
+    if not items:
+        st.success('Nothing left here. Tell the agent: "label check done".')
+        return
+    st.session_state.pos = min(st.session_state.pos, len(items) - 1)
+    row = items[st.session_state.pos]
+    work_id = row["work_id"]
+    check = checks.get(work_id, {})
+    meta = works.get(work_id, {})
+
+    nav = st.columns([1, 2, 1])
+    nav[0].button("◀ Previous", on_click=_go, args=(-1,), disabled=st.session_state.pos == 0)
+    nav[1].caption(f"{st.session_state.pos + 1} of {len(items)} · {work_id}")
+    nav[2].button(
+        "Next ▶", on_click=_go, args=(1,), disabled=st.session_state.pos >= len(items) - 1
+    )
+
+    blocks = hl.record_blocks(
+        str(meta.get("title") or "") or None,
+        str(meta.get("abstract") or "") or None,
+        _rules(),
+        empty="No abstract",
+    )
+    st.html(blocks.title)
+    year = meta.get("year") or ""
+    if year:
+        st.caption(str(year))
+    st.html(blocks.summary)
+    st.html(blocks.abstract)
+    st.divider()
+
+    if not check.get("owner_key"):
+        st.markdown("**Your answer first: is plastic the primary subject, and which tier?**")
+        cols = st.columns(len(lc.KEY_OPTIONS))
+        for col, key in zip(cols, lc.KEY_OPTIONS, strict=True):
+            col.button(
+                lc.KEY_LABELS[key],
+                key=f"k_{work_id}_{key}",
+                width="stretch",
+                on_click=_answer,
+                args=(work_id, key, lc.claude_key(row)),
+            )
+        return
+
+    mine, theirs = check["owner_key"], lc.claude_key(row)
+    if mine == theirs:
+        st.success(f"You: {lc.KEY_LABELS[mine]}. Claude: {lc.KEY_LABELS[theirs]}. Match.")
+    else:
+        st.warning(
+            f"You: {lc.KEY_LABELS[mine]}. Claude: {lc.KEY_LABELS.get(theirs, theirs)}. "
+            "They differ; your answer stands. Note anything else below."
+        )
+    st.markdown(f"**Claude's full label** (confidence: {row.get('confidence') or '?'})")
+    st.table({field: [row.get(field, "")] for field in SHOWN_FIELDS if row.get(field)})
+    if row.get("note"):
+        st.caption(f"Claude's reason: {row['note']}")
+    st.text_input(
+        "What to change (needed only for 'Fix')",
+        value=check.get("fix_note", ""),
+        key=f"note_{work_id}",
+    )
+    if st.session_state.get("need_note") == work_id:
+        st.warning("Write what to change first.")
+    buttons = st.columns(2)
+    buttons[0].button(
+        "Rest is right ✓", type="primary", width="stretch", on_click=_rest, args=(work_id, True)
+    )
+    buttons[1].button("Save fix", width="stretch", on_click=_rest, args=(work_id, False))
+    if check.get("rest_ok"):
+        st.caption(f"Saved: {'rest is right' if check['rest_ok'] == 'yes' else 'fix noted'}.")
+
+
+if __name__ == "__main__":
+    main()

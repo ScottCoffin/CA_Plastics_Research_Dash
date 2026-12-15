@@ -81,7 +81,20 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Label the first global gold round (BQ-G4, 160 works, about 1 minute each)
+### H39. Check Claude's draft labels for the global gold round (BQ-G4, pilot of 32 works, about 30 seconds each)
+Changed 2026-12-15 (owner): the agent drafts the labels and the owner checks them. Pilot first: 32 works, 2 from
+each of the 16 sample groups. You answer the key question before you see the draft, so the agreement is honest.
+1. In a terminal, from the repo folder, run:
+   `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
+2. For each work, read the title and abstract, then click one answer: Not plastic-related, core,
+   chemicals-in-plastics, lifecycle_and_society, or Needs adjudication. Your first click is kept.
+3. Claude's full label then appears. Click **Rest is right ✓**, or type what to change and click **Save fix**.
+4. When the bar reads "Checked 32 of 32", tell the agent "label check done".
+   If at least 29 of 32 key answers match, the agent drafts the other 128 and you check only the
+   low- and medium-confidence ones plus a random 10% of the high ones. Otherwise the agent fixes its
+   reading of the guide and runs a second pilot.
+
+Original steps (still valid if you prefer to label yourself):
 The global quality numbers stay blank until a person labels a sample. Round 0 is drawn: 160 works,
 10 in each of 16 strata. Labels save on every click, so you can stop and resume any time.
 1. In Git Bash, from the repo folder, run:
