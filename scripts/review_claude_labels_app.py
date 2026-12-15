@@ -144,8 +144,14 @@ def main() -> None:
     with st.sidebar:
         st.markdown("### Check Claude's labels")
         stats = lc.agreement(labels, checks)
-        done = sum(lc.is_done(checks.get(row["work_id"])) for row in labels)
-        st.progress(done / len(labels), text=f"Checked {done} of {len(labels)}")
+        marked = [row for row in labels if row.get("needs_check", "yes") != "no"]
+        done = sum(lc.is_done(checks.get(row["work_id"])) for row in marked)
+        st.progress(done / max(len(marked), 1), text=f"Checked {done} of {len(marked)}")
+        st.caption(
+            f"{len(marked)} of {len(labels)} labels need your check: every low- and "
+            "medium-confidence label and a random 10% of the high ones, least confident first. "
+            "You can stop at any point."
+        )
         if stats["answered"]:
             st.caption(
                 f"Key answer matches: {stats['key_match']} of {stats['answered']} "

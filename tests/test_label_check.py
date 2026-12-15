@@ -23,7 +23,7 @@ LABELS = [
         "plastic_related": "true",
         "plastic_tier": "core",
         "decision_status": "complete",
-        "confidence": "high",
+        "confidence": "low",
         "note": "Seabird ingestion.",
     },
     {
@@ -31,7 +31,7 @@ LABELS = [
         "plastic_related": "false",
         "plastic_tier": "",
         "decision_status": "complete",
-        "confidence": "low",
+        "confidence": "medium",
         "note": "Litter collision.",
     },
     {
@@ -39,7 +39,7 @@ LABELS = [
         "plastic_related": "",
         "plastic_tier": "",
         "decision_status": "adjudication_required",
-        "confidence": "low",
+        "confidence": "high",
         "note": "Notice.",
     },
 ]
@@ -85,6 +85,18 @@ def test_queue_views_and_agreement(tmp_path: Path) -> None:
     }
 
 
+def test_to_check_skips_unflagged_and_puts_least_confident_first() -> None:
+    rows = [
+        {**LABELS[0], "confidence": "high", "needs_check": "yes"},
+        {**LABELS[1], "confidence": "low", "needs_check": "yes"},
+        {**LABELS[2], "confidence": "high", "needs_check": "no"},
+    ]
+    assert [r["work_id"] for r in lc.queue(rows, {}, "To check")] == ["W2", "W1"]
+    assert lc.needs_check("medium", "W9", set())
+    assert not lc.needs_check("high", "W9", set())
+    assert lc.needs_check("high", "W9", {"W9"})
+
+
 def test_changed_answer_keeps_blind_answer_and_reopens_rest(tmp_path: Path) -> None:
     path = tmp_path / "checks.csv"
     lc.save_check(path, "W2", owner_key="core", claude="not_related", rest_ok="yes", now=NOW)
@@ -116,6 +128,9 @@ def test_real_draft_file_is_valid() -> None:
         assert row["work_id"] in draws
         assert lc.claude_key(row) in lc.KEY_OPTIONS
         assert row["confidence"] in ("high", "medium", "low")
+        assert row["needs_check"] == (
+            "yes" if row["confidence"] != "high" else row["needs_check"]
+        ), "every low and medium label is checked"
         assert not row.get("abstract"), "abstracts are never saved"
 
 

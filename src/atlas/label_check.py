@@ -42,6 +42,13 @@ CHECK_FIELDS = (
     "checked_at",
 )
 REVIEW_CONFIDENCE = ("low", "medium")
+CONFIDENCE_ORDER = {"low": 0, "medium": 1, "high": 2}
+HIGH_SAMPLE_SHARE = 0.10
+
+
+def needs_check(confidence: str, work_id: str, sampled_high: set[str]) -> bool:
+    """Owner checks every low and medium label and a random share of the high ones."""
+    return confidence in REVIEW_CONFIDENCE or work_id in sampled_high
 
 
 def claude_key(row: Mapping[str, str]) -> str:
@@ -142,7 +149,11 @@ def queue(
     checks: Mapping[str, Mapping[str, str]],
     view: str,
 ) -> list[Mapping[str, str]]:
-    """Works for a view: 'To check', 'Disagreements' or 'All'."""
+    """Works for a view: 'To check', 'Disagreements' or 'All'.
+
+    'To check' holds the unfinished works marked ``needs_check`` (a missing column means yes),
+    least confident first, so the owner can stop at any point having seen the riskiest labels.
+    """
     if view == "All":
         return list(labels)
     if view == "Disagreements":
@@ -152,7 +163,12 @@ def queue(
             if checks.get(row["work_id"], {}).get("owner_key")
             and checks[row["work_id"]]["owner_key"] != claude_key(row)
         ]
-    return [row for row in labels if not is_done(checks.get(row["work_id"]))]
+    todo = [
+        row
+        for row in labels
+        if row.get("needs_check", "yes") != "no" and not is_done(checks.get(row["work_id"]))
+    ]
+    return sorted(todo, key=lambda row: CONFIDENCE_ORDER.get(row.get("confidence", ""), 3))
 
 
 def agreement(

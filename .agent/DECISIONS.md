@@ -1105,3 +1105,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   owner checks low and medium confidence plus a random 10% of high. Precision numbers built from these labels say on the
   Methods page that the labels were drafted by AI and checked by the owner, and report the pilot agreement.
 - **Caveat:** the pilot labels were drafted with the stratum names visible (they encode the score band); later drafts hide them.
+- **Pilot result (2026-12-15):** final key answers matched on 30 of 32, blind first answers on 20 of 32; all 10 changes
+  went toward the draft (8 core vs lifecycle tier, 4 relevance overlap) and the owner said the cause was learning the schema,
+  not deference. The two remaining differences (a bioplastic nanofabrication paper and an Expression of Concern on a
+  microplastic paper) are both "core" for the owner: notices take their subject's label. Owner: "go ahead with the remaining
+  128". The 128 were drafted without stratum names; 87 are flagged `needs_check` (all low and medium, 4 of 45 high by seed
+  20261215). Merge rule for the gold sheet: the owner's answer and fix note win.
