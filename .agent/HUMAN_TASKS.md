@@ -18,19 +18,6 @@ Last updated: 2026-12-14.
 
 ## Do now
 
-### H97. Put the repaired phone-message timer online (2 minutes)
-The weekly phone messages (ntfy) went out on Sunday with week-old papers instead of on Monday, because Cloudflare counts
-Sunday as day 1. The code is fixed and tested; the Worker must be deployed once. This week's message goes out within the
-hour if you do it on a Monday or Tuesday, otherwise next Monday. Run in a terminal:
-
-```
-cd ~/Documents/atlas/CA_Plastics_Research_Dash/worker
-env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy
-```
-
-The end of the output must list `schedule: 41 * * * MON,TUE`. Then tell the agent "H97 done". Or answer "H97: you may
-deploy it", and the agent runs the same command.
-
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
@@ -59,6 +46,8 @@ one sets what goes public. GitHub issue #24 tracks the queue. The agent already 
 ### H86 is done (2026-12-10): public-bucket R2 secrets added to Actions; the first shadow trial (plan only, run 48586622997) is running.
 
 ### H78 is done (2026-12-08): research updates are open to everyone (Worker f338e42f, site entry points on); test send, data notice, webhook and Buttondown switchover all finished.
+
+### H97 is done (2026-12-15): Worker deployed 00:26 UTC (version 9392138d) with the phone timer on Monday and Tuesday. Checked: at 00:41 UTC one topic had no matching papers; at 01:41 the other got its message (week 2026-12-07; the 00:41 send had failed and was retried).
 
 ### H96 is done (2026-12-14): yes, yes. Weekly citation counts are built; the storage trial passed, but new measurements show a small gain, so the move waits for four weeks of readings (`docs/DATA_STORAGE.md`).
 
