@@ -75,7 +75,37 @@ def test_queue_views_and_agreement(tmp_path: Path) -> None:
     assert [r["work_id"] for r in lc.queue(LABELS, checks, "To check")] == ["W2", "W3"]
     assert [r["work_id"] for r in lc.queue(LABELS, checks, "Disagreements")] == ["W2"]
     assert len(lc.queue(LABELS, checks, "All")) == 3
-    assert lc.agreement(LABELS, checks) == {"total": 3, "answered": 2, "key_match": 1, "rest_ok": 1}
+    assert lc.agreement(LABELS, checks) == {
+        "total": 3,
+        "answered": 2,
+        "key_match": 1,
+        "blind_match": 1,
+        "changed": 0,
+        "rest_ok": 1,
+    }
+
+
+def test_changed_answer_keeps_blind_answer_and_reopens_rest(tmp_path: Path) -> None:
+    path = tmp_path / "checks.csv"
+    lc.save_check(path, "W2", owner_key="core", claude="not_related", rest_ok="yes", now=NOW)
+    row = lc.save_check(path, "W2", owner_key="not_related", change=True, now=NOW)
+    assert (row["owner_key"], row["first_key"]) == ("not_related", "core")
+    assert row["changed_after_reveal"] == "yes"
+    assert row["rest_ok"] == "", "the rest must be confirmed again"
+    stats = lc.agreement(LABELS, lc.load_checks(path))
+    assert (stats["key_match"], stats["blind_match"], stats["changed"]) == (1, 0, 1)
+    back = lc.save_check(path, "W2", owner_key="core", change=True, now=NOW)
+    assert back["changed_after_reveal"] == ""
+
+
+def test_old_rows_without_first_key_load(tmp_path: Path) -> None:
+    path = tmp_path / "checks.csv"
+    path.write_text(
+        "work_id,owner_key,claude_key,rest_ok,fix_note,checked_at\nW1,core,core,yes,,x\n",
+        encoding="utf-8",
+    )
+    row = lc.load_checks(path)["W1"]
+    assert (row["first_key"], row["changed_after_reveal"]) == ("core", "")
 
 
 def test_real_draft_file_is_valid() -> None:
@@ -136,5 +166,20 @@ def test_app_blind_then_reveal_saves_each_click(tmp_path: Path) -> None:
         next(b for b in at.button if b.label == "Save fix").click().run()
         assert lc.load_checks(checks)["W2"].get("rest_ok", "") == ""
         assert any("Write what to change" in w.value for w in at.warning)
+        at.segmented_control(key="ans_W2").set_value("not_related").run()
+        saved = lc.load_checks(checks)["W2"]
+        assert (saved["owner_key"], saved["first_key"]) == ("not_related", "core")
+        assert any("Changed after seeing" in c.value for c in at.caption)
+        next(b for b in at.button if b.label == "Rest is right ✓").click().run()
+        next(b for b in at.button if b.label == "↩ Back to last work").click().run()
+        assert any("Opened W2" in c.value for c in at.caption)
+        next(b for b in at.button if b.label == "Save fix").click().run()
+        assert lc.load_checks(checks)["W2"]["rest_ok"] == "yes", "no note, so no change"
+        at.text_input(key="note_W2").input("tag missing").run()
+        next(b for b in at.button if b.label == "Save fix").click().run()
+        assert lc.load_checks(checks)["W2"]["rest_ok"] == "no"
+        at.selectbox(key="goto").set_value("W1").run()
+        assert any("Opened W1" in c.value for c in at.caption)
+        assert not at.exception
     finally:
         sys.argv = old
