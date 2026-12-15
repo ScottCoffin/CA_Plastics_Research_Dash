@@ -120,6 +120,36 @@ def test_old_rows_without_first_key_load(tmp_path: Path) -> None:
     assert (row["first_key"], row["changed_after_reveal"]) == ("core", "")
 
 
+def test_merge_owner_answer_wins_and_pending_checks_block(tmp_path: Path) -> None:
+    rows = [
+        {**LABELS[0], "needs_check": "yes"},
+        {**LABELS[1], "needs_check": "yes"},
+        {**LABELS[2], "needs_check": "no"},
+    ]
+    redraft = {**LABELS[1], "plastic_related": "true", "plastic_tier": "core"}
+    path = tmp_path / "checks.csv"
+    lc.save_check(path, "W1", owner_key="core", claude="core", rest_ok="yes", now=NOW)
+    with pytest.raises(ValueError, match="W2: flagged"):
+        lc.merge_gold(rows, lc.load_checks(path), [redraft], ("work_id", "plastic_tier"))
+    lc.save_check(path, "W2", owner_key="core", claude="not_related", rest_ok="yes", now=NOW)
+    with pytest.raises(ValueError, match="W2: owner said core"):
+        lc.merge_gold(rows, lc.load_checks(path), [], ("work_id",))
+    merged = lc.merge_gold(rows, lc.load_checks(path), [redraft], ("work_id", "plastic_tier"))
+    assert merged == [
+        {"work_id": "W1", "plastic_tier": "core"},
+        {"work_id": "W2", "plastic_tier": "core"},
+        {"work_id": "W3", "plastic_tier": ""},
+    ]
+
+
+def test_real_redrafts_match_owner_answers() -> None:
+    base = ROOT / "curation" / "annotations"
+    checks = lc.load_checks(base / "claude_label_check_SC.csv")
+    for row in lc.read_rows(base / "annotations_global_redraft_CL.csv"):
+        assert checks[row["work_id"]]["owner_key"] == lc.claude_key(row)
+        assert not row.get("abstract"), "abstracts are never saved"
+
+
 def test_real_draft_file_is_valid() -> None:
     rows = lc.read_rows(ROOT / "curation" / "annotations" / "annotations_global_CL.csv")
     assert rows, "draft labels missing"

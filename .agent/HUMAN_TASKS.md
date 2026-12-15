@@ -81,19 +81,16 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Spot-check Claude's labels for the global gold round (BQ-G4, 87 works, about 30 seconds each; stop any time)
-Pilot done 2026-12-15: 32 works, final key answers 30 of 32 (blind first answers 20 of 32; the owner learned the
-schema during the pilot and judged the agent's tier calls right). The agent then labelled the other 128 without
-seeing the sample groups. You check every low- and medium-confidence label and 4 random high ones: 87 works,
-least confident first, so stopping early still covers the riskiest ones.
-1. In a terminal, from the repo folder, run:
+### H39. Check 11 more of Claude's labels for the global gold round (BQ-G4, about 5 minutes)
+Spot check done 2026-12-15: 87 works, final key answers 77 of 87 (blind first answers 61 of 87). All 10 differences
+were works Claude called not plastic-related that you count (litter, recycling, waste collection, EPR, lists that
+name plastics). Claude had marked 11 more works like that "high confidence, not related" and they were never shown
+to you. They are now in the queue.
+1. In a terminal, from the repo folder, run (or refresh the open tab):
    `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
-2. For each work, click your answer first (Not plastic-related, core, chemicals-in-plastics,
-   lifecycle_and_society, or Needs adjudication). Claude's label then appears.
-3. Click **Rest is right ✓**, or type what to change and click **Save fix**. A wrong click can be changed:
-   click another answer, or use "Back to last work" / "Go to any work".
-4. When done (or when you stop), tell the agent "spot check done". The agent then merges the labels into the
-   gold sheet (your answer wins where you differ) and computes the first global quality numbers.
+2. Click your answer for each of the 11 works, then **Rest is right ✓** or **Save fix**, as before.
+3. Tell the agent "recheck done". The agent then merges all 160 labels into the gold sheet (your answer wins) with
+   `py -3.14 scripts/merge_claude_labels.py` and computes the first global quality numbers.
 
 Original steps (still valid if you prefer to label yourself):
 The global quality numbers stay blank until a person labels a sample. Round 0 is drawn: 160 works,

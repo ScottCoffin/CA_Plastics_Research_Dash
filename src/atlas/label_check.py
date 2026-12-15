@@ -171,6 +171,38 @@ def queue(
     return sorted(todo, key=lambda row: CONFIDENCE_ORDER.get(row.get("confidence", ""), 3))
 
 
+def merge_gold(
+    labels: Sequence[Mapping[str, str]],
+    checks: Mapping[str, Mapping[str, str]],
+    redrafts: Sequence[Mapping[str, str]],
+    fields: Sequence[str],
+) -> list[dict[str, str]]:
+    """Gold rows for the owner's sheet: the draft, or its redraft where the owner differed.
+
+    The owner's answer wins: a checked work whose final answer differs from the draft needs a
+    redraft with that answer, and a redraft must match the owner's answer. Works still flagged
+    for a check refuse the merge, so no gold row is written from an unchecked flagged draft.
+    """
+    fixed = {row["work_id"]: row for row in redrafts}
+    out = []
+    problems = []
+    for row in labels:
+        work_id = row["work_id"]
+        check = checks.get(work_id, {})
+        if row.get("needs_check", "yes") != "no" and not is_done(check):
+            problems.append(f"{work_id}: flagged for a check that is not done")
+            continue
+        chosen = fixed.get(work_id, row)
+        owner = check.get("owner_key")
+        if owner and claude_key(chosen) != owner:
+            problems.append(f"{work_id}: owner said {owner}, label says {claude_key(chosen)}")
+            continue
+        out.append({field: chosen.get(field, "") for field in fields})
+    if problems:
+        raise ValueError("cannot merge:\n" + "\n".join(problems))
+    return out
+
+
 def agreement(
     labels: Sequence[Mapping[str, str]], checks: Mapping[str, Mapping[str, str]]
 ) -> dict[str, int]:

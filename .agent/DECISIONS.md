@@ -1111,3 +1111,12 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   microplastic paper) are both "core" for the owner: notices take their subject's label. Owner: "go ahead with the remaining
   128". The 128 were drafted without stratum names; 87 are flagged `needs_check` (all low and medium, 4 of 45 high by seed
   20261215). Merge rule for the gold sheet: the owner's answer and fix note win.
+- **Spot check (2026-12-15):** 87 flagged works checked: final key answers 77 of 87, blind first 61 of 87 (low 17 of 19,
+  medium 56 of 64, sampled high 4 of 4). All 10 differences were drafts of "not plastic-related" (or core) that the owner
+  counts as plastic, mostly lifecycle: litter means trash, waste collection and recycling count, EPR schemes that cover
+  plastic packaging count, and a list that names plastics counts. Because the drafts were stricter than the owner on
+  exactly this point, the 11 unflagged high-confidence "not related" drafts with any plastic mention were requeued for
+  the owner (the 5 left are other senses of the word: metal microplasticity, leaf and poultry litter, fatigue, an
+  unrelated editorial). Redrafts carrying the owner's answers are in `curation/annotations/annotations_global_redraft_CL.csv`;
+  `scripts/merge_claude_labels.py` writes the gold sheet and refuses while any flagged work is unchecked or any redraft
+  disagrees with the owner.
