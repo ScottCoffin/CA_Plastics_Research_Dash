@@ -18,6 +18,18 @@ Last updated: 2026-12-14.
 
 ## Do now
 
+### H100. Check the agent's California gold labels, round 1 (about 25 minutes)
+
+The agent drafted 112 California evaluation-set works (test and dev); Gemini read them blind and agreed on 105.
+44 need your check: every low- or medium-confidence draft, the 7 Gemini disagreements, and a random 10% of the rest.
+Same app as H39, California mode.
+
+1. Run `py -3.14 -m streamlit run scripts/review_claude_labels_app.py -- --block ca`
+   (the sidebar title ends in "California").
+2. For each work, click your key answer first (the draft is hidden until you do), then "Rest is right" or write
+   what to change and "Save fix". You can stop and come back at any time.
+3. Tell the agent "CA round 1 done". The next rounds cover the 350 train works.
+
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).

@@ -564,6 +564,7 @@ the implementing task's acceptance passes.
 - **Decision (owner, 2026-11-11):** the owner labels only the evaluation set (split dev/test, role pool; 150). Haiku was not tuned on dev, so all 150 are held out for Haiku (95% CI half-width about 0.05 at p near 0.9, about 0.07 at 75); trained models report the final number on the 75 test works only (F3). Train works get no owner gold labels (S5.0 active learning supplies training labels). The 80 leak-check works are labelled for relevance and CA sampling when S5.7 runs.
 - **Prior decisions:** AT-1 audit calls (`overrides_works.csv`: `plastic_related=true`, or `exclude=true` with reason `not_relevant`) are pre-selected in the app, never auto-saved: the one overlap labelled so far reversed an audit `not_relevant`. Works-review-app decisions (`work_relevance.csv` confirmed/changed) were made with Haiku's call visible, so they are not pre-selected and are relabelled blind.
 - **Consequence:** rare design classes and domain tags will have small support; they are reported with CIs and stay experimental under the per-tag rule.
+- **Superseded in part (2026-12-16):** the 350 train works are now labelled too (ADR-CA-GOLD-AI-DRAFT-2026-12-16), because the publication gate needs the whole 500-work pool.
 
 ## ADR-EXPERT-METRICS-2026-11-12: Expert page, primary affiliation, citation histogram, m-quotient, rising score
 - **Owner request (2026-11-12, after H7):** full-page expert views; primary affiliation(s) instead of co-authors' institutions; citations-per-year histogram with plastics citations coloured separately; sortable/filterable publications with clickable topic tags; Experts default sort by plastics citations; a way to find up-and-coming researchers; the m-quotient.
@@ -1192,3 +1193,26 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   is unchanged. Eight gold rows the owner kept as plastic-related lifecycle carried centrality `incidental`, which the
   taxonomy addendum reserves for not-related works; they are now `substantial`, and `scripts/merge_claude_labels.py`
   refuses a plastic-related row with `incidental` or `none`.
+
+## ADR-CA-GOLD-AI-DRAFT-2026-12-16: California pool gold labels drafted by the agent, owner-checked
+- **Context:** `bq1_estimate._gold_gate` withholds every quality estimate until all 500 California pool works and
+  all global draws are labelled. The global block is done (BQ-G4). The CA sheet had 38 of 500 pool works labelled.
+  The lead offered to finish the remaining 462 with the H39 method; the owner answered "do both" (2026-12-16).
+- **Decision (owner, 2026-12-16):** the 462 unlabelled CA pool works (dev/test first, then the 350 train works) are
+  drafted by the agent, read blind by Gemini (key label only), and checked blind by the owner in
+  `scripts/review_claude_labels_app.py -- --block ca`: every low- and medium-confidence draft, every Gemini
+  disagreement and a seeded 10% of the high ones. The owner's answer wins; differences become redrafts in
+  `annotations_redraft_CL.csv`. This supersedes ADR-GOLD-EVAL-SET-2026-11-11's "train works get no owner gold
+  labels" for these labels; the dev/test/train split and the F3 test-set rule stay. The 80 leak-check works stay
+  for S5.7.
+- **Guide:** the CA sheet stays `guide_v2` (BQ-G0), read with the taxonomy addendum and
+  `docs/LABELING_GUIDE_RULINGS_2026-12.md`; the lifecycle tier and centrality are set as in the global block. No
+  analytic lens is drafted for CA works.
+- **Merge:** `scripts/merge_claude_labels.py --block ca` writes label fields into the existing blank pool rows of
+  `annotations_SC.csv` with `atlas.gold_label_review.update_row`; it refuses unchecked flagged works, leak-check
+  works, and any draft for a work the owner already labelled that differs from the owner's row.
+- **Fix found on the way:** the CA sheet still has the pre-BQ-S5 header. `gold_label_review._parse` read those rows
+  with the current column names, so every cell after `domain_tags` shifted (all 38 owner rows read as unlabelled in
+  the review app), and widening the header on a save appended blank cells instead of moving them. Legacy rows are
+  now read by their own header and moved to the current column order on widening (`_widen_record`); the estimator
+  reads with `csv.DictReader` and was not affected.

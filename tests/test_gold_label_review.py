@@ -652,7 +652,7 @@ def test_hold_and_negative_work_clear_the_bq_s5_facets() -> None:
     assert negative["plastics_centrality"] == "not_assessed"
 
 
-def test_legacy_sheet_rows_are_padded_and_keep_their_cells(tmp_path: Path) -> None:
+def test_legacy_sheet_rows_are_widened_and_keep_their_cells(tmp_path: Path) -> None:
     path = tmp_path / "annotations" / "annotations_SC.csv"
     assert gl.ensure_sheet(path, SPLITS[:3], WORKS) is True
     # Rewrite the three rows with the pre-BQ-S5 header and CRLF line endings.
@@ -665,7 +665,11 @@ def test_legacy_sheet_rows_are_padded_and_keep_their_cells(tmp_path: Path) -> No
     with path.open("w", encoding="utf-8-sig", newline="") as stream:
         csv.writer(stream, lineterminator=crlf).writerows(legacy)
     before = _raw_records(path)
-    assert gl.read_rows(path)[0]["analytic_lens"] == ""  # old rows read as blank
+    read = gl.read_rows(path)
+    assert read[0]["analytic_lens"] == ""  # old rows read as blank
+    # Each legacy cell is read by its own header, not shifted into the BQ-S5 columns.
+    for line, row in zip(legacy[1:], read, strict=True):
+        assert [row[f] for f in LEGACY_ANNOTATION_FIELDS] == line
 
     gl.save_decision(path, "W2", COMPLETE_FORM, "complete", gl.split_index(SPLITS[:3]))
 
@@ -673,20 +677,18 @@ def test_legacy_sheet_rows_are_padded_and_keep_their_cells(tmp_path: Path) -> No
         after = list(csv.reader(stream))
     assert after[0] == list(ANNOTATION_FIELDS)
     assert all(len(line) == len(ANNOTATION_FIELDS) for line in after)
+    added = [f for f in ANNOTATION_FIELDS if f not in LEGACY_ANNOTATION_FIELDS]
     for old_line, new_line in zip(legacy[1:], after[1:], strict=True):
         if new_line[0] == "W2":
             continue
-        assert new_line[:width] == old_line
-        assert set(new_line[width:]) == {""}
+        moved = dict(zip(ANNOTATION_FIELDS, new_line, strict=True))
+        assert [moved[f] for f in LEGACY_ANNOTATION_FIELDS] == old_line
+        assert {moved[f] for f in added} == {""}
     raw = path.read_bytes()
     assert raw.startswith(bytes([0xEF, 0xBB, 0xBF]))
     after_raw = _raw_records(path)
     assert all(line.endswith(crlf) for line in after_raw)
-    padding = "," * (len(ANNOTATION_FIELDS) - width)
-    for old, new in zip(before[1:], after_raw[1:], strict=True):
-        if new.startswith("W2,"):
-            continue
-        assert new == old.rstrip(crlf) + padding + crlf
+    assert len(before) == len(after_raw) and width < len(ANNOTATION_FIELDS)
     assert gl.read_rows(path)[1]["domain_tags"] == (
         "occurrence_and_monitoring|wastewater_and_treatment"
     )

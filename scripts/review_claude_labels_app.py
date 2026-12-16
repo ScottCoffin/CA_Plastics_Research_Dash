@@ -1,6 +1,8 @@
-"""Streamlit app: blind owner check of the agent's draft global gold labels (H39).
+"""Streamlit app: blind owner check of the agent's draft gold labels (H39, CA gold).
 
-Run: ``py -3.14 -m streamlit run scripts/review_claude_labels_app.py``
+Run: ``py -3.14 -m streamlit run scripts/review_claude_labels_app.py`` for the global block,
+or ``py -3.14 -m streamlit run scripts/review_claude_labels_app.py -- --block ca`` for the
+California pool (drafts ``annotations_CL.csv``, answers ``claude_label_check_ca_SC.csv``).
 
 For each work the owner first clicks the key answer (plastic relevance and tier) without seeing
 the draft. The draft is then shown, and the owner clicks "Rest is right" or writes what to
@@ -31,15 +33,24 @@ from atlas.query import load_query_config  # noqa: E402
 def _options() -> argparse.Namespace:
     parser = argparse.ArgumentParser(add_help=False)
     base = ROOT / "curation" / "annotations"
-    parser.add_argument("--labels", type=Path, default=base / "annotations_global_CL.csv")
-    parser.add_argument("--checks", type=Path, default=base / "claude_label_check_SC.csv")
-    parser.add_argument(
-        "--works", type=Path, default=ROOT / "data" / "processed" / "global" / "works.parquet"
-    )
+    parser.add_argument("--block", choices=("global", "ca"), default="global")
+    parser.add_argument("--labels", type=Path)
+    parser.add_argument("--checks", type=Path)
+    parser.add_argument("--works", type=Path)
     parser.add_argument(
         "--pages", type=Path, default=ROOT / "data" / "raw" / "openalex_global" / "pages"
     )
     args, _ = parser.parse_known_args()
+    ca = args.block == "ca"
+    args.labels = args.labels or base / (
+        "annotations_CL.csv" if ca else "annotations_global_CL.csv"
+    )
+    args.checks = args.checks or base / (
+        "claude_label_check_ca_SC.csv" if ca else "claude_label_check_SC.csv"
+    )
+    args.works = args.works or ROOT / "data" / "processed" / (
+        "normalized/works.parquet" if ca else "global/works.parquet"
+    )
     return args
 
 
@@ -48,6 +59,7 @@ LABELS = OPTIONS.labels
 CHECKS = OPTIONS.checks
 WORKS = OPTIONS.works
 PAGES = OPTIONS.pages
+CA = OPTIONS.block == "ca"
 VIEWS = ("To check", "Disagreements", "All")
 SHOWN_FIELDS = (
     "plastic_related",
@@ -70,6 +82,9 @@ def _labels() -> list[dict[str, str]]:
 @st.cache_resource(show_spinner=False)
 def _works() -> dict[str, dict[str, Any]]:
     ids = [row["work_id"] for row in _labels()]
+    if CA:
+        # California pool: the normalized parquet, with the leak-check and raw fallbacks.
+        return gl.load_works(WORKS, ids)
     works = gl.load_works(WORKS, ids, fallbacks=(), authorships=None)
     abstracts = gl.load_global_abstracts(PAGES, set(ids))
     for work_id in ids:
@@ -142,7 +157,7 @@ def main() -> None:
     by_id = {row["work_id"]: row for row in labels}
 
     with st.sidebar:
-        st.markdown("### Check Claude's labels")
+        st.markdown("### Check Claude's labels" + (" · California" if CA else " · global"))
         stats = lc.agreement(labels, checks)
         marked = [row for row in labels if row.get("needs_check", "yes") != "no"]
         done = sum(lc.is_done(checks.get(row["work_id"])) for row in marked)

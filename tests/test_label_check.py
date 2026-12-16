@@ -262,3 +262,86 @@ def test_merge_script_refuses_related_incidental(tmp_path: Path) -> None:
             base / "claude_label_check_SC.csv",
             ROOT / "curation" / "gold_global_draws_v1.csv",
         )
+
+
+def _load_merge_script():
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "merge_claude_labels_ca", ROOT / "scripts" / "merge_claude_labels.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_ca_merge_fills_blank_pool_rows_only(tmp_path: Path) -> None:
+    from atlas import gold_label_review as gl
+    from atlas.nlp.annotation import ANNOTATION_FIELDS, LEGACY_ANNOTATION_FIELDS
+
+    module = _load_merge_script()
+    splits = tmp_path / "splits.csv"
+    splits.write_text(
+        "work_id,sample_role,split\nW1,pool,dev\nW2,pool,test\nW3,leak_test,test\n",
+        encoding="utf-8",
+    )
+    sheet = tmp_path / "annotations_SC.csv"
+    base = {field: "" for field in LEGACY_ANNOTATION_FIELDS}
+    owner = {
+        **base,
+        "work_id": "W2",
+        "split": "test",
+        "sample_role": "pool",
+        "annotator": "SC",
+        "guide_version": "guide_v2",
+        "plastic_related": "false",
+        "decision_status": "complete",
+    }
+    with sheet.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, LEGACY_ANNOTATION_FIELDS, lineterminator="\r\n")
+        writer.writeheader()
+        writer.writerow({**base, "work_id": "W1", "split": "dev", "sample_role": "pool"})
+        writer.writerow(owner)
+        writer.writerow({**base, "work_id": "W3", "split": "test", "sample_role": "leak_test"})
+    draft = {
+        **{field: "" for field in ANNOTATION_FIELDS},
+        "work_id": "W1",
+        "split": "dev",
+        "sample_role": "pool",
+        "annotator": "CL",
+        "guide_version": "guide_v2",
+        "plastic_related": "true",
+        "plastic_tier": "core",
+        "ca_sampled": "yes",
+        "study_type": "field_occurrence",
+        "evidence_snippet": "plastic",
+        "evidence_source": "title",
+        "decision_status": "complete",
+        "confidence": "high",
+        "needs_check": "no",
+    }
+    labels = tmp_path / "cl.csv"
+
+    def write_labels(rows: list[dict[str, str]]) -> None:
+        with labels.open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(handle, list(draft), lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(rows)
+
+    none = tmp_path / "none.csv"
+    write_labels([draft])
+    updates = module.build_ca(labels, none, none, splits, sheet)
+    assert set(updates) == {"W1"} and updates["W1"]["annotator"] == "SC"
+    for work_id, values in updates.items():
+        gl.update_row(sheet, work_id, values)
+    rows = {row["work_id"]: row for row in gl.read_rows(sheet)}
+    assert rows["W1"]["plastic_tier"] == "core" and rows["W1"]["ca_sampled"] == "yes"
+    assert rows["W2"]["decision_status"] == "complete", "owner row read in place"
+    assert rows["W2"]["plastic_related"] == "false"
+    with pytest.raises(ValueError, match="already labelled"):
+        write_labels([{**draft, "work_id": "W2", "split": "test"}])
+        module.build_ca(labels, none, none, splits, sheet)
+    with pytest.raises(ValueError, match="not a California pool work"):
+        write_labels([{**draft, "work_id": "W3", "split": "test"}])
+        module.build_ca(labels, none, none, splits, sheet)

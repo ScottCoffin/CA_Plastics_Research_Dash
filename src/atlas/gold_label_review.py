@@ -451,12 +451,16 @@ def _parse(path: Path) -> _Parsed:
         end = reader.line_num
         records.append(("".join(lines[start:end]), fields))
         start = end
-    # Sheets written before the BQ-S5 columns carry the legacy header (rows read as blank there).
+    # Sheets written before the BQ-S5 columns carry the legacy header. Its rows are read by
+    # that header (the BQ-S5 columns sit mid-row in the current order, so position matters);
+    # the missing columns read as blank.
     header = records[0][1] if records else []
     if header == list(GLOBAL_FIELDS):
         names: tuple[str, ...] = GLOBAL_FIELDS
-    elif header in (list(ANNOTATION_FIELDS), list(LEGACY_ANNOTATION_FIELDS)):
+    elif header == list(ANNOTATION_FIELDS):
         names = ANNOTATION_FIELDS
+    elif header == list(LEGACY_ANNOTATION_FIELDS):
+        names = LEGACY_ANNOTATION_FIELDS
     else:
         raise ValueError(f"annotation header mismatch in {path}")
     return _Parsed(bom, records, names)
@@ -468,9 +472,17 @@ def _as_dicts(parsed: _Parsed) -> list[tuple[int, dict[str, str]]]:
     for index, (_, fields) in enumerate(parsed.records[1:], start=1):
         if not fields:
             continue
-        padded = fields + [""] * (len(parsed.names) - len(fields))
-        out.append((index, dict(zip(parsed.names, padded, strict=False))))
+        out.append((index, _record_dict(parsed.names, fields)))
     return out
+
+
+def _record_dict(names: Sequence[str], fields: Sequence[str]) -> dict[str, str]:
+    """A data record by its sheet's header, with any current column it lacks blank."""
+    padded = list(fields) + [""] * (len(names) - len(fields))
+    row = dict(zip(names, padded, strict=False))
+    if tuple(names) == LEGACY_ANNOTATION_FIELDS:
+        row = {field: row.get(field, "") for field in ANNOTATION_FIELDS}
+    return row
 
 
 def read_rows(path: Path) -> list[dict[str, str]]:
@@ -494,17 +506,19 @@ def _write_atomic(path: Path, text: str) -> None:
         raise
 
 
-def _pad_record(text: str, fields: list[str]) -> str:
-    """The raw record with trailing commas added up to the current column count.
+def _widen_record(text: str, fields: list[str]) -> str:
+    """A legacy-header record rewritten in the current column order, new columns blank.
 
-    Blank lines and rows already at full width come back unchanged. The line ending is kept
-    where it was, and no existing cell is touched.
+    Blank lines come back unchanged and the line ending is kept. Cells are moved to their
+    column, not appended, because the BQ-S5 columns sit mid-row in the current order.
     """
-    missing = len(ANNOTATION_FIELDS) - len(fields)
-    if not fields or missing <= 0:
+    if not fields:
         return text
-    body = text.rstrip("\r\n")
-    return body + "," * missing + text[len(body) :]
+    terminator = "\r\n" if text.endswith("\r\n") else "\n"
+    row = _record_dict(LEGACY_ANNOTATION_FIELDS, fields)
+    buffer = io.StringIO(newline="")
+    csv.writer(buffer, lineterminator=terminator).writerow([row[f] for f in ANNOTATION_FIELDS])
+    return buffer.getvalue()
 
 
 def update_row(path: Path, work_id: str, values: Mapping[str, str]) -> None:
@@ -521,22 +535,22 @@ def update_row(path: Path, work_id: str, values: Mapping[str, str]) -> None:
     index = matches[0]
     raw, fields = parsed.records[index]
     terminator = "\r\n" if raw.endswith("\r\n") else "\n"
-    names = parsed.names
-    padded = fields + [""] * (len(names) - len(fields))
-    row = dict(zip(names, padded, strict=False))
+    legacy = parsed.names == LEGACY_ANNOTATION_FIELDS
+    names = ANNOTATION_FIELDS if legacy else parsed.names
+    row = _record_dict(parsed.names, fields)
     row.update({key: str(value) for key, value in values.items()})
     buffer = io.StringIO(newline="")
     csv.writer(buffer, lineterminator=terminator).writerow([row[field] for field in names])
     records = list(parsed.records)
-    if records[0][1] != list(names):
-        # Legacy header: widen it to the current columns and pad every data row with empty
-        # trailing cells. Existing cells keep their bytes; only commas are appended.
+    if legacy:
+        # Legacy header: widen it to the current columns and move every data row's cells to
+        # their new positions, new columns blank. Cell values and line endings are kept.
         header_end = "\r\n" if records[0][0].endswith("\r\n") else "\n"
         header = io.StringIO(newline="")
         csv.writer(header, lineterminator=header_end).writerow(names)
         records[0] = (header.getvalue(), list(names))
         records = [records[0]] + [
-            (_pad_record(text, fields), fields) for text, fields in records[1:]
+            (_widen_record(text, fields), fields) for text, fields in records[1:]
         ]
     records[index] = (buffer.getvalue(), fields)
     _write_atomic(path, parsed.bom + "".join(text for text, _ in records))
