@@ -1138,3 +1138,6 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - **Round 3 merged (2026-12-16):** 9 of 9 matched. Preview E1g 0.864 (0.788 to 0.939, 233 complete). Round 4: Gemini
   agreed on 24 of 25 (it saw only the first 1,500 characters and missed a plastic-ban paper inside a long editorial); 9
   flagged (seed 20261219).
+- **Round 4 merged (2026-12-16):** 8 of 9 matched; owner rule: wood-plastic and similar composite materials engineering
+  without a waste or recycling frame is not plastic-related. Preview E1g 0.868 (0.797 to 0.938, 258 complete). Round 5:
+  Gemini now sees up to 6,000 characters of each abstract; it agreed on 25 of 25; 8 flagged (seed 20261220).

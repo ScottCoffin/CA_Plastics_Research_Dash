@@ -81,13 +81,14 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Check Claude's labels for global gold round 4 (BQ-G4, 9 works, about 5 minutes)
-Round 3 merged (9 of 9 agreed). Gold: 235 drawn, 233 complete; 95% range 0.79 to 0.94, P1 not met yet, so rounds
-continue to the 300 checkpoint (about 2 more rounds after this one). Round 4: Claude and Gemini 4 Hydrogen agreed on 24
-of 25 key answers. You check 9 (the one disagreement, low and medium confidence, 2 random high).
+### H39. Check Claude's labels for global gold round 5 (BQ-G4, 8 works, about 4 minutes)
+Round 4 merged (8 of 9 agreed; new rule: composite materials engineering without a waste or recycling frame is not
+plastic-related). Gold: 260 drawn, 258 complete; 95% range 0.80 to 0.94, P1 not met. Round 5: Claude and Gemini 4
+Hydrogen agreed on all 25. You check 8 (low and medium confidence, 2 random high; 2 are adjudication holds:
+a broken record and a no-abstract particle paper).
 1. Run (or refresh the open tab): `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
 2. Click your answer for each work, then **Rest is right ✓** or **Save fix**, as before.
-3. Tell the agent "round 4 done".
+3. Tell the agent "round 5 done". The next round reaches the 300 checkpoint.
 
 ### H28. Review the OPC Solutions track mapping (EM-17, 22 actions, about 15 minutes)
 The Policy page now lists the Ocean Protection Council's 22 early actions. Each action links to a
