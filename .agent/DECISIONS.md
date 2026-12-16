@@ -1126,3 +1126,7 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   until the CA gold is complete (`build_quality_json.py` rule). `build_quality_predictions.py` now reads the gzipped frame
   and keeps zero-score hits, which ADR-GOLD-GLOBAL-SAMPLER made drawable (11 drawn works had no prediction before).
   Round 1 (25 works) drawn and drafted; 17 flagged for the owner (seed 20261216 for the high sample).
+- **Round 1 merged (2026-12-16):** key answers 14 of 17 (blind 12). Owner rules from the differences: bioplastic and
+  plastic-degradation or recycling material work is lifecycle_and_society even when the introduction frames pollution;
+  polymer science that only mentions recycling or upcycling is not plastic-related. Preview E1g 0.847 (0.761 to 0.934),
+  184 complete. Round 2 drawn and drafted with these rules; 14 flagged (seed 20261217).
