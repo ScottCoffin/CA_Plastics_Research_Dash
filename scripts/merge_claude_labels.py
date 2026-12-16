@@ -26,6 +26,7 @@ from atlas import label_check as lc  # noqa: E402
 from atlas.nlp.annotation import _normalize_row  # noqa: E402
 
 BASE = ROOT / "curation" / "annotations"
+INCIDENTAL = ("incidental", "none")
 
 
 def build(
@@ -39,6 +40,11 @@ def build(
     for row in rows:
         row["annotator"] = gl.ANNOTATOR
         _normalize_row(dict(row), split_index, gl.GLOBAL_GUIDE_VERSION)
+        # Taxonomy addendum section 3: incidental or none centrality means not plastic-related.
+        if row["plastic_related"] == "true" and row["plastics_centrality"] in INCIDENTAL:
+            raise ValueError(
+                f"{row['work_id']}: plastic-related with centrality {row['plastics_centrality']}"
+            )
     return rows
 
 

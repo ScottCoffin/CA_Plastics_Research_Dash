@@ -1183,3 +1183,12 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   numbers measure reproducibility from the written rules by another model, not a fully independent human double-label.
 - **H99 (2026-12-16):** the owner kept the gold label on all 3 unchecked disagreements (W2222453917 core; W3198559517
   and W7161605799 lifecycle_and_society, both first answered core blind), so the gold sheet is unchanged.
+
+## ADR-LABEL-RULINGS-2026-12-16: Owner rulings from the global gold set become a dated guide addendum
+- **Context:** BQ-G5 found every second-reader disagreement on the lifecycle_and_society boundary. The owner asked to
+  tighten those rules (2026-12-16).
+- **Decision (lead):** `docs/LABELING_GUIDE_RULINGS_2026-12.md` records the owner's H39/H99 rulings as worked cases
+  with gold work IDs (relevance boundary, core vs lifecycle, chemicals, records and notices, centrality); guide_v3
+  is unchanged. Eight gold rows the owner kept as plastic-related lifecycle carried centrality `incidental`, which the
+  taxonomy addendum reserves for not-related works; they are now `substantial`, and `scripts/merge_claude_labels.py`
+  refuses a plastic-related row with `incidental` or `none`.

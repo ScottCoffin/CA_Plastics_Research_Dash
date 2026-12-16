@@ -6,6 +6,9 @@
 and `guide_v3` ([LABELING_GUIDE_A3_ADDENDUM.md](LABELING_GUIDE_A3_ADDENDUM.md)) stay as approved records. Where
 this page is more specific, it applies. Machine IDs are exact.
 
+Worked boundary cases decided by the owner on the global gold set are in
+[LABELING_GUIDE_RULINGS_2026-12.md](LABELING_GUIDE_RULINGS_2026-12.md).
+
 This addendum does not change any existing label. Works already labelled keep their values. Relabelling is a
 separate owner decision.
 

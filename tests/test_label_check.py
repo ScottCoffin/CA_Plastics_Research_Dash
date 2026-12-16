@@ -228,3 +228,37 @@ def test_app_blind_then_reveal_saves_each_click(tmp_path: Path) -> None:
         assert not at.exception
     finally:
         sys.argv = old
+
+
+def test_merge_script_refuses_related_incidental(tmp_path: Path) -> None:
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "merge_claude_labels", ROOT / "scripts" / "merge_claude_labels.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    base = ROOT / "curation" / "annotations"
+    rows = lc.read_rows(base / "annotations_global_CL.csv")
+    row = next(r for r in rows if r["plastic_tier"] == "lifecycle_and_society")
+    row["plastics_centrality"] = "incidental"
+    labels = tmp_path / "cl.csv"
+    with labels.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    redrafts = [r for r in lc.read_rows(base / "annotations_global_redraft_CL.csv")]
+    redrafts = [r for r in redrafts if r["work_id"] != row["work_id"]]
+    red = tmp_path / "red.csv"
+    with red.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(redrafts)
+    with pytest.raises(ValueError, match="centrality incidental"):
+        module.build(
+            labels,
+            red,
+            base / "claude_label_check_SC.csv",
+            ROOT / "curation" / "gold_global_draws_v1.csv",
+        )
