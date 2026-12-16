@@ -15,5 +15,5 @@
 - [Install what is needed](install-what-is-needed.md) — owner pre-authorized installing packages/tools for quality; pin versions, record them
 - [No local machine for recurring jobs](no-local-machine-for-recurring-jobs.md) — scheduled processes run in GitHub Actions / Worker cron with a cloud watchdog, never on the owner PC
 - [Owner shell wrangler env](owner-shell-wrangler-env.md) — owner terminals export CLOUDFLARE_API_TOKEN; owner wrangler commands need `env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID` and must run from `~` or `worker/`, never the repo root (its `.env` is loaded)
-- [Calling Gemini (agy)](agy-path-git-bash.md) — Ubuntu path ~/.gemini/bin/agy; workers edit files in a worktree, briefs must forbid shell commands
+- [Calling Gemini (agy)](agy-path-git-bash.md) — Ubuntu: /snap/bin/agy (signed in), not ~/.gemini/bin/agy; workers edit files in a worktree, briefs must forbid shell commands
 - [Ubuntu machine](ubuntu-machine.md) — since 2026-12-11 the project runs on Ubuntu; Linux paths, `py` shim and Codex worktree recipe replace the Windows ones

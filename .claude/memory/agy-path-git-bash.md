@@ -5,7 +5,8 @@ metadata:
   type: reference
 ---
 
-Ubuntu laptop (verified 2026-12-14): `~/.gemini/bin/agy`, not on PATH, signed in. Windows: `/c/Users/scoff/AppData/Local/agy/bin/agy.exe`.
+Ubuntu laptop (2026-12-16): use `/snap/bin/agy` (on PATH as `agy`); the owner signs in there. `~/.gemini/bin/agy` is a second
+install that is NOT signed in ("authentication required"). Check with `agy usage`. Pass `--json-schema` as a JSON string. Windows: `/c/Users/scoff/AppData/Local/agy/bin/agy.exe`.
 Review call: `agy -p "$(cat prompt.txt)" --model gemini-4-hydrogen-high --effort high --output-format json --json-schema schema.json > out.json`,
 then check `status == "SUCCESS"` and read `structured_output`.
 

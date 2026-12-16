@@ -1130,3 +1130,8 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   plastic-degradation or recycling material work is lifecycle_and_society even when the introduction frames pollution;
   polymer science that only mentions recycling or upcycling is not plastic-related. Preview E1g 0.847 (0.761 to 0.934),
   184 complete. Round 2 drawn and drafted with these rules; 14 flagged (seed 20261217).
+- **Round 2 merged; round 3 with a Gemini second reader (2026-12-16):** round 2 matched 14 of 14. Preview E1g 0.859
+  (0.778 to 0.940, 208 complete); P1 half-width 0.05 not met, so rounds continue to the 300 checkpoint. From round 3,
+  Gemini 4 Hydrogen (`/snap/bin/agy`, low effort, structured output, title and abstract only) gives an independent key
+  label first; any Claude-Gemini disagreement is flagged for the owner on top of low and medium confidence and a 10%
+  high sample (seed 20261218). Round 3: 25 of 25 agreed; 9 flagged. Gemini output kept in ignored `scratch/h39/`.

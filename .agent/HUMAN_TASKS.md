@@ -81,28 +81,14 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Check Claude's labels for global gold round 2 (BQ-G4, 14 works, about 7 minutes)
-Round 1 is merged (key answers 14 of 17; the 3 differences set the rule: bioplastic and plastic-degradation material work
-is lifecycle, polymer science that only mentions recycling is not related). Gold now 185 drawn, 184 complete. The
-sampler drew round 2 (25 works), which reaches the 200-label checkpoint. 14 need your check (low, medium, 1 random high).
+### H39. Check Claude's labels for global gold round 3 (BQ-G4, 9 works, about 5 minutes)
+Round 2 merged (14 of 14 agreed). Gold: 210 drawn, 208 complete. The 95% range is 0.78 to 0.94, wider than the P1 goal
+(half-width 0.05), so labelling continues toward the 300 checkpoint. Round 3 (25 works) was labelled by Claude and
+independently by Gemini 4 Hydrogen: they agreed on all 25 key answers. You check 9 (medium confidence, any
+Claude-Gemini disagreement, and 2 random high).
 1. Run (or refresh the open tab): `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
 2. Click your answer for each work, then **Rest is right ✓** or **Save fix**, as before.
-3. Tell the agent "round 2 done". The agent merges and checks whether the precision goal allows an early stop.
-
-### H98. Log in to Gemini on this laptop (2 minutes)
-The agent delegates small tasks to Gemini 4 Hydrogen, but `agy` says "authentication required".
-1. In a terminal run `~/.gemini/bin/agy` and follow the sign-in prompt in the browser.
-2. Type `/exit`, then tell the agent "gemini logged in".
-
-Original steps (still valid if you prefer to label yourself):
-The global quality numbers stay blank until a person labels a sample. Round 0 is drawn: 160 works,
-10 in each of 16 strata. Labels save on every click, so you can stop and resume any time.
-1. In Git Bash, from the repo folder, run:
-   `py -3.14 -m streamlit run scripts/review_gold_labels_app.py -- --global`
-2. Your browser opens the app. For each work, read the title and abstract (search terms are
-   highlighted) and click one decision per question. The app moves to the next work.
-3. When the progress bar reads "Drawn works labelled 160 of 160", close the browser tab and tell the agent "H39 round 0 done".
-   The agent then draws the next round of 25 and says when the precision goal is met (at most 350).
+3. Tell the agent "round 3 done".
 
 ### H28. Review the OPC Solutions track mapping (EM-17, 22 actions, about 15 minutes)
 The Policy page now lists the Ocean Protection Council's 22 early actions. Each action links to a
@@ -306,6 +292,7 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+- H98 (2026-12-16): owner signed in to Gemini (`/snap/bin/agy`).
 
 - **H95** (2026-12-13): all yes. The trial copy (136,058 files, 2.2 GB) is deleted, safety copies stay 14 days (the newest two always stay), and the weekly run may write up to 110,000 files.
 

@@ -184,28 +184,53 @@ W4410385613,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity
 W4366769020,global,gold_global,,,,SC,guide_v3,true,core,unclear,policy_social,behaviour_and_perception|plastisphere,,,not_assessed,,microbes attaching to ocean plastic debris,abstract,complete,,,1,registry_region|pollution-core|all
 W4410268853,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,air|human_exposure_and_health_risk,,,not_assessed,,microplastic particles (MP),abstract,complete,,,1,registry_region|pollution-core|all
 W4362463989,global,gold_global,,,,SC,guide_v3,true,core,unclear,field_occurrence,ecotoxicology_and_trophic_transfer,,,not_assessed,,plastic ingestion by a freshwater stingray,title,complete,,,1,registry_region|pollution-core|all
-W7164353140,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|lens-candidate|all
-W4200142082,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|lifecycle-and-society|high
-W4414097083,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|lifecycle-and-society|low
-W7155416520,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|lifecycle-and-society|medium
-W983121427,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|other|high
-W4402814323,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|other|low
-W4286268683,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|other|medium
-W4414131846,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|pollution-core|high
-W4387455363,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|pollution-core|low
-W2222453917,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_english|pollution-core|medium
-W7220275084,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_non_english|lifecycle-and-society|all
-W3022316694,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_non_english|other|all
-W7217212949,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,global_non_english|pollution-core|all
-W4413659352,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W4302775028,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W2145156334,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W2070890280,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W2969274699,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W4414410780,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|other|all
-W4285796038,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
-W4381570060,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
-W3207550279,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
-W3112257366,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
-W4313438254,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
-W4401456127,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,2,registry_region|pollution-core|all
+W7164353140,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,policy_social,justice_colonialism_and_power|policy_law_and_governance|waste_trade_and_global_flows,political_economy_centre_periphery|waste_colonialism,conceptualizes transboundary plastic waste flows as a form of plastic colonialism,primary,,transboundary plastic waste flows as a form of plastic colonialism,abstract,complete,,,2,global_english|lens-candidate|all
+W4200142082,global,gold_global,,,,SC,guide_v3,true,core,no,perspective_guidance,policy_law_and_governance|waste_management_and_recycling,,,not_assessed,,a global treaty on plastic pollution,abstract,complete,,,2,global_english|lifecycle-and-society|high
+W4414097083,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,review_synthesis,waste_management_and_recycling,,,primary,,recyclers of PET plastic waste,title,complete,,,2,global_english|lifecycle-and-society|low
+W7155416520,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,review_synthesis,policy_law_and_governance|waste_management_and_recycling,,,substantial,,bans on single-use plastics,abstract,complete,,,2,global_english|lifecycle-and-society|medium
+W983121427,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,policy_social,behaviour_and_perception|policy_law_and_governance,,,primary,,Banning of Non-Biodegradable Plastic Bags,title,complete,,,2,global_english|other|high
+W4402814323,global,gold_global,,,,SC,guide_v3,true,core,unclear,field_occurrence,litter_and_trash|occurrence_and_monitoring,,,not_assessed,,"Macro, Meso and Micro Waste at Two Tropical Beaches",title,complete,,,2,global_english|other|low
+W4286268683,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,mitigation_eval,bioplastics_and_alternatives|waste_management_and_recycling,,,primary,,Degradation of biodegradable bioplastics,title,complete,,,2,global_english|other|medium
+W4414131846,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,soil_and_agriculture,,,not_assessed,,polystyrene latex nanoplastics,abstract,complete,,,2,global_english|pollution-core|high
+W4387455363,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,Microbial consortia and polyethylene terephthalate degradation,title,complete,,,2,global_english|pollution-core|low
+W2222453917,global,gold_global,,,,SC,guide_v3,true,core,no,field_occurrence,ecotoxicology_and_trophic_transfer|litter_and_trash,,,not_assessed,,Ingestion of marine litter by loggerhead sea turtles,title,complete,,,2,global_english|pollution-core|medium
+W7220275084,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,microplastics and nano plastics,abstract,complete,,,2,global_non_english|lifecycle-and-society|all
+W3022316694,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,Chemical recycling (chemolysis),abstract,complete,,,2,global_non_english|other|all
+W7217212949,global,gold_global,,,,SC,guide_v3,true,core,no,field_occurrence,litter_and_trash|occurrence_and_monitoring,,,not_assessed,,amount of plastic debris in the intertidal zone,abstract,complete,,,2,global_non_english|pollution-core|all
+W4413659352,global,gold_global,,,,SC,guide_v3,,,,,,,,not_assessed,,Conclusions,title,adjudication_required,,,2,registry_region|other|all
+W4302775028,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,biaxially oriented polyethylene terephthalate (BoPET),abstract,complete,,,2,registry_region|other|all
+W2145156334,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,Phenotypic plasticity,abstract,complete,,,2,registry_region|other|all
+W2070890280,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,Atmospheric particulate matter,abstract,complete,,,2,registry_region|other|all
+W2969274699,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,microplasticity,title,complete,,,2,registry_region|other|all
+W4414410780,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,upcycle plastic wastes,abstract,complete,,,2,registry_region|other|all
+W4285796038,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,ecotoxicology_and_trophic_transfer,,,not_assessed,,effects of microplastics,abstract,complete,,,2,registry_region|pollution-core|all
+W4381570060,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,"mercury, microplastics, and marine traffic",abstract,complete,,,2,registry_region|pollution-core|all
+W3207550279,global,gold_global,,,,SC,guide_v3,true,core,unclear,source_emission,litter_and_trash,,,not_assessed,,source of plastic pollution,title,complete,,,2,registry_region|pollution-core|all
+W3112257366,global,gold_global,,,,SC,guide_v3,true,core,no,perspective_guidance,ecotoxicology_and_trophic_transfer,,,not_assessed,,Plastic Pollution and Wildlife Impacts,title,complete,,,2,registry_region|pollution-core|all
+W4313438254,global,gold_global,,,,SC,guide_v3,true,core,no,fate_transport,fate_transport_and_sorption,,,not_assessed,,models of microplastic transport,abstract,complete,,,2,registry_region|pollution-core|all
+W4401456127,global,gold_global,,,,SC,guide_v3,true,core,unclear,field_occurrence,occurrence_and_monitoring,,,not_assessed,,Microplastic Distribution in Western North American Snow,title,complete,,,2,registry_region|pollution-core|all
+W4406132137,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|lens-candidate|all
+W4323060211,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|lifecycle-and-society|high
+W7224993967,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|lifecycle-and-society|low
+W3179210657,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|lifecycle-and-society|medium
+W7172497224,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|other|high
+W4242220358,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|other|low
+W2914300222,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|other|medium
+W4388543238,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|pollution-core|high
+W4409531627,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|pollution-core|low
+W7213559269,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_english|pollution-core|medium
+W3102016343,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_non_english|lifecycle-and-society|all
+W4411295907,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_non_english|other|all
+W4408724964,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,global_non_english|pollution-core|all
+W2110366742,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W7204169870,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W4365137950,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W4393863191,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W7164618119,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W4362559450,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|other|all
+W4390502399,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
+W3091765604,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
+W7164364468,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
+W4411692610,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
+W7167684048,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
+W4290078964,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,3,registry_region|pollution-core|all
