@@ -1151,3 +1151,6 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   chemicals-in-plastics even when it is a side point. Preview E1g 0.859 (0.790 to 0.928, 306 complete, 4 holds). 300
   checkpoint reached without P1. Asked the owner whether to finish the last 40 draws (expected half-width about 0.065). Owner: "finish" (the frozen design
   runs to 350). Round 7: Gemini agreed on 23 of 25; 7 flagged (seed 20261222).
+- **Round 7 merged (2026-12-16):** 5 of 7 matched; owner rules: e-waste management that only mentions additives in
+  plastic waste is lifecycle (EPR), and a keywords-only record is not plastic-related. Round 8 (last, 15 works, 350
+  draws): Gemini agreed on 15 of 15; 4 flagged (seed 20261223).
