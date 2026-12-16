@@ -1160,3 +1160,6 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   registry_region 0.758 (0.680 to 0.836), global English 0.872, non-English 0.860, pollution-core 0.898 (0.866 to
   0.931), other 0.832, low band 0.685 (global_english|pollution-core|low only 6 of 18). Publication stays blocked until
   the CA gold is complete (`build_quality_json.py`).
+- **Holds resolved (2026-12-16, owner "H39: 1 not, 2 drop, 3 not, 4 drop"):** W276668908 and W2036113680 are not
+  plastic-related; W4413659352 and W4396837860 stay adjudication holds and are left out of every estimate. Final: 348
+  complete. Preview E1g 0.869 (0.806 to 0.932); registry_region 0.753 (0.676 to 0.831).

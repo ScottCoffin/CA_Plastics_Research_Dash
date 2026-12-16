@@ -81,14 +81,6 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Decide the 4 global gold works that have no abstract (BQ-G4, one line)
-All 350 global gold works are labelled (346 complete). Four are held because they have no abstract. Answer one line,
-for example "H39: 1 not, 2 lifecycle, 3 not, 4 core" (or "drop" to leave them as holds; they are then left out):
-1. W276668908 "Till Death Do Us Part" (1994 book chapter; OpenAlex topic: intimate partner violence). Suggest: not.
-2. W4413659352 "Conclusions" (2025 book chapter; topic: municipal solid waste). Suggest: drop (cannot tell).
-3. W2036113680 "Implementing the Results of Material Flow Analysis" (2009; topic: sustainability systems). Suggest: not.
-4. W4396837860 "Graduation Should Not Rhyme with Degradation" (2024 SSRN; topic: microplastics). Suggest: drop.
-
 ### H28. Review the OPC Solutions track mapping (EM-17, 22 actions, about 15 minutes)
 The Policy page now lists the Ocean Protection Council's 22 early actions. Each action links to a
 Global Plastic Laws topic. That link is a draft the agent proposed, so the page shows a
@@ -291,6 +283,7 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+- H39 (2026-12-16): all 350 global gold works checked (AI drafts, Gemini second reader, owner check); 2 no-abstract works not related, 2 dropped as holds.
 - H98 (2026-12-16): owner signed in to Gemini (`/snap/bin/agy`).
 
 - **H95** (2026-12-13): all yes. The trial copy (136,058 files, 2.2 GB) is deleted, safety copies stay 14 days (the newest two always stay), and the weekly run may write up to 110,000 files.
