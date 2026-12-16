@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-16T04:49:27+00:00",
+  "generated_at": "2026-12-16T19:59:06+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-12-16T04:48:19+00:00",
+    "index_build_timestamp": "2026-12-16T19:58:22+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {

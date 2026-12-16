@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:49:26Z",
+  "generated_at": "2026-12-16T19:59:05Z",
   "metrics": {
     "as_of": "2026-12-16",
     "ci_level": 0.95,
@@ -7651,7 +7651,7 @@
   ],
   "source": {
     "schema_version": "denominator_series.v1",
-    "sha256": "eb727f203bfd44673977f29cb04531ffca7411c9c7e747af5c06bc074c2438cb"
+    "sha256": "cd194381b252fa9d2af4aa380b2e2835423a437aa7742ca9dcf0a135126d642a"
   },
   "version": {
     "as_of": "2026-12-16",
