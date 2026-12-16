@@ -309,3 +309,28 @@ W7129742948,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,poli
 W2995131415,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,paper and plastic trash,abstract,complete,,,6,registry_region|pollution-core|all
 W7204564238,global,gold_global,,,,SC,guide_v3,true,core,yes,field_occurrence,ecotoxicology_and_trophic_transfer|occurrence_and_monitoring,,,not_assessed,,Plastic marine debris has increased since the 1970s,abstract,complete,,,6,registry_region|pollution-core|all
 W2410087798,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,monitor sea life and marine debris,abstract,complete,,,6,registry_region|pollution-core|all
+W4408863115,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|lens-candidate|all
+W4380870944,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|lifecycle-and-society|high
+W2120361749,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|lifecycle-and-society|low
+W4367281562,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|lifecycle-and-society|medium
+W4392170467,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|other|high
+W7213221586,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|other|low
+W7124286654,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|other|medium
+W2950868230,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|pollution-core|high
+W7140274910,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|pollution-core|low
+W7118406150,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_english|pollution-core|medium
+W2947208919,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_non_english|lifecycle-and-society|all
+W3196493976,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_non_english|other|all
+W4390015950,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,global_non_english|pollution-core|all
+W2905265838,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W4385938255,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W2015535435,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W2329152790,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W4389634265,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W1916444554,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|other|all
+W2586074284,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all
+W7125183231,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all
+W4399340500,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all
+W7139056955,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all
+W7155544296,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all
+W4223436934,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,7,registry_region|pollution-core|all

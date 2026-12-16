@@ -1149,4 +1149,5 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   (seed 20261221).
 - **Round 6 merged (2026-12-16):** 10 of 11 matched; owner rule: a paper about BPA leaching from polycarbonate is
   chemicals-in-plastics even when it is a side point. Preview E1g 0.859 (0.790 to 0.928, 306 complete, 4 holds). 300
-  checkpoint reached without P1. Asked the owner whether to finish the last 40 draws (expected half-width about 0.065).
+  checkpoint reached without P1. Asked the owner whether to finish the last 40 draws (expected half-width about 0.065). Owner: "finish" (the frozen design
+  runs to 350). Round 7: Gemini agreed on 23 of 25; 7 flagged (seed 20261222).
