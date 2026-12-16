@@ -28,11 +28,11 @@
       "what": "An upper bound, at 95% confidence, on the share of low-scoring global works that are plastics research."
     }
   },
-  "generated_at": "2026-12-16T06:39:25+00:00",
+  "generated_at": "2026-12-16T06:42:28+00:00",
   "labels": {
-    "labelled": 331,
+    "labelled": 346,
     "planned": 350,
-    "text": "331 of 350 global works labelled",
+    "text": "346 of 350 global works labelled",
     "unit": "global works"
   },
   "note": "Reported only at a final checkpoint. Interim results are not published (A3 section 7).",

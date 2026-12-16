@@ -1154,3 +1154,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - **Round 7 merged (2026-12-16):** 5 of 7 matched; owner rules: e-waste management that only mentions additives in
   plastic waste is lifecycle (EPR), and a keywords-only record is not plastic-related. Round 8 (last, 15 works, 350
   draws): Gemini agreed on 15 of 15; 4 flagged (seed 20261223).
+- **Global gold complete (2026-12-16):** 350 drawn, 346 complete, 4 holds without abstracts. Owner check over all
+  rounds: 209 works answered, final key match 187 (89%), blind first answers 148 (71%). Internal, unpublished preview of
+  E1g (stratified ratio): 0.870 (0.807 to 0.933, half-width 0.063); P1 (0.05) not met at the cap. Blocks:
+  registry_region 0.758 (0.680 to 0.836), global English 0.872, non-English 0.860, pollution-core 0.898 (0.866 to
+  0.931), other 0.832, low band 0.685 (global_english|pollution-core|low only 6 of 18). Publication stays blocked until
+  the CA gold is complete (`build_quality_json.py`).

@@ -334,18 +334,18 @@ W4399340500,global,gold_global,,,,SC,guide_v3,true,core,no,method_development,an
 W7139056955,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,ecotoxicology_and_trophic_transfer,,,not_assessed,,nylon (polyamide) microfilaments,abstract,complete,,,7,registry_region|pollution-core|all
 W7155544296,global,gold_global,,,,SC,guide_v3,true,core,no,method_development,analytical_methods,,,not_assessed,,contamination remains a major obstacle to microplastic research,abstract,complete,,,7,registry_region|pollution-core|all
 W4223436934,global,gold_global,,,,SC,guide_v3,true,core,no,method_development,analytical_methods,,,not_assessed,,Smartphone-enabled rapid quantification of microplastics,title,complete,,,7,registry_region|pollution-core|all
-W4413960337,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|lens-candidate|all
-W4392950837,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|lifecycle-and-society|high
-W7138918599,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|lifecycle-and-society|low
-W4411016297,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|lifecycle-and-society|medium
-W2492559453,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|other|high
-W4367675343,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|other|low
-W7124218719,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|other|medium
-W4410921013,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|pollution-core|high
-W7202035449,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|pollution-core|low
-W7204544485,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_english|pollution-core|medium
-W3162755301,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_non_english|lifecycle-and-society|all
-W4388795780,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_non_english|other|all
-W7220423788,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,global_non_english|pollution-core|all
-W4417147485,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,registry_region|other|all
-W4409415037,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,8,registry_region|pollution-core|all
+W4413960337,global,gold_global,,,,SC,guide_v3,true,core,no,review_synthesis,human_exposure_and_health_risk|plastic_associated_chemicals,environmental_justice_and_racism,airborne particles (linked to environmental injustice),not_assessed,,Microplastic (MP) and Nanoplastic Pollution (NP) is an emerging global concern,abstract,complete,,,8,global_english|lens-candidate|all
+W4392950837,global,gold_global,,,,SC,guide_v3,true,core,no,policy_social,policy_law_and_governance,,,not_assessed,,tackling plastic pollution,abstract,complete,,,8,global_english|lifecycle-and-society|high
+W7138918599,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,modelling_risk,policy_law_and_governance|waste_trade_and_global_flows,,,primary,,Global trade in plastic waste,abstract,complete,,,8,global_english|lifecycle-and-society|low
+W4411016297,global,gold_global,,,,SC,guide_v3,true,core,no,policy_social,policy_law_and_governance,,,not_assessed,,address marine plastic pollution,abstract,complete,,,8,global_english|lifecycle-and-society|medium
+W2492559453,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,bioplastics_and_alternatives,,,primary,,Biodegradable Plastics Made from Agricultural Biopolymers,title,complete,,,8,global_english|other|high
+W4367675343,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,composite materials from industrial plastic wastes,title,complete,,,8,global_english|other|low
+W7124218719,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,Chemical recycling is an attractive alternative,abstract,complete,,,8,global_english|other|medium
+W4410921013,global,gold_global,,,,SC,guide_v3,true,core,no,data_resource,occurrence_and_monitoring,,,not_assessed,,Plastic debris dataset on the Seine riverbanks,title,complete,,,8,global_english|pollution-core|high
+W7202035449,global,gold_global,,,,SC,guide_v3,true,core,no,field_occurrence,occurrence_and_monitoring,,,not_assessed,,microplastics were first time surveyed on the Lake Ilmen,abstract,complete,,,8,global_english|pollution-core|low
+W7204544485,global,gold_global,,,,SC,guide_v3,true,core,no,review_synthesis,human_exposure_and_health_risk,,,not_assessed,,microplastic release,abstract,complete,,,8,global_english|pollution-core|medium
+W3162755301,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,policy_social,behaviour_and_perception,,,primary,,disposable plastic packaging,abstract,complete,,,8,global_non_english|lifecycle-and-society|all
+W4388795780,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,mitigation_eval,behaviour_and_perception|waste_management_and_recycling,,,primary,,Utilization of Beverage Bottles (Plastic Waste),abstract,complete,,,8,global_non_english|other|all
+W7220423788,global,gold_global,,,,SC,guide_v3,true,core,no,policy_social,behaviour_and_perception,,,not_assessed,,a problemática dos microplásticos,abstract,complete,,,8,global_non_english|pollution-core|all
+W4417147485,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,agricultural pumping well,abstract,complete,,,8,registry_region|other|all
+W4409415037,global,gold_global,,,,SC,guide_v3,true,core,no,perspective_guidance,air|fate_transport_and_sorption,,,not_assessed,,Airborne Micro- and Nanoplastic Particles,title,complete,,,8,registry_region|pollution-core|all

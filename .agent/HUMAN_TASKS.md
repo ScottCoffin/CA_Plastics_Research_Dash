@@ -81,13 +81,13 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Check Claude's labels for the last global gold round 8 (BQ-G4, 4 works, about 2 minutes)
-Round 7 merged (5 of 7 agreed; rules: e-waste management with EPR is lifecycle, a keywords-only record is not related).
-Round 8 is the last (15 works; draws reach the 350 cap). Claude and Gemini 4 Hydrogen agreed on all 15. You check 4.
-1. Run (or refresh the open tab): `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
-2. Click your answer for each work, then **Rest is right ✓** or **Save fix**, as before.
-3. Tell the agent "round 8 done". The agent merges, computes the final global estimate, and lists the 4 adjudication
-   holds (no abstract) for a last decision.
+### H39. Decide the 4 global gold works that have no abstract (BQ-G4, one line)
+All 350 global gold works are labelled (346 complete). Four are held because they have no abstract. Answer one line,
+for example "H39: 1 not, 2 lifecycle, 3 not, 4 core" (or "drop" to leave them as holds; they are then left out):
+1. W276668908 "Till Death Do Us Part" (1994 book chapter; OpenAlex topic: intimate partner violence). Suggest: not.
+2. W4413659352 "Conclusions" (2025 book chapter; topic: municipal solid waste). Suggest: drop (cannot tell).
+3. W2036113680 "Implementing the Results of Material Flow Analysis" (2009; topic: sustainability systems). Suggest: not.
+4. W4396837860 "Graduation Should Not Rhyme with Degradation" (2024 SSRN; topic: microplastics). Suggest: drop.
 
 ### H28. Review the OPC Solutions track mapping (EM-17, 22 actions, about 15 minutes)
 The Policy page now lists the Ocean Protection Council's 22 early actions. Each action links to a
