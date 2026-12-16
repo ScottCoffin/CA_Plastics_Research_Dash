@@ -7,6 +7,7 @@ W2009646475,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,y
 W2044451420,not_related,not_related,,not_related,yes,,2026-12-15T07:49:56Z
 W2068952895,core,core,,core,yes,,2026-12-15T15:56:27Z
 W2104827757,not_related,lifecycle_and_society,yes,not_related,yes,,2026-12-15T15:56:46Z
+W2110366742,chemicals-in-plastics,lifecycle_and_society,yes,chemicals-in-plastics,yes,,2026-12-16T06:13:23Z
 W2145156334,not_related,not_related,,not_related,yes,,2026-12-16T06:07:39Z
 W2263753986,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T15:56:55Z
 W2277524741,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-15T07:45:40Z
@@ -22,6 +23,7 @@ W2769705520,core,core,,core,yes,,2026-12-15T15:57:35Z
 W2895309082,core,core,,core,yes,,2026-12-15T15:57:39Z
 W2900688998,core,core,,not_related,yes,,2026-12-15T15:58:01Z
 W2901199346,not_related,not_related,,not_related,yes,,2026-12-16T05:45:17Z
+W2914300222,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:13:48Z
 W2973110493,lifecycle_and_society,lifecycle_and_society,,not_related,yes,,2026-12-15T15:58:16Z
 W2981025488,core,core,,core,yes,,2026-12-15T15:58:24Z
 W2989682709,core,core,,core,yes,,2026-12-15T15:53:24Z
@@ -43,6 +45,7 @@ W3134519695,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,y
 W3135480772,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T15:58:52Z
 W3157448510,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T15:54:36Z
 W3158319120,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T07:46:18Z
+W3179210657,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:13:06Z
 W3183359353,core,lifecycle_and_society,yes,core,yes,,2026-12-15T15:58:58Z
 W3185480317,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-15T15:59:10Z
 W3202104100,core,core,,core,yes,,2026-12-16T06:00:00Z
@@ -81,6 +84,7 @@ W4389056807,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,y
 W4389204248,core,lifecycle_and_society,yes,not_related,no,this is a recycling optimization study using machine learning,2026-12-15T16:01:46Z
 W4392308118,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-15T16:01:50Z
 W4393171712,not_related,not_related,,not_related,yes,,2026-12-16T05:45:48Z
+W4393863191,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:13:29Z
 W4398247320,not_related,lifecycle_and_society,yes,not_related,yes,,2026-12-15T16:02:11Z
 W4399401385,core,core,,core,yes,,2026-12-15T07:46:53Z
 W4399973582,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-15T15:54:56Z
@@ -95,10 +99,13 @@ W4404350026,core,core,,core,yes,,2026-12-15T07:49:42Z
 W4405218092,lifecycle_and_society,lifecycle_and_society,,core,yes,,2026-12-16T05:58:39Z
 W4405283548,not_related,not_related,,not_related,yes,,2026-12-16T05:46:26Z
 W4405856843,core,core,,core,yes,,2026-12-15T16:02:25Z
+W4406132137,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-16T06:12:52Z
 W4406707886,not_related,not_related,,not_related,yes,,2026-12-16T05:46:30Z
+W4409531627,not_related,lifecycle_and_society,yes,not_related,yes,,2026-12-16T06:13:14Z
 W4409906365,not_related,not_related,,not_related,yes,,2026-12-16T05:46:38Z
 W4410862911,core,core,,core,yes,,2026-12-15T16:02:30Z
 W4411057561,not_related,lifecycle_and_society,yes,not_related,yes,,2026-12-15T07:44:41Z
+W4411692610,core,core,,core,yes,,2026-12-16T06:13:52Z
 W4412482891,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T15:54:59Z
 W4412689561,core,lifecycle_and_society,yes,core,yes,,2026-12-16T05:59:09Z
 W4413254203,core,core,,core,yes,,2026-12-15T15:55:05Z
@@ -136,6 +143,7 @@ W7161153554,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,y
 W7163090985,core,core,,core,yes,,2026-12-15T07:49:31Z
 W7163704399,lifecycle_and_society,core,yes,lifecycle_and_society,yes,,2026-12-15T07:46:13Z
 W7164353140,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:05:59Z
+W7164618119,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:13:43Z
 W7164736701,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T16:03:45Z
 W7164754855,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T16:03:52Z
 W7165393426,lifecycle_and_society,lifecycle_and_society,,not_related,yes,,2026-12-15T16:04:09Z
@@ -159,4 +167,5 @@ W7220261905,core,lifecycle_and_society,yes,core,yes,,2026-12-15T15:55:57Z
 W7221085442,core,core,,core,yes,,2026-12-15T16:04:37Z
 W7221503657,core,core,,core,yes,,2026-12-15T07:47:58Z
 W7221818557,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-15T16:04:43Z
+W7224993967,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:12:59Z
 W983121427,lifecycle_and_society,lifecycle_and_society,,lifecycle_and_society,yes,,2026-12-16T06:06:36Z

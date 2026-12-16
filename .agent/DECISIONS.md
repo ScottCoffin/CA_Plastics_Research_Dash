@@ -1135,3 +1135,6 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   Gemini 4 Hydrogen (`/snap/bin/agy`, low effort, structured output, title and abstract only) gives an independent key
   label first; any Claude-Gemini disagreement is flagged for the owner on top of low and medium confidence and a 10%
   high sample (seed 20261218). Round 3: 25 of 25 agreed; 9 flagged. Gemini output kept in ignored `scratch/h39/`.
+- **Round 3 merged (2026-12-16):** 9 of 9 matched. Preview E1g 0.864 (0.788 to 0.939, 233 complete). Round 4: Gemini
+  agreed on 24 of 25 (it saw only the first 1,500 characters and missed a plastic-ban paper inside a long editorial); 9
+  flagged (seed 20261219).
