@@ -1147,3 +1147,6 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   283 complete). The half-width (about 0.066) shrinks roughly with the square root of n, so P1 (0.05) is unlikely to be
   met by the 350 cap; the sampler keeps spending toward P1 as designed. Round 6: Gemini agreed on 24 of 25; 11 flagged
   (seed 20261221).
+- **Round 6 merged (2026-12-16):** 10 of 11 matched; owner rule: a paper about BPA leaching from polycarbonate is
+  chemicals-in-plastics even when it is a side point. Preview E1g 0.859 (0.790 to 0.928, 306 complete, 4 holds). 300
+  checkpoint reached without P1. Asked the owner whether to finish the last 40 draws (expected half-width about 0.065).

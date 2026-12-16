@@ -284,28 +284,28 @@ W3176083495,global,gold_global,,,,SC,guide_v3,true,core,yes,field_occurrence,pla
 W2753924694,global,gold_global,,,,SC,guide_v3,true,core,no,perspective_guidance,occurrence_and_monitoring,,,not_assessed,,Microplastics in the aquatic environment,title,complete,,,5,registry_region|pollution-core|all
 W2127391942,global,gold_global,,,,SC,guide_v3,true,core,no,method_development,analytical_methods|human_exposure_and_health_risk,,,not_assessed,,Micro-nano plastics originating from the prevalent usage of plastics,abstract,complete,,,5,registry_region|pollution-core|all
 W7167600941,global,gold_global,,,,SC,guide_v3,true,core,no,fate_transport,fate_transport_and_sorption,,,not_assessed,,photoaging behavior of polyamide fibrous microplastics,title,complete,,,5,registry_region|pollution-core|all
-W4407788930,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|lens-candidate|all
-W4205091352,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|lifecycle-and-society|high
-W4396216450,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|lifecycle-and-society|low
-W4385726984,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|lifecycle-and-society|medium
-W3157094372,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|other|high
-W2508876137,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|other|low
-W4408004818,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|other|medium
-W4306716217,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|pollution-core|high
-W7130577699,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|pollution-core|low
-W4396821861,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_english|pollution-core|medium
-W2953559000,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_non_english|lifecycle-and-society|all
-W2752132659,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_non_english|other|all
-W7222855763,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,global_non_english|pollution-core|all
-W2004243790,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W2036113680,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W4396837860,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W3156330672,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W2317810974,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W4237849763,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|other|all
-W4406832917,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
-W4383499981,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
-W7129742948,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
-W2995131415,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
-W7204564238,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
-W2410087798,global,gold_global,,,,SC,guide_v3,,,,,,,,,,,,,,,6,registry_region|pollution-core|all
+W4407788930,global,gold_global,,,,SC,guide_v3,true,core,no,perspective_guidance,culture_media_and_discourse|ecotoxicology_and_trophic_transfer,waste_colonialism,a productive critique of waste colonialism,not_assessed,,microplastics originating from textile waste,abstract,complete,,,6,global_english|lens-candidate|all
+W4205091352,global,gold_global,,,,SC,guide_v3,true,core,no,field_occurrence,litter_and_trash|occurrence_and_monitoring,,,not_assessed,,Plastic was the most abundant type of litter,abstract,complete,,,6,global_english|lifecycle-and-society|high
+W4396216450,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,modelling_risk,air|waste_trade_and_global_flows,,,primary,,plastic waste imports increased PM2.5 density,abstract,complete,,,6,global_english|lifecycle-and-society|low
+W4385726984,global,gold_global,,,,SC,guide_v3,true,core,no,policy_social,policy_law_and_governance|waste_management_and_recycling,,,not_assessed,,plastic pollution regulation,abstract,complete,,,6,global_english|lifecycle-and-society|medium
+W3157094372,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,review_synthesis,bioplastics_and_alternatives,,,primary,,Biodegradable plastics,abstract,complete,,,6,global_english|other|high
+W2508876137,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,dominated by polypropylene,abstract,complete,,,6,global_english|other|low
+W4408004818,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,review_synthesis,waste_management_and_recycling,,,primary,,post-consumer plastic waste management,title,complete,,,6,global_english|other|medium
+W4306716217,global,gold_global,,,,SC,guide_v3,true,core,no,review_synthesis,analytical_methods|ecotoxicology_and_trophic_transfer,,,not_assessed,,plastic ingestion in seabirds,title,complete,,,6,global_english|pollution-core|high
+W7130577699,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,air|human_exposure_and_health_risk,,,not_assessed,,micro-nanoplastics(MNPs),abstract,complete,,,6,global_english|pollution-core|low
+W4396821861,global,gold_global,,,,SC,guide_v3,true,core,no,mitigation_eval,soil_and_agriculture,,,not_assessed,,mitigate the toxicity of microplastics,title,complete,,,6,global_english|pollution-core|medium
+W2953559000,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,policy_social,waste_management_and_recycling,,,primary,,fully recyclable plastic packaging,abstract,complete,,,6,global_non_english|lifecycle-and-society|all
+W2752132659,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,bioplastics_and_alternatives,,,substantial,,"production of biodegradable plastics, such as PLA",abstract,complete,,,6,global_non_english|other|all
+W7222855763,global,gold_global,,,,SC,guide_v3,true,core,no,exposure_lab_toxicity,ecotoxicology_and_trophic_transfer|occurrence_and_monitoring,,,not_assessed,,anthropogenic plastic particles,abstract,complete,,,6,global_non_english|pollution-core|all
+W2004243790,global,gold_global,,,,SC,guide_v3,true,chemicals-in-plastics,no,perspective_guidance,plastic_associated_chemicals,,,not_assessed,,leaching of bisphenol A (BPA) from polycarbonate cages,abstract,complete,,,6,registry_region|other|all
+W2036113680,global,gold_global,,,,SC,guide_v3,,,,,,,,not_assessed,,Material Flow Analysis,title,adjudication_required,,,6,registry_region|other|all
+W4396837860,global,gold_global,,,,SC,guide_v3,,,,,,,,not_assessed,,Graduation Should Not Rhyme with Degradation,title,adjudication_required,,,6,registry_region|other|all
+W3156330672,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,waste_management_and_recycling,,,primary,,depolymerization of polyesters,title,complete,,,6,registry_region|other|all
+W2317810974,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,method_development,bioplastics_and_alternatives,,,substantial,,Starch-based foam composite materials,title,complete,,,6,registry_region|other|all
+W4237849763,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,yes,perspective_guidance,bioplastics_and_alternatives|waste_management_and_recycling,,,substantial,,melt-blended into recycled plastics and bioplastics,abstract,complete,,,6,registry_region|other|all
+W4406832917,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,increasing plastic pollution,abstract,complete,,,6,registry_region|pollution-core|all
+W4383499981,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,"pharmaceuticals and personal care products (PPCPs), and microplastics",abstract,complete,,,6,registry_region|pollution-core|all
+W7129742948,global,gold_global,,,,SC,guide_v3,true,lifecycle_and_society,no,policy_social,waste_trade_and_global_flows,,,primary,,plastic scrap trade data,abstract,complete,,,6,registry_region|pollution-core|all
+W2995131415,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,paper and plastic trash,abstract,complete,,,6,registry_region|pollution-core|all
+W7204564238,global,gold_global,,,,SC,guide_v3,true,core,yes,field_occurrence,ecotoxicology_and_trophic_transfer|occurrence_and_monitoring,,,not_assessed,,Plastic marine debris has increased since the 1970s,abstract,complete,,,6,registry_region|pollution-core|all
+W2410087798,global,gold_global,,,,SC,guide_v3,false,,,,,,,not_assessed,,monitor sea life and marine debris,abstract,complete,,,6,registry_region|pollution-core|all
