@@ -1141,3 +1141,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - **Round 4 merged (2026-12-16):** 8 of 9 matched; owner rule: wood-plastic and similar composite materials engineering
   without a waste or recycling frame is not plastic-related. Preview E1g 0.868 (0.797 to 0.938, 258 complete). Round 5:
   Gemini now sees up to 6,000 characters of each abstract; it agreed on 25 of 25; 8 flagged (seed 20261220).
+- **Round 5 merged (2026-12-16):** 5 of 8 matched. Owner rules: EPR or waste policy about non-plastic products (tobacco)
+  is not plastic-related; micro- and nano-particles in a plastics study are plastic (core); a record whose title and
+  abstract do not match (OpenAlex error, W2127391942) is labelled from the abstract. Preview E1g 0.871 (0.805 to 0.937,
+  283 complete). The half-width (about 0.066) shrinks roughly with the square root of n, so P1 (0.05) is unlikely to be
+  met by the 350 cap; the sampler keeps spending toward P1 as designed. Round 6: Gemini agreed on 24 of 25; 11 flagged
+  (seed 20261221).
