@@ -1163,3 +1163,21 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
 - **Holds resolved (2026-12-16, owner "H39: 1 not, 2 drop, 3 not, 4 drop"):** W276668908 and W2036113680 are not
   plastic-related; W4413659352 and W4396837860 stay adjudication holds and are left out of every estimate. Final: 348
   complete. Preview E1g 0.869 (0.806 to 0.932); registry_region 0.753 (0.676 to 0.831).
+
+## ADR-BQ-G5-SECOND-READER-2026-12-16: Gemini, not Claude, is the global gold second reader
+- **Context:** ADR-GATES and A3-D6 name Claude as the 20% second reader of owner labels. The global gold labels are now
+  Claude drafts checked by the owner (ADR-H39-AI-DRAFT-2026-12-15), so a Claude re-read would partly grade its own
+  drafts. Owner standing request (2026-12-16): delegate to Gemini 4 Hydrogen where sensible.
+- **Decision (lead):** the second reader is Gemini (`gemini-4-hydrogen-low` through `/snap/bin/agy`), blind, on a seeded
+  random 20% of the complete global gold rows (70 of 348, seed 20261216). It answers five per-criterion yes/no
+  questions with a reason; the key is derived by fixed rules (`atlas.second_reader`); strict parsing; re-asks only
+  unparsed items, at most 5 attempts, then `extraction_error`, counted in the report. Reasons are not committed
+  (they can quote abstracts). Results: `curation/second_reader_global_v1.csv`; report `docs/BQ_G5_SECOND_READER.md`
+  (kappa, PABAK, Gwet's AC1 with bootstrap intervals, plus the owner's blind first answers against the drafts).
+- **Result:** 70 of 70 parsed, 0 extraction errors. Relevance: agreement 0.912, kappa 0.757, PABAK 0.824, AC1 0.862.
+  Key: 0.809, kappa 0.713, AC1 0.756. Every disagreement involves the lifecycle_and_society tier (7 to core, 6 to not
+  related, 2 to adjudicate), so that boundary is the least reproducible; 12 of the 15 works were already owner-decided,
+  the other 3 are queued for the owner (H99). Owner blind vs draft (202 checked works, not random): relevance 0.866,
+  kappa 0.523, AC1 0.815.
+- **Caveat:** the reader's questions encode rules refined from the owner's corrections of the same gold set, so the
+  numbers measure reproducibility from the written rules by another model, not a fully independent human double-label.
