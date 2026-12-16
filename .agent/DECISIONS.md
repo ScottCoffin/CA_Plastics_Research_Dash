@@ -1181,3 +1181,5 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   kappa 0.523, AC1 0.815.
 - **Caveat:** the reader's questions encode rules refined from the owner's corrections of the same gold set, so the
   numbers measure reproducibility from the written rules by another model, not a fully independent human double-label.
+- **H99 (2026-12-16):** the owner kept the gold label on all 3 unchecked disagreements (W2222453917 core; W3198559517
+  and W7161605799 lifecycle_and_society, both first answered core blind), so the gold sheet is unchanged.

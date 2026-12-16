@@ -23,9 +23,9 @@ Every work the owner checked in the label check app (`claude_label_check_SC.csv`
 
 | Field | Pairs | Agree | Observed (95% CI) | Cohen's kappa | PABAK | Gwet's AC1 | Prevalence |
 |---|---|---|---|---|---|---|---|
-| Plastic-related (yes/no) | 202 | 175 | 0.866 (0.813 to 0.906) | 0.523 (0.361 to 0.670) | 0.733 (0.634 to 0.822) | 0.815 (0.740 to 0.880) | 0.834 |
-| Key (relevance and tier) | 202 | 144 | 0.713 (0.647 to 0.771) | 0.527 (0.423 to 0.626) | 0.617 (0.538 to 0.696) | 0.640 (0.563 to 0.717) | 0.527 |
-| Tier, both related | 155 | 124 | 0.800 (0.730 to 0.855) | 0.580 (0.438 to 0.711) | 0.700 (0.603 to 0.797) | 0.737 (0.649 to 0.820) | 0.619 |
+| Plastic-related (yes/no) | 205 | 178 | 0.868 (0.815 to 0.908) | 0.524 (0.375 to 0.670) | 0.737 (0.639 to 0.824) | 0.819 (0.744 to 0.882) | 0.837 |
+| Key (relevance and tier) | 205 | 145 | 0.707 (0.642 to 0.765) | 0.519 (0.419 to 0.611) | 0.610 (0.525 to 0.688) | 0.633 (0.553 to 0.706) | 0.524 |
+| Tier, both related | 158 | 125 | 0.791 (0.721 to 0.847) | 0.564 (0.433 to 0.686) | 0.687 (0.592 to 0.772) | 0.725 (0.638 to 0.807) | 0.614 |
 
 ## 3. Reading the numbers
 

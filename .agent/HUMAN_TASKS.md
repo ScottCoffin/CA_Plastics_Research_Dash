@@ -18,13 +18,6 @@ Last updated: 2026-12-14.
 
 ## Do now
 
-### H99. Settle 3 second-reader disagreements in the global gold set (BQ-G5, about 2 minutes)
-An independent second reader (Gemini) re-labelled a random 20% (70 works) of the global gold set. It disagreed on 15;
-you had already decided 12 of them in the check app. The other 3 are now in the same queue.
-1. Run (or refresh the open tab): `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
-2. Click your answer for each of the 3 works, then **Rest is right ✓** or **Save fix**, as before.
-3. Tell the agent "H99 done". The agent re-merges the gold sheet (your answer wins).
-
 ### H89. Check back on the Search Console validation (S3.8 SEO-INDEX; waiting on Google)
 
 Steps 1-4 done by the owner on 2026-12-10 (both "Validate fix" clicks and the sitemap resubmission).
@@ -290,6 +283,7 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+- H99 (2026-12-16): owner settled the 3 unchecked second-reader disagreements; all keep the gold label.
 - H39 (2026-12-16): all 350 global gold works checked (AI drafts, Gemini second reader, owner check); 2 no-abstract works not related, 2 dropped as holds.
 - H98 (2026-12-16): owner signed in to Gemini (`/snap/bin/agy`).
 
