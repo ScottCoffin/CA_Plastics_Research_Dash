@@ -11,7 +11,7 @@ Writes (ignored, under ``data/processed/quality/``):
   export does not publish (non-CA authorship or suppressed) fall back to the rule label in
   ``data/processed/work_labels.parquet`` with ``label_source`` prefixed ``unpublished_``.
 - ``predictions_global.csv``: one row per scored global frame row
-  (``curation/gold_global_frame_v1.csv``). Global works are unscreened, so every query hit has
+  (``curation/gold_global_frame_v1.csv.gz``). Global works are unscreened, so every query hit has
   ``pred_plastic_related = true`` and ``label_source = query``; band and theme group come from the
   frame, language from ``data/processed/global/works.parquet``.
 
@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -36,7 +37,7 @@ import pyarrow.parquet as pq  # noqa: E402
 NORMALIZED_WORKS = ROOT / "data" / "processed" / "normalized" / "works.parquet"
 WORK_LABELS = ROOT / "data" / "processed" / "work_labels.parquet"
 GLOBAL_WORKS = ROOT / "data" / "processed" / "global" / "works.parquet"
-GLOBAL_FRAME = ROOT / "curation" / "gold_global_frame_v1.csv"
+GLOBAL_FRAME = ROOT / "curation" / "gold_global_frame_v1.csv.gz"  # stored gzipped
 OUT_DIR = ROOT / "data" / "processed" / "quality"
 CA_PREDICTIONS = OUT_DIR / "predictions_california.csv"
 GLOBAL_PREDICTIONS = OUT_DIR / "predictions_global.csv"
@@ -164,8 +165,9 @@ def build(ca_export_dir: Path) -> dict[str, int]:
     ca_rows = ca_prediction_rows(sorted(set(works)), labels, published)
     _write_csv(CA_PREDICTIONS, ca_rows)
 
-    with GLOBAL_FRAME.open(encoding="utf-8", newline="") as handle:
-        frame = [r for r in csv.DictReader(handle) if float(r["score"]) > 0]
+    with gzip.open(GLOBAL_FRAME, "rt", encoding="utf-8", newline="") as handle:
+        # Every query hit, zero-score ones too, is drawable (ADR-GOLD-GLOBAL-SAMPLER).
+        frame = list(csv.DictReader(handle))
     global_table = pq.read_table(GLOBAL_WORKS, columns=["work_id", "language"]).to_pylist()
     languages = {r["work_id"]: r["language"] or "" for r in global_table}
     global_rows = global_prediction_rows(frame, languages)

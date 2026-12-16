@@ -1120,3 +1120,9 @@ Status: lead decision within the approved IA (ADR-EVIDENCE-MAP-SCOPES-2026-11-29
   unrelated editorial). Redrafts carrying the owner's answers are in `curation/annotations/annotations_global_redraft_CL.csv`;
   `scripts/merge_claude_labels.py` writes the gold sheet and refuses while any flagged work is unchecked or any redraft
   disagrees with the owner.
+- **Round 0 merged (2026-12-16):** the 11 requeued works all agreed with the drafts. Gold sheet: 159 complete, 1 adjudication
+  hold (W276668908, no abstract). Internal, unpublished preview of E1g (global precision, stratified ratio over 159): 0.832,
+  95% interval 0.739 to 0.926; the weak stratum is global_english|pollution-core|low (2 of 10). Publication stays blocked
+  until the CA gold is complete (`build_quality_json.py` rule). `build_quality_predictions.py` now reads the gzipped frame
+  and keeps zero-score hits, which ADR-GOLD-GLOBAL-SAMPLER made drawable (11 drawn works had no prediction before).
+  Round 1 (25 works) drawn and drafted; 17 flagged for the owner (seed 20261216 for the high sample).

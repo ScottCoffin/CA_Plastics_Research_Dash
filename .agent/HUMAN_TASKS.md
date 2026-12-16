@@ -81,16 +81,19 @@ You asked what it would cost for an inexpensive LLM with web search to fill in t
 ### H58. Review the community groups roster (now optional)
 You do not need to finish this. Ambassadors will answer the same duplicate and name questions while they tag (AMB-ROSTER-QC). Your 5 decisions so far are kept. If you want to spot-check, run `py -3.14 -m streamlit run scripts/review_group_roster_app.py` and click through as many cases as you like; every click saves at once.
 
-### H39. Check 11 more of Claude's labels for the global gold round (BQ-G4, about 5 minutes)
-Spot check done 2026-12-15: 87 works, final key answers 77 of 87 (blind first answers 61 of 87). All 10 differences
-were works Claude called not plastic-related that you count (litter, recycling, waste collection, EPR, lists that
-name plastics). Claude had marked 11 more works like that "high confidence, not related" and they were never shown
-to you. They are now in the queue.
+### H39. Check Claude's labels for global gold round 1 (BQ-G4, 17 works, about 8 minutes)
+Round 0 is in the gold sheet (160 works; your answer won on 12; 11 extra rechecks all agreed). The sampler drew
+round 1 (25 works). Claude drafted them using your spot-check rules; 17 need your check (all low and medium, 1 random high).
 1. In a terminal, from the repo folder, run (or refresh the open tab):
    `py -3.14 -m streamlit run scripts/review_claude_labels_app.py`
-2. Click your answer for each of the 11 works, then **Rest is right ✓** or **Save fix**, as before.
-3. Tell the agent "recheck done". The agent then merges all 160 labels into the gold sheet (your answer wins) with
-   `py -3.14 scripts/merge_claude_labels.py` and computes the first global quality numbers.
+2. Click your answer for each work, then **Rest is right ✓** or **Save fix**, as before.
+3. Tell the agent "round 1 done". The agent merges with `py -3.14 scripts/merge_claude_labels.py`, updates the
+   quality estimate and draws the next round if the precision goal is not met (checkpoint 200 labels, cap 350).
+
+### H98. Log in to Gemini on this laptop (2 minutes)
+The agent delegates small tasks to Gemini 4 Hydrogen, but `agy` says "authentication required".
+1. In a terminal run `~/.gemini/bin/agy` and follow the sign-in prompt in the browser.
+2. Type `/exit`, then tell the agent "gemini logged in".
 
 Original steps (still valid if you prefer to label yourself):
 The global quality numbers stay blank until a person labels a sample. Round 0 is drawn: 160 works,
