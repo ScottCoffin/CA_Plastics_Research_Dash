@@ -5,7 +5,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2095; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- Works in the v3.1 corpus: 2098; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
 - California institutions with at least one non-excluded v3.1 work: 210.
 - Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 210, one row each in `config/institution_types.csv`.
 - type_source: owner_override 60, owner_reviewed 58, rule 92.
@@ -31,16 +31,16 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 1 | I84218800 | University of California, Davis | 203 | UC | owner_reviewed | old top 100 |
 | 2 | I97018004 | Stanford University | 182 | private | owner_reviewed | old top 100 |
 | 3 | I95457486 | University of California, Berkeley | 164 | UC | owner_reviewed | old top 100 |
-| 4 | I103635307 | University of California, Riverside | 130 | UC | owner_reviewed | old top 100 |
+| 4 | I103635307 | University of California, Riverside | 131 | UC | owner_reviewed | old top 100 |
 | 5 | I36258959 | University of California San Diego | 114 | UC | owner_reviewed | old top 100 |
 | 6 | I154570441 | University of California, Santa Barbara | 111 | UC | owner_reviewed | old top 100 |
 | 7 | I161318765 | University of California, Los Angeles | 103 | UC | owner_reviewed | old top 100 |
-| 8 | I1174212 | University of Southern California | 70 | private | owner_reviewed | old top 100 |
+| 8 | I1174212 | University of Southern California | 71 | private | owner_reviewed | old top 100 |
 | 9 | I150209017 | Scripps Institution of Oceanography | 67 | UC | owner_reviewed | old top 100 |
 | 10 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
-| 11 | I180670191 | University of California, San Francisco | 53 | UC | owner_reviewed | old top 100 |
+| 11 | I180670191 | University of California, San Francisco | 54 | UC | owner_reviewed | old top 100 |
 | 12 | I204250578 | University of California, Irvine | 47 | UC | owner_reviewed | old top 100 |
-| 13 | I11006740 | Southern California Coastal Water Research Project | 44 | JPA | owner_override | new |
+| 13 | I11006740 | Southern California Coastal Water Research Project | 45 | JPA | owner_override | new |
 | 14 | I185103710 | University of California, Santa Cruz | 44 | UC | owner_reviewed | old top 100 |
 | 15 | I149919469 | California Polytechnic State University | 30 | CSU | owner_reviewed | old top 100 |
 | 16 | I2803209242 | University of California System | 30 | UC | owner_reviewed | old top 100 |
@@ -53,14 +53,14 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 | Rank | inst_id | Name | v3.1 works | Proposed type |
 |---|---|---|---|---|
-| 13 | I11006740 | Southern California Coastal Water Research Project | 44 | JPA |
+| 13 | I11006740 | Southern California Coastal Water Research Project | 45 | JPA |
 | 17 | I4210111001 | San Francisco Estuary Institute | 26 | JPA |
 | 21 | CAAG-SWRCB | State Water Resources Control Board | 21 | state-agency |
 | 28 | I194388944 | California State University, Channel Islands | 14 | CSU |
 | 32 | I1336788258 | California Department of Public Health | 12 | state-agency |
 | 34 | I1301553790 | J. Craig Venter Institute | 11 | nonprofit/NGO |
 | 35 | I4210109599 | NOAA National Marine Fisheries Service Southwest Fisheries Science Center | 11 | federal |
-| 38 | CAAG-OEHHA | Office of Environmental Health Hazard Assessment | 9 | state-agency |
+| 37 | CAAG-OEHHA | Office of Environmental Health Hazard Assessment | 10 | state-agency |
 | 41 | I4210112098 | National University | 9 | private |
 | 44 | I38257878 | Energy Biosciences Institute | 8 | nonprofit/NGO |
 | 45 | I118839592 | California State University, Bakersfield | 7 | CSU |
