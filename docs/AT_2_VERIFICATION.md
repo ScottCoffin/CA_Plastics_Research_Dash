@@ -28,7 +28,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 | Rank | inst_id | Name | v3.1 works | Type | Type source | Status |
 |---|---|---|---|---|---|---|
-| 1 | I84218800 | University of California, Davis | 203 | UC | owner_reviewed | old top 100 |
+| 1 | I84218800 | University of California, Davis | 202 | UC | owner_reviewed | old top 100 |
 | 2 | I97018004 | Stanford University | 182 | private | owner_reviewed | old top 100 |
 | 3 | I95457486 | University of California, Berkeley | 164 | UC | owner_reviewed | old top 100 |
 | 4 | I103635307 | University of California, Riverside | 131 | UC | owner_reviewed | old top 100 |
