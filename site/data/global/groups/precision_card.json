@@ -477,7 +477,7 @@
      ]
     }
    },
-   "roster": 45,
+   "roster": 46,
    "tagged": 0
   },
   "Northern Africa": {
@@ -765,7 +765,7 @@
      ]
     }
    },
-   "roster": 286,
+   "roster": 288,
    "tagged": 0
   },
   "Southern Africa": {
@@ -813,7 +813,7 @@
      ]
     }
    },
-   "roster": 31,
+   "roster": 32,
    "tagged": 0
   },
   "Southern Asia": {
@@ -1161,7 +1161,7 @@
   },
   "Middle Africa": {
    "coverage": 0.0,
-   "roster": 45,
+   "roster": 46,
    "tagged": 0
   },
   "Northern Africa": {
@@ -1191,12 +1191,12 @@
   },
   "South-eastern Asia": {
    "coverage": 0.0,
-   "roster": 286,
+   "roster": 288,
    "tagged": 0
   },
   "Southern Africa": {
    "coverage": 0.0,
-   "roster": 31,
+   "roster": 32,
    "tagged": 0
   },
   "Southern Asia": {
@@ -1230,7 +1230,7 @@
    "tagged": 0
   }
  },
- "denominator_note": "Based on 0 of 2679 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "denominator_note": "Based on 0 of 2683 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
  "facets": {
   "entity_type": {
    "agreement": null,
@@ -1273,7 +1273,7 @@
    "with_evidence_n": 0
   }
  },
- "generated_from": "2026-12-14",
+ "generated_from": "2026-12-20",
  "schema": "cg-precision-v2",
  "tier1_facets": [
   "entity_type",

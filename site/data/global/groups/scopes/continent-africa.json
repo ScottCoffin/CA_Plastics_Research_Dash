@@ -114,6 +114,7 @@
     "cg_345c388b4ae9c704",
     "cg_348aa519bac765ee",
     "cg_35c87f3f0cae590b",
+    "cg_35c9128f7e94a2d0",
     "cg_362474b528a883de",
     "cg_3680e2563d51ba5a",
     "cg_3716af312d5584d3",
@@ -297,6 +298,7 @@
     "cg_9cb8459afc20222d",
     "cg_9de744ab2091c9ed",
     "cg_9dfdb5e1fb1adddd",
+    "cg_9e6725992ef2280c",
     "cg_9f88d33b19917e2b",
     "cg_a1abf2a12325ddf5",
     "cg_a1fced8d8ad872ef",
@@ -454,9 +456,9 @@
   ],
   "coverage": {
     "schema": "cg-coverage-v1",
-    "generated_from": "2026-12-14",
-    "denominator_note": "Based on 0 of 447 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
-    "roster_total": 447,
+    "generated_from": "2026-12-20",
+    "denominator_note": "Based on 0 of 449 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 449,
     "tagged_total": 0,
     "by_region": {
       "Western Africa": {
@@ -484,10 +486,10 @@
         }
       },
       "Southern Africa": {
-        "roster": 31,
+        "roster": 32,
         "tagged": 0,
         "status": {
-          "unlabelled": 31,
+          "unlabelled": 32,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -508,10 +510,10 @@
         }
       },
       "Middle Africa": {
-        "roster": 45,
+        "roster": 46,
         "tagged": 0,
         "status": {
-          "unlabelled": 45,
+          "unlabelled": 46,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -546,10 +548,10 @@
         }
       },
       "ZA": {
-        "roster": 28,
+        "roster": 29,
         "tagged": 0,
         "status": {
-          "unlabelled": 28,
+          "unlabelled": 29,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -738,10 +740,10 @@
         }
       },
       "CD": {
-        "roster": 16,
+        "roster": 17,
         "tagged": 0,
         "status": {
-          "unlabelled": 16,
+          "unlabelled": 17,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -980,10 +982,10 @@
     },
     "by_ambassador_region": {
       "none": {
-        "roster": 447,
+        "roster": 449,
         "tagged": 0,
         "status": {
-          "unlabelled": 447,
+          "unlabelled": 449,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -997,8 +999,8 @@
   },
   "tree": {
     "schema": "cg-tree-v1",
-    "generated_from": "2026-12-14",
-    "denominator_note": "Based on 0 of 447 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-20",
+    "denominator_note": "Based on 0 of 449 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "default_hierarchy": "geography",
     "hierarchies": {
       "geography": {
@@ -1007,7 +1009,7 @@
         "label": "All roster organisations",
         "counts": {
           "tagged": 0,
-          "roster": 447,
+          "roster": 449,
           "distinct": 0
         },
         "children": [
@@ -1328,7 +1330,7 @@
             "label": "Middle Africa",
             "counts": {
               "tagged": 0,
-              "roster": 45,
+              "roster": 46,
               "distinct": 0
             },
             "children": [
@@ -1338,18 +1340,18 @@
                 "label": "CD",
                 "counts": {
                   "tagged": 0,
-                  "roster": 16,
+                  "roster": 17,
                   "distinct": 0
                 },
                 "children": [
                   {
                     "id": "geography/Middle Africa/CD/not_yet_tagged",
                     "level": "not_yet_tagged",
-                    "label": "Not yet tagged (16)",
-                    "count": 16,
+                    "label": "Not yet tagged (17)",
+                    "count": 17,
                     "counts": {
                       "tagged": 0,
-                      "roster": 16,
+                      "roster": 17,
                       "distinct": 0
                     }
                   }
@@ -1582,7 +1584,7 @@
             "label": "Southern Africa",
             "counts": {
               "tagged": 0,
-              "roster": 31,
+              "roster": 32,
               "distinct": 0
             },
             "children": [
@@ -1638,18 +1640,18 @@
                 "label": "ZA",
                 "counts": {
                   "tagged": 0,
-                  "roster": 28,
+                  "roster": 29,
                   "distinct": 0
                 },
                 "children": [
                   {
                     "id": "geography/Southern Africa/ZA/not_yet_tagged",
                     "level": "not_yet_tagged",
-                    "label": "Not yet tagged (28)",
-                    "count": 28,
+                    "label": "Not yet tagged (29)",
+                    "count": 29,
                     "counts": {
                       "tagged": 0,
-                      "roster": 28,
+                      "roster": 29,
                       "distinct": 0
                     }
                   }
@@ -1953,18 +1955,18 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 447,
+          "roster": 449,
           "distinct": 0
         },
         "children": [
           {
             "id": "function/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (447)",
-            "count": 447,
+            "label": "Not yet tagged (449)",
+            "count": 449,
             "counts": {
               "tagged": 0,
-              "roster": 447,
+              "roster": 449,
               "distinct": 0
             }
           }
@@ -1976,18 +1978,18 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 447,
+          "roster": 449,
           "distinct": 0
         },
         "children": [
           {
             "id": "centrality/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (447)",
-            "count": 447,
+            "label": "Not yet tagged (449)",
+            "count": 449,
             "counts": {
               "tagged": 0,
-              "roster": 447,
+              "roster": 449,
               "distinct": 0
             }
           }
@@ -2001,18 +2003,18 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 447,
+          "roster": 449,
           "distinct": 0
         },
         "children": [
           {
             "id": "function/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (447)",
-            "count": 447,
+            "label": "Not yet tagged (449)",
+            "count": 449,
             "counts": {
               "tagged": 0,
-              "roster": 447,
+              "roster": 449,
               "distinct": 0
             }
           }
@@ -2024,18 +2026,18 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 447,
+          "roster": 449,
           "distinct": 0
         },
         "children": [
           {
             "id": "centrality/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (447)",
-            "count": 447,
+            "label": "Not yet tagged (449)",
+            "count": 449,
             "counts": {
               "tagged": 0,
-              "roster": 447,
+              "roster": 449,
               "distinct": 0
             }
           }
@@ -2045,8 +2047,8 @@
   },
   "flows": {
     "schema": "cg-flows-v1",
-    "generated_from": "2026-12-14",
-    "denominator_note": "Based on 0 of 447 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-20",
+    "denominator_note": "Based on 0 of 449 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "sankey": {
       "stages": [
         "sector",
@@ -2081,8 +2083,8 @@
   },
   "graph": {
     "schema": "cg-graph-v1",
-    "generated_from": "2026-12-14",
-    "denominator_note": "Based on 0 of 447 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-20",
+    "denominator_note": "Based on 0 of 449 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "edge_types": [
       "assignment",
       "affiliation",

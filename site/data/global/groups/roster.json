@@ -1,6 +1,6 @@
 {
   "schema": "cg-roster-v1",
-  "retrieved_at": "2026-12-14",
+  "retrieved_at": "2026-12-20",
   "source": "Break Free From Plastic member map, organisations only (members_org), as cited (Break Free From Plastic 2026)",
   "source_url": "https://coremember.breakfreefromplastic.org/api/members_org",
   "records": [
@@ -34885,6 +34885,58 @@
       "bffp_listed_asof": "2026-12-14",
       "org_status": "source_declared_org",
       "roster_retrieved_at": "2026-12-14"
+    },
+    {
+      "group_id": "cg_9e6725992ef2280c",
+      "name": "Fondation Jean Gauthier",
+      "name_alt": [],
+      "country": "CD",
+      "region": "Middle Africa",
+      "ambassador_region": "dr-congo",
+      "url": "https://fondationjeangauthierofficiel.netlify.app/",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-20",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-20"
+    },
+    {
+      "group_id": "cg_8a37b094dc91c7d3",
+      "name": "Lead-Free Generation Organization (hosted by RIDES)",
+      "name_alt": [],
+      "country": "VN",
+      "region": "South-eastern Asia",
+      "ambassador_region": "vietnam",
+      "url": "https://leadfreegeneration.org",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-20",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-20"
+    },
+    {
+      "group_id": "cg_0ab8860ce0add121",
+      "name": "Research Institute for Disaster and Environments (RIDES) — Lead-Free Generation programme",
+      "name_alt": [],
+      "country": "VN",
+      "region": "South-eastern Asia",
+      "ambassador_region": "vietnam",
+      "url": "https://leadfreegeneration.org",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-20",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-20"
+    },
+    {
+      "group_id": "cg_35c9128f7e94a2d0",
+      "name": "iXi Water (Pty) Ltd",
+      "name_alt": [],
+      "country": "ZA",
+      "region": "Southern Africa",
+      "ambassador_region": "south-africa",
+      "url": "https://www.ixiwater.com",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-20",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-20"
     }
   ]
 }
