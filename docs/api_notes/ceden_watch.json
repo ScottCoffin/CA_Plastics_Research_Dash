@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T07:53:30+00:00",
+  "checked_at": "2026-12-21T19:54:32+00:00",
   "history": [
     {
       "checked_at": "2026-11-11T00:07:18+00:00",
@@ -8,11 +8,15 @@
     {
       "checked_at": "2026-11-11T00:11:51+00:00",
       "digest": "432ea740fbff224ed7ad6166f86904850a6b904a3460e59b32b1d83779d0ea7d"
+    },
+    {
+      "checked_at": "2026-12-21T19:54:32+00:00",
+      "digest": "561d6f4a37abc71c3dc9db92674b5878c4385fdb73ffb998c651cebf1e151fb6"
     }
   ],
   "package_error": null,
   "package_id": "surface-water-chemistry-results",
-  "requests": 36,
+  "requests": 29,
   "resources": {
     "00c4ca34-064f-4526-8276-57533a1a36d9": {
       "classification": "no_change",
@@ -42,17 +46,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 70
-        },
-        "rows": 70
+        "projects": {},
+        "rows": 0
       },
       "name": "CEDEN Water Chemistry Data Prior to 2000 ",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 70
-      },
-      "rows": 70
+      "projects": {},
+      "rows": 0
     },
     "2eba14fa-2678-4d54-ad8b-f60784c1b234": {
       "classification": "no_change",
@@ -82,17 +82,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 83
-        },
-        "rows": 83
+        "projects": {},
+        "rows": 0
       },
       "name": "2016 CEDEN Water Chemistry Data",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 83
-      },
-      "rows": 83
+      "projects": {},
+      "rows": 0
     },
     "4d01a693-2a22-466a-a60b-3d6f236326ff": {
       "classification": "no_change",
@@ -146,17 +142,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 1948
-        },
-        "rows": 1948
+        "projects": {},
+        "rows": 0
       },
       "name": "2017 CEDEN Water Chemistry Data",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 1948
-      },
-      "rows": 1948
+      "projects": {},
+      "rows": 0
     },
     "6cf99106-f45f-4c17-80af-b91603f391d9": {
       "classification": "no_change",
@@ -186,17 +178,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 60
-        },
-        "rows": 60
+        "projects": {},
+        "rows": 0
       },
       "name": "2014 CEDEN Water Chemistry Data",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 60
-      },
-      "rows": 60
+      "projects": {},
+      "rows": 0
     },
     "7c2faf29-d5d3-4ad6-a429-442ed337febb": {
       "classification": "no_change",
@@ -214,17 +202,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 121
-        },
-        "rows": 121
+        "projects": {},
+        "rows": 0
       },
       "name": "2015 CEDEN Water Chemistry Data",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 121
-      },
-      "rows": 121
+      "projects": {},
+      "rows": 0
     },
     "9538cbfa-f8be-4445-97dc-b931579bb927": {
       "classification": "no_change",
@@ -350,17 +334,13 @@
       "classification": "no_change",
       "error": null,
       "good": {
-        "projects": {
-          "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 763
-        },
-        "rows": 763
+        "projects": {},
+        "rows": 0
       },
       "name": "2018 CEDEN Water Chemistry Data",
       "new_projects": [],
-      "projects": {
-        "SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation": 763
-      },
-      "rows": 763
+      "projects": {},
+      "rows": 0
     },
     "f9dd0348-85d5-4945-aa62-c7c9ad4cf6fd": {
       "classification": "no_change",

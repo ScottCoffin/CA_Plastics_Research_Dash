@@ -60,8 +60,8 @@ Weekly metadata-only checks. HTTP status, validators, and limited response metad
 
 | Source | Reason / next review | URL | Last checked | Observed status / change | Tier |
 |---|---|---|---|---|---|
-| California statewide plastics monitoring pilot | OPC describes a SWAMP-supported statewide pilot planned for 2027; public data availability is not established. / 2027-01-15 | [https://opc.ca.gov/2026/06/june-16-2026-council-meeting-summary](https://opc.ca.gov/2026/06/june-16-2026-council-meeting-summary) | 2026-12-15T07:53:22+00:00 | 403; no_observed_change; manual review | C |
-| CEDEN 2.0 microplastics module | CEDEN says microplastics data types will be added over time; implementation and data availability need confirmation. / 2027-01-15 | [https://ceden.org/](https://ceden.org/) | 2026-12-15T07:53:22+00:00 | failed (TimeoutError); access_or_metadata_changed; manual review | C |
+| California statewide plastics monitoring pilot | OPC describes a SWAMP-supported statewide pilot planned for 2027; public data availability is not established. / 2027-01-15 | [https://opc.ca.gov/2026/06/june-16-2026-council-meeting-summary](https://opc.ca.gov/2026/06/june-16-2026-council-meeting-summary) | 2026-12-21T19:54:23+00:00 | 403; no_observed_change; manual review | C |
+| CEDEN 2.0 microplastics module | CEDEN says microplastics data types will be added over time; implementation and data availability need confirmation. / 2027-01-15 | [https://ceden.org/](https://ceden.org/) | 2026-12-21T19:54:23+00:00 | failed (TimeoutError); no_observed_change; manual review | C |
 
 <!-- S7.6 WATCHLIST END -->
 
@@ -69,18 +69,13 @@ Weekly metadata-only checks. HTTP status, validators, and limited response metad
 
 Weekly metadata-only CEDEN check. Row counts are availability metadata from the data.ca.gov datastore, not data quality, completeness, or reuse rights.
 
-Checked 2026-12-15T07:53:30+00:00 against [surface-water-chemistry-results](https://data.ca.gov/dataset/surface-water-chemistry-results); units: particles/L, particles/g, particles/kg, particles/m3.
+Checked 2026-12-21T19:54:32+00:00 against [surface-water-chemistry-results](https://data.ca.gov/dataset/surface-water-chemistry-results); units: particles/L, particles/g, particles/kg, particles/m3.
 
 | Resource | Rows | Distinct projects | Projects (rows) |
 |---|---|---|---|
-| 2014 CEDEN Water Chemistry Data | 60 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (60) |
-| 2015 CEDEN Water Chemistry Data | 121 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (121) |
-| 2016 CEDEN Water Chemistry Data | 83 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (83) |
-| 2017 CEDEN Water Chemistry Data | 1948 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (1948) |
-| 2018 CEDEN Water Chemistry Data | 763 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (763) |
-| CEDEN Water Chemistry Data Prior to 2000  | 70 | 1 | SF Bay Regional Monitoring for Water Quality / Regional Monitoring Program-Microplastics / 2017-2018 Microplastic Study - Moore Foundation (70) |
+| (none) | 0 | 0 | |
 
-Total microplastics rows across checked resources: 3045.
+Total microplastics rows across checked resources: 0.
 New projects flagged: none.
 
 <!-- S7.8 CEDEN WATCH END -->
