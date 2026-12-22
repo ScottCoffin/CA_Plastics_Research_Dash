@@ -5,7 +5,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2100; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- Works in the v3.1 corpus: 2101; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
 - California institutions with at least one non-excluded v3.1 work: 210.
 - Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 210, one row each in `config/institution_types.csv`.
 - type_source: owner_override 60, owner_reviewed 58, rule 92.
@@ -34,7 +34,7 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 4 | I103635307 | University of California, Riverside | 131 | UC | owner_reviewed | old top 100 |
 | 5 | I36258959 | University of California San Diego | 114 | UC | owner_reviewed | old top 100 |
 | 6 | I154570441 | University of California, Santa Barbara | 111 | UC | owner_reviewed | old top 100 |
-| 7 | I161318765 | University of California, Los Angeles | 103 | UC | owner_reviewed | old top 100 |
+| 7 | I161318765 | University of California, Los Angeles | 104 | UC | owner_reviewed | old top 100 |
 | 8 | I1174212 | University of Southern California | 71 | private | owner_reviewed | old top 100 |
 | 9 | I150209017 | Scripps Institution of Oceanography | 67 | UC | owner_reviewed | old top 100 |
 | 10 | I26538001 | San Diego State University | 66 | CSU | owner_reviewed | old top 100 |
