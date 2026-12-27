@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-26T16:31:55+00:00",
+  "generated_at": "2026-12-27T17:02:51+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-12-26T16:30:10+00:00",
+    "index_build_timestamp": "2026-12-27T17:01:28+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {
@@ -37,8 +37,8 @@
   },
   "corpus": {
     "atlas_authors": 2736,
-    "plastic_related_works": 1637,
-    "works_in_year_windows": 1572,
+    "plastic_related_works": 1639,
+    "works_in_year_windows": 1574,
     "works_before_2011": 65,
     "works_without_year": 0,
     "works_with_no_california_author": 0
@@ -52,7 +52,7 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1637,
+          "works": 1639,
           "nodes": 2198,
           "edges": 6767,
           "components": 484,
@@ -216,17 +216,17 @@
             2026
           ],
           "partial": true,
-          "works": 318,
-          "nodes": 653,
+          "works": 320,
+          "nodes": 654,
           "edges": 1564,
-          "components": 190,
+          "components": 191,
           "components_with_edges": 100,
           "giant_component_nodes": 54,
-          "giant_component_share": 0.0827,
+          "giant_component_share": 0.0826,
           "density": 0.0073,
-          "average_clustering": 0.6946,
-          "isolates": 90,
-          "isolate_share": 0.1378,
+          "average_clustering": 0.6936,
+          "isolates": 91,
+          "isolate_share": 0.1391,
           "degree": {
             "min": 0.0,
             "p25": 1.0,
@@ -260,7 +260,7 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1637,
+          "works": 1639,
           "nodes": 1930,
           "edges": 28266,
           "components": 30,
@@ -424,7 +424,7 @@
             2026
           ],
           "partial": true,
-          "works": 318,
+          "works": 320,
           "nodes": 635,
           "edges": 4205,
           "components": 19,
