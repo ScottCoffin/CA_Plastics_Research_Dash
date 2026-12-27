@@ -1,6 +1,6 @@
 {
   "schema": "cg-roster-v1",
-  "retrieved_at": "2026-12-20",
+  "retrieved_at": "2026-12-27",
   "source": "Break Free From Plastic member map, organisations only (members_org), as cited (Break Free From Plastic 2026)",
   "source_url": "https://coremember.breakfreefromplastic.org/api/members_org",
   "records": [
@@ -34937,6 +34937,45 @@
       "bffp_listed_asof": "2026-12-20",
       "org_status": "source_declared_org",
       "roster_retrieved_at": "2026-12-20"
+    },
+    {
+      "group_id": "cg_a94d036e7c8a144f",
+      "name": "x",
+      "name_alt": [],
+      "country": null,
+      "region": "region_unknown",
+      "ambassador_region": null,
+      "url": null,
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-27",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-27"
+    },
+    {
+      "group_id": "cg_d0404af9b64c8842",
+      "name": "Mouvement Citoyen des Consommateurs",
+      "name_alt": [],
+      "country": "CG",
+      "region": "Middle Africa",
+      "ambassador_region": "congo",
+      "url": "https://mcitoyenconsommateurs.org/",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-27",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-27"
+    },
+    {
+      "group_id": "cg_af416ee5c0fc0b31",
+      "name": "Prakriti Srijan Samaj (SeedSure)",
+      "name_alt": [],
+      "country": "NP",
+      "region": "Southern Asia",
+      "ambassador_region": "nepal",
+      "url": "https://seedsure.org/",
+      "bffp_listed": true,
+      "bffp_listed_asof": "2026-12-27",
+      "org_status": "source_declared_org",
+      "roster_retrieved_at": "2026-12-27"
     }
   ]
 }

@@ -4,23 +4,64 @@
   "label": "Congo",
   "parent": "country:CG",
   "iso": "CG",
-  "group_ids": [],
+  "group_ids": [
+    "cg_d0404af9b64c8842"
+  ],
   "coverage": {
     "schema": "cg-coverage-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
-    "roster_total": 0,
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 1,
     "tagged_total": 0,
-    "by_region": {},
-    "by_country": {},
-    "by_ambassador_region": {},
+    "by_region": {
+      "Middle Africa": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_country": {
+      "CG": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
+    "by_ambassador_region": {
+      "none": {
+        "roster": 1,
+        "tagged": 0,
+        "status": {
+          "unlabelled": 1,
+          "assigned": 0,
+          "ambassador_tagged": 0,
+          "reviewed": 0,
+          "group_confirmed": 0,
+          "cannot_determine": 0
+        }
+      }
+    },
     "weekly_tagged": [],
     "languages": {}
   },
   "tree": {
     "schema": "cg-tree-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "default_hierarchy": "geography",
     "hierarchies": {
       "geography": {
@@ -29,10 +70,46 @@
         "label": "All roster organisations",
         "counts": {
           "tagged": 0,
-          "roster": 0,
+          "roster": 1,
           "distinct": 0
         },
-        "children": []
+        "children": [
+          {
+            "id": "geography/Middle Africa",
+            "level": "region",
+            "label": "Middle Africa",
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            },
+            "children": [
+              {
+                "id": "geography/Middle Africa/CG",
+                "level": "country",
+                "label": "CG",
+                "counts": {
+                  "tagged": 0,
+                  "roster": 1,
+                  "distinct": 0
+                },
+                "children": [
+                  {
+                    "id": "geography/Middle Africa/CG/not_yet_tagged",
+                    "level": "not_yet_tagged",
+                    "label": "Not yet tagged (1)",
+                    "count": 1,
+                    "counts": {
+                      "tagged": 0,
+                      "roster": 1,
+                      "distinct": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "function": {
         "id": "function",
@@ -40,10 +117,22 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 0,
+          "roster": 1,
           "distinct": 0
         },
-        "children": []
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (1)",
+            "count": 1,
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            }
+          }
+        ]
       },
       "centrality": {
         "id": "centrality",
@@ -51,10 +140,22 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 0,
+          "roster": 1,
           "distinct": 0
         },
-        "children": []
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (1)",
+            "count": 1,
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            }
+          }
+        ]
       }
     },
     "hierarchies_all_activities": {
@@ -64,10 +165,22 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 0,
+          "roster": 1,
           "distinct": 0
         },
-        "children": []
+        "children": [
+          {
+            "id": "function/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (1)",
+            "count": 1,
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            }
+          }
+        ]
       },
       "centrality": {
         "id": "centrality",
@@ -75,17 +188,29 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 0,
+          "roster": 1,
           "distinct": 0
         },
-        "children": []
+        "children": [
+          {
+            "id": "centrality/not_yet_tagged",
+            "level": "not_yet_tagged",
+            "label": "Not yet tagged (1)",
+            "count": 1,
+            "counts": {
+              "tagged": 0,
+              "roster": 1,
+              "distinct": 0
+            }
+          }
+        ]
       }
     }
   },
   "flows": {
     "schema": "cg-flows-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "sankey": {
       "stages": [
         "sector",
@@ -120,8 +245,8 @@
   },
   "graph": {
     "schema": "cg-graph-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 0 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 1 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "edge_types": [
       "assignment",
       "affiliation",

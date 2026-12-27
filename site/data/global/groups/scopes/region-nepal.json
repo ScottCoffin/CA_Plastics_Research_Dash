@@ -15,21 +15,22 @@
     "cg_6f85081dd9225a6b",
     "cg_9397c6adef279395",
     "cg_9c89872565dc757c",
+    "cg_af416ee5c0fc0b31",
     "cg_c20c56a63932951a",
     "cg_cb26c5808e2bf548"
   ],
   "coverage": {
     "schema": "cg-coverage-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 12 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
-    "roster_total": 12,
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 13 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "roster_total": 13,
     "tagged_total": 0,
     "by_region": {
       "Southern Asia": {
-        "roster": 12,
+        "roster": 13,
         "tagged": 0,
         "status": {
-          "unlabelled": 12,
+          "unlabelled": 13,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -40,10 +41,10 @@
     },
     "by_country": {
       "NP": {
-        "roster": 12,
+        "roster": 13,
         "tagged": 0,
         "status": {
-          "unlabelled": 12,
+          "unlabelled": 13,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -54,10 +55,10 @@
     },
     "by_ambassador_region": {
       "none": {
-        "roster": 12,
+        "roster": 13,
         "tagged": 0,
         "status": {
-          "unlabelled": 12,
+          "unlabelled": 13,
           "assigned": 0,
           "ambassador_tagged": 0,
           "reviewed": 0,
@@ -71,8 +72,8 @@
   },
   "tree": {
     "schema": "cg-tree-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 12 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 13 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "default_hierarchy": "geography",
     "hierarchies": {
       "geography": {
@@ -81,7 +82,7 @@
         "label": "All roster organisations",
         "counts": {
           "tagged": 0,
-          "roster": 12,
+          "roster": 13,
           "distinct": 0
         },
         "children": [
@@ -91,7 +92,7 @@
             "label": "Southern Asia",
             "counts": {
               "tagged": 0,
-              "roster": 12,
+              "roster": 13,
               "distinct": 0
             },
             "children": [
@@ -101,18 +102,18 @@
                 "label": "NP",
                 "counts": {
                   "tagged": 0,
-                  "roster": 12,
+                  "roster": 13,
                   "distinct": 0
                 },
                 "children": [
                   {
                     "id": "geography/Southern Asia/NP/not_yet_tagged",
                     "level": "not_yet_tagged",
-                    "label": "Not yet tagged (12)",
-                    "count": 12,
+                    "label": "Not yet tagged (13)",
+                    "count": 13,
                     "counts": {
                       "tagged": 0,
-                      "roster": 12,
+                      "roster": 13,
                       "distinct": 0
                     }
                   }
@@ -128,18 +129,18 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 12,
+          "roster": 13,
           "distinct": 0
         },
         "children": [
           {
             "id": "function/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (12)",
-            "count": 12,
+            "label": "Not yet tagged (13)",
+            "count": 13,
             "counts": {
               "tagged": 0,
-              "roster": 12,
+              "roster": 13,
               "distinct": 0
             }
           }
@@ -151,18 +152,18 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 12,
+          "roster": 13,
           "distinct": 0
         },
         "children": [
           {
             "id": "centrality/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (12)",
-            "count": 12,
+            "label": "Not yet tagged (13)",
+            "count": 13,
             "counts": {
               "tagged": 0,
-              "roster": 12,
+              "roster": 13,
               "distinct": 0
             }
           }
@@ -176,18 +177,18 @@
         "label": "function",
         "counts": {
           "tagged": 0,
-          "roster": 12,
+          "roster": 13,
           "distinct": 0
         },
         "children": [
           {
             "id": "function/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (12)",
-            "count": 12,
+            "label": "Not yet tagged (13)",
+            "count": 13,
             "counts": {
               "tagged": 0,
-              "roster": 12,
+              "roster": 13,
               "distinct": 0
             }
           }
@@ -199,18 +200,18 @@
         "label": "centrality",
         "counts": {
           "tagged": 0,
-          "roster": 12,
+          "roster": 13,
           "distinct": 0
         },
         "children": [
           {
             "id": "centrality/not_yet_tagged",
             "level": "not_yet_tagged",
-            "label": "Not yet tagged (12)",
-            "count": 12,
+            "label": "Not yet tagged (13)",
+            "count": 13,
             "counts": {
               "tagged": 0,
-              "roster": 12,
+              "roster": 13,
               "distinct": 0
             }
           }
@@ -220,8 +221,8 @@
   },
   "flows": {
     "schema": "cg-flows-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 12 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 13 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "sankey": {
       "stages": [
         "sector",
@@ -256,8 +257,8 @@
   },
   "graph": {
     "schema": "cg-graph-v1",
-    "generated_from": "2026-12-20",
-    "denominator_note": "Based on 0 of 12 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+    "generated_from": "2026-12-27",
+    "denominator_note": "Based on 0 of 13 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
     "edge_types": [
       "assignment",
       "affiliation",

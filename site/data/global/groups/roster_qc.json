@@ -1,5 +1,5 @@
 {
- "generated_from": "2026-12-20",
+ "generated_from": "2026-12-27",
  "pairs": [
   {
    "a": "cg_0079109c8c04f6ef",
@@ -1174,6 +1174,12 @@
    "group_id": "cg_a39b23bd63d53731",
    "reasons": [
     "domain_only"
+   ]
+  },
+  {
+   "group_id": "cg_a94d036e7c8a144f",
+   "reasons": [
+    "short_one_case"
    ]
   },
   {

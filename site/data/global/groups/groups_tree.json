@@ -1,25 +1,25 @@
 {
  "default_hierarchy": "geography",
- "denominator_note": "Based on 0 of 2683 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
- "generated_from": "2026-12-20",
+ "denominator_note": "Based on 0 of 2686 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "generated_from": "2026-12-27",
  "hierarchies": {
   "centrality": {
    "children": [
     {
-     "count": 2683,
+     "count": 2686,
      "counts": {
       "distinct": 0,
-      "roster": 2683,
+      "roster": 2686,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2683)",
+     "label": "Not yet tagged (2686)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2683,
+    "roster": 2686,
     "tagged": 0
    },
    "id": "centrality",
@@ -29,20 +29,20 @@
   "function": {
    "children": [
     {
-     "count": 2683,
+     "count": 2686,
      "counts": {
       "distinct": 0,
-      "roster": 2683,
+      "roster": 2686,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2683)",
+     "label": "Not yet tagged (2686)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2683,
+    "roster": 2686,
     "tagged": 0
    },
    "id": "function",
@@ -1291,6 +1291,29 @@
       {
        "children": [
         {
+         "count": 1,
+         "counts": {
+          "distinct": 0,
+          "roster": 1,
+          "tagged": 0
+         },
+         "id": "geography/Middle Africa/CG/not_yet_tagged",
+         "label": "Not yet tagged (1)",
+         "level": "not_yet_tagged"
+        }
+       ],
+       "counts": {
+        "distinct": 0,
+        "roster": 1,
+        "tagged": 0
+       },
+       "id": "geography/Middle Africa/CG",
+       "label": "CG",
+       "level": "country"
+      },
+      {
+       "children": [
+        {
          "count": 25,
          "counts": {
           "distinct": 0,
@@ -1360,7 +1383,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 46,
+      "roster": 47,
       "tagged": 0
      },
      "id": "geography/Middle Africa",
@@ -2514,20 +2537,20 @@
       {
        "children": [
         {
-         "count": 12,
+         "count": 13,
          "counts": {
           "distinct": 0,
-          "roster": 12,
+          "roster": 13,
           "tagged": 0
          },
          "id": "geography/Southern Asia/NP/not_yet_tagged",
-         "label": "Not yet tagged (12)",
+         "label": "Not yet tagged (13)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 12,
+        "roster": 13,
         "tagged": 0
        },
        "id": "geography/Southern Asia/NP",
@@ -2560,7 +2583,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 409,
+      "roster": 410,
       "tagged": 0
      },
      "id": "geography/Southern Asia",
@@ -3609,20 +3632,20 @@
       {
        "children": [
         {
-         "count": 25,
+         "count": 26,
          "counts": {
           "distinct": 0,
-          "roster": 25,
+          "roster": 26,
           "tagged": 0
          },
          "id": "geography/region_unknown/unknown/not_yet_tagged",
-         "label": "Not yet tagged (25)",
+         "label": "Not yet tagged (26)",
          "level": "not_yet_tagged"
         }
        ],
        "counts": {
         "distinct": 0,
-        "roster": 25,
+        "roster": 26,
         "tagged": 0
        },
        "id": "geography/region_unknown/unknown",
@@ -3632,7 +3655,7 @@
      ],
      "counts": {
       "distinct": 0,
-      "roster": 25,
+      "roster": 26,
       "tagged": 0
      },
      "id": "geography/region_unknown",
@@ -3642,7 +3665,7 @@
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2683,
+    "roster": 2686,
     "tagged": 0
    },
    "id": "geography",
@@ -3654,20 +3677,20 @@
   "centrality": {
    "children": [
     {
-     "count": 2683,
+     "count": 2686,
      "counts": {
       "distinct": 0,
-      "roster": 2683,
+      "roster": 2686,
       "tagged": 0
      },
      "id": "centrality/not_yet_tagged",
-     "label": "Not yet tagged (2683)",
+     "label": "Not yet tagged (2686)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2683,
+    "roster": 2686,
     "tagged": 0
    },
    "id": "centrality",
@@ -3677,20 +3700,20 @@
   "function": {
    "children": [
     {
-     "count": 2683,
+     "count": 2686,
      "counts": {
       "distinct": 0,
-      "roster": 2683,
+      "roster": 2686,
       "tagged": 0
      },
      "id": "function/not_yet_tagged",
-     "label": "Not yet tagged (2683)",
+     "label": "Not yet tagged (2686)",
      "level": "not_yet_tagged"
     }
    ],
    "counts": {
     "distinct": 0,
-    "roster": 2683,
+    "roster": 2686,
     "tagged": 0
    },
    "id": "function",

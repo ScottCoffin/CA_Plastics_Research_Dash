@@ -36,6 +36,18 @@
    },
    "tagged": 0
   },
+  "congo": {
+   "roster": 1,
+   "status": {
+    "ambassador_tagged": 0,
+    "assigned": 0,
+    "cannot_determine": 0,
+    "group_confirmed": 0,
+    "reviewed": 0,
+    "unlabelled": 1
+   },
+   "tagged": 0
+  },
   "dr-congo": {
    "roster": 1,
    "status": {
@@ -60,15 +72,27 @@
    },
    "tagged": 0
   },
-  "none": {
-   "roster": 2646,
+  "nepal": {
+   "roster": 1,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 2646
+    "unlabelled": 1
+   },
+   "tagged": 0
+  },
+  "none": {
+   "roster": 2647,
+   "status": {
+    "ambassador_tagged": 0,
+    "assigned": 0,
+    "cannot_determine": 0,
+    "group_confirmed": 0,
+    "reviewed": 0,
+    "unlabelled": 2647
    },
    "tagged": 0
   },
@@ -407,6 +431,18 @@
     "group_confirmed": 0,
     "reviewed": 0,
     "unlabelled": 2
+   },
+   "tagged": 0
+  },
+  "CG": {
+   "roster": 1,
+   "status": {
+    "ambassador_tagged": 0,
+    "assigned": 0,
+    "cannot_determine": 0,
+    "group_confirmed": 0,
+    "reviewed": 0,
+    "unlabelled": 1
    },
    "tagged": 0
   },
@@ -1275,14 +1311,14 @@
    "tagged": 0
   },
   "NP": {
-   "roster": 12,
+   "roster": 13,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 12
+    "unlabelled": 13
    },
    "tagged": 0
   },
@@ -1851,14 +1887,14 @@
    "tagged": 0
   },
   "unknown": {
-   "roster": 25,
+   "roster": 26,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 25
+    "unlabelled": 26
    },
    "tagged": 0
   }
@@ -1973,14 +2009,14 @@
    "tagged": 0
   },
   "Middle Africa": {
-   "roster": 46,
+   "roster": 47,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 46
+    "unlabelled": 47
    },
    "tagged": 0
   },
@@ -2069,14 +2105,14 @@
    "tagged": 0
   },
   "Southern Asia": {
-   "roster": 409,
+   "roster": 410,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 409
+    "unlabelled": 410
    },
    "tagged": 0
   },
@@ -2129,22 +2165,22 @@
    "tagged": 0
   },
   "region_unknown": {
-   "roster": 25,
+   "roster": 26,
    "status": {
     "ambassador_tagged": 0,
     "assigned": 0,
     "cannot_determine": 0,
     "group_confirmed": 0,
     "reviewed": 0,
-    "unlabelled": 25
+    "unlabelled": 26
    },
    "tagged": 0
   }
  },
- "denominator_note": "Based on 0 of 2683 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
- "generated_from": "2026-12-20",
+ "denominator_note": "Based on 0 of 2686 roster organisations tagged (0.0%). Tagged groups are not a random sample.",
+ "generated_from": "2026-12-27",
  "languages": {},
- "roster_total": 2683,
+ "roster_total": 2686,
  "schema": "cg-coverage-v1",
  "tagged_total": 0,
  "weekly_tagged": []
