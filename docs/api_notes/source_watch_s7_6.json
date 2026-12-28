@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T19:54:23+00:00",
+  "checked_at": "2026-12-28T21:00:05+00:00",
   "history": [
     {
       "checked_at": "2026-11-09T22:09:18+00:00",
@@ -20,22 +20,29 @@
     {
       "checked_at": "2026-12-15T07:53:22+00:00",
       "digest": "cbbead44cbc5dd9e0c161d1c5cc854822b8d6d219f6e5cfde5663e3b239296be"
+    },
+    {
+      "checked_at": "2026-12-28T21:00:05+00:00",
+      "digest": "16042575f77eef1ad54924ecf1cac9381427937b3041fdc605d58badf5d96b66"
     }
   ],
   "schema_version": 1,
   "sources": {
     "ceden_2_microplastics": {
-      "change": "no_observed_change",
-      "checked_at": "2026-12-21T19:54:23+00:00",
+      "change": "access_or_metadata_changed",
+      "checked_at": "2026-12-28T21:00:05+00:00",
       "name": "CEDEN 2.0 microplastics module",
       "next_review": "2027-01-15",
       "observation": {
+        "access_status": "unavailable_or_restricted",
         "bytes_read": 0,
-        "error": "TimeoutError",
-        "http_status": null,
+        "content_length": "886",
+        "etag": null,
+        "http_status": 503,
+        "last_modified": null,
         "method": "HEAD"
       },
-      "observation_digest": "5df47793ac3b9fa79462a35e26f39638567f99016b7cdc66cca3cefa3f5b257a",
+      "observation_digest": "f3970004d3412797700ad08a480cbc564f49c2f1ddb6b7d6c3c2b7b9ef06c001",
       "reason": "CEDEN says microplastics data types will be added over time; implementation and data availability need confirmation.",
       "status": "manual_review",
       "tier": "C",
@@ -43,7 +50,7 @@
     },
     "statewide_plastics_pilot_2027": {
       "change": "no_observed_change",
-      "checked_at": "2026-12-21T19:54:23+00:00",
+      "checked_at": "2026-12-28T21:00:05+00:00",
       "name": "California statewide plastics monitoring pilot",
       "next_review": "2027-01-15",
       "observation": {
