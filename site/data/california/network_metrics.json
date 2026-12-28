@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-27T18:15:14+00:00",
+  "generated_at": "2026-12-28T20:54:16+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-12-27T17:01:28+00:00",
+    "index_build_timestamp": "2026-12-28T20:53:10+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {
@@ -82,7 +82,7 @@
             "edges_considered": 5650
           },
           "out_of_region": {
-            "fraction": 0.3628,
+            "fraction": 0.3638,
             "edges_considered": 6540
           }
         },
@@ -205,7 +205,7 @@
             "edges_considered": 3371
           },
           "out_of_region": {
-            "fraction": 0.3944,
+            "fraction": 0.3959,
             "edges_considered": 3993
           }
         },
