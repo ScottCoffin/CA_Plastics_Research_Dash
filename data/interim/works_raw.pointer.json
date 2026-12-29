@@ -1,7 +1,7 @@
 {
-  "bytes": 8136807,
-  "key": "interim/works_raw/8d04816a78fb514e5be9ceda3544a37a5d82be20422df14e8d6025e7a4e8d076.parquet",
+  "bytes": 8136977,
+  "key": "interim/works_raw/f37ea32f29d25665462c382c45c9f9ea818cca54a55d05ed4cd96ee3c783c861.parquet",
   "rows": 2146,
   "schema_version": 1,
-  "sha256": "8d04816a78fb514e5be9ceda3544a37a5d82be20422df14e8d6025e7a4e8d076"
+  "sha256": "f37ea32f29d25665462c382c45c9f9ea818cca54a55d05ed4cd96ee3c783c861"
 }
