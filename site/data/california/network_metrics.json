@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-12-29T18:07:33+00:00",
+  "generated_at": "2026-12-30T17:45:26+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-12-29T18:06:32+00:00",
+    "index_build_timestamp": "2026-12-30T17:44:15+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {
@@ -36,9 +36,9 @@
     "rounding": "Shares, density, clustering, modularity and quantiles are rounded to 4 decimal places. Counts are whole numbers."
   },
   "corpus": {
-    "atlas_authors": 2736,
-    "plastic_related_works": 1639,
-    "works_in_year_windows": 1574,
+    "atlas_authors": 2739,
+    "plastic_related_works": 1640,
+    "works_in_year_windows": 1575,
     "works_before_2011": 65,
     "works_without_year": 0,
     "works_with_no_california_author": 0
@@ -52,17 +52,17 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1639,
-          "nodes": 2198,
-          "edges": 6767,
-          "components": 484,
+          "works": 1640,
+          "nodes": 2201,
+          "edges": 6782,
+          "components": 483,
           "components_with_edges": 200,
-          "giant_component_nodes": 1052,
-          "giant_component_share": 0.4786,
+          "giant_component_nodes": 1056,
+          "giant_component_share": 0.4798,
           "density": 0.0028,
-          "average_clustering": 0.6844,
-          "isolates": 284,
-          "isolate_share": 0.1292,
+          "average_clustering": 0.6849,
+          "isolates": 283,
+          "isolate_share": 0.1286,
           "degree": {
             "min": 0.0,
             "p25": 2.0,
@@ -72,18 +72,18 @@
             "max": 128.0
           },
           "communities": 218,
-          "modularity": 0.8832,
+          "modularity": 0.8852,
           "cross_institution": {
-            "fraction": 0.2528,
-            "edges_considered": 6325
+            "fraction": 0.2522,
+            "edges_considered": 6340
           },
           "cross_sector": {
-            "fraction": 0.1453,
-            "edges_considered": 5650
+            "fraction": 0.1449,
+            "edges_considered": 5665
           },
           "out_of_region": {
-            "fraction": 0.3638,
-            "edges_considered": 6540
+            "fraction": 0.3629,
+            "edges_considered": 6555
           }
         },
         {
@@ -216,17 +216,17 @@
             2026
           ],
           "partial": true,
-          "works": 320,
-          "nodes": 654,
-          "edges": 1564,
-          "components": 191,
-          "components_with_edges": 100,
+          "works": 321,
+          "nodes": 658,
+          "edges": 1579,
+          "components": 190,
+          "components_with_edges": 101,
           "giant_component_nodes": 54,
-          "giant_component_share": 0.0826,
+          "giant_component_share": 0.0821,
           "density": 0.0073,
-          "average_clustering": 0.6936,
-          "isolates": 91,
-          "isolate_share": 0.1391,
+          "average_clustering": 0.6985,
+          "isolates": 89,
+          "isolate_share": 0.1353,
           "degree": {
             "min": 0.0,
             "p25": 1.0,
@@ -235,19 +235,19 @@
             "p90": 12.0,
             "max": 31.0
           },
-          "communities": 101,
-          "modularity": 0.952,
+          "communities": 102,
+          "modularity": 0.9527,
           "cross_institution": {
-            "fraction": 0.1853,
-            "edges_considered": 1495
+            "fraction": 0.1834,
+            "edges_considered": 1510
           },
           "cross_sector": {
-            "fraction": 0.118,
-            "edges_considered": 1424
+            "fraction": 0.1167,
+            "edges_considered": 1439
           },
           "out_of_region": {
-            "fraction": 0.133,
-            "edges_considered": 1526
+            "fraction": 0.1317,
+            "edges_considered": 1541
           }
         }
       ]
@@ -260,7 +260,7 @@
           "window": "all",
           "years": null,
           "partial": false,
-          "works": 1639,
+          "works": 1640,
           "nodes": 1930,
           "edges": 28266,
           "components": 30,
@@ -424,7 +424,7 @@
             2026
           ],
           "partial": true,
-          "works": 320,
+          "works": 321,
           "nodes": 635,
           "edges": 4205,
           "components": 19,
