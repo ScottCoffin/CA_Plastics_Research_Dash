@@ -5,10 +5,10 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 
 ## Counts
 
-- Works in the v3.1 corpus: 2107; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
-- California institutions with at least one non-excluded v3.1 work: 211.
-- Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 211, one row each in `config/institution_types.csv`.
-- type_source: owner_override 60, owner_reviewed 58, rule 93.
+- Works in the v3.1 corpus: 2109; excluded by `curation/overrides_works.csv` (`exclude` = true): 130.
+- California institutions with at least one non-excluded v3.1 work: 212.
+- Site institutions (`site/data/california/institutions.json`, ca_flag true, work_count >= 1): 212, one row each in `config/institution_types.csv`.
+- type_source: owner_override 60, owner_reviewed 58, rule 94.
 - needs_review true (rule-typed and in the new top 100): 1.
 - Old top-100 review list: 100 institutions; 54 remain in the v3.1 top 100; 46 drop out. 72 of the old list are on the site.
 - Newly in the v3.1 top 100: 46; written to `data/processed/institution_review_needs_v31.csv`.
@@ -57,8 +57,8 @@ Check with `py -3.14 scripts/build_institution_types.py --check`.
 | 17 | I4210111001 | San Francisco Estuary Institute | 26 | JPA |
 | 21 | CAAG-SWRCB | State Water Resources Control Board | 21 | state-agency |
 | 28 | I194388944 | California State University, Channel Islands | 14 | CSU |
-| 32 | I1336788258 | California Department of Public Health | 12 | state-agency |
-| 34 | I1301553790 | J. Craig Venter Institute | 11 | nonprofit/NGO |
+| 31 | I1301553790 | J. Craig Venter Institute | 12 | nonprofit/NGO |
+| 33 | I1336788258 | California Department of Public Health | 12 | state-agency |
 | 35 | I4210109599 | NOAA National Marine Fisheries Service Southwest Fisheries Science Center | 11 | federal |
 | 37 | CAAG-OEHHA | Office of Environmental Health Hazard Assessment | 10 | state-agency |
 | 41 | I4210112098 | National University | 9 | private |
